@@ -30,8 +30,37 @@ YASAKLI_DOSYA_DESENI = re.compile(
 # Dosya başındaki 5 haneli Türk posta kodunu yakalar (ör: "File:28950 Hisarköy-...")
 POSTA_KODU_DESENI = re.compile(r"^File:\s*(0[1-9]|[1-7]\d|8[01])\d{3}[\s_-]", flags=re.IGNORECASE)
 
-# Kısa veya günlük kelimelerle karışabilecek il adları (sadece büyük harfle eşleştirilir)
+# Rastgele numaralı genel/kamera dosya adlarını cezalandırır (ör: "Bartın 45.JPG", "DSC 3140")
+SIRADAN_DOSYA_DESENI = re.compile(
+    r"^File:\s*(?:IMG|DSC|DSCN|P\d{3}|[A-Za-zÇĞİÖŞÜçğıöşü]{3,16}\s+\d{1,3}\.(?:jpg|jpeg|png))",
+    flags=re.IGNORECASE,
+)
+
+# Kısa veya günlük kelimelerle karışabilecek il adları (sadece baş harfi büyükse yakalanır)
 BELIRSIZ_IL_SLUGLARI = {"van", "mus", "ordu", "aydin", "agri"}
+
+# Günlük kelimeler, gün/ay adları veya çoklu ilde ortak kullanılan ilçe adları
+BELIRSIZ_ILCE_SLUGLARI = {
+    "merkez", "kale", "kemer", "saray", "pazar", "konak", "kavak", "cinar", "sogut",
+    "adalar", "akdeniz", "marmara", "ciftlik", "guney", "aralik", "carsamba", "persembe",
+    "evren", "bozkurt", "findikli", "yenice", "yenisehir", "ortakoy", "kure", "kizilirmak",
+    "yesilirmak", "dicle", "toroslar", "cukurova", "bayat", "ulubey", "edremit", "ayvacik",
+    "golbasi", "koprubasi", "altinyayla", "guzelyurt", "aydincik", "pazarcik", "gonen",
+    "eregli", "yesilyurt", "altinova", "kartal", "fatih", "ilica", "karasu", "aksu",
+    "ovacik", "kaynarca", "derbent", "huyuk", "taskent", "pinarbasi", "ulus", "merkezefendi",
+}
+
+# Wikimedia aramalarında tek başına alaka kanıtı sayılmayacak genel kelimeler
+GENEL_DURAK_KELIMELERI = {
+    "turkey", "turkiye", "türkiye", "antik", "kenti", "kent", "kalesi", "kale", "koyu", "koy",
+    "plaji", "plaj", "parki", "park", "milli", "tabiat", "selalesi", "selale", "kanyonu",
+    "kanyon", "muzesi", "muze", "evleri", "evler", "sahili", "sahil", "camii", "cami",
+    "koprusu", "kopru", "aniti", "anit", "daglari", "dagi", "panorama", "district", "province",
+    "castle", "bridge", "beach", "waterfall", "canyon", "ruins", "river", "view", "center",
+    "merkez", "kalintilari", "kalinti", "tarihi", "geleneksel", "ilcesi", "ilce", "yaylasi",
+    "yayla", "magarasi", "magara", "irmagi", "irmak", "nehri", "golu", "sutunlari", "yerleri",
+    "ziyaretci", "merkezi", "national", "nature", "coast", "harbor", "harbour", "historic",
+}
 
 IZINLI_MIME = {"image/jpeg", "image/png"}
 YASAKLI_LISANS = ("fair use", "non-free", "copyrighted", "all rights reserved", "-nc", "-nd")
@@ -45,11 +74,23 @@ TR_HARITA = str.maketrans({
     "Ö": "o", "ö": "o",
     "Ç": "c", "ç": "c",
     "Â": "a", "â": "a",
+    "Î": "i", "î": "i",
+    "Û": "u", "û": "u",
 })
 
 
 def ascii_kucuk(metin: str) -> str:
     return metin.translate(TR_HARITA).lower()
+
+
+def ozel_terimler_cikar(metinler: list[str]) -> set[str]:
+    """Verilen mekan/yer adlarından ayırt edici özel kelimeleri çıkarır."""
+    sonuc: set[str] = set()
+    for m in metinler:
+        for parca in re.findall(r"[a-z0-9]+", ascii_kucuk(m)):
+            if len(parca) >= 4 and parca not in GENEL_DURAK_KELIMELERI:
+                sonuc.add(parca)
+    return sonuc
 
 
 def db_baglan() -> sqlite3.Connection:
@@ -62,26 +103,45 @@ def db_baglan() -> sqlite3.Connection:
     return conn
 
 
-def diger_il_desenleri_hazirla(conn: sqlite3.Connection, hedef_plaka: str) -> list[re.Pattern]:
-    """Hedef il dışındaki 80 ilin adını yakalayan güvenli regex listesi üretir."""
-    satirlar = conn.execute(
+def diger_yer_desenleri_hazirla(
+    conn: sqlite3.Connection, hedef_plaka: str
+) -> tuple[list[tuple[str, re.Pattern]], list[tuple[str, re.Pattern]]]:
+    """Hedef il dışındaki 80 il ve benzersiz ilçeleri yakalayan çapraz filtre desenleri."""
+    il_satirlar = conn.execute(
         "SELECT plaka, il_adi, il_slug FROM iller WHERE plaka != ?", (hedef_plaka,)
     ).fetchall()
-    desenler: list[re.Pattern] = []
-    for r in satirlar:
-        ad = r["il_adi"]
-        slug = r["il_slug"]
+    il_desenleri: list[tuple[str, re.Pattern]] = []
+    for r in il_satirlar:
+        ad, slug = r["il_adi"], r["il_slug"]
         if slug in BELIRSIZ_IL_SLUGLARI:
-            # Sadece baş harfi büyük özel isim olarak geçerse yakala (ör. "Van", "Ordu")
-            desenler.append(re.compile(rf"(?<![A-Za-zÇĞİÖŞÜçğıöşü]){re.escape(ad)}(?![A-Za-zÇĞİÖŞÜçğıöşü])"))
+            desen = re.compile(rf"(?<![A-Za-zÇĞİÖŞÜçğıöşü]){re.escape(ad)}(?![A-Za-zÇĞİÖŞÜçğıöşü])")
         else:
-            desenler.append(
-                re.compile(
-                    rf"(?<![a-zçğıöşü])(?:{re.escape(ad)}|{re.escape(slug)})(?![a-zçğıöşü])",
-                    flags=re.IGNORECASE,
-                )
+            desen = re.compile(
+                rf"(?<![a-zçğıöşü])(?:{re.escape(ad)}|{re.escape(slug)})(?![a-zçğıöşü])",
+                flags=re.IGNORECASE,
             )
-    return desenler
+        il_desenleri.append((slug, desen))
+
+    hedef_ilce_sluglari = {
+        r["ilce_slug"]
+        for r in conn.execute("SELECT ilce_slug FROM ilceler WHERE plaka = ?", (hedef_plaka,)).fetchall()
+    }
+    ilce_satirlar = conn.execute(
+        "SELECT DISTINCT ilce_adi, ilce_slug FROM ilceler WHERE plaka != ? AND merkez_mi = 0",
+        (hedef_plaka,),
+    ).fetchall()
+    ilce_desenleri: list[tuple[str, re.Pattern]] = []
+    for r in ilce_satirlar:
+        ad, slug = r["ilce_adi"], r["ilce_slug"]
+        if len(slug) < 5 or slug in BELIRSIZ_ILCE_SLUGLARI or slug in hedef_ilce_sluglari:
+            continue
+        desen = re.compile(
+            rf"(?<![a-zçğıöşü])(?:{re.escape(ad)}|{re.escape(slug)})(?![a-zçğıöşü])",
+            flags=re.IGNORECASE,
+        )
+        ilce_desenleri.append((slug, desen))
+
+    return il_desenleri, ilce_desenleri
 
 
 def html_temizle(metin: str) -> str:
@@ -136,7 +196,7 @@ def wikidata_medya_cek(session: requests.Session, qid: str) -> tuple[list[str], 
     return dosyalar, kategori
 
 
-def commons_kategori_dosyalari(session: requests.Session, kategori: str, limit: int = 25) -> list[str]:
+def commons_kategori_dosyalari(session: requests.Session, kategori: str, limit: int = 20) -> list[str]:
     if not kategori:
         return []
     try:
@@ -159,7 +219,7 @@ def commons_kategori_dosyalari(session: requests.Session, kategori: str, limit: 
         return []
 
 
-def commons_ara(session: requests.Session, sorgu: str, limit: int = 12) -> list[str]:
+def commons_ara(session: requests.Session, sorgu: str, limit: int = 10) -> list[str]:
     if not sorgu.strip():
         return []
     try:
@@ -233,40 +293,53 @@ def commons_detay_getir(session: requests.Session, basliklar: list[str]) -> list
     return sonuclar
 
 
-def baska_il_sizintisi_mi(
+def baska_yer_sizintisi_mi(
     aday: dict,
     hedef_plaka: str,
     hedef_il_adi: str,
     hedef_il_slug: str,
-    diger_il_desenleri: list[re.Pattern],
+    diger_il_desenleri: list[tuple[str, re.Pattern]],
+    diger_ilce_desenleri: list[tuple[str, re.Pattern]],
+    izinli_kelimeler: set[str],
 ) -> bool:
     baslik = aday["baslik"]
     aciklama = aday["aciklama"]
 
-    # 1) Dosya başındaki 5 haneli Türk posta kodu plaka ile uyuşmalı
+    # 1) Dosya başındaki 5 haneli Türk posta kodu hedef plaka ile uyuşmalı
     m = POSTA_KODU_DESENI.search(baslik)
     if m and m.group(1) != hedef_plaka:
         return True
 
-    # 2) Başlıkta veya açıklamada hedef il geçmiyorsa başka il adı sızıntısını reddet
-    birlesik_ascii = ascii_kucuk(f"{baslik} {aciklama}")
+    birlesik_ham = f"{baslik} {aciklama}"
+    birlesik_ascii = ascii_kucuk(birlesik_ham)
     hedef_il_var = hedef_il_slug in birlesik_ascii or ascii_kucuk(hedef_il_adi) in birlesik_ascii
+
+    # 2) Başka il adı sızıntısı (hedef il geçmiyorsa reddet)
     if not hedef_il_var:
-        metin = f"{baslik} {aciklama}"
-        for desen in diger_il_desenleri:
-            if desen.search(metin):
+        for slug, desen in diger_il_desenleri:
+            if slug not in izinli_kelimeler and desen.search(birlesik_ham):
                 return True
+
+    # 3) Başka ile ait benzersiz ilçe adı sızıntısı (ör. "Samandağ")
+    if not hedef_il_var:
+        for slug, desen in diger_ilce_desenleri:
+            if slug not in izinli_kelimeler and desen.search(birlesik_ham):
+                return True
+
     return False
 
 
 def aday_uygun_mu(
     aday: dict,
+    kaynak_tipi: str,
     min_genislik: int,
     min_oran: float,
     hedef_plaka: str,
     hedef_il_adi: str,
     hedef_il_slug: str,
-    diger_il_desenleri: list[re.Pattern],
+    diger_il_desenleri: list[tuple[str, re.Pattern]],
+    diger_ilce_desenleri: list[tuple[str, re.Pattern]],
+    ozel_terimler: set[str],
 ) -> bool:
     if aday["mime"] not in IZINLI_MIME:
         return False
@@ -274,8 +347,23 @@ def aday_uygun_mu(
         return False
     if not lisans_uygun_mu(aday["lisans"]):
         return False
-    if baska_il_sizintisi_mi(aday, hedef_plaka, hedef_il_adi, hedef_il_slug, diger_il_desenleri):
+    if baska_yer_sizintisi_mi(
+        aday,
+        hedef_plaka,
+        hedef_il_adi,
+        hedef_il_slug,
+        diger_il_desenleri,
+        diger_ilce_desenleri,
+        ozel_terimler,
+    ):
         return False
+
+    # Serbest metin aramasından gelen adaylar, hedef mekan/ilçe/il kelimelerinden en az birini taşımalı
+    if kaynak_tipi.startswith(("mekan_arama", "genel_arama")) and ozel_terimler:
+        birlesik_ascii = ascii_kucuk(f"{aday['baslik']} {aday['aciklama']}")
+        if not any(t in birlesik_ascii for t in ozel_terimler):
+            return False
+
     w, h = aday["genislik"], aday["yukseklik"]
     if w < min_genislik or h < 600:
         return False
@@ -285,30 +373,45 @@ def aday_uygun_mu(
     return True
 
 
-def aday_puani(aday: dict, kaynak_tipi: str, anahtar_terimler: list[str]) -> int:
-    """Alaka ve görsel kalitesine göre adayları sıralar (yüksek puan öne çıkar)."""
+def aday_puani(aday: dict, kaynak_tipi: str, mekan_terimleri: set[str], yer_terimleri: set[str]) -> int:
+    """Somut mekan ve güncel Commons karelerini en öne sıralar."""
     puan = 0
     baslik_ascii = ascii_kucuk(aday["baslik"])
     aciklama_ascii = ascii_kucuk(aday["aciklama"])
 
-    if kaynak_tipi == "wikidata_p18":
-        puan += 45
+    if kaynak_tipi == "mekan_p18":
+        puan += 65
+    elif kaynak_tipi.startswith("mekan_arama"):
+        puan += 48
+    elif kaynak_tipi == "mekan_kategori":
+        puan += 38
+    elif kaynak_tipi == "wikidata_p18":
+        puan += 32
+    elif kaynak_tipi.startswith("genel_arama"):
+        puan += 18
     elif kaynak_tipi == "commons_kategori":
-        puan += 25
+        puan += 12
 
-    for terim in anahtar_terimler:
-        t = ascii_kucuk(terim)
-        if len(t) >= 3:
-            if t in baslik_ascii:
-                puan += 30
-            elif t in aciklama_ascii:
-                puan += 12
+    # Somut mekan adı eşleşmesi en yüksek ödülü alır (ör: Güzelcehisar, Ulukaya, Tekkeönü)
+    for t in mekan_terimleri:
+        if t in baslik_ascii:
+            puan += 34
+        elif t in aciklama_ascii:
+            puan += 14
 
-    # Eski Panoramio köy yığınlarını güncel Commons karelerinin arkasına at
+    for t in yer_terimleri:
+        if t in baslik_ascii:
+            puan += 14
+        elif t in aciklama_ascii:
+            puan += 6
+
+    # Rastgele numaralı genel/kamera fotoğraflarını geriye at (Bartın 45.JPG, DSC 3140 vb.)
+    if SIRADAN_DOSYA_DESENI.search(aday["baslik"]):
+        puan -= 32
+
     if "panoramio" in baslik_ascii:
-        puan -= 35
+        puan -= 60
 
-    # 3:2 dergi oranına yakın ve yüksek çözünürlüklü kareleri ödüllendir
     oran = aday["genislik"] / aday["yukseklik"]
     if 1.3 <= oran <= 1.8:
         puan += 10
@@ -319,10 +422,13 @@ def aday_puani(aday: dict, kaynak_tipi: str, anahtar_terimler: list[str]) -> int
 
 def aday_topla(
     session: requests.Session,
-    qidler: list[str],
-    sorgular: list[str],
+    mekan_qidler: list[str],
+    mekan_sorgular: list[str],
+    ana_qidler: list[str],
+    genel_sorgular: list[str],
     kullanilanlar: set[str],
 ) -> list[tuple[str, str]]:
+    """Önce somut mekanları, ardından ilçe/il ana kayıtlarını toplar."""
     adaylar: list[tuple[str, str]] = []
     gorulen: set[str] = set(kullanilanlar)
 
@@ -332,21 +438,41 @@ def aday_topla(
                 gorulen.add(b)
                 adaylar.append((b, kaynak_tipi))
 
-    kategoriler: list[str] = []
-    for q in qidler:
+    # 1) Somut mekanların Wikidata Q-ID'leri
+    mekan_kategorileri: list[str] = []
+    for q in mekan_qidler:
+        p18, kat = wikidata_medya_cek(session, q)
+        ekle(p18, "mekan_p18")
+        if kat and kat not in mekan_kategorileri:
+            mekan_kategorileri.append(kat)
+        time.sleep(0.18)
+
+    for kat in mekan_kategorileri:
+        ekle(commons_kategori_dosyalari(session, kat, limit=12), "mekan_kategori")
+        time.sleep(0.18)
+
+    # 2) Somut mekan sorguları (ilce.json / il_ozeti.json kaynaklı)
+    for sorgu in mekan_sorgular:
+        ekle(commons_ara(session, sorgu, limit=8), f"mekan_arama:{sorgu}")
+        time.sleep(0.2)
+
+    # 3) İlçe / İl ana Wikidata Q-ID ve Commons kategorisi
+    ana_kategoriler: list[str] = []
+    for q in ana_qidler:
         p18, kat = wikidata_medya_cek(session, q)
         ekle(p18, "wikidata_p18")
-        if kat and kat not in kategoriler:
-            kategoriler.append(kat)
-        time.sleep(0.2)
+        if kat and kat not in ana_kategoriler:
+            ana_kategoriler.append(kat)
+        time.sleep(0.18)
 
-    for kat in kategoriler:
-        ekle(commons_kategori_dosyalari(session, kat, limit=25), "commons_kategori")
-        time.sleep(0.2)
+    for kat in ana_kategoriler:
+        ekle(commons_kategori_dosyalari(session, kat, limit=20), "commons_kategori")
+        time.sleep(0.18)
 
-    for sorgu in sorgular:
-        ekle(commons_ara(session, sorgu, limit=12), f"commons_arama:{sorgu}")
-        time.sleep(0.25)
+    # 4) Genel yer sorguları (yedek)
+    for sorgu in genel_sorgular:
+        ekle(commons_ara(session, sorgu, limit=10), f"genel_arama:{sorgu}")
+        time.sleep(0.2)
 
     return adaylar
 
@@ -397,16 +523,19 @@ def hedef_icin_sec_ve_indir(
     ham_klasor: Path,
     on_ek: str,
     hedef_adet: int,
-    qidler: list[str],
-    sorgular: list[str],
-    anahtar_terimler: list[str],
+    mekan_qidler: list[str],
+    mekan_sorgular: list[str],
+    ana_qidler: list[str],
+    genel_sorgular: list[str],
+    yer_etiketleri: list[str],
     kullanilanlar: set[str],
     min_genislik: int,
     yenile: bool,
     hedef_plaka: str,
     hedef_il_adi: str,
     hedef_il_slug: str,
-    diger_il_desenleri: list[re.Pattern],
+    diger_il_desenleri: list[tuple[str, re.Pattern]],
+    diger_ilce_desenleri: list[tuple[str, re.Pattern]],
 ) -> int:
     mevcutlar = sorted(
         p for p in ham_klasor.glob(f"{on_ek}*")
@@ -427,35 +556,73 @@ def hedef_icin_sec_ve_indir(
         print(f"  [ATLA] {on_ek}: Zaten {len(mevcutlar)} ham görsel var (--yenile ile güncellenebilir).")
         return len(mevcutlar)
 
-    aday_ciftler = aday_topla(session, qidler, sorgular, kullanilanlar)
+    aday_ciftler = aday_topla(
+        session=session,
+        mekan_qidler=mekan_qidler,
+        mekan_sorgular=mekan_sorgular,
+        ana_qidler=ana_qidler,
+        genel_sorgular=genel_sorgular,
+        kullanilanlar=kullanilanlar,
+    )
     if not aday_ciftler:
         print(f"  [UYARI] {on_ek}: Hiç aday görsel bulunamadı.")
         return 0
 
     kaynak_haritasi = {b: t for b, t in aday_ciftler}
-    detaylar = commons_detay_getir(session, [b for b, _ in aday_ciftler[:60]])
+    detaylar = commons_detay_getir(session, [b for b, _ in aday_ciftler[:80]])
+
+    yer_terimleri = ozel_terimler_cikar(yer_etiketleri)
+    mekan_terimleri = ozel_terimler_cikar(mekan_sorgular) - yer_terimleri
+    tum_ozel_terimler = yer_terimleri | mekan_terimleri
 
     secilenler = [
         d for d in detaylar
-        if aday_uygun_mu(d, min_genislik, 1.15, hedef_plaka, hedef_il_adi, hedef_il_slug, diger_il_desenleri)
+        if aday_uygun_mu(
+            d,
+            kaynak_haritasi.get(d["baslik"], ""),
+            min_genislik,
+            1.15,
+            hedef_plaka,
+            hedef_il_adi,
+            hedef_il_slug,
+            diger_il_desenleri,
+            diger_ilce_desenleri,
+            tum_ozel_terimler,
+        )
     ]
     if len(secilenler) < hedef_adet:
         secilen_basliklar = {s["baslik"] for s in secilenler}
         ekler = [
             d for d in detaylar
             if d["baslik"] not in secilen_basliklar
-            and aday_uygun_mu(d, max(1000, min_genislik - 200), 1.0, hedef_plaka, hedef_il_adi, hedef_il_slug, diger_il_desenleri)
+            and aday_uygun_mu(
+                d,
+                kaynak_haritasi.get(d["baslik"], ""),
+                max(1000, min_genislik - 200),
+                1.0,
+                hedef_plaka,
+                hedef_il_adi,
+                hedef_il_slug,
+                diger_il_desenleri,
+                diger_ilce_desenleri,
+                tum_ozel_terimler,
+            )
         ]
         secilenler.extend(ekler)
 
-    # En alakalı, yüksek kaliteli ve güncel (Panoramio dışı) adayları öne sırala
-    secilenler.sort(
-        key=lambda d: aday_puani(d, kaynak_haritasi.get(d["baslik"], ""), anahtar_terimler),
-        reverse=True,
+    # İki kademeli seçim: önce Panoramio-dışı güncel Commons kareleri, yetmezse Panoramio yedeği
+    guncel_havuz = [d for d in secilenler if "panoramio" not in ascii_kucuk(d["baslik"])]
+    panoramio_havuz = [d for d in secilenler if "panoramio" in ascii_kucuk(d["baslik"])]
+
+    puan_anahtari = lambda d: aday_puani(
+        d, kaynak_haritasi.get(d["baslik"], ""), mekan_terimleri, yer_terimleri
     )
+    guncel_havuz.sort(key=puan_anahtari, reverse=True)
+    panoramio_havuz.sort(key=puan_anahtari, reverse=True)
+    sirali_adaylar = guncel_havuz + panoramio_havuz
 
     inen_sayisi = 0
-    for aday in secilenler:
+    for aday in sirali_adaylar:
         if inen_sayisi >= hedef_adet:
             break
         if aday["baslik"] in kullanilanlar:
@@ -466,11 +633,12 @@ def hedef_icin_sec_ve_indir(
         if sonuc:
             kullanilanlar.add(aday["baslik"])
             inen_sayisi += 1
+            bayrak = " [PANORAMIO-YEDEK]" if "panoramio" in ascii_kucuk(aday["baslik"]) else ""
             print(
                 f"  [İNDİ] {sonuc.name:<22} | {aday['genislik']}x{aday['yukseklik']} | "
-                f"{aday['lisans']} | {aday['baslik'][:52]}"
+                f"{aday['lisans']} | {aday['baslik'][:52]}{bayrak}"
             )
-            time.sleep(0.35)
+            time.sleep(0.3)
 
     if inen_sayisi == 0:
         print(f"  [EKSİK] {on_ek}: Kriterlere uygun telifsiz görsel bulunamadı (gorsel_manuel adayı).")
@@ -491,7 +659,7 @@ def il_isle(
         print(f"HATA: {plaka} plakalı il bulunamadı.", file=sys.stderr)
         sys.exit(1)
 
-    diger_il_desenleri = diger_il_desenleri_hazirla(conn, plaka)
+    diger_il_desenleri, diger_ilce_desenleri = diger_yer_desenleri_hazirla(conn, plaka)
 
     ilceler = conn.execute(
         "SELECT * FROM ilceler WHERE plaka = ? ORDER BY merkez_mi DESC, ilce_slug ASC",
@@ -502,16 +670,17 @@ def il_isle(
     ham_klasor = il_klasor / "gorseller" / "ham"
     ham_klasor.mkdir(parents=True, exist_ok=True)
 
-    print(f"\n=== {plaka} - {il['il_adi']} GÖRSEL ÇEKİMİ (Çapraz İl Filtresi Aktif) ===")
+    print(f"\n=== {plaka} - {il['il_adi']} GÖRSEL ÇEKİMİ (İl + İlçe Çapraz Filtreli, Mekan Öncelikli) ===")
     kullanilanlar: set[str] = set()
 
     # 1) İl Kapak Görseli
-    kapak_sorgular = [f"{il['il_adi']} Turkey panorama", f"{il['il_adi']} Turkey"]
+    kapak_mekan_sorgular: list[str] = []
+    kapak_genel_sorgular = [f"{il['il_adi']} Turkey panorama", f"{il['il_adi']} Turkey"]
     il_ozeti_yolu = il_klasor / "il_ozeti.json"
     if il_ozeti_yolu.exists():
         try:
             ozet_veri = json.loads(il_ozeti_yolu.read_text(encoding="utf-8"))
-            kapak_sorgular = ozet_veri.get("kapak_gorsel_sorgulari", []) + kapak_sorgular
+            kapak_mekan_sorgular = list(ozet_veri.get("kapak_gorsel_sorgulari", []))
         except Exception:
             pass
 
@@ -520,9 +689,11 @@ def il_isle(
         ham_klasor=ham_klasor,
         on_ek="kapak",
         hedef_adet=1,
-        qidler=[il["il_qid"]],
-        sorgular=kapak_sorgular,
-        anahtar_terimler=[il["il_adi"], il["il_slug"]],
+        mekan_qidler=[],
+        mekan_sorgular=kapak_mekan_sorgular,
+        ana_qidler=[il["il_qid"]],
+        genel_sorgular=kapak_genel_sorgular,
+        yer_etiketleri=[il["il_adi"], il["il_slug"]],
         kullanilanlar=kullanilanlar,
         min_genislik=min_genislik,
         yenile=yenile,
@@ -530,6 +701,7 @@ def il_isle(
         hedef_il_adi=il["il_adi"],
         hedef_il_slug=il["il_slug"],
         diger_il_desenleri=diger_il_desenleri,
+        diger_ilce_desenleri=diger_ilce_desenleri,
     )
 
     # 2) İlçe Görselleri
@@ -537,31 +709,36 @@ def il_isle(
     for c in ilceler:
         slug = c["ilce_slug"]
         temiz_ad = c["ilce_adi"].replace(" (Merkez)", "")
-        qidler = [c["ilce_qid"]]
-        sorgular = [f"{temiz_ad} {il['il_adi']}", f"{temiz_ad} Turkey"]
+        mekan_qidler: list[str] = []
+        mekan_sorgular: list[str] = []
+        genel_sorgular = [f"{temiz_ad} {il['il_adi']}", f"{temiz_ad} Turkey"]
 
         ilce_json_yolu = il_klasor / "ilceler" / f"{slug}.json"
         if ilce_json_yolu.exists():
             try:
                 veri = json.loads(ilce_json_yolu.read_text(encoding="utf-8"))
-                json_sorgular = list(veri.get("gorsel_arama_terimleri", []))
+                mekan_sorgular.extend(veri.get("gorsel_arama_terimleri", []))
                 for mekan in veri.get("gorulecek_yerler", []):
                     if mekan.get("wikidata_qid"):
-                        qidler.append(mekan["wikidata_qid"])
+                        mekan_qidler.append(mekan["wikidata_qid"])
                     if mekan.get("gorsel_arama_terimi"):
-                        json_sorgular.append(mekan["gorsel_arama_terimi"])
-                sorgular = json_sorgular + sorgular
+                        mekan_sorgular.append(mekan["gorsel_arama_terimi"])
             except Exception:
                 pass
+
+        # Mükerrer sorguları temizle (sırayı koruyarak)
+        mekan_sorgular = list(dict.fromkeys(s.strip() for s in mekan_sorgular if s and s.strip()))
 
         inen = hedef_icin_sec_ve_indir(
             session=session,
             ham_klasor=ham_klasor,
             on_ek=slug,
             hedef_adet=ilce_basi,
-            qidler=qidler,
-            sorgular=sorgular,
-            anahtar_terimler=[temiz_ad, slug, il["il_adi"], il["il_slug"]],
+            mekan_qidler=mekan_qidler,
+            mekan_sorgular=mekan_sorgular,
+            ana_qidler=[c["ilce_qid"]],
+            genel_sorgular=genel_sorgular,
+            yer_etiketleri=[temiz_ad, slug, il["il_adi"], il["il_slug"]],
             kullanilanlar=kullanilanlar,
             min_genislik=min_genislik,
             yenile=yenile,
@@ -569,6 +746,7 @@ def il_isle(
             hedef_il_adi=il["il_adi"],
             hedef_il_slug=il["il_slug"],
             diger_il_desenleri=diger_il_desenleri,
+            diger_ilce_desenleri=diger_ilce_desenleri,
         )
 
         if inen == 0:

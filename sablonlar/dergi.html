@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ il.plaka }} {{ il.il_adi }} — Türkiye Gezi Rehberi</title>
   <style>
-{{ dergi_css }}
+{{ dergi_css | safe }}
   </style>
   {% if baski_modu %}
   <script>
@@ -25,7 +25,6 @@
   {% endif %}
 </head>
 <body class="{% if not baski_modu %}ekran-modu{% endif %}">
-  <span class="gizli-string il-adi-string">{{ il.plaka }} • {{ il.il_adi }}</span>
 
   <div class="dergi-kapsayici">
 
@@ -58,6 +57,7 @@
 
     <!-- ==================== 2. İÇİNDEKİLER ==================== -->
     <section class="sayfa-bolumu icindekiler-sayfasi">
+      <span class="gizli-string il-adi-string">{{ il.plaka }} • {{ il.il_adi }}</span>
       <div class="ust-etiket">{{ il.plaka }} • {{ il.il_adi }} Dosyası</div>
       <h2 class="bolum-ana-baslik">İçindekiler</h2>
       <div class="ince-cizgi"></div>
@@ -111,10 +111,16 @@
     </section>
 
     <!-- ==================== 3. İL GİRİŞ, KİMLİK, ROTA & MUTFAK ==================== -->
-    <section class="sayfa-bolumu il-giris-sayfasi" id="il-giris">
+    <section class="sayfa-bolumu il-giris-sayfasi">
       <span class="gizli-string bolum-string">İL PORTRESİ</span>
       <div class="ust-etiket">{{ il.bolge }} Bölgesi • Plaka {{ il.plaka }}</div>
-      <h2 class="bolum-ana-baslik">{{ il.il_adi }}: {{ il.kapak_baslik }}</h2>
+      <h2 class="bolum-ana-baslik" id="il-giris">
+        {%- if il.kapak_baslik.startswith(il.il_adi) -%}
+          {{ il.kapak_baslik }}
+        {%- else -%}
+          {{ il.il_adi }}: {{ il.kapak_baslik }}
+        {%- endif -%}
+      </h2>
       <div class="ince-cizgi"></div>
 
       <div class="iki-sutun-metin">
@@ -176,13 +182,13 @@
     <!-- ==================== 4. İLÇE DOSYALARI ==================== -->
     {% for oge in ilceler %}
     {% set ilce = oge.veri %}
-    <section class="sayfa-bolumu ilce-bolumu" id="ilce-{{ ilce.ilce_slug }}">
+    <section class="sayfa-bolumu ilce-bolumu">
       <span class="gizli-string bolum-string">{{ ilce.ilce_adi }}</span>
 
       <div class="ilce-ust-bar">
         <div>
           <div class="ilce-sira-etiket">İlçe Dosyası {{ "%02d" | format(loop.index) }} / {{ "%02d" | format(ilceler | length) }}</div>
-          <h2 class="ilce-baslik">{{ ilce.ilce_adi }}</h2>
+          <h2 class="ilce-baslik" id="ilce-{{ ilce.ilce_slug }}">{{ ilce.ilce_adi }}</h2>
         </div>
         <div class="ilce-sira-etiket">{{ il.il_adi }}</div>
       </div>
@@ -258,10 +264,10 @@
     {% endfor %}
 
     <!-- ==================== 5. FOTOĞRAF KÜNYESİ VE LİSANSLAR ==================== -->
-    <section class="sayfa-bolumu kunye-sayfasi" id="fotograf-kunyesi">
+    <section class="sayfa-bolumu kunye-sayfasi">
       <span class="gizli-string bolum-string">FOTOĞRAF KÜNYESİ</span>
       <div class="ust-etiket">Açık Lisans Atıf Listesi</div>
-      <h2 class="bolum-ana-baslik">Fotoğraf Künyesi ve Lisanslar</h2>
+      <h2 class="bolum-ana-baslik" id="fotograf-kunyesi">Fotoğraf Künyesi ve Lisanslar</h2>
       <div class="ince-cizgi"></div>
       <p class="kunye-aciklama">
         Bu rehberde yer alan tüm görseller Wikimedia Commons üzerinden açık lisans koşullarıyla (Creative Commons / Kamu Malı) temin edilmiş, baskı kalitesi için yeniden boyutlandırılmıştır.

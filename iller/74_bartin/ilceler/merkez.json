@@ -1,0 +1,61 @@
+{
+  "plaka": "74",
+  "il_adi": "Bartın",
+  "ilce_adi": "Bartın (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2554791",
+  "spot": "Bartın Irmağı'nın iki yakasına yayılan geleneksel ahşap evleri, Kemerköprü dokusu ve lav sütunlarıyla şekillenen il merkezi.",
+  "genel_bakis": "Bartın Merkez ilçesi, kentin içinden kıvrılarak geçen Bartın Irmağı'nın şekillendirdiği bir yerleşim ve ticaret tarihine sahiptir. Tarih boyunca Kocaçay ve Kozcağız çaylarının birleşmesiyle oluşan ırmak üzerinde yürütülen nehir taşımacılığı, merkezin ekonomik ve mekansal gelişimini belirlemiştir. Şehir merkezindeki Geleneksel Bartın Evleri, iki veya üç katlı bağdadi ve ahşap karkas yapıları, çıkmalı üst katları ve kırma çatılarıyla Batı Karadeniz sivil mimarisinin belirgin örneklerini oluşturur.\n\nMerkezin kıyı kesiminde ise jeolojik ve doğal duraklar öne çıkar. Güzelcehisar kıyısında yer alan yaklaşık 80 milyon yıllık bazalt lav sütunları, Karadeniz dalgalarıyla birleşen nadir doğal oluşumlardandır. Batı yönündeki İnkumu ve Mugada sahilleri ise orman örtüsünün denize dik indiği geniş kumsallarıyla merkezin kıyı karakterini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bartın Irmağı ve Yalı Boyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Antik adı Parthenios olan ırmak, kent merkezini ikiye böler ve Karadeniz'e döküldüğü Boğaz mevkisine kadar uzanan kıyı yürüyüş hattıyla kentin ana eksenini oluşturur.",
+      "gorsel_arama_terimi": "Bartın Irmağı"
+    },
+    {
+      "ad": "Güzelcehisar Lav Sütunları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Volkanik faaliyetler sonucu soğuyan lavların oluşturduğu altıgen ve beşgen prizma biçimli bazalt sütunları, ahşap seyir iskelesi ve kıyı yürüyüş yoluyla izlenebilir.",
+      "gorsel_arama_terimi": "Güzelcehisar Lav Sütunları"
+    },
+    {
+      "ad": "İnkumu Sahili",
+      "kategori": "Doğal Alan",
+      "aciklama": "Merkeze yaklaşık 15 kilometre mesafede, bir yanı dik orman yamaçlarıyla çevrili uzun kumsalıyla bilinen kıyı yerleşimidir.",
+      "gorsel_arama_terimi": "İnkumu"
+    },
+    {
+      "ad": "Geleneksel Bartın Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Orta Mahalle ve Kemerköprü çevresinde yoğunlaşan, ahşap karkas ve bağdadi teknikle inşa edilmiş, cumbalı Osmanlı dönemi konutlarıdır.",
+      "gorsel_arama_terimi": "Bartın Evleri"
+    },
+    {
+      "ad": "Bartın Kent Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Eski Rüştiye Mektebi binasında yer alan müze; tel kırma el sanatından gemicilik tarihine kadar kentin sosyal ve kültürel belleğini sergiler.",
+      "gorsel_arama_terimi": "Bartın Kent Müzesi"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yumurtalı Isbut",
+      "aciklama": "İlkbaharda doğadan toplanan hodan (isbut) otunun soğanla kavrulup yumurta ile buluşturulmasıyla hazırlanan yöresel bir sebze yemeğidir."
+    },
+    {
+      "ad": "Pirinçli Mantı",
+      "aciklama": "İçine baharatlı pirinç harcı konulan el açması hamurların haşlanıp yoğurt ve tereyağlı sosla servis edildiği geleneksel bir merkez yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile Ekim arası kıyı şeridi ve Güzelcehisar yürüyüşleri için en elverişli dönemdir; ilkbahar ve sonbahar merkez sokaklarında yürüyüş için serin ve sakindir.",
+    "ulasim_notu": "Merkezdeki tarihi mahalleler ve ırmak çevresi yürüyerek gezilebilir; İnkumu ve Güzelcehisar kıyı hatlarına ilçe merkezinden düzenli karayolu ulaşımı bulunur.",
+    "kulturel_ipucu": "Bartın'a özgü gümüş veya altın kaplama tellerle tül üzerine işlenen 'tel kırma' sanatı, kentin somut olmayan kültürel mirasının temel parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Bartın Irmağı",
+    "İnkumu",
+    "Güzelcehisar Lav Sütunları"
+  ]
+}

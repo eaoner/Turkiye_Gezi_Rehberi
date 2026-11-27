@@ -1,0 +1,80 @@
+{
+  "plaka": "74",
+  "il_adi": "Bartın",
+  "il_slug": "bartin",
+  "il_qid": "Q83342",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Bartın: Irmakların, Kıyının ve Ahşabın Kenti",
+  "kapak_alt_baslik": "Karadeniz kıyılarından Küre Dağları eteklerine uzanan su yolları, antik limanlar ve geleneksel el sanatları.",
+  "kapak_gorsel_sorgulari": [
+    "Amasra Kalesi",
+    "Bartın Irmağı",
+    "Kemere Köprüsü Amasra"
+  ],
+  "editoryal_giris": "Batı Karadeniz'in kıyı şeridi ile Küre Dağları'nın nemli ormanları arasında konumlanan Bartın, adını antik çağlarda Parthenios olarak anılan ve kentin merkezinden geçerek Karadeniz'e dökülen Bartın Irmağı'ndan alır. Türkiye'de üzerinde düzenli tekne taşımacılığı yapılabilen az sayıdaki akarsudan biri olan bu ırmak, tarih boyunca iç kesimlerden gelen kerestenin kıyıya ulaştırılmasında temel bir su yolu işlevi görmüştür.\n\nKent dokusu, geleneksel iki katlı ahşap ve bağdadi evleriyle Osmanlı döneminden günümüze ulaşan sivil mimari örneklerini korur. Kıyıya inildiğinde ise manzara keskin bir dönüşüm geçirir: Amasra'nın iki koylu yarımadası üzerinde yükselen Ceneviz ve Bizans surları, Roma dönemine tarihlenen Kuşkayası Yol Anıtı ve doğuya doğru uzanan Kurucaşile'nin yüzyıllık ahşap tekne yapım geleneği bölgenin denizle kurduğu çok katmanlı ilişkiyi özetler. İç kesimlerdeki Ulus ve Küre Dağları Milli Parkı sınırları ise kanyonları, şelaleleri ve zengin kayın-köknar ormanlarıyla kıyı kültürünü tamamlayan doğal bir derinlik sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Batı Karadeniz'de kıyı şeridi ile Küre Dağları'nın engebeli yamaçları arasında yer alır; ılıman ve her mevsim yağışlı Karadeniz iklimi hakimdir.",
+    "en_iyi_mevsim": "İlkbahar sonu ve yaz ayları kıyı ve yayla rotaları için, sonbahar ise Küre Dağları ormanlarının renk değişimini izlemek için uygundur.",
+    "ulasim_mantigi": "Ankara ve İstanbul karayolu bağlantıları üzerinden Bartın merkeze ulaşılır; buradan Amasra, Kurucaşile kıyı hattı ve Ulus iç kesim rotaları kısa mesafelerle birbirine bağlanır.",
+    "one_cikan_kimlik": [
+      "Bartın Irmağı ve su yolu mirası",
+      "Amasra antik liman ve kale dokusu",
+      "Kurucaşile ahşap tekne yapımcılığı",
+      "Küre Dağları kanyon ve şelaleleri",
+      "Tel kırma el sanatı ve sivil mimari"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Bartın Merkez ve Kıyı Kuşağı",
+      "duraklar": [
+        "Bartın Irmağı",
+        "Kemerköprü ve Tarihi Evler",
+        "Güzelcehisar Lav Sütunları",
+        "İnkumu Sahili"
+      ],
+      "aciklama": "İlk gün Bartın merkezdeki geleneksel ahşap evlerin bulunduğu sokaklarda ve ırmak kıyısında başlar. Öğleden sonra batı kıyısındaki Güzelcehisar bazalt lav sütunları ve İnkumu kumsalı jeolojik ve kıyı dokusunu görmek üzere rota üzerinde yer alır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Amasra Yarımadası ve Doğu Kıyısı",
+      "duraklar": [
+        "Kuşkayası Yol Anıtı",
+        "Amasra Kalesi",
+        "Kemere Köprüsü",
+        "Tekkeönü ve Kurucaşile"
+      ],
+      "aciklama": "İkinci gün Roma dönemi Kuşkayası Yol Anıtı'nın ardından Amasra Kalesi, Boztepe ve Kemere Köprüsü gezilir. Günün devamında doğuya doğru ilerlenerek Tekkeönü koyu ve Kurucaşile'deki geleneksel ahşap tekne atölyeleri görülür."
+    },
+    {
+      "gun": 3,
+      "baslik": "Ulus ve Küre Dağları Doğası",
+      "duraklar": [
+        "Ulukaya Şelalesi",
+        "Ulukaya Kanyonu",
+        "Küre Dağları Milli Parkı"
+      ],
+      "aciklama": "Son gün iç kesime yönelerek Ulus ilçesindeki Ulukaya Kanyonu ve şelalesi yürüyüşüne ayrılır. Küre Dağları eteklerindeki orman örtüsü ve karstik oluşumlar bölgenin doğal çeşitliliğini tamamlar."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Bartın İşi Pumpum Çorbası",
+      "aciklama": "Mısır unu, et suyu ve kavrulmuş ekmek küpleriyle hazırlanan, özellikle kış aylarında tercih edilen geleneksel bir yöre çorbasıdır."
+    },
+    {
+      "ad": "Pirinçli Mantı",
+      "aciklama": "İç harcında kıyma yerine baharatlı pirinç pilavı kullanılan ve üzerine sarımsaklı yoğurt ile tereyağlı sos gezdirilen özgün bir hamur işidir."
+    },
+    {
+      "ad": "Amasra Salatası",
+      "aciklama": "Çok sayıda taze mevsim yeşilliği ve sebzenin ince doğranıp katmanlar halinde dizilmesiyle hazırlanan, yöre sofralarının ayırt edici eşlikçisidir."
+    },
+    {
+      "ad": "Kabak Burması",
+      "aciklama": "İnce açılmış yufkanın içine rendelenmiş bal kabağı ve ceviz sarılarak fırınlandığı, şerbetle tatlandırılan geleneksel bir tatlıdır."
+    }
+  ],
+  "editoryal_not": "Bartın, kısa mesafeler içinde kıyı tarihi ile dağ ekosistemini bir arada deneyimleme olanağı sunan, yürüyüş ve kültür odaklı yavaş bir keşif rotasıdır."
+}

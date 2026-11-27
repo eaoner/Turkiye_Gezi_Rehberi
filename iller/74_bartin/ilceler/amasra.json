@@ -1,0 +1,61 @@
+{
+  "plaka": "74",
+  "il_adi": "Bartın",
+  "ilce_adi": "Amasra",
+  "ilce_slug": "amasra",
+  "ilce_qid": "Q15960770",
+  "spot": "İki koylu yarımadası, Roma döneminden Cenevizlilere uzanan kale surları ve denizcilik geçmişiyle Batı Karadeniz'in tarihi liman kenti.",
+  "genel_bakis": "Antik çağda Sesamos adıyla bilinen ve Kraliçe Amastris döneminde yeniden imar edilen Amasra, Büyük Liman ve Küçük Liman adı verilen iki korunaklı koy arasında uzanan bir yarımada üzerinde kuruludur. Stratejik liman konumu nedeniyle Roma, Bizans, Ceneviz ve Osmanlı dönemlerinde kesintisiz bir yerleşim alanı olmuştur. Yarımadayı anakaradan ayıran Boztepe Adası'na bağlayan tek kemerli Roma-Bizans dönemi Kemere Köprüsü, ilçenin silüetini belirleyen başlıca yapılardandır.\n\nAmasra Kalesi'nin Sormagir ve Zindan mahallelerini çevreleyen surları, üzerinde yer alan Ceneviz armaları ve Fatih Sultan Mehmet dönemine ait cami-şapel dönüşümleri kentin çok katmanlı tarihini yansıtır. İlçe merkezinin hemen dışındaki Bakacak Tepesi yolu üzerinde yer alan Kuşkayası Yol Anıtı ise Roma İmparatoru Tiberius Claudius Germanicus adına kayalara oyulmuş nadir bir yol anıtıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Amasra Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bizans döneminde inşa edilip Cenevizliler tarafından onarılan kale, Sormagir ve Zindan bölümlerinden oluşur ve Boztepe'ye kadar uzanan surlarıyla yarımadayı kuşatır.",
+      "gorsel_arama_terimi": "Amasra Kalesi"
+    },
+    {
+      "ad": "Kemere Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Amasra yarımadası ile Boztepe Adası'nı birbirine bağlayan, kesme taştan inşa edilmiş tek kemerli tarihi taş köprüdür.",
+      "gorsel_arama_terimi": "Kemere Köprüsü"
+    },
+    {
+      "ad": "Kuşkayası Yol Anıtı",
+      "kategori": "Antik Kent",
+      "aciklama": "Roma döneminde askerler için dinlenme ve anıt alanı olarak kayaya oyulmuş, üzerinde kartal figürü ve insan kabartması bulunan Anadolu'daki tek yol anıtıdır.",
+      "gorsel_arama_terimi": "Kuşkayası Yol Anıtı"
+    },
+    {
+      "ad": "Amasra Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Eski Bahriye Mektebi binasında yer alan müze, ilçede ve çevresinde yapılan kazılardan çıkarılan Helenistik, Roma, Bizans ve Osmanlı eserlerini barındırır.",
+      "gorsel_arama_terimi": "Amasra Müzesi"
+    },
+    {
+      "ad": "Direkli Kaya",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Küçük Liman kıyısında deniz içine oyulmuş basamakları, havuzu ve taş iskelesiyle antik dönemde deniz feneri veya hamam olarak kullanıldığı bilinen kıyı yapısıdır.",
+      "gorsel_arama_terimi": "Direkli Kaya Amasra"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Amasra Salatası",
+      "aciklama": "Yirmiye yakın taze sebze ve yeşilliğin ince doğranarak katmanlar halinde dizilmesiyle hazırlanan, görselliği ve tazeliğiyle bilinen yöresel salatadır."
+    },
+    {
+      "ad": "Karadeniz Balık Çeşitleri",
+      "aciklama": "Mevsimine göre palamut, hamsi, mezgit, barbunya ve kalkan gibi Karadeniz balıklarının geleneksel tavada veya ızgarada pişirilmesiyle sunulur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Bahar ve sonbahar ayları kale surları ve antik yürüyüşler için sakin ve serin bir atmosfer sunar; yaz ayları ise kıyı ve deniz etkinlikleri için uygundur.",
+    "ulasim_notu": "Bartın il merkezine 17 kilometre uzaklıkta olup kıvrımlı orman yolu üzerinden ulaşılır; ilçe içi tarihi noktaların tamamı yürüyerek gezilebilir.",
+    "kulturel_ipucu": "Amasra'daki Çekiciler Çarşısı, şimşir, ıhlamur ve ceviz ağaçlarından torna tekniğiyle üretilen geleneksel ahşap el sanatlarının yüzyıllardır yaşatıldığı noktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Amasra Kalesi",
+    "Kemere Köprüsü",
+    "Kuşkayası Yol Anıtı"
+  ]
+}

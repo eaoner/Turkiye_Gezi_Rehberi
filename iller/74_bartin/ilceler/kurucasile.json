@@ -1,0 +1,55 @@
+{
+  "plaka": "74",
+  "il_adi": "Bartın",
+  "ilce_adi": "Kurucaşile",
+  "ilce_slug": "kurucasile",
+  "ilce_qid": "Q2238727",
+  "spot": "Karadeniz kıyısındaki dik yamaçlara kurulu koyları ve yüzyıllardır sürdürülen geleneksel ahşap tekne yapımcılığıyla tanınan kıyı ilçesi.",
+  "genel_bakis": "Bartın'ın doğu ucunda, ormanlarla kaplı dik yamaçların doğrudan Karadeniz'e indiği bir coğrafyada yer alan Kurucaşile, antik çağlardan bu yana Kromna (Tekkeönü) ve Erythinoi (Çakraz) hattının devamındaki önemli bir denizcilik merkezidir. Bölgenin zengin kestane, meşe ve çam ormanları, yüzyıllardır burada ahşap tekne ve gulet inşasının gelişmesine zemin hazırlamıştır. Günümüzde de kıyı boyunca sıralanan geleneksel çekek yerlerinde el emeğiyle sürdürülen tekne yapımcılığı, ilçenin en belirgin kültürel ve zanaat kimliğini oluşturur.\n\nDoğal yapısını büyük ölçüde koruyan ilçe, girintili çıkıntılı kıyıları boyunca Tekkeönü ve Kapısuyu gibi sakin koylara ev sahipliği yapar. Deniz ile ormanın kesintisiz buluştuğu bu kıyı şeridi, hem tarihi Kromna kalıntılarını hem de Karadeniz kıyı köylerinin geleneksel yaşam biçimini gözlemleme imkanı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kurucaşile Çekek Yerleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinden Tekkeönü'ne uzanan kıyı şeridinde yer alan, kestane ve meşe kerestesiyle geleneksel ahşap teknelerin inşa edildiği açık hava atölyeleridir.",
+      "gorsel_arama_terimi": "Kurucaşile"
+    },
+    {
+      "ad": "Tekkeönü Koyu ve Kromna Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Antik Kromna yerleşiminin bulunduğu koy, korunaklı doğal limanı, tekne atölyeleri ve çevredeki tarihi kalıntılarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Tekkeönü"
+    },
+    {
+      "ad": "Kapısuyu Plajı ve Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin doğusunda, iki yanında yükselen yeşil yamaçların arasında uzanan geniş kumsalı ve berrak deniziyle bilinen doğal kıyı alanıdır.",
+      "gorsel_arama_terimi": "Kapısuyu Kurucaşile"
+    },
+    {
+      "ad": "Göldağı Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek kesimlerde yer alan park, Karadeniz kıyı şeridine hakim seyir noktaları ve yoğun kayın-kestane ormanlarıyla yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Kurucaşile kıyısı"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kestane Balı",
+      "aciklama": "İlçeyi çevreleyen yoğun kestane ormanlarından elde edilen, koyu renkli ve karakteristik keskin aromalı yöresel baldır."
+    },
+    {
+      "ad": "Mısır Ekmeği ve Karalahana Çorbası",
+      "aciklama": "Fırınlanmış mısır unuyla yapılan geleneksel ekmek ve barbunya ile zenginleştirilen karalahana çorbası kıyı mutfağının temelini oluşturur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Haziran ile Eylül arası deniz ve koylar için uygundur; ilkbahar ve sonbaharda ise tekne atölyeleri ve kıyı yürüyüşleri sakin bir ortamda deneyimlenir.",
+    "ulasim_notu": "Bartın merkezden Amasra-Çakraz üzerinden devam eden virajlı ama manzaralı Karadeniz sahil yolu ile ulaşılır.",
+    "kulturel_ipucu": "Kurucaşile'deki ahşap tekne ustalığı kuşaktan kuşağa aktarılan bir zanaattır; kıyıdaki çekek yerlerinde yapım aşamasındaki ahşap gövdeler dışarıdan görülebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kurucaşile",
+    "Tekkeönü",
+    "Kapısuyu"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "plaka": "74",
+  "il_adi": "Bartın",
+  "ilce_adi": "Ulus",
+  "ilce_slug": "ulus",
+  "ilce_qid": "Q14510654",
+  "spot": "Küre Dağları Milli Parkı'nın batı kapısını oluşturan, Ulukaya Şelalesi, derin kanyonları ve kayın ormanlarıyla öne çıkan doğa ilçesi.",
+  "genel_bakis": "Bartın'ın iç kesiminde, Küre Dağları'nın eteklerinde kurulu olan Ulus, ilin kıyı karakterinden tamamen farklı bir orman ve kanyon coğrafyasına sahiptir. Topraklarının büyük bölümü yaşlı kayın, köknar ve gürgen ormanlarıyla kaplı olan ilçe, Küre Dağları Milli Parkı'nın en önemli batı giriş noktalarından biridir. Karstik arazi yapısı sayesinde bölgede çok sayıda kanyon, mağara ve yeraltı suyu oluşumu gelişmiştir.\n\nİlçenin simge doğal alanı olan Ulukaya Şelalesi ve Kanyonu, kayaların içindeki oyuktan fışkırarak düşen suyu ve çevresindeki yürüyüş parkuruyla doğa gözlemcileri için temel bir duraktır. Arıt ve Uluyayla gibi yüksek platolar ise geleneksel ahşap yayla evleri ve zengin biyolojik çeşitliliğiyle ekoturizm açısından önem taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ulukaya Şelalesi ve Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ulus ilçe merkezine yaklaşık 17 kilometre mesafede yer alan kanyon, bir kaya oyuğundan çıkarak yaklaşık 20 metreden dökülen şelalesi ve kanyon içi yürüyüş yoluyla bilinir.",
+      "gorsel_arama_terimi": "Ulukaya Şelalesi"
+    },
+    {
+      "ad": "Küre Dağları Milli Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Batı Karadeniz'in zengin nemli orman ekosistemini koruyan milli park, Ulus sınırları içinde doğa yürüyüşü ve yaban hayatı gözlem rotaları barındırır.",
+      "gorsel_arama_terimi": "Küre Dağları"
+    },
+    {
+      "ad": "Uluyayla",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Küre Dağları üzerinde geniş çayırlıklar ve ormanlarla çevrili yayla, geleneksel ahşap yayla mimarisi ve serin yaz iklimiyle öne çıkar.",
+      "gorsel_arama_terimi": "Uluyayla Ulus"
+    },
+    {
+      "ad": "Küre Dağları Ziyaretçi Merkezi (Sökü)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Milli parkın ekolojisi, kanyon oluşumları ve bölgedeki endemik bitki-hayvan türleri hakkında bilgilendirici sergi alanları sunar.",
+      "gorsel_arama_terimi": "Küre Dağları Milli Parkı"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ulus Kırık Çorbası ve Keşkek",
+      "aciklama": "Kırılmış buğdayla hazırlanan doyurucu çorba ve uzun süre dövülerek pişirilen buğday-et yemeği keşkek, ilçe sofralarının geleneksel lezzetleridir."
+    },
+    {
+      "ad": "Kızılcık Tarhanası",
+      "aciklama": "Küre Dağları eteklerinde yetişen yabani kızılcık meyvesinin un ve baharatlarla yoğrulup kurutulmasıyla hazırlanan şifalı kış çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbaharda şelale debisinin yükseldiği dönem ve sonbaharda ormanların kızıl-sarı tonlara büründüğü aylar en verimli ziyaret zamanıdır.",
+    "ulasim_notu": "Bartın merkezden karayoluyla yaklaşık 35 kilometre güneydoğuda yer alır; kanyon ve yayla yollarında mevsimsel hava koşullarına dikkat edilmelidir.",
+    "kulturel_ipucu": "Ulus çevresindeki köylerde geleneksel ahşap oymacılığı ve dokumacılık kültürü, kırsal yaşamın günlük pratikleri içinde varlığını sürdürür."
+  },
+  "gorsel_arama_terimleri": [
+    "Ulukaya Şelalesi",
+    "Küre Dağları",
+    "Küre Dağları Milli Parkı"
+  ]
+}

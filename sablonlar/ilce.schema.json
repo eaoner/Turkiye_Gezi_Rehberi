@@ -1,0 +1,200 @@
+{
+  "$defs": {
+    "Mekan": {
+      "additionalProperties": false,
+      "properties": {
+        "ad": {
+          "maxLength": 90,
+          "minLength": 2,
+          "title": "Ad",
+          "type": "string"
+        },
+        "kategori": {
+          "enum": [
+            "Tarihi Yapı",
+            "Antik Kent",
+            "Doğal Alan",
+            "Müze ve Kültür",
+            "Seyir ve Rota",
+            "Kentsel Doku"
+          ],
+          "title": "Kategori",
+          "type": "string"
+        },
+        "aciklama": {
+          "maxLength": 450,
+          "minLength": 40,
+          "title": "Aciklama",
+          "type": "string"
+        },
+        "gorsel_arama_terimi": {
+          "maxLength": 120,
+          "minLength": 3,
+          "title": "Gorsel Arama Terimi",
+          "type": "string"
+        },
+        "wikidata_qid": {
+          "anyOf": [
+            {
+              "pattern": "^Q\\d+$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Wikidata Qid"
+        }
+      },
+      "required": [
+        "ad",
+        "kategori",
+        "aciklama",
+        "gorsel_arama_terimi"
+      ],
+      "title": "Mekan",
+      "type": "object"
+    },
+    "YoreselLezzet": {
+      "additionalProperties": false,
+      "properties": {
+        "ad": {
+          "maxLength": 80,
+          "minLength": 2,
+          "title": "Ad",
+          "type": "string"
+        },
+        "aciklama": {
+          "maxLength": 280,
+          "minLength": 20,
+          "title": "Aciklama",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ad",
+        "aciklama"
+      ],
+      "title": "YoreselLezzet",
+      "type": "object"
+    },
+    "ZiyaretNotlari": {
+      "additionalProperties": false,
+      "properties": {
+        "ideal_mevsim": {
+          "maxLength": 220,
+          "minLength": 15,
+          "title": "Ideal Mevsim",
+          "type": "string"
+        },
+        "ulasim_notu": {
+          "maxLength": 260,
+          "minLength": 20,
+          "title": "Ulasim Notu",
+          "type": "string"
+        },
+        "kulturel_ipucu": {
+          "maxLength": 260,
+          "minLength": 20,
+          "title": "Kulturel Ipucu",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ideal_mevsim",
+        "ulasim_notu",
+        "kulturel_ipucu"
+      ],
+      "title": "ZiyaretNotlari",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "plaka": {
+      "pattern": "^\\d{2}$",
+      "title": "Plaka",
+      "type": "string"
+    },
+    "il_adi": {
+      "maxLength": 50,
+      "minLength": 2,
+      "title": "Il Adi",
+      "type": "string"
+    },
+    "ilce_adi": {
+      "maxLength": 60,
+      "minLength": 2,
+      "title": "Ilce Adi",
+      "type": "string"
+    },
+    "ilce_slug": {
+      "pattern": "^[a-z0-9_]+$",
+      "title": "Ilce Slug",
+      "type": "string"
+    },
+    "ilce_qid": {
+      "pattern": "^Q\\d+$",
+      "title": "Ilce Qid",
+      "type": "string"
+    },
+    "spot": {
+      "maxLength": 240,
+      "minLength": 30,
+      "title": "Spot",
+      "type": "string"
+    },
+    "genel_bakis": {
+      "maxLength": 2000,
+      "minLength": 220,
+      "title": "Genel Bakis",
+      "type": "string"
+    },
+    "gorulecek_yerler": {
+      "items": {
+        "$ref": "#/$defs/Mekan"
+      },
+      "maxItems": 6,
+      "minItems": 2,
+      "title": "Gorulecek Yerler",
+      "type": "array"
+    },
+    "yoresel_lezzetler": {
+      "items": {
+        "$ref": "#/$defs/YoreselLezzet"
+      },
+      "maxItems": 4,
+      "minItems": 1,
+      "title": "Yoresel Lezzetler",
+      "type": "array"
+    },
+    "ziyaret_notlari": {
+      "$ref": "#/$defs/ZiyaretNotlari"
+    },
+    "gorsel_arama_terimleri": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 4,
+      "minItems": 2,
+      "title": "Gorsel Arama Terimleri",
+      "type": "array"
+    }
+  },
+  "required": [
+    "plaka",
+    "il_adi",
+    "ilce_adi",
+    "ilce_slug",
+    "ilce_qid",
+    "spot",
+    "genel_bakis",
+    "gorulecek_yerler",
+    "yoresel_lezzetler",
+    "ziyaret_notlari",
+    "gorsel_arama_terimleri"
+  ],
+  "title": "IlceRaporu",
+  "type": "object"
+}

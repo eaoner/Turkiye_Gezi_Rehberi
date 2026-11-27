@@ -1,0 +1,215 @@
+{
+  "$defs": {
+    "KimlikKarti": {
+      "additionalProperties": false,
+      "properties": {
+        "cografya_ve_iklim": {
+          "maxLength": 280,
+          "minLength": 25,
+          "title": "Cografya Ve Iklim",
+          "type": "string"
+        },
+        "en_iyi_mevsim": {
+          "maxLength": 180,
+          "minLength": 15,
+          "title": "En Iyi Mevsim",
+          "type": "string"
+        },
+        "ulasim_mantigi": {
+          "maxLength": 280,
+          "minLength": 25,
+          "title": "Ulasim Mantigi",
+          "type": "string"
+        },
+        "one_cikan_kimlik": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 5,
+          "minItems": 3,
+          "title": "One Cikan Kimlik",
+          "type": "array"
+        }
+      },
+      "required": [
+        "cografya_ve_iklim",
+        "en_iyi_mevsim",
+        "ulasim_mantigi",
+        "one_cikan_kimlik"
+      ],
+      "title": "KimlikKarti",
+      "type": "object"
+    },
+    "RotaGunu": {
+      "additionalProperties": false,
+      "properties": {
+        "gun": {
+          "maximum": 3,
+          "minimum": 1,
+          "title": "Gun",
+          "type": "integer"
+        },
+        "baslik": {
+          "maxLength": 90,
+          "minLength": 5,
+          "title": "Baslik",
+          "type": "string"
+        },
+        "duraklar": {
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 6,
+          "minItems": 2,
+          "title": "Duraklar",
+          "type": "array"
+        },
+        "aciklama": {
+          "maxLength": 420,
+          "minLength": 40,
+          "title": "Aciklama",
+          "type": "string"
+        }
+      },
+      "required": [
+        "gun",
+        "baslik",
+        "duraklar",
+        "aciklama"
+      ],
+      "title": "RotaGunu",
+      "type": "object"
+    },
+    "YoreselLezzet": {
+      "additionalProperties": false,
+      "properties": {
+        "ad": {
+          "maxLength": 80,
+          "minLength": 2,
+          "title": "Ad",
+          "type": "string"
+        },
+        "aciklama": {
+          "maxLength": 280,
+          "minLength": 20,
+          "title": "Aciklama",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ad",
+        "aciklama"
+      ],
+      "title": "YoreselLezzet",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "plaka": {
+      "pattern": "^\\d{2}$",
+      "title": "Plaka",
+      "type": "string"
+    },
+    "il_adi": {
+      "maxLength": 50,
+      "minLength": 2,
+      "title": "Il Adi",
+      "type": "string"
+    },
+    "il_slug": {
+      "pattern": "^[a-z0-9_]+$",
+      "title": "Il Slug",
+      "type": "string"
+    },
+    "il_qid": {
+      "pattern": "^Q\\d+$",
+      "title": "Il Qid",
+      "type": "string"
+    },
+    "bolge": {
+      "enum": [
+        "Akdeniz",
+        "Doğu Anadolu",
+        "Ege",
+        "Güneydoğu Anadolu",
+        "Karadeniz",
+        "Marmara",
+        "İç Anadolu"
+      ],
+      "title": "Bolge",
+      "type": "string"
+    },
+    "kapak_baslik": {
+      "maxLength": 70,
+      "minLength": 5,
+      "title": "Kapak Baslik",
+      "type": "string"
+    },
+    "kapak_alt_baslik": {
+      "maxLength": 160,
+      "minLength": 15,
+      "title": "Kapak Alt Baslik",
+      "type": "string"
+    },
+    "kapak_gorsel_sorgulari": {
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 4,
+      "minItems": 2,
+      "title": "Kapak Gorsel Sorgulari",
+      "type": "array"
+    },
+    "editoryal_giris": {
+      "maxLength": 2200,
+      "minLength": 250,
+      "title": "Editoryal Giris",
+      "type": "string"
+    },
+    "kimlik_karti": {
+      "$ref": "#/$defs/KimlikKarti"
+    },
+    "onerilen_rota": {
+      "items": {
+        "$ref": "#/$defs/RotaGunu"
+      },
+      "maxItems": 3,
+      "minItems": 2,
+      "title": "Onerilen Rota",
+      "type": "array"
+    },
+    "mutfak_ozeti": {
+      "items": {
+        "$ref": "#/$defs/YoreselLezzet"
+      },
+      "maxItems": 6,
+      "minItems": 3,
+      "title": "Mutfak Ozeti",
+      "type": "array"
+    },
+    "editoryal_not": {
+      "maxLength": 360,
+      "minLength": 30,
+      "title": "Editoryal Not",
+      "type": "string"
+    }
+  },
+  "required": [
+    "plaka",
+    "il_adi",
+    "il_slug",
+    "il_qid",
+    "bolge",
+    "kapak_baslik",
+    "kapak_alt_baslik",
+    "kapak_gorsel_sorgulari",
+    "editoryal_giris",
+    "kimlik_karti",
+    "onerilen_rota",
+    "mutfak_ozeti",
+    "editoryal_not"
+  ],
+  "title": "IlOzeti",
+  "type": "object"
+}

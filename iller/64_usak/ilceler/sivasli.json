@@ -1,0 +1,56 @@
+{
+  "plaka": "64",
+  "il_adi": "Uşak",
+  "ilce_adi": "Sivaslı",
+  "ilce_slug": "sivasli",
+  "ilce_qid": "Q14358589",
+  "spot": "Bulkaz Dağı eteklerinde Frigya ile Lidya'nın kadim izlerini taşıyan Sebaste Antik Kenti ve berrak pınarlarıyla Sivaslı, zengin tarımsal kültürü ve tarihi mirası bir arada sunar.",
+  "genel_bakis": "Uşak'ın güneydoğusunda, Bulkaz Dağı'nın eteklerinde uzanan verimli ovada kurulu Sivaslı, İç Ege'nin antik ticaret ve yerleşim rotaları üzerinde yer alır. Roma İmparatoru Augustus onuruna kurulan ve erken Hristiyanlık döneminde önemli bir piskoposluk merkezi olan Sebaste Antik Kenti'ne ev sahipliği yapan ilçe, derin bir tarihsel katmana sahiptir. Bölge, kadim su kaynakları ve bereketli topraklarıyla çağlar boyunca cazibesini korumuştur.\n\nGeniş çilek tarlaları ve verimli meyve bahçeleriyle donatılmış kırsal doku, ilçenin ana karakterini şekillendirir. Çam ormanlarıyla kaplı Evren Dede mesire alanı, serin dağ yamaçları ve asırlık kilise kalıntılarıyla Sivaslı, açık hava yürüyüşleri ile arkeolojik keşifleri buluşturan dingin bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sebaste Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Selçikler beldesinde bulunan, Roma İmparatoru Augustus adına kurulan antik kent; görkemli kilise kalıntıları, nekropol alanı ve mimari parçalarıyla piskoposluk merkezinin görkemini yansıtır.",
+      "gorsel_arama_terimi": "Sebaste Uşak",
+      "wikidata_qid": "Q3564993"
+    },
+    {
+      "ad": "Evren Dede Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bulkaz Dağı yamaçlarında, asırlık çam ormanları ve gürül gürül akan kaynak sularıyla çevrili doğal dinlenme ve yürüyüş alanı.",
+      "gorsel_arama_terimi": "Sivaslı Evrendede",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacım Sultan Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hacım köyünde yer alan, Hacı Bektaş-ı Veli'nin halifelerinden Hacım Sultan'a atfedilen ve bölgenin inanç turizmi ile tasavvuf tarihine ışık tutan tarihi türbe.",
+      "gorsel_arama_terimi": "Hacım Sultan Türbesi Uşak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Uşak Tarhanası",
+      "aciklama": "Taze yoğurt, kırmızı biber ve baharatlarla harmanlanarak fermantasyon sürecinden geçen geleneksel çorba."
+    },
+    {
+      "ad": "Alacatene",
+      "aciklama": "Yeşil mercimek ve bulgurun kuru soğan eşliğinde ağır ateşte pişirildiği, zeytinyağı ile lezzetlendirilen yöresel tencere aşı."
+    },
+    {
+      "ad": "Döndürme Böreği",
+      "aciklama": "İnce açılmış hamur katmanlarının tepsiye serilip ocak üzerinde çevrilerek nar gibi pişirildiği geleneksel börek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Antik kent açık hava gezileri ve yayla dinlenceleri için nisan-haziran ile eylül-ekim arası en verimli dönemdir.",
+    "ulasim_notu": "Uşak merkezine yaklaşık 35 kilometre mesafede bulunan ilçeye il merkezinden kalkan minibüslerle ve şahsi araçla rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "Sebaste kazılarından çıkarılan steller, lahitler ve süslemeli mimari taşların bir kısmını Uşak Arkeoloji Müzesi'nde inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Sebaste Uşak",
+    "Sivaslı Evrendede",
+    "Hacım Sultan Türbesi Uşak"
+  ]
+}

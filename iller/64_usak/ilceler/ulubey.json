@@ -1,0 +1,56 @@
+{
+  "plaka": "64",
+  "il_adi": "Uşak",
+  "ilce_adi": "Ulubey",
+  "ilce_slug": "ulubey",
+  "ilce_qid": "Q1816898",
+  "spot": "Dünyanın en uzun kanyon sistemlerinden birine ev sahipliği yapan Ulubey, derin vadileri, köklü antik mirası ve bozulmamış kırsal dokusuyla dikkat çeker.",
+  "genel_bakis": "Uşak'ın güneybatısında yer alan Ulubey, jeolojik süreçlerin ve nehir erozyonunun oluşturduğu derin kanyon yarıklarıyla biçimlenmiş özgün bir topoğrafyaya sahiptir. Banaz Çayı ve Dokuzsele Deresi'nin oluşturduğu vadi tabanları, bölgenin hem tarih boyunca savunma amaçlı yerleşimlere sahne olmasını sağlamış hem de biyolojik çeşitlilik açısından önemli bir mikroiklim sahası yaratmıştır.\n\nİlçe sınırlarında yer alan Helenistik ve Roma dönemlerine ait kalıntılar, Ulubey'in İç Batı Anadolu ile Ege havzası arasındaki stratejik geçiş güzergâhında bulunduğunu kanıtlar. Dik kaya terasları boyunca uzanan kanyon manzarası, asırlık taş köprüler ve zengin tarımsal üretim geleneği, ilçeyi kültür ile doğa gözleminin kesiştiği yalın bir seyahat rotası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ulubey Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Büyük Menderes grabeninin çökmesi ve akarsuların aşındırmasıyla oluşan kanyon, yüzlerce metre derinliğe ve kilometrelerce uzunluğa ulaşan yan vadileriyle heybetli bir jeolojik mirastır.",
+      "gorsel_arama_terimi": "Ulubey Kanyonu",
+      "wikidata_qid": "Q12812378"
+    },
+    {
+      "ad": "Blaundus Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Üç tarafı derin uçurumlarla çevrili korunaklı bir yarımada üzerinde Makedonyalılar tarafından kurulan kent; tapınakları, anıtsal giriş kapısı, su kemerleri ve kaya mezarlarıyla günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Blaundus",
+      "wikidata_qid": "Q882773"
+    },
+    {
+      "ad": "Clandras Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Banaz Çayı üzerinde Frigya veya Lidya dönemine tarihlendirilen köprü, tek kemerli anıtsal taş mimarisi ve yanında akan şelale peyzajıyla vadi tabanındaki en önemli tarihi geçiş noktasıdır.",
+      "gorsel_arama_terimi": "Clandras Köprüsü",
+      "wikidata_qid": "Q12809172"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Uşak Tarhanası",
+      "aciklama": "Yoğurt, domates, nane ve buğday unu harmanının günlerce mayalanmasıyla hazırlanan, hafif ekşimsi aromasıyla bilinen geleneksel çorbalık."
+    },
+    {
+      "ad": "Alacatene",
+      "aciklama": "Haşlanmış yeşil mercimek ve pilavlık bulgurun kavrulmuş soğanla harmanlanıp kısık ateşte demlendirilmesiyle yapılan yöresel tencere yemeği."
+    },
+    {
+      "ad": "Döndürme Böreği",
+      "aciklama": "İnce açılmış yufkaların tepside döndürülerek ocak ateşinde pişirildiği, ıspanak veya peynir harçlı geleneksel börek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, kanyon tabanında yürüyüş ve açık hava antik kent gezileri için ılıman hava şartları sunar.",
+    "ulasim_notu": "İlçe merkezi Uşak il merkezine yaklaşık 30 kilometre mesafededir; ilçeye kara yolu ve düzenli minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Kanyon çevresindeki köylerde geleneksel dokuma kültürü ve açık hava köy pazarlarındaki yerel kurutmalıklar incelenmeye değerdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ulubey Kanyonu",
+    "Blaundus",
+    "Clandras Köprüsü"
+  ]
+}

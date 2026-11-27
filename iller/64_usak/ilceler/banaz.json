@@ -1,0 +1,64 @@
+{
+  "plaka": "64",
+  "il_adi": "Uşak",
+  "ilce_adi": "Banaz",
+  "ilce_slug": "banaz",
+  "ilce_qid": "Q49101138",
+  "spot": "Murat Dağı eteklerinde yükselen zengin çam ormanları, antik Lidya-Frig yollarının kesiştiği Akmonia ve zengin şifalı termal kaynaklarıyla Banaz, doğa ve tarihin harmanlandığı köklü bir geçiş durağıdır.",
+  "genel_bakis": "Uşak'ın doğusunda, İç Ege ile İç Anadolu platosunun kesiştiği vadide yer alan Banaz, sırtını dayadığı Murat Dağı'nın eteklerindeki bereketli düzlüklerle çevrilidir. Tarih boyunca Lidya ve Frigya uygarlıklarının sınır bölgelerinden birini oluşturan ilçe, meşhur Kral Yolu güzergâhında yer alması sayesinde ticari ve kültürel bir kavşak noktası niteliği kazanmıştır. İlçe toprakları derin orman alanları, akarsu kaynakları ve köklü yerleşim izleriyle öne çıkar.\n\nİlçenin çam ormanlarıyla kaplı yaylaları ve Hamamboğazı mevkisindeki zengin mineralli jeotermal kaynakları, bölgenin doğa odaklı dingin yapısını şekillendirir. Tarihsel dokuyu günümüze taşıyan Ahat köyü sınırındaki Akmonia kalıntıları ve asırlık anıt ağaçlar, Banaz'ın geçmiş ile doğa arasındaki sarsılmaz bağını simgeleyen başlıca değerler arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Akmonia Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Ahat köyü sınırlarında, tarihi Lidya Kral Yolu üzerinde yer alan antik kent; podyumlu tapınak temelleri, gymnasium kalıntıları ve mozaik taban izleriyle bölgenin köklü Frig-Roma geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Akmonia Uşak",
+      "wikidata_qid": "Q19753378"
+    },
+    {
+      "ad": "Hamamboğazı Termal Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanlarıyla çevrili vadide kaynayan yüksek mineralli jeotermal sularıyla bilinen alan, temiz dağ havası ve zengin hidrotermal varlığıyla bölgenin köklü şifa merkezlerindendir.",
+      "gorsel_arama_terimi": "Hamamboğazı Banaz",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tepedelen Tarihi Karaçam Ağacı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bahadır köyü civarındaki Tepedelen mevkiinde yer alan, yüzlerce yıllık yaşıyla dünyanın en yaşlı karaçamları arasında gösterilen anıt ağaç, görkemli gövdesiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Banaz anıt ağaç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Evrendede Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş karaçam ormanları ve berrak su kaynaklarıyla çevrelenen mesire mevkii, doğa yürüyüşleri ve açık hava dinlenmeleri için ilçenin en ferah noktalarındandır.",
+      "gorsel_arama_terimi": "Banaz Evrendede",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Uşak Tarhanası",
+      "aciklama": "Yoğurt, nane, domates ve kırmızı biber harcının mayalanmasıyla hazırlanan, hafif ekşimsi tadıyla meşhur geleneksel çorba."
+    },
+    {
+      "ad": "Döndürme Böreği",
+      "aciklama": "El açması ince yufkaların tepsiye dizilip ocak üzerinde çevrilerek nar gibi kızartılmasıyla yapılan nefis börek."
+    },
+    {
+      "ad": "Alacatene",
+      "aciklama": "Yeşil mercimek ve bulgurun kuru soğan eşliğinde ağır ağır pişirilmesiyle yapılan yöresel tencere yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman yürüyüşleri ve antik kent gezileri için ilkbahar ile sonbahar ayları; kaplıca deneyimi için serin kış günleri idealdir.",
+    "ulasim_notu": "İzmir-Ankara D300 karayolu üzerinde bulunan ilçeye kara yoluyla ve bölgesel otobüs seferleriyle kolayca ulaşım sağlanır.",
+    "kulturel_ipucu": "Ahat köyündeki Akmonia kalıntılarını ziyaret ederken kazılardan çıkarılan değerli mozaiklerin Uşak Arkeoloji Müzesi'nde sergilendiğini unutmayınız."
+  },
+  "gorsel_arama_terimleri": [
+    "Akmonia Uşak",
+    "Hamamboğazı Banaz",
+    "Banaz anıt ağaç",
+    "Banaz Uşak doğa"
+  ]
+}

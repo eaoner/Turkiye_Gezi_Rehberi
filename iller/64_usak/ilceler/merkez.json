@@ -1,0 +1,68 @@
+{
+  "plaka": "64",
+  "il_adi": "Uşak",
+  "ilce_adi": "Uşak (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2346605",
+  "spot": "Batı Anadolu'nun kadim ticaret kavşağında yer alan Uşak Merkez, zengin arkeolojik mirası, geleneksel sivil mimarisi ve köklü dokuma kültürüyle öne çıkar.",
+  "genel_bakis": "Uşak Merkez, Ege ile İç Anadolu arasındaki coğrafi geçiş koridorunda konumlanmış köklü bir yerleşim merkezidir. Tunç Çağı'ndan Frig, Lidya, Roma ve Osmanlı dönemlerine uzanan kesintisiz tarihsel katmanları barındıran kent, dokuma zanaatı ve deri işlemeciliği ile tarih boyunca önemli bir üretim odağı niteliği taşımıştır. Şehir merkezi, ahşap karkaslı geleneksel Osmanlı sivil mimarisini yansıtan sokak dokusu ve anıtsal kamu binalarıyla geçmişin kentsel izlerini günümüze aktarır.\n\nİlçe sınırları içerisinde korunan arkeolojik eserler, özellikle Karun Hazineleri gibi dünya ölçeğindeki kültürel miras parçalarıyla kentin tarihi ağırlığını somutlaştırır. Dokur Evi'nde yaşatılan halı dokuma geleneği, Tarihi Uşak Evleri ve kurtuluş mücadelesinin önemli aşamalarına tanıklık eden anıt yapıları, ilçeyi bölgenin belirgin bir kültür ve tarih durağı haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Uşak Arkeoloji Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Lidya dönemine ait dünyaca ünlü Karun Hazineleri ile Kanatlı Denizatı Broşu'na ev sahipliği yapan müzede, bölgedeki antik yerleşimlerden çıkarılan heykeller, sikkeler ve mezar stelleri sergilenir.",
+      "gorsel_arama_terimi": "Uşak Arkeoloji Müzesi",
+      "wikidata_qid": "Q4120785"
+    },
+    {
+      "ad": "Tarihi Uşak Evleri (Aybey ve Karaağaç Mahalleleri)",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Osmanlı mimarisinin ahşap karkas, kerpiç dolgulu ve cumbayla bezeli tipik özelliklerini taşıyan konaklar, koruma altındaki sokak dokusuyla dönemin kentsel yaşantısını yansıtır.",
+      "gorsel_arama_terimi": "Tarihi Uşak Evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Uşak Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Germiyanoğulları Beyliği döneminde inşa edilen ve Osmanlı döneminde kapsamlı onarımlar geçiren anıtsal ibadethane, kesme taş mimarisi ve ahşap işçiliğiyle kentin önemli inanç yapılarındandır.",
+      "gorsel_arama_terimi": "Uşak Ulu Camii",
+      "wikidata_qid": "Q17096645"
+    },
+    {
+      "ad": "Uşak Atatürk ve Etnografya Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Kurtuluş Savaşı sırasında karargâh olarak kullanılan tarihi konakta, döneme ait tarihi belgeler, etnografik yöresel giysiler ve geleneksel el sanatları örnekleri muhafaza edilir.",
+      "gorsel_arama_terimi": "Uşak Atatürk ve Etnografya Müzesi",
+      "wikidata_qid": "Q4812848"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Uşak Tarhanası",
+      "aciklama": "Yoğurt, nane, domates, biber ve unun mayalandırılıp kurutulmasıyla hazırlanan, kendine has hafif ekşimsi aromaya sahip geleneksel çorba harcıdır."
+    },
+    {
+      "ad": "Döndürme Böreği",
+      "aciklama": "İnce açılmış yufkaların tepsiye dizilip ıspanak veya kıymalı iç harçla ocak üzerinde döndürülerek iki tarafının da kızartılmasıyla pişirilen yöresel hamur işidir."
+    },
+    {
+      "ad": "Alacatene",
+      "aciklama": "Yeşil mercimek ve bulgurun soğan ve zeytinyağı ile birlikte pişirilmesiyle yapılan, yöreye özgü doyurucu ve köklü bir tencere yemeğidir."
+    },
+    {
+      "ad": "Demir Tatlısı",
+      "aciklama": "Özel döküm demir kalıpların akışkan hamura batırılıp kızgın yağda pişirilmesi ve ardından şerbete daldırılmasıyla hazırlanan çıtır tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman hava koşullarıyla açık hava tarihi alanlarını ve müzeleri yürüyerek keşfetmek için en elverişli zaman dilimidir.",
+    "ulasim_notu": "İlçe merkezi, İzmir-Ankara karayolu hattı üzerinde yer alır; kara yolu ve bölgesel tren bağlantılarıyla çevre illerden doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Dünya genelinde bilinen Uşak halılarının geleneksel tezgâhlarda dokuma tekniklerini yerinde incelemek kentin zanaat belleğini anlamak açısından önemlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Uşak Arkeoloji Müzesi",
+    "Tarihi Uşak Evleri",
+    "Uşak Ulu Camii",
+    "Uşak Atatürk ve Etnografya Müzesi"
+  ]
+}

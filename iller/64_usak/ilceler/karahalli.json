@@ -1,0 +1,52 @@
+{
+  "plaka": "64",
+  "il_adi": "Uşak",
+  "ilce_adi": "Karahallı",
+  "ilce_slug": "karahalli",
+  "ilce_qid": "Q2198340",
+  "spot": "Banaz Çayı üzerindeki antik su kemeri mirası Clandras Köprüsü ve köklü dokuma geleneğiyle Karahallı, vadi topoğrafyasıyla öne çıkar.",
+  "genel_bakis": "Karahallı, Uşak il merkezinin güneyinde, İç Batı Anadolu platosunun Ege havzasına bağlandığı derin vadiler kuşağında kuruludur. İlçe coğrafyasını biçimlendiren Banaz Çayı ve çevresindeki kanyon oluşumları, bölgeye tarih boyunca stratejik bir geçit konumu kazandırmıştır. Antik Frigya ile Lidya sınırlarının kesiştiği bu engebeli arazi, Helenistik ve Roma dönemlerinde su iletim hatları ile ulaşım ağları açısından hayati bir köprü görevi görmüştür.\n\nYüzyıllar boyunca tarım ve küçükbaş hayvancılıkla geçinen ilçe halkı, özellikle pamuklu dokuma kültürü ve bağcılık mirasıyla bölgesel bir üretim kimliği geliştirmiştir. Günümüzde ilçe merkezi sakin yerleşim dokusunu muhafaza ederken, Banaz Çayı boyunca sıralanan tarihi kalıntılar ve kanyon koridoru bölgenin başlıca doğal ve kültürel miras alanını oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Clandras Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Banaz Çayı üzerine yaklaşık 2500 yıl önce su kemeri işleviyle inşa edildiği değerlendirilen yapı, harçsız kilit taşı tekniğiyle örülmüş tek gözlü anıtsal kemeriyle öne çıkar.",
+      "gorsel_arama_terimi": "Clandras Köprüsü",
+      "wikidata_qid": "Q6036371"
+    },
+    {
+      "ad": "Banaz Çayı Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karahallı ilçe sınırları içinden geçen Banaz Çayı boyunca uzanan kanyon, dik kaya duvarları ve akarsu boyu doğal bitki örtüsüyle özgün bir vadi peyzajı sunar.",
+      "gorsel_arama_terimi": "Banaz Çayı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karahallı Dokuma Çarşısı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin yüz yılı aşkın süredir yaşatılan pamuklu dokuma ve tezgâh zanaatının sürdürüldüğü, geleneksel ilçe ticaret dokusunu sergileyen merkezidir.",
+      "gorsel_arama_terimi": "Karahallı dokuma",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ciğer Sarma",
+      "aciklama": "Kuzu ciğeri ve baharatlı pirinç harcının kuzu gömleğine sarılarak fırınlanmasıyla hazırlanan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Uşak Tarhanası",
+      "aciklama": "Yoğurt, domates, biber ve çeşitli baharatların un ile harmanlanıp fermente edilmesiyle hazırlanan köklü çorbalık lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, Banaz Çayı debisinin yüksek olduğu ve vadi tabanındaki doğa yürüyüşleri için en elverişli dönemdir.",
+    "ulasim_notu": "Uşak şehir merkezine yaklaşık 65 kilometre mesafede bulunan ilçeye güney karayolu bağlantısı ve düzenli toplu taşıma araçlarıyla ulaşılır.",
+    "kulturel_ipucu": "İlçede köklü geçmişe sahip mekikli dokuma geleneğini yansıtan pamuklu dokumaları ve peştamalları yerinde inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Clandras Köprüsü",
+    "Karahallı Uşak",
+    "Banaz Çayı"
+  ]
+}

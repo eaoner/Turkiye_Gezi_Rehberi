@@ -1,0 +1,75 @@
+{
+  "plaka": "64",
+  "il_adi": "Uşak",
+  "il_slug": "usak",
+  "il_qid": "Q483078",
+  "bolge": "Ege",
+  "kapak_baslik": "Kanyonların, Dokumanın ve Karun Hazinelerinin Yurdu",
+  "kapak_alt_baslik": "İç Batı Anadolu eşiğinde antik miras, derin kanyonlar ve köklü dokuma geleneği",
+  "kapak_gorsel_sorgulari": [
+    "Clandras Bridge",
+    "Ulubey Canyon",
+    "Blaundus",
+    "Usak Museum winged seahorse brooch"
+  ],
+  "editoryal_giris": "İç Ege ile İç Anadolu platosu arasında stratejik bir geçiş kuşağında konumlanan Uşak, binlerce yıllık geçmişini Lidya Krallığı'ndan Frigya ve Roma'ya uzanan katmanlı bir mirasla taşır. Antik Çağ'ın ünlü Kral Yolu güzergâhında yer alan kent, zengin maden işçiliği ve dönemin en göz alıcı ziynet koleksiyonlarından biri olan Karun Hazineleri ile arkeoloji dünyasında saygın bir konuma sahiptir. Dokumacılık geleneği ise köklü Uşak halıları ve Eşme kilimleriyle Anadolu el sanatlarının en yetkin örneklerini simgeler.\n\nKentin coğrafi kimliği, derin vadiler ve kanyon yarıklarıyla şekillenen çarpıcı peyzajlarla öne çıkar. Dünyanın en uzun kanyon sistemleri arasında yer alan Ulubey Kanyonu ile suyun kayaları nakış gibi işlediği Taşyaran Vadisi, İç Batı Anadolu'nun jeolojik zenginliğini gözler önüne serer. Arkeolojik kalıntıların doğayla bütünleştiği Blaundus Antik Kenti ve Roma mühendisliğinin simgesi Clandras Köprüsü, Uşak'ı hem kültür hem de doğa rotaları açısından özgün bir durak haline getirir.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Ege Bölümü'nde plato düzlükleri, derin kanyon yarıkları ve dağlık kütleler arasında yer alır; Akdeniz iklimi ile İç Anadolu karasal iklimi arasında geçiş tipi hüküm sürer.",
+    "en_iyi_mevsim": "Kanyon yürüyüşleri ve antik kent gezileri için doğanın canlandığı ilkbahar ve ılıman sonbahar ayları idealdir.",
+    "ulasim_mantigi": "İzmir-Ankara (D300) devlet karayolu üzerinde stratejik bir kavşaktadır; demiryolu bağlantısı ve çevre illerdeki havalimanları üzerinden karayoluyla erişilir.",
+    "one_cikan_kimlik": [
+      "Karun Hazineleri",
+      "Ulubey Kanyonu",
+      "Uşak Halısı ve Eşme Kilimi",
+      "Blaundus Antik Kenti",
+      "Clandras Köprüsü"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Arkeoloji Mirası ve Tarihi Kent Dokusu",
+      "duraklar": [
+        "Uşak Arkeoloji Müzesi",
+        "Atatürk ve Etnografya Müzesi",
+        "Tarihi Uşak Evleri",
+        "Taşyaran Vadisi Tabiat Parkı"
+      ],
+      "aciklama": "Güne Karun Hazineleri ve Kanatlı Denizatı Broşu'nun sergilendiği Uşak Arkeoloji Müzesi ile başlayıp Atatürk ve Etnografya Müzesi ile geleneksel Uşak mimarisini yansıtan ahşap konakları inceleyin. Öğleden sonra su akıntılarının kayaları şekillendirdiği Taşyaran Vadisi'nde doğa yürüyüşü yapın."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kanyonlar, Antik Kentler ve Tarihi Köprü",
+      "duraklar": [
+        "Ulubey Kanyonu Tabiat Parkı",
+        "Blaundus Antik Kenti",
+        "Clandras Köprüsü",
+        "Pepouza Kalıntıları"
+      ],
+      "aciklama": "Sabah saatlerinde sarp kayalıklarıyla uzanan Ulubey Kanyonu'nun jeolojik yapısını seyredip yarımada formundaki Blaundus Antik Kenti'nin mabet ve tiyatro kalıntılarını keşfedin. Ardından Banaz Çayı üzerindeki Frigya ve Roma mirası anıtsal su kemeri Clandras Köprüsü'nü ziyaret edin."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Uşak Tarhanası",
+      "aciklama": "Yoğurt, nane, domates, biber ve un fermantasyonuyla hazırlanan, kendine has kıvam ve aromaya sahip tescilli geleneksel çorba."
+    },
+    {
+      "ad": "Döndürme Böreği",
+      "aciklama": "El açması ince yufkaların tepside çevrilerek pişirildiği, genellikle ıspanaklı veya peynirli harçla sunulan yöresel hamur işi."
+    },
+    {
+      "ad": "Alacatene",
+      "aciklama": "Yeşil mercimek ve bulgurun soğan ile zeytinyağında ağır ateşte pişirilmesiyle yapılan besleyici tencere yemeği."
+    },
+    {
+      "ad": "Demir Tatlısı",
+      "aciklama": "Özel demir kalıpların sulu hamura batırılıp kızgın yağda kızartılması ve ardından şerbetle tatlandırılmasıyla yapılan çıtır tatlı."
+    },
+    {
+      "ad": "Cendere Tatlısı",
+      "aciklama": "İnce açılmış hamurun oklava yardımıyla büzülerek fırınlanması ve şerbetlenmesiyle hazırlanan geleneksel bayram tatlısı."
+    }
+  ],
+  "editoryal_not": "Uşak Arkeoloji Müzesi'ndeki Karun Hazineleri koleksiyonunu ayrıntılı incelemek için yeterli zaman ayrılması ve Ulubey ile Taşyaran vadilerindeki kanyon yürüyüşlerinde araziye uygun tabanlı ayakkabı tercih edilmesi önerilir."
+}

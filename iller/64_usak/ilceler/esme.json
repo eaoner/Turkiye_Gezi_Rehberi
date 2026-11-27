@@ -1,0 +1,56 @@
+{
+  "plaka": "64",
+  "il_adi": "Uşak",
+  "ilce_adi": "Eşme",
+  "ilce_slug": "esme",
+  "ilce_qid": "Q2733614",
+  "spot": "İç Batı Anadolu bozkırının kadim dokuma geleneğini yaşatan Eşme, köklü kilim mirası ve dingin kırsal peyzajıyla öne çıkar.",
+  "genel_bakis": "Eşme, Ege Bölgesi'nin İç Batı Anadolu eşiğinde, köklü Yörük ve Türkmen kültürünün izlerini günümüze taşıyan özgün bir yerleşim merkezidir. Tarihsel süreçte önemli ticaret yollarının kesişim noktasında bulunan ilçe, özellikle geleneksel tezgâhlarda dokunan kök boyalı kilimleriyle dünya çapında tanınan bir el sanatı merkezine dönüşmüştür. Dalgalı arazi yapısı, meşe koruları ve bereketli bağ alanlarıyla çevrelenen ilçe coğrafyası, ziyaretçilerine dingin bir Ege yaylası atmosferi sunar.\n\nİlçenin mimari ve kültürel dokusu, geleneksel zanaat atölyeleri ile kırsal yaşam ritmini bir araya getirir. İlçe merkezinde yer alan tarihi istasyon yerleşkesi ve anıtsal yapılar, demir yolu mirasının yöreye kattığı kimliği belgelerken kırsal mahallelerde asırlardır sürdürülen tarım ve dokuma gelenekleri canlılığını korur. Doğal peyzaj ile kültürel hafızanın harmanlandığı Eşme, sakin temposu ve özgün el sanatları birikimiyle keşfedilmeye değer duraklar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Eşme Tren Garı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Osmanlı döneminde inşa edilen İzmir-Uşak-Afyonkarahisar demir yolu hattı üzerinde bulunan tarihi tren garı, taş mimarisi ve istasyon yapılarıyla ilçenin sosyal ve ekonomik geçmişini yansıtan anıtsal bir mirastır.",
+      "gorsel_arama_terimi": "Eşme Tren Garı Uşak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eşme Kilim Atölyeleri",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Geleneksel motiflerin ahşap tezgâhlarda saf yün ve kök boya iplerle işlendiği dokuma atölyeleri, yörenin yüzyıllara dayanan kilim kültürünün ve motif zenginliğinin incelenebileceği başlıca üretim merkezleridir.",
+      "gorsel_arama_terimi": "Eşme kilimi dokuma tezgâhı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Takmak Tarihi Yerleşimi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Eşme'nin eski idari merkezi konumundaki Takmak köyü, geleneksel taş ve ahşap konut dokusu, anıt çınar ağaçları ve Kurtuluş Savaşı dönemine tanıklık etmiş köklü tarihiyle ilçenin geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Takmak Eşme Uşak tarihi evler",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Eşme Ayvası",
+      "aciklama": "Yörenin mikroklima özellikleri ve toprak yapısı sayesinde kendine has aroması, sulu yapısı ve mayhoş tadıyla öne çıkan coğrafi işaretli tescilli meyvesidir."
+    },
+    {
+      "ad": "Uşak Tarhanası",
+      "aciklama": "Yaz aylarında süzme yoğurt, un, kırmızı biber, nane ve baharatların harmanlanıp fermente edilmesiyle hazırlanan, bölge mutfağının temel kışlık çorbalık ürünüdür."
+    },
+    {
+      "ad": "Döndürme Böreği",
+      "aciklama": "Elde açılan ince yufkaların tepsiye dizilip ocak üzerinde çevrilerek her iki yüzünün de nar gibi kızartılması esasına dayanan geleneksel börek türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, hava koşullarının kırsal yürüyüşler ve kültürel geziler için en elverişli olduğu dönemdir.",
+    "ulasim_notu": "Uşak il merkezine yaklaşık 60 kilometre mesafede bulunan ilçeye kara yolu ve bölgesel demir yolu hattı üzerinden rahatça ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye özgü kök boyalı Eşme kilimlerinde kullanılan yaba, koçboynuzu ve hayat ağacı motiflerinin anlamlarını yerel dokumacılardan öğrenmek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Eşme Tren Garı",
+    "Eşme kilimi",
+    "Takmak Eşme Uşak"
+  ]
+}

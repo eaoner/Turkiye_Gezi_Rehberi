@@ -1,0 +1,64 @@
+{
+  "plaka": "36",
+  "il_adi": "Kars",
+  "ilce_adi": "Sarıkamış",
+  "ilce_slug": "sarikamis",
+  "ilce_qid": "Q2151715",
+  "spot": "Sarıçam ormanları, kristal kar dokusu ve anıtsal Baltık mimarisi mirasıyla Sarıkamış, Doğu Anadolu'nun yüksek irtifa kış ve doğa merkezidir.",
+  "genel_bakis": "Sarıkamış, Doğu Anadolu Platosu üzerinde yaklaşık iki bin metre rakımda, geniş sarıçam ormanlarıyla çevrili bir dağ yerleşimidir. Bölge, dünyada nadir rastlanan ve nem oranı son derece düşük olan kristal kar yapısıyla öne çıkar. Kış aylarında uzun süre erimeden kalan bu kuru kar tabakası, sarıçam ağaçlarının rüzgârı kesen doğal koruyuculuğuyla birleşerek ilçeyi önemli bir kış sporları ve doğa yürüyüşü sahası haline getirir. Tarih boyunca stratejik bir geçit noktası olan ilçe, aynı zamanda Birinci Dünya Savaşı Kafkas Cephesi'nin en hüzünlü ve kritik hatıralarını barındıran derin bir hafıza mekânıdır.\n\nİlçenin kentsel dokusu, on dokuzuncu yüzyıl sonu ile yirminci yüzyıl başındaki Rus idaresi döneminde inşa edilen Baltık mimarisi taş ve ahşap yapılarla şekillenmiştir. Çivi kullanılmadan geçme tekniğiyle inşa edilen Katerina Av Köşkü, bu dönemin en seçkin sivil mimari örnekleri arasında yer alır. Sarıkamış-Allahuekber Dağları Millî Parkı sınırlarında korunan zengin yaban hayatı; bozayı, vaşak ve kurt gibi büyük memelilere doğal bir sığınak sunar. Yaz ve sonbahar aylarında serin yayla havası ve çam kokulu yürüyüş rotaları sunan ilçe, yılın her döneminde doğa ve tarih odaklı bir seyahat rotası vadeder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sarıkamış Katerina Av Köşkü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyıl sonunda Çar II. Nikolay döneminde Baltık ahşap mimarisi tarzında inşa edilen köşk, çivi kullanılmadan kütüklerin birbirine geçirilmesi tekniğiyle yapılmıştır. Sarıçam ormanları içinde yükselen bu anıtsal av köşkü ve yanındaki taş köşk, ilçenin simge tarihi mirasıdır.",
+      "gorsel_arama_terimi": "Sarıkamış Katerina Av Köşkü",
+      "wikidata_qid": "Q12811707"
+    },
+    {
+      "ad": "Sarıkamış Kayak Merkezi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çamurlu Dağ yamaçlarında yer alan merkez, Alpler'e özgü nem oranı düşük kristal kar kalitesi ve sarıçam ormanları arasındaki rüzgârdan korunaklı pistleriyle öne çıkan yüksek irtifa kış sporları sahasıdır.",
+      "gorsel_arama_terimi": "Sarıkamış Kayak Merkezi",
+      "wikidata_qid": "Q6073105"
+    },
+    {
+      "ad": "Sarıkamış Şehitliği ve Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1914-1915 kışında Sarıkamış Harekâtı sırasında dondurucu kış şartlarında şehit düşen on binlerce askerin aziz hatırasına adanmış anıt ve tören alanıdır. İlçe girişinde yükselen anıt, bölgenin tarihî hafıza merkezidir.",
+      "gorsel_arama_terimi": "Sarıkamış Şehitliği",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarıkamış-Allahuekber Dağları Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek irtifada yetişen yoğun sarıçam ormanlarını, zengin alpin florasını ve bölgenin çetin dağlık coğrafyasını kapsayan geniş koruma alanıdır. Millî park, aynı zamanda zengin yaban hayatına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Sarıkamış Allahuekber Dağları Milli Parkı",
+      "wikidata_qid": "Q6034033"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tandırda Kaz Eti ve Bulgur Pilavı",
+      "aciklama": "Sonbahar aylarında kar yiyerek yağlanan kazların tuzlanıp kurutulduktan sonra tandırda ağır ağır pişirilmesi ve yağıyla demlenen siyez bulguru pilavı üzerinde sunulmasıyla hazırlanan geleneksel yemektir."
+    },
+    {
+      "ad": "Hangel",
+      "aciklama": "Kare kesilen yufka hamurlarının suda haşlanıp süzülmesi, üzerine sarımsaklı yoğurt ve tereyağında karamelize edilmiş ince kıyım kuru soğan gezdirilerek servis edilen geleneksel hamur aşıdır."
+    },
+    {
+      "ad": "Hörre Çorbası",
+      "aciklama": "Unun tereyağında kokusu çıkana kadar kavrulması, su ile kıvam aldırılması ve üzerine pul biberli kızgın tereyağı gezdirilerek servis edilen kış çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kayak ve kış sporları için aralık ile mart ayları arası, doğa yürüyüşü ve yayla gezileri için ise haziran ve eylül ayları arasındaki dönem en verimli zamandır.",
+    "ulasim_notu": "Kars şehir merkezine yaklaşık 55 kilometre mesafede bulunan ilçeye Erzurum ve Kars yönünden düzenli karayolu seferleri ve Doğu Ekspresi tren hattı ile kolayca ulaşım sağlanır.",
+    "kulturel_ipucu": "Kış aylarında hava sıcaklığı sıfırın altında yirmi derecelere kadar inebildiğinden çok katmanlı ve soğuğa dayanıklı teknik termal giysiler tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sarıkamış Katerina Av Köşkü",
+    "Sarıkamış sarıçam ormanları",
+    "Sarıkamış Kayak Merkezi",
+    "Sarıkamış Şehitliği"
+  ]
+}

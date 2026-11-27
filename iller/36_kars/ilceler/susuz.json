@@ -1,0 +1,64 @@
+{
+  "plaka": "36",
+  "il_adi": "Kars",
+  "ilce_adi": "Susuz",
+  "ilce_slug": "susuz",
+  "ilce_qid": "Q117600859",
+  "spot": "Yüksek volkanik platoları, görkemli şelalesi, zengin göl ekosistemi ve köklü eğitim mirasıyla Susuz, Kars'ın kuzeyinde yer alan sakin ve özgün bir yayla ilçesidir.",
+  "genel_bakis": "Kars il merkezinin kuzeyinde, Allahuekber Dağları silsilesi ile volkanik plato sahasının kesişim noktasında yer alan Susuz; yüksek rakımlı topoğrafyası, zengin su kaynakları ve verimli otlaklarıyla Doğu Anadolu'nun karakteristik doğasını yansıtır. Tarihsel adı Cilavuz olan ilçe, Cumhuriyet döneminde kurulan ve Doğu Anadolu'nun eğitim ve aydınlanma hamlesinde kritik bir rol üstlenen tarihi Cilavuz Köy Enstitüsü ile hafızalarda önemli bir yer edinmiştir. Karasal iklim koşullarının egemen olduğu bölgede uzun ve karlı geçen kış mevsimini, ilkbahar ve yaz aylarında geniş çayırlıkların ve meraların canlandığı serin bir dönem takip eder.\n\nİlçe ekonomisi temel olarak mera hayvancılığına, süt ve süt ürünleri imalatına ve geleneksel yaylacılık faaliyetlerine dayanır. Bazalt kayalıklar arasından dökülen Susuz Şelalesi ve yüksek rakımlı bir volkanik set gölü olan Aygır Gölü, ilçenin en belirgin doğal çekim merkezlerini oluşturur. Yaban hayatı ve su kuşları açısından korunan sulak alan ekosistemleri, sakin yayla manzaraları ve tarihi taş yapı izleri, doğa yürüyüşü ve fotoğrafçılık meraklıları için dingin bir coğrafi rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Susuz Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Susuz Deresi'nin bazalt kayalık kanyondan yaklaşık yirmi dört metrelik yükseklikten döküldüğü anıtsal doğal çağlayandır. Çevresindeki vadi peyzajı ve yürüyüş parkuruyla ilçenin en bilinen tabiat alanıdır.",
+      "gorsel_arama_terimi": "Susuz Selalesi Kars",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aygır Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Susuz ilçe merkezinin batısında, 2300 metre rakımda yer alan volkanik set gölüdür. Zengin su kuşları popülasyonuna ve kadife ördek gibi koruma altındaki türlere üreme alanı oluşturan sakin bir sulak alandır.",
+      "gorsel_arama_terimi": "Aygır Gölü Kars",
+      "wikidata_qid": "Q20471086"
+    },
+    {
+      "ad": "Tarihi Cilavuz Yerleşkesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Cumhuriyetin erken döneminde kurulan ve Doğu Anadolu'da eğitim neferleri yetiştiren tarihi Cilavuz Köy Enstitüsü binalarının ve taş mimari yapılarının yer aldığı simgesel kültür alanıdır.",
+      "gorsel_arama_terimi": "Cilavuz Koy Enstitusu Susuz",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cılavuzdere Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Akarsu boyunca uzanan derin kanyon yarıkları, dik bazalt sütunları ve eski yerleşim izleriyle dikkat çeken, tarih öncesi kalıntıların da araştırıldığı doğal vadi rotasıdır.",
+      "gorsel_arama_terimi": "Susuz vadisi kanyon Kars",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hangel",
+      "aciklama": "İnce açılmış hamur karelerinin suda haşlanmasının ardından üzerine sarımsaklı yoğurt ve kızgın tereyağında kavrulmuş soğan dökülerek servis edilen geleneksel hamur aşıdır."
+    },
+    {
+      "ad": "Haşıl",
+      "aciklama": "Öğütülmüş buğday yarmasının pişirilmesiyle hazırlanan, ortasına bol tereyağı dökülüp çevresine sarımsaklı süzme yoğurt gezdirilerek kaşıkla tüketilen köklü bir kış yemeğidir."
+    },
+    {
+      "ad": "Susuz Yayla Balı",
+      "aciklama": "Yüksek rakımlı el değmemiş dağ çayırları ve zengin yayla kır çiçeklerinden geleneksel arıcılık yöntemleriyle derlenen aromatik çiçek balıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve sert iklim şartları nedeniyle haziran ile eylül ayları arasındaki dönem şelale, göl ve vadileri gezmek için en uygun zamandır.",
+    "ulasim_notu": "Kars il merkezine yaklaşık 27 kilometre uzaklıkta olan ilçeye D965 kara yolu üzerinden düzenli minibüs ve özel araçlarla rahatça ulaşım sağlanır.",
+    "kulturel_ipucu": "Yüksek yayla köylerinde hava sıcaklığı yaz aylarında bile hızla düşebileceğinden ziyaretçilerin koruyucu giysiler bulundurması önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Susuz Selalesi Kars",
+    "Aygır Gölü Kars",
+    "Cilavuz Koy Enstitusu Susuz",
+    "Susuz vadisi kanyon Kars"
+  ]
+}

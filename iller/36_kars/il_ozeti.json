@@ -1,0 +1,90 @@
+{
+  "plaka": "36",
+  "il_adi": "Kars",
+  "il_slug": "kars",
+  "il_qid": "Q83077",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Binbir Kiliseli Kadim Başkent ve Taşın Soğukla Dansı",
+  "kapak_alt_baslik": "İpek Yolu'nun Kafkasya kapısı, Ani'nin taş mirası ve Baltık mimarisinin izleriyle şekillenen serhat kenti",
+  "kapak_gorsel_sorgulari": [
+    "Ani Ruins Cathedral Kars",
+    "Kars Castle view",
+    "Ebul Manucehr Mosque Ani",
+    "Kars Fethiye Mosque"
+  ],
+  "editoryal_giris": "Doğu Anadolu Platosu'nun kuzeydoğu ucunda yükselen Kars, binlerce yıllık İpek Yolu güzergâhının Kafkasya'ya açılan en stratejik kapılarından biridir. Arpaçay Kanyonu'nun kıyısında kurulan ve UNESCO Dünya Mirası Listesi'nde yer alan Ani Arkeolojik Alanı, surları, katedralleri ve Anadolu'daki ilk Türk-İslam camisi Manuçehr ile kentin köklü geçmişini somutlaştırır. Farklı medeniyetlerin katmanlarını barındıran serhat şehri, sarp bir tepeye kurulan Kars Kalesi ve eteğindeki tarihi Taş Köprü ile geçmişin izlerini bugüne taşır.\n\nOndokuzuncu yüzyılın son çeyreğinde şekillenen ızgara planlı cadde düzeni ve bazalt taşından inşa edilen Baltık mimarisi yapılar, kente kendine özgü bir kimlik kazandırır. Kış aylarında kristal kar örtüsüyle sarıçam ormanlarını saran Sarıkamış ve yüzeyi tamamen buz tutan Çıldır Gölü, bölgenin sert karasal doğasını öne çıkarır. Geleneksel peynircilik kültürü, kış mutfağının başyapıtı kaz eti ve zengin yayla lezzetleri, bu yüksek coğrafyanın karakterini tamamlar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Yüksek plato düzlükleri ve sarp vadilerden oluşan sert karasal iklim yapısına sahiptir; kışlar uzun ve yoğun kar yağışlı geçer.",
+    "en_iyi_mevsim": "Kış sporları ve donan göl manzaraları için aralık-mart, yayla ve antik kent gezileri için haziran-eylül dönemi uygundur.",
+    "ulasim_mantigi": "Havalimanı ve Doğu Ekspresi demiryolu hattı il merkezine ulaşımı sağlar; Ani ve çevre ilçelere kara yoluyla gidilir.",
+    "one_cikan_kimlik": [
+      "Ani Arkeolojik Alanı",
+      "Baltık taş mimarisi",
+      "Kafkas serhat mirası",
+      "Geleneksel peynir kültürü"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Baltık Mimarisi",
+      "duraklar": [
+        "Kars Kalesi",
+        "Tarihi Taş Köprü",
+        "On İki Havariler Camii",
+        "Fethiye Camii",
+        "Kafkas Cephesi Harp Tarihi Müzesi"
+      ],
+      "aciklama": "Kars Çayı çevresindeki tarihi çekirdekte başlayan rota, kale eteklerindeki anıtsal yapıları ve ızgara planlı caddeler boyunca sıralanan siyah bazalt taşlı Baltık konaklarını kapsar."
+    },
+    {
+      "gun": 2,
+      "baslik": "İpek Yolu Mirası Ani ve Doğa",
+      "duraklar": [
+        "Ani Arkeolojik Alanı",
+        "Ani Katedrali",
+        "Ebu'l Manuçehr Camii",
+        "Çıldır Gölü",
+        "Kuyucuk Gölü Kuş Cenneti"
+      ],
+      "aciklama": "Türkiye-Ermenistan sınırını çizen Arpaçay Kanyonu boyunca Ani harabelerinin bin yıllık taş mirası incelenir ve ardından kuzeydeki yüksek göller ekosistemine geçilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Sarıkamış Ormanları ve Yaylalar",
+      "duraklar": [
+        "Sarıkamış-Allahuekber Dağları Millî Parkı",
+        "Katerina Av Köşkü",
+        "Susuz Şelalesi"
+      ],
+      "aciklama": "Sarıçam ormanlarıyla kaplı Sarıkamış platosunda tarihi ahşap miras ve doğa alanları gezilir, ardından kentin kuzeyindeki şelale kanyonu ziyaret edilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Kars Kazı",
+      "aciklama": "Geleneksel yöntemlerle kurutulup tuzlanan kaz etinin tandırda pişirilerek bulgur pilavı üzerinde sunulduğu kış klasiğidir."
+    },
+    {
+      "ad": "Kars Kaşarı ve Gravyeri",
+      "aciklama": "Yüksek rakımlı yaylaların sütleriyle üretilen, uzun dinlendirme sürelerine sahip coğrafi işaretli tekerlek peynirlerdir."
+    },
+    {
+      "ad": "Hangel",
+      "aciklama": "Kare kesilmiş haşlanmış hamur yapraklarının üzerine yoğurt ve kavrulmuş tereyağlı soğan sosu eklenerek sunulan yöresel yemektir."
+    },
+    {
+      "ad": "Piti",
+      "aciklama": "Özel kaplarda kuzu eti, nohut ve sarıkök baharatıyla ağır ateşte pişirilen, lavaş ekmeği üzerine suyu dökülerek yenen yemektir."
+    },
+    {
+      "ad": "Hörre Çorbası",
+      "aciklama": "Kavrulmuş un, tereyağı ve salça bazlı sıcak su ile hazırlanan, kış aylarında tüketilen sade ve doyurucu bir çorbadır."
+    },
+    {
+      "ad": "Umaç Helvası",
+      "aciklama": "Unun tereyağında sabırla kavrulması ve şerbetle buluşturulmasıyla yapılan geleneksel bir Kafkas tatlısıdır."
+    }
+  ],
+  "editoryal_not": "Ani Arkeolojik Alanı geniş bir arazide yer aldığından yürüyüşe uygun giysi ve ayakkabı tercih edilmeli, kış gezilerinde karasal soğuğa karşı hazırlıklı olunmalıdır."
+}

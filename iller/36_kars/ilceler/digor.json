@@ -1,0 +1,64 @@
+{
+  "plaka": "36",
+  "il_adi": "Kars",
+  "ilce_adi": "Digor",
+  "ilce_slug": "digor",
+  "ilce_qid": "Q117599946",
+  "spot": "Derin kanyon vadileri, volkanik plato coğrafyası ve Orta Çağ mimarlık mirasıyla Digor, Kars'ın güneydoğusunda köklü bir tarih ve doğa mozaiği sunar.",
+  "genel_bakis": "Kars il merkezinin güneydoğusunda yer alan Digor, volkanik tüf katmanlarıyla şekillenen engebeli platoları ve derin vadi kanyonlarıyla Doğu Anadolu'nun karakteristik dağlık dokusunu taşır. Tarih boyunca Ani kültür havzası ile Aras Nehri havzası arasında doğal bir geçiş koridoru oluşturan ilçe, Erken Hristiyanlık ve Orta Çağ dönemlerine ait anıtsal dinsel yapılara ve kaya mimarisi yerleşimlerine ev sahipliği yapmıştır. Karasal iklimin hüküm sürdüğü bölgede kış mevsimi uzun ve sert geçerken, yaz ayları yüksek rakımın etkisiyle serin ve berrak bir atmosfer sunar.\n\nİlçe ekonomisi ve günlük yaşam büyük ölçüde mera hayvancılığına, tahıl üretimine ve yaylacılık geleneklerine dayanır. Derin kanyon yamaçlarında yükselen Khıdskonk Manastırı kalıntıları, erken dönem bazilika mimarisinin öncülerinden Tekor Kilisesi ve Karabağ köyündeki anıtsal Mren Katedrali ilçenin kültürel zenginliğini oluşturur. Volkanik kayalıkların akarsularla aşındığı vadiler, tarih meraklıları ve doğa yürüyüşçüleri için yalın ve özgün bir rota niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Beşkilise (Khıdskonk Manastırı)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Digor Çayı vadisindeki sarp bir kanyon yamacında inşa edilmiş Orta Çağ manastır kompleksidir. Beş ayrı kiliseden oluşan yapı grubundan günümüze kesme taştan dairesel planlı Aziz Sarkis Kilisesi ulaşmıştır.",
+      "gorsel_arama_terimi": "Khtzkonk Monastery Digor",
+      "wikidata_qid": "Q2626115"
+    },
+    {
+      "ad": "Mren Katedrali (Karabağ Kilisesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karabağ köyü sınırlarında yer alan ve 7. yüzyıla tarihlenen anıtsal kubbeli bazilikadır. Üç nefli planı, kesme tüf taş cephesi ve cephe kabartmalarıyla erken Orta Çağ mimarlığının bölgedeki en önemli anıtlarındandır.",
+      "gorsel_arama_terimi": "Cathedral of Mren Digor",
+      "wikidata_qid": "Q4305538"
+    },
+    {
+      "ad": "Tekor Kilisesi (Aziz Sargis Bazilikası)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "5. yüzyıl sonlarında inşa edilen ve kubbeli bazilika tipinin erken örnekleri arasında gösterilen tarihi yapıdır. Geçirdiği depremler sonucu büyük oranda yıkılmış olsa da temel ve duvar kalıntılarıyla mimarlık tarihinde anılır.",
+      "gorsel_arama_terimi": "Tekor Basilica Digor",
+      "wikidata_qid": "Q7695481"
+    },
+    {
+      "ad": "Digor Kanyonu ve Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Digor Çayı'nın volkanik bazalt ve andezit platoyu aşındırmasıyla meydana gelen derin kanyon sistemidir. Sarp yamaçları, kaya sığınakları ve doğal akarsu yatağıyla dikkat çeken bir coğrafi oluşumdur.",
+      "gorsel_arama_terimi": "Digor vadisi Kars",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hangel",
+      "aciklama": "İnce açılıp kare kesilen hamurların suda haşlanması, üzerine sarımsaklı yoğurt ve tereyağında kavrulmuş soğan gezdirilmesiyle hazırlanan geleneksel yemektir."
+    },
+    {
+      "ad": "Haşıl",
+      "aciklama": "İnce yarma buğdayın haşlanarak ortasına tereyağı konulması ve çevresine süzme yoğurt veya kurut gezdirilmesiyle sunulan köklü bir kış aşıdır."
+    },
+    {
+      "ad": "Piti",
+      "aciklama": "Kuzu eti, nohut ve safranla toprak güveçlerde uzun süre pişirilip lavaş ekmeği üzerine suyu dökülerek servis edilen et yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sert kış şartları ve engebeli arazi yapısı göz önüne alındığında, haziran ile eylül ayları arası vadi ve anıt yapıları ziyaret etmek için en uygun zamandır.",
+    "ulasim_notu": "Kars il merkezine yaklaşık 42 kilometre mesafede bulunan ilçeye kara yolu ile ulaşılır; vadi içindeki tarihi kalıntılara erişimde arazi araçları tercih edilmelidir.",
+    "kulturel_ipucu": "Tarihi yapılar korumasız ve kısmen harabe durumda olduğundan çevre güvenliğine dikkat edilmeli ve taş düşme riskine karşı temkinli hareket edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Khtzkonk Monastery Digor",
+    "Cathedral of Mren Digor",
+    "Tekor Basilica Digor",
+    "Digor Kars kanyon"
+  ]
+}

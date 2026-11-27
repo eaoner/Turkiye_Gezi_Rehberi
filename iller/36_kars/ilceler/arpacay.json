@@ -1,0 +1,56 @@
+{
+  "plaka": "36",
+  "il_adi": "Kars",
+  "ilce_adi": "Arpaçay",
+  "ilce_slug": "arpacay",
+  "ilce_qid": "Q49100846",
+  "spot": "Çıldır Gölü kıyısındaki sulak alanları, Kuyucuk Gölü Kuş Cenneti ve tarihi kalıntılarıyla Arpaçay, Doğu Anadolu'nun önemli bir ekolojik ve kültürel kavşağıdır.",
+  "genel_bakis": "Arpaçay, Kars il merkezinin kuzeydoğusunda, adını aldığı Arpaçay Nehri havzası ile yüksek rakımlı yayla platoları üzerinde konumlanır. Doğusunda Ermenistan sınırı, kuzeyinde ise Ardahan yer alır. İlçe coğrafyası, geniş düzlükler, dalgalı tepeler ve zengin su kaynaklarıyla karakterizedir. Uluslararası Ramsar Sözleşmesi ile koruma altına alınmış Kuyucuk Gölü ve Çıldır Gölü'nün batı kesimi, ilçenin en belirleyici doğal yaşam alanlarını oluşturur.\n\nİlçenin yerleşim tarihi Tunç Çağı'na ve Urartu dönemine kadar uzanmaktadır. Orta Çağ boyunca Selçuklular, Gürcü Krallığı ve Osmanlı idaresi altında kalan bölge, özellikle 1877-1878 Osmanlı-Rus Savaşı sonrasında Kafkasya ve Kırım'dan gelen göçlerle zengin bir kültürel dokuya kavuşmuştur. Geleneksel taş mimarisi, zengin âşıklık geleneği ve yüksek yayla hayvancılığı, Arpaçay'ın günümüzdeki kimliğini şekillendiren temel unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kuyucuk Gölü Kuş Cenneti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ramsar Sözleşmesi kapsamında uluslararası öneme sahip koruma alanı ilan edilen Kuyucuk Gölü, Doğu Anadolu'nun en kritik göç yollarından biridir. Yüzlerce kuş türünün kuluçka ve dinlenme sahası olan alan, özellikle dikkuyruk, angıt ve ak pelikan gibi nesli tehlike altındaki kuşlara ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Kuyucuk Golu",
+      "wikidata_qid": "Q6449174"
+    },
+    {
+      "ad": "Çıldır Gölü Arpaçay Kıyıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kars ile Ardahan sınırını belirleyen Çıldır Gölü'nün güney ve güneydoğu kıyıları Arpaçay idari sınırlarında kalır. Kış aylarında tamamen donarak buz tabakasıyla kaplanan tatlı su gölü, özgün göl ekosistemi ve çevresindeki yayla manzaralarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Cildir Golu",
+      "wikidata_qid": "Q2067740"
+    },
+    {
+      "ad": "Zöhrap Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Arpaçay vadisine hâkim sarp kayalıklar üzerine inşa edilmiş tarihi savunma kalesidir. Orta Çağ döneminde kervan yollarını ve vadi geçişlerini gözetlemek amacıyla kullanılan kale, kesme taş ve moloz örgü duvar kalıntılarıyla geçmişin askeri mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Arpacay Zohrap Kalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kars Gravyeri ve Kaşarı",
+      "aciklama": "Arpaçay yaylalarında otlayan yerli ırk ineklerin sütünden geleneksel yöntemlerle mayalanarak dinlendirilen, gözenekli yapısıyla bilinen sert peynir türüdür."
+    },
+    {
+      "ad": "Hangel",
+      "aciklama": "Açılan hamurun kare şeklinde kesilip haşlanması, üzerine sarımsaklı yoğurt ve kızdırılmış tereyağlı soğan gezdirilmesiyle hazırlanan geleneksel hamur yemeğidir."
+    },
+    {
+      "ad": "Tandırda Kaz Eti ve Bulgur Pilavı",
+      "aciklama": "Kış mevsiminde kurutulup tuzlanarak toprak tandırlarda pişirilen kaz etinin, kendi yağında demlenen bulgur pilavı eşliğinde sunulan yöresel lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kuş gözlemi ve yayla gezileri için mayıs ile eylül ayları; donan göl manzarasını görmek için ocak ve şubat ayları tercih edilmelidir.",
+    "ulasim_notu": "Kars il merkezine yaklaşık kırk kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede köklü bir âşıklık geleneği yaşatılmakta olup köy odalarında icra edilen saz ve söz kültürü önemli bir miras değeridir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kuyucuk Golu",
+    "Cildir Golu Kars",
+    "Arpacay Kars"
+  ]
+}

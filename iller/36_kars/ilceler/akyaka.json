@@ -1,0 +1,56 @@
+{
+  "plaka": "36",
+  "il_adi": "Kars",
+  "ilce_adi": "Akyaka",
+  "ilce_slug": "akyaka",
+  "ilce_qid": "Q117599942",
+  "spot": "Ermenistan sınırında uzanan Akyaka, tarihi demiryolu mirası, Orta Çağ gözetleme kaleleri ve geniş bozkır vadileriyle Doğu Anadolu'nun sakin sınır coğrafyasını yansıtır.",
+  "genel_bakis": "Kars il merkezinin doğusunda yer alan Akyaka, Türkiye ile Ermenistan sınır hattını oluşturan Karahan Çayı ve Arpaçay vadisi boyunca konumlanan serhat ilçesidir. Tarih boyunca Ani kültür havzasının kuzeydoğu savunma hattı ve ticaret geçiş güzergâhı üzerinde yer alan ilçe, 19. yüzyıl sonunda inşa edilen Transkafkasya demiryolu bağlantısıyla stratejik bir demiryolu merkezine dönüşmüştür. Geniş plato düzlükleri ve dalgalı volkanik arazilerle çevrili ilçe coğrafyası, yüksek rakımın getirdiği tipik karasal iklim koşullarını taşır.\n\nİlçe genelinde geleneksel kırsal mimari dokusu ve hayvancılığa dayalı yaşam kültürü hâkimdir. Kalkankale köyünde yükselen tarihi savunma burçları, sınır hattındaki tarihi demiryolu istasyonu ve derin kanyon yarıklarıyla şekillenen nehir yatakları ilçenin başlıca kültürel ve coğrafi zenginlikleridir. Bozkır ekosisteminin hâkim olduğu geniş vadiler, sakin ve özgün bir Doğu Anadolu kırsal deneyimi sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tignis Kalesi (Kalkankale)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kalkankale Köyü sınırlarında, Karahan Çayı vadisine hâkim kayalık bir tepe üzerinde yer alan Orta Çağ kalesidir. Ani kenti savunma kuşağının parçası olan yapıdan günümüze yüksek kesme taş burç ve sur izleri ulaşmıştır.",
+      "gorsel_arama_terimi": "Tignis Castle Kars",
+      "wikidata_qid": "Q4457108"
+    },
+    {
+      "ad": "Tarihi Akyaka Tren Garı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Transkafkasya Demiryolu hattının parçası olarak 1899 yılında inşa edilen istasyon, kesme taş mimarisi ve demiryolu hat tesisleriyle dönemin bölgesel ulaşım mirasını yansıtır.",
+      "gorsel_arama_terimi": "Akyaka railway station Kars",
+      "wikidata_qid": "Q4702026"
+    },
+    {
+      "ad": "Arpaçay Barajı ve Karahan Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye-Ermenistan sınırını oluşturan baraj gölü ve Karahan Çayı'nın oluşturduğu vadi sistemi, dik kayalık yamaçları ve su havzasıyla önemli bir doğal yaşam ve seyir alanıdır.",
+      "gorsel_arama_terimi": "Arpacay Dam Kars",
+      "wikidata_qid": "Q1091847"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hangel",
+      "aciklama": "Kare kesilmiş haşlanmış hamur parçalarının üzerine sarımsaklı yoğurt ve tereyağında kavrulmuş karamelize soğan dökülerek servis edilen geleneksel hamur yemeğidir."
+    },
+    {
+      "ad": "Kars Kazı ve Bulgur Pilavı",
+      "aciklama": "Kış aylarında kurutulup tuzlanan kaz etinin haşlanarak kendi suyunda demlenen arpa şehriyeli bulgur pilavı üzerinde sunulduğu yöresel lezzettir."
+    },
+    {
+      "ad": "Hörre Çorbası",
+      "aciklama": "Unun tereyağında hafifçe kavrulup et suyuyla pişirilmesi ve üzerine salçalı tereyağı gezdirilmesiyle hazırlanan sıcak bir yöre çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım nedeniyle ilkbahar sonu ve yaz ayları (haziran-eylül arası) iklim ve yol şartları bakımından en elverişli dönemdir.",
+    "ulasim_notu": "Kars il merkezine yaklaşık 60 kilometre uzaklıkta olup kara yolu ve bölgesel tren seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Sınır hattında yer alması sebebiyle askeri güvenlik bölgelerine dikkat edilmeli ve kırsal alanlarda fotoğraf çekerken resmi sınırlara özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tignis Castle Kars",
+    "Akyaka railway station Kars",
+    "Arpacay Dam Kars"
+  ]
+}

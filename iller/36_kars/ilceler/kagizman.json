@@ -1,0 +1,63 @@
+{
+  "plaka": "36",
+  "il_adi": "Kars",
+  "ilce_adi": "Kağızman",
+  "ilce_slug": "kagizman",
+  "ilce_qid": "Q2097604",
+  "spot": "Aras Vadisi boyunca uzanan mikroklima iklimi, verimli meyve bahçeleri, kaya tuzlaları ve sarp vadileriyle Kağızman, Doğu Anadolu'nun özgün tarım ve tarih havzalarından biridir.",
+  "genel_bakis": "Kars il merkezinin güneyinde, Aras Nehri havzasında konumlanan Kağızman, çevresindeki yüksek yaylalar ve sarp dağ sıraları arasında korunaklı bir çöküntü alanında yer alır. Doğu Anadolu'nun sert karasal iklim koşullarına kıyasla belirgin bir mikroklima özelliği taşıyan bu vadi tabanı, elma ve kayısı başta olmak üzere zengin meyve bahçelerine ve tarımsal üretime elverişli bir zemin sunar. Yüzyıllar boyunca bölge ekonomisine yön veren kaya tuzu yatakları ve Aras kıyısındaki kadim yerleşim dokusu, ilçenin kültürel kimliğini şekillendirmiştir.\n\nİlçenin vadilerle yarılan topografyasında yükselen gözetleme kuleleri, kaya sığınakları ve tarihi köprü kalıntıları, Aras boyunun stratejik ticaret ve savunma güzergâhı olduğunu belgeler. Kars yaylalarından inen serin dereler ile Aras Nehri'nin birleştiği vadi koridorları, doğa yürüyüşü ve jeolojik oluşumları gözlemlemek isteyen gezginler için etkileyici coğrafi manzaralar barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kağızman Kaya Tuzu Mağaraları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüzyıllardır işletilen kaya tuzu yatakları, Aras Vadisi boyunca uzanan devasa tuz galerileri ve jeolojik katmanlarıyla ilçenin en önemli doğal ve ekonomik simgelerindendir.",
+      "gorsel_arama_terimi": "Kağızman kaya tuzu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Keçivan Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kötek köyü yakınlarında sarp bir kaya kütlesi üzerine inşa edilmiş olan kale, Aras Vadisi'ne ve tarihi kervan yollarına hâkim konumuyla bölgenin savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Kağızman Keçivan Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aras Vadisi ve Bahçeleri",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Aras Nehri'nin oluşturduğu korunaklı vadi tabanında uzanan meyve bahçeleri, özellikle bahar ve sonbahar aylarında zengin renk geçişleri ve mikroklima doğası sunar.",
+      "gorsel_arama_terimi": "Kağızman Aras Vadisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çengilli Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çengilli köyünde yer alan ve Orta Çağ mimarisinin özelliklerini taşıyan kubbeli bazilika yapısı, taş işçiliği ve kabartma detaylarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Çengilli Kilisesi Kağızman",
+      "wikidata_qid": "Q30282711"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kağızman Uzun Elması",
+      "aciklama": "İlçenin mikroklima ikliminde yetişen, silindirik ve uzun yapısıyla coğrafi işaret tescili almış aromatik bir elma türüdür."
+    },
+    {
+      "ad": "Kağızman Pestili ve Kömesi",
+      "aciklama": "Vadi boyunca yetişen dut ve kayısıların kaynatılarak cevizle harmanlanmasıyla hazırlanan geleneksel bir kış tatlısıdır."
+    },
+    {
+      "ad": "Kağızman Kaya Tuzu",
+      "aciklama": "Bölgedeki kadim tuz madenlerinden çıkarılan, sofralarda ve gıda saklama yöntemlerinde kullanılan doğal mineral zengini kaya tuzudur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Meyve ağaçlarının çiçeklendiği mayıs ayı ile meyve hasadının yapıldığı eylül ve ekim ayları vadiyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Kars il merkezine yaklaşık 75 kilometre mesafede olup karayolu üzerinden düzenli minibüs ve otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Yöreye özgü tescilli uzun elma ve kurutulmuş meyve çeşitlerini ilçe merkezindeki pazar yerlerinde doğrudan üreticilerden inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kağızman Aras Vadisi",
+    "Çengilli Kilisesi Kağızman",
+    "Kağızman kaya tuzu"
+  ]
+}

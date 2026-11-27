@@ -1,0 +1,63 @@
+{
+  "plaka": "36",
+  "il_adi": "Kars",
+  "ilce_adi": "Selim",
+  "ilce_slug": "selim",
+  "ilce_qid": "Q49108817",
+  "spot": "Allahuekber Dağları eteklerinde uzanan geniş bozkırları, geleneksel atlı cirit kültürü ve çam korusuyla çevrili tarihi demiryolu mirasıyla Selim, Kars platosunun köklü kırsal dokusunu yansıtır.",
+  "genel_bakis": "Kars platosunun güneybatısında yer alan Selim, verimli otlakları ve düz ovalarıyla Doğu Anadolu'nun önemli tarım ve hayvancılık merkezlerinden biridir. Allahuekber Dağları'nın kuzey eteklerine yaslanan ilçe coğrafyası, yüksek rakımlı yaylaları ve geniş bozkır arazileriyle şekillenmiştir. Tarih boyunca Doğu Karadeniz ile Kafkaslar arasındaki geçiş koridorlarından birini oluşturan bölge, Urartu yerleşimlerinden Selçuklu kervan yollarına uzanan kadim bir geçmişe sahiptir. 19. yüzyılın sonlarında bölgeye yerleşen toplulukların etkisiyle tarım teknikleri ve kırsal planlama konusunda gelişen ilçe, bu dönemden kalan taş yapı izlerini halen muhafaza etmektedir.\n\nİlçenin kültürel kimliğinde at yetiştiriciliği ve ata sporu cirit oyunları merkezi bir konuma sahiptir. Kar örtüsünün aylarca kalkmadığı kış mevsiminde kar üstünde oynanan geleneksel atlı cirit müsabakaları, kırsal yaşamın dayanışma ve folklorik dinamizmini görünür kılar. Bunun yanı sıra bozkırın ortasında yer alan tarihi Benliahmet istasyonu çevresindeki koruluklar ve Koşapınar köyündeki taş mimari örnekleri, ilçenin karakterini zenginleştirir. Yöresel mutfakta buğday ve süt ürünlerine dayalı tariflerin ağırlıkta olduğu ilçe, ziyaretçilerine serin yaylaları ve sade kırsal atmosferiyle özgün bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Benliahmet Tren İstasyonu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1913 yılında inşa edilen tarihi demiryolu durağı, bozkırın çetin kış şartlarında rayların kardan kapanmasını önlemek amacıyla dikilen binlerce çam ağacından oluşan koruluğu ve taş mimarisiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Benliahmet Tren İstasyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Koşapınar Köyü Taş Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Bölgeye özgü volkanik taş işçiliği ve geleneksel avlu düzeniyle inşa edilen köy yerleşimi, yörenin yüz yılı aşkın kırsal mimari karakterini ve geleneksel köy yaşamını yansıtır.",
+      "gorsel_arama_terimi": "Kars Selim taş evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Selim Cirit Sahası",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Ata sporu cirit kültürünün yaşatıldığı ilçe köylerinde, kışın karlı zemin üzerinde gerçekleştirilen geleneksel atlı cirit karşılaşmalarının düzenlendiği kültürel etkinlik alanıdır.",
+      "gorsel_arama_terimi": "Kars Selim atlı cirit",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Allahuekber Dağları Etekleri ve Selim Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güney kesiminde yükselen dağ yamaçlarında yer alan yaylalar, yaz aylarında geniş otlakları, soğuk su kaynakları ve zengin bozkır florasıyla öne çıkan doğal pastoral alanlardır.",
+      "gorsel_arama_terimi": "Allahuekber Dağları Kars",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Selim Gravyeri ve Kaşar Peyniri",
+      "aciklama": "Yüksek rakımlı yaylalardaki zengin çiçek florasıyla beslenen ineklerin sütünden geleneksel mayalama ve dinlendirme yöntemleriyle üretilen sarı renkli sert peynir türüdür."
+    },
+    {
+      "ad": "Hangel",
+      "aciklama": "Elde açılan yufkaların kare şeklinde kesilip suda haşlanması, üzerine sarımsaklı süzme yoğurt ve tereyağında karamelize edilmiş soğan dökülmesiyle sunulan yöresel hamur yemeğidir."
+    },
+    {
+      "ad": "Haşıl",
+      "aciklama": "İnce çekilmiş yarma buğdayın suda pişirilerek lapa kıvamına getirilmesi, ortasına eritilmiş tereyağı ve kenarlarına süzme yoğurt ilave edilmesiyle hazırlanan geleneksel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaylaların yeşerdiği ve serin havanın sürdüğü haziran-ağustos ayları doğa gezileri için; kar üstünde atlı cirit oyunlarını izlemek içinse ocak-şubat ayları uygundur.",
+    "ulasim_notu": "Kars il merkezine yaklaşık 30 kilometre mesafede bulunan ilçeye kara yolu ve bölgeden geçen demiryolu hattı vasıtasıyla düzenli seferlerle ulaşım sağlanır.",
+    "kulturel_ipucu": "Kış mevsiminde köylerde düzenlenen atlı cirit müsabakalarını izlerken yerel halkın sporcuları teşvik eden geleneksel tezahüratlarına ve at yetiştiriciliği sohbetlerine tanıklık edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Benliahmet Tren İstasyonu",
+    "Kars Selim atlı cirit",
+    "Allahuekber Dağları Kars"
+  ]
+}

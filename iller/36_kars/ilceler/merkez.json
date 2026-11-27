@@ -1,0 +1,75 @@
+{
+  "plaka": "36",
+  "il_adi": "Kars",
+  "ilce_adi": "Kars (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2583548",
+  "spot": "Kars Kalesi eteklerinde yükselen anıtsal taş yapıları, ızgara planlı Baltık mimarisi ve zengin mutfak mirasıyla Doğu Anadolu'nun kadim kültür durağı.",
+  "genel_bakis": "Kars Çayı çevresinde kurulan Kars Merkez yerleşimi, bin yılı aşkın bir süre boyunca Kafkaslar ile Anadolu arasındaki stratejik geçit noktasını oluşturmuştur. 10. yüzyılda Bagratlı Krallığı döneminden itibaren şekillenen şehir dokusu, Saltuklular, Selçuklular ve Osmanlılar döneminde inşa edilen savunma tabyaları ve kalelerle güçlendirilmiştir. 1877-1878 Osmanlı-Rus Savaşı sonrasındaki 40 yıllık dönemde uygulanan ızgara kent planı ve kesme bazalt taşından inşa edilen neoklasik binalar, kente Doğu Anadolu'da benzeri olmayan bir kentsel kimlik kazandırmıştır.\n\nKars Kalesi'nin görkemli silueti altında uzanan tarihi sokaklar; Kümbet Camii, Tarihi Taş Köprü ve Osmanlı dönemi hamamlarıyla çok katmanlı bir mimari geçmişi bir arada sergiler. Yüksek rakımlı yayla coğrafyası, kış aylarında uzun süren kar örtüsüyle birleştiğinde kentin kültürel ve gastronomik geleneklerini de doğrudan biçimlendirmiştir. Kaz eti, tescilli Kars kaşarı ve köklü âşıklık geleneği, kentin tarihî dokusunu tamamlayan en belirgin kültürel unsurlar arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kars Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1153 yılında Saltuklu Hükümdarı Melik İzzeddin döneminde inşa edilen kale, sarp bir tepe üzerinde kente hâkim bir noktada yer alır. Kesme bazalt taşlarıyla örülü surları, Lala Mustafa Paşa döneminde onarılmış olup bünyesindeki türbe ve gözetleme kuleleriyle bölgenin savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Kars Kalesi",
+      "wikidata_qid": "Q6373441"
+    },
+    {
+      "ad": "Kümbet Camii (On İki Havariler Kilisesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bagratlı Kralı II. Abbas döneminde 930'lu yıllarda inşa edilen yapı, dört yapraklı yonca planı ve kubbe eteğindeki on iki havari kabartmalarıyla dikkat çeker. Selçuklu ve Osmanlı dönemlerinde camiye dönüştürülen anıtsal eser, bölgedeki Orta Çağ taş işçiliğinin önemli örneklerindendir.",
+      "gorsel_arama_terimi": "Kümbet Camii Kars",
+      "wikidata_qid": "Q1638210"
+    },
+    {
+      "ad": "Tarihi Taş Köprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kars Çayı üzerinde 1579 yılında Osmanlı Padişahı III. Murad'ın emriyle Lala Mustafa Paşa tarafından inşa ettirilen üç gözlü köprü, kesme bazalt taşından yapılmıştır. Yıkımların ardından 18. yüzyıl başında yenilenen köprü, kale ile tarihi mahalleleri birbirine bağlar.",
+      "gorsel_arama_terimi": "Kars Taş Köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Fethiye Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyıl sonunda neoklasik üslupta bir Rus kilisesi olarak inşa edilen yapı, kentin kurtuluşundan sonra camiye dönüştürülmüştür. Kesme taş mimarisi, yüksek kemerli pencereleri ve Baltık mimari özelliklerini taşıyan cephe düzenlemesiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Fethiye Camii Kars",
+      "wikidata_qid": "Q6034175"
+    },
+    {
+      "ad": "Kafkas Cephesi Harp Tarihi Müzesi (Kanlı Tabya)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "18. yüzyılda kentin doğu savunmasını güçlendirmek amacıyla inşa edilen ve Osmanlı-Rus savaşlarında önemli rol oynayan Kanlı Tabya, restore edilerek müzeye dönüştürülmüştür. İç mekânlarında döneme ait askeri mühimmat, siper canlandırmaları ve tarihî belgeler sergilenir.",
+      "gorsel_arama_terimi": "Kanlı Tabya Kars",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tandırda Kars Kazı",
+      "aciklama": "Geleneksel usulde kurutulan kaz etinin tandırda pişirilmesi ve pişme suyuyla demlenen tane bulgur pilavı üzerinde sunulmasıyla hazırlanan kış yemeğidir."
+    },
+    {
+      "ad": "Kars Kaşarı ve Gravyeri",
+      "aciklama": "Yüksek rakımlı çiçek yaylalarında otlayan yerli ırkların sütünden üretilen, uzun dinlendirme süresiyle karakteristik delik ve kıvam kazanan tescilli süt ürünleridir."
+    },
+    {
+      "ad": "Hangel",
+      "aciklama": "Kare kesilmiş un hamurlarının haşlanmasının ardından üzerine sarımsaklı yoğurt ve tereyağında kavrulmuş karamelize soğan dökülerek servis edilen geleneksel lezzettir."
+    },
+    {
+      "ad": "Piti (Bozbaş)",
+      "aciklama": "Taş maşrapa kaplarda nohut ve kuzu etiyle kısık ateşte pişen, sarıkök (zerdeçal) aromalı, lavaş ekmeği üzerine suyu dökülerek tüketilen köklü Kafkas yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi taş binaları ve tabyaları gezmek için haziran-eylül ayları, kar manzarası ve kış atmosferini deneyimlemek için ocak-mart dönemi uygundur.",
+    "ulasim_notu": "Kente tren, karayolu ve tarifeli uçuşlarla ulaşım mümkündür. Kent merkezindeki kale, köprü ve müzeler birbirine yürüme mesafesindedir.",
+    "kulturel_ipucu": "Tarihi sokaklarda yürürken kesme taş konakların cephelerindeki taş işçiliği ve kapı kemerlerindeki rozet motifleri mutlaka incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kars Kalesi",
+    "Kümbet Camii Kars",
+    "Fethiye Camii Kars",
+    "Kars Taş Köprü"
+  ]
+}

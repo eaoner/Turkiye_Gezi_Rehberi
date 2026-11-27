@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ il.plaka }} {{ il.il_adi }} — Türkiye Gezi Rehberi</title>
+  <style>
+{{ dergi_css }}
+  </style>
+  {% if baski_modu %}
+  <script>
+    window.__PAGED_DONE__ = false;
+    window.__PAGED_ERROR__ = null;
+    window.PagedConfig = {
+      auto: true,
+      after: function () {
+        window.__PAGED_DONE__ = true;
+      }
+    };
+    window.addEventListener("error", function (e) {
+      window.__PAGED_ERROR__ = e.message || String(e);
+    });
+  </script>
+  <script src="/sablonlar/paged.polyfill.js"></script>
+  {% endif %}
+</head>
+<body class="{% if not baski_modu %}ekran-modu{% endif %}">
+  <span class="gizli-string il-adi-string">{{ il.plaka }} • {{ il.il_adi }}</span>
+
+  <div class="dergi-kapsayici">
+
+    <!-- ==================== 1. KAPAK SAYFASI ==================== -->
+    <section class="kapak-sayfasi">
+      {% if kapak_gorsel %}
+      <img class="kapak-gorsel" src="{{ gorsel_on_ek }}/{{ kapak_gorsel.islenmis_dosya }}" alt="{{ il.il_adi }} Kapak Görseli">
+      {% endif %}
+      <div class="kapak-perde"></div>
+
+      <header class="kapak-ust">
+        <div class="kapak-seri">Türkiye 81 İl Gezi Rehberi</div>
+        <div class="kapak-bolge-etiket">{{ il.bolge }} Bölgesi</div>
+      </header>
+
+      <div class="kapak-alt">
+        <div class="kapak-plaka">PLAKA {{ il.plaka }}</div>
+        <h1 class="kapak-il-adi">{{ il.il_adi }}</h1>
+        <div class="kapak-baslik">{{ il.kapak_baslik }}</div>
+        <p class="kapak-alt-baslik">{{ il.kapak_alt_baslik }}</p>
+        <div class="kapak-meta-serit">
+          <span>{{ ilceler | length }} İlçe Dosyası</span>
+          <span>•</span>
+          <span>Zamansız Editoryal Rehber</span>
+          <span>•</span>
+          <span>{{ uretme_yili }}</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. İÇİNDEKİLER ==================== -->
+    <section class="sayfa-bolumu icindekiler-sayfasi">
+      <div class="ust-etiket">{{ il.plaka }} • {{ il.il_adi }} Dosyası</div>
+      <h2 class="bolum-ana-baslik">İçindekiler</h2>
+      <div class="ince-cizgi"></div>
+
+      <div class="toc-grup-baslik">İl Dosyası ve Rota</div>
+      <ul class="toc-liste">
+        <li class="toc-item">
+          <a class="toc-link" href="#il-giris">
+            <span><span class="toc-baslik">{{ il.il_adi }} Portresi ve Kimlik Kartı</span></span>
+          </a>
+        </li>
+        <li class="toc-item">
+          <a class="toc-link" href="#il-rota">
+            <span><span class="toc-baslik">Önerilen {{ il.onerilen_rota | length }} Günlük Gezi Rotası</span></span>
+          </a>
+        </li>
+        <li class="toc-item">
+          <a class="toc-link" href="#il-mutfak">
+            <span><span class="toc-baslik">İl Mutfak Özeti</span></span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="toc-grup-baslik">İlçe Rehberleri ({{ ilceler | length }} İlçe)</div>
+      <ul class="toc-liste">
+        {% for oge in ilceler %}
+        <li class="toc-item">
+          <a class="toc-link" href="#ilce-{{ oge.veri.ilce_slug }}">
+            <span>
+              <span class="toc-baslik">{{ oge.veri.ilce_adi }}</span>
+              <span class="toc-alt">— {{ oge.veri.gorulecek_yerler | length }} durak</span>
+            </span>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="toc-grup-baslik">Kaynakça</div>
+      <ul class="toc-liste">
+        <li class="toc-item">
+          <a class="toc-link" href="#fotograf-kunyesi">
+            <span><span class="toc-baslik">Fotoğraf Künyesi ve Creative Commons Lisansları</span></span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="editoryal-kutu">
+        <strong>Editoryal Not</strong>
+        {{ il.editoryal_not }}
+      </div>
+    </section>
+
+    <!-- ==================== 3. İL GİRİŞ, KİMLİK, ROTA & MUTFAK ==================== -->
+    <section class="sayfa-bolumu il-giris-sayfasi" id="il-giris">
+      <span class="gizli-string bolum-string">İL PORTRESİ</span>
+      <div class="ust-etiket">{{ il.bolge }} Bölgesi • Plaka {{ il.plaka }}</div>
+      <h2 class="bolum-ana-baslik">{{ il.il_adi }}: {{ il.kapak_baslik }}</h2>
+      <div class="ince-cizgi"></div>
+
+      <div class="iki-sutun-metin">
+        {% for paragraf in il.editoryal_giris.split('\n\n') %}
+          {% if paragraf.strip() %}
+          <p>{{ paragraf.strip() }}</p>
+          {% endif %}
+        {% endfor %}
+      </div>
+
+      <div class="kimlik-paneli">
+        <div class="panel-baslik">İl Kimlik Kartı</div>
+        <div class="kimlik-izgara">
+          <div>
+            <div class="kimlik-oge-etiket">Coğrafya ve İklim</div>
+            <div class="kimlik-oge-metin">{{ il.kimlik_karti.cografya_ve_iklim }}</div>
+          </div>
+          <div>
+            <div class="kimlik-oge-etiket">En İyi Mevsim</div>
+            <div class="kimlik-oge-metin">{{ il.kimlik_karti.en_iyi_mevsim }}</div>
+          </div>
+          <div style="grid-column: 1 / -1;">
+            <div class="kimlik-oge-etiket">Ulaşım Mantığı</div>
+            <div class="kimlik-oge-metin">{{ il.kimlik_karti.ulasim_mantigi }}</div>
+          </div>
+        </div>
+        <div class="etiket-seridi">
+          {% for etiket in il.kimlik_karti.one_cikan_kimlik %}
+          <span class="etiket-hap">{{ etiket }}</span>
+          {% endfor %}
+        </div>
+      </div>
+
+      <h3 class="alt-bolum-baslik" id="il-rota">Önerilen {{ il.onerilen_rota | length }} Günlük Rota</h3>
+      {% for rota in il.onerilen_rota %}
+      <div class="rota-karti">
+        <div class="rota-ust">
+          <span class="rota-gun-rozet">{{ rota.gun }}. Gün</span>
+          <span class="rota-baslik">{{ rota.baslik }}</span>
+        </div>
+        <div class="rota-duraklar">{{ rota.duraklar | join(' → ') }}</div>
+        <div class="rota-aciklama">{{ rota.aciklama }}</div>
+      </div>
+      {% endfor %}
+
+      <h3 class="alt-bolum-baslik" id="il-mutfak">{{ il.il_adi }} Mutfağından Seçkiler</h3>
+      {% for satir in il.mutfak_ozeti | batch(2) %}
+      <div class="kart-satiri {% if satir | length == 1 %}tekli{% endif %}">
+        {% for yemek in satir %}
+        <div class="lezzet-karti">
+          <div class="lezzet-ad">{{ yemek.ad }}</div>
+          <div class="lezzet-aciklama">{{ yemek.aciklama }}</div>
+        </div>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </section>
+
+    <!-- ==================== 4. İLÇE DOSYALARI ==================== -->
+    {% for oge in ilceler %}
+    {% set ilce = oge.veri %}
+    <section class="sayfa-bolumu ilce-bolumu" id="ilce-{{ ilce.ilce_slug }}">
+      <span class="gizli-string bolum-string">{{ ilce.ilce_adi }}</span>
+
+      <div class="ilce-ust-bar">
+        <div>
+          <div class="ilce-sira-etiket">İlçe Dosyası {{ "%02d" | format(loop.index) }} / {{ "%02d" | format(ilceler | length) }}</div>
+          <h2 class="ilce-baslik">{{ ilce.ilce_adi }}</h2>
+        </div>
+        <div class="ilce-sira-etiket">{{ il.il_adi }}</div>
+      </div>
+
+      <p class="ilce-spot">{{ ilce.spot }}</p>
+
+      {% if oge.gorseller %}
+      <div class="gorsel-izgara {% if oge.gorseller | length == 1 %}tek{% else %}cift{% endif %}">
+        {% for g in oge.gorseller[:2] %}
+        <figure class="gorsel-kutu">
+          <img src="{{ gorsel_on_ek }}/{{ g.islenmis_dosya }}" alt="{{ ilce.ilce_adi }} — Fotoğraf {{ loop.index }}">
+          <figcaption class="gorsel-alti">
+            {{ ilce.ilce_adi }} • Fotoğraf: {{ g.yazar }} ({{ g.lisans }})
+          </figcaption>
+        </figure>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      <div class="iki-sutun-metin">
+        {% for paragraf in ilce.genel_bakis.split('\n\n') %}
+          {% if paragraf.strip() %}
+          <p>{{ paragraf.strip() }}</p>
+          {% endif %}
+        {% endfor %}
+      </div>
+
+      <h3 class="alt-bolum-baslik">Görülecek Yerler</h3>
+      {% for satir in ilce.gorulecek_yerler | batch(2) %}
+      <div class="kart-satiri {% if satir | length == 1 %}tekli{% endif %}">
+        {% for mekan in satir %}
+        <article class="mekan-karti">
+          <div class="mekan-ust">
+            <div class="mekan-ad">{{ mekan.ad }}</div>
+            <span class="kategori-rozet">{{ mekan.kategori }}</span>
+          </div>
+          <p class="mekan-aciklama">{{ mekan.aciklama }}</p>
+        </article>
+        {% endfor %}
+      </div>
+      {% endfor %}
+
+      <h3 class="alt-bolum-baslik">Yöresel Lezzetler</h3>
+      {% for satir in ilce.yoresel_lezzetler | batch(2) %}
+      <div class="kart-satiri {% if satir | length == 1 %}tekli{% endif %}">
+        {% for lezzet in satir %}
+        <div class="lezzet-karti">
+          <div class="lezzet-ad">{{ lezzet.ad }}</div>
+          <div class="lezzet-aciklama">{{ lezzet.aciklama }}</div>
+        </div>
+        {% endfor %}
+      </div>
+      {% endfor %}
+
+      <aside class="notlar-paneli">
+        <div class="notlar-paneli-baslik">Ziyaretçi Notları — {{ ilce.ilce_adi }}</div>
+        <div class="notlar-izgara">
+          <div>
+            <div class="not-etiket">İdeal Mevsim</div>
+            <div class="not-metin">{{ ilce.ziyaret_notlari.ideal_mevsim }}</div>
+          </div>
+          <div>
+            <div class="not-etiket">Ulaşım</div>
+            <div class="not-metin">{{ ilce.ziyaret_notlari.ulasim_notu }}</div>
+          </div>
+          <div>
+            <div class="not-etiket">Kültürel İpucu</div>
+            <div class="not-metin">{{ ilce.ziyaret_notlari.kulturel_ipucu }}</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+    {% endfor %}
+
+    <!-- ==================== 5. FOTOĞRAF KÜNYESİ VE LİSANSLAR ==================== -->
+    <section class="sayfa-bolumu kunye-sayfasi" id="fotograf-kunyesi">
+      <span class="gizli-string bolum-string">FOTOĞRAF KÜNYESİ</span>
+      <div class="ust-etiket">Açık Lisans Atıf Listesi</div>
+      <h2 class="bolum-ana-baslik">Fotoğraf Künyesi ve Lisanslar</h2>
+      <div class="ince-cizgi"></div>
+      <p class="kunye-aciklama">
+        Bu rehberde yer alan tüm görseller Wikimedia Commons üzerinden açık lisans koşullarıyla (Creative Commons / Kamu Malı) temin edilmiş, baskı kalitesi için yeniden boyutlandırılmıştır.
+      </p>
+
+      <table class="kunye-tablo">
+        <thead>
+          <tr>
+            <th style="width: 18%;">Bölüm</th>
+            <th style="width: 34%;">Kaynak Dosya</th>
+            <th style="width: 28%;">Fotoğrafçı / Hak Sahibi</th>
+            <th style="width: 20%;">Lisans</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for k in kunyeler %}
+          <tr>
+            <td><strong>{{ k.hedef_etiket }}</strong></td>
+            <td>{{ k.kaynak_dosya | replace('File:', '') }}</td>
+            <td>{{ k.yazar }}</td>
+            <td>{{ k.lisans }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </section>
+
+  </div>
+</body>
+</html>

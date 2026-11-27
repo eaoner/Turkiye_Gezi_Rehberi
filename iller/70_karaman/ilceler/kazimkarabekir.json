@@ -1,0 +1,63 @@
+{
+  "plaka": "70",
+  "il_adi": "Karaman",
+  "ilce_adi": "Kazımkarabekir",
+  "ilce_slug": "kazimkarabekir",
+  "ilce_qid": "Q1866092",
+  "spot": "Karamanoğulları döneminden miras kalan anıtsal taş eserleri ve Millî Mücadele kahramanı Kâzım Karabekir Paşa'nın tarihi mirasıyla İç Anadolu bozkırında köklü bir ilçe.",
+  "genel_bakis": "Tarihi kaynaklarda Gaferiyat adıyla anılan Kazımkarabekir, Karaman ile Konya arasındaki verimli ova düzlüğünün güney ucunda yer alır. Selçuklu ve Karamanoğulları dönemlerinde stratejik bir geçiş noktası olan yerleşim, adını Kurtuluş Savaşı komutanlarından Kâzım Karabekir Paşa'nın ailesinin bu topraklara dayanan köklerinden almıştır. Tipik İç Anadolu bozkır ikliminin hâkim olduğu ilçe, geniş tarım arazileri ve sade mimari yapısıyla sakin bir yerleşim kimliği sergiler.\n\nİlçe merkezinde Karamanoğulları mimarisini yansıtan kesme taş camiler, geçmiş medeniyetlerin izlerini taşıyan höyükler ve Kâzım Karabekir Paşa'nın hatırasına adanmış anıtsal alanlar yer alır. Günübirlik kültür turları için Karaman merkezden kolayca ulaşılabilen Kazımkarabekir, İç Anadolu'nun tarihî taş işçiliğini ve kırsal geleneklerini gözlemlemek isteyen gezginler için özgün bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kazımkarabekir Ulu Cami",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karamanoğulları devrinde inşa edilen yapı, Nevruzoğlu Camii veya Büyük Cami adıyla da bilinir. Kesme taş mimarisi, ahşap işçiliği ve dönemin üslubunu taşıyan detaylarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Kazimkarabekir Ulu Camii Karaman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eminettin Cami",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki tarihi ibadethanelerden biri olan yapı, Selçuklu ve Karamanoğulları geçiş döneminin yalın taş mimarisini günümüze aktarır.",
+      "gorsel_arama_terimi": "Kazimkarabekir Eminettin Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kâzım Karabekir Paşa Anıtı ve Parkı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İstiklal Mücadelesi kahramanı Kâzım Karabekir Paşa'nın anısını yaşatmak üzere düzenlenen açık alan, heykeltıraş Tankut Öktem imzalı anıt heykele ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Kazim Karabekir Aniti Karaman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarp Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe sınırları içerisinde yer alan arkeolojik sit alanı, bölgedeki ilk yerleşim katmanlarına dair önemli ipuçları barındıran kadim bir höyüktür.",
+      "gorsel_arama_terimi": "Sarp Hoyuk Karaman",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Calla",
+      "aciklama": "Güveç kaplarda kuzu eti, patlıcan, biber ve domatesin ağır ateşte pişirilmesiyle hazırlanan geleneksel Karaman fırın yemeği."
+    },
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, tahin, domates ve yöresel yeşilliklerle hazırlanan, soğuk servis edilen özgün bir lezzet."
+    },
+    {
+      "ad": "Arabaşı Çorbası",
+      "aciklama": "Tavuk eti ve acı biberle kaynatılan sıcak çorbanın, özel kıvamlı soğuk hamur eşliğinde tüketildiği kış yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bozkır sıcağına yakalanmadan tarihi yapıları ve açık alanları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Karaman il merkezine yaklaşık 25 kilometre mesafede bulunan ilçeye Konya-Karaman kara yolu üzerinden düzenli minibüslerle ulaşılabilir.",
+    "kulturel_ipucu": "İlçenin tarihi adı olan Gaferiyat mirasını ve Kâzım Karabekir Paşa ile ilgili anma etkinliklerini takip etmek geziye derinlik katar."
+  },
+  "gorsel_arama_terimleri": [
+    "Kazimkarabekir Ulu Camii Karaman",
+    "Kazim Karabekir Aniti Karaman",
+    "Kazimkarabekir Eminettin Camii"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "plaka": "70",
+  "il_adi": "Karaman",
+  "ilce_adi": "Ayrancı",
+  "ilce_slug": "ayranci",
+  "ilce_qid": "Q1958426",
+  "spot": "Konya Kapalı Havzası'nın güneydoğu eşiğinde uzanan Ayrancı, tarihi baraj gölü, koyun yetiştiriciliği ve kadim bozkır kültürüyle öne çıkar.",
+  "genel_bakis": "Ayrancı, İç Anadolu Bölgesi'nin güney ucunda, Toros Dağları'nın kuzey yamaçları ile Konya Ovası'nın kesiştiği geniş bozkır düzlüğünde yer alır. Tarih boyunca Hitit, Roma, Bizans ve Selçuklu hâkimiyetine sahne olan bölge, Karaman ile Ereğli arasındaki ulaşım hattında önemli bir kırsal yerleşim noktasıdır. Geniş otlakları ve yarı kurak iklimi, ilçede geleneksel küçükbaş hayvancılığı temel geçim kaynağı haline getirmiştir.\n\nİlçe topraklarında kurulan ve Cumhuriyet döneminin ilk sulama projelerinden biri olan Ayrancı Barajı, çevresindeki tarımsal üretimi beslerken bozkır peyzajına zengin bir sulak alan çeşitliliği kazandırır. Zengin yerel lezzetleri, yayla dokusu ve köklü gelenekleri barındıran yerleşim, İç Anadolu'nun sakin ve karakteristik bozkır yaşamını yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ayrancı Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hilam Çayı üzerinde sulama amacıyla inşa edilmiş olan baraj, çevresindeki söğüt ağaçları ve sulak alan ekosistemiyle geniş bozkır ortasında sakin bir mola noktası oluşturur.",
+      "gorsel_arama_terimi": "Ayrancı Barajı Karaman",
+      "wikidata_qid": "Q1089288"
+    },
+    {
+      "ad": "Ayrancı Tarihi Tren İstasyonu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bağdat Demiryolu hattının önemli duraklarından biri olarak inşa edilen tarihi istasyon yapısı, erken yirminci yüzyıl demiryolu mimarisinin taş işçiliğini günümüze taşır.",
+      "gorsel_arama_terimi": "Ayrancı Tren İstasyonu Karaman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Divle Yaylası ve Mağara Bölgesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güneyindeki yüksek platoda yer alan bölge, meşhur tulum peynirinin olgunlaştırıldığı doğal soğuk hava mağaraları ve serin yayla havasıyla bilinir.",
+      "gorsel_arama_terimi": "Divle Karaman",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Divle Obruk Peyniri",
+      "aciklama": "Koyun ve keçi sütünden yapılarak kuzu derisine basılan, doğal obruk mağaralarında olgunlaşırken yüzeyi kırmızı küfle kaplanan tescilli bir peynirdir."
+    },
+    {
+      "ad": "Ayrancı Koyun Kavurması",
+      "aciklama": "Bölgenin zengin otlaklarında beslenen koyun etiyle bakır kazanlarda kendi yağı ve tuzuyla ağır ateşte pişirilen geleneksel et yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bozkırın serin rüzgârları ve ılık gündüz hava koşulları eşliğinde bölgeyi ziyaret etmek için en uygun dönemdir.",
+    "ulasim_notu": "Karaman il merkezine yaklaşık 45 kilometre mesafede bulunan ilçeye Konya-Ereğli karayolu üzerinden veya düzenli çalışan ilçe minibüsleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Yörede asırlardır süregelen yaylacılık ve koyun kırkım gelenekleri, sonbahar aylarında obruklardan peynir çıkarma törenleriyle renkli bir kültürel döngüye dönüşür."
+  },
+  "gorsel_arama_terimleri": [
+    "Ayrancı Barajı",
+    "Ayrancı Karaman",
+    "Divle obruk peyniri",
+    "Ayrancı tren istasyonu"
+  ]
+}

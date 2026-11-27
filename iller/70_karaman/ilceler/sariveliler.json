@@ -1,0 +1,64 @@
+{
+  "plaka": "70",
+  "il_adi": "Karaman",
+  "ilce_adi": "Sarıveliler",
+  "ilce_slug": "sariveliler",
+  "ilce_qid": "Q1866949",
+  "spot": "Toros Dağları'nın sarp dorukları ile Taşeli Platosu'nun kesişiminde yer alan Sarıveliler, köklü yayla kültürü ve Selçuklu mirasıyla öne çıkar.",
+  "genel_bakis": "Karaman'ın güneybatı ucunda, Taşeli Platosu'nun yüksek vadilerinde konumlanan Sarıveliler, engebeli coğrafyası ve bozulmamış doğasıyla Orta Toroslar'ın karakteristik yerleşimlerindendir. İlçe merkezi ve bağlı köyleri, kireç taşı kayalıklar arasına kurulmuş olup yüzyıllar boyunca Akdeniz ile İç Anadolu arasındaki yaylacılık yollarının önemli konaklama noktaları arasında bulunmuştur. Bölgenin sarp dağ silsileleri, temiz su kaynakları ve zengin orman örtüsü, geleneksel yaşam tarzının günümüzde de korunmasına zemin hazırlamıştır.\n\nİlçenin tarihi dokusu, Selçuklu ve Karamanoğulları dönemlerine uzanan mimari kalıntılar ile antik çağlardan devralınan kaya mezarlarının izlerini taşır. Yüksek rakımlı Barcın Yaylası gibi alanlar asırlık göçebe kültürünün izlerini yaşatırken, Göksu Vadisi havzasındaki derin yarıklar ve doğal mağaralar coğrafyanın jeolojik zenginliğini sergiler. Tarımsal üretimde meşhur sarı kirazı ve ceviz yetiştiriciliğiyle tanınan Sarıveliler, sakin dağ yerleşimi karakteriyle dingin bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Hacı Salih Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve Selçuklu devrine tarihlenen yapı, moloz taş işçiliği ve ahşap tavan konstrüksiyonuyla bölgenin en eski ibadethanelerindendir. Özgün mimari unsurlarını günümüze kadar korumuştur.",
+      "gorsel_arama_terimi": "Sarıveliler Hacı Salih Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Barcın Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toros Dağları'nın iki bin metreyi aşan doruklarında uzanan yayla, gür su kaynakları, geniş çayırları ve asırlık Yörük yaylacılık geleneğiyle Taşeli Platosu'nun en önemli pastoral yaşam alanlarından biridir.",
+      "gorsel_arama_terimi": "Barcın Yaylası Karaman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göktepe Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Göktepe beldesi çevresindeki sarp kireç taşı kayalıklara oyulmuş Roma ve Bizans devirlerine ait kaya mezarları ve nişler, bölgenin antik dönemdeki dağ yerleşim dokusunu yansıtır.",
+      "gorsel_arama_terimi": "Göktepe Kaya Mezarları Sarıveliler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeşildirek Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan doğal sit alanı statüsündeki mağara, karstik kalker katmanları içerisinde gelişmiş sarkıt ve dikit oluşumlarıyla jeolojik açıdan önem taşır.",
+      "gorsel_arama_terimi": "Yeşildirek Mağarası Sarıveliler",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sarıveliler Kirazı",
+      "aciklama": "Taşeli Platosu'nun yüksek rakımı, sert iklimi ve tertemiz su kaynakları sayesinde aromatik lezzeti ve diri sert dokusuyla öne çıkan tescilli meyve."
+    },
+    {
+      "ad": "Taşeli Batırığı",
+      "aciklama": "İnce bulgur, dövülmüş ceviz içi, domates kurusu ve taze baharatların harmanlanıp soğuk su ile açılarak tüketildiği serinletici yöre aşı."
+    },
+    {
+      "ad": "Yayla Tandır Ekmeği",
+      "aciklama": "Yöre köylerinde geleneksel toprak tandırlarda meşe odunu ateşiyle pişirilen, uzun süre tazeliğini muhafaza eden kabarık ve gevrek köy ekmeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Haziran ve eylül ayları arasındaki dönem; yüksek rakımlı yaylaların yeşerdiği, kiraz hasadının yapıldığı ve dağ yollarının tamamen açık olduğu en uygun zamandır.",
+    "ulasim_notu": "Karaman veya Alanya yönünden Ermenek güzergâhı üzerinden asfalt dağ yollarıyla ulaşılır; keskin virajlar ve dik rampalar nedeniyle dikkatli sürüş gerektirir.",
+    "kulturel_ipucu": "Bölgede yüzyıllardır süregelen Yörük yaylacılık kültürü canlılığını korumakta olup, Barcın Yaylası'nda geleneksel yayla çadırları ve keçi peyniri üretimi gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sarıveliler genel görünüm Karaman",
+    "Barcın Yaylası Karaman",
+    "Hacı Salih Camii Sarıveliler",
+    "Göktepe Sarıveliler Karaman"
+  ]
+}

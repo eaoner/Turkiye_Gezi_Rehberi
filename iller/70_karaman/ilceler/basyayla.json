@@ -1,0 +1,63 @@
+{
+  "plaka": "70",
+  "il_adi": "Karaman",
+  "ilce_adi": "Başyayla",
+  "ilce_slug": "basyayla",
+  "ilce_qid": "Q4040233",
+  "spot": "Toros Dağları'nın Taşeli Platosu'ndaki dik yamaçlarında yer alan Başyayla, Lauzados Antik Kenti kaya mezarları ve zengin yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Başyayla, Karaman il merkezinin güneybatısında, Orta Toroslar'ın Taşeli Platosu üzerinde yaklaşık 1350 metre rakımda kurulmuş dağlık bir ilçedir. Tarih boyunca Başköy ve Kirazlıyayla (Lafsa) yerleşimlerinin birleşimiyle gelişen ilçe, antik çağlarda Isauria Dekapolis birliğine dahil olan Lauzados kentine ev sahipliği yapmıştır. Aktepe çevresindeki sarp kayalıklara oyulmuş nekropol alanları ve aslan kabartmalı mezar kapakları, yörenin köklü Roma ve Bizans geçmişine tanıklık eder.\n\nİlçenin dik yamaçlarla çevrili coğrafyası, zengin su kaynakları ve yüksek rakımlı vadileri sayesinde verimli meyvecilik ile arıcılık faaliyetlerine imkan tanır. Başyayla ve Düğünözü gibi geniş yaylalar, geleneksel Yörük yaşamının konargöçer izlerini günümüze taşır. Derin vadiler boyunca uzanan patikalar ve bozulmamış karstik kanyonlar, doğa yürüyüşü ve kültür meraklıları için sakin bir dağ rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Lauzados Antik Kenti ve Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Kirazlıyayla mevkisindeki Aktepe kayalıklarında yer alan Isauria kentine ait kalıntılardır. Sarp kayalıklara oyulmuş tapınak cepheli mezar odaları ve aslan figürlü taş kapaklar kentin zengin nekropolünü oluşturur.",
+      "gorsel_arama_terimi": "Lauzados Antik Kenti kaya mezarları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cehennemdere Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırları boyunca uzanan dik ve sarp kayalık kanyon yapısıyla bilinen vadi, karstik jeolojisi ve yürüyüş parkurlarıyla Taşeli coğrafyasının doğal dokusunu yansıtır.",
+      "gorsel_arama_terimi": "Başyayla Cehennemdere Vadisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Düğünözü Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toros Dağları'nın yüksek kotlarında yer alan yayla, yaz aylarında geleneksel hayvancılık faaliyetlerine ev sahipliği yapar. Pınarları ve açık otlaklarıyla dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Başyayla Düğünözü Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hisarönü ve Söğütçük Mesire Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Gür pınarların ve çam ağaçlarının çevrelediği vadi yamacında yer alan dinlenme alanıdır. Yüksek rakımdan vadi manzarasını izleme olanağı sağlar.",
+      "gorsel_arama_terimi": "Başyayla Hisarönü mesire yeri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Başyayla Karın Kaymağı",
+      "aciklama": "Yüksek yaylalarda otlayan hayvanların sütünden elde edilen ve geleneksel yöntemlerle hayvan işkembesinde olgunlaştırılan tescilli coğrafi işaretli süt ürünüdür."
+    },
+    {
+      "ad": "Başyayla Çiçek Balı",
+      "aciklama": "Toros Dağları'nın binbir çeşit kır çiçeği ve kekik florasından yüksek rakımda üretilen aromatik yayla balıdır."
+    },
+    {
+      "ad": "Taşeli Arabaşı",
+      "aciklama": "Özel olarak hazırlanan soğuk hamurun, sıcak ve baharatlı tavuk suyu çorbasıyla çiğnenmeden yutulmasıyla tüketilen köklü kış yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arası; özellikle kiraz hasadının yapıldığı ve yaylaların canlandığı temmuz dönemi en uygun zamandır.",
+    "ulasim_notu": "Ermenek veya Sarıveliler üzerinden virajlı dağ yollarıyla ulaşılır. Kış şartlarında yüksek geçitlerde kar lastiği ve zincir gereklidir.",
+    "kulturel_ipucu": "Temmuz başında düzenlenen geleneksel kiraz etkinliklerinde yöresel yayla kültürü ve halk oyunları yakından gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Lauzados kaya mezarları",
+    "Başyayla Taşeli manzarası",
+    "Başyayla yaylaları Karaman"
+  ]
+}

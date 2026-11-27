@@ -1,0 +1,75 @@
+{
+  "plaka": "70",
+  "il_adi": "Karaman",
+  "ilce_adi": "Karaman (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2625002",
+  "spot": "Karamanoğulları Beyliği'nin başkenti, Türk dil fermanının yazıldığı kadim kültür merkezi ve zengin taş mimarisi mirası.",
+  "genel_bakis": "Orta Anadolu'nun güneyinde Toroslar'ın kuzey eteklerine yaslanan Karaman Merkez, köklü geçmişiyle beylikler devrinin en önemli merkezlerinden biridir. Karamanoğlu Mehmet Bey'in Türkçeyi resmi dil ilan ettiği bu tarihi coğrafya, medreseleri, anıtsal camileri ve taş işçiliğiyle dikkat çeken mimari mirasa ev sahipliği yapar. Kent dokusunda Selçuklu ve Karamanoğulları döneminden intikal eden çok sayıda anıt eser zamana meydan okumaktadır.\n\nMerkez sınırları içerisinde Karadağ volkanik kütlesi üzerindeki erken Hristiyanlık devri kalıntıları, Taşkale Tahıl Ambarları ve Manazan Mağaraları gibi sıradışı kültürel varlıklar bir arada yer alır. Ovanın tarımsal bereketi, Toroslar'dan esen yayla havası ve köklü tasavvuf geleneği, kentin kültürel ve coğrafi kimliğini şekillendiren temel unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karaman Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kent merkezindeki höyük üzerinde yükselen iç kale, 11. yüzyıl sonlarında inşa edilmiş olup Selçuklu ve Karamanoğulları dönemlerinde kapsamlı onarımlar görmüştür. Burçları ve taş sur duvarlarıyla kentin silüetine hakim durumdadır.",
+      "gorsel_arama_terimi": "Karaman Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hatuniye Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1382 yılında Karamanoğlu Alaeddin Bey'in eşi Nefise Sultan tarafından yaptırılan açık avlulu medrese, geometrik motifli anıtsal taçkapısı ve zarif taş oymacılığıyla beylik dönemi sanatının seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Hatuniye Medresesi Karaman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aktekke (Mader-i Mevlâna) Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mevlâna Celâleddîn-i Rûmî'nin annesi Mümine Hatun ve yakınlarının kabirlerinin yer aldığı külliye, Karamanoğlu Alaeddin Ali Bey devrinde 1370 yılında inşa edilmiştir. Manevi atmosferi ve taş kubbesiyle kentin kalbidir.",
+      "gorsel_arama_terimi": "Aktekke Camii Karaman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Taşkale Tahıl Ambarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Merkeze bağlı Taşkale köyünde dik kireçtaşı kaya kütlesine oyulmuş 250'den fazla ambar hücresi, tahılları doğal nem ve sıcaklık dengesinde bozulmadan yıllarca muhafaza eden eşsiz bir geleneksel depolama mimarisidir.",
+      "gorsel_arama_terimi": "Taşkale Tahıl Ambarları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Manazan Mağaraları",
+      "kategori": "Antik Kent",
+      "aciklama": "Yeşildere Vadisi'nde yüksek kireçtaşı kayalıklara oyulmuş beş katlı yerleşim kompleksi, Bizans devrinde güvenlik ve sığınma amacıyla kullanılmış kiliseler, galeriler ve mezar odalarından oluşur.",
+      "gorsel_arama_terimi": "Manazan Mağaraları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Calla",
+      "aciklama": "Toprak güveçte kuzu eti, patlıcan, sarımsak ve tereyağı ile fırında uzun süre ağır ağır pişirilen geleneksel Karaman güveci."
+    },
+    {
+      "ad": "Arabaşı",
+      "aciklama": "Kış aylarında tavuk veya av eti suyuyla hazırlanan acılı sıcak çorba ile çiğnenmeden yutulan özel soğuk hamurun birleştiği ritüel lezzet."
+    },
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, kavrulmuş yer fıstığı, tahin, domates ve baharatlarla soğuk su katılarak hazırlanan ferahlatıcı yöresel çorba benzeri yemek."
+    },
+    {
+      "ad": "Guymak",
+      "aciklama": "Krema, un ve şerbetin ocak üzerinde özenle kavrulmasıyla hazırlanan, üzerine ceviz serpilerek sıcak sunulan köklü beylik tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ile sonbahar dönemi (eylül-ekim), Karadağ eteklerini ve açık hava tarihi yapılarını gezmek için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "Konya üzerinden yüksek hızlı tren bağlantısı ile demiryoluyla veya karayoluyla doğrudan ulaşım sağlanır. Çevre köylerdeki vadilere ve Taşkale'ye giden asfalt yollar mevcuttur.",
+    "kulturel_ipucu": "Kent merkezinde Türk dili tarihine adanmış kitabeler incelenebilir; Taş Medrese ve müze kompleksindeki beylikler devri taş ve ahşap işçilikleri mutlaka yakından görülmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karaman Kalesi",
+    "Hatuniye Medresesi Karaman",
+    "Aktekke Camii Karaman",
+    "Taşkale Tahıl Ambarları"
+  ]
+}

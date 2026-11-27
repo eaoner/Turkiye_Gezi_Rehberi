@@ -1,0 +1,90 @@
+{
+  "plaka": "70",
+  "il_adi": "Karaman",
+  "il_slug": "karaman",
+  "il_qid": "Q482975",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Türk Dilinin Başkenti ve Torosların Kadim Geçidi",
+  "kapak_alt_baslik": "Karamanoğulları mirası anıtsal yapılar, kaya yerleşimleri ve derin vadilerle şekillenen tarih",
+  "kapak_gorsel_sorgulari": [
+    "Karaman Castle",
+    "Hatuniye Medresesi Karaman",
+    "Taskale grain silos",
+    "Manazan Caves"
+  ],
+  "editoryal_giris": "İç Anadolu düzlüklerinin Toros Dağları'nın dik yamaçlarıyla buluştuğu eşikte kurulan Karaman, Karamanoğlu Beyliği'nin siyasi ve kültürel merkezliğini üstlenmiş köklü bir yerleşimdir. Karamanoğlu Mehmet Bey'in Türkçeyi resmi dil ilan ettiği topraklar, tarih boyunca Orta Anadolu ile Akdeniz arasındaki kilit geçitleri denetlemiştir. Kent merkezinde Selçuklu ve Karamanoğlu dönemlerinin taş işçiliğini sergileyen Hatuniye Medresesi, Aktekke Camii ve heybetli Karaman Kalesi yükselirken, kırsal kesimde volkanik Karadağ kütlesi üzerindeki erken Hristiyanlık mirası Binbirkilise kalıntıları bozkır ufkunu belirler.\n\nKentin coğrafi çeşitliliği, Taşkale'deki tüf kayalara oyulmuş çok katlı tahıl ambarları ve Manazan Mağaraları gibi sıradışı yerleşim dokularında somutlaşır. Güneyde Torosların arasına sokulan Taşeli Platosu ve Göksu Vadisi boyunca uzanan Ermenek havzası ise sarp kayalıklara yaslanan Tol Medrese ve baraj gölü manzaralarıyla Karaman'ın dağlık kimliğini gözler önüne serer. Kervansaraylar, köklü tasavvuf hafızası ve zengin bozkır mutfağıyla Karaman, Anadolu tarihinin en özgün sayfalarından birini temsil eder.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Kuzeyinde geniş Konya Ovası uzantıları, güneyinde ise Taşeli Platosu ve engebeli Toros Dağları yer alır. Karasal iklim etkilidir; kışlar soğuk ve yağışlı, yazlar sıcak ve kurak geçer. Göksu Vadisi mikroklima özellikleri taşır.",
+    "en_iyi_mevsim": "Tarihi yapıları, kanyonları ve açık hava ören yerlerini gezmek için mayıs-haziran ile eylül-ekim ayları idealdir.",
+    "ulasim_mantigi": "Konya üzerinden yüksek hızlı tren ve karayolu bağlantılarıyla kente rahatça ulaşılır. Ermenek ve Toros dağ köylerine virajlı fakat manzaralı dağ yollarıyla geçilir.",
+    "one_cikan_kimlik": [
+      "Türk dili başkenti",
+      "Karamanoğlu mimarisi",
+      "Kaya tahıl ambarları",
+      "Toros vadileri",
+      "Binbirkilise kalıntıları"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Kent Merkezi ve Karamanoğlu Eserleri",
+      "duraklar": [
+        "Karaman Kalesi",
+        "Hatuniye Medresesi",
+        "Aktekke Camii",
+        "Yunus Emre Camii ve Türbesi"
+      ],
+      "aciklama": "Günün ilk bölümünde kentin savunma kalesi ve çevresindeki tarihi doku gezilir. Ardından Selçuklu ve Karamanoğlu taş bezemeleriyle ünlü Hatuniye Medresesi ile Mevlâna'nın annesi Mümine Hatun'un kabrinin bulunduğu Aktekke Camii ziyaret edilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kaya Yerleşimleri ve Karadağ Kalıntıları",
+      "duraklar": [
+        "Taşkale Tahıl Ambarları",
+        "Manazan Mağaraları",
+        "İncesu Mağarası",
+        "Binbirkilise"
+      ],
+      "aciklama": "Kireçtaşı ve tüf yamaçlara dikey biçimde oyulmuş yüzlerce yıllık Taşkale Tahıl Ambarları incelenir. Ardından katlı kaya yerleşimi Manazan Mağaraları ve sarkıtlarıyla bilinen İncesu Mağarası geçilerek Karadağ eteklerindeki Binbirkilise ören yerine ulaşılır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Toros Geçitleri ve Ermenek Havzası",
+      "duraklar": [
+        "Tol Medrese",
+        "Ermenek Kalesi çevresi",
+        "Ermenek Turkuaz Baraj Gölü",
+        "Zeyve Pazarı tarihi alanı"
+      ],
+      "aciklama": "Güney hattına inilerek Taşeli Platosu'nun tarihi merkezi Ermenek'te Karamanoğulları yapısı Tol Medrese görülür. Turkuaz baraj gölü kıyıları ve asırlık çınarların altındaki geleneksel su değirmenleriyle bilinen Zeyve Pazarı vadisi gezilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Calla",
+      "aciklama": "Güveç kaplarda kuzu eti, patlıcan, sarımsak ve tereyağı ile fırınlanarak ağır ağır pişirilen kentin imza yemeğidir."
+    },
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, kavrulmuş yer fıstığı veya susam, domates salçası ve taze yeşilliklerle yoğrulan soğuk sulu ya da sıkma hazırlanan bir lezzettir."
+    },
+    {
+      "ad": "Arabaşı",
+      "aciklama": "Özel olarak pişirilen ve çiğnenmeden yutulan soğuk hamur eşliğinde sıcak, acılı ve tavuklu et suyu çorbası olarak sunulur."
+    },
+    {
+      "ad": "Zülbiye",
+      "aciklama": "Bol arpacık soğanı, parça kuzu eti ve nohutla güveçte kısık ateşte pişirilen klasik bir tencere yemeğidir."
+    },
+    {
+      "ad": "Ermenek Helvası",
+      "aciklama": "Yöreye özgü üzüm pekmezi ve tahin kullanılarak katkısız biçimde dövülerek üretilen köklü bir tatlıdır."
+    },
+    {
+      "ad": "Karaman Koyun Peyniri",
+      "aciklama": "Karadağ ve Taşeli yaylalarında otlayan koyunların sütünden yapılan, geleneksel yöntemlerle dinlendirilen tuzlu ve sert bir peynirdir."
+    }
+  ],
+  "editoryal_not": "Taşeli Platosu ve Ermenek yönündeki dağ yollarında kış ve erken ilkbaharda hava koşulları sertleşebilir. Karadağ ve Binbirkilise çevresinde arazi yürüyüşleri için uygun tabanlı ayakkabı tercih edilmesi önerilir."
+}

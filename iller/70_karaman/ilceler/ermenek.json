@@ -1,0 +1,71 @@
+{
+  "plaka": "70",
+  "il_adi": "Karaman",
+  "ilce_adi": "Ermenek",
+  "ilce_slug": "ermenek",
+  "ilce_qid": "Q2432620",
+  "spot": "Toros Dağları'nın dik yamaçlarında kurulu Ermenek, Karamanoğulları Beyliği'nin köklü mirasını barındıran anıtsal yapıları ve turkuaz baraj gölüyle Taşeli Platosu'nun tarihi merkezidir.",
+  "genel_bakis": "Ermenek, Orta Toroslar'ın güney yamaçlarında, Göksu Nehri'nin kollarından biri olan Ermenek Çayı vadisi üzerinde kuruludur. Antik çağda İsauria bölgesinin önemli merkezlerinden biri olan kent, Orta Çağ'da Karamanoğulları Beyliği'nin ilk başkenti ve ana idari üslerinden biri olmuştur. Dik bir kayalık yamaca kademeli olarak inşa edilen yerleşim dokusu, geleneksel ahşap hatıllı taş evleri ve dar sokaklarıyla bölgenin zorlu coğrafyasına uyum sağlayan özgün bir kentsel yerleşim karakteri sergiler.\n\nİlçede beylikler döneminden günümüze ulaşan Tol Medrese ve Ermenek Ulu Camii, Anadolu Selçuklu ve Karamanoğulları mimarisinin taş işçiliğindeki yetkinliğini yansıtır. İlçenin eteklerinde uzanan Ermenek Baraj Gölü ise kanyon topoğrafyasıyla çevrili turkuaz sularıyla bölgenin hidrolojik ve görsel omurgasını meydana getirir. Çevredeki sarp vadiler, ardıç ve çam ormanlarıyla kaplı Taşeli yaylaları, Akdeniz iklimi ile İç Anadolu karasal ikliminin kesiştiği mikroklimal bir ekosisteme ev sahipliği yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tol Medrese",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1339 yılında Karamanoğulları döneminde Emir Musa Bey tarafından yaptırılan açık avlulu ve iki eyvanlı medrese, kesme taş mimarisi ve revaklı avlusuyla devrin eğitim mirasını yaşatır.",
+      "gorsel_arama_terimi": "Ermenek Tol Medrese",
+      "wikidata_qid": "Q6018318"
+    },
+    {
+      "ad": "Ermenek Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1302 yılında Karamanoğlu Mahmud Bey tarafından inşa ettirilen yapı, devşirme antik sütunları, ahşap tavan kirişleri ve ceviz oyma kapı kanatlarıyla beylikler devri mimarisinin seçkin bir örneğidir.",
+      "gorsel_arama_terimi": "Ermenek Ulu Camii",
+      "wikidata_qid": "Q28827725"
+    },
+    {
+      "ad": "Ermenek Kalesi (Firan Kalesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şehre tepeden bakan sarp kayalık sırt üzerine kurulu kale, antik çağlardan itibaren gözetleme ve savunma amacıyla kullanılmış olup tabii kaya mağaraları ve sığınaklarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Ermenek Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ermenek Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Göksu Havzası üzerinde kanyon vadilerinin sular altında kalmasıyla oluşan baraj gölü, dik kaya duvarları ve turkuaz renkli su yüzeyiyle Taşeli coğrafyasının en büyük tatlı su alanıdır.",
+      "gorsel_arama_terimi": "Ermenek Baraj Gölü",
+      "wikidata_qid": "Q1371077"
+    },
+    {
+      "ad": "Zeyve Pazarı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçeye bağlı İkizçınar ve Yaylapazarı köyleri civarında asırlık çınar ağaçları ile su değirmenleri arasına yayılan alan, yüzlerce yıllık pazar ve buluşma geleneğini sürdürür.",
+      "gorsel_arama_terimi": "Zeyve Pazarı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ermenek Helvası",
+      "aciklama": "Taşeli Platosu'nda yetiştirilen üzümlerden elde edilen pekmez, susam tahini ve çöven suyunun bakır kazanlarda kaynatılarak dövülmesiyle hazırlanan köklü bir kış helvasıdır."
+    },
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, kavrulmuş yer fıstığı veya susam ezmesi, kurutulmuş domates ve taze yeşilliklerle yoğrulup soğuk suyla sulandırılarak tüketilen yöresel bir yemektir."
+    },
+    {
+      "ad": "Ermenek Tarhanası",
+      "aciklama": "Dövme buğday, yoğurt ve nane karışımının güneşte kurutulmasıyla yapılan, kış aylarında çorba olarak pişirilen geleneksel bir besindir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık coğrafyada vadilerin ve tarihi alanların rahat gezilebilmesi için nisan sonundan ekim ayına kadar olan dönem en uygun zamandır.",
+    "ulasim_notu": "İlçeye Karaman merkezden, Konya'dan veya Mut üzerinden Toros Dağları'nı aşan virajlı ve yüksek irtifalı karayolu bağlantılarıyla ulaşılır.",
+    "kulturel_ipucu": "Tarihi Tol Medrese ve Ulu Camii çevresindeki eski Ermenek sokaklarında geleneksel ahşap hatıllı sivil mimari örnekleri bir arada görülebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ermenek Tol Medrese",
+    "Ermenek Baraj Gölü",
+    "Ermenek Ulu Camii",
+    "Ermenek genel görünüm"
+  ]
+}

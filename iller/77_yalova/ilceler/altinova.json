@@ -1,0 +1,52 @@
+{
+  "plaka": "77",
+  "il_adi": "Yalova",
+  "ilce_adi": "Altınova",
+  "ilce_slug": "altinova",
+  "ilce_qid": "Q49100567",
+  "spot": "İzmit Körfezi'nin güney kıyısında uzanan Altınova; Hersek Lagünü'nün zengin ekosistemi, Osmanlı mirası anıtsal Hersekzade Ahmet Paşa Külliyesi ve bereketli süs bitkisi tarımıyla dikkat çeken bir kıyı yerleşimidir.",
+  "genel_bakis": "Altınova, Yalova ilinin doğusunda, İzmit Körfezi'nin Marmara Denizi ile birleştiği stratejik kıyı şeridinde yer alır. Tarih boyunca doğu ile batıyı bağlayan kervan yollarının ve deniz geçişlerinin kavşağında bulunan ilçe, Hersek Dili üzerindeki konumuyla Osmanlı döneminde önemli bir menzil noktası işlevi görmüştür. Günümüzde Türkiye'nin dış mekan süs bitkisi ve kivi üretim merkezlerinden biri olan ilçe, verimli tarım havzası ve kıyı jeomorfolojisiyle öne çıkar.\n\nİlçenin doğal mirasının merkezinde yer alan Hersek Lagünü, göçmen su kuşlarının Marmara havzasındaki en kritik mola ve üreme noktalarındandır. Tarihsel dokuyu simgeleyen Hersekzade Ahmet Paşa Külliyesi ise kubbeli camisi, hamamı ve su yapılarıyla erken klasik dönem Osmanlı mimarisinin bölgedeki nadide örnekleri arasında bulunur. Kıyı boyunca uzanan yürüyüş hatları, sulak alan gözlem imkanları ve kivi bahçeleri, ilçenin sakin ve dengeli coğrafi yapısını tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hersek Lagünü ve Kuş Gözlem Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Marmara Denizi kıyısındaki lagün gölü, flamingo başta olmak üzere yüzlerce göçmen su kuşu türüne ev sahipliği yapar. Alanda ahşap yürüyüş yolları, engelsiz kuş gözlem kulesi ve doğa eğitim merkezi yer alır.",
+      "gorsel_arama_terimi": "Hersek Lagünü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hersekzade Ahmet Paşa Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "16. yüzyıl başında Sadrazam Hersekzade Ahmet Paşa tarafından inşa ettirilen külliye; tek kubbeli anıtsal camisi, türbesi, tarihi hamamı ve haziresiyle klasik Osmanlı menzil mimarisini temsil eder.",
+      "gorsel_arama_terimi": "Hersekzade Ahmet Paşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çobankale",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yalakdere vadisine hakim bir tepe üzerinde konumlanan Bizans dönemi tahkimatı, Bafeus Muharebesi gibi tarihi olaylara tanıklık etmiş stratejik bir gözetleme ve savunma kalesidir.",
+      "gorsel_arama_terimi": "Çobankale Yalova",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yalova Sütlüsü",
+      "aciklama": "İnce yufka katları arasına ceviz serpilerek fırınlanan ve hafif sütlü şerbetle tatlandırılan tescilli bir yöre tatlısıdır."
+    },
+    {
+      "ad": "Altınova Kivisi",
+      "aciklama": "İlçenin mikroklima özelliğine sahip verimli alüvyal topraklarında yetiştirilen, aroması ve yüksek et kalitesiyle bilinen taze kivi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları hem göçmen kuş hareketliliğini gözlemlemek hem de açık hava yürüyüşleri için en uygun dönemdir.",
+    "ulasim_notu": "Osmangazi Köprüsü çıkışında yer alan ilçeye Yalova ve Kocaeli merkezden kalkan düzenli minibüs ve otobüs seferleriyle kolayca ulaşılır.",
+    "kulturel_ipucu": "Lagün çevresinde kuşların kuluçka ve dinlenme dönemlerinde yüksek ses çıkarmamaya ve belirlenen gözlem hatlarında kalmaya özen gösteriniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Hersek Lagünü",
+    "Hersekzade Ahmet Paşa Camii",
+    "Çobankale Yalova"
+  ]
+}

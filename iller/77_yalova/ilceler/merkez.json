@@ -1,0 +1,56 @@
+{
+  "plaka": "77",
+  "il_adi": "Yalova",
+  "ilce_adi": "Yalova (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q1966811",
+  "spot": "Marmara kıyısında çınar ağacını korumak için raylar üzerinde kaydırılan köşkün mirasını ve zengin botanik çeşitliliği barındıran sahil kenti.",
+  "genel_bakis": "Marmara Denizi'nin güney kıyısında konumlanan Yalova Merkez, antik dönemlerden bu yana kıyı yerleşimi ve kaplıca kültürünün önemli bir kavşağıdır. Samanlı Dağları'nın kuzey etekleri ile deniz arasında uzanan ilçe merkezi, verimli toprakları ve ılıman iklimi sayesinde Türkiye'nin süs bitkileri ve çiçekçilik üretiminde öncü merkezlerinden biri haline gelmiştir. Sahil şeridi boyunca uzanan yürüyüş hatları ve iskele meydanı, yerleşimin denizle kurduğu güçlü bağı simgeler.\n\nİlçenin yakın tarihteki en dikkat çekici simgesi, Mustafa Kemal Atatürk'ün ulu bir çınar ağacının dalını kesmemek adına temelinden raylar üzerinde kaydırdığı Yürüyen Köşk'tür. Merkez ilçe, bu simgesel yapının yanı sıra binlerce ağaç ve odunsu bitki türünü barındıran Karaca Arboretumu gibi önemli doğa koruma alanlarına ev sahipliği yapar. Cumhuriyet döneminin çevre ve doğa bilincini yansıtan bu miras, kentin kültürel kimliğinin temelini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yürüyen Köşk",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mustafa Kemal Atatürk'ün emriyle 1929 yılında inşa edilen köşk, yanındaki ulu çınar ağacının dallarını korumak amacıyla 1930 yılında raylar üzerinde 4,80 metre doğuya kaydırılmıştır. Günümüzde müze olarak korunan ahşap yapı, erken Cumhuriyet döneminin çevreye duyarlı mimarlık yaklaşımını simgeler.",
+      "gorsel_arama_terimi": "Yürüyen Köşk Yalova",
+      "wikidata_qid": "Q8096538"
+    },
+    {
+      "ad": "Karaca Arboretumu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hayrettin Karaca tarafından kurulan ve Türkiye'nin ilk özel arboretumu olan alan, dünyanın dört bir yanından getirilmiş binlerce ağaç, çalı ve otsu bitki türünü barındırır. Canlı ağaç müzesi niteliğindeki alan, botanik araştırmaları ve doğa koruma çalışmaları açısından uluslararası öneme sahiptir.",
+      "gorsel_arama_terimi": "Karaca Arboretumu",
+      "wikidata_qid": "Q6368564"
+    },
+    {
+      "ad": "Yalova Kent Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Kentin Cumhuriyet Meydanı yakınında yer alan müze, kentin tarihöncesi dönemlerden günümüze uzanan arkeolojik, etnografik ve kentsel gelişim sürecini belgeler. Tarihi belediye binasında hizmet veren yapıda yöresel zanaatlar ve kente özgü belgeler sergilenir.",
+      "gorsel_arama_terimi": "Yalova Kent Müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yalova Sütlüsü",
+      "aciklama": "İnce yufka katları arasına ceviz içi konularak hazırlanan, sütlü şerbetle buluşturulup fırınlanan hafif bir yöresel tatlıdır."
+    },
+    {
+      "ad": "Pavli",
+      "aciklama": "Haşlanmış lahana yapraklarının mısır unu, soğan ve baharat harcı ile sarılarak fırınlanmasıyla pişirilen geleneksel göçmen yemeğidir."
+    },
+    {
+      "ad": "Milföylü Yalova Kebabı",
+      "aciklama": "Kuşbaşı kuzu eti ve sebzelerin sotelendikten sonra milföy hamuruna sarılarak fırında pişirilmesiyle yapılan et yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları hem sahil yürüyüşleri hem de arboretumdaki bitki çeşitliliğinin yaprak değişimini gözlemlemek için en dengeli iklim koşullarını sunar.",
+    "ulasim_notu": "İstanbul Pendik ve Yenikapı'dan kalkan hızlı feribot ve deniz otobüsleri ile doğrudan ilçe merkezindeki iskeleye ulaşmak mümkündür; karayolu bağlantısı ise Osmangazi Köprüsü üzerinden sağlanır.",
+    "kulturel_ipucu": "Yürüyen Köşk sahil şeridinde yürüyüş yaparken köşkün yanındaki asırlık ulu çınarın gölgesinde mimari ve çevrecilik tarihini anlatan bilgilendirme panolarını inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Yürüyen Köşk",
+    "Karaca Arboretumu",
+    "Yalova sahil"
+  ]
+}

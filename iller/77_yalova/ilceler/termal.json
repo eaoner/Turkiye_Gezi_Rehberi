@@ -1,0 +1,63 @@
+{
+  "plaka": "77",
+  "il_adi": "Yalova",
+  "ilce_adi": "Termal",
+  "ilce_slug": "termal",
+  "ilce_qid": "Q2670606",
+  "spot": "Samanlı Dağları eteklerinde binlerce yıllık şifalı kaplıcaları, tarihi hamamları ve gür orman dokusuyla öne çıkan kadim sağlık merkezi.",
+  "genel_bakis": "Termal, Antik Roma ve Bizans dönemlerinden bu yana kesintisiz olarak kullanılan sıcak su kaynaklarının çevresinde şekillenmiş köklü bir yerleşimdir. Samanlı Dağları'nın yeşil vadileri arasında yer alan ilçe, zengin mineralli kaynak suları sayesinde yüzyıllar boyunca şifa arayan hükümdarların ve seyyahların uğrak noktası olmuştur. Osmanlı İmparatorluğu'nun son döneminde Sultan II. Abdülhamid tarafından inşa ettirilen yapılarla modern bir kaplıca kimliği kazanan bölge, Cumhuriyet döneminde Mustafa Kemal Atatürk'ün özel ilgisiyle yeniden canlandırılmıştır.\n\nGünümüzde asırlık çınar ağaçları, köknar ormanları ve yürüyüş yollarıyla çevrili olan ilçe, yalnızca kaplıca kültürüyle değil, yakın çevresindeki zengin bitki örtüsü ve çağlayanlarıyla da dikkat çeker. Sudüşen Şelalesi ve çevresindeki yürüyüş güzergâhları, doğa ve tarih birlikteliğini yakından deneyimleme olanağı sunar. Tarihi hamam yapıları, köşk mimarisi ve dingin vadi coğrafyası ilçenin karakteristik dokusunu meydana getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yalova Atatürk Köşkü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cumhuriyet'in ilk yıllarında Mustafa Kemal Atatürk'ün kullanımı için ahşap karkas mimariyle inşa edilmiş tarihi köşktür. Dönemin özgün mobilyalarını ve kişisel eşyalarını barındıran yapı, mimari zarafeti ve korunan iç mekân düzeniyle dönemin izlerini taşır.",
+      "gorsel_arama_terimi": "Yalova Atatürk Köşkü Termal",
+      "wikidata_qid": "Q8047514"
+    },
+    {
+      "ad": "Tarihi Kurşunlu Hamamı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bizans İmparatoru I. Justinianus dönemine dayanan temeller üzerine Osmanlı döneminde yeniden inşa edilen kubbeli tarihi hamamdır. Kurşun kaplı kubbeleri, mermer işçiliği ve dış cephesindeki kabartmalarıyla ilçenin en simgesel anıtsal yapılarındandır.",
+      "gorsel_arama_terimi": "Termal Kurşunlu Hamamı Yalova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sudüşen Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Samanlı Dağları silsilesinde kayalık vadiler arasından dökülen doğal çağlayandır. Çevresini saran gürgen ve meşe ormanları, serin dağ havası ve vadi tabanındaki yürüyüş parkuruyla bölgenin önemli doğal rotaları arasındadır.",
+      "gorsel_arama_terimi": "Sudüşen Şelalesi Yalova",
+      "wikidata_qid": "Q6024921"
+    },
+    {
+      "ad": "Termal Kaplıcaları Tarihi Parkı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Asırlık çınarlar, manolyalar ve nadir ağaç türleriyle çevrili tarihi yürüyüş alanıdır. Sıcak su kaynakları, anıt ağaçlar ve tarihi köşklerin arasından geçen patikalarıyla ilçenin açık hava peyzaj kimliğini yansıtır.",
+      "gorsel_arama_terimi": "Yalova Termal Kaplıcaları park",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Termal Sarma",
+      "aciklama": "Bölgeye özgü teknikle ince biftek dilimlerinin çeşitli garnitür ve mantarla rulo yapılıp özel sos eşliğinde fırınlanmasıyla hazırlanan et yemeğidir."
+    },
+    {
+      "ad": "Yalova Sütlüsü",
+      "aciklama": "İnce yufka katları arasına ceviz serpiştirilerek hazırlanan ve fırınlandıktan sonra sütlü şerbetle buluşturulan hafif bir yöresel tatlıdır."
+    },
+    {
+      "ad": "Pavli",
+      "aciklama": "Marmara ve Balkan göçmen kültürünün etkisiyle bölgede pişirilen, haşlanmış lahana yapraklarının mısır unu ve yöresel otlarla harmanlanıp fırınlandığı geleneksel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kaplıca suları yıl boyu etkisini korumakla birlikte, serin vadi havasının orman renkleriyle birleştiği ilkbahar ve sonbahar ayları ziyaret için en elverişli zamanlardır.",
+    "ulasim_notu": "Yalova il merkezine yaklaşık on iki kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla düzenli minibüs ve toplu taşıma seferleriyle kolaylıkla ulaşılır.",
+    "kulturel_ipucu": "Tarihi kaplıca alanındaki anıt ağaçların yer aldığı yürüyüş yollarında yürürken açık kaynak çıkış noktalarını ve Roma döneminden kalan mermer yazıtları inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Yalova Atatürk Köşkü Termal",
+    "Sudüşen Şelalesi Yalova",
+    "Yalova Termal Kaplıcaları"
+  ]
+}

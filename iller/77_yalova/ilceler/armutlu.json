@@ -1,0 +1,64 @@
+{
+  "plaka": "77",
+  "il_adi": "Yalova",
+  "ilce_adi": "Armutlu",
+  "ilce_slug": "armutlu",
+  "ilce_qid": "Q2019343",
+  "spot": "Marmara Denizi'nin güney kıyısında uzanan Armutlu, asırlık kaplıca geleneğini zeytinliklerle çevrili koyları ve orman dokusuyla buluşturur.",
+  "genel_bakis": "Armutlu Yarımadası'nın batı ucunda konumlanan ilçe, kuzeyinde Marmara Denizi, doğusunda Çınarcık ve Gemlik Körfezi ile çevrilidir. Tarih boyunca Roma ve Bizans dönemlerinde termal kaynakları sayesinde yerleşim gören bölge, Osmanlı idaresine geçtikten sonra deniz ve kara ticaret yolları üzerinde sakin bir balıkçı ve zeytincilik merkezi hüviyetini sürdürmüştür. Dik yamaçların kıyıya indiği topoğrafyası, zengin orman varlığı ve jeotermal su kaynakları ilçenin coğrafi karakterini belirler.\n\nİlçenin iklimi, Marmara geçiş ikliminin nemli yapısını taşır. Kıyı şeridi boyunca uzanan plajlar, Bozburun Feneri hattı ve iç kesimlerdeki kaplıca alanları, hem dinlenme hem de kıyı yürüyüşleri için elverişli bir zemin sunar. Balıkçılık, zeytincilik ve geleneksel el sanatları Armutlu'nun yerel üretim kültürünün temel ayaklarını oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Armutlu Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin kuzeydoğu vadisinde çıkan kükürtlü ve radyoaktif termal sular, Roma ve Bizans dönemlerinden bu yana kesintisiz olarak kullanılan tarihi bir sağlık odağıdır.",
+      "gorsel_arama_terimi": "Armutlu kaplıcaları Yalova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bozburun Deniz Feneri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Armutlu Yarımadası'nın en batı ucunda, Marmara Denizi ile Gemlik Körfezi'nin kesişim noktasında yer alan fener, 19. yüzyıl sonlarından itibaren deniz trafiğine kılavuzluk etmektedir.",
+      "gorsel_arama_terimi": "Bozburun Feneri Armutlu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacı Ali Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Osmanlı döneminde inşa edilen cami, sade taş duvar işçiliği, ahşap tavan konstrüksiyonu ve ilçe merkezindeki tarihi dokuyu temsil eden yapısıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Hacı Ali Paşa Camii Armutlu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Fıstıklı Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Armutlu kıyı şeridi üzerinde zeytin ağaçlarının denizle buluştuğu sakin koy, balıkçı barınağı ve doğal sahil dokusuyla yarımadanın özgün kıyı peyzajını yansıtır.",
+      "gorsel_arama_terimi": "Fıstıklı Armutlu Yalova",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yalova Sütlüsü",
+      "aciklama": "İnce yufka katları arasına ceviz serpilip hafif sütlü şerbetle hazırlanan tescilli tatlı, bölge mutfağının simgesel lezzetlerindendir."
+    },
+    {
+      "ad": "Armutlu Sofralık Zeytini",
+      "aciklama": "Yarımadanın mikroklima alanlarında yetişen, etli yapısı ve ince kabuğuyla öne çıkan geleneksel sofralık salamura zeytin."
+    },
+    {
+      "ad": "Pavli",
+      "aciklama": "Haşlanmış lahana yapraklarının mısır unu, pirinç ve zeytinyağlı harç ile harmanlanmasıyla pişirilen yöresel bir tencere yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kaplıcalar yıl boyu elverişli olmakla birlikte kıyı yürüyüşleri ve deniz havası için nisan ile ekim ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Yalova il merkezine 55 kilometre mesafede bulunan ilçeye kara yolundan minibüslerle veya belirli dönemlerde deniz yolu seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki geleneksel çarşıda yerel üreticilerin hazırladığı doğal zeytinyağı ve sabunlar zengin bir el emeği geleneğini yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Armutlu Yalova kaplıca",
+    "Bozburun Feneri Armutlu",
+    "Fıstıklı Yalova deniz",
+    "Armutlu sahili Yalova"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "77",
+  "il_adi": "Yalova",
+  "ilce_adi": "Çınarcık",
+  "ilce_slug": "cinarcik",
+  "ilce_qid": "Q3104061",
+  "spot": "Marmara kıyılarından Samanlı Dağları'nın yaylalarına, şelalelerine ve krater göllerine uzanan köklü bir doğa durağı.",
+  "genel_bakis": "Marmara Denizi'nin güney kıyısında konumlanan Çınarcık, kıyı şeridini kuşatan kumsalları ve hemen gerisinde yükselen Samanlı Dağları'nın yemyeşil orman dokusuyla öne çıkar. Antik dönemde Kios adıyla bilinen ve Doğu Roma döneminde sayfiye ile şifa merkezi olarak değerlendirilen bölge, yüzyıllar boyunca zengin su kaynakları ve verimli topraklarıyla yerleşim görmüştür. Kıyı hattı ile dağlık iç kesimler arasındaki yükselti farkı, ilçeye zengin bir ekosistem çeşitliliği kazandırır.\n\nİlçenin güneyinde yer alan yaylalar, krater gölleri, şelaleler ve zengin kayın ormanları, doğa yürüyüşü ve açık hava keşifleri için elverişli parkurlar sunar. Erikli ve Delmece yaylaları ile Çifte Şelaleler, Çınarcık'ın doğal zenginliğinin anıtsal durakları arasındadır. Sahil şeridinde balıkçılık geleneği canlılığını korurken, iç kesimlerde zeytincilik, kivi yetiştiriciliği ve yayla kültürü bölgenin yerel karakterini belirler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Erikli Yaylası ve Çifte Şelale",
+      "kategori": "Doğal Alan",
+      "aciklama": "Samanlı Dağları eteklerinde yaklaşık altı yüz metre rakımda yer alan yayla, asırlık kestane, gürgen ve kayın ağaçlarıyla çevrilidir. Bölgeden akan derenin oluşturduğu kademeli iki şelale, ahşap köprüler ve yürüyüş patikalarıyla doğa gözlemcileri için önemli bir güzergah niteliğindedir.",
+      "gorsel_arama_terimi": "Erikli Yaylası Yalova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Delmece Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş düzlükleri, çam ve meşe ormanları ile doğal su kaynaklarıyla tanınan yayla, deniz seviyesinden yedi yüz metre yükseklikte uzanır. Yayla alanında yer alan küçük krater gölü Dipsiz Göl ile birleşen patikalar, bölgenin popüler yürüyüş rotalarındandır.",
+      "gorsel_arama_terimi": "Delmece Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dipsiz Göl",
+      "kategori": "Doğal Alan",
+      "aciklama": "Erikli Yaylası ile Delmece Yaylası arasında, yoğun orman dokusunun kalbinde yer alan krater kökenli iki küçük doğal göldür. Çevresindeki zengin bitki örtüsü ve yaban hayatı ile fotoğraf meraklıları için sakin bir mola noktası sunar.",
+      "gorsel_arama_terimi": "Dipsiz Göl Çınarcık",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Teşvikiye Beldesi ve Kent Ormanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Çınarcık kıyılarından yaylalara uzanan vadide yer alan Teşvikiye, kanyon girişleri, asma köprüleri ve yürüyüş yollarıyla doğaya açılan ana geçit konumundadır. Vadi boyunca akan serin dere yatakları zengin bir flora barındırır.",
+      "gorsel_arama_terimi": "Teşvikiye Yalova",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yalova Sütlüsü",
+      "aciklama": "İnce yufka katları arasına ceviz serpilerek fırınlanan ve hafif sütlü şerbetle buluşturulan tescilli sütlü tatlı."
+    },
+    {
+      "ad": "Kivi ve Aronya",
+      "aciklama": "İlçenin mikroklima ikliminde yetiştirilen taze kivi ile yüksek antioksidan değerine sahip aronya meyvesi."
+    },
+    {
+      "ad": "Pavli",
+      "aciklama": "Yöreye özgü lahana veya haşlanmış pırasa yapraklarıyla hazırlanan geleneksel mısır unlu iç harçlı sarma çeşidi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri, yaylalar ve şelaleler için ilkbahar ile sonbahar ayları; kıyı şeridi için yaz dönemi uygundur.",
+    "ulasim_notu": "Yalova merkezinden kalkan minibüslerle ve kara yoluyla yarım saatte ulaşılır; İstanbul'dan deniz yoluyla doğrudan seferler mevcuttur.",
+    "kulturel_ipucu": "Samanlı Dağları üzerindeki yaylalara çıkarken hava sıcaklığının sahil şeridine kıyasla belirgin derecede düştüğü dikkate alınmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Delmece Yaylası",
+    "Erikli Yaylası Yalova",
+    "Çınarcık Yalova"
+  ]
+}

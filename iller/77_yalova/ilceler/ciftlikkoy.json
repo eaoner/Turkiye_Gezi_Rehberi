@@ -1,0 +1,52 @@
+{
+  "plaka": "77",
+  "il_adi": "Yalova",
+  "ilce_adi": "Çiftlikköy",
+  "ilce_slug": "ciftlikkoy",
+  "ilce_qid": "Q2286178",
+  "spot": "Marmara Denizi kıyısında uzanan Çiftlikköy; antik Helenopolis mirası, sahil bandı, meşhur Kara Kilise kalıntısı ve bereketli çiçek seralarıyla öne çıkan huzurlu bir kıyı ilçesidir.",
+  "genel_bakis": "Çiftlikköy, Yalova il merkezinin doğusunda, Samanlı Dağları'nın Marmara Denizi ile buluştuğu verimli kıyı şeridinde yer alır. Antik dönemde Roma İmparatoru I. Konstantin'in annesi Azize Helena'nın onuruna Helenopolis adıyla anılan bölge, yüzyıllar boyunca kervan ve deniz hatlarının kavşağında önemli bir konaklama noktası olmuştur. 19. yüzyılın sonlarında Kafkasya ve Balkanlar'dan gelen göçmenlerin iskân edilmesiyle çiftlik arazisinden modern bir kıyı yerleşimine evrilen ilçe, günümüzde zengin tarımsal üretimi ve geniş sahil şeridiyle karakterize olur.\n\nİlçenin tarihi dokusunun merkezinde, Erken Bizans döneminden günümüze ulaşan ve halk arasında Kara Kilise olarak adlandırılan tonozlu yapı kalıntısı yer alır. Kıyı boyunca uzanan sahil yürüyüş kordonu, parklar ve düzenli yerleşim alanları, ilçenin sakin yaşam kültürünü yansıtır. İç kesimlerde yaygın olan süs bitkileri ve çiçek seracılığı ile meyve bahçeleri ise Çiftlikköy'ün kırsal kimliğini besleyen başlıca unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kara Kilise",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken Bizans dönemine, 6. yüzyıla tarihlenen yapı, tuğla ve moloz taş örgülü duvarları ile tonozlu mimarisiyle ilçenin en önemli arkeolojik mirasıdır.",
+      "gorsel_arama_terimi": "Kara Kilise Yalova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çiftlikköy Sahil Kordonu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Marmara Denizi boyunca kesintisiz uzanan sahil hattı; yürüyüş yolları, bisiklet parkurları ve geniş kıyı parklarıyla ilçe sakinlerinin ana dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Çiftlikköy Sahili Yalova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gacık Köyü Tarihi Hamamı ve Çeşmesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Samanlı Dağları eteklerinde yer alan Gacık köyündeki Osmanlı dönemi su mimarisi örnekleri, asırlık çınar ağaçları ve geleneksel köy dokusuyla bütünleşir.",
+      "gorsel_arama_terimi": "Gacık Köyü Yalova",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yalova Sütlüsü",
+      "aciklama": "İnce yufka katları arasına ceviz serpilerek fırınlanan ve hafif sütlü şerbetle sunulan yöreye özgü tescilli tatlı."
+    },
+    {
+      "ad": "Pavli",
+      "aciklama": "Haşlanmış taze lahana yapraklarının mısır unu, soğan ve yöresel baharatlarla yoğrulup fırında pişirilmesiyle yapılan geleneksel göçmen lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri ve sahil aktiviteleri için en elverişli zaman mayıs ile ekim ayları arasındaki dönemdir.",
+    "ulasim_notu": "Yalova il merkezine bitişik konumda bulunan ilçeye şehiriçi dolmuşlar ve düzenli belediye otobüsleriyle kısa sürede ulaşılabilir.",
+    "kulturel_ipucu": "Kara Kilise ve çevresindeki açık hava kalıntılarını incelerken tarihi duvar dokusunu korumaya özen gösteriniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kara Kilise Yalova",
+    "Çiftlikköy Sahili Yalova",
+    "Gacık Köyü Yalova"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "plaka": "77",
+  "il_adi": "Yalova",
+  "il_slug": "yalova",
+  "il_qid": "Q483083",
+  "bolge": "Marmara",
+  "kapak_baslik": "Termal Kaynakların ve Kıyı Florasının Kesişimi",
+  "kapak_alt_baslik": "Samanlı Dağları'nın eteklerinde yeşeren arboretumlar, şifalı kaplıca mirası ve Marmara kıyılarındaki cumhuriyet mirası Yürüyen Köşk.",
+  "kapak_gorsel_sorgulari": [
+    "Yalova Yürüyen Köşk",
+    "Yalova Termal Atatürk Köşkü",
+    "Karaca Arboretum Yalova",
+    "Sudüşen Şelalesi Yalova"
+  ],
+  "editoryal_giris": "Marmara Denizi'nin güneydoğu kıyısında konumlanan Yalova, Antik Çağ'dan günümüze uzanan zengin jeotermal mirası ve verimli bitki örtüsüyle öne çıkar. Samanlı Dağları'nın kuzey yamaçlarından denize uzanan vadilerde yer alan şifalı su kaynakları, Roma ve Bizans devirlerinden itibaren önemli bir sağlık merkezi niteliği taşımıştır. Osmanlı döneminde kurulan kaplıca hamamları ve Cumhuriyet'in ilk yıllarında Mustafa Kemal Atatürk'ün himayesinde inşa edilen tesisler, kentin termal geleneğini mimari yapılarla taçlandırmıştır.\n\nKıyı şeridi ile dağlık yaylalar arasında kalan alanlar, modern botanik bahçeleri ve tarımsal çeşitlilikle zenginleşmiştir. Sahilde korunan ulu çınar ağacı sebebiyle temelleri raylar üzerinde kaydırılan Yürüyen Köşk, doğaya saygının simgesel bir anıtı olarak ayakta durur. Karaca Arboretumu'nun uluslararası tür koleksiyonu, Delmece ve Erikli yaylalarının gürgen ormanları ve lagün ekosistemi, Yalova'yı hem kültür hem de doğa meraklıları için Marmara Bölgesi'nin en dinamik duraklarından biri haline getirir.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Marmara Bölgesi'nde kıyı şeridi ile Samanlı Dağları arasına kuruludur. Akdeniz ve Karadeniz iklimleri arasında geçiş özelliği gösterir; kışlar ılık ve yağışlı, yazlar kurak ve sıcak geçer.",
+    "en_iyi_mevsim": "Arboretum florasının canlandığı ilkbahar ayları ile yayla yürüyüşleri ve kaplıca ziyaretleri için sonbahar dönemi en elverişli zamandır.",
+    "ulasim_mantigi": "İstanbul ve Kocaeli'den deniz otobüsü veya feribot seferleriyle, Bursa yönünden kara yoluyla ve Osmangazi Köprüsü bağlantısıyla kolayca ulaşılır.",
+    "one_cikan_kimlik": [
+      "Termal kaplıcalar",
+      "Yürüyen Köşk ve cumhuriyet mirası",
+      "Karaca Arboretumu ve süs bitkileri",
+      "Samanlı Dağları yaylaları"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kıyı Şeridi ve Cumhuriyet Mirası",
+      "duraklar": [
+        "Yürüyen Köşk",
+        "Karaca Arboretumu",
+        "Hersek Lagünü Kuş Gözlem Noktası",
+        "Hersekzade Ahmet Paşa Camii"
+      ],
+      "aciklama": "Günün ilk durağında sahildeki tarihi Yürüyen Köşk ziyaret edilir. Ardından zengin ağaç koleksiyonuna sahip Karaca Arboretumu incelenir. Öğleden sonra Altınova yönüne geçilerek göçmen kuşların barındığı Hersek Lagünü ve klasik Osmanlı dönemi yapısı Hersekzade Ahmet Paşa Camii görülür."
+    },
+    {
+      "gun": 2,
+      "baslik": "Termal Vadisi ve Şelaleler",
+      "duraklar": [
+        "Termal Atatürk Köşkü",
+        "Tarihi Kurşunlu Hamamı",
+        "Sudüşen Şelalesi"
+      ],
+      "aciklama": "Güne Samanlı Dağları'nın vadisinde yer alan tarihi Termal ilçesinde başlanır. Atatürk Köşkü ve köklü kaplıca geleneğini barındıran Kurşunlu Hamamı mimarisi incelenir. Günün devamında kayın ve meşe ormanları arasından geçilerek Sudüşen Şelalesi çevresinde doğa yürüyüşü yapılır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Samanlı Yaylaları ve Batı Kıyıları",
+      "duraklar": [
+        "Erikli Yaylası",
+        "Dipsiz Göl",
+        "Delmece Yaylası",
+        "Armutlu Kıyıları"
+      ],
+      "aciklama": "Çınarcık hattından yükselerek zengin floraya sahip Erikli Yaylası ve yakınındaki krater gölü niteliğindeki Dipsiz Göl ziyaret edilir. Geniş çayırlıklarıyla bilinen Delmece Yaylası'nın ardından yarımadanın batı ucundaki Armutlu kıyılarına inilerek Marmara manzarası izlenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Yalova Sütlüsü",
+      "aciklama": "İnce yufka katları arasına ceviz veya fındık konularak hafif sütlü şerbetle hazırlanan tescilli tatlı."
+    },
+    {
+      "ad": "Termal Sarma",
+      "aciklama": "Biftek etinin mantar ve garnitürle harmanlanıp fırında pişirilmesiyle yapılan yöresel et yemeği."
+    },
+    {
+      "ad": "Pavli",
+      "aciklama": "Haşlanmış beyaz lahana yapraklarının mısır unu, pirinç ve soğanlı iç harçla sarılmasıyla hazırlanan Karadeniz kökenli tencere yemeği."
+    },
+    {
+      "ad": "Milföylü Yalova Kebabı",
+      "aciklama": "Kuşbaşı kuzu eti ve sebzelerin milföy hamuruna sarılarak fırınlanmasıyla sunulan geleneksel ana yemek."
+    },
+    {
+      "ad": "Yalova Kivisi ve Aronya Ürünleri",
+      "aciklama": "Bölgenin mikroklimal ikliminde yetişen coğrafi işaretli kivi ile antioksidan zengini aronya meyvesinden elde edilen reçel ve sirkeler."
+    }
+  ],
+  "editoryal_not": "Yalova'da doğa yürüyüşleri yaparken Samanlı Dağları'nın dik yamaçlarında sis ve ani hava değişimlerine karşı hazırlıklı olunmalıdır. Arboretum ve botanik alanlarında koruma altındaki bitki türlerine zarar vermemek adına belirlenen patikalardan ayrılmamaya özen gösterilmelidir."
+}

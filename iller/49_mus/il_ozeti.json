@@ -1,0 +1,81 @@
+{
+  "plaka": "49",
+  "il_adi": "Muş",
+  "il_slug": "mus",
+  "il_qid": "Q131387",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Tarihin ve Geniş Ovaların Kadim Kavşağı",
+  "kapak_alt_baslik": "Murat Nehri'nin suladığı bereketli topraklardan Anadolu kapılarını açan Malazgirt Ovası'na uzanan kültürel miras",
+  "kapak_gorsel_sorgulari": [
+    "Tarihi Murat Köprüsü Muş",
+    "Malazgirt Kalesi",
+    "Muş Ovası laleler"
+  ],
+  "editoryal_giris": "Doğu Anadolu Platosu'nun güney kuşağında, Murat Nehri'nin şekillendirdiği geniş alüvyal havzada yer alan Muş, binlerce yıllık geçmişiyle kadim medeniyetlerin izlerini taşır. İlkçağlardan Urartu krallığına, Selçuklulardan Osmanlı idaresine uzanan zengin kronolojisi, kentin mimari dokusunda ve dağlarla çevrili verimli Muş Ovası'nın her köşesinde hissedilir. Anadolu'nun tarihsel seyrini değiştiren 1071 Malazgirt Meydan Muharebesi'nin gerçekleştiği topraklar, bölgenin sembolik ve stratejik önemini pekiştirmiştir.\n\nSert karasal iklimin hüküm sürdüğü bu yüksek coğrafyada kışlar çetin ve karlı geçerken, ilkbaharla birlikte doğa canlanır ve ovanın simgesi haline gelen endemik Muş laleleri açar. Murat Nehri üzerindeki anıtsal taş köprü, tarihi camiler, Varto'nun volkanik platolarında gizlenen krater gölleri ve Urartu kale kalıntıları, doğa ve tarih meraklıları için zengin bir gezi rotası sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Doğu Anadolu Bölgesi'nde, etrafı dağlarla çevrili geniş ova tabanında yer alır. Sert karasal iklim egemendir; kışlar uzun, soğuk ve yoğun kar yağışlı, yazlar ise sıcak ve kurak geçer.",
+    "en_iyi_mevsim": "Mayıs-haziran ayları lale mevsimi ve yeşeren ova için; temmuz-eylül dönemi ise yayla ve tarihi mekan gezileri için uygundur.",
+    "ulasim_mantigi": "Muş Sultan Alparslan Havalimanı doğrudan uçuşlar sağlar. Karayoluyla çevre iller Erzurum, Bingöl, Ağrı ve Bitlis üzerinden kolaylıkla bağlanır.",
+    "one_cikan_kimlik": [
+      "Malazgirt Tarihî Mirası",
+      "Muş Ovası ve Endemik Laleler",
+      "Murat Nehri ve Taş Köprüleri",
+      "Urartu Yerleşim İzleri"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Merkez Tarihi Mirası ve Murat Nehri Çevresi",
+      "duraklar": [
+        "Muş Ulu Camii",
+        "Alaeddin Bey Camii",
+        "Hacı Şeref Camii",
+        "Tarihi Murat Köprüsü"
+      ],
+      "aciklama": "Güne kent merkezindeki Selçuklu ve Osmanlı dönemi camilerini ziyaret ederek başlayın. Taş mimarinin seçkin örneklerini gördükten sonra Murat Nehri kıyısına geçerek nehir üzerinde yükselen anıtsal Tarihi Murat Köprüsü'nün mimarisini ve çevresindeki ova manzarasını keşfedin."
+    },
+    {
+      "gun": 2,
+      "baslik": "Malazgirt Meydan Muharebesi İzi ve Tarihi Surlar",
+      "duraklar": [
+        "Malazgirt Kalesi",
+        "Malazgirt Meydan Muharebesi Tarihî Millî Parkı",
+        "Malazgirt Müzesi"
+      ],
+      "aciklama": "Merkezden ayrılıp Anadolu tarihinin dönüm noktası olan Malazgirt ilçesine doğru ilerleyin. Görkemli surlarıyla ayakta duran kaleyi, tarihi muharebenin anısına oluşturulan anıt alanlarını ve bölgedeki arkeolojik buluntuların sergilendiği müzeyi inceleyin."
+    },
+    {
+      "gun": 3,
+      "duraklar": [
+        "Kayalıdere Urartu Kalesi",
+        "Hamurpet Gölleri"
+      ],
+      "baslik": "Varto Platoları, Urartu Kalesi ve Krater Gölleri",
+      "aciklama": "Üçüncü günde Varto yönüne hareket ederek bölgenin Urartu dönemine dayanan askeri mimarisini yansıtan Kayalıdere Kalesi kalıntılarını gezin. Ardından volkanik arazide yan yana yer alan Büyük ve Küçük Hamurpet krater göllerinin doğal manzarasını fotoğraflayın."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Muş Köftesi",
+      "aciklama": "İnce çekilmiş dana eti ve bulgurun yoğrulup iç harçla doldurularak haşlanmasıyla hazırlanan, yörede hafta direği olarak da anılan geleneksel köftedir."
+    },
+    {
+      "ad": "Çorti Aşı",
+      "aciklama": "Lahana turşusunun dövme buğday ve kemikli etle birlikte ağır ateşte pişirilmesiyle yapılan yöreye özgü ekşimsi bir yemektir."
+    },
+    {
+      "ad": "Hez Dolması",
+      "aciklama": "Kıyma, bulgur ve pirinçle hazırlanan iç harcın haşlanmış lahana yapraklarına sarılarak pişirildiği nefis bir dolma türüdür."
+    },
+    {
+      "ad": "Cavbelek",
+      "aciklama": "Kurutulmuş ayran, un, sarımsak ve tereyağı ile hazırlanan, sıcak servis edilen geleneksel bir kış çorbasıdır."
+    },
+    {
+      "ad": "Keşkek",
+      "aciklama": "Aşurelik buğdayın kuzu etiyle birlikte saatlerce dövülerek özleştirildiği ve üzerine tereyağı gezdirilen doyurucu bir lezzettir."
+    }
+  ],
+  "editoryal_not": "Muş Ovası'nın kırmızıya boyandığı endemik lale çiçeklenmesini yakalamak için nisan sonu ile mayıs başı arası en doğru zaman dilimidir. İlçeler arası mesafeler geniş olduğundan gezi programını bölge bazında planlamak gerekir."
+}

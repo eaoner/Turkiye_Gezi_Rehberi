@@ -1,0 +1,55 @@
+{
+  "plaka": "49",
+  "il_adi": "Muş",
+  "ilce_adi": "Malazgirt",
+  "ilce_slug": "malazgirt",
+  "ilce_qid": "Q2028809",
+  "spot": "Anadolu tarihinin dönüm noktası kabul edilen Malazgirt, heybetli surları, anıt parkı ve Murat Nehri havzasındaki köklü geçmişiyle öne çıkar.",
+  "genel_bakis": "Malazgirt, Muş'un doğusunda, Doğu Anadolu Bölgesi'nin geniş düzlükleri ile Murat Nehri havzasının kesişim noktasında yer alır. Tarih sahnesinde özellikle 1071 yılındaki Malazgirt Meydan Muharebesi ile anılan ilçe, Urartulardan Selçuklulara ve Osmanlılara uzanan kadim bir idari ve askeri merkez niteliği taşır. Geniş bozkır arazisinin ortasında yükselen heybetli sur kalıntıları ve anıtsal yapılar, yerleşimin savunma stratejilerindeki tarihi önemini somut bir biçimde gözler önüne serer.\n\nİlçenin coğrafi yapısı, çevresini saran sıradağlar ve geniş plato düzlükleriyle şekillenir. Günümüzde tarihi anıt parkı, heybetli kale surları ve çevresindeki doğal peyzajıyla ziyaretçilerine derin bir tarihsel panorama sunar. Tarım ve hayvancılığın belirlediği sade kırsal yaşam, ilçenin yüzyıllardır korunan sakin kültürel dokusuyla bütünleşmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Malazgirt Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin merkezinde yer alan ve geçmişi Urartu dönemine kadar uzanan kale, siyah bazalt taşından inşa edilmiş sağlam burçları ve dış surlarıyla dikkat çeker. Selçuklu ve Osmanlı dönemlerinde onarılarak kullanılan yapı, ilçenin en belirgin tarihi anıtıdır.",
+      "gorsel_arama_terimi": "Malazgirt Kalesi surları Muş",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Malazgirt Meydan Muharebesi Tarihî Millî Parkı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "1071 Malazgirt Meydan Muharebesi'nin anısını yaşatmak üzere kurulan millî park, anıt kuleleri, geniş tören alanı, seyir terasları ve tarihi canlandırma rotaları ile bölgenin geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Malazgirt Meydan Muharebesi Tarihî Millî Parkı anıtı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hatun Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe sınırları içinden geçen akarsu üzerinde kurulu olan tarihi köprü, kesme taş mimarisi ve sivri kemerli açıklıklarıyla geleneksel taş işçiliğinin bölgedeki güzel örnekleri arasında yer alır.",
+      "gorsel_arama_terimi": "Malazgirt Hatun Köprüsü Muş",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Muş Köftesi",
+      "aciklama": "İnce çekilmiş bulgur ile yorulan dış harcın, kıyma ve soğanlı iç malzeme ile doldurulup suda haşlanmasıyla hazırlanan geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Çorti Aşı",
+      "aciklama": "Tuzlanıp ekşitilmiş lahanaların dövme buğday ve kuzu etiyle ağır ateşte pişirilmesiyle yapılan yöreye özgü ekşi aromalı çorbadır."
+    },
+    {
+      "ad": "Hez Dolması",
+      "aciklama": "Hafif haşlanmış lahana yapraklarına sumaklı, pirinçli ve kıymalı harç sarılarak pişirilen klasik bir tencere yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sert karasal iklim nedeniyle ilkbahar sonu ve yaz ayları, geniş bozkır platosunu ve açık hava anıtlarını gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Muş il merkezine yaklaşık 135 kilometre mesafede bulunan ilçeye kara yolu ile düzenli dolmuş seferleri ve özel araçlarla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede tarihi anıt ve sur çevrelerini adımlarken zemin yapısına uygun yürüyüş ayakkabıları tercih edilmesi tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Malazgirt Kalesi surları Muş",
+    "Malazgirt Meydan Muharebesi Tarihî Millî Parkı anıtı"
+  ]
+}

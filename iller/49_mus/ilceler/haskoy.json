@@ -1,0 +1,56 @@
+{
+  "plaka": "49",
+  "il_adi": "Muş",
+  "ilce_adi": "Hasköy",
+  "ilce_slug": "haskoy",
+  "ilce_qid": "Q2130495",
+  "spot": "Muş Ovası'nın doğu ucunda Nemrut Dağı ve Bitlis sınırına komşu olan Hasköy, tarımsal bereketi ve kadim yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Muş il merkezinin yaklaşık on sekiz kilometre doğusunda yer alan Hasköy, bereketli Muş Ovası'nın doğu eşiğinde kuruludur. Tarihsel kayıtlarda eski adı Derhas olarak anılan yerleşim, güneyini saran dağ sıraları ile kuzeyindeki düzlük tarım arazilerinin kesiştiği korunaklı bir topoğrafyaya sahiptir. Tarih boyunca Doğu Anadolu içlerinden Van Gölü Havzası'na geçit veren ana ulaşım yollarının üzerinde konumlanmış, Urartulardan Osmanlı dönemine dek farklı kültürlerin tarım ve ticaret izlerini taşımıştır.\n\nİlçenin güney kesimlerinde yükselen engebeli yamaçlar, yaz aylarında serin otlaklarıyla geleneksel yaylacılık faaliyetlerine ev sahipliği yapar. Kar sularıyla beslenen derelerin can verdiği Hasköy topraklarında lahana, buğday ve şeker pancarı tarımı yoğun olarak sürdürülmektedir. Karasal iklimin hüküm sürdüğü bu sakin Doğu Anadolu ilçesi, sadelikle harmanlanan kırsal dokusu ve köklü imece gelenekleriyle özgün yaşam tarzını muhafaza etmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hasköy Ovası ve Tarım Alanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Muş Ovası'nın doğu uzantısını oluşturan verimli düzlükler, ilkbahar ve yaz aylarında geniş tarım arazileri ve mera örtüsüyle bölgenin pastoral manzarasını yansıtır.",
+      "gorsel_arama_terimi": "Muş Ovası Hasköy",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Girheliz Höyüğü (Düzkışla)",
+      "kategori": "Antik Kent",
+      "aciklama": "Düzkışla beldesi sınırlarında yer alan höyük, Demir Çağı ve Orta Çağ yerleşim tabakalarına sahip konik yapısıyla ovanın bin yıllık iskan geçmişini belgeler.",
+      "gorsel_arama_terimi": "Düzkışla Hasköy Muş",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hasköy Yaylaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin güneyini kuşatan dağ eteklerindeki yaylalar, temiz dağ suları, geven toplulukları ve geleneksel hayvancılık dokusuyla doğa yürüyüşü rotaları sunar.",
+      "gorsel_arama_terimi": "Hasköy Dağları Muş",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Muş Köftesi",
+      "aciklama": "İnce çekilmiş kıyma ve bulgur karışımı kabuğun içine baharatlı et harcı konularak haşlanan, yörenin en meşhur geleneksel lezzeti."
+    },
+    {
+      "ad": "Çorti Aşı",
+      "aciklama": "Özel olarak salamura edilen ekşi lahananın dövme buğday ve kemikli etle uzun süre ağır ateşte kaynatılmasıyla yapılan yöresel aş."
+    },
+    {
+      "ad": "Hasköy Lahanası Sarması",
+      "aciklama": "Ovanın iri ve lezzetli beyaz lahanalarının kıyma, pirinç ve sumak katkılı harçla sarılmasıyla hazırlanan tencere yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğanın canlandığı ve yeşil örtünün ovayı kapladığı mayıs ve haziran ayları seyahat için en elverişli zamandır.",
+    "ulasim_notu": "Muş-Bitlis D300 kara yolu üzerinden il merkezine yirmi dakikalık mesafededir; düzenli dolmuş seferleri mevcuttur.",
+    "kulturel_ipucu": "Sonbahar mevsiminde ovada yapılan lahana hasadı ve kışlık çorti kurma hazırlıkları yörenin ortak kış geleneğidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hasköy Muş Ovası",
+    "Muş Ovası tarım alanları",
+    "Hasköy manzarası Muş"
+  ]
+}

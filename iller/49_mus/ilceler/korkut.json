@@ -1,0 +1,56 @@
+{
+  "plaka": "49",
+  "il_adi": "Muş",
+  "ilce_adi": "Korkut",
+  "ilce_slug": "korkut",
+  "ilce_qid": "Q3010236",
+  "spot": "Muş Ovası'nın doğusunda Murat Nehri ve Karasu havzasının suladığı geniş tarım toprakları ve antik kaya mezarlarıyla Korkut, sakin bir kırsal doku sunar.",
+  "genel_bakis": "Muş il merkezinin doğusunda yer alan Korkut, verimli Muş Ovası'nın Murat Nehri ile buluştuğu bereketli düzlüklerde kuruludur. Doğusunda Bulanık, batısında Muş Merkez ve Hasköy ilçeleriyle çevrili olan ilçe, geçmişte Til adıyla anılan köklü bir iskan merkezidir. Düz ve geniş alüvyon ovalardan oluşan topoğrafyası, tarih boyunca bölgedeki tarımsal üretimin ve yerleşik yaşamın en önemli dayanaklarından biri olmuştur. Urartulardan Selçuklulara ve Osmanlılara uzanan tarihi süreçte yerleşim, bölgedeki geçiş yollarının üzerinde sakin ve üretken bir kırsal merkez kimliğini korumuştur.\n\nİlçenin güney ve kuzey kesimlerindeki yamaçlarda kayalara oyulmuş antik mezar odaları ve tepelerdeki höyük kalıntıları, alanın binlerce yıllık geçmişine işaret eder. Karasal iklimin etkisi altındaki topraklarda buğday, arpa, şekerpancarı ve yem bitkileri yetiştiriciliği ile büyükbaş hayvancılık temel geçim kaynağını teşkil eder. İlkbahar aylarında eriyen karlarla canlanan Murat Nehri havzası, yeşeren mera dokusu ve köylerdeki geleneksel taş yapılar, Doğu Anadolu'nun yalın kırsal atmosferini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Korkut Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe çevresindeki kayalık yamaçlara oyularak yapılmış antik mezar odaları, bölgedeki kadim uygarlıkların defin geleneklerini ve taş işçiliğini belgeler.",
+      "gorsel_arama_terimi": "Korkut kaya mezarları Muş",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Murat Nehri Korkut Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Muş Ovası boyunca menderesler çizerek akan Murat Nehri'nin ilçe sınırlarından geçen bölümü, sulak alan florası ve mevsimlik kuş türlerine yaşam alanı sağlar.",
+      "gorsel_arama_terimi": "Murat Nehri Muş",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yünören Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Korkut'a bağlı Yünören Köyü'nde yer alan tescilli yapı, yöresel taş işçiliği ve geleneksel kırsal mimari hatlarıyla ayakta durmaktadır.",
+      "gorsel_arama_terimi": "Yünören Korkut Muş",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Muş Köftesi",
+      "aciklama": "Dövülmüş yağsız et ve ince bulgurla hazırlanan dış kabuğun etli iç harçla doldurulup haşlanmasıyla yapılan geleneksel yemek."
+    },
+    {
+      "ad": "Çorti Aşı",
+      "aciklama": "Muş Ovası'nın lahanalarından hazırlanan ekşi lahana turşusunun dövme buğday ve kemikli etle pişirildiği yöreye özgü ekşili aş."
+    },
+    {
+      "ad": "Hez Dolması",
+      "aciklama": "Kıyma, pirinç ve sumak harcıyla hazırlanan lahana sarmalarının kısık ateşte pişirilmesiyle yapılan geleneksel ana yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Ovanın yeşillendiği ve Murat Nehri havzasının canlandığı mayıs ve haziran ayları seyahat için en elverişli dönemdir.",
+    "ulasim_notu": "Muş il merkezine yaklaşık otuz kilometre mesafede yer alır; D300 karayolu bağlantısı üzerinden karayoluyla ve minibüslerle ulaşım sağlanır.",
+    "kulturel_ipucu": "Sonbahar mevsiminde ovadaki mahsul hasadı ve kışlık ekşi lahana (çorti) hazırlığı yöre halkının ortak imece geleneğidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Korkut Muş",
+    "Murat Nehri Muş",
+    "Muş Ovası Korkut"
+  ]
+}

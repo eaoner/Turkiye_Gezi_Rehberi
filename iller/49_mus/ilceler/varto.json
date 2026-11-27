@@ -1,0 +1,56 @@
+{
+  "plaka": "49",
+  "il_adi": "Muş",
+  "ilce_adi": "Varto",
+  "ilce_slug": "varto",
+  "ilce_qid": "Q49109855",
+  "spot": "Bingöl Dağları eteklerinde kurulu Varto; volkanik krater gölleri, Urartu yerleşim izleri ve yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Muş il merkezinin kuzeyinde, Bingöl Dağları ile Şerafettin Dağları arasındaki engebeli havzada konumlanan Varto, kadim Doğu Anadolu yerleşim ağının özgün duraklarından biridir. Tarih boyunca Urartu Krallığı'ndan Osmanlı dönemine uzanan geniş bir zaman diliminde stratejik geçit yolları üzerinde bulunan ilçe, zengin arkeolojik izler barındırır. İlçe coğrafyası sarp tepeler, yüksek platolar ve derin nehir vadileriyle şekillenmiştir.\n\nİlçenin doğal peyzajında volkanik dağ kütleleri ve bu yükseltilerin çanaklarında oluşmuş krater gölleri belirleyici role sahiptir. Özellikle Hamurpet Gölleri gibi su kaynakları bölgenin ekolojik zenginliğini pekiştirir. Çevredeki yüksek yaylalar geleneksel arıcılık ve hayvancılık faaliyetlerini beslerken, bölgenin kadim tarihî kalıntıları doğayla iç içe bir kültür dokusu sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kayalıdere Kalesi",
+      "kategori": "Antik Kent",
+      "aciklama": "Murat Nehri kıyısındaki sarp bir kayalık üzerine MÖ 8. yüzyılda Urartu Kralı II. Sarduri döneminde inşa edilen kale; sur duvarları, kaya mezarları ve tapınak alanıyla Doğu Anadolu'nun önemli Urartu merkezlerindendir.",
+      "gorsel_arama_terimi": "Kayalıdere Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Büyük Hamurpet Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Varto'nun kuzeybatısında, deniz seviyesinden 2.149 metre yükseklikte yer alan volkanik set gölüdür. Dik kayalıklar ve bozkır bitki örtüsüyle çevrili göl, zengin tatlı su faunasına ve sazlık ekosistemine ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Büyük Hamurpet Gölü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Küçük Hamurpet Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Büyük Hamurpet Gölü'nün yakınında konumlanan, dairesel yapılı derin bir krater çanağıdır. Tabandan beslenen berrak suları ve dik kıyı topoğrafyasıyla bölgenin volkanik jeomorfolojisini somut biçimde yansıtır.",
+      "gorsel_arama_terimi": "Küçük Hamurpet Gölü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Varto Balı",
+      "aciklama": "Bingöl Dağları yaylalarında yetişen geven ve kekik başta olmak üzere zengin kır çiçeği florasından elde edilen aromatik süzme ve petek balıdır."
+    },
+    {
+      "ad": "Cavbelek",
+      "aciklama": "Kurutulmuş yoğurt (kurut), un ve dövülmüş buğdayın kaynatılmasıyla hazırlanan, üzerine kızdırılmış tereyağı dökülerek servis edilen geleneksel bir yemektir."
+    },
+    {
+      "ad": "Muş Köftesi",
+      "aciklama": "İnce çekilmiş yağsız et ve bulgurun yoğrulup dış kabuk haline getirilmesi, içine kıymalı ve cevizli harç doldurularak haşlanmasıyla yapılan yöresel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve kış koşulları sebebiyle göllerin ve tarihi alanların rahatlıkla gezilebileceği haziran ile eylül ayları arasındaki dönem en uygun zamandır.",
+    "ulasim_notu": "Muş il merkezinden Erzurum istikametine uzanan karayolu üzerinden minibüs ve özel araçlarla yaklaşık bir saatlik yolculukla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yüksek dağ yaylalarındaki geleneksel arıcılık üretim döngüsünü ve bal hasadı dönemini incelemek yerel yaşam kültürünü tanımak açısından önemlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kayalıdere Kalesi",
+    "Hamurpet Gölü",
+    "Büyük Hamurpet Gölü"
+  ]
+}

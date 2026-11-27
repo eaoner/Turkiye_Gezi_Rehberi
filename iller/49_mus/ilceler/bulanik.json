@@ -1,0 +1,56 @@
+{
+  "plaka": "49",
+  "il_adi": "Muş",
+  "ilce_adi": "Bulanık",
+  "ilce_slug": "bulanik",
+  "ilce_qid": "Q2614475",
+  "spot": "Murat Nehri ile Haçlı Gölü'nün çevrelediği verimli ovada yükselen Bulanık, sulak alan ekosistemleri ve zengin tarihi geçmişiyle Doğu Anadolu'nun özgün coğrafyalarından biridir.",
+  "genel_bakis": "Muş il merkezinin doğusunda yer alan Bulanık, Murat Nehri havzası ile yüksek platolar arasına yayılan geniş ve bereketli bir ovada kuruludur. Eski çağlardan bu yana Urartu, Sasani, Selçuklu ve Osmanlı gibi çeşitli medeniyetlerin izlerini barındıran ilçe, tarih boyunca önemli kervan ve geçiş güzergâhlarının kesişim noktasında yer almıştır. Çevresini kuşatan engebeli dağ sıraları, ilkbaharda eriyen karlarla beslenen akarsuları ve geniş çayırlarıyla tipik bir Doğu Anadolu coğrafi karakteri sergiler.\n\nİlçenin en belirleyici doğa unsurlarından biri, zengin biyolojik çeşitliliğe ev sahipliği yapan Haçlı (Bulanık) Gölü ve çevresindeki sulak alan düzlükleridir. Geniş sazlıkları ve sığ kıyılarıyla çok sayıda göçmen kuş türünün güvenli üreme ve mola sahası olan bu göl havzası, dingin tabiatıyla öne çıkar. Bulanık Ovası'nın tarımsal üretimi ve yaylacılık geleneği, yerel kültürün, dayanışmanın ve mutfak mirasının yüzyıllardır canlı kalmasını sağlamaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Haçlı (Bulanık) Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güneyinde yer alan ve volkanik set oluşumu özelliklerine sahip olan göl, sığ suları ve kıyı sazlıklarıyla zengin bir sulak alan ekosistemi barındırır. Göçmen kuşların bölgedeki önemli dinlenme noktalarındandır.",
+      "gorsel_arama_terimi": "Haçlı Gölü Bulanık",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Esenlik Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Esenlik köyünde bulunan ve geçmişi beylikler dönemine kadar uzanan yapı, taş işçiliği ve dönemin yöresel mimari unsurlarını yansıtan taş duvarlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Esenlik Camii Bulanık",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Körpeağaç Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Körpeağaç köyünde yer alan cami, kesme taş ve moloz taş örgülü duvar dokusu ve geleneksel bölge mimarisine has yapısıyla öne çıkan tarihi ibadethanelerdendir.",
+      "gorsel_arama_terimi": "Körpeağaç Camii Muş",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Muş Köftesi",
+      "aciklama": "İnce çekilmiş yağsız et ve bulgurla hazırlanan harcın içi özel baharatlı kavrulmuş kıymayla doldurularak haşlanan, zahmetli yapımıyla bilinen geleneksel yemek."
+    },
+    {
+      "ad": "Çorti Aşı",
+      "aciklama": "Fermante edilmiş ekşi lahana yapraklarının dövme buğday ve et ile kısık ateşte uzun süre pişirilmesiyle yapılan yöreye özgü çorba."
+    },
+    {
+      "ad": "Hez Dolması",
+      "aciklama": "Kıyma, bulgur ve pirinç harcının taze lahana yapraklarına sarılıp sumak ekşisi aromasıyla pişirilmesiyle sunulan tencere yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, sulak alanların canlandığı ve doğanın yeşerdiği en uygun dönemdir.",
+    "ulasim_notu": "Muş il merkezinden doğu yönündeki kara yolu takip edilerek ya da çevre il ve ilçelerden kalkan minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Karasal iklim nedeniyle kışları sert geçen yörede, kış hazırlığı olarak yapılan kurutmalıklar ve çorti yapımı asırlık bir ev geleneğidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Haçlı Gölü Bulanık Muş",
+    "Esenlik Camii Bulanık",
+    "Bulanık Ovası Muş"
+  ]
+}

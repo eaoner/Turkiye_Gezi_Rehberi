@@ -1,0 +1,64 @@
+{
+  "plaka": "49",
+  "il_adi": "Muş",
+  "ilce_adi": "Muş (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2012030",
+  "spot": "Verimli Muş Ovası ile heybetli Kurtik Dağı yamaçları arasında kurulan Muş Merkez, köklü tarihi mirası ve zengin kültürel dokusuyla Doğu Anadolu'nun kadim durakları arasında yer alır.",
+  "genel_bakis": "Muş il merkezi, Çavuş Dağları'nın kuzey yamaçlarına yaslanmış konumu ve önünde uzanan geniş alüvyal Muş Ovası ile bölgenin en eski yerleşim havzalarından birine ev sahipliği yapar. Urartulardan itibaren stratejik bir kavşak niteliği taşıyan kent; Selçuklu, Artuklu ve Osmanlı dönemlerinde inşa edilen anıtsal taş eserlerle kimliğini korumuştur. Tarihi kale tepesinden bakıldığında kentin geleneksel dokusu ve verimli ovanın panoraması bütün yönleriyle izlenebilir.\n\nMerkez ilçe sınırlarında Murat Nehri üzerinde uzanan anıtsal köprü, dönemin taş işçiliğini günümüze aktaran ulu cami ve sivil mimari örnekleri kentin kültürel birikimini yansıtır. İlkbahar aylarında ovanın karlar eridikten sonra büründüğü canlı örtü ve endemik türler, bölge coğrafyasına kendine özgü bir karakter kazandırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Murat Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Murat Nehri üzerinde konumlanan ve Selçuklu mimarisinin izlerini taşıyan on iki gözlü tarihi köprü, bölgenin en önemli anıtsal mühendislik eserleri arasında yer alır.",
+      "gorsel_arama_terimi": "Tarihi Murat Köprüsü Muş",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Muş Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kentin en yüksek tepesinde yükselen tarihi kale, geçmişte savunma amaçlı kullanılmış olup günümüzde Muş Ovası ve şehir dokusuna hâkim bir seyir noktası niteliğindedir.",
+      "gorsel_arama_terimi": "Muş Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Muş Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şehir merkezinde yer alan ve kesme taştan inşa edilmiş olan ulu cami, yalın mimarisi, sivri kemerli açıklıkları ve tarihi mezar taşlarıyla öne çıkan kadim bir ibadethanedir.",
+      "gorsel_arama_terimi": "Muş Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Muş Ovası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tektonik kökenli geniş bir çöküntü havzası olan Muş Ovası, ilkbaharda açan endemik kırmızı Muş laleleri ve Murat Nehri'nin menderesleriyle dikkat çeken geniş bir doğal alandır.",
+      "gorsel_arama_terimi": "Muş Ovası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Muş Köftesi (Hafta Direği)",
+      "aciklama": "İnce çekilmiş yağsız et ve bulgurla yorulan dış kabuğun içine, kavrulmuş kıymalı ve baharatlı harcın doldurulup haşlanmasıyla hazırlanan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Çorti Aşı",
+      "aciklama": "Özel olarak hazırlanan fermente lahana turşusunun dövme buğday ve kemikli et ile uzun süre ağır ateşte pişirilmesiyle yapılan ekşimsi bir yöre yemeğidir."
+    },
+    {
+      "ad": "Hez Dolması",
+      "aciklama": "Haşlanmış lahana yapraklarına kıymalı ve bulgurlu harcın sarılmasıyla pişirilen, sumak suyu eklenerek tatlandırılan geleneksel bir tencere lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğal örtünün canlandığı ve lale mevsiminin yaşandığı mayıs ayı ile ılık hava koşullarının sürdüğü eylül-ekim ayları seyahat için uygundur.",
+    "ulasim_notu": "İl merkezine havayolu ve demiryolu hatları ile karayolu üzerinden düzenli seferlerle ulaşım sağlanmaktadır.",
+    "kulturel_ipucu": "Dokuma geleneğinin sürdüğü köylerde üretilen geleneksel kilimler ve zengin bulgur kültürü kentin özgün mirasını oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Tarihi Murat Köprüsü Muş",
+    "Muş Kalesi",
+    "Muş Ulu Camii",
+    "Muş Ovası"
+  ]
+}

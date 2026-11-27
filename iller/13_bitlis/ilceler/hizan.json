@@ -1,0 +1,63 @@
+{
+  "plaka": "13",
+  "il_adi": "Bitlis",
+  "ilce_adi": "Hizan",
+  "ilce_slug": "hizan",
+  "ilce_qid": "Q2186592",
+  "spot": "Güneydoğu Toroslar'ın sarp vadilerine kurulu taş köyleri, asırlık taş kemer köprüleri ve kaliteli karakovan balıyla öne çıkan dağlık ilçe.",
+  "genel_bakis": "Bitlis il merkezinin güneydoğusunda, Güneydoğu Toroslar silsilesinin dik ve derin vadilerle yarıldığı engebeli bir coğrafyada konumlanan Hizan, geleneksel kırsal mimarisini günümüze kadar koruyabilmiş yerleşim dokusuyla tanınır. Yamaçlara basamaklar halinde oturan taştan kargir evler, dar dağ patikaları ve vadileri aşan asırlık taş köprüler, ilçenin zorlu tabiat koşullarıyla bütünleşen mimari karakterini şekillendirir. Yüksek rakımlı yaylalar ve zengin endemik bitki örtüsü, tarih boyunca bölgede arıcılık ile fındık üretiminin gelişmesini sağlamıştır.\n\nİlçenin derin vadilerinde yer alan köyler, coğrafi yalıtılmışlık sayesinde kendine has kültürel kimliğini ve geleneksel yaşam biçimini muhafaza etmiştir. Özellikle sarp yamaçlara kurulu Uzuntaş köyü taş konutları, Hizan Çayı ve yan kolları üzerinde yükselen tarihi kemer köprüler ile verimli vadilerdeki tarım kültürü, ilçeyi Doğu Anadolu'nun en özgün kırsal miras alanlarından biri kılar. Zengin flora ve temiz su kaynakları, yörenin meşhur karakovan balı üretimi için elverişli bir zemin sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Uzuntaş Köyü Taş Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Sarp dağ yamacına basamaklar halinde inşa edilen çok katlı geleneksel taş evler, harçsız yığma taş işçiliği ve vadinin topoğrafyasına kusursuz uyumuyla Doğu Anadolu kırsal mimarisinin seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Hizan Uzuntaş köyü taş evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hizan Taş Kemer Köprüleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hizan Çayı ve derin yan kanyonlar üzerine kesme ve moloz taştan inşa edilen tek gözlü tarihi kemer köprüler, yüzyıllar boyunca kervan ve yayla ulaşımını sağlamıştır.",
+      "gorsel_arama_terimi": "Hizan taş köprü Bitlis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Nazar Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe sınırları içindeki derin vadi tabanında uzanan akarsu üzerinde kurulu tek kemerli tarihi taş köprü, Osmanlı dönemi yerel taş ustalığının dayanıklı yapısını yansıtır.",
+      "gorsel_arama_terimi": "Hizan Nazar köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hizan Kanyonu ve Vadileri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek dağ silsileleri arasından akan derelerin oluşturduğu dik kayalık vadiler, zengin yaban hayatı ve arıcılığa elverişli zengin dağ florasıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Hizan kanyonu vadi Bitlis",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hizan Karakovan Balı",
+      "aciklama": "Yüksek dağ yaylalarındaki zengin çiçek florasından sepet veya oyma kütük kovanlarda hiçbir suni müdahale olmadan üretilen aromatik doğal bal."
+    },
+    {
+      "ad": "Hizan Fındığı",
+      "aciklama": "Mikroklima özelliği gösteren vadi tabanlarında yetiştirilen, ince kabuklu ve yağ oranı yüksek yerel fındık türü."
+    },
+    {
+      "ad": "Kavurmalı Hizan Ekmeği",
+      "aciklama": "Geleneksel taş tandırlarda pişirilen ve bölgenin doğal kışlık kavurmasıyla tüketilen kalın kabuklu köy ekmeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının tamamen açık olduğu, vadilerin yeşile büründüğü mayıs ile eylül ayları arasındaki dönem seyahat için en elverişli zamandır.",
+    "ulasim_notu": "Tatvan ve Bitlis merkezden kalkan minibüslerle ya da şahsi araçla virajlı dağ güzergahı üzerinden ulaşım sağlanır; kışın yol koşullarına dikkat edilmelidir.",
+    "kulturel_ipucu": "Dağ köylerinde geleneksel taş mimari ve günlük köy yaşamı sürdüğünden yerleşim yerlerinde çevreye ve mahremiyete özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hizan Uzuntaş köyü",
+    "Hizan Bitlis taş evler",
+    "Hizan tarihi köprü"
+  ]
+}

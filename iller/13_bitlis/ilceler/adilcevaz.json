@@ -1,0 +1,64 @@
+{
+  "plaka": "13",
+  "il_adi": "Bitlis",
+  "ilce_adi": "Adilcevaz",
+  "ilce_slug": "adilcevaz",
+  "ilce_qid": "Q49100380",
+  "spot": "Van Gölü'nün kuzey kıyısında, Süphan Dağı'nın eteklerine kurulan Adilcevaz; Urartu kaleleri, Selçuklu mirası ve bereketli ceviz bahçeleriyle öne çıkar.",
+  "genel_bakis": "Bitlis'in kuzeydoğusunda, Van Gölü havzasının en geniş kıyı şeritlerinden birine sahip olan Adilcevaz, heybetli Süphan Dağı'nın güney yamaçlarında yer alır. Antik dönemden itibaren göl kıyısındaki korunaklı konumu ve tatlı su kaynaklarıyla önemli bir yerleşim odağı olmuştur. Urartu Krallığı'nın stratejik savunma ve depolama merkezlerinden Kef Kalesi'nin yanı sıra göl kıyısındaki tarihi kale kalıntıları ve Selçuklu dönemine tarihlenen anıtsal yapılar, ilçenin köklü geçmişini somutlaştırır.\n\nİlçe coğrafyası, volkanik toprakların sağladığı verim ve mikroklima etkisi sayesinde tarımsal zenginliğe sahiptir. Özellikle kabuk inceliği ve kalitesiyle bilinen ceviz ağaçları, kıyı boyunca uzanan meyve bahçeleri ve sodalı göl sularının oluşturduğu kıyı ekosistemi ilçenin karakteristik peyzajını biçimlendirir. Adilcevaz, tarihsel kalıntıları ve dağ eteklerine uzanan doğal hatlarıyla havzanın dikkate değer duraklarındandır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kef Kalesi",
+      "kategori": "Antik Kent",
+      "aciklama": "Süphan Dağı yamaçlarında yer alan Urartu kalesidir. Milattan önce 7. yüzyılda II. Rusa döneminde inşa edilen yapı, taş kabartmaları ve anıtsal kilerleriyle bilinir.",
+      "gorsel_arama_terimi": "Adilcevaz Kef Kalesi",
+      "wikidata_qid": "Q60786968"
+    },
+    {
+      "ad": "Adilcevaz Sahil Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Van Gölü kıyısındaki yalçın kayalıklar üzerinde yükselen kale, antik çağlardan Osmanlı dönemine kadar göl güvenliğini sağlamak amacıyla kullanılmıştır.",
+      "gorsel_arama_terimi": "Adilcevaz Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tuğrul Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Göl kıyısında yer alan ve Zal Paşa Camii olarak da anılan 16. yüzyıl Osmanlı dönemi eseri; kesme taş mimarisi ve çok kubbeli plan şemasıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Adilcevaz Tuğrul Bey Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Süphan Dağı Etekleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "4.058 metre yüksekliğindeki sönmüş volkanik dağın etekleri, zengin bitki örtüsü ve göl manzaralı rotalarıyla dağcılık ile doğa yürüyüşü imkânı sunar.",
+      "gorsel_arama_terimi": "Süphan Dağı",
+      "wikidata_qid": "Q194212"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Adilcevaz Cevizi",
+      "aciklama": "İnce kabuğu, dolgun iç yapısı ve yüksek yağ oranıyla coğrafi işaret tesciline sahip yöresel ceviz türüdür."
+    },
+    {
+      "ad": "Ceviz Reçeli",
+      "aciklama": "Henüz olgunlaşmamış yeşil cevizlerin kabuklarıyla birlikte tatlandırılarak karanfille kaynatılmasıyla hazırlanan geleneksel tatlıdır."
+    },
+    {
+      "ad": "İnci Kefali",
+      "aciklama": "Van Gölü havzasına özgü endemik balık türünün yöreye has yöntemlerle tandırda ya da buğulama usulüyle pişirilmesidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, sahil şeridini gezmek ve Süphan Dağı eteklerinde yürüyüş yapmak için en elverişli zaman aralığıdır.",
+    "ulasim_notu": "Tatvan ve Ahlat üzerinden geçen sahil yolu boyunca düzenli kara yolu seferleri ile ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Yörede köklü bir gelenek olan ceviz ağacı oymacılığı ve yerel ceviz hasadı kültürü hakkında bilgi edinmek gezi deneyimini tamamlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Adilcevaz Kef Kalesi",
+    "Adilcevaz Kalesi",
+    "Adilcevaz Tuğrul Bey Camii",
+    "Süphan Dağı Adilcevaz"
+  ]
+}

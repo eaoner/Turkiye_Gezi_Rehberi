@@ -1,0 +1,71 @@
+{
+  "plaka": "13",
+  "il_adi": "Bitlis",
+  "ilce_adi": "Ahlat",
+  "ilce_slug": "ahlat",
+  "ilce_qid": "Q15981193",
+  "spot": "Van Gölü'nün kuzeybatı kıyısında yükselen Ahlat, Selçuklu taş işçiliğinin abidevi anıt mezarları ve açık hava müzesi niteliğindeki tarihi dokusuyla öne çıkar.",
+  "genel_bakis": "Van Gölü havzasının kuzeybatısında, Nemrut ve Süphan volkanik dağlarının arasında konumlanan Ahlat, Orta Çağ Türk-İslam mimarisinin günümüze ulaşan en zengin miras alanlarından biridir. Bölgeye özgü kızıl ve gri tonlardaki volkanik tüf taşının ustalıkla işlendiği kümbetler, mezar taşları ve kale kalıntıları, ilçenin bin yılı aşan kadim yerleşim kimliğini biçimlendirir. Kubbet-ül İslam unvanını taşıyan tarihi merkez, zengin kültür katmanlarıyla Doğu Anadolu'nun önemli açık hava müzelerinden biri olarak kabul edilir.\n\nİlçenin silüetini belirleyen anıtsal kümbetler, silindirik ve poligonal gövdeleri ile konik külah çatılarıyla göl kıyısında uzanır. Dünyanın en geniş İslam mezarlıklarından sayılan Selçuklu Meydan Mezarlığı, boyları birkaç metreyi bulan bezemeli taşlarıyla taş oyma sanatının zirvesini sergiler. Verimli göl kıyısı toprakları, Nazik Gölü havzası ve tarihi zanaat geleneğiyle Ahlat, doğa ile kültürel anıtların iç içe geçtiği özel bir coğrafyadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ahlat Selçuklu Meydan Mezarlığı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Orta Çağ Türk-İslam dünyasının en büyük tarihi mezarlık alanlarından biri olup iki yüz dönümü aşan sahada ejder motifleri, kufi kitabeler ve geometrik bezemelerle bezeli binlerce dikilitaş ve sanduka barındırır.",
+      "gorsel_arama_terimi": "Ahlat Selçuklu Meydan Mezarlığı",
+      "wikidata_qid": "Q12808365"
+    },
+    {
+      "ad": "Emir Bayındır Kümbeti ve Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Akkoyunlu döneminde inşa edilen yapı, sütunlu revaklı açık galeri mimarisi ve zengin taş kabartmalarıyla geleneksel kümbet planından ayrılan özgün bir mimari kompozisyon sunar.",
+      "gorsel_arama_terimi": "Emir Bayındır Kümbeti Ahlat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çifte Kümbetler",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Biri Buğatay Aka diğeri Şirin Hatun adına kesme tüf taşından silindirik gövdeli ve konik külahlı olarak yükselen iki anıt mezar, Selçuklu taş süsleme sanatının seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Ahlat Çifte Kümbetler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ahlat Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Meydan mezarlığının yakınında konumlanan müze, bölgedeki arkeolojik kazılardan çıkarılan Neolitik, Urartu, Selçuklu ve Osmanlı dönemlerine ait taş ve seramik eserleri sergiler.",
+      "gorsel_arama_terimi": "Ahlat Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Nazik Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin kuzeybatısında yer alan tatlı su gölü, kış aylarında bütünüyle donan yüzeyi, sazlık alanları ve çevresindeki sulak alan kuş popülasyonuyla doğal bir dinlenme sahasıdır.",
+      "gorsel_arama_terimi": "Nazik Gölü Bitlis",
+      "wikidata_qid": "Q6577317"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karakovan Balı",
+      "aciklama": "Süphan Dağı ve Ahlat yaylalarındaki zengin kır çiçeklerinden geleneksel sepet kovanlarda katkısız olarak üretilen aromatik süzme ve petek bal."
+    },
+    {
+      "ad": "Çorti Aşı",
+      "aciklama": "Fermente edilmiş ekşi lahana parçalarının kemikli kuzu eti, buğday yarması ve tereyağı ile harmanlanarak ağır ateşte pişirildiği geleneksel sulu yemek."
+    },
+    {
+      "ad": "Katıklı Dolma",
+      "aciklama": "İnce kabak dilimlerinin bulgurlu ve kıymalı iç harçla sarılarak pişirilmesi ve üzerine sarımsaklı süzme yoğurt ile kızdırılmış yağ gezdirilmesiyle hazırlanan yöresel tat."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, hava koşullarının ılıman seyrettiği ve açık hava anıtlarının rahatlıkla incelenebildiği en uygun zamandır.",
+    "ulasim_notu": "Tatvan ve Adilcevaz ilçe merkezlerinden düzenli karayolu seferleriyle ilçeye varılabilir; hava yolu için Muş veya Ferit Melen Havalimanı tercih edilir.",
+    "kulturel_ipucu": "Selçuklu Meydan Mezarlığı ve kümbetlerdeki taş oyma bezemeleri fotoğraflamak için yatay gün ışığının detayları belirginleştirdiği sabah veya gün batımı saatleri uygundur."
+  },
+  "gorsel_arama_terimleri": [
+    "Ahlat Selçuklu Meydan Mezarlığı",
+    "Emir Bayındır Kümbeti",
+    "Ahlat Çifte Kümbetler",
+    "Nazik Gölü"
+  ]
+}

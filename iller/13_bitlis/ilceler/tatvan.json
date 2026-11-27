@@ -1,0 +1,63 @@
+{
+  "plaka": "13",
+  "il_adi": "Bitlis",
+  "ilce_adi": "Tatvan",
+  "ilce_slug": "tatvan",
+  "ilce_qid": "Q2214840",
+  "spot": "Van Gölü'nün batı kıyısında yükselen volkanik Nemrut Kalderası ve feribot iskelesiyle Doğu Anadolu'nun önemli kavşak noktası.",
+  "genel_bakis": "Tatvan, Van Gölü'nün batı sahil şeridinde yer alan ve doğal liman konumuyla tarih boyunca bölgenin ticaret ve ulaşım merkezi olan stratejik bir ilçedir. Güneyinde heybetli dağ sıraları, batısında ise volkanik Nemrut Dağı ile çevrilidir. Tarihi İpek Yolu güzergâhında bulunan yerleşim, tren feribotu bağlantısıyla demiryolu ağını göl üzerinden Van'a ve ötesine bağlayan hayati bir lojistik merkez niteliği taşır.\n\nİlçenin en belirgin doğal değeri, dünyanın en büyük kalderalarından biri olan Nemrut Krater Gölü ve çevresindeki volkanik oluşumlardır. Volkanik patlamalar sonucu biçimlenen bu coğrafya, sıcak ve soğuk gölleri, buhar bacaları ve zengin bitki örtüsüyle dikkat çeker. İlçe sahil şeridi ise göl ekosistemi ve kıyı yürüyüş rotalarıyla bölgenin dinlenme ve gezi duraklarının başında gelir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Nemrut Krater Gölü ve Kalderası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Nemrut Dağı zirvesinde yer alan kaldera, dünyanın en büyük kalderalarından biridir. İçerisinde soğuk ve ılıca niteliğinde sıcak krater gölleri, lav çıkış bacaları ve volkanik kayaçlar barındırır.",
+      "gorsel_arama_terimi": "Nemrut Krater Golu",
+      "wikidata_qid": "Q841556"
+    },
+    {
+      "ad": "El-Aman Hanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tatvan ile Bitlis arasındaki Rahva Geçidi'nde bulunan kervansaray, 16. yüzyılda Hüsrev Paşa tarafından yaptırılmıştır. Külliye niteliğindeki yapı cami, hamam ve kervansaray birimlerinden oluşur.",
+      "gorsel_arama_terimi": "El-Aman Hani",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tatvan Sahil Parkı ve İskelesi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Van Gölü sahilinde uzanan kentsel dinlenme alanı, göl boyunca devam eden yürüyüş yolları ve Türkiye'nin en büyük tren feribotlarının yanaştığı iskele sahasıyla ilçenin simge noktasıdır.",
+      "gorsel_arama_terimi": "Tatvan Sahili Van Golu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tatvan Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim bir tepede yer alan kale, Urartu ve Osmanlı dönemlerinde savunma ve gözetleme amaçlı kullanılmış taş tahkimat izlerini taşır.",
+      "gorsel_arama_terimi": "Tatvan Kalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Büryan Kebabı",
+      "aciklama": "Özel tasarlanmış derin kuyu tandırlarda çengellere asılarak buhar ve odun közünde saatlerce pişirilen kemikli oğlak veya kuzu eti yemeğidir."
+    },
+    {
+      "ad": "Bitlis Katıklı Dolması",
+      "aciklama": "İnce ince doğranıp kurutulmuş veya taze kabakların kıymalı ve bulgurlu harçla doldurularak sarımsaklı yoğurt eşliğinde servis edildiği geleneksel lezzettir."
+    },
+    {
+      "ad": "Çorti Aşı",
+      "aciklama": "Lahana turşusunun dövme buğday ve kemikli et ile uzun süre kaynatılmasıyla hazırlanan ekşi aromalı doyurucu yöre çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Nemrut Kalderası ve sahil yürüyüşleri için haziran ile ekim ayları arası en elverişli dönemdir; kış aylarında kar kalınlığı fazladır.",
+    "ulasim_notu": "İlçe merkezine kara yoluyla ve Bitlis-Van hattındaki düzenli otobüslerle erişilebilir; ayrıca feribot limanı bulunmaktadır.",
+    "kulturel_ipucu": "Bölgede gölün sodalı suyunda yetişen inci kefali av yasaklarına ve Nemrut Kalderası'nın hassas ekolojik kurallarına uyulmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Nemrut Krater Golu",
+    "Tatvan Van Golu",
+    "El-Aman Hani"
+  ]
+}

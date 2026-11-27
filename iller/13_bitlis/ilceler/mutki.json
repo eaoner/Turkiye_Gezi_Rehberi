@@ -1,0 +1,56 @@
+{
+  "plaka": "13",
+  "il_adi": "Bitlis",
+  "ilce_adi": "Mutki",
+  "ilce_slug": "mutki",
+  "ilce_qid": "Q1860747",
+  "spot": "Güneydoğu Toroslar'ın engebeli sarp vadileri arasında meşe ormanları, tarihi kemer köprüleri ve zengin arıcılık geleneğiyle öne çıkan dağlık yerleşim.",
+  "genel_bakis": "Bitlis'in batısında, Muş ve Batman sınırlarına komşu dağlık bir coğrafyada konumlanan Mutki, Güneydoğu Toroslar'ın engebeli silsileleri ve derin kanyon vadileriyle çevrilidir. Tarih boyunca kervan güzergâhlarının ve dağ geçitlerinin kesiştiği ilçe, sık meşe orman örtüsü, vadi tabanlarından akan gür akarsuları ve sarp yamaçlara serpiştirilmiş geleneksel taş mimarili köy dokusuyla dikkat çeker. Yüksek rakımlı yaylalar ve sert topoğrafya, yerleşimin kendine özgü kültürel kimliğini ve doğayla uyumlu yaşam tarzını yüzyıllar boyunca muhafaza etmesini sağlamıştır.\n\nİlçe arazisi, doğa yürüyüşü rotaları, vadi aşan kemerli taş köprüler ve zengin arıcılık geleneğiyle karakteristik bir yapı sunar. Yaylalarında üretilen kara kovan balı, meşe balı ve zengin ceviz ağaçları yörenin kadim tarımsal üretim temelini oluşturur. Mutki Deresi ve kolları çevresindeki vadiler, bozulmamış flora çeşitliliği ve dingin kırsal yaşam ritmiyle bölgenin özgün dağlık kültürünü yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mutki Tarihi Kemer Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mutki Deresi üzerine kesme ve moloz taş malzeme kullanılarak tek gözlü yuvarlak kemer formatında inşa edilen yapı, kervan yollarının vadi geçişlerini sağlayan kadim ulaşım mimarisinin örneğidir.",
+      "gorsel_arama_terimi": "Mutki tarihi taş köprü Bitlis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mutki Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sarp dağ sıraları arasından kıvrılarak akan çayın açtığı derin kanyon vadi, sık meşe korulukları ve zengin su kaynaklarıyla dağ yürüyüşü ve kırsal peyzaj izleme olanağı sunar.",
+      "gorsel_arama_terimi": "Mutki çayı vadisi Bitlis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Meydan Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yüksek irtifadaki zengin çayırları ve endemik kır çiçekleriyle kaplı geniş yayla düzlüğü, geleneksel hayvancılık pratiklerinin ve zengin arıcılık faaliyetlerinin sürdürüldüğü doğal alandır.",
+      "gorsel_arama_terimi": "Mutki yaylası meşe ormanları Bitlis",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mutki Meşe ve Karakovan Balı",
+      "aciklama": "İlçenin sık meşe ormanları ve yüksek rakımlı yaylalarındaki zengin kır florasından geleneksel yöntemlerle derlenen koyu kıvamlı ve keskin aromalı doğal bal."
+    },
+    {
+      "ad": "Mutki Cevizi",
+      "aciklama": "Vadi tabanlarındaki yaşlı ağaçlardan toplanan, yüksek yağ oranına ve ince kabuk yapısına sahip yöresel ceviz çeşidi."
+    },
+    {
+      "ad": "Çorti Aşı",
+      "aciklama": "Fermente edilmiş lahana parçalarının dövme buğday ve kemikli et ile bakır kazanlarda ağır ateşte pişirildiği ekşili geleneksel yöre yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık yolların kar örtüsünden arındığı ve doğanın yeşerdiği haziran ayı başından eylül sonuna kadar olan dönem en uygun ziyaret aralığıdır.",
+    "ulasim_notu": "Bitlis il merkezine yaklaşık kırk kilometre mesafedeki ilçeye virajlı dağ yolları üzerinden düzenli minibüs seferleri ve şahsi araçlarla ulaşılır.",
+    "kulturel_ipucu": "Dağ köylerinde asırlık ceviz ağacı tarımı ile sepet kovanlarda sürdürülen geleneksel arıcılık üretim döngüsü gözlemlenmeye değerdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mutki tarihi taş köprü Bitlis",
+    "Mutki vadisi meşe ormanları Bitlis",
+    "Mutki köyleri ve doğası Bitlis"
+  ]
+}

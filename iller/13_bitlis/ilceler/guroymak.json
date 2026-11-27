@@ -1,0 +1,64 @@
+{
+  "plaka": "13",
+  "il_adi": "Bitlis",
+  "ilce_adi": "Güroymak",
+  "ilce_slug": "guroymak",
+  "ilce_qid": "Q49103938",
+  "spot": "Nemrut Kalderası eteklerinde yükselen Güroymak, kış aylarında buharlaşan şifalı Budaklı Kaplıcası, Selçuklu devri kümbetleri ve köklü el sanatlarıyla Doğu Anadolu'nun karakteristik bir merkezidir.",
+  "genel_bakis": "Bitlis il merkezinin kuzeybatısında, Muş Ovası ile Van Gölü havzası arasındaki geçiş kuşağında yer alan Güroymak, volkanik oluşumlu topoğrafyası ve zengin jeotermal kaynaklarıyla dikkat çeker. Nemrut Dağı volkanizmasının çevresel mirasını taşıyan ilçe arazisi, mineral yönünden zengin sıcak su çıkışları ve geniş tarım düzlükleriyle çevrilidir. Tarihsel olarak bölgenin önemli kültür ve inanç kavşaklarından biri konumunda bulunan ilçe, geçmişten günümüze taşınan taş işçiliği ve mimari mirasıyla geçmişin izlerini korumayı başarmıştır.\n\nİlçenin en belirgin kimlik öğelerinden biri, açık havada kaynayan sularıyla kış aylarında sıra dışı manzaralar sunan doğal termal kaynaklarıdır. Kırsal mahallelerde sürdürülen geleneksel yaşam biçimi, yerel taş ve çamur işçiliğiyle üretilen tandırlar ve hayvancılık kültürü Güroymak'ın kültürel dokusunu tamamlar. Çevresini kuşatan yüksek dağ sıraları arasında dingin bir atmosfer sunan ilçe, doğa gözlemcileri ve bölge tarihini keşfetmek isteyenler için özgün bir rota niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Budaklı Kaplıcası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Nemrut volkanizmasına bağlı fay hatlarından beslenen doğal termal su kaynağıdır. Kış mevsiminde karla kaplı arazinin ortasında yükselen buharları ve manda ile atların sıcak sularda yıkandığı özgün manzarasıyla belgesel fotoğrafçılığında öne çıkar.",
+      "gorsel_arama_terimi": "Budakli Kaplicasi Guroymak Bitlis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kalender Ağa Kümbeti",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin Kümbet Mahallesi'nde yer alan ve 1290 yılı Selçuklu dönemine tarihlenen anıtsal mezar yapısıdır. Yöresel Ahlat taşından kesme taş işçiliğiyle inşa edilmiş olup silindirik gövdesi ve konik külahıyla bölgenin Orta Çağ mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Kalender Aga Kumbeti Guroymak Bitlis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Güroymak Barajı ve Seyir Terası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Tarımsal sulama amaçlı kurulan göletin çevresindeki dinlenme alanı, dağ manzaraları ve dingin su yüzeyiyle ilçe çevresinde doğa yürüyüşü ve seyir imkanı sunar.",
+      "gorsel_arama_terimi": "Guroymak Baraji Bitlis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Günkırı Tandır Atölyeleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Günkırı beldesinde asırlık gelenekle sürdürülen kırmızı killi toprağın keçi kılı ve samanla yoğrulmasıyla üretilen geleneksel çamur tandırların yapım ve kurutma alanıdır.",
+      "gorsel_arama_terimi": "Gunkiri Guroymak Bitlis",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çorti Aşı",
+      "aciklama": "Ekşitilmiş lahana sapları, buğday yarması ve kemikli etin ağır ateşte pişirilmesiyle hazırlanan geleneksel çorbadır."
+    },
+    {
+      "ad": "Büryan Kebabı",
+      "aciklama": "Özel olarak hazırlanan derin kuyu tandırlarda buhar ve köz ısısında saatlerce pişirilen yöresel et yemeğidir."
+    },
+    {
+      "ad": "Katıklı Dolma",
+      "aciklama": "Kurutulmuş veya taze kabakların kıymalı bulgur harcıyla doldurulup süzme yoğurt ve kızdırılmış tereyağıyla sunulan Bitlis klasiğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğal termal su buharlarının oluşturduğu manzaralar için kış mevsimi, açık hava yürüyüşleri ve tarihi alan ziyaretleri için mayıs-eylül arası uygundur.",
+    "ulasim_notu": "Bitlis-Muş karayolu (D300) üzerinde bulunan ilçeye Bitlis ve Tatvan merkezden kalkan toplu taşıma araçlarıyla karayolu üzerinden rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Budaklı Kaplıcası tamamen doğal açık kaynak alanıdır; termal suyu ve fotoğraf karelerini kış mevsiminde sabahın erken saatlerinde izlemek tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Budakli Kaplicasi Guroymak",
+    "Kalender Aga Kumbeti Guroymak",
+    "Guroymak Bitlis",
+    "Gunkiri Guroymak"
+  ]
+}

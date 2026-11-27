@@ -1,0 +1,67 @@
+{
+  "plaka": "13",
+  "il_adi": "Bitlis",
+  "ilce_adi": "Bitlis (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2550582",
+  "spot": "Sarp vadilerin yamacına kurulu tarihi taş dokusu, kadim medreseleri ve heybetli kalesiyle Bitlis, Doğu Anadolu'nun zengin geçmişini günümüze taşır.",
+  "genel_bakis": "Bitlis Deresi'nin oluşturduğu derin vadi yatağına kurulan il merkezi, sarp topoğrafyaya uyum sağlamış geleneksel taş evleri ve anıtsal yapılarıyla kendine has bir yerleşim kimliği sergiler. Tarih boyunca İpek Yolu güzergâhında stratejik bir geçit vazifesi üstlenen kent; Urartulardan Selçuklulara, Şerefhanoğulları Beyliği'nden Osmanlı İmparatorluğu'na uzanan çok katmanlı bir kültürel mirası bünyesinde barındırır. Şehrin dokusunu biçimlendiren açık renkli yerel tüf taşından inşa edilmiş kervansaraylar, köprüler ve camiler, derin vadinin iki yamacını adeta açık hava müzesi görünümüne kavuşturur.\n\nGünümüzde tarihi sokak aksları, restore edilen taş köprüleri ve mimari mirasıyla dikkat çeken Bitlis merkezi, Doğu Anadolu'nun özgün kent dokusunu en iyi koruyan duraklar arasında yer alır. Karasal iklim koşullarının hâkim olduğu kentte, yüksek yamaçlara basamaklar halinde tırmanan yapılaşma planı hem coğrafi şartların bir cevabı hem de bölgenin köklü taş işçiliği geleneğinin somut bir yansımasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bitlis Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şehrin merkezinde sarp bir kaya kütlesi üzerinde yükselen kale, kente hâkim konumu ve savunma mimarisiyle öne çıkar.",
+      "gorsel_arama_terimi": "Bitlis Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İhlasiye Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu mimari üslubunu taşıyan ve Şerefhanoğulları döneminde inşa edilen medrese, taş süslemeleri ve eyvanlı plan şemasıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Ihlasiye Medresesi Bitlis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bitlis Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "12. yüzyılda inşa edilen ve çok ayaklı cami plan şemasının önemli örneklerinden biri olan mabet, kalın payeleri ve taş kemerleriyle karakterizedir.",
+      "gorsel_arama_terimi": "Bitlis Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Bitlis Evleri ve Dere Üstü Köprüleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Vadi boyunca uzanan kesme taş konaklar ve Bitlis Deresi üzerindeki tarihi kemer köprüler, kentsel kimliğin temel omurgasını oluşturur.",
+      "gorsel_arama_terimi": "Bitlis tarihi evleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bitlis Büryan Kebabı",
+      "aciklama": "Tandır kuyularında kuru buhar tekniğiyle saatlerce pişirilen kuzu etinden hazırlanan geleneksel lezzettir."
+    },
+    {
+      "ad": "Avşor Çorbası",
+      "aciklama": "Büryan etinin kendi yağı ve suyuyla sebzelerin harmanlanarak kaynatılmasıyla hazırlanan koyu kıvamlı sabah aşıdır."
+    },
+    {
+      "ad": "Katıklı Dolma",
+      "aciklama": "Kabak dilimlerinin içine bulgur ve kıymalı harç konularak pişirilmesi ve üzerine süzme yoğurt eklenmesiyle servis edilen yemektir."
+    },
+    {
+      "ad": "Çorti Aşı",
+      "aciklama": "Fermente edilmiş lahana saplarının dövme buğday ve kemikli etle ağır ateşte pişirildiği ekşimsi yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı vadinin serin ikliminde yürüyerek tarihi dokuyu keşfetmek için en elverişli dönemdir.",
+    "ulasim_notu": "İl merkezine çevre illerden kara yoluyla rahatça erişilebilir; sarp vadi içindeki tarihi sokaklar yürüyerek gezilmeye uygundur.",
+    "kulturel_ipucu": "Yöresel taş işçiliğiyle biçimlenmiş sokak aralarında yürürken eğimli arazideki merdivenli geçitler ve geleneksel avlu düzenleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bitlis Kalesi",
+    "Ihlasiye Medresesi Bitlis",
+    "Bitlis Ulu Camii"
+  ]
+}

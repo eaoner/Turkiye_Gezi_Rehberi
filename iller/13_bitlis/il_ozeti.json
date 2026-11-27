@@ -1,0 +1,89 @@
+{
+  "plaka": "13",
+  "il_adi": "Bitlis",
+  "il_slug": "bitlis",
+  "il_qid": "Q83239",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Kümbetler ve Krater Gölleri Diyarı",
+  "kapak_alt_baslik": "Van Gölü havzasında yükselen kadim Selçuklu mirası ve volkanik dağların gölgesindeki zengin tarih",
+  "kapak_gorsel_sorgulari": [
+    "Ahlat Selçuklu Mezarlığı",
+    "Nemrut Krater Gölü Tatvan",
+    "Bitlis Kalesi",
+    "İhlasiye Medresesi Bitlis"
+  ],
+  "editoryal_giris": "Van Gölü'nün batı havzasında konumlanan Bitlis, dik dağ sıraları, volkanik kalderalar ve derin vadiler arasına kurulmuş kadim yerleşim dokusuyla Doğu Anadolu'nun en karakteristik coğrafyalarından birini temsil eder. Tarih boyunca İpek Yolu güzergâhında stratejik bir geçiş noktası üstlenen kent, bünyesinde barındırdığı anıtsal kümbetleri, kervansarayları, köprüleri ve taş mimarisiyle açık hava müzesi niteliğindedir. Rahva Ovası'ndan süzülen El-Aman Hanı gibi abidevi menzil yapıları, bölgenin tarihî ticaret ağındaki merkezî rolünü gözler önüne serer.\n\nİlin kültürel ve coğrafi zenginliği, Ahlat'taki abidevi Selçuklu taş işçiliği ve Nemrut Kalderası'nın jeolojik mirasıyla bütünleşir. Dünyanın en büyük Türk-İslam mezarlıklarından biri olan Ahlat Selçuklu Meydan Mezarlığı, taş oymacılığının zirveye ulaştığı mezar taşları ve kümbetleriyle zamana meydan okur. Yanı başındaki Tatvan kıyılarından yükselen Nemrut Krater Gölü ise zengin ekosistemi ve volkanik kalderasıyla kentin doğa harikalarını tamamlar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Van Gölü havzası ve volkanik Nemrut Dağı ile çevrili dağlık arazi; kışları yoğun kar yağışlı ve sert karasal, yazları kurak ve ılıman iklim hâkimdir.",
+    "en_iyi_mevsim": "Haziran ve eylül ayları arası, açık hava gezileri ve kaldera yürüyüşleri için en uygun hava koşullarını sunar.",
+    "ulasim_mantigi": "Muş veya Van ferit Melen havalimanları üzerinden kara yoluyla ya da Van Gölü Ekspresi tren hattı ile Tatvan'a varılarak sağlanır.",
+    "one_cikan_kimlik": [
+      "Ahlat Selçuklu Kümbetleri",
+      "Nemrut Krater Gölü",
+      "Geleneksel Taş Mimarisi",
+      "Büryan Kebabı Kültürü"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Vadideki Kadim Doku ve Taş Miras",
+      "duraklar": [
+        "Bitlis Kalesi",
+        "İhlasiye Medresesi",
+        "Ulu Camii",
+        "El-Aman Hanı"
+      ],
+      "aciklama": "Bitlis vadi tabanındaki dik kayalıklara kurulu tarihî kaleden başlanarak İhlasiye Medresesi'nin Selçuklu taş işçiliği ve Selçuklu döneminden günümüze uzanan Ulu Camii ziyaret edilir. Günün devamında Rahva Geçidi'nde yer alan abidevi El-Aman Hanı incelenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Selçuklu Taş İşçiliği ve Kümbetler",
+      "duraklar": [
+        "Ahlat Selçuklu Meydan Mezarlığı",
+        "Usta Şagirt Kümbeti",
+        "Emir Bayındır Kümbeti",
+        "Ahlat Müzesi"
+      ],
+      "aciklama": "Van Gölü kıyısındaki Ahlat'ta yer alan anıtsal Selçuklu Meydan Mezarlığı'ndaki işlemeli şahideler ve Usta Şagirt ile Emir Bayındır kümbetleri incelenir; ardından Ahlat Müzesi'ndeki arkeolojik eserler görülür."
+    },
+    {
+      "gun": 3,
+      "baslik": "Volkanik Zirveler ve Göl Kıyıları",
+      "duraklar": [
+        "Nemrut Krater Gölü",
+        "Buhar Bacaları",
+        "Tatvan Sahili",
+        "Adilcevaz Kef Kalesi"
+      ],
+      "aciklama": "Tatvan üzerinden çıkılan Nemrut Kalderası'nda sıcak ve soğuk krater gölleri ile volkanik buhar bacaları gezilir; öğleden sonra Van Gölü kıyısındaki Adilcevaz'da Urartu mirası Kef Kalesi ziyaret edilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Büryan Kebabı",
+      "aciklama": "Derin kuyu fırınlarında buhar ve köz ateşiyle saatlerce pişirilen kemikli oğlak veya kuzu eti."
+    },
+    {
+      "ad": "Avşor",
+      "aciklama": "Büryan kebabının pişirilmesi sırasında biriken et suyu, kemik suyu ve sebzelerle hazırlanan geleneksel çorba."
+    },
+    {
+      "ad": "Bitlis Köftesi",
+      "aciklama": "İnce bulgur ve dövülmüş yağsız etle yoğrulan dış harcın içine özel kıymalı iç konularak haşlanan yöresel köfte."
+    },
+    {
+      "ad": "Ciğer Taplaması",
+      "aciklama": "Dövülmüş taze kuzu ciğeri, ince bulgur ve baharat harcının yoğrulup şekillendirilerek pişirildiği geleneksel lezzet."
+    },
+    {
+      "ad": "Çorti Aşı",
+      "aciklama": "Ekşitilmiş lahana turşusu, dövme buğday ve kemikli etin birlikte uzun süre kaynatılmasıyla yapılan ekşi aromalı yemek."
+    },
+    {
+      "ad": "Karakovan Balı",
+      "aciklama": "Hizan yaylalarındaki zengin kır florasında, geleneksel ahşap ve sepet kovanlarda katkısız üretilen doğal bal."
+    }
+  ],
+  "editoryal_not": "Kış aylarında yoğun kar yağışı alan bölgede Nemrut Kalderası yolu uzun süre ulaşıma kapalı kalabildiğinden krater gölü gezisi için yaz ve erken sonbahar ayları tercih edilmelidir."
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "29",
+  "il_adi": "Gümüşhane",
+  "ilce_adi": "Köse",
+  "ilce_slug": "kose",
+  "ilce_qid": "Q49105717",
+  "spot": "Gümüşhane'nin güneydoğusunda dalgalı platolar, göletler ve antik yerleşim izleriyle şekillenen sakin bir Anadolu ilçesi.",
+  "genel_bakis": "Gümüşhane'nin güneydoğu kesiminde yer alan Köse, Doğu Karadeniz sıradağlarının güney eteklerinde, Kelkit Havzası ile Bayburt Platosu arasındaki geçiş kuşağında konumlanır. Yüksek rakımlı bozkır topoğrafyası ve geniş tarım arazileri, ilçeye Doğu Karadeniz kıyı şeridinden oldukça farklı, karasal bir coğrafi kimlik kazandırır. Bölgenin geçmişi Doğu Roma ve Selçuklu dönemlerine uzanmakta olup yerleşim alanının çevresindeki höyükler ve yeraltı galerileri tarihi zenginliğin önemli işaretleridir.\n\nİlçe ekonomisi ve günlük yaşamı geleneksel kuru tarım ile hayvancılık çevresinde gelişmiştir. Köse Baraj Gölü çevresindeki yeşil kuşak, ilçenin belirgin dinlenme ve yürüyüş alanını oluştururken vadiler boyunca uzanan plato düzlükleri doğa gözlemi için sade rotalar sunar. Karasal iklim koşullarının hâkim olduğu Köse, sakin atmosferi ve açık ufuk çizgisiyle tipik İç Doğu Anadolu plato kültürünü yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Köse Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Köse Deresi üzerinde sulama amacıyla inşa edilen barajın oluşturduğu göl, plato ortasında uzanan su yüzeyi ve kıyı ağaçlandırmalarıyla ilçenin başlıca açık hava dinlenme sahasıdır.",
+      "gorsel_arama_terimi": "Köse Barajı Gümüşhane",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Köse Yeraltı Şehri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine yakın yamaçlarda tüf kayalara oyulmuş galeri, sığınak ve tünel kalıntılarından oluşan erken dönem yeraltı sığınma kompleksi.",
+      "gorsel_arama_terimi": "Köse Yeraltı Şehri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yaylım Köyü Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Köse sınırları içindeki dik kayalık yüzeylere oyulmuş, antik dönem defin geleneklerini ve bölgedeki erken taş işçiliğini belgeleyen mezar odaları.",
+      "gorsel_arama_terimi": "Yaylım Köyü Köse Gümüşhane",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Siron",
+      "aciklama": "Rulo yapılıp dilimlenen yufkaların fırınlandıktan sonra sarımsaklı süzme yoğurt ve kızdırılmış tereyağı ile servis edildiği yöresel hamur işi."
+    },
+    {
+      "ad": "Gendime Çorbası",
+      "aciklama": "Aşurelik buğday, yoğurt ve nane eşliğinde ağır ateşte pişirilen, doyurucu ve geleneksel bir çorba."
+    },
+    {
+      "ad": "Lemis",
+      "aciklama": "İnce açılmış yufka içerisine pazı, çökelek veya patates konularak sac üzerinde pişirilen ve tereyağı ile yağlanan börek türü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve sert kış koşulları sebebiyle en dengeli gezi dönemi haziran ve eylül ayları arasındaki yaz mevsimidir.",
+    "ulasim_notu": "Gümüşhane kent merkezine yaklaşık 47 kilometre mesafededir; Kelkit ve Bayburt bağlantı yolları üzerinden kara yolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede kırsal gelenekler korunmakta olup yerel pazarlarda geleneksel kuru bakliyat ve süt ürünleri temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Köse Barajı Gümüşhane",
+    "Köse Yeraltı Şehri",
+    "Köse Gümüşhane manzarası"
+  ]
+}

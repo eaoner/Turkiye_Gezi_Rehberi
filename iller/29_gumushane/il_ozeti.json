@@ -1,0 +1,87 @@
+{
+  "plaka": "29",
+  "il_adi": "Gümüşhane",
+  "il_slug": "gumushane",
+  "il_qid": "Q482788",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Gümüş Madenlerinin ve Vadilerin Kadim Mirası",
+  "kapak_alt_baslik": "Tarihi İpek Yolu güzergâhında kanyonlar, mağaralar ve dağ kaleleri arasında bir keşif rotası.",
+  "kapak_gorsel_sorgulari": [
+    "Karaca Cave Torul Gumushane",
+    "Kov Kalesi Gumushane",
+    "Santa Harabeleri Gumushane"
+  ],
+  "editoryal_giris": "Doğu Karadeniz Dağları ile İç Anadolu düzlükleri arasında doğal bir geçit oluşturan Gümüşhane, derin kanyonları, vadi tabanlarına gizlenmiş yerleşimleri ve binlerce yıllık madencilik geçmişiyle özgün bir karaktere sahiptir. Tarihi İpek Yolu güzergâhında yer alan kent, Roma ve Bizans dönemlerinden Osmanlı İmparatorluğu'na uzanan süreçte gümüş yataklarının sağladığı stratejik önemle gelişmiş, sarp kayalıklar üzerine inşa edilen gözetleme kaleleri ve ticaret yollarını denetleyen korunaklı mevkilerle tahkim edilmiştir.\n\nHarşit Çayı vadisi boyunca sıralanan kaya mezarları, manastır kalıntıları ve yer altı oluşumları, bölgenin jeolojik çeşitliliğini gözler önüne sererken; yüksek dağ eteklerindeki yaylalar ve buzul gölleri zengin bir ekosistem sunar. Farklı kültürlerin mimari ve tarımsal izlerini barındıran yerleşim dokusu, yöreye özgü dut ve ceviz üretimine dayalı köklü mutfak kültürüyle birleşerek ziyaretçilerine derinlikli bir coğrafi hafıza sunmaktadır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Doğu Karadeniz sıradağlarının güney yamaçlarında yer alır. Kıyı kesiminin nemli havası ile karasal iklim arasında geçiş özelliği gösterir; kışlar soğuk ve karlı, yazlar kurak geçer.",
+    "en_iyi_mevsim": "Doğa yürüyüşleri ve yayla rotaları için mayıs sonundan ekim başına kadar olan dönem uygundur.",
+    "ulasim_mantigi": "Trabzon Havalimanı üzerinden karayoluyla Zigana Geçidi aşılarak veya Erzurum-Erzincan güzergâhı üzerinden karayolu bağlantılarıyla ulaşım sağlanır.",
+    "one_cikan_kimlik": [
+      "Tarihi gümüş madenleri ve darphaneler",
+      "Zigana Geçidi ve Harşit Vadisi ulaşım koridoru",
+      "Karstik mağara oluşumları",
+      "Sarp kayalık kaleleri ve manastır kalıntıları",
+      "Dut ve cevize dayalı pestil-köme geleneği"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Harşit Vadisi ve Mağara Formasyonları",
+      "duraklar": [
+        "Süleymaniye Mahallesi",
+        "Canca Kalesi",
+        "Karaca Mağarası",
+        "Torul Kalesi"
+      ],
+      "aciklama": "Eski Gümüşhane olarak bilinen Süleymaniye Mahallesi'ndeki cami, kilise ve konak kalıntıları incelendikten sonra sarp kayalıklar üzerindeki Canca Kalesi izlenir; ardından Harşit Vadisi boyunca ilerlenerek zengin damlataşı oluşumlarına sahip Karaca Mağarası ve Torul Kalesi ziyaret edilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "İpek Yolu Mirası ve Antik Garnizon",
+      "duraklar": [
+        "Kov Kalesi",
+        "Satala Antik Kenti",
+        "Tomara Şelalesi Tabiat Parkı"
+      ],
+      "aciklama": "Kelkit Havzası'na geçilerek Roma İmparatorluğu'nun 15. Lejyon karargâhı olan Satala Antik Kenti kalıntıları ve ticaret yolunu denetleyen Kov Kalesi incelenir; günün devamında Şiran yönündeki tebeşir formasyonlu kayalıklardan fışkıran Tomara Şelalesi görülür."
+    },
+    {
+      "gun": 3,
+      "baslik": "Dumanlı Dağlar ve Yayla Yerleşimleri",
+      "duraklar": [
+        "Santa Harabeleri",
+        "Kromni Vadisi",
+        "Limni Gölü Tabiat Parkı"
+      ],
+      "aciklama": "Yüksek rakımlı Dumanlı Köyü sınırlarında yedi ayrı mahalleden oluşan taş mimarili Santa Harabeleri ve tarihi şapelleriyle bilinen Kromni Vadisi gezilir; tur dağ göknarları arasındaki Limni Gölü Tabiat Parkı yürüyüşüyle tamamlanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Pestil ve Köme",
+      "aciklama": "Harşit Vadisi'nde yetişen dut şırasının un, süt ve bal ile kaynatılıp ceviz veya fındıkla işlenmesiyle elde edilen tescilli tatlı türleri."
+    },
+    {
+      "ad": "Siron",
+      "aciklama": "İnce açılıp fırınlanan yufka rulolarının tepsiye dizilip süzme yoğurt, sarımsak ve tereyağlı sosla harmanlandığı yöresel yemek."
+    },
+    {
+      "ad": "Gendime Çorbası",
+      "aciklama": "Aşurelik yarma buğday, nohut, kuru fasulye ve kemikli etin kısık ateşte pişirilip tereyağlı nane ile tatlandırıldığı geleneksel çorba."
+    },
+    {
+      "ad": "Lemis",
+      "aciklama": "İnce açılan mayasız hamurun içine pazı, ıspanak veya çökelek konularak sac üzerinde pişirilen ve tereyağı sürülerek sunulan geleneksel hamur işi."
+    },
+    {
+      "ad": "Mantı Çorbası",
+      "aciklama": "Kıymalı minik hamur bohçalarının haşlanıp yoğurtlu ya da salçalı sıcak et suyu eşliğinde sunulduğu doyurucu öğün."
+    },
+    {
+      "ad": "Kuşburnu Marmelatı",
+      "aciklama": "Bölgenin dağ yamaçlarında yabani olarak yetişen kuşburnu meyvelerinin çekirdeklerinden arındırılarak kaynatılmasıyla üretilen geleneksel marmelat."
+    }
+  ],
+  "editoryal_not": "Kentin tarihi yapıları ve yayla kalıntıları engebeli ve yüksek rakımlı arazilerde dağılmış durumdadır; rota boyunca hava koşullarındaki ani değişimlere karşı hazırlıklı olunmalı, özellikle vadi ve yayla yollarında zemin şartları gözetilmelidir."
+}

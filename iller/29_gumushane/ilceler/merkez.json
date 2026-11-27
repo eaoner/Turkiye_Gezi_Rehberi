@@ -1,0 +1,68 @@
+{
+  "plaka": "29",
+  "il_adi": "Gümüşhane",
+  "ilce_adi": "Gümüşhane (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q1999114",
+  "spot": "Harşit Vadisi boyunca uzanan kadim madenci kenti, Süleymaniye yerleşim dokusu, sarp kaleleri ve zengin meyve işleme kültürüyle öne çıkar.",
+  "genel_bakis": "Gümüşhane il merkezi, Doğu Karadeniz Dağları ile İç Anadolu platosu arasındaki geçiş kuşağında, derin Harşit Vadisi boyunca konumlanır. Antik Çağ'dan Osmanlı dönemine kadar zengin gümüş ve kurşun yataklarıyla bilinen yerleşim, İmparatorluk darphanelerine maden sağlayan stratejik bir sanayi ve ticaret odağı olmuştur. 19. yüzyılın sonlarına kadar bugünkü Süleymaniye Mahallesi mevkiinde gelişen eski şehir, maden ocaklarının önemini yitirmesi ve ulaşım akslarının vadi tabanına kaymasıyla bugünkü yerine taşınmıştır.\n\nEski şehrin camileri, kiliseleri, hamamları ve köşk kalıntıları, kentin çok katmanlı geçmişini açık hava müzesi niteliğinde sergiler. Sarp kayalıklar üzerine kurulu gözetleme kaleleriyle korunan ilçe, Zigana Geçidi'nin güney eteklerinde yer alması sayesinde kış ve ilkbahar dönemlerinde belirgin iklimsel farklılıklar yaşar. Dut, pestil ve köme üretimi ilçenin kırsal ekonomisinde ve gastronomik kimliğinde temel bir yer tutar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Süleymaniye Mahallesi (Eski Gümüşhane)",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Gümüşhane'nin 19. yüzyıla kadar yerleşim gördüğü eski vadi yamacı; camileri, kiliseleri, köşk kalıntıları ve taş hamamlarıyla çok kültürlü madencilik tarihini yansıtır.",
+      "gorsel_arama_terimi": "Süleymaniye Mahallesi Gümüşhane",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Canca Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Harşit Vadisi'ne hâkim yüksek bir kaya kütlesi üzerine inşa edilen savunma yapısı, Roma ve Orta Çağ dönemlerine uzanan gözetleme kuleleriyle korunmuştur.",
+      "gorsel_arama_terimi": "Canca Kalesi Gümüşhane",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kov Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe sınırları içindeki Esenyurt Köyü yakınlarında dik bir kayalık üzerinde yükselen kale, Selçuklu ve Osmanlı dönemlerinde kervan yollarını denetlemiştir.",
+      "gorsel_arama_terimi": "Kov Kalesi Gümüşhane",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Santa Harabeleri (Dumanlı)",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Dumanlı Köyü sınırlarında yedi ayrı mahalleden oluşan tarihi madenci yerleşimi; taş evleri, çeşmeleri ve kiliseleriyle Doğu Karadeniz dağ mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Santa Harabeleri Dumanlı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gümüşhane Pestili ve Kömesi",
+      "aciklama": "Yöreye özgü dut şırası, un, süt ve bal karışılarak hazırlanan herlenin ceviz veya fındıkla buluşmasıyla elde edilen tescilli tatlı çeşididir."
+    },
+    {
+      "ad": "Siron",
+      "aciklama": "Fırınlanmış yufka rulolarının sarmısaklı süzme yoğurt, tereyağı ve kavrulmuş kıymayla fırınlanıp sıcak sunulmasıyla yapılan geleneksel yemektir."
+    },
+    {
+      "ad": "Lemis",
+      "aciklama": "İnce açılmış hamurun pazı, çökelek veya patatesli harçla doldurularak sac üzerinde pişirilip tereyağlanmasıyla hazırlanan hamur işidir."
+    },
+    {
+      "ad": "Gendime Çorbası",
+      "aciklama": "Aşurelik buğday, nohut, yoğurt ve nane aromalı tereyağı ile pişirilen, doyurucu geleneksel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-ekim dönemi açık hava yürüyüşleri ve tarihi yerleşimleri incelemek için en uygun hava koşullarını sunar.",
+    "ulasim_notu": "Trabzon-Erzurum karayolu (D885) üzerinde bulunan kente karayoluyla düzenli otobüs seferleri ve çevre illerden minibüslerle ulaşılır.",
+    "kulturel_ipucu": "Tarihi Süleymaniye yerleşimindeki patikalarda yürürken sağlam tabanlı ayakkabılar tercih edilmeli ve dut hasadı sonrası geleneksel pestil serim süreçleri incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Süleymaniye Mahallesi Gümüşhane",
+    "Canca Kalesi Gümüşhane",
+    "Santa Harabeleri Dumanlı",
+    "Kov Kalesi Gümüşhane"
+  ]
+}

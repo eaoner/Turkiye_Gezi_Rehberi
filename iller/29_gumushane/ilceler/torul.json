@@ -1,0 +1,64 @@
+{
+  "plaka": "29",
+  "il_adi": "Gümüşhane",
+  "ilce_adi": "Torul",
+  "ilce_slug": "torul",
+  "ilce_qid": "Q2390434",
+  "spot": "Harşit Vadisi'nin derin kanyonları, yer altı sarayı Karaca Mağarası ve görkemli Zigana Geçidi ile Torul, Doğu Karadeniz'in kadim geçit merkezidir.",
+  "genel_bakis": "Torul, Doğu Karadeniz Dağları ile iç kesimler arasındaki tarihî İpek Yolu güzergâhında, Harşit Çayı'nın şekillendirdiği derin ve sarp bir vadi tabanında yer alır. Karadeniz kıyısını Anadolu yaylalarına bağlayan stratejik Zigana Geçidi'nin eteklerinde kurulan ilçe, antik çağlardan itibaren kervanların ve orduların geçiş noktası olmuştur. Sahip olduğu zorlu topografya, Torul'a hem doğal bir korunak sağlamış hem de derin kanyonlar ile karstik oluşumların meydana gelmesine zemin hazırlamıştır.\n\nİlçenin en tanınmış simgesi olan Karaca Mağarası, sarkıt, dikit ve damlataşı oluşumlarıyla yer altı jeolojisinin zengin örneklerini sergiler. Harşit Vadisi boyunca yükselen Torul Kalesi ve kanyon yamaçları, yörenin zengin savunma mimarisini gözler önüne serer. İklim olarak Karadeniz'in nemli havası ile Doğu Anadolu'nun karasal dinamikleri arasında bir geçiş kuşağı barındıran Torul, dağ köyleri ve yaylalarıyla geleneksel yaylacılık kültürünü yaşatmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karaca Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Cebeli köyü sınırlarında yer alan mağara, milyonlarca yılda oluşan sarkıt, dikit, sütun, bayrak ve perde damlataşları ile zengin bir karstik yer altı dünyası sunar. Yatay yapısı ve ahşap yürüyüş yollarıyla gezilebilmektedir.",
+      "gorsel_arama_terimi": "Karaca Mağarası Torul",
+      "wikidata_qid": "Q6018155"
+    },
+    {
+      "ad": "Torul Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Harşit Vadisi'ne hâkim yüksek kireçtaşı kayalık üzerine Orta Çağ döneminde inşa edilen savunma yapısı, vadi boyunca uzanan tarihî kervan yolunu denetim altında tutmak amacıyla kullanılmıştır.",
+      "gorsel_arama_terimi": "Torul Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zigana Geçidi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kuzey Anadolu Dağları üzerinde yer alan ve tarihî İpek Yolu'nun en önemli dağ geçitlerinden biri olan Zigana, Trabzon kıyısı ile iç bölgeler arasında dağ manzaraları eşliğinde coğrafi bir eşik oluşturur.",
+      "gorsel_arama_terimi": "Zigana Geçidi",
+      "wikidata_qid": "Q1994116"
+    },
+    {
+      "ad": "Limni Gölü Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Torul ve Zigana orman kuşağı içinde, sarıçam ve ladin ağaçlarıyla çevrili krater gölü niteliğindeki bu doğal saha, gölet çevresi yürüyüş parkurları ve dağ ekosistemiyle öne çıkar.",
+      "gorsel_arama_terimi": "Limni Gölü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pestil ve Köme",
+      "aciklama": "Bölgede yetişen dutların şırası, un, süt ve bal ile kaynatılarak serilen pestil ile cevizlerin ipe dizilip herleye batırılmasıyla hazırlanan geleneksel köme."
+    },
+    {
+      "ad": "Siron",
+      "aciklama": "Kurutulmuş yufka rulolarının fırın tepsisine dizilip sıcak su, sarımsaklı süzme yoğurt ve tereyağında kavrulmuş sos ile buluşturulduğu yöresel hamur aşı."
+    },
+    {
+      "ad": "Gendime Çorbası",
+      "aciklama": "Aşurelik buğday, nohut, kuru fasulye ve yoğurt tabanı ile pişirilip üzerine tereyağlı dağ nanesi gezdirilerek servis edilen doyurucu çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Karaca Mağarası ve yayla rotaları için en elverişli zaman mayıs ile ekim ayları arasıdır; kış döneminde ise Zigana Geçidi çevresi karlı manzaralar sunar.",
+    "ulasim_notu": "Gümüşhane ve Trabzon yönünden D885 karayolu takip edilerek ilçeye ve Harşit Vadisi boyunca uzanan duraklara karayoluyla doğrudan ulaşılabilir.",
+    "kulturel_ipucu": "Harşit Vadisi boyunca kurulan geleneksel köylerde dut pekmezi ve pestil üretimi kültürel belleğin ayrılmaz bir parçasını oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Karaca Mağarası",
+    "Torul Kalesi",
+    "Zigana Geçidi",
+    "Limni Gölü Tabiat Parkı"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "29",
+  "il_adi": "Gümüşhane",
+  "ilce_adi": "Kürtün",
+  "ilce_slug": "kurtun",
+  "ilce_qid": "Q13746538",
+  "spot": "Örümcek Ormanları'nın anıt ladinleri, Çağlayandibi Şelalesi ve kadim Güvende ile Kazıkbeli yaylalarıyla Doğu Karadeniz'in gür orman kuşağı.",
+  "genel_bakis": "Gümüşhane'nin kuzeybatısında, Harşit Vadisi'nin dik yamaçları üzerinde yer alan Kürtün, Karadeniz ardı dağ kuşağının en nemli ve orman dokusu en yoğun kesiminde konumlanır. İlçe coğrafyası, derin kanyon vadileri, akarsuları ve binlerce metreye uzanan yüksek yaylalarıyla belirgin bir doğa mozaiği sunar. Bölgenin simgesi niteliğindeki Örümcek Ormanları Tabiatı Koruma Alanı, Avrupa ve Kafkasya'nın en yüksek ve en geniş çaplı ladin ile köknar anıt ağaçlarını barındıran olağanüstü bir ekosistemdir.\n\nKürtün, doğal zenginliklerinin yanı sıra yüzyıllardır yaşayan yaylacılık geleneği ve ahşap zanaatıyla da kültürel kimliğini korur. Asırlık Güvende ve Kazıkbeli yaylaları, yaz aylarında çevre illerden gelen konuklarla canlanan kadim şenlik kültürünün merkezidir. Yörede şimşir ve ıhlamur gibi sert ağaçlardan el tezgâhlarında üretilen ahşap kaşıklar ve yayıklar, Harşit havzasının yaşayan somut mirasını oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Örümcek Ormanları Tabiatı Koruma Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Avrupa ve Kafkasya'nın en boylu doğu ladini ve köknar anıt ağaçlarını barındıran, zengin biyolojik çeşitliliğe ve flora dokusuna sahip koruma alanıdır.",
+      "gorsel_arama_terimi": "Örümcek Ormanları Kürtün",
+      "wikidata_qid": "Q6073860"
+    },
+    {
+      "ad": "Çağlayandibi Şelalesi Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yeşilköy sınırları içerisinde kayalık yamaçtan dökülen yüksek debili çağlayanı, seyir yürüyüş yolları ve gür vadi bitki örtüsüyle öne çıkan tabiat parkıdır.",
+      "gorsel_arama_terimi": "Çağlayandibi Şelalesi Tabiat Parkı",
+      "wikidata_qid": "Q107481123"
+    },
+    {
+      "ad": "Güvende Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek rakımlı plato düzlüğü, geleneksel yayla evleri, açık hava camisi ve asırlık yayla şenliği kültürüyle yörenin en köklü buluşma alanıdır.",
+      "gorsel_arama_terimi": "Güvende Yaylası Kürtün",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kazıkbeli Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Doğu Karadeniz dağ silsilesinde yer alan, geniş meraları ve yüzlerce yıllık geçmişe sahip geleneksel yaz pazarı geleneğiyle bilinen yayla yerleşimidir.",
+      "gorsel_arama_terimi": "Kazıkbeli Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kürtün Aktoprak Ekmeği",
+      "aciklama": "Taş fırınlarda ekşi maya ile pişirilen, kalın kabuklu ve uzun süre tazeliğini koruyan geleneksel köy ekmeği."
+    },
+    {
+      "ad": "Siron",
+      "aciklama": "Fırınlanmış hamur rulolarının sarımsaklı süzme yoğurt ve kızgın tereyağı ile buluşturulmasıyla servis edilen yöresel lezzet."
+    },
+    {
+      "ad": "Lemis",
+      "aciklama": "İnce açılan yufkanın içerisine pazı, çökelek veya patates harcı konularak saç üzerinde pişirilen geleneksel börek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Haziran ile eylül ayları arası, anıt ağaç yürüyüşleri ve yayla rotaları için en elverişli dönemdir.",
+    "ulasim_notu": "Gümüşhane-Torul-Tirebolu karayolu güzergâhından Harşit Vadisi boyunca minibüs ve özel araçla kolayca varılır.",
+    "kulturel_ipucu": "Yörede el tezgâhlarında şimşir ağacından oyularak yapılan ahşap kaşıklar önemli bir zanaat mirasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Örümcek Ormanları Kürtün",
+    "Çağlayandibi Şelalesi Tabiat Parkı",
+    "Güvende Yaylası Kürtün",
+    "Kazıkbeli Yaylası"
+  ]
+}

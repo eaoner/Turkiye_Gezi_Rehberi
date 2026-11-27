@@ -1,0 +1,56 @@
+{
+  "plaka": "29",
+  "il_adi": "Gümüşhane",
+  "ilce_adi": "Şiran",
+  "ilce_slug": "siran",
+  "ilce_qid": "Q2371499",
+  "spot": "Kireçtaşı kayalıklarından kırk ayrı koldan dökülen Tomara Şelalesi ve yemyeşil yaylalarıyla Şiran, Doğu Karadeniz dağlarının güney kuşağında doğayla iç içe dingin bir rota sunar.",
+  "genel_bakis": "Gümüşhane'nin güneybatısında, Kelkit Havzası ile Doğu Karadeniz Dağları'nın kesişiminde yer alan Şiran, zengin su kaynakları ve verimli tarım arazileriyle çevrilidir. Tarih boyunca Doğu Karadeniz sahilini Anadolu'nun iç kesimlerine bağlayan kervan yollarının üzerinde konumlanan ilçe, doğu-batı eksenli vadi tabanında kurulmuştur. Kireçtaşı katmanlarının oluşturduğu karstik jeolojik yapı, bölgeye gür kaynak suları ve dik vadiler kazandırmıştır.\n\nİlçenin en belirgin coğrafi değeri olan Tomara Şelalesi, dik kayalık yamaçlardan fışkıran çok kollu akışıyla tabiat parkı statüsünde korunmaktadır. Karadeniz dağları ile İç Anadolu'nun karasal iklimi arasında geçiş kuşağında bulunması, bitki örtüsü ve yerel tarım üretiminde çeşitlilik sağlamaktadır. Seydibaba Köyü çevresindeki tarihi doku ve vadi boyunca uzanan yayla yerleşimleri, doğa yürüyüşleri ve sakin kırsal keşifler için elverişli ortam oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tomara Şelalesi Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Seydibaba Köyü sınırlarında bulunan şelale, dik kaya yüzeyindeki çok sayıda kaynaktan fışkırarak dökülen karstik su çıkışlarıyla tanınır. Zengin gürgen, meşe ve fındık ağaçlarıyla çevrili vadide ahşap yürüyüş yolları ve seyir terasları yer alır.",
+      "gorsel_arama_terimi": "Tomara Şelalesi",
+      "wikidata_qid": "Q31190853"
+    },
+    {
+      "ad": "Seydibaba Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şiran'ın köklü dini ve kültürel miras odaklarından biri olan türbe, Seydibaba Köyü'nde yer alır. Kesme taş mimarisi ve geleneksel kırsal dokusuyla vadi boyunca süregelen kültürel geçmişi yansıtır.",
+      "gorsel_arama_terimi": "Seydibaba Şiran",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çakırkaya Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çakırkaya Köyü sınırlarında sarp bir kayalığa oyularak inşa edilen manastır yapısı, Doğu Karadeniz kaya mimarisinin özgün örneklerindendir. İç mekanında şapel ve kaya odaları barındırır.",
+      "gorsel_arama_terimi": "Çakırkaya Manastırı Şiran",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Siron",
+      "aciklama": "Fırınlanmış rulo yufkaların tepsiye dizilip sıcak su, sarımsaklı süzme yoğurt ve kızdırılmış tereyağı dökülerek servis edildiği geleneksel hamur aşıdır."
+    },
+    {
+      "ad": "Gendime Çorbası",
+      "aciklama": "Aşurelik buğday (gendime), kurutulmuş bakliyat ve tereyağlı sos ile ağır ateşte pişirilen, yörenin en kadim ve doyurucu çorbalarındandır."
+    },
+    {
+      "ad": "Şiran Pestil ve Kömesi",
+      "aciklama": "Yöre dutlarından elde edilen şıranın un ve sütle kaynatılarak kurutulmasıyla hazırlanan pestil ile cevizlerin bu karışıma batırılmasıyla yapılan kömedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem şelalenin en coşkulu aktığı ve doğa yürüyüşlerinin keyifle yapılabileceği en uygun zamandır.",
+    "ulasim_notu": "Gümüşhane il merkezine yaklaşık 90 kilometre mesafededir. Kelkit üzerinden veya Giresun Alucra güzergahından karayolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Şiran vadisinde üretilen siron ve dut pestilini geleneksel yöntemlerle hazırlayan köy sakinlerinden temin edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Tomara Şelalesi",
+    "Seydibaba Şiran",
+    "Çakırkaya Manastırı Şiran"
+  ]
+}

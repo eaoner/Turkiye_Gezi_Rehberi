@@ -1,0 +1,56 @@
+{
+  "plaka": "29",
+  "il_adi": "Gümüşhane",
+  "ilce_adi": "Kelkit",
+  "ilce_slug": "kelkit",
+  "ilce_qid": "Q49105410",
+  "spot": "Satala Antik Kenti'nin Roma mirası, geniş tarım havzası ve zengin zennik dokuma kültürüyle Doğu Karadeniz'in kadim yayla ovası.",
+  "genel_bakis": "Gümüşhane'nin güney kesiminde yer alan Kelkit, geniş tarım arazileri, yaylaları ve binlerce yıllık yerleşim geçmişiyle Doğu Karadeniz ile Doğu Anadolu geçiş kuşağında stratejik bir eşiktir. Kelkit Çayı'nın hayat verdiği ilçe havzası, tarih boyunca doğu-batı ve kuzey-güney yönlü kervan ile askerî yolların kesişim noktasında yer almıştır. Roma İmparatorluğu'nun doğu sınırındaki 15. Lejyon karargâhına ev sahipliği yapmış olan coğrafya, antik dönem kalıntılarından geleneksel kırsal mimariye kadar geniş bir tarihsel katman sunar.\n\nİlçenin kültürel kimliği, zengin tarımsal üretim ve geleneksel el sanatlarıyla harmanlanmıştır. Özellikle yün ipliğinden tezgâhlarda dokunan zennik kilimleri ve tescilli süt ürünleri yörenin somut mirasını canlı tutar. İklimsel olarak karasal özelliklerin baskın olduğu Kelkit Vadisi, çevresini kuşatan yeşil tepeleri, temiz yayla havası ve köklü kültürel dokusuyla keşfedilmeyi bekleyen önemli bir rota niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Satala Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Sadak Köyü sınırlarında yer alan Satala, Roma İmparatorluğu'nun doğu sınırını koruyan 15. Apollinaris Lejyonu'nun ana üssüdür. Su kemerleri, sur kalıntıları ve taş işçiliğiyle öne çıkar.",
+      "gorsel_arama_terimi": "Satala Antik Kenti",
+      "wikidata_qid": "Q973549"
+    },
+    {
+      "ad": "Sadak Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sadak Köyü hâkim noktasında kurulu olan yapı, Satala yerleşimini ve vadi geçişini denetlemek amacıyla inşa edilmiş, taş sur duvarları günümüze ulaşmış bir tahkimattır.",
+      "gorsel_arama_terimi": "Sadak Kalesi Kelkit",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kelkit Zennik Kültür Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Geleneksel motiflerle dokunan Kelkit zennik kilimlerinin, el tezgâhlarının ve yöresel etnografik eşyaların sergilendiği önemli bir kültürel mekândır.",
+      "gorsel_arama_terimi": "Kelkit zennik kilimi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kelkit Döneri",
+      "aciklama": "Yüksek rakımlı meralarda kekik ve doğal otlarla beslenen hayvanların etinden hazırlanan, kendine has lezzete sahip yöresel tescilli et yemeği."
+    },
+    {
+      "ad": "Siron",
+      "aciklama": "Fırınlanmış yufka rulolarının sarımsaklı süzme yoğurt ve kızdırılmış tereyağı ile harmanlanmasıyla sunulan geleneksel hamur aşı."
+    },
+    {
+      "ad": "Gendime Çorbası",
+      "aciklama": "Aşurelik buğday, kuru baklagiller ve et suyunun ağır ateşte pişirilip tereyağlı nane ile tatlandırıldığı doyurucu bir yöre çorbası."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası, antik alan gezileri ve yayla rotaları için ılıman hava koşulları sağlar.",
+    "ulasim_notu": "Gümüşhane ve Erzincan karayolu bağlantısı üzerinden düzenli minibüs ve otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Geleneksel tezgâhlarda dokunan kök boyalı zennik kilimleri yörenin en kıymetli el sanatı hatırasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Satala Antik Kenti",
+    "Sadak Kalesi Kelkit",
+    "Kelkit zennik kilimi"
+  ]
+}

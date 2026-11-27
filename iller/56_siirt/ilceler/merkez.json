@@ -1,0 +1,68 @@
+{
+  "plaka": "56",
+  "il_adi": "Siirt",
+  "ilce_adi": "Siirt (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2278307",
+  "spot": "Güneydoğu Anadolu ile Doğu Anadolu geçiş kuşağında yükselen Siirt Merkez, köklü Selçuklu mirası ve derin kanyon coğrafyasıyla özgün bir kültürel rota sunar.",
+  "genel_bakis": "Siirt Merkez, Güneydoğu Toroslar'ın eteklerinde, Botan Çayı vadisinin heybetli coğrafyasına komşu stratejik bir plato üzerinde kuruludur. Tarih boyunca Mezopotamya havzası ile Anadolu yaylaları arasında köprü görevi üstlenen yerleşim; Artuklular, Selçuklular ve Osmanlılar döneminde ilim ve ticaret merkezi niteliği kazanmıştır. Kent dokusu, geleneksel taş işçiliğinin görüldüğü dar sokaklar ve asırlık anıtsal yapılarla şekillenmiştir.\n\nİlçe sınırları, bir yandan kentin simgesi olan Selçuklu yadigarı Ulu Cami ve tarihi çarşı aksıyla kültürel bir hafıza barındırırken, diğer yandan Botan Vadisi Milli Parkı'nın sarp yarlarını içine alarak doğaseverlere etkileyici manzaralar sunar. Geleneksel büryan kebabı ve perde pilavı gibi asırlık lezzetler, dokumacılık geleneği ve zengin mutfak kültürü ilçenin kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Siirt Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1129 yılında Selçuklu Sultanı Mugisüddin Mahmud tarafından inşa ettirilen yapı, firuze ve kobalt mavisi çinilerle bezeli eğik tuğla minaresiyle Selçuklu mimarisinin Güneydoğu'daki en yetkin anıtlarındandır.",
+      "gorsel_arama_terimi": "Siirt Ulu Camii minaresi",
+      "wikidata_qid": "Q28828945"
+    },
+    {
+      "ad": "Rasıl Hacar (Delikli Taş)",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Botan Kanyonu'na yaklaşık 350 metre yükseklikten dik bir yamaçla bakan kireçtaşı kaya oluşumu, vadinin menderesler çizen yatağını ve sarp vadi tabanını panoramik açıdan izleme imkanı sunar.",
+      "gorsel_arama_terimi": "Rasıl Hacar Siirt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Botan Vadisi Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Botan Çayı boyunca uzanan kanyon vadisi, dik kireçtaşı yarları, zengin flora çeşitliliği ve yürüyüş patikalarıyla ilçenin en önemli doğa koruma ve açık hava rekreasyon alanıdır.",
+      "gorsel_arama_terimi": "Botan Vadisi Milli Parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Siirt Çarşısı ve Bakırcılar Sokağı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Siirt battaniyesi dokumacılığı, bakırcılık ve yerel el sanatlarının yaşatıldığı tarihi çarşı aksı, kentin ticari geçmişini ve gündelik kentsel yaşamını yansıtır.",
+      "gorsel_arama_terimi": "Siirt Bakırcılar Çarşısı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Büryan Kebabı",
+      "aciklama": "Kuyu biçimindeki derin tandırlarda buhar ve kor ateşi eşliğinde uzun saatler boyunca kemikli kuzu etinin pişirilmesiyle hazırlanan tescilli lezzet."
+    },
+    {
+      "ad": "Perde Pilavı",
+      "aciklama": "Keklik veya tavuk eti, pirinç, badem ve baharat harcının ince bir hamur kılıfı içerisine sarılarak özel fırın kaplarında nar gibi kızartılmasıyla pişirilen geleneksel pilav."
+    },
+    {
+      "ad": "Kitel (Siirt İçli Köftesi)",
+      "aciklama": "İnce çekilmiş bulgur hamurunun içine kıyma, soğan, maydanoz ve yöresel baharatlar doldurularak haşlama usulüyle pişirilen yassı formdaki geleneksel içli köfte."
+    },
+    {
+      "ad": "Siirt Fıstığı",
+      "aciklama": "Bölgenin kurak ikliminde yetişen, iri taneli, çıtlatılmış kabuğu ve aromatik tadıyla öne çıkan coğrafi işaretli kuruyemiş türü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, aşırı yaz sıcaklarının ve kış soğuklarının etkisiz olduğu en uygun seyahat dönemidir.",
+    "ulasim_notu": "Siirt Havalimanı kent merkezine yakın mesafededir; komşu illerden Batman ve Diyarbakır üzerinden düzenli kara yolu bağlantıları mevcuttur.",
+    "kulturel_ipucu": "Büryan kebabı yerel gelenek gereği genellikle sabahın erken saatlerinde tüketilir; tarihi çarşıda Siirt tiftik battaniyesi tezgâhları görülebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Siirt Ulu Camii",
+    "Rasıl Hacar Siirt",
+    "Botan Vadisi Milli Parkı",
+    "Siirt büryan kebabı"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "56",
+  "il_adi": "Siirt",
+  "ilce_adi": "Kurtalan",
+  "ilce_slug": "kurtalan",
+  "ilce_qid": "Q116482977",
+  "spot": "Güneydoğu Anadolu'nun verimli ovaları ile Garzan Çayı havzasında yer alan Kurtalan, tarihi demiryolu mirası ve zengin arkeolojik geçmişiyle bölgenin önemli merkezlerindendir.",
+  "genel_bakis": "Siirt il merkezinin batısında verimli tarım toprakları ve dalgalı düzlükler üzerinde uzanan Kurtalan, Garzan Çayı havzasının bereketiyle beslenen köklü bir yerleşimdir. Dicle Nehri havzası ile bağlantılı stratejik konumu sayesinde Neolitik ve Tunç Çağı'ndan itibaren iskân edilen ilçe coğrafyası, Mezopotamya kültürlerinin ticaret ve göç hatları üzerinde yer almıştır. Geniş tarım arazileri, höyükleri ve kadim su yolları ilçenin tarımsal ve kültürel kimliğini şekillendirmiştir.\n\nİlçenin yakın tarihindeki en belirleyici dönüm noktalarından biri demiryolu hattının ulaşması olmuştur. Başkentten doğuya uzanan Güney Kurtalan Ekspresi'nin son durağı olan tarihi gar yerleşkesi, Kurtalan'a simgesel bir ulaşım hafızası kazandırmıştır. İlçenin köylerinde yer alan Erzen ören yeri kalıntıları ve Başur Höyük arkeolojik buluntuları, köklü geçmişin izlerini günümüze taşıyan önemli duraklar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kurtalan Tren Garı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cumhuriyet dönemi demiryolu atılımının simgelerinden olan ve Güney Kurtalan Ekspresi'nin doğudaki nihai durağını oluşturan istasyon, taş mimarisi ve demiryolu mirasıyla ilçenin simgesidir.",
+      "gorsel_arama_terimi": "Kurtalan Tren Garı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Erzen Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Orta Çağ ve öncesinde bölgenin önemli idari merkezlerinden biri olan tarihi yerleşim alanı, sur izleri, sikke kalıntıları ve taş mimari unsurlarıyla geniş bir arkeolojik sahaya yayılır.",
+      "gorsel_arama_terimi": "Erzen Ören Yeri Siirt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Başur Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "Erken Tunç Çağı'na ait mezar buluntuları ve antik oyun taşlarıyla Mezopotamya ticaret ağlarının aydınlatılmasında önemli rol oynayan stratejik bir kazı alanıdır.",
+      "gorsel_arama_terimi": "Başur Höyük Kurtalan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Garzan Çayı Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sason Dağları'ndan doğup ilçe topraklarını geçerek Dicle'ye bağlanan akarsu yatağı, kıyı boyu bitki örtüsü ve dinlendirici kırsal peyzajıyla öne çıkan doğal bir su hattıdır.",
+      "gorsel_arama_terimi": "Garzan Çayı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Büryan Kebabı",
+      "aciklama": "Kemikli kuzu etlerinin derin kuyu fırınlarında odun közünün ısısıyla ve kendi buharında saatlerce pişirilmesiyle yapılan yöresel lezzettir."
+    },
+    {
+      "ad": "Perde Pilavı",
+      "aciklama": "Tavuk eti, pirinç, badem ve baharat karışımının ince hamur kılıfı içinde fırında kızartılmasıyla hazırlanan geleneksel Siirt yemeğidir."
+    },
+    {
+      "ad": "Kurtalan Kavunu",
+      "aciklama": "İlçenin verimli alüvyonlu topraklarında susuz yetiştirilen, kendine has tatlı aroması ve sert kabuk yapısıyla tanınan yöresel kavun türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki şiddetli kara iklimi sıcaklıklarından kaçınmak için bölgeyi gezmek adına ilkbahar ve sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "Siirt il merkezine kara yoluyla yaklaşık 30 kilometre mesafede bulunan ilçeye düzenli minibüs seferleri veya Ankara yönünden gelen nostaljik tren seferiyle ulaşılabilir.",
+    "kulturel_ipucu": "Demiryolu hattının getirdiği kültürel hareketlilik ile yerel tarım pazarlarının canlılığını gözlemlemek için sabahın erken vakitlerini tercih edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kurtalan Garı",
+    "Erzen Ören Yeri",
+    "Başur Höyük",
+    "Garzan Çayı"
+  ]
+}

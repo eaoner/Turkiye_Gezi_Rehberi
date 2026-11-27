@@ -1,0 +1,64 @@
+{
+  "plaka": "56",
+  "il_adi": "Siirt",
+  "ilce_adi": "Tillo'nun",
+  "ilce_slug": "tillo_nun",
+  "ilce_qid": "Q116449141",
+  "spot": "Tillo, asırlık medrese geleneği, UNESCO Geçici Miras Listesi'ndeki astronomik ışık hadisesi ve Botan Vadisi yamaçlarındaki manevi mirasıyla Güneydoğu Anadolu'nun kadim ilim merkezidir.",
+  "genel_bakis": "Siirt il merkezinin doğusunda, engebeli dağ silsileleri ile derin Botan Vadisi arasında uzanan plato düzlüğünde yer alan Tillo, tarih boyunca bölgenin en saygın ilim ve kültür duraklarından biri olmuştur. Yüzyıllar boyunca faaliyet gösteren geleneksel medreseleri, bünyesinde yetişen astronomi, matematik ve tasavvuf bilginleriyle tanınan ilçe; moloz taş ve harçla örülen kubbeli mimari yapıları, dar sokakları ve sükûnet dolu atmosferiyle kendine has bir kimlik taşır.\n\nİlçenin evrensel ölçekteki ünü, büyük mutasavvıf ve bilgin İbrahim Hakkı Hazretleri'nin hocası İsmail Fakirullah Hazretleri için 18. yüzyılda inşa ettiği türbe ve kurduğu eşsiz optik ışık düzeneğine dayanır. Ekinoks günlerinde sabahın ilk ışıklarının türbe sandukasına yansımasını sağlayan bu astronomi ve mimarlık şaheseri, Tillo Kalesi seyir terasından seyredilen Botan Kanyonu'nun vahşi tabiatıyla birleşerek ilçeyi benzersiz bir kültürel rota haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İsmail Fakirullah ve İbrahim Hakkı Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İbrahim Hakkı Hazretleri tarafından hocası İsmail Fakirullah anısına 18. yüzyılda yaptırılan türbe, UNESCO Dünya Mirası Geçici Listesi'ndedir. Türbedeki optik kule ve pencere mekanizması sayesinde, her yıl 21 Mart ve 23 Eylül ekinokslarında doğan güneşin ilk ışıkları hocanın sandukasının başucuna yansıtılmaktadır.",
+      "gorsel_arama_terimi": "Ismail Fakirullah Turbesi Tillo Siirt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tillo Kalesi ve Cam Seyir Terası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Botan Kanyonu'na ve vadi tabanındaki derin yarıklara tepeden bakan kayalık yükselti üzerine kuruludur. Uçurumun kenarında inşa edilen cam teras, Botan Vadisi Millî Parkı'nın kıvrımlı coğrafyasını ve kanyon panoramalarını geniş bir açıdan gözlemleme imkanı sunar.",
+      "gorsel_arama_terimi": "Tillo Kalesi Botan Vadisi Siirt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sultan Memduh Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bölgenin önemli mutasavvıflarından Sultan Memduh Hazretleri adına 19. yüzyılda inşa edilen kubbeli türbe, Tillo'nun geleneksel taş işçiliğini ve zaviye mimarisini yansıtan önemli bir kültürel duraktır.",
+      "gorsel_arama_terimi": "Sultan Memduh Turbesi Tillo",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tillo Medreseleri ve Eski Sokaklar",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezine yayılan geleneksel taş medrese binaları, kemerli geçitleri ve kesme taş evleriyle bezenmiş sokaklar; Tillo'nun yüzyıllar boyunca devam eden ilim, eğitim ve kültür mirasını günümüze taşır.",
+      "gorsel_arama_terimi": "Tillo tarihi evleri Siirt",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Büryan Kebabı",
+      "aciklama": "Kuyu fırınlarında odun ateşinin közünde kemikli kuzu etlerinin asılarak buhar ve duman eşliğinde yavaşça pişirilmesiyle hazırlanan geleneksel Siirt lezzetidir."
+    },
+    {
+      "ad": "Perde Pilavı",
+      "aciklama": "Özel bakır tencerelerde kekik kokulu tavuk eti, pirinç, badem ve baharatların yoğrulmuş ince hamur içine hapsedilip nar gibi kızartılmasıyla yapılan tescilli yöre yemeğidir."
+    },
+    {
+      "ad": "Kitel (Siirt Usulü İçli Köfte)",
+      "aciklama": "İnce bulgur hamurunun reyhanlı ve baharatlı kıymalı harçla yassı şekilde doldurulup kaynar tuzlu suda haşlanmasıyla sunulan yöresel köftedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (özellikle Mart ekinoksu dönemi) ve sonbahar ayları iklim şartları ile açık hava kanyon gezileri açısından en elverişli zamanlardır.",
+    "ulasim_notu": "Siirt il merkezine yaklaşık 10 kilometre mesafede bulunan Tillo'ya şehir merkezinden kalkan düzenli minibüs hatları ve karayolu bağlantısıyla kısa sürede ulaşılabilir.",
+    "kulturel_ipucu": "21 Mart ve 23 Eylül ekinoks sabahlarında gerçekleşen güneş hadisesini izlemek için türbe çevresindeki tören ve programlar tercih edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ismail Fakirullah Turbesi Tillo Siirt",
+    "Tillo Kalesi Botan Vadisi Siirt",
+    "Botan Kanyonu Tillo",
+    "Sultan Memduh Turbesi Tillo"
+  ]
+}

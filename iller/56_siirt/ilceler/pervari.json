@@ -1,0 +1,52 @@
+{
+  "plaka": "56",
+  "il_adi": "Siirt",
+  "ilce_adi": "Pervari",
+  "ilce_slug": "pervari",
+  "ilce_qid": "Q116442640",
+  "spot": "Güneydoğu Toroslar'ın sarp vadileri arasında yer alan Pervari, kadim kalesi, zengin yayla florası ve dünyaca tanınan karakovan balıyla öne çıkan dağlık bir coğrafyadır.",
+  "genel_bakis": "Siirt il merkezinin doğusunda, Van ve Şırnak sınırlarına komşu konumlanan Pervari, Güneydoğu Toros Dağları'nın dik yamaçları ve Botan Çayı'nı besleyen akarsu kanyonlarıyla çevrilidir. Tarih boyunca Urartular, Persler, Roma ve Osmanlı gibi pek çok medeniyetin iz bıraktığı ilçe, sarp topoğrafyası sayesinde geleneksel dokusunu ve yayla kültürünü günümüze kadar korumuştur.\n\nİlçenin binbir çeşit endemik dağ çiçeğiyle kaplı yaylaları, asırlık gelenekle üretilen hakiki karakovan balının merkez üssüdür. Çemikari ve Herekol eteklerindeki bozulmamış vadiler, doğa yürüyüşü rotaları ve sarp kayalıklar üzerine kurulu tarihi savunma yapıları, Pervari'yi bölgenin özgün duraklarından biri haline getirmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pervari Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim sarp bir tepe üzerine inşa edilmiş olan tarihi kale, vadi geçişini denetleyen stratejik bir savunma noktasıdır. Moloz taş ve harç kullanılarak örülen sur kalıntıları, bölgenin geçmişteki savunma mimarisini yansıtmaktadır.",
+      "gorsel_arama_terimi": "Pervari Kalesi Siirt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çemikari Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Pervari dağlarının yüksek kesimlerinde yer alan Çemikari Yaylası, zengin otsu bitki örtüsü ve serin su kaynaklarıyla bilinir. Bölgedeki geleneksel karakovan arıcılığının en verimli doğal florasını barındıran geniş bir yayla ekosistemidir.",
+      "gorsel_arama_terimi": "Pervari Çemikari Yaylası Siirt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Herekol Dağı Etekleri ve Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Güneydoğu Toros silsilesine ait yüksek dağ kütlesinin derin kanyonları ve akarsu vadileri, dik kireçtaşı yarları ile bölgenin engebeli jeolojik yapısını gözler önüne seren etkileyici bir doğal seyir hattıdır.",
+      "gorsel_arama_terimi": "Herekol Dağı Pervari Siirt",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pervari Karakovan Balı",
+      "aciklama": "Bölgenin yüksek yaylalarındaki yüzlerce çiçek türünden arıların katkısız olarak ürettiği, sepet ve kütük kovanlarda dinlendirilen coğrafi işaretli doğal bal."
+    },
+    {
+      "ad": "Pervari Otlu Peyniri",
+      "aciklama": "Yayla florasından toplanan sirmo ve heliz gibi yabani otların koyun sütünden yapılan peynire katılmasıyla hazırlanan, kendine has aromaya sahip geleneksel peynir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık yolların açık ve yayla florasının canlı olduğu ilkbahar sonu ile erken sonbahar arası dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Siirt il merkezinden Pervari'ye uzanan virajlı ve dağlık kara yolu hattıyla ulaşım sağlanır; kışın yol koşullarına dikkat edilmelidir.",
+    "kulturel_ipucu": "İlçedeki asırlık karakovan arıcılığı geleneğini ve kütük kovanların doğal üretim sürecini yerel arıcılardan dinlemek zengin bir kültürel deneyim sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Pervari Kalesi",
+    "Pervari Siirt",
+    "Herekol Dağı Siirt"
+  ]
+}

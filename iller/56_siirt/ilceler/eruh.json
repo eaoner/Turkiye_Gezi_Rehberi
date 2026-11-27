@@ -1,0 +1,56 @@
+{
+  "plaka": "56",
+  "il_adi": "Siirt",
+  "ilce_adi": "Eruh",
+  "ilce_slug": "eruh",
+  "ilce_qid": "Q116312072",
+  "spot": "Güneydoğu Toroslar'ın eteklerinde derin vadiler, asırlık dokuma geleneği ve zengin doğasıyla öne çıkan kadim bir Siirt ilçesi.",
+  "genel_bakis": "Eruh, Siirt il merkezinin güneydoğusunda, dik ve engebeli dağ silsilelerinin kuşattığı korunaklı bir vadide kuruludur. İlçe toprakları, Botan Havzası'na bağlanan derin kanyonlar, meşe ormanlarıyla kaplı yamaçlar ve gürül gürül akan dere yataklarıyla Güneydoğu Anadolu ile Doğu Anadolu geçiş kuşağının belirgin coğrafi özelliklerini sergiler. Tarih boyunca farklı medeniyetlerin kervan ve geçiş yolları üzerinde yer almış olan Eruh, taş mimarili geleneksel köy yerleşimleri ve zengin kırsal mirasıyla dikkat çeker.\n\nİlçenin somut olmayan kültürel mirasının merkezinde, tiftik keçisi yününden el tezgâhlarında geleneksel yöntemlerle dokunan dünyaca ünlü Siirt şalı ve Eruh kilimleri bulunur. Dağlık arazi yapısı doğa yürüyüşleri, vadi keşifleri ve yaban hayatı gözlemciliği için elverişli güzergâhlar oluştururken, vadiler boyunca uzanan bağlar ve nar bahçeleri ilçenin tarımsal kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zorava Çayı Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eruh dağlarının arasından süzülerek Botan Çayı'na kavuşan Zorava Çayı, oluşturduğu derin kanyon vadisi, dik kalker kayalıkları ve çevresindeki zengin bitki örtüsüyle doğa yürüyüşü rotaları barındırır.",
+      "gorsel_arama_terimi": "Zorava Çayı Eruh Siirt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eruh Şal Şepik Dokuma Atölyeleri",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Yöreye özgü saf tiftik yününden el tezgâhlarında asırlardır üretilen geleneksel şal şepik kumaşının dokuma tekniklerinin yaşatıldığı, yaşayan kültürel miras merkezidir.",
+      "gorsel_arama_terimi": "Siirt şal şepik dokuma tezgâhı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Mirham Göleti ve Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezine yakın mesafede yer alan, etrafı meşe ağaçlarıyla çevrili sulak alan ve su bendi çevresi, vadinin temiz havası eşliğinde doğa gözlemi ve dinlenme imkânı sunar.",
+      "gorsel_arama_terimi": "Eruh vadi doğa manzarası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pervari ve Eruh Karakovan Balı",
+      "aciklama": "Bölgenin zengin dağ florasından ve meşe ormanlarından beslenen arıların kara kovanlarda ürettiği, katkısız ve yüksek aromalı doğal süzme bal."
+    },
+    {
+      "ad": "Zivzik Narı",
+      "aciklama": "İlçenin mikroklima özelliği taşıyan sıcak vadi tabanlarında yetiştirilen, iri taneli, ince kabuklu ve mayhoş lezzetiyle bilinen tescilli nar çeşidi."
+    },
+    {
+      "ad": "Siirt Kiteli",
+      "aciklama": "İnce yarma ve bulgur hamurunun kıyma, soğan ve yöresel baharat harcıyla doldurulup kaynar suda haşlanmasıyla hazırlanan geleneksel içli köfte."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, coğrafyanın yeşerdiği ve nehir debilerinin yüksek olduğu en dengeli iklim şartlarını sunar.",
+    "ulasim_notu": "Siirt il merkezinden güneydoğu yönüne ayrılan karayolu üzerinden minibüs ve özel araçlarla vadiler aşılarak ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye özgü doğal kök boyalı el dokuması şal şepik kumaşları ve tiftik battaniyeler yöre zanaatkârlığının en kıymetli örnekleridir."
+  },
+  "gorsel_arama_terimleri": [
+    "Botan Vadisi Siirt",
+    "Zorava Çayı Eruh",
+    "Siirt el dokuma şal şepik"
+  ]
+}

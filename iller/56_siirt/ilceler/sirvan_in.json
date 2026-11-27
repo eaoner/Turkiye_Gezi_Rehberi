@@ -1,0 +1,56 @@
+{
+  "plaka": "56",
+  "il_adi": "Siirt",
+  "ilce_adi": "Şirvan'ın",
+  "ilce_slug": "sirvan_in",
+  "ilce_qid": "Q116449296",
+  "spot": "Sarp vadilerin kuşattığı Şirvan, kadim kaleleri, tarihi köprüleri ve Zivzik narıyla Botan havzasının dağlık mirasını yaşatır.",
+  "genel_bakis": "Güneydoğu Toroslar'ın eteklerinde, engebeli ve dik yamaçlar üzerine kurulan Şirvan, tarih boyunca Dicle havzasına bağlanan stratejik geçit yollarını denetleyen önemli bir idari merkez olmuştur. Antik çağlardan itibaren madencilik faaliyetleriyle tanınan bölge, zengin bakır yatakları ve su kaynaklarıyla çevrelenmiştir. Dağlık coğrafyanın sunduğu doğal savunma avantajı sayesinde ilçe sınırlarında Orta Çağ ve beylikler dönemine tarihlenen çok sayıda hisar ve gözetleme kulesi yükselir.\n\nİlçenin vadi tabanlarında gelişen tarımsal yaşam, Botan Çayı'nın kollarından beslenen mikroklimal alanlarda eşsiz bir ürün çeşitliliği sunar. Özellikle ince kabuğu ve sulu taneleriyle bilinen tescilli Zivzik narı, yörenin en belirgin tarımsal simgesidir. Taş kemerli tarihi köprüleri, kanyonları ve derin vadileriyle Şirvan, tarihsel sürekliliği doğanın çetin şartlarıyla harmanlayan özgün bir Doğu Anadolu-Güneydoğu geçiş dokusu barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kürtler Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şirvan ilçe merkezine hakim sarp bir kayalık kütle üzerine inşa edilmiş olan kale, vadiden geçen kervan ve askeri yolları gözetlemek amacıyla kullanılmıştır. Moloz taş ve kireç harcıyla örülen sur kalıntıları ile sarnıç izleri günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Şirvan Kürtler Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İncekaya (Kormas) Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İncekaya Köyü sınırlarında, doğal bir kaya platosu üzerine konumlanan Orta Çağ tahkimatıdır. Botan ve Şirvan vadilerine hakim konumu, sarnıçları ve tonozlu iç mekan kalıntılarıyla bölgenin savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "İncekaya Kormas Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şirvan Kırk Değirmenler",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dağlardan beslenen akarsuların kinetik gücünden faydalanmak üzere dere yatağı boyunca art arda kurulmuş tarihi su değirmenleri kompleksidir. Taş işçiliğiyle biçimlendirilmiş su kanalları ve öğütme taşları yörenin geleneksel üretim kültürünü gösterir.",
+      "gorsel_arama_terimi": "Şirvan Kırk Değirmenler",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Zivzik Narı",
+      "aciklama": "Şirvan'ın Dişlinar ve çevre köylerinde yetişen, açık renkli ince kabuğu, çekirdeksiz hissi veren yumuşak yapısı ve mayhoş tadıyla bilinen tescilli yerel nar türü."
+    },
+    {
+      "ad": "Siirt Kiteli",
+      "aciklama": "İnce çekilmiş bulgur hamurunun kıyma, soğan ve yöresel baharat harcıyla doldurulup kaynar suda haşlanmasıyla hazırlanan geleneksel Siirt köftesi."
+    },
+    {
+      "ad": "Büryan Kebabı",
+      "aciklama": "Özel taş kuyularda odun ateşi közü üzerinde kemikli kuzu etinin asılarak buhar ve dumanında uzun süre pişirilmesiyle yapılan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık arazide kışların sert geçtiği ilçede bahar ve erken sonbahar ayları iklim ve doğa açısından en dengeli dönemdir.",
+    "ulasim_notu": "Siirt merkezden kalkan minibüsler veya kara yolu hattı ile kıvrımlı dağ yolları takip edilerek kuzeydoğu yönünde ulaşılır.",
+    "kulturel_ipucu": "Sonbahar mevsiminde vadi boyunca uzanan nar bahçelerinde geleneksel hasat dönemine tanıklık edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Şirvan Kalesi Siirt",
+    "İncekaya Kormas Kalesi",
+    "Zivzik Narı Şirvan"
+  ]
+}

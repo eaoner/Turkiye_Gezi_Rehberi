@@ -1,0 +1,56 @@
+{
+  "plaka": "56",
+  "il_adi": "Siirt",
+  "ilce_adi": "Baykan",
+  "ilce_slug": "baykan",
+  "ilce_qid": "Q49101216",
+  "spot": "Güneydoğu Toroslar'ın eteklerinde uzanan Baykan; Bitlis Deresi vadisi, inanç turizminin simge türbeleri ve sarp kanyon manzaralarıyla köklü bir geçiş noktasıdır.",
+  "genel_bakis": "Siirt ilinin kuzeyinde konumlanan Baykan, Doğu Anadolu ile Güneydoğu Anadolu bölgelerini birbirine bağlayan Bitlis Deresi vadisinde yer alır. Tarih boyunca doğal bir geçit işlevi gören ilçe coğrafyası, sarp dağlar, derin vadiler ve gürül gürül akan dere yataklarıyla çevrilidir. Antik dönemlerden günümüze uzanan yol güzergâhında kurulan yerleşim, bölgenin hem ticari hem de kültürel kavşak noktalarından biri olmayı sürdürmüştür.\n\nİlçenin kültürel kimliğinde manevi miras çok önemli bir yer tutar. Ziyaret beldesindeki anıtsal türbe yapısı bölge genelinden ziyaretçileri ağırlarken, vadi boyunca uzanan doğal kaya oluşumları ve tarihi kalıntılar Baykan'a özgün bir seyahat karakteri kazandırır. Dağlık arazinin sunduğu yayla havası ve sert coğrafi hatlar, Siirt'in geleneksel yaşam kültürüyle birleşerek dingin bir gezi rotası oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Veysel Karani Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Baykan'a bağlı Ziyaret beldesinde yer alan türbe külliyesi, kubbeli mimarisi, geniş avlusu ve manevi atmosferiyle bölgenin en çok ziyaret edilen anıtsal inanç merkezidir.",
+      "gorsel_arama_terimi": "Veysel Karani Türbesi Baykan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bitlis Deresi Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırları boyunca sarp kanyonlar arasından kıvrılarak akan dere yatağı, yüksek dağ yamaçları ve zengin vadi tabanı florasıyla dikkat çekici bir doğal rota sunar.",
+      "gorsel_arama_terimi": "Bitlis Deresi Baykan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Derzin Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sarp kayalık bir tepe üzerinde stratejik gözetleme amacıyla inşa edilen tarihi tahkimat, vadiye hâkim konumu ve taş sur kalıntılarıyla bölgenin savunma geçmişini yansıtır.",
+      "gorsel_arama_terimi": "Derzin Kalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Büryan Kebabı",
+      "aciklama": "Derin kuyu fırınlarında odun ateşinin közünde kemikli etin buharıyla yavaşça pişirilmesiyle hazırlanan geleneksel Siirt et yemeğidir."
+    },
+    {
+      "ad": "Perde Pilavı",
+      "aciklama": "Keklik veya tavuk eti, pirinç, badem ve baharat harcının yufka içerisine sarılarak fırında nar gibi kızartılmasıyla yapılan tescilli hamur işi pilavdır."
+    },
+    {
+      "ad": "Kitel",
+      "aciklama": "İnce ince yoğrulan bulgur hamurunun kıyma, soğan ve yöresel baharatlarla doldurulup suda haşlanmasıyla sunulan geleneksel bir içli köfte çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık vadilerin yeşerdiği ilkbahar ayları ile aşırı sıcakların dindiği eylül ve ekim ayları ilçe gezisi için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Siirt il merkezine yaklaşık 47 kilometre mesafedeki ilçeye Diyarbakır ve Bitlis yönünden kara yolu üzerinden düzenli minibüs ve otobüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "İnanç merkezlerini ve manevi durakları gezerken sakinliğe özen göstermek ve yerel halkın dini hassasiyetlerine saygılı davranmak önem taşır."
+  },
+  "gorsel_arama_terimleri": [
+    "Veysel Karani Türbesi",
+    "Bitlis Deresi",
+    "Derzin Kalesi"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "plaka": "56",
+  "il_adi": "Siirt",
+  "il_slug": "siirt",
+  "il_qid": "Q482825",
+  "bolge": "Güneydoğu Anadolu",
+  "kapak_baslik": "Botan Vadisi Kanyonları ve Kadim İlim Havzası",
+  "kapak_alt_baslik": "Sarp kanyonların derin yarıklarıyla şekillenen doğanın, Selçuklu mimarisinin ve asırlık ilim geleneğinin buluştuğu Güneydoğu durağı.",
+  "kapak_gorsel_sorgulari": [
+    "Siirt Ulu Camii",
+    "Botan Vadisi Milli Parkı",
+    "Tillo Kalesi",
+    "Veysel Karani Türbesi"
+  ],
+  "editoryal_giris": "Güneydoğu Torosları'nın sarp eteklerinden Mezopotamya havzasına uzanan Siirt, Botan Çayı'nın binlerce yılda şekillendirdiği derin kanyonları ve zengin inanç mirasıyla öne çıkar. Dicle Nehri'nin önemli kollarından Botan Çayı'nın yardığı vadi boyunca kurulan yerleşimler, Selçuklulardan Artuklulara uzanan anıtsal taş eserlere ve asırlık medrese kültürüne ev sahipliği yapar. Kentin merkezindeki Selçuklu yadigârı Ulu Cami'nin eğik çinili minaresi ile Tillo'nun kubbeli türbeleri, bölgenin mimari karakterini belirleyen ana ögelerdir.\n\nDerin vadiler ve yüksek platolar arasında değişen coğrafi yapı, kenti hem doğa yürüyüşü hem de kültürel keşifler açısından özgün bir konuma taşır. Rasıl Hacar seyir kayasından izlenen Botan Kanyonu, asırlık taş köprüler ve dağ yamaçlarına kurulu kaleler kentin geçmişle kurduğu bağı yansıtır. Büryan kebabı ve perde pilavı gibi geleneksel pişirme yöntemlerini koruyan zengin mutfak kültürü ise Siirt'in kadim yaşam alışkanlıklarının günümüze taşınan güçlü bir temsilcisidir.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Güneydoğu Anadolu ile Doğu Anadolu geçiş kuşağında, sarp kanyonlar, yüksek platolar ve dağlık araziler hâkimdir; kışlar soğuk ve yağışlı, yazlar kurak geçer.",
+    "en_iyi_mevsim": "Doğa yürüyüşleri, kanyon manzaraları ve tarihi alan gezileri için sıcaklıkların ılıman seyrettiği nisan-mayıs ile eylül-ekim ayları uygundur.",
+    "ulasim_mantigi": "Siirt Havalimanı ve çevre iller üzerinden kara yoluyla ulaşılır; vadi ve ilçe geçişlerinde engebeli dağ yolları nedeniyle özel araç önerilir.",
+    "one_cikan_kimlik": [
+      "Botan Kanyonu Jeolojisi",
+      "Selçuklu Taş ve Çini Mimarisi",
+      "Tillo İlim ve İnanç Mirası",
+      "Geleneksel Kuyu Büryanı Kültürü"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Selçuklu Mirası",
+      "duraklar": [
+        "Siirt Ulu Camii",
+        "Siirt Çarşısı",
+        "Rasıl Hacar Delikli Taş"
+      ],
+      "aciklama": "Günün ilk bölümünde Selçuklu dönemine ait tuğla işçiliği ve eğik çinili minaresiyle dikkat çeken Siirt Ulu Camii incelenir. Tarihi çarşı dokusundaki geleneksel zanaatların ardından Botan Vadisi'ne bakan Rasıl Hacar seyir alanına geçilerek kanyon manzarası izlenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Botan Kanyonu ve İnanç Merkezleri",
+      "duraklar": [
+        "Botan Vadisi Millî Parkı",
+        "İsmail Fakirullah Türbesi",
+        "Tillo Kalesi Seyir Terası"
+      ],
+      "aciklama": "Güne Botan Çayı boyunca uzanan kanyon yamaçlarında başlanır. Ardından Tillo ilçesine geçilerek ekinoks tarihlerinde güneş ışığını türbe kulesine yönlendiren ışık düzeneğiyle tanınan anıt yapı ve Tillo Kalesi seyir noktası ziyaret edilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Vadiler, Kaleler ve Çevre Rotaları",
+      "duraklar": [
+        "Veysel Karani Türbesi",
+        "Derzin Kalesi",
+        "Sağlarca Kaplıcası"
+      ],
+      "aciklama": "Kuzey aksına doğru ilerleyerek Baykan ilçesindeki Veysel Karani Türbesi ve sarp kaya blokları üzerine kurulu Derzin Kalesi kalıntıları görülür. Günün kapanışı Botan Çayı havzasındaki doğal termal kaynak alanında yapılır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Büryan Kebabı",
+      "aciklama": "Derin yer altı kuyularında buhar ve odun közüyle saatlerce asılı kalarak pişirilen kemikli kuzu eti."
+    },
+    {
+      "ad": "Perde Pilavı",
+      "aciklama": "Özel bakır tencerelerde keklik veya tavuk eti, pirinç, badem ve baharatların hamurla kaplanıp fırınlanmasıyla hazırlanan pilav."
+    },
+    {
+      "ad": "Kitel",
+      "aciklama": "İnce bulgur hamurunun kıyma, soğan ve reyhanlı iç harçla doldurularak haşlanmasıyla sunulan geleneksel içli köfte."
+    },
+    {
+      "ad": "Siirt Fıstığı",
+      "aciklama": "İnce kabuklu, iri taneli ve kendine has aromasıyla yöre topraklarında yetişen tescilli kuruyemiş."
+    },
+    {
+      "ad": "Pervari Karakovan Balı",
+      "aciklama": "Yüksek rakımlı Pervari yaylalarında geleneksel sepet kovanlarda katkısız üretilen çiçek balı."
+    },
+    {
+      "ad": "Zivzik Narı",
+      "aciklama": "İnce kabuğu, iri taneleri ve mayhoş tadıyla Şirvan bölgesinde yetiştirilen dayanıklı nar türü."
+    }
+  ],
+  "editoryal_not": "Botan Kanyonu çevresindeki dik yamaçlarda rüzgâr hızı yüksek olabileceğinden seyir noktalarında dikkatli olunmalı, dağlık ilçeler arası seyahatlerde gün ışığı saatleri tercih edilmelidir."
+}

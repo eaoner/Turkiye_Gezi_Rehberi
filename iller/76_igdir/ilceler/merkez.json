@@ -1,0 +1,57 @@
+{
+  "plaka": "76",
+  "il_adi": "Iğdır",
+  "ilce_adi": "Iğdır (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2490719",
+  "spot": "Ağrı Dağı'nın kuzey eteklerinde mikroklima iklimi ve zengin tarım havzasıyla Doğu Anadolu'nun en yeşil köşelerinden biri.",
+  "genel_bakis": "Süphan ve Ağrı dağlarının gölgesinde uzanan Iğdır Ovası, Doğu Anadolu Bölgesi'nin çetin kış şartlarına tezat oluşturan ılıman mikroklima yapısıyla öne çıkar. Aras Nehri'nin bereketli alüvyonlarıyla beslenen ova tabanında kurulu olan merkez ilçe, tarih boyunca Kafkaslar ile Anadolu yaylaları arasında stratejik bir geçiş güzergâhı olmuştur. Karasal iklim kuşağında yer almasına karşın pamuk, şeftali ve kayısı gibi sıcak iklim ürünlerinin yetiştiği yeşil dokusu kentin çehresini belirler.\n\nİlçenin tarihi mirası Selçuklu kervan yollarından günümüze uzanan anıtsal yapılarla şekillenmiştir. Çevresindeki yaylalar, kervansaray kalıntıları ve anıt yapıları, Kafkasya coğrafyasına komşu bu sınır kentine özgün bir kültürel kimlik kazandırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ejder Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Harmandöven Köyü yakınlarında bulunan yapı, 12. yüzyıl Selçuklu mimarisinin bölgedeki önemli temsilcilerindendir. İpek Yolu güzergâhında kervanların güvenliğini ve konaklamasını sağlamak amacıyla inşa edilen kervansaray, kesme taş işçiliği ve tonozlu mimari yapısıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Harmandöven Kervansarayı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Iğdır Soykırım Anıtı ve Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Kentin doğu girişinde yükselen anıt, bölgenin yakın dönem tarihine ışık tutan belgeler ve arkeolojik buluntular sergilemektedir. Kılıç formunda tasarlanmış anıtsal sütunları ve alt kısımdaki müze galerisiyle kentin simge yapılarındandır.",
+      "gorsel_arama_terimi": "Iğdır Soykırım Anıtı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Korhan Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Ağrı Dağı'nın kuzey yamaçlarında yer alan yayla, doğa yürüyüşü rotaları ve Iğdır Ovası'nı tepeden gören manzarasıyla öne çıkar. Eski yerleşim izleri ve zengin dağ florası bölgenin coğrafi yapısını yakından gözlemleme olanağı tanır.",
+      "gorsel_arama_terimi": "Ağrı Dağı Korhan Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bozbaş (Piti)",
+      "aciklama": "Kuzu incik, nohut, kuyruk yağı ve sarıkök ile toprak güveç kaplarda ağır ateşte pişirilen, lavaş ekmeği üzerine suyu dökülerek servis edilen geleneksel et yemeği."
+    },
+    {
+      "ad": "Taş Köfte",
+      "aciklama": "Yağsız dana etinin taş üzerinde tokmakla dövülerek macun kıvamına getirilmesi, içine sarı erik kurusu ve lepe konularak et suyunda pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Lepeli Ekşili Pilav",
+      "aciklama": "Kırık nohut (lepe), kuru meyveler, zerdeçal ve kuzu etiyle harmanlanan, pirincin kendine has aromasıyla demlendirilen özel gün aşı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-haziran ayları ovada meyve bahçelerinin canlandığı, eylül-ekim dönemi ise sıcaklıkların dengelendiği en verimli zamanlardır.",
+    "ulasim_notu": "Iğdır Şehit Bülent Aydın Havalimanı kent merkezine yaklaşık on beş kilometre mesafededir; il merkezinden çevre ilçelere karayolu ile düzenli minibüs seferleri mevcuttur.",
+    "kulturel_ipucu": "Bölge mutfağında sıkça kullanılan sarıkök (zerdeçal) ve kurutulmuş meyve aromaları yöre yemeklerinin ayırt edici temel lezzet unsurlarını oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Harmandöven Kervansarayı",
+    "Iğdır Soykırım Anıtı",
+    "Ağrı Dağı Iğdır Ovası",
+    "Iğdır tarım alanları"
+  ]
+}

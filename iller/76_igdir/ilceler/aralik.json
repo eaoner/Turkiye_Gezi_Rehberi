@@ -1,0 +1,57 @@
+{
+  "plaka": "76",
+  "il_adi": "Iğdır",
+  "ilce_adi": "Aralık",
+  "ilce_slug": "aralik",
+  "ilce_qid": "Q527626",
+  "spot": "Türkiye'nin en doğu ucunda üç ülkeyle sınır oluşturan Aralık, rüzgâr kumulları ve Ağrı Dağı eteklerindeki coğrafi konumuyla öne çıkar.",
+  "genel_bakis": "Aralık, Türkiye'nin en doğu noktasında yer alan ve Azerbaycan (Nahçıvan Özerk Cumhuriyeti), Ermenistan ve İran olmak üzere üç farklı ülkeyle sınır komşusu olan stratejik bir ilçedir. Aras Nehri'nin suladığı geniş Iğdır Ovası'nın doğu uzantısında kurulan ilçe, mikroklima özelliği sayesinde çevresindeki yüksek dağlık araziye kıyasla daha ılıman bir iklim sergiler. Verimli alüvyal topraklar üzerinde geleneksel tarım ve meyvecilik sürdürülürken, doğu yönünde yükselen Küçük Ağrı ve Büyük Ağrı dağlarının kütlesi ilçenin peyzajını belirler.\n\nİlçe arazisi, volkanik kökenli jeolojik yapısı ve Aras Vadisi'nin getirdiği rüzgâr hareketleriyle şekillenen geniş kumul sahalarına ev sahipliği yapar. Türkiye'nin en kurak ve kendine özgü bozkır alanlarından biri olan Aralık kumulları, rüzgâr erozyonunun etkisiyle oluşan dalgalı kum tepeleri ve çöl benzeri ekosistemiyle dikkat çeker. Doğal sınır hattı boyunca uzanan Aras Nehri taşkın yatakları ise zengin kuş popülasyonları için hayati göç yolları ve sulak alan dinlenme noktaları sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aralık Rüzgâr Kumulları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye'nin en kurak alanlarından birinde rüzgâr erozyonu ve volkanik kumların birikmesiyle oluşan Aralık kumulları, dalgalı tepecikleri ve kendine özgü çöl ekosistemiyle tanınır. Erozyonla mücadele sahaları ve step bitki örtüsünün harmanlandığı alan, yerli ve yabancı araştırmacıların ilgi odağıdır.",
+      "gorsel_arama_terimi": "Aralik kumullari Igdir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aras Nehri Kıyı Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye ile Ermenistan, Nahçıvan ve İran sınırını çizen Aras Nehri boyunca uzanan taşkın düzlükleri ve kıyı korulukları, zengin su kuşu çeşitliliğine ev sahipliği yapar. Nehir kenarındaki sazlıklar ve alüvyal kıyılar, Kafkasya-Ortadoğu göç rotası üzerindeki önemli konaklama noktalarındandır.",
+      "gorsel_arama_terimi": "Aras Nehri Igdir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Küçük Ağrı Dağı Etekleri ve Lav Düzlükleri",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Aralık sınırları içerisinde hızla yükselen Küçük Ağrı Dağı'nın volkanik etekleri, bazaltik lav akıntılarının oluşturduğu engebeli araziler ve geniş dağ manzaraları sunar. Doğal seyir imkânı sunan yamaç rotaları, Kafkas florasına ait bitki topluluklarıyla kaplıdır.",
+      "gorsel_arama_terimi": "Kucuk Agri Dagi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bozbaş (Piti)",
+      "aciklama": "Kuzu incik eti, nohut, sarıkök (zerdeçal) ve kuyruk yağı ile özel kaplarda demlenerek pişirilen, suyu lavaş ekmeği üzerine dökülüp eti ezilerek sunulan geleneksel et yemeğidir."
+    },
+    {
+      "ad": "Taş Köfte",
+      "aciklama": "Yağsız dana etinin taş dibekte tokmakla dövülerek macun kıvamına getirilmesi, pirinç ve lepe (kırık bezelye) ile yoğrulup içerisine erik kurusu konularak salçalı suda haşlanmasıyla yapılan yöresel lezzettir."
+    },
+    {
+      "ad": "Lepeli Ekşili Pilav",
+      "aciklama": "Kırık nohut (lepe), kuru meyveler ve tereyağı eşliğinde demlendirilen, yöreye özgü ekşili tat profiline sahip geleneksel pirinç pilavıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan ve mayıs) ile sonbahar başları (eylül ve ekim), nehir havzası ve kumul sahalarını keşfetmek için hava koşullarının en uygun olduğu dönemdir.",
+    "ulasim_notu": "Iğdır il merkezinden D080 karayolu takip edilerek doğu yönünde yaklaşık 45 kilometrelik bir yolculukla ilçeye ulaşılır; sınır hattı boyunca uzanan güzergâh asfalt kaplamadır.",
+    "kulturel_ipucu": "Üç sınırın kesiştiği uç noktada askeri sınır güvenliği bölgeleri ve doğal koruma sahaları bulunduğundan, kırsal ve kıyı alanlarda belirlenmiş işaretli güzergâhlara riayet edilmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Aralik kumullari Igdir",
+    "Aras Nehri Igdir",
+    "Kucuk Agri Dagi",
+    "Agri Dagi Igdir ovasi"
+  ]
+}

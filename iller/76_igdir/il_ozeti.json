@@ -1,0 +1,72 @@
+{
+  "plaka": "76",
+  "il_adi": "Iğdır",
+  "il_slug": "igdir",
+  "il_qid": "Q125506",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Ağrı Dağı'nın Gölgesinde Çorak Vaha ve Kadim Geçit",
+  "kapak_alt_baslik": "Aras Nehri'nin suladığı mikroklima vadisi, Tuzluca'nın kaya tuzu galerileri ve koçbaşlı mezar taşlarıyla Doğu'nun en alçak ovası.",
+  "kapak_gorsel_sorgulari": [
+    "Tuzluca Tuz Magarasi",
+    "Ejder Kervansarayi Igdir",
+    "Karakoyunlu Kocbasli Mezar Taslari",
+    "Tuzluca Gokkusagi Tepeleri"
+  ],
+  "editoryal_giris": "Ağrı Dağı'nın kuzey eteklerinde, Aras Nehri havzası boyunca uzanan Iğdır Ovası, Doğu Anadolu'nun sert ve yüksek coğrafyasında benzersiz bir mikroklima vahası sunar. Çevresini kuşatan yalçın volkanik dağ silsilelerine karşın deniz seviyesinden yaklaşık 850 metre yükseklikte konumlanan bu bereketli havza; ılıman iklimi, zengin meyve bahçeleri ve geniş alüvyal düzlükleriyle bölgenin çukurovası niteliğindedir. Tarih boyunca İpek Yolu'nun Kafkasya geçiş güzergâhında yer alan ova, Urartulardan Selçuklulara ve Karakoyunlulara uzanan kadim bir yerleşim sürekliliğini taşır.\n\nİlin kültürel ve coğrafi dokusu, batıdaki Tuzluca kaya tuzu madenlerinden doğudaki Aralık rüzgâr kumullarına kadar uzanan çarpıcı tezatlarla şekillenir. Aras Nehri kıyısındaki sulak alanlar ve zengin kuş göç yolları, bozkırın ortasında canlı bir ekosistem barındırır. Karakoyunlu ovasına yayılan koçbaşlı mezar taşları asırlık bir sembolik geleneği yaşatırken, ovaya tepeden bakan Selçuklu eseri Ejder Kervansarayı yüzyıllar boyunca kervanların sığındığı taş mimariyi günümüze ulaştırır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Doğu Anadolu'nun en alçak havzasında yer alan il, Aras Nehri boyundaki mikroklima etkisiyle çevresine göre ılıman, yarı kurak bir karasal iklime sahiptir.",
+    "en_iyi_mevsim": "Meyve bahçelerinin yeşerdiği ilkbahar ayları ile aşırı sıcakların dindiği eylül ve ekim ayları ovayı gezmek için idealdir.",
+    "ulasim_mantigi": "Iğdır Şehit Bülent Aydın Havalimanı ve Kars-Ağrı bağlantılı kara yolları üzerinden ovaya ulaşılır; il içi ilçeler arası mesafe düz yol yapısıyla kısadır.",
+    "one_cikan_kimlik": [
+      "Mikroklima Havzası ve Meyvecilik",
+      "Kaya Tuzu Galerileri",
+      "Karakoyunlu Kültürel Mirası",
+      "Aras Kuş Göç Yolu"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tuz Vadisi ve Tarihi Kervan Yolu",
+      "duraklar": [
+        "Tuzluca Tuz Mağarası",
+        "Tuzluca Gökkuşağı Tepeleri",
+        "Ejder Kervansarayı"
+      ],
+      "aciklama": "Günün ilk yarısında Tuzluca'nın yüzyıllardır işletilen yeraltı tuz galerileri gezilir, ardından erozyonla şekillenmiş renkli toprak tabakalarından oluşan Gökkuşağı Tepeleri fotoğraflanır. Öğleden sonra Harmandöven köyü yakınlarındaki Selçuklu yapısı Ejder Kervansarayı'nın anıtsal taş kapısı incelenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Karakoyunlu Taş Mirası ve Aras Sulak Alanları",
+      "duraklar": [
+        "Karakoyunlu Koçbaşlı Açık Hava Müzesi",
+        "Iğdır Anıt Müzesi",
+        "Aras Kuş Araştırma ve Halkalama İstasyonu"
+      ],
+      "aciklama": "Sabah saatlerinde Karakoyunlu mezarlığında yer alan koç ve koyun heykelli tarihi mezar taşları incelenir, ardından il merkezindeki anıt alanına geçilir. Günün devamında Yukarı Çıyrıklı mevkiindeki Aras Kuş Araştırma İstasyonu çevresinde vadi tabanındaki göçmen kuş hareketliliği gözlemlenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Bozbaş (Piti)",
+      "aciklama": "Özel toprak veya madeni kaplarda kuzu eti, nohut ve kuyruk yağı ile demlenen, lavaş üzerine safranlı et suyu dökülerek tüketilen anıtsal sulu et yemeğidir."
+    },
+    {
+      "ad": "Taş Köfte",
+      "aciklama": "Taş tokmakla dövülerek macun kıvamına getirilen yağsız dana etinin pirinç, lepe ve kuru meyve dolgusuyla şekillendirilip salçalı suda haşlanmasıyla hazırlanır."
+    },
+    {
+      "ad": "Lepeli Ekşili Pilav",
+      "aciklama": "Kırık sarı bezelye (lepe), kuru meyveler ve zerdeçal eşliğinde demlenen, et yemeklerinin yanında sunulan geleneksel pirinç pilavıdır."
+    },
+    {
+      "ad": "Iğdır Şalak Kayısısı",
+      "aciklama": "İlin mikroklima özelliğine sahip alüvyal topraklarında yetişen, iri taneli, tatlı ve sulu yapısıyla öne çıkan tescilli sofralık kayısı türüdür."
+    },
+    {
+      "ad": "Omaç Helvası",
+      "aciklama": "Kavrulmuş un, tereyağı ve şerbetin buluşmasıyla yapılan, kıvamı ve dokusuyla yöresel özel günlerde pişirilen köklü bir tatlıdır."
+    }
+  ],
+  "editoryal_not": "Ağrı Dağı kuzey yamacından esen sert rüzgârlar kış aylarında hava sıcaklığını aniden düşürebilir; açık vadi düzlüklerinde ve Tuzluca mağara galerilerinde gezerken sıcaklık farkına karşı hazırlıklı olunmalıdır."
+}

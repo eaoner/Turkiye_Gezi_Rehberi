@@ -1,0 +1,56 @@
+{
+  "plaka": "76",
+  "il_adi": "Iğdır",
+  "ilce_adi": "Karakoyunlu",
+  "ilce_slug": "karakoyunlu",
+  "ilce_qid": "Q49105266",
+  "spot": "Sürmeli Çukuru'nun verimli topraklarında yükselen Karakoyunlu, koçbaşlı tarihi mezar taşları ve köklü kültürel mirasıyla Aras Vadisi'nin geçmişine tanıklık eder.",
+  "genel_bakis": "Karakoyunlu, Iğdır Ovası'nın doğusunda, Ağrı Dağı'nın kuzey etekleri ile Aras Nehri arasındaki düzlükte kuruludur. Mikroklima iklim özellikleri taşıyan ilçe arazisi, verimli alüvyon toprakları sayesinde meyve bahçeleri ve tarımsal üretimle öne çıkar. Tarih boyunca Doğu Anadolu ile Kafkasya arasındaki geçiş hatları üzerinde yer alan yerleşim, bölgede hüküm sürmüş çeşitli medeniyetlerin izlerini taşır.\n\nİlçenin kimliğinde Karakoyunlu Devleti döneminden kalan koçbaşlı mezar taşları merkezi bir yere sahiptir. Türk-İslam defin kültürünün özgün sembollerini barındıran bu taş anıtlar, ilçeyi açık hava müzesi niteliğine kavuşturur. Düz arazi yapısı ve geleneksel köy mimarisiyle Karakoyunlu, sakin tarım hayatının kültürel hafızayla buluştuğu bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karakoyunlu Koçbaşlı Açık Hava Müzesi ve Tarihi Mezarlığı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Karakoyunlu Devleti döneminden kalma koç ve koyun heykeli biçimindeki mezar taşlarının korunduğu açık hava müzesidir. Yiğitlik ve bereketi simgeleyen bu yontular, dönemin taş işçiliğini ve geleneksel defin kültürünü sergiler.",
+      "gorsel_arama_terimi": "Karakoyunlu koçbaşlı mezar taşları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karakoyunlu Şehitler Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin yakın geçmişindeki anıları yaşatmak ve milli hafızayı canlı tutmak amacıyla inşa edilmiş anıtsal bir alandır. İlçe merkezinde yer alan yapı, bölgenin tarihi mücadelelerini simgeler.",
+      "gorsel_arama_terimi": "Karakoyunlu Iğdır anıt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karakoyunlu Meyve Bahçeleri ve Tarım Alanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sürmeli Çukuru'nun mikroklima kuşağında uzanan kayısı ve meyve bahçeleri, ilkbaharda çiçek açan ağaçları ve yaz aylarındaki hasat bereketiyle ilçenin kırsal dokusunu oluşturur.",
+      "gorsel_arama_terimi": "Iğdır kayısı bahçeleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Taş Köfte",
+      "aciklama": "Taş üzerinde tokmakla dövülerek macun kıvamına getirilen etin lepe ve baharatlarla yoğrulup safranlı et suyunda pişirilmesiyle yapılan yöresel yemektir."
+    },
+    {
+      "ad": "Bozbaş (Piti)",
+      "aciklama": "Kuzu incik eti, nohut ve kuyruk yağının safran eşliğinde pişirilip lavaş ekmeği üzerine suyu dökülerek servis edilen geleneksel et yemeğidir."
+    },
+    {
+      "ad": "Iğdır Şalak Kayısısı",
+      "aciklama": "Ovanın mikroklima ikliminde yetişen, iri taneli, tatlı ve kendine has aromasıyla tanınan tescilli sofralık kayısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Meyve bahçelerinin canlandığı ilkbahar ayları ile hasat döneminin sürdüğü erken sonbahar dönemi ziyaret için en elverişli zamanlardır.",
+    "ulasim_notu": "Iğdır il merkezine yaklaşık 15 kilometre mesafede bulunan ilçeye Iğdır-Aralık kara yolu üzerinden minibüs ve özel araçlarla kısa sürede ulaşılır.",
+    "kulturel_ipucu": "Koçbaşlı mezar taşlarının üzerindeki kılıç, bıçak, saz ve dokuma motiflerinin mezar sahibinin mesleğini ve niteliklerini yansıttığı bilinmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karakoyunlu koçbaşlı mezar taşları",
+    "Iğdır Karakoyunlu mezarlığı",
+    "Iğdır ovası tarım bahçe"
+  ]
+}

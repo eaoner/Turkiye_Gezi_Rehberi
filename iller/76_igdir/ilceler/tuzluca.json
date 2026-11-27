@@ -1,0 +1,56 @@
+{
+  "plaka": "76",
+  "il_adi": "Iğdır",
+  "ilce_adi": "Tuzluca",
+  "ilce_slug": "tuzluca",
+  "ilce_qid": "Q2693219",
+  "spot": "Aras Nehri havzası ile dağlık coğrafyanın kesişiminde yer alan Tuzluca, asırlık kaya tuzu madenleri ve rengarenk jeolojik katmanlarıyla Doğu Anadolu'nun özgün duraklarından biridir.",
+  "genel_bakis": "Tuzluca, Iğdır Ovası'nın batı sınırında, Kars ve Ermenistan sınırına komşu engebeli bir arazi üzerinde konumlanır. Tarih boyunca tuz madenciliğiyle öne çıkan ilçe, adını da bu zengin yeraltı kaya tuzu yataklarından almıştır. Binlerce yıllık tuz işletmeciliğinin izlerini taşıyan derin galeriler, bölgenin sanayi mirasını ve jeolojik gelişimini gözler önüne seren önemli bir hafıza niteliğindedir.\n\nİlçenin vadilerinde yükselen erozyon biçimli tepeler, sarı, kızıl ve kahverengi tonlarıyla etkileyici bir yer kabuğu kesiti sunar. Aras Nehri'nin suladığı mikroklimal alanlar tarımsal çeşitliliği beslerken, yüksek plato kesimleri zengin hayvancılık kültürünü yaşatır. Geleneksel taş işçiliği, Doğu Anadolu'ya özgü tencere yemekleri ve sakin kasaba dokusu ilçenin kültürel kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tuzluca Tuz Mağaraları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hitit döneminden bu yana işletildiği bilinen ve geniş yeraltı galerilerinden oluşan kaya tuzu madenleridir. Yüksek tavanlı devasa oyukları ve temiz kaya tuzu dokusuyla dikkat çeken galeriler, hem jeolojik yapısı hem de mikroklimal yeraltı atmosferiyle bölgenin en bilinen noktasıdır.",
+      "gorsel_arama_terimi": "Tuzluca Tuz Mağarası Iğdır",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tuzluca Gökkuşağı Tepeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Farklı mineral bileşimlerine sahip tortul tabakaların rüzgar ve su aşındırmasıyla açığa çıkması sonucu oluşmuş çok renkli jeolojik tepelerdir. Kırmızı, kahverengi ve sarı tonların iç içe geçtiği katmanlar, etkileyici topoğrafik manzaralar oluşturur.",
+      "gorsel_arama_terimi": "Tuzluca Gökkuşağı Tepeleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aras Vadisi ve Çıyrıklı Kuş Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tuzluca sınırlarında Aras Nehri kıyısında uzanan vadi, zengin sazlıkları ve ağaçlık alanlarıyla önemli göç yollarının kesişim noktasındadır. Kuş halkalama ve doğa gözlemi açısından kritik bir ekolojik sığınaktır.",
+      "gorsel_arama_terimi": "Aras Kuş Araştırma ve Halkalama İstasyonu Çıyrıklı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bozbaş (Piti)",
+      "aciklama": "Kuzu incik eti, nohut, kuyruk yağı ve sarıkök ile taş maşrapa veya güveçlerde uzun süre pişirilen, lavaş ekmeği üzerine suyu dökülerek servis edilen geleneksel et yemeğidir."
+    },
+    {
+      "ad": "Lepeli Ekşili Pilav",
+      "aciklama": "Kırık sarı lepe mercimeği, pirinç ve kurutulmuş meyve ekşileriyle hazırlanan, bölge sofralarının vazgeçilmez ziyafet pilavıdır."
+    },
+    {
+      "ad": "Taş Köfte",
+      "aciklama": "Yağsız dana etinin özel taş üzerinde tokmakla dövülerek macun kıvamına getirilmesi, pirinç ve baharatlarla yoğrularak salçalı et suyunda pişirilmesiyle yapılan yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (mayıs-haziran) ile sonbahar başı (eylül-ekim), vadilerdeki renk geçişlerini izlemek ve rahatça gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Iğdır il merkezine yaklaşık 40 kilometre uzaklıktadır ve D080 karayolu üzerinden minibüs veya özel araçla kesintisiz ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin kaya tuzu ürünleri ve kurutulmuş meyve gelenekleri çarşı merkezinde yakından gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tuzluca Tuz Mağarası Iğdır",
+    "Tuzluca Gökkuşağı Tepeleri",
+    "Tuzluca Aras Nehri manzarası"
+  ]
+}

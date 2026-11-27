@@ -1,0 +1,56 @@
+{
+  "plaka": "05",
+  "il_adi": "Amasya",
+  "ilce_adi": "Göynücek",
+  "ilce_slug": "goynucek",
+  "ilce_qid": "Q116730300",
+  "spot": "Çekerek Irmağı havzasında yükselen Gökçeli Kalesi ve binlerce yıllık höyük yerleşimleriyle harmanlanan bereketli vadi kültürü.",
+  "genel_bakis": "Göynücek, Amasya il merkezinin güneybatısında, Yeşilırmak'ın önemli kollarından Çekerek Irmağı vadisi boyunca uzanan engebeli ve bereketli bir coğrafyada konumlanır. Tarih boyunca İç Anadolu ile Orta Karadeniz havzalarını birbirine bağlayan doğal geçiş hatları üzerinde yer alan ilçe; Kalkolitik Çağ'dan itibaren kesintisiz iskân görmüş, Hitit metinlerinde geçen Hakmiş kentiyle ilişkilendirilen zengin bir arkeolojik mirasa ev sahipliği yapmıştır. Bölge; Frig, Roma, Bizans, Selçuklu ve Osmanlı dönemlerinde tarımsal üretimi ve vadi güvenliğini sağlayan stratejik bir yerleşim hüviyetini korumuştur.\n\nİlçenin fiziki dokusu, Çekerek Çayı'nın şekillendirdiği alüvyal tarım düzlükleri ile iki yakada yükselen sarp kalker tepelerden meydana gelir. Gökçeli Kalesi gibi sarp kayalıklar üzerine inşa edilmiş tarihi savunma kalıntıları, vadi tabanındaki geleneksel tarım hayatıyla bütünleşir. Mikroklima özellikleri gösteren vadi tabanında üretilen ünlü çiçek bamyası ve yöresel tahıl ürünleri, kırsal yaşamın ve kadim yerleşim kültürünün ayrılmaz birer parçasını oluşturmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gökçeli Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gökçeli Köyü sınırlarında sarp bir tepe üzerine inşa edilmiş, Demir Çağı kökenli ve Roma döneminde vadi güvenliğini sağlayan askeri garnizon kalıntısı.",
+      "gorsel_arama_terimi": "Gökçeli Kalesi Göynücek",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çekerek Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yeşilırmak'ın ana kollarından Çekerek Irmağı'nın aktığı, çevresindeki söğütlükler, alüvyal tarım arazileri ve kanyon oluşumlarıyla şekillenen doğal koridor.",
+      "gorsel_arama_terimi": "Çekerek Çayı Amasya",
+      "wikidata_qid": "Q4896922"
+    },
+    {
+      "ad": "Ayvalıpınar Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Kalkolitik ve Eski Tunç çağlarına tarihlenen, bölgedeki ilk yerleşik tarım ve madencilik topluluklarının izlerini barındıran önemli arkeolojik tepe.",
+      "gorsel_arama_terimi": "Ayvalıpınar Höyüğü Göynücek",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Amasya Çiçek Bamyası Yemeği",
+      "aciklama": "Göynücek vadisinde yetiştirilip ipe dizilerek kurutulan tescilli çiçek bamyasının kuşbaşı kuzu eti ve limonlu suyla pişirilmesiyle yapılan yöresel lezzet."
+    },
+    {
+      "ad": "Toyga Çorbası",
+      "aciklama": "Amasya yöre mutfağının temel lezzetlerinden biri olan yarma buğday, nohut ve yoğurt terbiyesiyle hazırlanıp nane ile harmanlanan geleneksel çorba."
+    },
+    {
+      "ad": "Bakla Dolması",
+      "aciklama": "Kuru bakla ve bulgur harcının bağ yaprağına sarılarak tencerede etli kemik eşliğinde ağır ateşte pişirildiği yöresel sarma çeşidi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Vadi tabanında ilkbahar ve erken sonbahar ayları, açık hava arkeolojik alanlarını ve nehir boyunu ziyaret etmek için en uygun dönemdir.",
+    "ulasim_notu": "İlçeye Amasya merkezinden karayolu ile Çekerek Vadisi boyunca güneybatı yönünde uzanan güzergâh üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "Yaz sonu ve sonbahar başında vadi boyunca iplere dizilerek gölgede kurutulmaya bırakılan altın sarısı çiçek bamyalarını gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Gökçeli Kalesi Göynücek",
+    "Çekerek Çayı Amasya",
+    "Göynücek Amasya"
+  ]
+}

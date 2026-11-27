@@ -1,0 +1,63 @@
+{
+  "plaka": "05",
+  "il_adi": "Amasya",
+  "ilce_adi": "Merzifon",
+  "ilce_slug": "merzifon",
+  "ilce_qid": "Q2123173",
+  "spot": "İpek Yolu kavşağında yükselen anıtsal Osmanlı külliyesi, tarihi bedesteni ve geleneksel dokusuyla Amasya'nın en köklü ticaret merkezlerinden biri.",
+  "genel_bakis": "Merzifon, Orta Karadeniz ile İç Anadolu geçiş kuşağında, verimli Merzifon Ovası'nın kenarında yer alan köklü bir ticaret ve kültür merkezidir. Tarih boyunca İpek Yolu ve kervan güzergâhlarının kesişim noktasında bulunan ilçe, özellikle Osmanlı döneminde önemli imar faaliyetlerine sahne olmuştur. Merzifonlu Kara Mustafa Paşa'nın sadrazamlığı döneminde inşa ettirilen anıtsal yapılar, ilçenin mimari omurgasını ve kentsel kimliğini belirlemiştir.\n\nGünümüzde ilçe merkezi; bedesteni, arastası, saat kulesi ve ulu camileriyle geçmişin ticari ve sosyal canlılığını yansıtmaya devam eder. Düzayak kentsel yerleşim planı, ziyaretçilerin anıtsal Osmanlı yapıları arasında yürüyerek rahatça dolaşmasına imkân tanır. Merzifon, aynı zamanda köklü mutfak kültürü, madımak yemeği, toyga çorbası ve coğrafi tescilli Merzifon keşkeği gibi geleneksel lezzetleriyle zengin bir Karadeniz-İç Anadolu sentezi sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Merzifon Kara Mustafa Paşa Külliyesi ve Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "17. yüzyılda Sadrazam Merzifonlu Kara Mustafa Paşa tarafından yaptırılan külliye; cami, medrese, hamam ve şadırvan bölümlerinden oluşur. Klasik Osmanlı mimarisinin zerafetini yansıtan caminin iç mekân kalem işleri, geniş ahşap tavan süslemeleri ve şadırvan kubbesindeki Zile, Amasya, Merzifon ve Viyana kuşatması tasvirleri dikkat çekicidir.",
+      "gorsel_arama_terimi": "Merzifon Kara Mustafa Paşa Camii",
+      "wikidata_qid": "Q6018320"
+    },
+    {
+      "ad": "Merzifon Bedesteni",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kara Mustafa Paşa Külliyesi'nin ticari ayağını oluşturan bedesten, sağlam kesme taş ve tuğla örgülü kubbeli yapısıyla ayaktadır. Osmanlı ticaret hayatının merkezinde yer alan bu kapalı çarşı, kervan yollarının emniyetli ticaret noktası olarak asırlar boyu hizmet vermiş olup günümüzde de kentsel hafızanın en somut simgelerindendir.",
+      "gorsel_arama_terimi": "Merzifon Bedesteni",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Merzifon Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çelebi Mehmet Medresesi'nin anıtsal giriş kapısı üzerine 19. yüzyılın ikinci yarısında Amasya Mutasarrıfı Ziya Paşa tarafından inşa ettirilen saat kulesi, silindirik gövdesi ve dört yöne bakan saat kadranlarıyla ilçe silüetinin en belirgin simgesel yapılarından biridir.",
+      "gorsel_arama_terimi": "Merzifon Saat Kulesi",
+      "wikidata_qid": "Q23920950"
+    },
+    {
+      "ad": "Taşhan",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "17. yüzyıl Osmanlı kervansaray mimarisini temsil eden Taşhan, dikdörtgen planlı ve iki katlı revaklı avlusu ile dikkat çeker. Kervan tüccarlarının konaklaması için inşa edilmiş olan han, kesme taş işçiliği ve tonozlu mekânlarıyla ilçenin ticari tarihini somutlaştırır.",
+      "gorsel_arama_terimi": "Merzifon Taşhan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Merzifon Keşkeği",
+      "aciklama": "Aşurelik buğday ile etin büyük çömleklerde uzun süre pişirilip özel tahta tokmaklarla lif lif olana kadar dövülmesiyle hazırlanan, üzerine tereyağı ve salçalı sos gezdirilen tescilli geleneksel yemek."
+    },
+    {
+      "ad": "Toyga Çorbası",
+      "aciklama": "Süzme yoğurt, dövme buğday ve nohut ile pişirilen, taze nane ve tereyağlı dağlama sosu ile tatlandırılan yörenin karakteristik ferahlatıcı çorbası."
+    },
+    {
+      "ad": "Merzifon Haşhaşlı Çöreği",
+      "aciklama": "Mayalı hamurun ince açılarak arasına bol kavrulmuş haşhaş ezmesi sürülüp kıvrılmasıyla fırınlanan, yöre kahvaltı ve ikram kültürünün vazgeçilmez hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; Merzifon Ovası'nın ılıman ikliminde tarihi yapıları yürüyerek keşfetmek ve açık hava gezileri yapmak için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Amasya Merzifon Havalimanı ilçe merkezine çok yakın konumdadır. Ayrıca Samsun-Ankara ve Çorum-Amasya karayolu kavşağında yer alması sayesinde düzenli karayolu seferleriyle doğrudan ulaşılabilir.",
+    "kulturel_ipucu": "Merzifon merkezindeki bedesten, arasta ve Kara Mustafa Paşa Külliyesi birbirine yürüme mesafesindedir; çarşı dokusunu yürüyerek keşfetmek mimari ayrıntıları yakalamayı sağlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Merzifon Kara Mustafa Paşa Camii",
+    "Merzifon Saat Kulesi",
+    "Merzifon Bedesteni"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "plaka": "05",
+  "il_adi": "Amasya",
+  "ilce_adi": "Amasya (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q21810719",
+  "spot": "Yeşilırmak kıyısında yükselen Harşena Dağı yamaçlarındaki Pontus kralları kaya mezarları ve geleneksel Yalıboyu mimarisiyle binlerce yıllık şehircilik mirası.",
+  "genel_bakis": "Amasya Merkez ilçesi, Yeşilırmak Vadisi boyunca uzanan derin kanyon tabanında yer alan köklü bir yerleşim merkezidir. Tunç Çağı'ndan itibaren kesintisiz iskân gören kent; Hitit, Frig, Pontus, Roma, Bizans, Selçuklu ve Osmanlı medeniyetlerinin idari ve kültürel merkezlerinden biri olmuştur. Özellikle Pontus Krallığı'na başkentlik yapmış olan bölge, Osmanlı döneminde şehzadelerin eğitim gördüğü bir sancak merkezi hüviyeti kazanarak çok sayıda anıtsal vakıf yapısıyla donatılmıştır.\n\nKentsel silüet, dik kalker kayalıkları üzerine inşa edilen Amasya Kalesi, dağ yamacına oyulmuş anıtsal kaya mezarları ve ırmak boyunca sıralanan ahşap karkas Yalıboyu Evleri ile biçimlenir. Nehir kıyısındaki yürüyüş aksları, tarihi külliyeler, medreseler ve taş köprüler, kentin topoğrafyaya uyumlu mimari karakterini günümüze taşımaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kral Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Harşena Dağı'nın güney yamaçlarındaki kalker kayalara oyulmuş, Helenistik döneme ve Pontus Krallığı krallarına ait anıtsal mezar yapılarıdır.",
+      "gorsel_arama_terimi": "Amasya Kral Kaya Mezarları",
+      "wikidata_qid": "Q1798835"
+    },
+    {
+      "ad": "Amasya Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Harşena Dağı zirvesinde yer alan, Pontus, Roma, Bizans, Selçuklu ve Osmanlı dönemlerinde savunma amacıyla kullanılan stratejik kale kompleksi.",
+      "gorsel_arama_terimi": "Amasya Kalesi",
+      "wikidata_qid": "Q20476839"
+    },
+    {
+      "ad": "Sultan II. Bayezid Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "15. yüzyıl sonlarında inşa edilen, cami, medrese, imaret ve kütüphane birimlerini barındıran nehir kıyısındaki anıtsal Osmanlı külliyesi.",
+      "gorsel_arama_terimi": "Sultan II. Bayezid Külliyesi Amasya",
+      "wikidata_qid": "Q16900762"
+    },
+    {
+      "ad": "Amasya Yalıboyu Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yeşilırmak boyunca tarihi sur duvarları üzerinde yükselen, geleneksel Türk konut mimarisini yansıtan ahşap çatkılı tarihi yalı evleri.",
+      "gorsel_arama_terimi": "Amasya Yalıboyu Evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sabuncuoğlu Şerefeddin Darüşşifası (Bimarhane)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlhanlı döneminde 14. yüzyıl başında inşa edilen, musikiyle tedavi uygulamaları ve anıtsal taş taçkapısıyla öne çıkan tarihi tıp merkezi.",
+      "gorsel_arama_terimi": "Amasya Bimarhane",
+      "wikidata_qid": "Q6046777"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bakla Dolması",
+      "aciklama": "Kuru bakla ve bulgur harcının salamura asma yaprağına sarılarak kaburga eti eşliğinde fırında veya tencerede ağır ağır pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Amasya Çöreği",
+      "aciklama": "Haşhaş ve dövülmüş ceviz içiyle hazırlanan mayalı hamurun burularak tepsiye dizilmesiyle pişirilen geleneksel fırın lezzeti."
+    },
+    {
+      "ad": "Toyga Çorbası",
+      "aciklama": "Yarma buğday, nohut ve süzme yoğurt ile pişirilip üzerine nane yakılmış tereyağı gezdirilen yöresel çorba."
+    },
+    {
+      "ad": "Amasya Keşkeği",
+      "aciklama": "Dövülmüş buğday ve etin toprak çömleklerde uzun süre fırınlanıp dövülerek macun kıvamına getirilmesiyle sunulan tescilli lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Vadi tabanında ilkbahar ve sonbahar ayları yürüyüş ve mimari gözlem için en elverişli iklim koşullarını sunar.",
+    "ulasim_notu": "İl merkezinde tarihi alanlar ve ırmak kıyısı yürüyerek gezilebilir; Harşena Dağı zirvesine araç yoluyla çıkış mümkündür.",
+    "kulturel_ipucu": "Yeşilırmak boyunca sıralanan köprüler, Harşena Dağı mezarları ve tarihi evlerin oluşturduğu kentsel silüeti incelemek için uygun görüş açıları sağlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Amasya Kral Kaya Mezarları",
+    "Amasya Yalıboyu Evleri",
+    "Amasya Kalesi",
+    "Sultan II. Bayezid Külliyesi Amasya"
+  ]
+}

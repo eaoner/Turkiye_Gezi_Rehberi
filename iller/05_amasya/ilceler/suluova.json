@@ -1,0 +1,56 @@
+{
+  "plaka": "05",
+  "il_adi": "Amasya",
+  "ilce_adi": "Suluova",
+  "ilce_slug": "suluova",
+  "ilce_qid": "Q116736000",
+  "spot": "Verimli Suluova Ovası'nın merkezinde yer alan ilçe, Yedikır Barajı çevresindeki zengin sulak alan ekosistemi ve köklü tarımsal kimliğiyle öne çıkar.",
+  "genel_bakis": "Suluova, Orta Karadeniz Bölümü'nde Tersakan Çayı'nın hayat verdiği alüvyon zengini ova üzerinde konumlanır. Karadeniz sahil kuşağını İç Anadolu'ya bağlayan ana karayolu ve demiryolu güzergâhında yer alan ilçe, tarih boyunca stratejik bir geçit ve önemli bir tarımsal üretim havzası niteliği taşımıştır. Bölgenin çevresindeki dağlık alanlar zengin akiferlerle beslenirken, verimli topraklar şeker pancarı ve soğan başta olmak üzere geniş tarım arazilerine ev sahipliği yapar.\n\nİlçenin en belirgin doğal çekim merkezini Yedikır Baraj Gölü ve çevresinde tesis edilen sulak alan ekosistemi oluşturur. Kuş göç yolları üzerinde konuşlanan bu havza, yüzü aşkın kuş türüne ev sahipliği yaparak bölgenin en değerli ornitolojik sığınağıdır. Doğal alanların yanı sıra çevredeki tarihi kaya yerleşimleri ve geleneksel kırsal mimari, Suluova'nın sakin ve zengin coğrafi kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yedikuğular Kuş Cenneti ve Yedikır Barajı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yedikır Baraj Gölü çevresinde yer alan saha, kuğu, angıt, yaban ördeği ve balıkçıl gibi çok sayıda göçmen su kuşunun üreme ve kışlama alanıdır. Yürüyüş parkurları ve kuş gözlem noktaları bulunur.",
+      "gorsel_arama_terimi": "Yedikır Barajı Suluova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Derinöz Barajı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Derinöz Çayı üzerinde sulama amacıyla inşa edilen baraj gölü, engebeli tepelerin arasında uzanan kıyı şeridi ve su manzaralarıyla doğa gezileri ve dinlenme için tercih edilen bir alandır.",
+      "gorsel_arama_terimi": "Derinöz Barajı Suluova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kapaklı Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Suluova çevresindeki kalker kayalık yamaçlara oyulmuş antik kaya mezarları, Helenistik ve Roma dönemlerinde bölgede varlık gösteren yerel kültürlerin izlerini taşır.",
+      "gorsel_arama_terimi": "Suluova Kapaklı kaya mezarı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Toyga Çorbası",
+      "aciklama": "Süzme yoğurt, buğday (yarma), nohut ve taze nane sosuyla hazırlanan, hem sıcak hem soğuk tüketilebilen yöresel çorba."
+    },
+    {
+      "ad": "Bakla Dolması",
+      "aciklama": "İç harcında kurutulmuş bakla ve bulgur kullanılan, asma yaprağına sarılarak kısık ateşte pişirilen geleneksel tencere yemeği."
+    },
+    {
+      "ad": "Amasya Çöreği",
+      "aciklama": "Mayalı hamura ceviz ve haşhaş eklenerek fırınlanan, yöre mutfağının en köklü hamur işlerinden biri."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kuş göçlerinin izlenebildiği ve tabiatın canlandığı nisan-haziran ile ılıman seyreden eylül-ekim ayları ziyaret için en uygun dönemdir.",
+    "ulasim_notu": "Amasya ve Merzifon merkezlerinden düzenli karayolu seferleri bulunmaktadır. En yakın havalimanı 25 km mesafedeki Amasya Merzifon Havalimanı'dır.",
+    "kulturel_ipucu": "Yedikuğular Kuş Cenneti çevresinde sabah erken saatlerde yapılacak gözlemlerde dürbün veya teleobjektif bulundurulması tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yedikır Barajı Suluova",
+    "Yedikuğular Kuş Cenneti",
+    "Derinöz Barajı"
+  ]
+}

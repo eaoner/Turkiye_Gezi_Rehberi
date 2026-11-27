@@ -1,0 +1,63 @@
+{
+  "plaka": "05",
+  "il_adi": "Amasya",
+  "ilce_adi": "Gümüşhacıköy",
+  "ilce_slug": "gumushacikoy",
+  "ilce_qid": "Q116736245",
+  "spot": "Gümüş madenlerinin mirası tarihi bedesteni, saat kulesi ve ulu dağların eteğindeki köklü ticaret geçmişi.",
+  "genel_bakis": "Gümüşhacıköy, Amasya ilinin en batısında, İç Anadolu ile Karadeniz geçiş kuşağında verimli bir ova üzerinde konumlanır. Tavşan Dağı ve İnegöl Dağı eteklerinde yer alan ilçe, antik çağlardan itibaren işletilen zengin gümüş ve kurşun madenleri sayesinde tarihi bir cazibe merkezi olmuştur. Kimmerler, Roma, Bizans, Selçuklu ve Osmanlı dönemlerinde kesintisiz iskân gören ilçe, ticaret yollarının kavşağında güvenlikli bir mola ve pazar yeri hüviyetini taşımıştır.\n\nKöprülü Mehmed Paşa'nın vakıfları ve inşa ettirdiği külliye yapılarıyla on yedinci yüzyılda önemli bir gelişim gösteren ilçe merkezi, anıtsal bedesteni ve tarihi saat kulesiyle geleneksel kent kimliğini yaşatmaktadır. Verimli tarım arazilerinde üretilen tütün, tahıl ve leblebi kültürü, zengin kırsal doku ve dağ yaylalarıyla birleşerek ilçenin kendine özgü kültürel coğrafyasını meydana getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gümüşhacıköy Bedesteni",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sadrazam Köprülü Mehmed Paşa tarafından 17. yüzyılda inşa ettirilen, kesme taştan dört kapılı ve kubbeli planıyla dönemin ticaret canlılığını yansıtan anıtsal çarşı yapısı.",
+      "gorsel_arama_terimi": "Gümüşhacıköy Bedesteni",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gümüşhacıköy Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde bedestenin yakınında yükselen, Osmanlı'nın son döneminden günümüze yerel mimarinin ve şehir meydanının sembolü haline gelmiş anıtsal kule.",
+      "gorsel_arama_terimi": "Gümüşhacıköy Saat Kulesi",
+      "wikidata_qid": "Q21526148"
+    },
+    {
+      "ad": "Köprülü Mehmed Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1660 yılında Köprülü Mehmed Paşa tarafından külliyenin ana yapısı olarak yaptırılan, klasik Osmanlı mimarisinin taş işçiliğini taşıyan tarihi ibadethane.",
+      "gorsel_arama_terimi": "Köprülü Mehmet Paşa Camii Gümüşhacıköy",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnegöl Dağı Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin batısında yükselen, çam ve gürgen ormanlarıyla kaplı temiz havası ve zengin bitki örtüsüyle doğa yürüyüşü rotaları sunan yüksek dağlık alan.",
+      "gorsel_arama_terimi": "İnegöl Dağı Amasya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gümüşhacıköy Leblebisi",
+      "aciklama": "Yörede geleneksel yöntemlerle kavrularak hazırlanan, gevrek yapısı ve kendine has aromasıyla bilinen asırlık kuruyemiş lezzeti."
+    },
+    {
+      "ad": "Bakla Dolması",
+      "aciklama": "Kuru bakla ve bulgurlu iç harcın asma yaprağına sarılarak etli kemik suyunda ağır ateşte pişirildiği geleneksel Amasya sarması."
+    },
+    {
+      "ad": "Toyga Çorbası",
+      "aciklama": "Yarma buğday, nohut ve süzme yoğurt ile hazırlanan, üzerine kızdırılmış tereyağlı nane gezdirilen yöresel çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi çarşı dokusunu ve yaylaları rahatça gezmek için ilkbahar sonu ve sonbahar ayları en elverişli zaman dilimidir.",
+    "ulasim_notu": "Amasya il merkezine karayolu ile Merzifon üzerinden bağlanan ilçeye, D100 karayolu hattı üzerinden düzenli otobüs seferleriyle ulaşım mümkündür.",
+    "kulturel_ipucu": "İlçe merkezindeki tarihi bedesten çevresinde geleneksel leblebi kavurma zanaatını ve esnaf kültürünü yerinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Gümüşhacıköy Saat Kulesi",
+    "Gümüşhacıköy Bedesteni",
+    "Gümüşhacıköy Amasya"
+  ]
+}

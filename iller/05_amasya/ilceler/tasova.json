@@ -1,0 +1,56 @@
+{
+  "plaka": "05",
+  "il_adi": "Amasya",
+  "ilce_adi": "Taşova",
+  "ilce_slug": "tasova",
+  "ilce_qid": "Q49109452",
+  "spot": "Yeşilırmak havzasının doğusunda yükselen dağ silsileleri, krater gölü niteliğindeki heyelan set gölü ve zengin flora dokusuyla öne çıkan Taşova, Karadeniz ardı coğrafyasının doğal geçiş noktalarından biridir.",
+  "genel_bakis": "Taşova, Amasya il merkezinin doğusunda, Kelkit Vadisi ile Yeşilırmak havzasının kesişim alanında yer alan dağlık ve ormanlık bir yerleşim merkezidir. İlçe toprakları, Canik Dağları ile Akdağ etekleri arasında verimli tarım düzlükleri ve derin vadiler barındırır. Antik dönemden bu yana Pontos ve Roma idaresi altında önemli bir geçit noktası işlevi gören bölge, Selçuklu ve Osmanlı dönemlerinde de stratejik ulaşım hatları üzerinde yer alarak kültürel dokusunu muhafaza etmiştir.\n\nİlçenin en belirleyici coğrafi unsurlarından biri, heyelan set gölü kökenli Boraboy Gölü ve çevresini saran sık kayın ile sarıçam ormanlarıdır. Yüksek rakımlı yaylaları, vadi tabanlarında gelişen akarsu ekosistemi ve tarımsal çeşitlilik, Taşova'yı doğa yürüyüşleri ve botanik incelemeleri için Karadeniz ardı kuşağının nitelikli sahalarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Boraboy Gölü Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Deniz seviyesinden yaklaşık bin metre yükseklikte yer alan heyelan set gölü, çevresini kuşatan kayın, sarıçam, sedir ve kestane ormanlarıyla zengin bir ekosistem sunar. Çevresinde yürüyüş yolları ve dinlenme alanları yer alır.",
+      "gorsel_arama_terimi": "Boraboy Gölü",
+      "wikidata_qid": "Q12808933"
+    },
+    {
+      "ad": "Baraklı Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Taşova ilçe merkezinin güneydoğusunda, Baraklı Köyü sınırlarında bulunan şelale, kayalık bir vadiden dökülen suları ve çevresindeki gür bitki örtüsüyle doğal bir seyir rotası oluşturur.",
+      "gorsel_arama_terimi": "Baraklı Şelalesi Amasya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alpaslan Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Taşova'ya bağlı Alpaslan Köyü'nde yer alan yerel müze, bölgede bulunan Helenistik, Roma, Bizans ve Selçuklu dönemlerine ait arkeolojik ve etnografik taşınır kültür varlıklarını sergilemektedir.",
+      "gorsel_arama_terimi": "Alpaslan Müzesi Taşova",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Taşova Bamyası",
+      "aciklama": "İlçe topraklarında yetiştirilen ve çiçek bamyası olarak bilinen bu tescilli ürün, küçük boyutları, ince kabuk yapısı ve zengin aromasıyla kurutularak etli tencere yemeklerinde kullanılır."
+    },
+    {
+      "ad": "Toyga Çorbası",
+      "aciklama": "Süzme yoğurt, dövme buğday ve nohut ile pişirilen, üzerine tereyağında kızdırılmış nane gezdirilerek ılık ya da soğuk tüketilen geleneksel bir yöre çorbasıdır."
+    },
+    {
+      "ad": "Bakla Dolması",
+      "aciklama": "Kuru bakla ve bulgurla hazırlanan iç harcın asma yapraklarına sarılması ve kaburga kemikleri eşliğinde ağır ateşte pişirilmesiyle yapılan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, Boraboy Gölü çevresindeki ağaçların renk değişimi ve doğa yürüyüşleri için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Amasya ve Tokat yönünden D100 ve D850 kara yolu bağlantılarıyla ilçeye ulaşılabilir; Boraboy Gölü'ne ilçe merkezinden ayrılan asfalt güzergâh üzerinden geçilir.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında bölgeye özgü kuru çiçek bamyası ve dağ köylerinden toplanan orman ürünleri yerel üreticiler tarafından satışa sunulur."
+  },
+  "gorsel_arama_terimleri": [
+    "Boraboy Gölü",
+    "Boraboy Gölü Tabiat Parkı",
+    "Taşova Amasya"
+  ]
+}

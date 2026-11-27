@@ -1,0 +1,82 @@
+{
+  "plaka": "05",
+  "il_adi": "Amasya",
+  "il_slug": "amasya",
+  "il_qid": "Q80036",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Kralların Vadisi ve Şehzadeler Kenti",
+  "kapak_alt_baslik": "Yeşilırmak boyunca sıralanan ahşap konaklar, dik kayalıklara oyulmuş anıt mezarlar ve köklü tıp mirasıyla harmanlanan kadim tarih.",
+  "kapak_gorsel_sorgulari": [
+    "Amasya Yalıboyu Evleri Yeşilırmak",
+    "Amasya Kral Kaya Mezarları Harşena",
+    "Amasya Sultan II. Bayezid Külliyesi"
+  ],
+  "editoryal_giris": "Harşena Dağı'nın eteklerinde, Yeşilırmak'ın açtığı derin vadide yükselen Amasya, Anadolu coğrafyasının en özgün yerleşim silüetlerinden birine sahiptir. Helenistik Dönem'de Pontus Krallığı'na başkentlik yapan kent, sarp kalker kayalıklarına oyulmuş anıt mezarları ve bin yıllık surlarıyla geçmişin katmanlarını bugüne taşır. Roma, Selçuklu ve Osmanlı dönemlerinde kesintisiz iskân gören bu stratejik boğaz, şehzadelerin yönetim tecrübesi kazandığı bir ilim ve kültür merkezine dönüşmüştür.\n\nNehir boyunca uzanan ahşap Yalıboyu Evleri, kentin geleneksel dokusunu suyun dinginliğiyle buluştururken, II. Bayezid Külliyesi ve Sabuncuoğlu Tıp ve Cerrahi Tarihi Müzesi kentin entelektüel derinliğini sergiler. Verimli vadileri çevreleyen dağlar, yalnızca köklü bir siyasi tarihe değil; elma bahçeleri, göller ve zengin bir mutfak kültürüne de hayat verir. Tarih boyunca gezginlerin ve coğrafyacıların rotasında yer alan kent, dingin atmosferi ve mimari mirasıyla zamana meydan okumaktadır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Orta Karadeniz Bölümü'nün iç kesiminde, Yeşilırmak Vadisi tabanında yer alır. Karadeniz ile İç Anadolu iklimleri arasında geçiş özelliği gösterir; yazları sıcak ve kurak, kışları ılıman ve yağışlıdır.",
+    "en_iyi_mevsim": "İlkbahar sonu ve sonbahar ayları; vadi manzarasını, bahçeleri ve tarihi yürüyüş akslarını en elverişli hava koşullarında gezmek için idealdir.",
+    "ulasim_mantigi": "Merzifon Havalimanı kente hava yoluyla erişim sağlar. D100 ve D180 kara yolları kesişiminde yer alan şehir, çevre illere ve Karadeniz sahil şeridine düzenli karayolu bağlantısına sahiptir.",
+    "one_cikan_kimlik": [
+      "Pontus Krallığı Başkenti",
+      "Osmanlı Şehzadeler Şehri",
+      "Yeşilırmak Ahşap Konak Mimarisi",
+      "Anadolu Tıp ve Cerrahi Mirası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Yeşilırmak Kıyısında Pontus ve Osmanlı İzleri",
+      "duraklar": [
+        "Amasya Kalesi",
+        "Kral Kaya Mezarları",
+        "Yalıboyu Evleri",
+        "Şehzadeler Gezi Yolu"
+      ],
+      "aciklama": "Güne Harşena Dağı zirvesindeki kaleden kenti kuşbakışı izleyerek başlayın. Ardından dik kaya yamaçlarına oyulmuş Pontus Krallığı anıt mezarlarını ziyaret edin. İnişte nehir boyunca uzanan tarihi Yalıboyu ahşap konaklarını ve Yeşilırmak kıyısındaki yürüyüş parkurunu adımlayın."
+    },
+    {
+      "gun": 2,
+      "baslik": "İlim, Tıp ve Klasik Mimari Mirası",
+      "duraklar": [
+        "Sultan II. Bayezid Külliyesi",
+        "Bimarhane",
+        "Gökmedrese Camii"
+      ],
+      "aciklama": "Yeşilırmak kıyısındaki cami, medrese ve imaretten oluşan II. Bayezid Külliyesi'ni gezin. Ardından hekim Sabuncuoğlu Şerefeddin'in tıp çalışmalarına ev sahipliği yapmış tarihi Bimarhane'yi ve Selçuklu ile Osmanlı geçiş döneminin özgün mimari örneği olan Gökmedrese'yi inceleyin."
+    },
+    {
+      "gun": 3,
+      "baslik": "Göl Ekosistemi ve Merzifon Mirası",
+      "duraklar": [
+        "Boraboy Gölü Tabiat Parkı",
+        "Merzifon Kara Mustafa Paşa Külliyesi",
+        "Tarihi Bedesten"
+      ],
+      "aciklama": "Taşova ilçesinde krater ve heyelan set gölü niteliğindeki Boraboy Gölü Tabiat Parkı'nın orman dokusu çevresinde yürüyüş yapın. Öğleden sonra Merzifon'a geçerek sadrazam Kara Mustafa Paşa tarafından yaptırılan anıtsal cami, şadırvan ve bedesteni kapsayan tarihi merkezi ziyaret edin."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Bakla Dolması",
+      "aciklama": "Kuru bakla ve ince bulgur harcının asma yaprağına sarılarak kemikli et eşliğinde tencerede ağır ateşte pişirilmesiyle hazırlanan geleneksel tencere yemeği."
+    },
+    {
+      "ad": "Amasya Çöreği",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, tercihe göre haşhaşlı veya cevizli iç harçla kat kat açılan yöresel çörek türü."
+    },
+    {
+      "ad": "Toyga Çorbası",
+      "aciklama": "Süzme yoğurt, buğday (yarma) ve nohut ile pişirilen, üzerine tereyağında kızdırılmış nane gezdirilerek sıcak ya da ılık servis edilen doyurucu çorba."
+    },
+    {
+      "ad": "Keşkek",
+      "aciklama": "Aşurelik buğday ile etin büyük kazan veya güveçlerde uzun süre pişirilip tokmak yardımıyla dövülerek sakız kıvamına getirilmesiyle sunulan tören yemeği."
+    },
+    {
+      "ad": "Amasya Elması",
+      "aciklama": "Vadiye özgü mikroklimal ortamda yetişen, bir yüzü kırmızı diğer yüzü açık sarı, sert dokulu, sulu ve kokulu tescilli misket elması."
+    }
+  ],
+  "editoryal_not": "Kral Kaya Mezarları'na çıkan merdivenler dik ve kaygan olabileceğinden uygun tabanlı yürüyüş ayakkabıları tercih edilmelidir. Vadideki ışıklandırma akşam saatlerinde tarihi dokuyu belirginleştirdiğinden nehir kıyısı yürüyüşü gün batımı sonrasına da bırakılabilir."
+}

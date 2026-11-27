@@ -1,0 +1,56 @@
+{
+  "plaka": "05",
+  "il_adi": "Amasya",
+  "ilce_adi": "Hamamözü",
+  "ilce_slug": "hamamozu",
+  "ilce_qid": "Q116730107",
+  "spot": "Antik Roma çağından bu yana kesintisiz şifa dağıtan Arkut Bey kaplıcaları ve çam ormanlarıyla çevrili vadisiyle Hamamözü, Amasya'nın en sakin termal dinlenme merkezidir.",
+  "genel_bakis": "Amasya'nın batı ucunda, Çorum il sınırına komşu engebeli bir vadi havzasında kurulan Hamamözü, kökleri antik çağlara uzanan zengin jeotermal kaynaklarıyla öne çıkar. Roma İmparatorluğu döneminde Gymnasiopolis adıyla anılan bölge, yer altından çıkan mineral bakımından zengin sıcak sularıyla yüzyıllar boyunca şifa arayan kafilelerin uğrak noktası olmuştur. Selçuklu döneminde bölgeye hakim olan Arkut Bey'in adıyla anılmaya başlayan kaplıcalar, ilçenin tarih boyunca şekillenen kimliğinin ve yerleşim dokusunun merkezini oluşturur.\n\nİlçe arazisi, Saray Dağları'nın eteklerine doğru uzanan bereketli tarım alanları, çam meşeleri ve yemyeşil tepe yamaçlarıyla çevrilidir. Geleneksel kırsal mimarinin korunduğu köy yerleşimleri, dingin vadi manzaraları ve temiz yayla havası, Hamamözü'nü kitle turizminin gürültüsünden uzak kılmaktadır. Ziyaretçiler burada şifalı kaplıca sularından yararlanırken aynı zamanda zengin Amasya mutfağının geleneksel hamur işlerini ve bakliyat yemeklerini deneyimleme imkanı bulur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Arkut Bey Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Roma döneminden bu yana kesintisiz kullanılan ve adını Selçuklu komutanı Arkut Bey'den alan termal kaynaklar, ortalama kırk iki derece sıcaklıktaki zengin mineralli sularıyla ilçenin simgesidir. Termal kür geleneği ilçenin merkezinde yaşatılmaktadır.",
+      "gorsel_arama_terimi": "Hamamozu kaplicalari Amasya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kahramanlar İçmesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan doğal maden suyu kaynağı, yer altından çıkan sindirimi kolaylaştırıcı zengin mineralli kaynak suyuyla bilinir. Çevresindeki dinlenme alanı yerel halk ve ziyaretçiler tarafından sıklıkla kullanılır.",
+      "gorsel_arama_terimi": "Hamamozu icmeleri Amasya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yemişen Dede Çamlığı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine hakim bir tepe üzerinde asırlık çam ağaçlarının gölgesinde yer alan mesire ve ziyaret alanıdır. Bünyesindeki manevi türbe yapısı ve geniş vadi panoraması sunan yürüyüş parkuruyla dinlenme ortamı sağlar.",
+      "gorsel_arama_terimi": "Hamamozu camligi Amasya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bakla Dolması",
+      "aciklama": "İnce asma yapraklarının içine dövülmüş kuru bakla, bulgur ve zengin baharat harcı sarılarak kemikli et eşliğinde kısık ateşte ağır ağır pişirilen yöresel lezzet."
+    },
+    {
+      "ad": "Toyga Çorbası",
+      "aciklama": "Yarma buğday, nohut ve süzme yoğurdun pişirilmesiyle hazırlanan, üzerine tereyağında kızdırılmış nane gezdirilerek ılık ya da soğuk ikram edilen geleneksel çorba."
+    },
+    {
+      "ad": "Amasya Çöreği",
+      "aciklama": "Taş fırınlarda mayalı hamur, ceviz içi ve tercihe göre haşhaş ezmesi harmanlanarak nar gibi kızarana dek pişirilen tescilli yöresel çörek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kaplıca kürleri için sonbahar ve ilkbahar ayları en konforlu dönemdir; vadi yürüyüşleri ve doğa gezileri için ise mayıs ve haziran ayları tavsiye edilir.",
+    "ulasim_notu": "Amasya kent merkezine yaklaşık doksan kilometre uzaklıkta bulunan ilçeye Gümüşhacıköy üzerinden veya Çorum karayolu bağlantısıyla düzenli minibüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki geleneksel kaplıca hamam kültürünü deneyimlerken yöresel peştamal ve banyo geleneklerine saygı gösterilmesi yerel dokunun parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Hamamozu kaplicalari Amasya",
+    "Hamamozu Amasya genel gorunum",
+    "Hamamozu camlik vadi Amasya"
+  ]
+}

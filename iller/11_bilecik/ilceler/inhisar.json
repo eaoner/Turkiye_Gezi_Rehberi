@@ -1,0 +1,52 @@
+{
+  "plaka": "11",
+  "il_adi": "Bilecik",
+  "ilce_adi": "İnhisar",
+  "ilce_slug": "inhisar",
+  "ilce_qid": "Q49110545",
+  "spot": "Sakarya Nehri vadisinde Akdeniz mikroklimasına sahip verimli toprakları, dik kanyon duvarları ve tarihi mağarasıyla İnhisar, sakin bir doğa rotasıdır.",
+  "genel_bakis": "Bilecik'in doğusunda Sakarya Nehri kıyısında kurulan İnhisar, çevresini kuşatan sarp kayalıklar ve derin vadi tabanı sayesinde özgün bir mikroklima iklimine sahiptir. Karasal iklim kuşağındaki bölgenin genel yapısından ayrılan ilçe; nar, incir, Trabzon hurması ve narenciye tarımının yapılabildiği ılıman vadisiyle dikkat çeker. Antik çağlardan bu yana doğal bir geçit ve sığınak olan ilçe arazisi, nehir boyunca uzanan kırsal yerleşimleriyle geleneksel üretim biçimlerini muhafaza eder.\n\nİlçe coğrafyası, doğa sporları ve jeolojik oluşumlar açısından zengin imkanlar sunar. Yenipazar ile İnhisar sınırında uzanan Harmankaya Kanyonu'nun çıkış havzası ve dik kayalıklara oyulmuş Gedikkaya Mağarası, bölgenin öne çıkan duraklarıdır. Sakarya Irmağı'nın dingin akışı eşliğinde uzanan meyve bahçeleri, ilçenin kendine has pastoral kimliğini şekillendirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Harmankaya Kanyonu Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yenipazar ile İnhisar arasında uzanan ve yüzlerce metreye ulaşan dik kaya duvarlarıyla dikkat çeken kanyon, zengin flora yapısı ve zorlu yürüyüş parkurlarıyla doğa sporcularının uğrak noktasıdır.",
+      "gorsel_arama_terimi": "Harmankaya Kanyonu Tabiat Parkı",
+      "wikidata_qid": "Q21617498"
+    },
+    {
+      "ad": "Gedikkaya Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine hakim sarp kalker kayalıklar üzerinde yer alan mağara, sarkıt ve dikit oluşumlarının yanı sıra ilçe vadisini bütünüyle gören konumuyla öne çıkar.",
+      "gorsel_arama_terimi": "Gedikkaya Mağarası İnhisar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sakarya Nehri Vadi Yolu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Nehir boyunca kıvrılarak uzanan rota, nar ve incir bahçeleri arasından geçerek nehir ekosistemini ve vadinin karakteristik mikroklima florasını yakından gözlemleme olanağı tanır.",
+      "gorsel_arama_terimi": "Sakarya Nehri İnhisar vadisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İnhisar Narı ve Nar Ekşisi",
+      "aciklama": "Mikroklima iklimde yetişen iri taneli, tatlı ve ince kabuklu narların geleneksel yöntemlerle sıkılıp bakır kazanlarda kaynatılmasıyla elde edilen yoğun aromalı doğal ekşi."
+    },
+    {
+      "ad": "Ovmaç Çorbası",
+      "aciklama": "Un, su ve yumurta ile yoğrulan hamurun ovularak küçük kırıntılar haline getirilmesi ve salçalı tereyağlı kaynar suda pişirilmesiyle yapılan yöresel başlangıç."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Nar bahçelerinin hasat dönemine girdiği ve vadinin kızıla büründüğü eylül ve ekim ayları en verimli dönemdir.",
+    "ulasim_notu": "Bilecik il merkezine yaklaşık 55 kilometre mesafede bulunan ilçeye Söğüt veya Yenipazar güzergahı üzerinden kara yoluyla ulaşılır.",
+    "kulturel_ipucu": "Sonbahar mevsiminde vadi boyunca yerel üreticilerin geleneksel yöntemlerle hazırladığı taze nar ekşisi ve kuru meyveler incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Harmankaya Kanyonu",
+    "Gedikkaya İnhisar Bilecik",
+    "İnhisar nar bahçeleri Sakarya Nehri"
+  ]
+}

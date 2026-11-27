@@ -1,0 +1,52 @@
+{
+  "plaka": "11",
+  "il_adi": "Bilecik",
+  "ilce_adi": "Gölpazarı",
+  "ilce_slug": "golpazari",
+  "ilce_qid": "Q49103887",
+  "spot": "Verimli vadileri, Erken Osmanlı dönemine uzanan Taşhan'ı ve korunan kırsal dokusuyla Gölpazarı, Bilecik'in sakin tarih duraklarından biridir.",
+  "genel_bakis": "Bilecik il merkezinin kuzeydoğusunda konumlanan Gölpazarı, Sakarya Nehri havzası ile İç Anadolu platoları arasındaki geçiş kuşağında yer alır. Antik dönemlerden itibaren yerleşime sahne olan ilçe, Osmanlı Beyliği'nin kuruluş yıllarında önemli bir lojistik ve ticaret güzergahı üzerinde bulunması sebebiyle stratejik değer kazanmıştır. Çevresini kuşatan tepeler, meyve bahçeleri ve tarım arazileri, ilçeye sakin ve kendine yeten bir kırsal karakter kazandırır.\n\nİlçe merkezinde yer alan Mihal Bey Hanı (Taşhan) ve Gazi Mihal Camii, Erken Osmanlı mimarisinin yalın taş işçiliğini günümüze taşır. Göldağı etekleri ile yöre göletleri doğa yürüyüşü ve açık hava aktiviteleri için elverişli ortam sunarken, geleneksel bağ ve bahçe kültürü yerel mutfak alışkanlıklarının merkezinde yer almaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mihal Bey Hanı (Taşhan)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gazi Mihal Bey tarafından 14. yüzyılın başlarında yaptırılan kervansaray, kesme taş ve tuğla örgülü duvar dokusuyla Erken Osmanlı sivil mimarisinin bölgedeki önemli temsilcilerindendir.",
+      "gorsel_arama_terimi": "Mihal Bey Hanı Gölpazarı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gazi Mihal Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "15. yüzyıl başlarında inşa edilen cami, kareye yakın plan şeması, devşirme taş malzeme kullanımı ve ahşap tavan detaylarıyla ilçenin ana tarihi ibadethanesidir.",
+      "gorsel_arama_terimi": "Gazi Mihal Camii Gölpazarı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göldağı Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçeye hakim konumuyla geniş vadi manzarasını gözler önüne seren yüksek nokta, yürüyüş parkurları ve hava sporları kalkış noktası olarak değerlendirilmektedir.",
+      "gorsel_arama_terimi": "Göldağı Tepesi Bilecik",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Nohutlu Mantı",
+      "aciklama": "İnce açılmış hamur bohçalarının haşlanmış nohut harcıyla doldurulup fırınlanması ve ardından et suyu ile demlendirilmesiyle hazırlanan geleneksel hamur işi."
+    },
+    {
+      "ad": "Büzme Tatlısı",
+      "aciklama": "Yufkaların oklavaya büzüştürülerek ceviz içiyle tepsiye dizilmesi ve fırınlandıktan sonra ılık şerbet dökülmesiyle yapılan yöresel şerbetli tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Meyve bahçelerinin canlandığı ilkbahar sonu ve hasat döneminin yaşandığı sonbahar ayları seyahat için en uygun zamandır.",
+    "ulasim_notu": "Bilecik il merkezinden kara yoluyla Vezirhan üzerinden yaklaşık 45 kilometrelik bir yolculukla ulaşım sağlanır.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında civar köylerden getirilen taze meyveler, ceviz ve geleneksel kurutulmuş ürünler temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mihal Bey Hanı Gölpazarı",
+    "Gazi Mihal Camii Gölpazarı",
+    "Gölpazarı Bilecik"
+  ]
+}

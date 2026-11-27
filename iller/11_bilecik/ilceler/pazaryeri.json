@@ -1,0 +1,60 @@
+{
+  "plaka": "11",
+  "il_adi": "Bilecik",
+  "ilce_adi": "Pazaryeri",
+  "ilce_slug": "pazaryeri",
+  "ilce_qid": "Q2536721",
+  "spot": "Bozcaarmut ve Küçükelmalı göletlerinin çevrelediği çam ormanları, geleneksel çömlekçilik zanaatı ve tescilli şerbetçiotu tarımıyla öne çıkan huzurlu bir ilçe.",
+  "genel_bakis": "Bilecik'in güneybatısında yer alan Pazaryeri, Marmara Bölgesi'nin verimli tarım havzaları ile İç Anadolu karasal ikliminin kesiştiği engebeli bir coğrafyada konumlanır. Tarih boyunca farklı medeniyetlerin geçiş güzergâhında bulunan ilçe, Osmanlı döneminde kervan yollarının üzerinde kurulmuş köklü bir ticaret ve zanaat merkezidir. Günümüzde çam ve meşe ormanlarıyla kaplı yüksek sırtları, su kaynakları ve göletleriyle doğa yürüyüşleri için sakin bir ortam sunar.\n\nİlçenin iktisadi ve kültürel kimliğinde Kınık köyünde asırlardır sürdürülen geleneksel toprak çömlekçiliği ile Türkiye'de üretiminin tamamına yakınının yapıldığı şerbetçiotu tarımı belirleyici bir yer tutar. Geleneksel kırsal mimarisi, zengin su havzaları ve boza kültürüyle Pazaryeri, el sanatları ve doğa temelli rotaları buluşturan özgün bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Küçükelmalı Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Küçükelmalı Göleti çevresinde karaçam ormanlarıyla çevrili tabiat parkı, zengin flora yapısı, doğa yürüyüş parkurları ve ahşap iskeleleriyle bölgenin öne çıkan açık hava dinlenme noktalarındandır.",
+      "gorsel_arama_terimi": "Küçükelmalı Tabiat Parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bozcaarmut Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine bağlı Bozcaarmut köyü yakınlarında yer alan gölet, etrafını saran sık çam ağaçları ve dingin su yüzeyiyle fotoğrafçılık ve doğa gözlemi için elverişli bir güzergâhtır.",
+      "gorsel_arama_terimi": "Bozcaarmut Göleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kınık Köyü Çömlek Atölyeleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Balkan göçmenleri tarafından ilçeye taşınan ve nesillerdir devam ettirilen geleneksel çömlekçilik zanaatının sürdüğü köy, toprak fırınları ve tezgâhlarıyla kültürel miras kimliğini korumaktadır.",
+      "gorsel_arama_terimi": "Kınık Köyü çömlek",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Günyurdu Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Pazaryeri havzasının tarımsal sulama ihtiyacını karşılayan ve geniş su aynası ile engebeli vadi yamaçları arasında uzanan doğal manzaraya sahip bir gölettir.",
+      "gorsel_arama_terimi": "Günyurdu Göleti Pazaryeri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pazaryeri Bozası",
+      "aciklama": "Darı ve mısır unu karışımından geleneksel yöntemlerle mayalanarak üretilen, kış aylarında kavrulmuş leblebi ile tüketilen tescilli yöresel içecektir."
+    },
+    {
+      "ad": "Pazaryeri Helvası",
+      "aciklama": "Özenle hazırlanan susam tahini ve pancar şekerinin bakır kazanlarda yoğrulmasıyla elde edilen köklü bir ilçe tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman dokusunun ve gölet çevrelerinin yürüyüşe en uygun olduğu ilkbahar ile sararan yaprakların renk kattığı sonbahar ayları idealdir.",
+    "ulasim_notu": "Bilecik il merkezine yaklaşık 30 kilometre mesafede olup karayolu bağlantısıyla Bozüyük ve Bursa istikametinden kolaylıkla ulaşılabilir.",
+    "kulturel_ipucu": "Kınık köyünde çömlek ustalarının tezgâh başındaki üretim tekniklerini inceleyebilir ve ilçeye özgü bozayı yerinde deneyimleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Küçükelmalı Tabiat Parkı",
+    "Bozcaarmut Göleti",
+    "Kınık Köyü Pazaryeri çömlek",
+    "Pazaryeri Bilecik"
+  ]
+}

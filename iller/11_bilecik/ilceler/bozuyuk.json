@@ -1,0 +1,64 @@
+{
+  "plaka": "11",
+  "il_adi": "Bilecik",
+  "ilce_adi": "Bozüyük",
+  "ilce_slug": "bozuyuk",
+  "ilce_qid": "Q49101408",
+  "spot": "Marmara ile İç Anadolu geçişinde yer alan Bozüyük, Osmanlı mirası anıtsal yapıları ve Kurtuluş Savaşı tarihindeki kritik rolüyle öne çıkan köklü bir yerleşimdir.",
+  "genel_bakis": "Bozüyük, Marmara Bölgesi'nin güneydoğusunda, İç Anadolu ve Ege geçiş güzergâhında konumlanan stratejik bir kavşak noktasıdır. Tarih boyunca doğu-batı eksenindeki kervan ve sefer yollarının uğrak yeri olan ilçe, zengin orman dokusu ve engebeli coğrafyasıyla dikkat çeker. Osmanlı idaresi döneminde önemli bir menzil kasabası kimliği kazanan yerleşim, bilhassa Mimar Sinan eseri anıtsal külliyesiyle mimarlık tarihindeki yerini almıştır.\n\nİlçe, Millî Mücadele yıllarında İnönü Savaşları'nın cereyan ettiği kritik tepe ve siper hatlarına ev sahipliği yaparak Cumhuriyet tarihinde müstesna bir mevki kazanmıştır. Günümüzde sanayi ve ulaşım akslarının merkezinde yer almasına karşın yaylaları, köklü köy dokuları ve geleneksel Balkan-Yörük mutfak kültürüyle zengin bir keşif rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kasımpaşa Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kanuni Sultan Süleyman devri vezirlerinden Kasım Paşa tarafından Mimar Sinan'a inşa ettirilen külliye, 16. yüzyıl klasik Osmanlı mimarisinin zarafetini taşır. Ahşap işçiliği, kalem işleri ve kubbe mimarisiyle dikkat çeken anıt yapı, ilçenin tarihi merkezinde ayakta durmaktadır.",
+      "gorsel_arama_terimi": "Bozüyük Kasımpaşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Metristepe Zafer Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İnönü Savaşları'nın kaderini tayin eden stratejik tepede yükselen anıt, İsmet İnönü'nün tarihi muharebeleri sevk ve idare ettiği mevkidir. Çevreye hâkim konumuyla tarihi bir hafıza mekânı olan anıt alanı, Kurtuluş Savaşı mücadelesini simgeler.",
+      "gorsel_arama_terimi": "Metristepe Zafer Anıtı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kömürsu Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bozüyük'ün güney kesiminde, yüksek rakımda yer alan yayla; köknar, sarıçam ve kayın ormanlarıyla çevrilidir. Temiz su kaynakları ve zengin dağ bitki örtüsüyle doğa yürüyüşleri ve yayla turizmi açısından elverişli bir çevre oluşturur.",
+      "gorsel_arama_terimi": "Bozüyük Kömürsu Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bozüyük Şehir Müzesi ve Sanat Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Tarihi Albay İbrahim Çolak Köşkü'nde hizmet veren müze, ilçenin Millî Mücadele dönemindeki rolünü ve yerel etnografik mirasını yansıtır. Dönem belgeleri, haritalar ve yöresel kullanım eşyaları bu mekânda sergilenir.",
+      "gorsel_arama_terimi": "Bozüyük Şehir Müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bozüyük Mantısı",
+      "aciklama": "Geleneksel açma hamurun kıymalı harçla kapatılması ve fırınlanıp et suyuyla demlendirilmesiyle hazırlanan, sarımsaklı yoğurtla servis edilen yöresel hamur aşıdır."
+    },
+    {
+      "ad": "Ovmaç Çorbası",
+      "aciklama": "Un, su ve yumurtanın ovularak küçük tanecikler haline getirilmesi, salçalı ve naneli kaynar suda pişirilmesiyle yapılan geleneksel bir başlangıçtır."
+    },
+    {
+      "ad": "Büzme Tatlısı",
+      "aciklama": "İnce açılan yufkaların ceviz içi serpilerek büzülmesi ve fırında kızartıldıktan sonra şerbetlenmesiyle sunulan klasik bir yöre tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, yayla güzergâhlarını ve tarihi açık alanları gezmek için en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "İstanbul-Eskişehir-Ankara yüksek hızlı tren hattı ve şehirlerarası karayolu kavşağında yer alan ilçeye demiryolu ve otobüs seferleriyle doğrudan erişilebilir.",
+    "kulturel_ipucu": "Metristepe ziyaretinde bölgenin rüzgârlı yapısı gözetilerek mevsime uygun kıyafet tercih edilmeli ve Kasımpaşa Külliyesi ahşap detayları yakından incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bozüyük Kasımpaşa Camii",
+    "Metristepe Zafer Anıtı",
+    "Kömürsu Yaylası",
+    "Bilecik Bozüyük"
+  ]
+}

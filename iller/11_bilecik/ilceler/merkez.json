@@ -1,0 +1,64 @@
+{
+  "plaka": "11",
+  "il_adi": "Bilecik",
+  "ilce_adi": "Bilecik (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2499235",
+  "spot": "Osmanlı Devleti'nin manevi kurucusu Şeyh Edebali'nin türbesine ev sahipliği yapan Bilecik Merkez, derin vadileri, köklü tarihi mirası ve dingin gölet çevresiyle öne çıkar.",
+  "genel_bakis": "Bilecik il merkezi, Marmara Bölgesi'nin güneydoğusunda, Karasu Vadisi boyunca uzanan engebeli bir coğrafyada konumlanır. Antik çağlardan itibaren yerleşim gören kent, özellikle Osmanlı Beyliği'nin kuruluş yıllarındaki kurucu rolüyle tarih sahnesinde belirleyici bir yere sahip olmuştur. Tarihi vadi tabanındaki eski yerleşim dokusu, Şeyh Edebali Türbesi ve Orhan Gazi Camii gibi anıtsal yapılarla erken dönem Osmanlı mimarisinin ve tasavvufi geleneğinin izlerini günümüze taşır.\n\nGünümüzde dik yamaçların üzerine kurulan modern kent dokusu ile tarihi vadi bir arada yaşarken, çevredeki doğal dinlenme alanları kente ferah bir çehre kazandırır. Şehir merkezine kısa mesafede bulunan Pelitözü Göleti, çam ormanlarıyla çevrili su kıyısı yürüyüş alanları sunar. İpek Yolu güzergahında yer alması dolayısıyla zenginleşen yerel mutfak kültürü, hamur işleri ve geleneksel çorbalarla harmanlanan özgün bir Karasal-Marmara karakteri sergiler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şeyh Edebali Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı Devleti'nin manevi kurucusu ve Osman Gazi'nin kayınpederi Şeyh Edebali'nin ebedi istirahatgahıdır. Eski Bilecik vadisinde yer alan türbe yerleşkesi, haziresi ve çevresindeki dik yamaçlarıyla kentin en önemli anıtsal ziyaret noktasıdır.",
+      "gorsel_arama_terimi": "Şeyh Edebali Türbesi Bilecik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Orhan Gazi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şeyh Edebali Türbesi'nin yakınında yükselen yapı, kubbe mimarisi ve ana gövdeden bağımsız olarak kayalar üzerine inşa edilmiş iki minaresiyle erken dönem Osmanlı mimarisinin özgün örnekleri arasındadır.",
+      "gorsel_arama_terimi": "Orhan Gazi Camii Bilecik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pelitözü Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İl merkezine yakın konumdaki yapay gölet, çam ormanlarıyla kaplı çevresi, yürüyüş parkurları ve geniş su yüzeyiyle kentin açık hava ve rekreasyon ihtiyacını karşılayan ana doğal alandır.",
+      "gorsel_arama_terimi": "Pelitözü Göleti Bilecik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bilecik Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sultan II. Abdülhamid döneminde 1907 yılında inşa edilen dört katlı taş kule, kesme taş mimarisi ve saat kadranlarıyla kentin simgesel yapılarından biridir.",
+      "gorsel_arama_terimi": "Bilecik Saat Kulesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ovmaç Çorbası",
+      "aciklama": "Elle ovularak hazırlanan küçük hamur parçalarının un, tereyağı ve nane aromalı sıcak et suyu ile kaynatılmasıyla yapılan geleneksel bir yöre çorbasıdır."
+    },
+    {
+      "ad": "Nohutlu Mantı",
+      "aciklama": "Özel açılmış ince yufkaların içerisine nohutlu veya kıymalı harç konularak fırınlanan, üzerine et suyu ve sarımsaklı yoğurt gezdirilerek servis edilen hamur yemeğidir."
+    },
+    {
+      "ad": "Büzme Tatlısı",
+      "aciklama": "İnce yufkaların ceviz içi ile doldurulup oklava yardımıyla büzülmesi ve fırınlandıktan sonra şerbetlenmesiyle hazırlanan geleneksel bir bayram tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; vadideki tarihi alanı ve gölet çevresini yürüyerek gezmek için ılıman hava şartları sağlar.",
+    "ulasim_notu": "Yüksek Hızlı Tren (YHT) hattı ve şehirlerarası karayolu bağlantılarıyla İstanbul, Ankara ve Eskişehir yönünden kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Eski Bilecik vadisindeki türbe ve camiler dik yokuşlar barındırdığından rahat tabanlı yürüyüş ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Şeyh Edebali Türbesi Bilecik",
+    "Orhan Gazi Camii Bilecik",
+    "Pelitözü Göleti",
+    "Bilecik Saat Kulesi"
+  ]
+}

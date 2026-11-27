@@ -1,0 +1,63 @@
+{
+  "plaka": "11",
+  "il_adi": "Bilecik",
+  "ilce_adi": "Söğüt",
+  "ilce_slug": "sogut",
+  "ilce_qid": "Q1911884",
+  "spot": "Osmanlı Beyliği'nin kuruluş köklerine ev sahipliği yapan Söğüt, asırlık türbeleri, erken dönem anıt eserleri ve geleneksel dokusuyla öne çıkar.",
+  "genel_bakis": "Bilecik il merkezinin güneydoğusunda konumlanan Söğüt, Marmara Bölgesi'nin İç Anadolu ile kesiştiği verimli vadiler kuşağında yer alır. Karakeçili aşiretinin kışlak olarak yerleştiği bu tarihi coğrafya, Osmanlı Devleti'nin temellerinin atıldığı yönetim ve kültür odağı niteliğindedir. İlçe, derin tarihi mirasının yanı sıra geleneksel seramik ve çömlekçilik birikimiyle de bölgesel kimliğini sürdürmektedir.\n\nİlçe merkezinde Ertuğrul Gazi Türbesi çevresinde şekillenen sivil mimari doku, Çelebi Mehmed Camii ve erken dönem Osmanlı hatıraları kentin anıtsal çehresini oluşturur. Tarih boyunca stratejik bir geçiş noktasında bulunan Söğüt, günümüzde her yıl eylül ayında düzenlenen Ertuğrul Gazi'yi Anma ve Yörük Şenlikleri geleneğiyle zengin bir kültürel süreklilik sergiler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ertuğrul Gazi Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı Devleti'nin kurucusu Osman Gazi'nin babası Ertuğrul Gazi'ye ait olan türbe, revaklı girişi, kubbeli ana mekanı ve bahçesindeki alplerin sembolik kabirleriyle ilçenin en önemli anıtıdır.",
+      "gorsel_arama_terimi": "Ertuğrul Gazi Türbesi Söğüt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuyulu Mescit (Ertuğrul Gazi Mescidi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ertuğrul Gazi tarafından inşa ettirildiği kabul edilen yapı, temelinde bulunan su kuyusu sebebiyle bu adla anılır ve beyliğin ilk ibadethanelerinden biri olarak kabul edilir.",
+      "gorsel_arama_terimi": "Kuyulu Mescit Söğüt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çelebi Mehmed Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı Padişahı I. Mehmed döneminde tamamlanan on iki kubbeli anıtsal cami, erken dönem çok kubbeli ulu cami mimarisinin bölgedeki yetkin bir temsilcisidir.",
+      "gorsel_arama_terimi": "Çelebi Mehmet Camii Söğüt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Söğüt Etnografya Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Yöreye özgü Yörük kültürünü yansıtan geleneksel giysiler, el dokumaları, eski silahlar ve arkeolojik buluntuların sergilendiği müze, tarihi bir konakta hizmet vermektedir.",
+      "gorsel_arama_terimi": "Söğüt Müzesi Bilecik",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bıldırcın Kebabı",
+      "aciklama": "Özel terbiye ile dinlendirilen bıldırcın etinin köz ateşinde pişirilmesiyle hazırlanan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Ovmaç Çorbası",
+      "aciklama": "Elenmiş un parçacıklarının tereyağı, nane ve salçalı et suyuyla harmanlanarak kaynatıldığı doyurucu bir yöre çorbasıdır."
+    },
+    {
+      "ad": "Büzme Tatlısı",
+      "aciklama": "İnce açılan yufkaların ceviz içiyle doldurulup büzülerek fırınlanması ve üzerine şerbet dökülmesiyle yapılan geleneksel hamur tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, hava koşullarının ılıman seyrettiği en elverişli zaman dilimidir.",
+    "ulasim_notu": "Bilecik il merkezine yaklaşık otuz kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi türbe ve anıt alanlarında yürütülen saygı nöbeti ritüeli ile eylül ayındaki Yörük şenlikleri zengin bir kültürel atmosfer sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Ertuğrul Gazi Türbesi",
+    "Kuyulu Mescit Söğüt",
+    "Çelebi Mehmed Camii Söğüt"
+  ]
+}

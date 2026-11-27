@@ -1,0 +1,88 @@
+{
+  "plaka": "11",
+  "il_adi": "Bilecik",
+  "il_slug": "bilecik",
+  "il_qid": "Q46763",
+  "bolge": "Marmara",
+  "kapak_baslik": "Kuruluşun ve Mermerin Vadisi",
+  "kapak_alt_baslik": "Osmanlı Devleti'nin temellerinin atıldığı kadim topraklar, derin kanyonlar ve Sakarya Nehri kıyısındaki tarihi konaklar.",
+  "kapak_gorsel_sorgulari": [
+    "Şeyh Edebali Türbesi Bilecik",
+    "Ertuğrul Gazi Türbesi Söğüt",
+    "Harmankaya Kanyonu",
+    "Osmaneli tarihi evleri"
+  ],
+  "editoryal_giris": "Marmara Bölgesi'nin güneydoğusunda, İç Anadolu, Ege ve Karadeniz iklim kuşaklarının kesişim noktasında yer alan Bilecik, coğrafi konumu ve tarihi mirasıyla Anadolu'nun kilit kavşaklarından biridir. Dik vadileri, Sakarya Nehri'nin bereketli havzası ve gür ormanlarıyla çevrili bu coğrafya, yüzyıllar boyunca ticaret kervanlarının ve askeri intikallerin doğal geçiş koridoru olmuştur. Osmanlı Beyliği'nin kök saldığı bu topraklar, Şeyh Edebali'nin türbesi ve Ertuğrul Gazi'nin anısıyla anılan manevi bir hafıza merkezidir.\n\nŞehir merkezi dik yamaçlara yaslanan Bilecik, Söğüt'ten Osmaneli'ye uzanan hatta ziyaretçilerine Osmanlı erken dönem mimarisi ile geleneksel sivil konut dokusunun korunmuş örneklerini sunar. Pelitözü Göleti, Harmankaya Kanyonu ve Kömürsu Yaylası gibi doğal alanlar, kentin zengin topoğrafyasını gözler önüne serer. İpek böcekçiliği, çömlekçilik ve kaliteli mermer ocaklarıyla anılan Bilecik; zengin lezzetleri, duru doğası ve köklü kültürel birikimiyle keşfedilmeyi bekleyen bir tarih güzergahıdır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Marmara Bölgesi'nin geçiş kuşağında, vadi ve dağlık platolar arasında yer alır. Karasal ve Akdeniz ardı iklim özellikleri görülür.",
+    "en_iyi_mevsim": "İlkbahar ayları (nisan-mayıs) ile sonbahar dönemi (eylül-ekim) doğa ve kültür gezileri için en elverişli zamandır.",
+    "ulasim_mantigi": "Yüksek Hızlı Tren (YHT) hattı üzerinde bulunması nedeniyle İstanbul, Ankara ve Eskişehir'den demiryoluyla kolayca ulaşılır. İlçeler arası kara yolu bağlantıları gelişmiştir.",
+    "one_cikan_kimlik": [
+      "Osmanlı'nın Kuruluş Coğrafyası",
+      "Mermer ve Madencilik Havzası",
+      "Geleneksel Konak ve Ahşap Mimarisi",
+      "Kanyonlar ve Doğal Vadiler"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Merkez ve Söğüt'te Kuruluşun İzleri",
+      "duraklar": [
+        "Şeyh Edebali Türbesi",
+        "Orhangazi Camii",
+        "Ertuğrul Gazi Türbesi",
+        "Kuyulu Mescit",
+        "Pelitözü Göleti"
+      ],
+      "aciklama": "Günün ilk yarısında Bilecik vadisine bakan Şeyh Edebali Türbesi ve yanındaki tarihi Orhangazi Camii ziyaret edilir. Ardından Söğüt ilçesine geçilerek Ertuğrul Gazi Türbesi ve erken dönem eseri Kuyulu Mescit görülür. Akşamüstü Pelitözü Göleti çevresinde yürüyüşle gün tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Osmaneli Sokakları ve Harmankaya Kanyonu",
+      "duraklar": [
+        "Osmaneli Rüstem Paşa Camii",
+        "Tarihi Osmaneli Konakları",
+        "Harmankaya Kanyonu Tabiat Parkı"
+      ],
+      "aciklama": "Sakarya Nehri kıyısında yer alan Osmaneli'nin iki ve üç katlı tarihi ahşap konakları ile Mimar Sinan eseri Rüstem Paşa Camii gezilir. Sonrasında Yenipazar ile İnhisar sınırındaki sarp kayalıklarıyla bilinen Harmankaya Kanyonu Tabiat Parkı'nda doğa keşfi yapılır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Bozüyük Mimarisi ve Pazaryeri Göletleri",
+      "duraklar": [
+        "Bozüyük Kasım Paşa Camii",
+        "Küçükelmalı Tabiat Parkı",
+        "Boza ve Helva Üretim Atölyeleri"
+      ],
+      "aciklama": "Bozüyük'te Kanuni Sultan Süleyman devri vezirlerinden Kasım Paşa adına inşa edilmiş külliye ziyaret edilir. Ardından Pazaryeri ilçesine geçilerek Küçükelmalı Göleti çevresinde orman havası alınır, geleneksel yöntemlerle hazırlanan boza ve helva kültürü yerinde incelenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Bıldırcın Kebabı",
+      "aciklama": "Bilecik ve çevresinde geleneksel yöntemlerle terbiye edilip mangal veya fırında pişirilen et yemeğidir."
+    },
+    {
+      "ad": "Pazaryeri Bozası ve Helvası",
+      "aciklama": "Darı, mısır ve buğday kırmasından fermente edilen kıvamlı boza ile susam tahininden yapılan yöresel helvadır."
+    },
+    {
+      "ad": "Ovmaç Çorbası",
+      "aciklama": "Hamur kırıntılarının tereyağı, nane ve soğanlı salçalı suda pişirilmesiyle hazırlanan doyurucu bir başlangıç çorbasıdır."
+    },
+    {
+      "ad": "Nohutlu Mantı",
+      "aciklama": "İç harcında veya sunumunda haşlanmış nohut kullanılan, fırınlanıp üzerine sarımsaklı yoğurt gezdirilen özgün bir mantı çeşididir."
+    },
+    {
+      "ad": "Büzme Tatlısı",
+      "aciklama": "İnce açılan yufkaların cevizle doldurulup büzülmesi ve fırınlandıktan sonra şerbetlenmesiyle sunulan geleneksel tatlıdır."
+    },
+    {
+      "ad": "Osmaneli Ayva Lokumu",
+      "aciklama": "Osmaneli'nin tescilli kaliteli ayvalarından doğal katkısız yöntemlerle üretilen yumuşak kıvamlı lokumdur."
+    }
+  ],
+  "editoryal_not": "Bilecik vadisi ile tepelik ilçeler arasında belirgin sıcaklık farkları bulunabilir. Harmankaya Kanyonu ve yayla yürüyüşleri için uygun tabanlı ayakkabı tercih edilmeli; Söğüt ve Osmaneli'deki mimari dokuyu fotoğraflamak için gün ışığı açıları gözetilmelidir."
+}

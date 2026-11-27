@@ -1,0 +1,52 @@
+{
+  "plaka": "11",
+  "il_adi": "Bilecik",
+  "ilce_adi": "Yenipazar",
+  "ilce_slug": "yenipazar",
+  "ilce_qid": "Q2023432",
+  "spot": "Derin kanyon yarıkları, yüksekten dökülen şelalesi ve sakin gölet havzasıyla Yenipazar, el değmemiş coğrafyasıyla öne çıkan bir doğa rotasıdır.",
+  "genel_bakis": "Bilecik'in doğusunda engebeli bir topoğrafya üzerinde yer alan Yenipazar, sarp dağ silsileleri ve derin vadilerle çevrili korunaklı bir yerleşimdir. Sakarya havzasına bağlanan akarsu kolları boyunca şekillenen ilçe arazisi, yoğun orman dokusu ve karstik kireçtaşı kütleleriyle dikkat çeker. Geleneksel kırsal mimarisini ve sakin yaşam kültürünü muhafaza eden yerleşim, bölgenin endüstriyel merkezlerinden uzak kalarak doğal dokusunu günümüze ulaştırmıştır.\n\nİlçe coğrafyası özellikle kanyon geçişi, vadi yürüyüşü ve kırsal keşifler açısından zengin olanaklar sunar. İnhisar sınırında son bulan ve yüzlerce metrelik duvarlara sahip Harmankaya Kanyonu'nun giriş kapısı burada yer alır. İlkbaharda gürleşen Suuçtu Şelalesi ve çam ormanlarıyla çevrili Süzmen Göleti, ilçenin bakir tabiat profilini tamamlayan başlıca duraklardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Harmankaya Kanyonu Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yenipazar'ın Karahasanlar köyü yakınlarından başlayıp İnhisar'a uzanan kanyon, yaklaşık dört kilometrelik parkuru, yüzlerce metreyi bulan sarp kaya duvarları ve karstik şelaleleriyle teknik kanyon geçişi için elverişli bir tabiat alanıdır.",
+      "gorsel_arama_terimi": "Harmankaya Kanyonu Tabiat Parkı",
+      "wikidata_qid": "Q21617498"
+    },
+    {
+      "ad": "Suuçtu Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yukarıçaylı Köyü sınırları içerisinde yer alan şelale, yaklaşık otuz metre yükseklikteki dik kalker kayalıklardan derin bir vadi tabanına dökülerek orman dokusu içinde el değmemiş bir doğal alan oluşturur.",
+      "gorsel_arama_terimi": "Yenipazar Suuçtu Şelalesi Bilecik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Süzmen Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede çam ormanlarıyla çevrili olan yapay su bendi havzası; sessiz tabiatı, kıyı şeridindeki yürüyüş patikaları ve dinlenme noktalarıyla huzurlu bir mola yeridir.",
+      "gorsel_arama_terimi": "Süzmen Göleti Yenipazar Bilecik",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yenipazar Pidesi",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, ince açılmış mayalı hamur üzerine kıyma, soğan ve yöresel baharatların harmanlanarak yayılmasıyla hazırlanan gevrek kapalı veya açık pide çeşidi."
+    },
+    {
+      "ad": "Ovmaç Çorbası",
+      "aciklama": "Elde ovularak küçük taneler haline getirilen sert un hamurlarının tereyağı, nane ve salçalı et suyunda kaynatılmasıyla hazırlanan doyurucu geleneksel çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Şelale ve derelerin su debisinin yükseldiği, doğanın yeşillendiği nisan ve mayıs ayları ile vadilerin renk değiştirdiği sonbahar başı en uygun dönemdir.",
+    "ulasim_notu": "Gölpazarı üzerinden veya İnhisar yönünden virajlı fakat manzaralı dağ yollarıyla ulaşılan ilçede doğa alanlarını keşfetmek için araziye uygun şahsi araç tercih edilmelidir.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında köylülerin getirdiği taze dağ kekiği, kestane balı ve mevsimlik bahçe ürünleri temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Harmankaya Kanyonu Tabiat Parkı",
+    "Yenipazar Suuçtu Şelalesi",
+    "Süzmen Göleti Yenipazar"
+  ]
+}

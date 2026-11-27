@@ -1,0 +1,59 @@
+{
+  "plaka": "11",
+  "il_adi": "Bilecik",
+  "ilce_adi": "Osmaneli",
+  "ilce_slug": "osmaneli",
+  "ilce_qid": "Q13970966",
+  "spot": "Sakarya Nehri kıyısında yükselen geleneksel ahşap konakları, Roma döneminden kalan köprüsü ve bereketli vadileriyle yaşayan bir açık hava müzesi.",
+  "genel_bakis": "Antik çağda Lefke adıyla anılan Osmaneli, Sakarya Nehri ile Göksu Çayı'nın buluştuğu bereketli bir havzada kurulmuştur. Tarih boyunca Roma, Bizans ve Osmanlı medeniyetlerine ev sahipliği yapan yerleşim, İpek Yolu üzerinde stratejik bir konaklama ve ticaret merkezi olma hüviyetini uzun asırlar korumuştur. İlçe merkezine yayılan yüzlerce tescilli ahşap ve kerpiç konak, Osmanlı sivil mimarisinin özgün karakterini günümüze taşır.\n\nİlçenin verimli alüvyon toprakları, zengin meyve bahçeleriyle çevrilidir ve yöreye özgü ayva üretimi bu coğrafyanın tarımsal kimliğini belirler. Sakarya Nehri vadisi boyunca uzanan doğal peyzaj, zengin tarihi mirasla birleşerek ziyaretçilere sakin bir keşif güzergahı sunar. Hem kentsel koruma alanları hem de çevresindeki doğal yürüyüş alanları, geçmişin gündelik yaşam dokusunu yakından hissettirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Osmaneli Tarihi Konakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "19. yüzyıl sonu ve 20. yüzyıl başlarına tarihlenen geleneksel Osmanlı sivil mimari örnekleridir. İki ve üç katlı, ahşap karkas arası kerpiç dolgulu yapılar, geniş saçakları ve cumbalarıyla ilçenin tarihi sokak dokusunu oluşturur.",
+      "gorsel_arama_terimi": "Osmaneli evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Rüstem Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sadrazam Rüstem Paşa adına 16. yüzyılda inşa edilen Osmanlı dönemi yapısıdır. Klasik dönem sadeliğini yansıtan cami, merkezi kubbesi ve taş işçiliğiyle ilçenin ana tarihi ibadet merkezidir.",
+      "gorsel_arama_terimi": "Osmaneli Rüstem Paşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aya Yorgi Kilisesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Osmanlı döneminde bölgede yaşayan Rum cemaati tarafından inşa edilen yapının görkemli taş duvarları ve kemerleri günümüze ulaşmıştır. İlçe merkezine hakim bir yamaçta yer alan kalıntılar, kentin çok kültürlü geçmişine tanıklık eder.",
+      "gorsel_arama_terimi": "Osmaneli Aya Yorgi Kilisesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Roma Taş Köprüsü Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sakarya Nehri üzerinde antik dönem askeri ve ticaret yollarının geçişini sağlamak üzere inşa edilen kesme taş köprü ayaklarıdır. Roma mühendisliğinin bölgedeki anıtsal izlerinden biridir.",
+      "gorsel_arama_terimi": "Osmaneli Roma Köprüsü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Osmaneli Ayva Lokumu",
+      "aciklama": "Yörede yetişen sulu ve aromatik ayvaların püre haline getirilerek geleneksel yöntemlerle kaynatılmasıyla üretilen doğal tatlı."
+    },
+    {
+      "ad": "Lefke Kebabı",
+      "aciklama": "Kuzu eti ve mevsim sebzelerinin güveç kaplarında kısık ateşte ağır ağır pişirilmesiyle hazırlanan yöresel ana yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, nehir kıyısındaki yürüyüşler ve tarihi sokak dokusunu keşfetmek için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Bilecik il merkezine yaklaşık 34 kilometre mesafededir. D650 karayolu ve demiryolu hattı üzerinden düzenli seferlerle ulaşım sağlanır.",
+    "kulturel_ipucu": "Sokak aralarında koruma altına alınmış tescilli evleri incelerken ahşap kapı tokmakları ve tavan işçiliklerindeki detaylara dikkat edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Osmaneli evleri",
+    "Osmaneli Rüstem Paşa Camii",
+    "Osmaneli sokakları"
+  ]
+}

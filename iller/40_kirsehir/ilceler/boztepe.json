@@ -1,0 +1,56 @@
+{
+  "plaka": "40",
+  "il_adi": "Kırşehir",
+  "ilce_adi": "Boztepe",
+  "ilce_slug": "boztepe",
+  "ilce_qid": "Q4310459",
+  "spot": "Malya Ovası'nın kadim bozkır düzlüğünde uzanan Boztepe, İlk Tunç Çağı'ndan kalan höyükleri ve dingin kır manzarasıyla öne çıkar.",
+  "genel_bakis": "Kırşehir il merkezinin kuzeydoğusunda yer alan Boztepe, adını ilçe merkezindeki tepe üzerinde yükselen tarihi höyüğün boz renginden alır. Geniş bozkır platoları, Malya Ovası'nın engin ufku ve köklü tarım kültürüyle şekillenen ilçe, İç Anadolu'nun sakin yerleşimlerinden biridir. Tarih boyunca önemli bir geçiş güzergâhında bulunan yöre, 1240 yılındaki Babai Ayaklanması'nın son evresine tanıklık etmiş köklü bir geçmişe sahiptir.\n\nİlçe toprakları, Erken Tunç Çağı'ndan Demir Çağı ve Roma dönemine uzanan Cevizlibağ Höyüğü ve Çamalan Höyükleri gibi tescilli arkeolojik alanları barındırır. Seyfe Gölü kapalı havzasının kuzey sınırında konumlanan ilçe, Malya Tarım İşletmesi ile Türkiye'nin en köklü tohum ve hayvancılık merkezlerinden birine ev sahipliği yapar. Boztepe, engin İç Anadolu bozkırının derin sükûnetini ve tarımsal mirasını hissettiren sade bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Cevizlibağ Höyüğü (Boztepe Kalesi)",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezindeki Bağlarbaşı Mahallesi'nde yer alan tescilli höyük, halk arasında Kale olarak bilinir. MÖ 3000'lerden Orta Çağ'a kadar kesintisiz yerleşim izleri taşıyan tepe, çevre ovaya hakim konumuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Boztepe Höyüğü Kırşehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Malya Ovası ve Tarım İşletmesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Boztepe sınırları boyunca uzanan engin ova, hem tarihi Babai Ayaklanması'nın yaşandığı alan olmasıyla hem de köklü Malya Devlet Üretme Çiftliği ile bilinir. Ufka uzanan bozkır düzlüğü yörenin karakteristik coğrafyasını sunar.",
+      "gorsel_arama_terimi": "Malya Ovası Kırşehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çamalan Höyükleri",
+      "kategori": "Antik Kent",
+      "aciklama": "Çamalan Köyü sınırlarında bulunan ve Çifte Höyükler olarak da adlandırılan arkeolojik alandır. Yapılan yüzey araştırmalarında Demir Çağı, Roma ve Bizans dönemlerine ait seramik buluntular belgelenmiştir.",
+      "gorsel_arama_terimi": "Çamalan Köyü Kırşehir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kırşehir Çullaması",
+      "aciklama": "Didiklenmiş tavuk etinin un, tereyağı ve tavuk suyuyla hazırlanan yoğun kıvamlı geleneksel sosla harmanlanmasıyla yapılan köklü bir yemektir."
+    },
+    {
+      "ad": "Pekmezli Aside Tatlısı",
+      "aciklama": "Yöresel üzüm pekmezi, un ve tereyağının kısık ateşte ağır ağır kavrulmasıyla pişirilen hafif ve geleneksel bir bozkır tatlısıdır."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Boztepe meralarından bahar aylarında toplanan taze madımak otunun bulgur ve soğanla pişirilmesiyle hazırlanan yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbaharın ilk dönemi, bozkırın serin havasında ve yeşeren mera örtüsünde gezmek için en uygun zamandır.",
+    "ulasim_notu": "Kırşehir il merkezine yaklaşık 18 kilometre mesafede yer alan ilçeye il merkezinden kalkan minibüslerle veya özel araçla kısa sürede ulaşılır.",
+    "kulturel_ipucu": "İlçe halkının yüzyıllardır sürdürdüğü imece usulü tandır ekmeği yapımı ve kışlık bulgur kaynatma gelenekleri kırsal yaşamın canlı unsurlarıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Malya Ovası Boztepe Kırşehir",
+    "Boztepe Kırşehir",
+    "Seyfe Ovası Kırşehir"
+  ]
+}

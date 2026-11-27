@@ -1,0 +1,64 @@
+{
+  "plaka": "40",
+  "il_adi": "Kırşehir",
+  "ilce_adi": "Kırşehir (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q1945209",
+  "spot": "Selçuklu gökbilim mirası, Ahilik felsefesinin kökleri ve ozanlar geleneğiyle İç Anadolu'nun kadim kültür merkezi.",
+  "genel_bakis": "Kırşehir kent merkezi, Selçuklu devrinden itibaren Anadolu'nun ilim, ticaret ve düşünce hayatına yön veren başlıca ocaklar arasında yer alır. 13. yüzyılda Ahilik teşkilatının piri Ahi Evran tarafından şekillendirilen esnaf ahlakı ve dayanışma kültürü, kentin toplumsal dokusunun temel taşını oluşturmuştur. Cacabey Medresesi'nde somutlaşan gökbilim araştırmaları ise kentin bilim tarihindeki öncü konumunu kanıtlar.\n\nKarasal iklimin egemen olduğu geniş bir ovada kurulan ilçe, zengin termal kaynakları ve köklü sözlü halk kültürüyle tanınır. Abdallık geleneği ve bozlak ezgileriyle UNESCO Yaratıcı Şehirler Ağı'na müzik alanında dahil edilen Kırşehir, anıtsal türbeleri, Selçuklu taş işçiliği örnekleri ve özgün mimarisiyle İç Anadolu bozkırında derinlikli bir kültür durağı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Cacabey Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1272 yılında Selçuklu Valisi Nureddin Cebrail bin Cacabey tarafından yaptırılan medrese, dönemin gökbilim rasathanesi olarak kullanılmıştır. Açık kubbesi altındaki kuyu ve gökyüzü gözlem kuyusu mimari açıdan benzersizdir.",
+      "gorsel_arama_terimi": "Cacabey Medresesi",
+      "wikidata_qid": "Q5016001"
+    },
+    {
+      "ad": "Ahi Evran Külliyesi ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Esnaf ve sanatkârlar birliği olan Ahilik teşkilatının kurucusu Ahi Evran-ı Veli adına inşa edilen külliye, cami ve türbeden oluşur. Tasavvuf tarihi ve lonca kültürünün merkezlerinden biridir.",
+      "gorsel_arama_terimi": "Ahi Evran Camii ve Türbesi",
+      "wikidata_qid": "Q6073797"
+    },
+    {
+      "ad": "Aşık Paşa Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Garibname adlı eseriyle Türkçenin edebi bir dil olarak benimsenmesinde büyük rol oynayan mutasavvıf şair Âşık Paşa'ya ait mermer türbe, Selçuklu ve beylikler dönemi taş işçiliğinin seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Aşık Paşa Türbesi",
+      "wikidata_qid": "Q12812906"
+    },
+    {
+      "ad": "Kırşehir Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Kültür Merkezi binası içinde yer alan müze, Neolitik Çağ'dan Osmanlı dönemine kadar bölgedeki arkeolojik kazılardan çıkarılan eserleri ve Ahilik kültürüne ait etnografik değerleri sergiler.",
+      "gorsel_arama_terimi": "Kırşehir Müzesi",
+      "wikidata_qid": "Q6097109"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kırşehir Köftesi (Besmeç)",
+      "aciklama": "Kıymaya ince bulgur, soğan, biber salçası ve baharatların yoğrularak sacda veya tavada pişirilmesiyle hazırlanan yöreye has bir köfte türüdür."
+    },
+    {
+      "ad": "Çullama",
+      "aciklama": "Didilmiş tavuk veya kuzu etinin un, tereyağı ve et suyu ile hazırlanan pürüzsüz kıvamlı koyu bir meyaneyle buluşturulduğu geleneksel ana yemektir."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "Bozkırda ilkbaharda toplanan madımak otunun ince doğranıp bulgur, pastırma veya kurutulmuş et ile ağır ateşte pişirilmesiyle yapılan yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Karasal iklim şartlarının ılımanlaştığı mayıs-haziran ile eylül-ekim ayları kenti ve tarihi anıtları yürüyerek gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Ankara-Kayseri karayolu üzerinde bulunan merkeze düzenli şehirlerarası otobüs seferleriyle veya çevre illerdeki havalimanları üzerinden kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Cacabey Medresesi'nin roket gövdesini andıran dış sütun kabartmalarını ve Ahi Evran Zaviyesi çevresindeki zanaatkâr geleneğini yerinde gözlemleyin."
+  },
+  "gorsel_arama_terimleri": [
+    "Cacabey Medresesi",
+    "Ahi Evran Camii ve Türbesi",
+    "Aşık Paşa Türbesi",
+    "Kırşehir Müzesi"
+  ]
+}

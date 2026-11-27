@@ -1,0 +1,87 @@
+{
+  "plaka": "40",
+  "il_adi": "Kırşehir",
+  "il_slug": "kirsehir",
+  "il_qid": "Q134187",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Ahi Evran ve Cacabey'in İzinde Bozkırın Kadim Bilim ve Kültür Merkezi",
+  "kapak_alt_baslik": "Orta Anadolu'nun gökbilim mirası, köklü esnaf ahlakı ve bozkırın dingin doğasında tarihî bir keşif",
+  "kapak_gorsel_sorgulari": [
+    "Cacabey Medresesi",
+    "Ahi Evran Camii ve Türbesi",
+    "Kaman Kalehöyük Japon Bahçesi",
+    "Seyfe Gölü"
+  ],
+  "editoryal_giris": "İç Anadolu bozkırının merkezinde konumlanan Kırşehir, Anadolu Selçuklu döneminden bu yana bilim, felsefe ve ticaret ahlakının kesiştiği anıtsal bir merkezdir. Kent merkezinde gökyüzü gözlemleri için tasarlanan Cacabey Gökbilim Medresesi, dönemin ileri düzey rasathane mimarisini taşa işlerken; esnaf teşkilatlanmasının manevi temellerini atan Ahi Evran Külliyesi, yüzyıllar boyunca canlılığını koruyan toplumsal bir dayanışma kültürünü yaşatır. Kızılırmak havzasının kıvrımlarıyla beslenen bu topraklar, hem Türk dilinin öncülerinden Âşık Paşa'nın edebî mirasına hem de Anadolu abdal geleneğinin derin musiki tınılarına ev sahipliği yapar.\n\nKırşehir coğrafyası, yalnızca zengin kültür tarihiyle değil, katmanlı arkeolojik alanları ve hassas sulak alan ekosistemleriyle de dikkat çeker. Kaman ilçesindeki Kalehöyük kazı alanı ve hemen bitişiğindeki Japon Bahçesi ile arkeoloji müzesi, Tunç Çağı'ndan Demir Çağı'na uzanan binlerce yıllık yerleşim izlerini gözler önüne serer. Mucur havzasındaki Seyfe Gölü ise göçmen kuşların mola verdiği uluslararası öneme sahip bir biyolojik çeşitlilik barınağıdır. Antik çağlardan Selçuklu kervansaraylarına uzanan yollar, bozkırın ortasında sakin, bilge ve nitelikli bir gezi deneyimi sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Kızılırmak havzasında yer alan il genelinde karasal iklim hâkimdir. Yaz ayları sıcak ve kurak, kış ayları ise soğuk ve yağışlı geçer. Bozkır düzlükleri ile göl havzaları baskın coğrafi karakteri oluşturur.",
+    "en_iyi_mevsim": "İlkbahar sonu ve sonbahar ayları (mayıs-haziran ile eylül-ekim), ılıman hava şartları ve sulak alan gözlemi için en uygun dönemdir.",
+    "ulasim_mantigi": "Ankara ve Kayseri kara yolları aksı üzerinde yer alan kente kara yolu ile doğrudan ulaşılabilir. En yakın havalimanları Nevşehir Kapadokya ve Ankara Esenboğa'dır.",
+    "one_cikan_kimlik": [
+      "Ahilik Kültürü Merkezi",
+      "Selçuklu Gökbilim Mirası",
+      "Abdal Geleneği ve Müzik Kenti",
+      "Arkeolojik Kazı ve Höyükler"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kent Merkezinde Selçuklu Mirası ve Ahilik Kültürü",
+      "duraklar": [
+        "Cacabey Gökbilim Medresesi",
+        "Ahi Evran Külliyesi ve Türbesi",
+        "Aşık Paşa Türbesi",
+        "Kırşehir Kent Parkı"
+      ],
+      "aciklama": "Günün ilk durağında Selçuklu mimarisinin gökbilim medresesi Cacabey ziyaret edilir. Ardından esnaf teşkilatının piri Ahi Evran Külliyesi ve Türk edebiyatının önemli isimlerinden Âşık Paşa'nın türbesi gezilerek kentin kadim tarihi yakından incelenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Tarih Öncesi Çağlar ve Doğa Rotası",
+      "duraklar": [
+        "Kaman Kalehöyük Arkeoloji Müzesi",
+        "Mikasanomiya Anı Bahçesi (Japon Bahçesi)",
+        "Hirfanlı Baraj Gölü Kıyısı"
+      ],
+      "aciklama": "Kaman ilçesinde binlerce yıllık katmanları sergileyen Kalehöyük Arkeoloji Müzesi ve yemyeşil Japon Bahçesi keşfedilir. Öğleden sonra Hirfanlı Baraj Gölü kıyısına geçilerek göl manzarası eşliğinde doğa molası verilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Yeraltı Mirası ve Sulak Alan Ekosistemi",
+      "duraklar": [
+        "Mucur Yeraltı Şehri",
+        "Seyfe Gölü Kuş Cenneti",
+        "Kesikköprü Kervansarayı"
+      ],
+      "aciklama": "Mucur ilçesindeki tüf kayalara oyulmuş çok katlı yeraltı şehri galerileri incelenir. Ardından flamingolar başta olmak üzere göçmen kuşların durağı olan Seyfe Gölü sulak alanında gözlem yapılır ve Selçuklu döneminden kalan Kesikköprü Kervansarayı ziyaret edilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Çullama",
+      "aciklama": "Haşlanmış tavuk veya hindi etinin didiklenerek un, tereyağı ve tavuk suyu ile hazırlanan pelte kıvamındaki sosla fırınlanmasıyla sunulan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Madımak",
+      "aciklama": "Bozkırda ilkbaharda toplanan yabani madımak otunun ince kıyılarak bulgur, soğan, pastırma veya kıyma eşliğinde kısık ateşte pişirilmesiyle yapılan yöresel lezzettir."
+    },
+    {
+      "ad": "Besmeç",
+      "aciklama": "Yağsız kıyma, ince bulgur, soğan ve baharatların yoğrulup yassı köfteler haline getirilerek sac üzerinde veya fırında pişirildiği Kırşehir'e özgü bir köftedir."
+    },
+    {
+      "ad": "Çirleme",
+      "aciklama": "Kurutulmuş kayısı (çir), kuşbaşı kuzu eti, nohut ve pekmezle ağır ateşte pişirilen, tatlı ve tuzlu aromaların dengelendiği tarihî bir Selçuklu aşıdır."
+    },
+    {
+      "ad": "Kırşehir Köftesi",
+      "aciklama": "İnce bulgur, kıyma ve baharatların yoğrulmasıyla hazırlanan, kendine has pişirme tekniğiyle sunulan geleneksel lezzettir."
+    },
+    {
+      "ad": "Pekmezli Aside",
+      "aciklama": "Yöre bağlarının üzüm pekmezi, un ve tereyağının kavrulup kaynatılmasıyla hazırlanan koyu kıvamlı geleneksel bir bozkır tatlısıdır."
+    }
+  ],
+  "editoryal_not": "Kırşehir; Cacabey'in taş minaresindeki rasathane detayları, Ahi Evran'ın yüzyıllık ahlak felsefesi ve Kaman'daki uluslararası kazı mirasıyla Anadolu'nun derin entelektüel köklerini yansıtır. Ziyaretçilerin Seyfe Gölü'nün hassas ekosistemine saygı göstermesi önerilir."
+}

@@ -1,0 +1,51 @@
+{
+  "plaka": "40",
+  "il_adi": "Kırşehir",
+  "ilce_adi": "Akçakent",
+  "ilce_slug": "akcakent",
+  "ilce_qid": "Q13428856",
+  "spot": "İç Anadolu bozkırının kuzeydoğusunda yükselen meşe ormanları, serin yaylaları ve kıvrımlı göletleriyle Akçakent, Kırşehir'in en yeşil ve huzurlu köşelerinden biridir.",
+  "genel_bakis": "Kırşehir'in kuzey kesiminde yer alan Akçakent, ortalama 1400 metreyi aşan rakımı ve engebeli coğrafyasıyla İç Anadolu'nun tipik bozkır manzarasından belirgin şekilde ayrılır. Bölgenin büyük bir bölümünü kaplayan meşe korulukları ve zengin dağ bitki örtüsü, ilçeye Karadeniz ardı iklim kuşağını andıran serin ve taze bir hava kazandırır. Yüzyıllardır süregelen kırsal yaşam tarzı, geleneksel ahşap mimari kalıntıları ve sakin köy yerleşimleri ilçenin temel kimliğini oluşturur.\n\nİlçe topraklarında yer alan Boğazevci ve Eskiyurt göletleri, çevresindeki orman dokusuyla birleşerek doğa yürüyüşleri ve dinlenme için elverişli doğal duraklar sunar. Akçakent ormanlarında sürdürülen geleneksel meşe kömürü üretimi zanaati ve yöreye özgü sac kavurması kültürü, bölgenin kültürel ve gastronomik zenginliğini yansıtır. Şehir karmaşasından uzak coğrafyasıyla ilçe, dingin bir doğa deneyimi vadeder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Akçakent Meşe Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İç Anadolu bozkırının ortasında yeşil bir örtü oluşturan geniş meşe korulukları, zengin fauna yapısı ve temiz dağ havasıyla öne çıkar. Doğa yürüyüşü ve fotoğrafçılık için elverişli parkurlara sahiptir.",
+      "gorsel_arama_terimi": "Akçakent meşe ormanları Kırşehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Boğazevci Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Meşe ormanlarıyla kaplı yamaçların arasında uzanan kıvrımlı kıyı yapısıyla dikkat çeken gölet, sakin atmosferi ve kuş sesleriyle çevrili kırsal manzara eşliğinde dinlenme olanağı sunar.",
+      "gorsel_arama_terimi": "Boğazevci Göleti Akçakent Kırşehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eskiyurt Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda, ormanlık tepelerin eteğinde yer alan gölet, çevresindeki yürüyüş patikaları ve yeşil doğasıyla ilçe sakinlerinin ve doğaseverlerin uğrak noktalarındandır.",
+      "gorsel_arama_terimi": "Eskiyurt Göleti Akçakent Kırşehir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akçakent Sac Kavurması",
+      "aciklama": "Yüksek rakımlı yaylalarda doğal otlarla beslenen küçükbaş hayvanların taze etiyle, meşe odunu ateşinde sac üzerinde pişirilen köklü bir lezzettir."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "İlkbahar aylarında dağ eteklerinden taze toplanan madımak otunun bulgur ve soğanla ağır ateşte pişirilmesiyle hazırlanan geleneksel yöre yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Ormanların yeşile büründüğü mayıs-haziran ayları ile doğanın sarı ve kızıl tonlara büründüğü eylül ve ekim ayları en verimli dönemdir.",
+    "ulasim_notu": "Kırşehir il merkezine yaklaşık 65 kilometre uzaklıktadır. Ankara-Kayseri karayolu üzerinden Çiçekdağı veya Akpınar güzergahı takip edilerek ulaşılır.",
+    "kulturel_ipucu": "Orman köylerinde yüzyıllardır meşe odunundan geleneksel yöntemlerle sürdürülen mangal kömürü üretim ocaklarını ve ahşap ambarları görebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Akçakent ormanları Kırşehir",
+    "Boğazevci Göleti Akçakent"
+  ]
+}

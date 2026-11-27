@@ -1,0 +1,51 @@
+{
+  "plaka": "40",
+  "il_adi": "Kırşehir",
+  "ilce_adi": "Çiçekdağı",
+  "ilce_slug": "cicekdagi",
+  "ilce_qid": "Q15982671",
+  "spot": "Yerköy ile sınır komşusu olan verimli düzlükleri, şifalı Bulamaçlı kaplıcası ve adını aldığı dağın eteklerindeki kadim yayla kültürüyle Çiçekdağı, Kırşehir'in doğuya açılan kapısıdır.",
+  "genel_bakis": "Kırşehir'in kuzeydoğusunda Yozgat il sınırında yer alan Çiçekdağı, adını ilçenin güneybatısında yükselen Çiçek Dağı kütlesinden alır. Yerköy yerleşimiyle neredeyse bütünleşen ilçe coğrafyası, İç Anadolu bozkırının geniş tahıl arazileri, dalgalı plato düzlükleri ve vadileriyle şekillenmiştir. Antik çağlardan itibaren yerleşim gören ilçe toprakları, Roma ve Selçuklu dönemlerinden izler taşıyan höyükleri ve tarihi kalıntılarıyla dikkat çeker.\n\nİlçenin en bilinen doğal zenginliği, zengin mineral içeriğine sahip termal su kaynakları ve Bulamaçlı Kaplıcası alanıdır. Çiçek Dağı yamaçlarındaki serin yaylalar, geleneksel tarım ve hayvancılık faaliyetleri ile yüzyıllardır süregelen kırsal yaşam biçimi, ilçenin sakin ve köklü kimliğini oluşturur. Bozkırın sunduğu taze ürünler, tandır kültürü ve yöresel lezzetler ilçe ziyaretinde öne çıkan unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bulamaçlı Kaplıcası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda çıkan, kükürt ve bikarbonat içeren 38 derece sıcaklıktaki şifalı kaynak suyuyla bilinen termal alandır. Geleneksel sağlık kürleri ve dinlenme amacıyla ziyaret edilir.",
+      "gorsel_arama_terimi": "Bulamaçlı Kaplıcası Çiçekdağı Kırşehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çiçek Dağı Yaylaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçeye adını veren ve bölgeye hâkim yükseltiye sahip Çiçek Dağı'nın eteklerinde uzanan yaylalar, ilkbaharda açan kır çiçekleri, geniş bozkır manzarası ve serin havasıyla doğa yürüyüşü imkânı sunar.",
+      "gorsel_arama_terimi": "Çiçekdağı yaylası Kırşehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çiçekdağı Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim yüksek bir tepe üzerinde yer alan ve geçmişte bölgenin güvenliğini sağlayan tarihi kale kalıntıları, çevredeki plato düzlüklerini kapsayan geniş bir görüş açısı sunar.",
+      "gorsel_arama_terimi": "Çiçekdağı kalesi Kırşehir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Geleneksel Tandır Ekmeği",
+      "aciklama": "Toprak tandırlarda odun ateşi közünde pişirilen, mayalı hamurdan yapılan ve uzun süre tazeliğini koruyan yöresel ekmektir."
+    },
+    {
+      "ad": "Çullama",
+      "aciklama": "Haşlanmış et parçalarının un ve et suyuyla hazırlanan kıvamlı bulamaç harcıyla fırınlanıp üzerine kızdırılmış tereyağı gezdirilmesiyle servis edilen köklü bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yamaçlarının kır çiçekleriyle renklendiği mayıs-haziran ayları ile sonbaharın serin günleri açık alan gezileri ve termal ziyaretler için en uygun zamandır.",
+    "ulasim_notu": "Kırşehir il merkezine yaklaşık 65 kilometre uzaklıktadır. Ankara-Kayseri ve Yozgat kara yolu bağlantılarıyla veya Yerköy üzerinden demir yoluyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Kırsal köylerde süregelen tandır ekmeği yapımını ve yerel pazarlarda sergilenen doğal dağ otlarını yakından tanıma fırsatı bulabilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Bulamaçlı Kaplıcası Çiçekdağı",
+    "Çiçekdağı manzarası Kırşehir"
+  ]
+}

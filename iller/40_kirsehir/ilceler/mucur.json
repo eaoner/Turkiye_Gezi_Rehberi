@@ -1,0 +1,56 @@
+{
+  "plaka": "40",
+  "il_adi": "Kırşehir",
+  "ilce_adi": "Mucur",
+  "ilce_slug": "mucur",
+  "ilce_qid": "Q2094470",
+  "spot": "Mucur, tüf kayalara oyulmuş çok katlı yeraltı yerleşimleri, Ramsar sözleşmesiyle korunan Seyfe Gölü ve köklü halıcılık geleneğiyle öne çıkar.",
+  "genel_bakis": "Mucur, Kırşehir il merkezinin güneydoğusunda, Kapadokya kültür bölgesinin batı eşiğinde konumlanan köklü bir yerleşim alanıdır. Tarih boyunca Roma, Bizans, Selçuklu ve Osmanlı dönemlerinde önemli bir geçiş güzergâhı üzerinde bulunan ilçe, volkanik tüf tabakalarına oyulmuş savunma ve sığınak amaçlı yeraltı şehirleriyle dikkat çeker. Aynı zamanda geleneksel dokuma kültürünün yaşatıldığı Mucur halıları, kendine has kök boyalı motifleri ve yün dokusuyla yörenin kadim kültürel kimliğini simgeler.\n\nİlçe coğrafyası, yeraltındaki mimari mirasın yanı sıra uluslararası ölçekte değere sahip sulak alan ekosistemine de ev sahipliği yapar. Türkiye'nin önemli göçmen kuş konaklama merkezlerinden biri olan Seyfe Gölü, flamingolar ve turnalar başta olmak üzere yüzlerce kuş türünü ağırlar. Düzlük bozkır havzası, yeraltı galerileri ve göl çevresindeki doğal yaşamıyla Mucur, kültür ile tabiatın dengeli bir bütünlük oluşturduğu özgün bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mucur Yeraltı Şehri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde bulunan ve Erken Hristiyanlık döneminde Roma baskısından korunmak amacıyla genişletilen sığınak, yerin metrelerce altına inen galerileri, havalandırma bacaları, kilit taşları ve yaşam odalarıyla dönemin savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Mucur Yeralti Sehri",
+      "wikidata_qid": "Q109521328"
+    },
+    {
+      "ad": "Seyfe Gölü Kuş Cenneti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ramsar Sözleşmesi ile koruma altına alınan birinci derece doğal sit alanı, flamingolar başta olmak üzere yüz binlerce göçmen kuşun üreme ve mola noktası olan sığ bir tektonik tuzlu göldür.",
+      "gorsel_arama_terimi": "Seyfe Golu",
+      "wikidata_qid": "Q6048583"
+    },
+    {
+      "ad": "Kepez Yeraltı Şehri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kepez köyü sınırlarında yer alan ve volkanik tüf kayalara oyulmuş düzenli odaları, geçit tünelleri ve kuyu bacalarıyla dikkat çeken çok katlı kaya yerleşimidir.",
+      "gorsel_arama_terimi": "Kepez Yeralti Sehri Mucur",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mucur Köftesi",
+      "aciklama": "Yöreye özgü kıyma, ince bulgur ve özel baharat karışımıyla yoğrularak hazırlanan ve kızgın sacda veya fırında pişirilen geleneksel bir lezzettir."
+    },
+    {
+      "ad": "Pekmezli Aside",
+      "aciklama": "Yöre bağlarından elde edilen üzüm pekmezi, un ve tereyağının kısık ateşte kavrulmasıyla hazırlanan geleneksel bozkır tatlısıdır."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bozkır çayırlarından toplanan taze madımak otunun ince kıyılıp bulgur, soğan ve çemenli kıyma ile pişirildiği yöresel bir tencere aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve haziran ile eylül ve ekim ayları, hem göl havzasında kuş gözlemi yapmak hem de bozkır şartlarında rahat gezebilmek için en uygun dönemdir.",
+    "ulasim_notu": "Kırşehir il merkezine yaklaşık 25 kilometre mesafede bulunan ilçeye Ankara-Kayseri karayolu üzerinden ve merkezden hareket eden ilçe minibüsleriyle ulaşılır.",
+    "kulturel_ipucu": "Geleneksel tezgâhlarda dokunan kök boyalı Mucur halılarının geometrik desenlerini inceleyebilir, Seyfe Gölü çevresinde kuş gözlemi yaparken dürbün bulundurabilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Mucur Yeralti Sehri",
+    "Seyfe Golu",
+    "Mucur Kirsehir"
+  ]
+}

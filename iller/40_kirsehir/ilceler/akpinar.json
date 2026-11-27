@@ -1,0 +1,56 @@
+{
+  "plaka": "40",
+  "il_adi": "Kırşehir",
+  "ilce_adi": "Akpınar",
+  "ilce_slug": "akpinar",
+  "ilce_qid": "Q2246741",
+  "spot": "İç Anadolu bozkırının merkezinde yer alan Akpınar, pınarları, sakin gölet kıyıları ve bin yıllık höyükleriyle dingin bir rota sunar.",
+  "genel_bakis": "Kırşehir'in kuzeybatısında yer alan Akpınar, adını çevresindeki gür ve berrak su kaynaklarından alan karakteristik bir İç Anadolu ilçesidir. Ankara-Kayseri karayolu hattına yakınlığıyla bilinen ilçe, dalgalı bozkır platoları, verimli tarım havzaları ve kırsal sükunetiyle öne çıkar. Geçmişi İlk Tunç Çağı'na ve Hitit dönemine uzanan yörede yerleşim izleri, tarım ve hayvancılık ekseninde biçimlenen geleneksel yaşam kültürüyle harmanlanmıştır.\n\nİlçe coğrafyası, Manahözü Deresi üzerinde yükselen Karaova Barajı ve sulama göletleriyle çevrilidir. Kelismailuşağı başta olmak üzere çevre köylerdeki höyükler, bölgenin kadim tarihini gözler önüne sererken ilçe merkezindeki tarihi yapılar geleneksel Türk-İslam mimarisinin yalın örneklerini barındırır. Akpınar, bozkırın ortasında su kenarında dinlenmek ve sakin İç Anadolu atmosferini deneyimlemek isteyenler için özgün bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karaova Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Manahözü Deresi üzerinde sulama amacıyla inşa edilen baraj gölü, geniş su aynası ve çevresindeki kırsal peyzajla ilçenin en önemli dinlenme noktasıdır. Çevresinde yürüyüş ve doğa gözlemi yapılabilen göl, sakin kıyılarıyla bilinir.",
+      "gorsel_arama_terimi": "Karaova Barajı Kırşehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacı Hüseyin Efendi Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan türbe, Osmanlı döneminde yörede yaşamış kanaat önderlerinden Hacı Hüseyin Efendi'nin anısını yaşatır. Kesme ve moloz taş işçiliğiyle inşa edilmiş olan yapı, kırma çatısıyla yalın bir mimariye sahiptir.",
+      "gorsel_arama_terimi": "Akpınar Kırşehir türbe",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Küçükkale Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "Kelismailuşağı Köyü sınırlarında yer alan tescilli arkeolojik sit alanıdır. Yüzey araştırmalarında İlk Tunç Çağı, Hitit ve Frig dönemlerine ait seramik buluntuların saptandığı höyük, yörenin en eski yerleşim katmanlarını belgeler.",
+      "gorsel_arama_terimi": "Kelismailuşağı Höyük Akpınar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akpınar Cevizi",
+      "aciklama": "İlçenin mikroklima alanlarında yetiştirilen, ince kabuğu ve yüksek yağ oranıyla öne çıkan geleneksel cevizdir."
+    },
+    {
+      "ad": "Kırşehir Çullaması",
+      "aciklama": "Haşlanmış tavuk veya hindi etinin un, tereyağı ve et suyuyla hazırlanan peltemsi sosla buluşturulduğu köklü bir yöre yemeğidir."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bozkır meralarından taze toplanan madımak otunun bulgur, soğan ve tereyağı eşliğinde pişirilmesiyle yapılan geleneksel ottur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı, bozkır florasını ve serin hava koşullarını deneyimlemek için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Kırşehir il merkezine yaklaşık 40 kilometre mesafede bulunan ilçeye D260 karayolu üzerinden minibüs veya şahsi araçla ulaşılır.",
+    "kulturel_ipucu": "Bozkır halk müziğinin beşiği olan yörede köy odası sohbetleri ve saz geleneği somut olmayan kültürel belleğin temelini oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Karaova Barajı",
+    "Akpınar Kırşehir",
+    "Kırşehir bozkır manzarası"
+  ]
+}

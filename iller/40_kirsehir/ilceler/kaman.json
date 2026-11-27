@@ -1,0 +1,63 @@
+{
+  "plaka": "40",
+  "il_adi": "Kırşehir",
+  "ilce_adi": "Kaman",
+  "ilce_slug": "kaman",
+  "ilce_qid": "Q1837352",
+  "spot": "Kaman Kalehöyük kazı alanı, Japon Bahçesi ve coğrafi işaretli ceviziyle İç Anadolu'nun zengin arkeolojik ve kültürel duraklarından biridir.",
+  "genel_bakis": "Kaman, Kırşehir'in batısında yer alan ve binlerce yıllık yerleşim katmanlarını barındıran köklü bir İç Anadolu ilçesidir. Tarih boyunca Hitit, Frig, Roma ve Osmanlı gibi pek çok medeniyete ev sahipliği yapmış olan bölge, bereketli tarım arazileri ve özellikle tescilli ince kabuklu ceviziyle tanınır. Tarımsal üretimin yanı sıra İç Anadolu bozkırının ortasında yükselen yeşil dokusuyla dikkat çeken ilçe, sakin ve karakteristik bir Anadolu yaşamını yansıtır.\n\nİlçenin uluslararası alanda tanınmasını sağlayan en önemli unsur, Çağırkan köyünde sürdürülen Kalehöyük arkeolojik kazılarıdır. Türk ve Japon arkeologların yürüttüğü çalışmalar neticesinde kurulan Arkeoloji Müzesi ve hemen yanındaki Japon Bahçesi, bölgeye özgün bir kültürel kimlik kazandırmıştır. Kaman, hem tarih meraklıları hem de dingin doğa rotalarını takip eden gezginler için İç Anadolu bozkırında eşsiz bir keşif alanı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kaman Kalehöyük Arkeoloji Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Çağırkan köyündeki kazılardan çıkarılan Tunç Çağı, Hitit, Demir Çağı ve Osmanlı dönemine ait binlerce eserin sergilendiği müze, tümülüs formundaki özgün mimarisiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Kaman Kalehöyük Arkeoloji Müzesi",
+      "wikidata_qid": "Q17508688"
+    },
+    {
+      "ad": "Kaman Japon Bahçesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kalehöyük kazı evinin yanında Japonya Ortadoğu Kültür Merkezi tarafından oluşturulan bahçe, Japonya dışındaki en büyük botanik Japon bahçelerinden biri olup göletleri ve ada çamlarıyla huzurlu bir yürüyüş ortamı sunar.",
+      "gorsel_arama_terimi": "Kaman Japon Bahcesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kalehöyük Kazı Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "MÖ 3. binyıldan itibaren kesintisiz yerleşim gören ve Anadolu arkeolojisinde tabakalanma açısından referans kabul edilen höyük, açık hava kazı alanı olarak incelenebilir.",
+      "gorsel_arama_terimi": "Kaman Kalehoyuk",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Savcılı Büyükoba Sahili ve Hirfanlı Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hirfanlı Baraj Gölü kıyısında yer alan Savcılı kasabası, geniş kumsalı ve göl manzarasıyla İç Anadolu bozkırında serinleme ve su sporları imkânı sağlayan popüler bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Hirfanli Baraji Kaman",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kaman Cevizi",
+      "aciklama": "İnce kabuğu, dolgun iç yapısı ve yüksek yağ oranıyla coğrafi işaret tescili almış olan Kaman cevizi, ilçenin simge tarımsal ürünüdür."
+    },
+    {
+      "ad": "Kırşehir Çirleme Yemeği",
+      "aciklama": "Kuru kayısı (çir) ve kuşbaşı kuzu etinin pekmezle birlikte ağır ateşte pişirilmesiyle hazırlanan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Ahi Helvası",
+      "aciklama": "Un, tereyağı ve yöreye özgü üzüm pekmezi ile ceviz içinin kavrulmasıyla hazırlanan köklü bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-Haziran ile Eylül-Ekim ayları, bozkır ikliminin yumuşak seyrettiği ve Japon Bahçesi'nin renk geçişlerinin en iyi izlendiği dönemlerdir.",
+    "ulasim_notu": "Kırşehir il merkezine yaklaşık 50 kilometre mesafedeki ilçeye Ankara-Kayseri karayolu üzerinden veya il merkezinden kalkan ilçe minibüsleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Ekim ayında düzenlenen ceviz hasadı döneminde taze ceviz temin edebilir, Çağırkan'daki arkeoloji kütüphanesini ve araştırma enstitüsünü dışarıdan gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kaman Kalehoyuk Japon Bahcesi",
+    "Kaman Kalehoyuk Arkeoloji Muzesi",
+    "Hirfanli Baraji"
+  ]
+}

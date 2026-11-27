@@ -1,0 +1,51 @@
+{
+  "plaka": "72",
+  "il_adi": "Batman",
+  "ilce_adi": "Sason",
+  "ilce_slug": "sason",
+  "ilce_qid": "Q14313280",
+  "spot": "Mereto Dağı'nın eteklerinde serin vadiler, asırlık köprüler ve zengin arıcılık geleneğiyle biçimlenen dağlık bir coğrafya.",
+  "genel_bakis": "Sason, Batman il merkezinin kuzeyinde, Güneydoğu Toroslar'ın sarp dağ sıraları arasında yer alan en yüksek rakımlı ilçelerdendir. Bölgenin en heybetli yükseltisi olan Mereto Dağı'nın eteklerinde kurulu yerleşim, derin kanyonları, gürül gürül akan dereleri ve zengin bitki örtüsüyle bilinir. Zorlu coğrafyasına rağmen tarih boyunca önemli bir geçit noktası olmuş ilçe, kadim manastır kalıntıları, gözetleme kaleleri ve taş köprüleriyle köklü bir geçmişi yansıtır.\n\nİlçenin bereketli vadilerinde yetişen kendine has tarım ürünleri ve yüksek yaylalardaki zengin flora, yöre halkının üretim kültürünü şekillendirmiştir. Özellikle meşe ormanları ve yayla çiçekleriyle beslenen karakovan balı ile vadilerde yetiştirilen aromatik çilek, ilçenin iktisadi yaşamının temelini oluşturur. Sason, doğa sporları, yayla gezileri ve dağ yürüyüşleri için bölgenin önemli coğrafi merkezlerinden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mereto Dağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Güneydoğu Toroslar'ın uzantısı olan ve yaklaşık üç bin metreye yaklaşan zirvesiyle bölgenin en yüksek noktası konumundaki dağ, zengin yayla florası ve manzarasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Mereto Dağı Sason",
+      "wikidata_qid": "Q28867375"
+    },
+    {
+      "ad": "Sason Bozikan Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine bağlı Kaleyolu Köyü yakınlarında dik bir kayalık tepe üzerinde yükselen kale, antik çağlardan itibaren vadi geçişlerini denetlemek üzere inşa edilmiş stratejik bir savunma yapısıdır.",
+      "gorsel_arama_terimi": "Bozikan Kalesi Sason",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sevek Mesire Alanı ve Çınarları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Zengin doğal su kaynakları etrafında yer alan anıtsal çınar ağaçları ve çağlayanları ile ilçe sakinlerinin ve doğaseverlerin soluklandığı doğal bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Sason Sevek mesire alanı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sason Balı",
+      "aciklama": "Mereto Dağı ve çevresindeki zengin yayla florasında geleneksel sepet kovanlarda üretilen, kendine has rayihaya sahip coğrafi tescilli karakovan balı."
+    },
+    {
+      "ad": "Sason Çileği",
+      "aciklama": "Sason Çayı vadisi boyunca mikroklima iklim özelliklerinin sağladığı avantajla yetiştirilen iri, tatlı ve yüksek aromalı tescilli çilek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık arazide karların eridiği ve bitki örtüsünün canlandığı mayıs-ekim ayları arası doğa gezileri için en elverişli dönemdir.",
+    "ulasim_notu": "Batman merkezden düzenli kalkan minibüslerle ya da kıvrımlı dağ yollarını takip eden kara yolu güzergahıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağ köylerinde geleneksel arıcılık yöntemlerini inceleyebilir, mevsiminde vadiler boyunca çilek hasadına tanıklık edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Mereto Dağı Sason",
+    "Bozikan Kalesi Sason"
+  ]
+}

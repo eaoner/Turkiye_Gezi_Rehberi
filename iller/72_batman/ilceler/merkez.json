@@ -1,0 +1,56 @@
+{
+  "plaka": "72",
+  "il_adi": "Batman",
+  "ilce_adi": "Batman (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q1902897",
+  "spot": "Petrol sanayisinin şekillendirdiği modern kentsel kimliği, köklü höyük yerleşimleri ve zengin Mezopotamya mutfağıyla Batman'ın idari kalbi.",
+  "genel_bakis": "Batman Merkez ilçesi, yirminci yüzyılın ortalarında Raman Dağı'nda petrol bulunmasıyla küçük bir demiryolu köyü olan İluh'tan hızla büyüyerek bölgenin önemli sanayi ve kültür merkezlerinden birine dönüşmüştür. İlçenin modern mimari dokusunun ve caddelerinin altında, Neolitik Çağ'a kadar uzanan derin bir Mezopotamya tarihi yatmaktadır. Dicle Nehri havzasının verimli ovalarında konumlanan ilçe, çevre ilçelerin antik mirasını kentsel dinamizmle buluşturan merkezi bir kavşak noktası niteliğindedir.\n\nİlçe merkezinde yer alan Batman Müzesi, Körtik Tepe ve çevredeki kurtarma kazılarından çıkarılan arkeolojik eserlerle binlerce yıllık bölge tarihini gözler önüne sermektedir. Gelişmiş ulaşım ağı, hareketli çarşıları ve gastronomi kültürüyle Batman Merkez, Güneydoğu Anadolu seyahatlerinde tarih ve gündelik kent yaşamını bir arada deneyimlemek isteyenler için ideal bir başlangıç noktasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Batman Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Paleolitik dönemden Orta Çağ'a uzanan zengin koleksiyonuyla Batman ve çevresindeki arkeolojik kazıların buluntularını barındırır. Körtik Tepe ve Ilısu Barajı havzası eserleri müzenin en değerli bölümlerini oluşturur.",
+      "gorsel_arama_terimi": "Batman Müzesi",
+      "wikidata_qid": "Q28956976"
+    },
+    {
+      "ad": "Batman Müze Parkı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Müzenin açık hava teşhir alanı olarak düzenlenen parkta, bölgedeki kazılardan elde edilen mimari taş eserler, mezar stelleri ve tarihi kabartmalar sergilenmektedir.",
+      "gorsel_arama_terimi": "Batman Müze Parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kürtük Tepe (Körtik Tepe) Kazı Buluntuları Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "Batman Çayı ile Dicle Nehri'nin birleştiği havzada yer alan ve Akeramik Neolitik Dönem yerleşik avcı-toplayıcı kültürüne ışık tutan önemli tarih öncesi yerleşim alanıdır.",
+      "gorsel_arama_terimi": "Körtik Tepe",
+      "wikidata_qid": "Q12810526"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şam Böreği",
+      "aciklama": "İnce açılmış mayasız hamurun içine kıymalı, soğanlı ve baharatlı harç konularak sac üzerinde pişirilen geleneksel yarım ay böreği."
+    },
+    {
+      "ad": "Perde Pilavı",
+      "aciklama": "Özel fırın tencerelerinde keklik veya tavuk eti, pirinç, badem ve kuş üzümüyle doldurulup yufkaya sarılarak pişirilen anıtsal yemek."
+    },
+    {
+      "ad": "Havdel",
+      "aciklama": "Un, tereyağı ve pekmez ile hazırlanan, bölgeye özgü hafif kıvamlı geleneksel helva tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ve sonbahar dönemi (eylül-ekim), sıcaklıkların açık hava gezileri için en elverişli olduğu zamanlardır.",
+    "ulasim_notu": "İlçe merkezine Batman Havalimanı, demiryolu hattı ve bölgeyi çevre illere bağlayan karayolu ağı üzerinden kolayca ulaşım sağlanır.",
+    "kulturel_ipucu": "Yerel çarşılarda geleneksel tandır ekmeği yapımını gözlemleyebilir, Güneydoğu'nun özgün misafirperverlik geleneğini hissedebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Batman Müzesi",
+    "Körtik Tepe",
+    "Batman Park"
+  ]
+}

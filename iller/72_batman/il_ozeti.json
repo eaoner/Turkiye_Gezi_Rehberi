@@ -1,0 +1,69 @@
+{
+  "plaka": "72",
+  "il_adi": "Batman",
+  "il_slug": "batman",
+  "il_qid": "Q80370",
+  "bolge": "Güneydoğu Anadolu",
+  "kapak_baslik": "Dicle'nin Kadim Mirası ve Sanayi Dönüşümü",
+  "kapak_alt_baslik": "Binlerce yıllık Hasankeyf uygarlığından Raman Dağı'nın modern üretim hafızasına uzanan kültürel kavşak",
+  "kapak_gorsel_sorgulari": [
+    "Zeynel Bey Turbesi Hasankeyf",
+    "Malabadi Koprusu Batman",
+    "Mor Kiryakus Manastiri Besiri"
+  ],
+  "editoryal_giris": "Dicle Nehri'nin bereketli havzasında kurulan Batman, binlerce yıllık kadim yerleşimlerin izleri ile yirminci yüzyılın sanayi hamlesini birleştiren kendine özgü bir karaktere sahiptir. Tarih boyunca farklı medeniyetlerin geçiş güzergâhında bulunan kent, güneyinde kayalara oyulmuş sığınakları ve Artuklu dönemi eserleriyle bilinen Hasankeyf'i; kuzeyinde ise heybetli dağ sıralarını barındırır. Bölgenin arkeolojik katmanları, Neolitik dönemin ilk yerleşik topluluklarından Orta Çağ'ın abidevi köprü ve türbelerine uzanan geniş bir zaman kesitini belgeler.\n\nRaman Dağı'nda petrolün keşfedilmesiyle küçük bir demiryolu yerleşiminden hızla dinamik bir şehre dönüşen Batman, zengin kültürel mirasını korurken Güneydoğu'nun üretim merkezlerinden biri haline gelmiştir. Kadim taş köprüleri, manastırları, kanyon vadileri ve özgün yerel mutfağıyla kent; tarih meraklıları ve doğa yürüyüşçüleri için zengin keşif olanakları sunan köklü bir Mezopotamya coğrafyasıdır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Güneydoğu Toroslar'ın eteklerinden Dicle Havzası'na uzanan engebeli ve ovalık araziler; yazları sıcak ve kurak, kışları ılık ve yağışlı geçen karasal iklim.",
+    "en_iyi_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları",
+    "ulasim_mantigi": "Batman Havalimanı, demiryolu hattı ve komşu Diyarbakır ile Siirt kara yolu bağlantıları; ilçeler arası minibüs hatları.",
+    "one_cikan_kimlik": [
+      "Hasankeyf Kültürel Mirası",
+      "Dicle Vadisi Coğrafyası",
+      "Raman Dağı Sanayi Hafızası",
+      "Mor Kiryakus Manastırı Tarihi"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Hasankeyf ve Dicle Havzası Mirası",
+      "duraklar": [
+        "Hasankeyf Müzesi",
+        "Zeynel Bey Türbesi",
+        "Artuklu Hamamı",
+        "Hasankeyf Kalesi Seyir Noktası"
+      ],
+      "aciklama": "Yeni yerleşim alanında koruma altına alınan Zeynel Bey Türbesi ve Artuklu eserleri incelenir; ardından zengin taşınabilir eser koleksiyonunu barındıran Hasankeyf Müzesi ve kanyon manzarası gezilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kuzey Vadileri ve Tarihi Köprüler",
+      "duraklar": [
+        "Malabadi Köprüsü",
+        "Kozluk Hızır Bey Camii",
+        "Kozluk Kalesi",
+        "Mor Kiryakus Manastırı"
+      ],
+      "aciklama": "Diyarbakır-Batman sınırındaki anıtsal Malabadi Köprüsü'nden başlanarak Kozluk'un tarihi cami ve kalıntıları ziyaret edilir; ardından Beşiri güzergâhında yer alan Mor Kiryakus Manastırı incelenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Şam Böreği",
+      "aciklama": "İnce açılmış hamurun içine kıyma, soğan ve baharat karışımı konularak saç üzerinde pişirilen geleneksel yarım ay börek."
+    },
+    {
+      "ad": "Perde Pilavı",
+      "aciklama": "Özel bakır tencerede keklik veya tavuk eti, pirinç, badem ve baharatların hamur kabuk içinde fırınlanmasıyla hazırlanan ziyafet yemeği."
+    },
+    {
+      "ad": "Havdel",
+      "aciklama": "Un, tereyağı ve üzüm pekmezi ile yapılan, özellikle kış aylarında tüketilen geleneksel bir helva çeşidi."
+    },
+    {
+      "ad": "Sason Çileği",
+      "aciklama": "Sason ilçesinin dağlık vadilerinde doğal su kaynaklarıyla yetiştirilen, aroması ve kokusuyla meşhur tescilli çilek."
+    }
+  ],
+  "editoryal_not": "Hasankeyf Açık Hava Müzesi ve Dicle kıyısındaki tarihi yapıları gezerken sabahın erken saatlerini tercih etmek, yaz sıcaklarından kaçınmak ve fotoğraf ışığını verimli kullanmak açısından önem taşır."
+}

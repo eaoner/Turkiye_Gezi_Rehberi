@@ -1,0 +1,64 @@
+{
+  "plaka": "72",
+  "il_adi": "Batman",
+  "ilce_adi": "Kozluk",
+  "ilce_slug": "kozluk",
+  "ilce_qid": "Q116788602",
+  "spot": "Güneydoğu Toroslar'ın eteklerinde kadim köprüleri, sarp kalesi ve zengin su kaynaklarıyla şekillenen Kozluk, köklü bir geçmişi barındırır.",
+  "genel_bakis": "Kozluk, Batman'ın kuzeydoğusunda, sarp dağ sıraları ile Garzan Ovası'nın kesişiminde yer alır. Tarih boyunca stratejik bir geçit noktası olan ilçe, Neolitik döneme kadar uzanan Hallan Çemi yerleşimiyle insanlık tarihinin ilk köy örneklerinden birine ev sahipliği yapar. Orta Çağ boyunca Artuklular ve yerel beyliklerin denetiminde kalan yerleşim, dik yamaçlara yaslanan taş dokusu ve derin vadileriyle özgün bir coğrafi kimlik sergiler.\n\nİlçenin içinden ve yakın çevresinden geçen Garzan Çayı kolları, vadiler boyunca zengin bitki örtüsü ve serin su havzaları oluşturur. Tarihi Hızır Bey Camii, sarp kayalıklar üzerindeki Kozluk Kalesi ve kırsal alanlardaki kemerli taş köprüler, yörenin mimari ve kültürel birikimini yansıtır. Dağlık arazi yapısı ve yayla geleneği, yerel kültürün ve tarımsal üretimin temel belirleyicisidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kozluk Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim dik bir kaya kütlesi üzerine inşa edilen kale, ilk olarak antik çağlarda gözetleme amacıyla kullanılmış, Orta Çağ'da ise savunma merkezi haline gelmiştir. Sarp yamaçları sayesinde doğal korunaklı bir yapıya sahiptir.",
+      "gorsel_arama_terimi": "Kozluk Kalesi Batman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hızır Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1512 yılında Hızır Bey tarafından yaptırılan yapı, ilçenin en eski ve anıtsal ibadethanesidir. Kesme taş mimarisi, sivri kemerli açıklıkları ve sağlam gövdeli minaresiyle bölgedeki İslami mimari mirası temsil eder.",
+      "gorsel_arama_terimi": "Kozluk Hızır Bey Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hallan Çemi Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçenin Kaletepe Köyü sınırlarında yer alan höyük, Neolitik dönemin Akeramik evresine tarihlenir. Yuvarlak planlı taş yapılar ve yabani hayvan kemiklerinin bulunduğu alan, yerleşik hayata geçişin dünyadaki en erken durakları arasındadır.",
+      "gorsel_arama_terimi": "Hallan Cemi",
+      "wikidata_qid": "Q1571271"
+    },
+    {
+      "ad": "Pisyar Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kozluk kırsalında Garzan Çayı üzerindeki tarihi geçişi sağlayan tek gözlü kemer köprü, kesme ve moloz taştan inşa edilmiştir. Doğa ve akarsuyla bütünleşen mimarisiyle eski ticaret yollarının izini taşır.",
+      "gorsel_arama_terimi": "Pisyar Koprusu Kozluk",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kozluk Domatesi",
+      "aciklama": "İlçenin mikroklima özelliği taşıyan alüvyal topraklarında yetiştirilen, ince kabuklu, aromatik ve hafif basık yapısıyla bilinen tescilli yerel sebzedir."
+    },
+    {
+      "ad": "Şam Böreği",
+      "aciklama": "İnce açılmış hamur içerisine baharatlı kıyma ve soğan konularak saç üzerinde ya da fırında pişirilen geleneksel bir hamur işidir."
+    },
+    {
+      "ad": "Kozluk Tandırekmeği",
+      "aciklama": "Geleneksel toprak tandırlarda meşe odunu ateşiyle pişirilen, uzun süre tazeliğini koruyan yöreye özgü ekmektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları akarsuların debisinin yükseldiği ve doğanın canlandığı dönem olarak vadileri ve tarihi yapıları gezmek için en uygun zamandır.",
+    "ulasim_notu": "Batman il merkezinden kalkan minibüsler ve D965 kara yolu bağlantısıyla ilçeye karayolu üzerinden rahatlıkla ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağ köylerinde sürdürülen ceviz yetiştiriciliği ve pestil yapımı gibi sonbahar hasat gelenekleri yöre kültürünün canlı unsurlarındandır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kozluk Kalesi",
+    "Kozluk Hizir Bey Camii",
+    "Hallan Cemi",
+    "Pisyar Koprusu"
+  ]
+}

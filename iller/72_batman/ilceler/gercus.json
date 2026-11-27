@@ -1,0 +1,64 @@
+{
+  "plaka": "72",
+  "il_adi": "Batman",
+  "ilce_adi": "Gercüş",
+  "ilce_slug": "gercus",
+  "ilce_qid": "Q116769263",
+  "spot": "Mardin Eşiği'nin kayalık platolarında köklü taş işçiliği, tescilli mazruna bağları ve Demir Çağı nekropol alanlarıyla öne çıkan kadim Güneydoğu yerleşimi.",
+  "genel_bakis": "Gercüş, Güneydoğu Anadolu Bölgesi'nde Batman ilinin güneyinde, Mardin Eşiği platosunun kuzey yamaçlarında yer alır. Tarih boyunca Yukarı Mezopotamya ile Anadolu yaylalarını birbirine bağlayan kervan yollarının kavşağında bulunan ilçe; Asurlulardan Artuklulara uzanan zengin bir medeniyet katmanını barındırır. Sararmış kalker taşından inşa edilmiş geleneksel mimari dokusu, dar sokakları ve yüksek kayalık kütleleri ilçenin mekânsal kimliğini oluşturur.\n\nİlçenin tarımsal ve kültürel yaşamının temelini asırlardır sürdürülen kadim bağcılık geleneği meydana getirir. Kireçli toprak yapısı ve karasal iklim koşullarında yetişen tescilli mazruna üzümü, pekmez ve pestil üretimiyle harmanlanan geleneksel kış hazırlıklarının merkezindedir. Bağözü mevkiindeki antik kaya mezarları ve sarp kanyonlar, Gercüş'ün hem arkeolojik hem de doğal coğrafyasını tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gercüş Taş Evleri ve Tarihi Sokaklar",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinde yerel kalker taşından inşa edilmiş geleneksel sivil mimari örnekleri; kemerli eyvanları, kalın taş duvarları ve düz toprak damlarıyla Güneydoğu Anadolu taş işçiliğinin yalın örneklerini yansıtır.",
+      "gorsel_arama_terimi": "Gercüş tarihi taş evler sokak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bağözü Nekropol Alanı ve Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Bağözü köyü yakınlarındaki kanyon yamaçlarında yer alan ve Demir Çağı ile Asur dönemine tarihlenen nekropol alanı; ana kayaya oyulmuş mezar odaları ve küp mezar kalıntılarıyla bölgenin erken dönem ölü gömme geleneklerini belgeler.",
+      "gorsel_arama_terimi": "Gercüş Bağözü kaya mezarları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırkat Göleti ve Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin kuzeyinde yer alan sulama amaçlı yapay gölet havzası, çevresini saran kıraç tepe silsileleri arasında oluşturduğu su aynası ve dinlenme güzergâhlarıyla yörede önemli bir doğal mola noktası sunar.",
+      "gorsel_arama_terimi": "Gercüş Kırkat Göleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aynkaf Mağaraları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe çevresindeki kalker kaya formasyonlarına oyulmuş mağara sığınakları ve tünel kalıntıları, antik dönemlerden itibaren doğal savunma ve barınma amaçlı kullanılan çok katmanlı yerleşim izlerini taşır.",
+      "gorsel_arama_terimi": "Gercüş Aynkaf mağara yerleşimi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mazruna Üzümü ve Pekmezi",
+      "aciklama": "Gercüş topraklarında kuru tarım yöntemiyle yetiştirilen coğrafi işaret tescilli beyaz üzüm çeşididir; yüksek şeker oranı ve ince kabuğuyla hem taze olarak hem de geleneksel yöntemlerle kaynatılan yoğun kıvamlı pekmeziyle tüketilir."
+    },
+    {
+      "ad": "Dobo",
+      "aciklama": "Mardin ve Gercüş hattındaki kadim Süryani mutfak kültüründen etkilenen, kuzu etinin sarımsak, arpacık soğan ve yöresel baharat harmanıyla ağır ateşte pişirildiği geleneksel fırın yemeğidir."
+    },
+    {
+      "ad": "Cevizli Sucuk ve Pestil",
+      "aciklama": "Mazruna üzüm şırasının yerli un ve nişastayla kaynatılarak bulamaç haline getirilmesi, ardından yöre cevizlerinin ipe dizilerek batırılıp kurutulmasıyla kış hazırlığı olarak üretilir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile bağ bozumu döneminin hareketlendiği eylül ve ekim ayları, açık hava yürüyüşleri ve yerel üretim süreçlerini gözlemlemek için en uygun zamandır.",
+    "ulasim_notu": "Batman il merkezine yaklaşık 60 kilometre uzaklıktadır. Batman-Midyat karayolu üzerinden minibüsler ve şahsi araçlarla kesintisiz bir ulaşıma sahiptir.",
+    "kulturel_ipucu": "Sonbahar mevsiminde köylerde kurulan geleneksel bağ bozumu kazanlarını ve pestil sergilerini görmek yöre halkının üretim kültürünü yakından tanıma fırsatı verir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gercüş manzarası Batman",
+    "Gercüş tarihi taş evler",
+    "Gercüş Kırkat Göleti",
+    "Gercüş mazruna üzüm bağları"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "72",
+  "il_adi": "Batman",
+  "ilce_adi": "Beşiri",
+  "ilce_slug": "besiri",
+  "ilce_qid": "Q116777002",
+  "spot": "Garzan Çayı'nın suladığı verimli topraklarda kadim Süryani ve Ezidi mirasını yaşatan Mor Kiryakus Manastırı ile öne çıkan sakin bir Güneydoğu durağı.",
+  "genel_bakis": "Beşiri, Batman il merkezinin doğusunda yer alan, Garzan Ovası'nın geniş tarım alanları ile çevrili köklü bir yerleşim merkezidir. Bölgenin can damarı olan Garzan Çayı, ilçe toprakları boyunca akarak vadi tabanlarına bereket taşır ve geleneksel kırsal yaşamı besler. Tarih boyunca Yukarı Mezopotamya ile Anadolu platoları arasındaki geçiş kuşağında konumlanan ilçe, farklı inanç ve kültür topluluklarının asırlar boyu yan yana sürdürdüğü zengin bir geçmişi muhafaza eder.\n\nİlçenin kırsal dokusunda Geç Antik Çağ'dan günümüze ulaşan manastır yapıları ve taş işçiliğiyle biçimlenmiş tarihi köyler dikkat çeker. Özellikle Tur Abdin bölgesinin kuzey uzantısında yer alan Mor Kiryakus Manastırı, ilçenin en önemli anıtsal kültür varlığı olarak kabul edilir. Geleneksel tahıl üretimi, tütün tarımı ve küçükbaş hayvancılıkla şekillenen Beşiri, sessiz ve yalın coğrafyasında kadim kültürel katmanları keşfetmek isteyenler için özgün bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mor Kiryakus Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ayrancı köyü sınırlarında yer alan ve 5. yüzyılda kurulduğu kabul edilen Mor Kiryakus Manastırı, Tur Abdin bölgesinin kuzey sınırındaki en önemli Süryani ibadethanelerindendir. Kesme taş mimarisi, tonozlu galerileri ve kemerli avlusuyla anıtsal bir nitelik taşır.",
+      "gorsel_arama_terimi": "Mor Kiryakus Manastırı Beşiri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Garzan Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe topraklarını boydan boya kat eden Garzan Çayı, çevresindeki söğütlükler, çakıllı kıyılar ve alüvyon ovalarıyla doğal yaşam alanı oluşturur. Vadi boyunca uzanan tarım alanları ve su yatakları ilçenin temel coğrafi dokusunu belirler.",
+      "gorsel_arama_terimi": "Garzan Çayı Batman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Memikan Köprüsü Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Garzan Çayı üzerinde tarihi kervan yolunun geçişini sağlayan Memikan Köprüsü, bölgenin Orta Çağ ticaret rotaları üzerindeki önemini gösteren kesme taş kemer ayaklarıyla günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Memikan Köprüsü Beşiri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şam Böreği",
+      "aciklama": "Mayasız hamurun incecik açılarak içine baharatlı kıyma veya çökelek harcı konulup sac üzerinde pişirilmesiyle hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Perde Pilavı",
+      "aciklama": "İnce yufka hamuru içine tavuk eti, pirinç, badem ve baharat harcının doldurularak fırında kızartılmasıyla yapılan anıtsal yöre yemeği."
+    },
+    {
+      "ad": "Havdel Tatlısı",
+      "aciklama": "Un, pekmez ve sade yağın kavrulmasıyla hazırlanan, üzerine öğütülmüş ceviz serpilerek servis edilen köklü bir kış tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ile sonbahar dönemi (eylül-ekim), vadinin yeşillendiği ve sıcaklıkların gezmeye elverişli olduğu en uygun zamandır.",
+    "ulasim_notu": "Batman il merkezine yaklaşık 16 kilometre mesafede bulunan ilçeye il merkezinden kalkan minibüslerle ve kara yolu hattıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Kırsal köylerde yer alan tarihi ibadethaneleri ve anıtları incelerken yerel halkın geleneksel yaşam biçimine ve alanların sessizliğine saygı gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mor Kiryakus Manastırı",
+    "Garzan Çayı Batman",
+    "Memikan Köprüsü"
+  ]
+}

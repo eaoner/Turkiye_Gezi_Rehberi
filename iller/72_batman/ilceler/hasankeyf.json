@@ -1,0 +1,63 @@
+{
+  "plaka": "72",
+  "il_adi": "Batman",
+  "ilce_adi": "Hasankeyf",
+  "ilce_slug": "hasankeyf",
+  "ilce_qid": "Q2125354",
+  "spot": "Dicle Nehri kıyısında binlerce yıllık kaya yerleşimleri, Artuklu ve Akkoyunlu mimari mirasıyla biçimlenen köklü bir tarih merkezi.",
+  "genel_bakis": "Hasankeyf, Dicle Nehri'nin iki yakasında binlerce yıl boyunca kesintisiz iskân görmüş, Yukarı Mezopotamya'nın en belirgin tarihi yerleşimlerinden biridir. Kireçtaşı kayalıklara oyulmuş binlerce mağara konut, nehir kıyısındaki korunaklı topoğrafya ve stratejik geçiş konumu, bölgeyi Asurlulardan Bizans'a, Artuklulardan Eyyubilere ve Osmanlılara uzanan çok katmanlı bir kültür kavşağına dönüştürmüştür. Antik dönemde Cepha adıyla anılan yerleşim, sarp kaya kütlesi üzerindeki iç kalesi ve nehir boyunca uzanan anıtsal yapılarıyla tanınır.\n\nGünümüzde tarihi miras, Dicle kıyısındaki Yeni Kültür Parkı Arkeopark alanına taşınan anıtlar ve Arkeoloji Müzesi bünyesinde koruma altındadır. Akkoyunlu döneminin çinili mimarlık örneği Zeynel Bey Türbesi, Artuklu Hamamı ve İmam Abdullah Zaviyesi gibi yapılar, modern koruma yöntemleriyle yeni konumlarına nakledilmiştir. Kanyon vadileri, göl kıyısındaki yürüyüş hatları ve nehir mirası, Hasankeyf'i bölge tarihini yerinde gözlemlemek isteyen araştırmacılar ve gezginler için değerli bir durak kılmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zeynel Bey Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Akkoyunlu hükümdarı Uzun Hasan'ın oğlu Zeynel Bey için 15. yüzyılda inşa edilen türbe, silindirik gövdesi ve firuze sırlı tuğla bezemeleriyle Anadolu'daki tek Akkoyunlu anıt mezarı örneğidir.",
+      "gorsel_arama_terimi": "Zeynel Bey Türbesi Hasankeyf",
+      "wikidata_qid": "Q8069941"
+    },
+    {
+      "ad": "Hasankeyf Kalesi ve Mağara Yerleşimi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dicle kıyısındaki dik kireçtaşı kayalıklar üzerine kurulu kale, Roma ve Artuklu dönemlerinden izler taşıyan kapıları, gizli su yolları ve yamaçlara oyulmuş binlerce mağara konutuyla geniş bir kaya mimarisi alanıdır.",
+      "gorsel_arama_terimi": "Hasankeyf Castle",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Artuklu Hamamı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Artuklu döneminde 12. ile 13. yüzyıl arasında inşa edilen ve özgün ısıtma sistemini barındıran yapı, taşınabilir kültür varlığı koruma projesi kapsamında Arkeopark sahasına nakledilmiştir.",
+      "gorsel_arama_terimi": "Hasankeyf Artuklu Hamamı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hasankeyf Arkeoloji Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Ilısu Barajı kurtarma kazılarından çıkarılan Paleolitik, Neolitik ve Orta Çağ buluntularını kronolojik düzende sergileyen kapsamlı bir bölge müzesidir.",
+      "gorsel_arama_terimi": "Hasankeyf Müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şam Böreği",
+      "aciklama": "İnce açılmış yufka içerisine kıyma, soğan ve baharat harcı konularak sac üzerinde pişirilen yarım ay biçiminde yöresel hamur aşı."
+    },
+    {
+      "ad": "Perde Pilavı",
+      "aciklama": "Özel bakır tencerede kekik, badem, tavuk eti ve baharatlı pirinç pilavının ince hamur kılıfı içinde fırınlanmasıyla hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Tandır Ekmeği",
+      "aciklama": "Kırsal alanda toprağa gömülü dikey taş fırınların iç çeperine yapıştırılarak yüksek ateşte pişirilen geleneksel yayvan ekmek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ve sonbahar dönemi (eylül-ekim), ılıman sıcaklık koşullarıyla açık hava gezileri için en uygun zamandır.",
+    "ulasim_notu": "Batman il merkezinden D370 kara yolu üzerinden güneydoğu yönünde yaklaşık kırk kilometrelik asfalt yol takip edilerek ulaşılır. Düzenli minibüs seferleri mevcuttur.",
+    "kulturel_ipucu": "Tarihi yapıların yeni Arkeopark alanındaki konumları açık arazide yayıldığından rahat tabanlı yürüyüş ayakkabıları ve güneş siperliği tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Zeynel Bey Türbesi",
+    "Hasankeyf Arkeopark",
+    "Hasankeyf Dicle Nehri"
+  ]
+}

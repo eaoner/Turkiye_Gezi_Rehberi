@@ -1,0 +1,64 @@
+{
+  "plaka": "80",
+  "il_adi": "Osmaniye",
+  "ilce_adi": "Bahçe",
+  "ilce_slug": "bahce",
+  "ilce_qid": "Q2672796",
+  "spot": "Amanos Dağları'nın kuzey geçidinde kurulan Bahçe, asırlık mimari mirası ve dağ boğazlarını çevreleyen serin vadileriyle Çukurova ile Güneydoğu arasında köprü kurar.",
+  "genel_bakis": "Bahçe, Çukurova düzlüklerinin sona erip Amanos Dağları'nın sarp yamaçlarına bağlandığı stratejik dağ geçidinde konumlanır. Tarih boyunca doğu ile batı arasındaki kervan yollarının ve askeri intikallerin kilit noktası olan ilçe, geçit vadilerinin sağladığı iklimsel geçiş sayesinde zengin bir bitki örtüsü ve akarsu ağı barındırır. İlçenin yerleşim dokusu, dağların serin havası ile Akdeniz ikliminin Akdeniz maki topluluklarını bir araya getirerek hem tarımsal çeşitlilik hem de geleneksel yaylacılık kültürünü yaşatır.\n\nİlçenin mimari simgelerinin başında Dulkadiroğulları ve Osmanlı dönemlerinin izlerini taşıyan anıtsal yapılar gelir. Merkezdeki tarihi dokuyu taçlandıran taş işçilikleri, çevredeki tepelere hakim gözetleme kuleleri ve asırlık çınar ağaçlarıyla çevrili su kaynakları Bahçe'nin karakteristik siluetini oluşturur. Dağ eteklerindeki temiz kaynak suları, derin vadiler ve kanyon oluşumları hem doğa yürüyüşçüleri hem de bölgenin dingin atmosferini solumak isteyenler için doğal duraklar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ağcabey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cumhuriyet Meydanı'nda yer alan caminin minaresi ve kargir temelleri Dulkadiroğulları dönemine, bugünkü yapısı ise 1809 tarihli Ağcabey onarımına dayanır. Taş işçiliği ve zarif minare mimarisi dikkat çeker.",
+      "gorsel_arama_terimi": "Bahçe Ağcabey Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağcabey Kümbeti",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İstasyon mevkisindeki tarihi mezarlık alanında bulunan sekizgen gövdeli türbe, kesme taş mimarisi ve piramidal külahıyla Dulkadiroğulları ile Osmanlı geçiş döneminin mezar anıtı geleneklerini yansıtır.",
+      "gorsel_arama_terimi": "Ağcabey Kümbeti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bahçe Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geçit boğazına hakim sarp bir tepe üzerine inşa edilen tahkimat, Roma ve Ortaçağ dönemlerinde kervan yollarını koruyan askeri bir karakol kalesi niteliği taşır. Sur kalıntıları ve geniş vadi manzarasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Bahçe Kalesi Osmaniye",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şifa Pınarı Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Amanos eteklerinden süzülen soğuk kaynak sularının etrafında şekillenen mesire yeri, ulu çınar ve ceviz ağaçlarının gölgesinde uzanan serin vadi tabanıyla ilçenin en bilinen dinlenme durağıdır.",
+      "gorsel_arama_terimi": "Bahçe Şifa Pınarı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tirşik Çorbası",
+      "aciklama": "Yabani pancar yapraklarının nohut, dövme buğday ve yoğurt mayasıyla fermantasyona bırakılmasının ardından uzun süre kaynatılmasıyla hazırlanan ekşimsi geleneksel çorba."
+    },
+    {
+      "ad": "Osmaniye Kömbesi",
+      "aciklama": "Özel baharat karışımı, un, süt ve susamla yoğrulup geleneksel kalıplarla şekil verilen ve fırında gevrek kıvama gelene dek pişirilen dayanıklı bayram çöreği."
+    },
+    {
+      "ad": "Toğga Çorbası",
+      "aciklama": "Dövme buğday, nohut ve süzme yoğurtla pişirilip üzerine dağ nanesi ve tereyağı gezdirilerek ılık veya soğuk servis edilen tescilli yöre lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ boğazlarının ılıklaştığı ve yayla yollarının açıldığı nisan-haziran ile sonbahar serinliğinin hissedildiği eylül-ekim ayları ziyaret için en elverişli zamanlardır.",
+    "ulasim_notu": "Osmaniye-Gaziantep D400 kara yolu ve Tarsus-Adana-Gaziantep (TAG) Otoyolu üzerinde yer alan ilçeye kara yolu ve demir yolu seferleriyle düzenli olarak ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki Ağcabey Kümbeti ile cami çevresindeki tarihi doku ziyaret edildikten sonra Amanos eteklerindeki su kaynakları ve kanyon rotaları keşfedilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bahçe Ağcabey Camii",
+    "Ağcabey Kümbeti",
+    "Bahçe Kalesi Osmaniye",
+    "Amanos Dağları Bahçe"
+  ]
+}

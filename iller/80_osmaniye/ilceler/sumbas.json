@@ -1,0 +1,64 @@
+{
+  "plaka": "80",
+  "il_adi": "Osmaniye",
+  "ilce_adi": "Sumbas",
+  "ilce_slug": "sumbas",
+  "ilce_qid": "Q119507897",
+  "spot": "Toros Dağları'nın güney yamaçlarında yer alan Sumbas; sarp kayalıklara kurulu kaleleri, gür ormanlarla çevrili yaylaları ve Kesiksuyu Çayı üzerindeki doğal şelalesiyle öne çıkar.",
+  "genel_bakis": "Osmaniye'nin kuzeybatısında, Çukurova havzası ile Orta Toroslar'ın birleştiği dağlık arazide konumlanan Sumbas, zengin orman örtüsü ve serin su kaynaklarıyla çevrilidir. Antik çağlardan itibaren Kilikya bölgesini dağ geçitlerine bağlayan stratejik kervan ve savunma yolları üzerinde yer alan ilçe, sarp tepelere inşa edilmiş Çem Kalesi ve Kalkan Kalesi gibi orta çağ tahkimatlarıyla geçmişin askeri mimarisini bugüne taşır. Bölgenin engebeli coğrafyası, hem doğa sporları hem de geleneksel yaylacılık kültürü için korunaklı bir yaşam alanı oluşturmuştur.\n\nİlçenin kırsal kesimlerinde asırlık sedir ve ardıç ağaçlarıyla çevrili Bağdaş Yaylası, yaz aylarında geleneksel yaşam tarzını sürdüren yaylacıların önemli duraklarındandır. Kesiksuyu Çayı üzerinde oluşan Şarlak Şelalesi ve Gafarlı Köyü'ndeki tarihi taş köprü, Sumbas'ın hem doğal hem de kültürel mirasını tamamlar. Akdeniz iklimi ile dağ ikliminin kesiştiği ilçe, sakin köy yerleşimleri ve doğal yürüyüş güzergahlarıyla keşfedilmeyi bekleyen bir rotadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şarlak Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Alibeyli Köyü sınırlarında Kesiksuyu Çayı üzerinde yer alan şelale, kayalık basamaklardan dökülen serin suları ve etrafındaki gür yeşil bitki örtüsüyle ilkbahar ve yaz aylarında yürüyüşçülerin sıkça ziyaret ettiği bir tabiat alanıdır.",
+      "gorsel_arama_terimi": "Şarlak Şelalesi Sumbas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çem Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Armağanlı Köyü yakınlarında, sarp bir tepe üzerinde yükselen orta çağ kalesi, stratejik gözetleme konumu ve kesme taştan savunma duvarı kalıntılarıyla Kilikya geçitlerini denetleyen askeri geçmişi yansıtır.",
+      "gorsel_arama_terimi": "Çem Kalesi Sumbas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bağdaş Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toroslar'ın eteklerinde, sedir ve ardıç ağaçlarıyla kaplı yüksek rakımlı yayla; ahşap ve taş mimarili yayla evleri, temiz su kaynakları ve geleneksel yaylacılık kültürüyle öne çıkar.",
+      "gorsel_arama_terimi": "Bağdaş Yaylası Sumbas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gafarlı Taş Köprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gafarlı Köyü sınırlarında Kesiksuyu Deresi üzerinde kesme taştan inşa edilen tek gözlü ve sivri kemerli tarihi köprü, Osmanlı dönemi taş işçiliğinin bölgedeki özgün örneklerindendir.",
+      "gorsel_arama_terimi": "Gafarlı Köprüsü Sumbas",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tirşik Çorbası",
+      "aciklama": "Yabani pancar bitkisinin yapraklarının nohut, dövme buğday ve yoğurt mayasıyla fermante edilerek uzun süre kaynatılmasıyla hazırlanan, ekşimsi lezzetiyle bilinen geleneksel çorba."
+    },
+    {
+      "ad": "Toğga Çorbası",
+      "aciklama": "Dövme buğday ve nohut ile koyu ayranın birlikte pişirilmesi, ardından taze nane ve tereyağı sosuyla lezzetlendirilmesiyle yapılan soğuk veya ılık tüketilen yöre çorbası."
+    },
+    {
+      "ad": "Osmaniye Kömbesi",
+      "aciklama": "Özel baharat karışımı, un, susam ve sütle yoğrulan hamurun taş fırınlarda yavaşça pişirilmesiyle yapılan, uzun süre bayatlamayan geleneksel kuru çörek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğal alanlar ve şelaleler için su debisinin arttığı nisan-mayıs ayları, yüksek kesimlerdeki yaylalar için ise haziran-eylül dönemi en verimlidir.",
+    "ulasim_notu": "Osmaniye il merkezine yaklaşık 60 kilometre mesafedeki ilçeye Kadirli üzerinden kara yolu ile ulaşılır; dağlık alanlar ve yaylalar için arazi aracı önerilir.",
+    "kulturel_ipucu": "Yörede her yıl ilkbahar aylarında doğadan toplanan tirşik otunun mayalanması ve pişirilmesi köklü bir mutfak geleneği olarak sürdürülmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Şarlak Şelalesi Sumbas",
+    "Çem Kalesi Sumbas",
+    "Bağdaş Yaylası Sumbas",
+    "Gafarlı Köprüsü Sumbas"
+  ]
+}

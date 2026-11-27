@@ -1,0 +1,55 @@
+{
+  "plaka": "80",
+  "il_adi": "Osmaniye",
+  "ilce_adi": "Toprakkale",
+  "ilce_slug": "toprakkale",
+  "ilce_qid": "Q2230001",
+  "spot": "Kilikya düzlüğünü Amanos geçitlerine bağlayan kavşak noktasında yükselen Toprakkale; bazalt tepe üzerindeki heybetli kalesi, bereketli Çukurova tarım alanları ve kervan yollarını denetleyen köklü tarihiyle öne çıkar.",
+  "genel_bakis": "Çukurova havzasının doğu ucunda yer alan Toprakkale, Akdeniz kıyı kuşağı ile Amanos Dağları arasındaki doğal geçiş koridorunun kilidini oluşturur. Tarih boyunca Adana Ovası'nı Güneydoğu Anadolu, Suriye ve Hatay düzlüklerine bağlayan kadim kervan ve askeri güzergâhların kesişim noktasında kurulmuş olması, ilçeye çağlar boyu stratejik bir önem kazandırmıştır. Çevresindeki geniş tarım alanları, kırmızı bereketli toprakları ve volkanik bazalt yükseltileri ilçenin belirgin coğrafi yapısını meydana getirir.\n\nİlçe merkezine adını veren ve bölgeye hâkim bir yükselti üzerinde konuşlanan Toprakkale Kalesi, Abbasi döneminden Memlûklere ve Osmanlı'ya uzanan köklü bir geçmişe sahiptir. Günümüzde Adana, Osmaniye ve İskenderun kara ve demir yolu akslarının birleştiği canlı bir ulaşım kavşağı niteliğini sürdüren ilçe; narenciye bahçeleri, zeytinlikleri ve geniş yer fıstığı tarlalarıyla Çukurova'nın üretken tarım mirasını bünyesinde yaşatır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Toprakkale Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Volkanik bir bazalt tepe üzerinde yükselen kale, Orta Çağ boyunca Çukurova ile Amanos geçitlerini kontrol altında tutmuştur. Silindirik burçları, tonozlu dehlizleri ve siyah taş işçiliğiyle Kilikya bölgesinin en etkileyici savunma yapılarından biridir.",
+      "gorsel_arama_terimi": "Toprakkale Kalesi Osmaniye",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kınış Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kınış Köyü yakınlarındaki doğal kayalık yükseltide yer alan gözetleme yapısıdır. Toprakkale Kalesi ile haberleşme sağlayan ve vadi geçişlerini denetleyen küçük ölçekli bir Orta Çağ ileri karakoludur.",
+      "gorsel_arama_terimi": "Kınış Kalesi Toprakkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Toprakkale İstasyonu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "20. yüzyıl başlarında inşa edilen ve bölgenin lojistik kavşak kimliğini yansıtan tarihi istasyon yerleşkesidir. Taş binaları ve demiryolu mirasıyla ilçenin ulaşım tarihindeki kilit rolünü belgeler.",
+      "gorsel_arama_terimi": "Toprakkale tren istasyonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tirşik Çorbası",
+      "aciklama": "Amanos eteklerinde toplanan yabani pancar yapraklarının yoğurt mayası, nohut ve dövme buğdayla fermente edilerek uzun süre pişirilmesiyle yapılan ekşili çorbadır."
+    },
+    {
+      "ad": "Osmaniye Yer Fıstığı",
+      "aciklama": "Toprakkale'nin verimli alüvyonlu topraklarında hasat edilen, yüksek yağ oranı ve kavrulmuş aromasıyla öne çıkan coğrafi işaretli tarım ürünüdür."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sac üzerinde taze açılıp pişirilen ince yufka ekmeğinin içerisine çökelek, tereyağı ve kavrulmuş soğan harcı konularak rulo şeklinde sarılan geleneksel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki aşırı sıcaklar yerine ilkbahar ve sonbahar ayları kale gezisi ve açık hava rotaları için en elverişli dönemdir.",
+    "ulasim_notu": "Osmaniye il merkezine yaklaşık 10 kilometre uzaklıktadır; D400 karayolu ve otoyol bağlantısıyla doğrudan ulaşılabilir.",
+    "kulturel_ipucu": "Toprakkale Kalesi surlarına çıkıldığında geniş Çukurova Ovası ve Amanos Dağları'nın panoramik manzarası izlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Toprakkale Kalesi Osmaniye",
+    "Toprakkale tren istasyonu"
+  ]
+}

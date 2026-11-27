@@ -1,0 +1,56 @@
+{
+  "plaka": "80",
+  "il_adi": "Osmaniye",
+  "ilce_adi": "Kadirli",
+  "ilce_slug": "kadirli",
+  "ilce_qid": "Q2184902",
+  "spot": "Çukurova'nın kuzeydoğu ucunda yer alan Kadirli, Karatepe-Aslantaş'ın Geç Hitit mirası, Roma döneminden kalan anıtsal mozaikleri ve köklü Çukurova kültürüyle öne çıkar.",
+  "genel_bakis": "Kadirli, Çukurova düzlüklerinin Toros Dağları'nın etekleriyle buluştuğu verimli bir coğrafyada konumlanır. Tarih boyunca Kilikya bölgesinin önemli geçiş hatlarından biri olan ilçe; Hitit, Roma, Bizans ve Osmanlı medeniyetlerinin bıraktığı katmanlı izleri taşır. Savrun Çayı vadisi boyunca uzanan verimli tarım arazileri, ilçenin hem ekonomik omurgasını oluşturmuş hem de yüzyıllar boyunca yerleşim sürekliliğini sağlamıştır.\n\nİlçenin en belirleyici kültürel mirası, Geç Hitit dönemine tarihlenen Karatepe-Aslantaş Açık Hava Müzesi ve çok katmanlı mimarisiyle dikkat çeken Ala Camii'dir. Ormanlık alanlarla çevrili Aslantaş Baraj Gölü kıyıları doğa yürüyüşü ve açık hava keşifleri için zengin olanaklar sunarken, ilçeye özgü gastronomi kültürü Çukurova geleneklerini yaşatmaya devam eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karatepe-Aslantaş Açık Hava Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Geç Hitit dönemine ait kale surları, bazalt kabartmalar ve Hitit hiyerogliflerinin çözülmesinde anahtar rol oynayan çift dilli kitabelerin sergilendiği Türkiye'nin ilk açık hava müzesidir.",
+      "gorsel_arama_terimi": "Karatepe Aslantas Open Air Museum",
+      "wikidata_qid": "Q1729352"
+    },
+    {
+      "ad": "Ala Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma döneminde tapınak ve manastır olarak inşa edilen, Bizans devrinde kiliseye ve Dulkadiroğulları Beyliği döneminde camiye dönüştürülen zemin mozaikli anıtsal bir yapıdır.",
+      "gorsel_arama_terimi": "Ala Camii Kadirli",
+      "wikidata_qid": "Q6073142"
+    },
+    {
+      "ad": "Karatepe-Aslantaş Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aslantaş Baraj Gölü kıyısında kızılçam ormanları ve meşe topluluklarıyla kaplı, zengin flora ile fauna çeşitliliğine ev sahipliği yapan geniş bir koruma alanıdır.",
+      "gorsel_arama_terimi": "Karatepe-Aslantaş National Park",
+      "wikidata_qid": "Q6368731"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tirşik Çorbası",
+      "aciklama": "Yaban pancarı yapraklarının yoğurt ve nohutla mayalanıp uzun süre kaynatılmasıyla hazırlanan, ekşimsi tada sahip geleneksel bir kış çorbasıdır."
+    },
+    {
+      "ad": "Kadirli Turpu",
+      "aciklama": "İlçenin verimli alüvyal topraklarında yetiştirilen, coğrafi işaret tescilli, sulu ve gevrek kırmızı turptur."
+    },
+    {
+      "ad": "Kömbe",
+      "aciklama": "Özel kömbe baharatı karışımı ile taş fırınlarda pişirilen, uzun süre tazeliğini koruyan geleneksel bir hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava müzesi ve millî park yürüyüşleri için hava sıcaklıklarının ılıman seyrettiği ilkbahar ve sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "Kadirli, Osmaniye il merkezine yaklaşık 45 kilometre mesafededir. İl merkezinden ve çevre ilçelerden düzenli karayolu seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Karatepe kilim dokumacılığı ilçenin yaşayan önemli el sanatlarındandır; bitkisel kök boyalarla renklendirilen yün dokumalar geleneksel motifleri yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Karatepe Aslantas",
+    "Ala Camii Kadirli",
+    "Karatepe-Aslantaş Millî Parkı"
+  ]
+}

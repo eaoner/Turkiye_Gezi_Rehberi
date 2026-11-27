@@ -1,0 +1,64 @@
+{
+  "plaka": "80",
+  "il_adi": "Osmaniye",
+  "ilce_adi": "Düziçi",
+  "ilce_slug": "duzici",
+  "ilce_qid": "Q15995620",
+  "spot": "Amanos Dağları'nın eteklerinde kurulu Düziçi, Haruniye Kalesi, şifalı kaplıcaları ve Sabun Çayı Şelalesi ile öne çıkan köklü bir Çukurova yerleşimidir.",
+  "genel_bakis": "Amanos Dağları'nın batı yamaçlarında bereketli ovanın başladığı noktada konumlanan Düziçi, zengin tarihi geçmişi ve coğrafi konumuyla öne çıkar. Antik dönemden itibaren Kilikya bölgesini doğuya bağlayan geçiş yolları üzerinde yer alan ilçe, Abbasiler döneminde Harun Reşid zamanında inşa ettirilen Haruniye Kalesi ile bölgenin kilit savunma merkezlerinden biri olmuştur. Asırlardır farklı medeniyetlerin izlerini taşıyan ilçe, günümüzde geniş tarım alanları, yemyeşil yaylaları ve su kaynaklarıyla Çukurova havzasının önemli duraklarından biridir.\n\nİlçe coğrafyası, dağlık arazi ile düz verimli ovanın birleştiği zengin bir topoğrafyaya sahiptir. Sabun Çayı'nın oluşturduğu doğal vadiler, debisi yüksek şelaleler ve şifalı yer altı kaynakları ilçenin tabiat varlıklarını zenginleştirir. Yaz aylarında serin havasıyla ilgi gören yüksek yaylalar, yerel Yörük kültürünün geleneksel yaşam tarzını ve yaylacılık mirasını yaşatır. Düziçi, zengin kültürel dokusu, anıtsal savunma yapıları ve doğal dinlenme alanlarıyla ziyaretçilerine dengeli bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Haruniye Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Abbasi Halifesi Harun Reşid tarafından sınır güvenliğini sağlamak amacıyla 8. yüzyıl sonlarında inşa ettirilen kale, sarp kayalıklar üzerine kurulmuştur. Çukurova ile Amanos geçitlerine hakim stratejik konumuyla dikkat çeken savunma yapısı, sonraki devirlerde Memlükler ve Osmanlılar tarafından da onarılarak kullanılmıştır.",
+      "gorsel_arama_terimi": "Haruniye Kalesi Düziçi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Haruniye Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Düziçi ilçe merkezine yakın konumda, vadinin tabanında kaynayan şifalı termal sularıyla bilinir. Kükürtlü ve kalsiyumlu zengin mineral yapısına sahip yer altı suları, bölgede yüzyıllardır geleneksel kaplıca kültürünün ve sağlık turizminin merkezi konumundadır.",
+      "gorsel_arama_terimi": "Haruniye Kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sabun Çayı Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Amanos Dağları'ndan beslenen berrak suların kayalık vadilerden dökülmesiyle oluşan Sabun Çayı Şelalesi, derin doğal havuzu ve çevresindeki zengin bitki örtüsüyle dikkat çeker. Vadi boyunca doğa yürüyüşü ve fotoğrafçılık için elverişli parkurlar barındırır.",
+      "gorsel_arama_terimi": "Sabun Çayı Şelalesi Düziçi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dumanlı Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Amanos Dağları üzerinde yer alan ve Düziçi havzasına tepeden bakan Dumanlı Yaylası, sedir ve köknar ormanlarıyla çevrilidir. Temiz dağ havası, seyir noktaları ve geleneksel yayla yerleşimleriyle özellikle ilkbahar ve yaz aylarında önemli bir doğa rotasıdır.",
+      "gorsel_arama_terimi": "Dumanlı Yaylası Düziçi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tirşik Çorbası",
+      "aciklama": "Yaban pancarı yapraklarının fermantasyon sürecinden geçirilip nohut ve yarma ile uzun süre kaynatılmasıyla hazırlanan, ekşimsi tada sahip geleneksel bir şifa çorbasıdır."
+    },
+    {
+      "ad": "Osmaniye Kömbesi",
+      "aciklama": "Özel kömbe baharatları karışımı, un ve susam ile hazırlanıp taş fırınlarda kurabiye kıvamında pişirilen, uzun süre tazeliğini koruyan bayram ikramlığıdır."
+    },
+    {
+      "ad": "Toğga Çorbası",
+      "aciklama": "Dövme buğday, yoğurt, nohut ve taze nane ya da dağ kekiği ile pişirilen, hem ılık hem soğuk olarak tüketilebilen yöresel bir yayla çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbahar dönemi, ılıman hava ve doğa rotalarının canlılığı sayesinde geziler için en uygun zamandır.",
+    "ulasim_notu": "Osmaniye il merkezine yaklaşık 30 kilometre uzaklıkta bulunan ilçeye karayolu ile düzenli minibüs seferleri ve özel araçla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "İlçede köklü Haruniye tarihi mirası ve Yörük yaylacılık kültürü iç içedir; yöresel pazarlarda yer fıstığı ürünleri yaygındır."
+  },
+  "gorsel_arama_terimleri": [
+    "Haruniye Kalesi",
+    "Sabun Çayı Şelalesi",
+    "Düziçi Haruniye",
+    "Amanos Dağları Düziçi"
+  ]
+}

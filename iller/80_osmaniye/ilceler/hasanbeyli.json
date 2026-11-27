@@ -1,0 +1,55 @@
+{
+  "plaka": "80",
+  "il_adi": "Osmaniye",
+  "ilce_adi": "Hasanbeyli",
+  "ilce_slug": "hasanbeyli",
+  "ilce_qid": "Q2218236",
+  "spot": "Amanos Dağları'nın serin yamaçlarında kurulu Hasanbeyli; asırlık çınar ve pınarlarla çevrili yaylaları, stratejik dağ geçitlerini koruyan tarihi kaleleri ve zengin meyve bahçeleriyle öne çıkar.",
+  "genel_bakis": "Amanos (Nur) Dağları'nın batı yamaçlarında konumlanan Hasanbeyli, Akdeniz iklimi ile dağ karasallığının kesiştiği yüksek rakımlı bir coğrafyada yer alır. Çukurova havzasını Doğu Anadolu ve Suriye düzlüklerine bağlayan kadim geçit hatları üzerinde bulunması, ilçeyi tarih boyunca askeri ve ticari güzergâhların stratejik bir kontrol noktası haline getirmiştir. Dik ve ormanlık vadiler boyunca uzanan yerleşim, temiz hava akımları, gür su pınarları ve zengin meşe ve çam topluluklarıyla çevrilidir.\n\nYaz aylarında çevre ovalardan gelenlerin sığındığı köklü bir yaylacılık kültürüne sahip olan ilçe; bağcılık, kiraz, vişne ve ceviz yetiştiriciliğiyle tanınır. Karadeniz ormanlarını andıran zengin bitki örtüsü ve kanyon benzeri vadi tabanları, doğa yürüyüşü ve kır gezileri için elverişli doğal parkurlar sunar. Geleneksel kâgir taş evleri ve geçmiş yüzyıllardan günümüze ulaşan kale kalıntıları, Hasanbeyli'nin sarp doğası ile bütünleşen sakin dağ yerleşimi kimliğini belirler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Almanpınarı Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda, yaklaşık 800 metre rakımda yer alan yayla, bağlar ve gür orman dokusuyla çevrilidir. Tarihi su kaynağı etrafında şekillenen alan, yaz aylarında serin havası ve su başı piknik noktalarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Almanpınarı Yaylası Hasanbeyli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karafenk Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Amanos Dağları'nın sarp yamaçlarında, 1180 metre rakımlı dağ geçidinde yer alan gözetleme kalesidir. Koyu renkli moloz taşlardan inşa edilen yapı, Orta Çağ döneminde kervan yollarını ve vadi geçişlerini denetleyen stratejik bir karakol niteliğindedir.",
+      "gorsel_arama_terimi": "Karafenk Kalesi Osmaniye",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hasanbeyli Tarihi Taş Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Cumhuriyet Mahallesi çevresinde korunan, 20. yüzyıl başlarına tarihlenen kâgir konutlardır. Kaba yontu ve moloz taş duvarları, siyah-beyaz kesme taş kemerli giriş kapılarıyla geleneksel dağ yerleşimi sivil mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Hasanbeyli tarihi evleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tirşik Çorbası",
+      "aciklama": "Amanos yamaçlarında yetişen yabani pancar yapraklarının nohut, buğday ve yoğurt mayasıyla fermente edilerek uzun süre pişirilmesiyle hazırlanan geleneksel ekşili kış çorbasıdır."
+    },
+    {
+      "ad": "Osmaniye Kömbesi",
+      "aciklama": "Özel baharat karışımı, susam ve sütle yoğrulan sert hamurun taş fırınlarda nar gibi kızartılmasıyla yapılan, uzun süre bayatlamayan geleneksel bayram çöreğidir."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda taze pişirilen ince bazlamanın içerisine çökelek, kavrulmuş soğan ve tereyağı harcının sarılmasıyla sıcak tüketilen pratik bir yayla yiyeceğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla havasının ferahlatıcı olduğu mayıs ile ekim ayları arasındaki dönem, doğa yürüyüşleri ve vadi rotaları için en elverişli zamandır.",
+    "ulasim_notu": "Osmaniye kent merkezine yaklaşık 35 kilometre mesafede olup, D400 karayolundan ayrılan virajlı dağ yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yaz aylarında açılan bağ ve bahçelerden taze dağ kirazı, vişne ve yerel yayla balı temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Almanpınarı Yaylası Hasanbeyli",
+    "Karafenk Kalesi Osmaniye"
+  ]
+}

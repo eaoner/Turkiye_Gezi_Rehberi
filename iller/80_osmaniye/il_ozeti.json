@@ -1,0 +1,74 @@
+{
+  "plaka": "80",
+  "il_adi": "Osmaniye",
+  "il_slug": "osmaniye",
+  "il_qid": "Q281206",
+  "bolge": "Akdeniz",
+  "kapak_baslik": "Kaleler ve Mozaikler Kavşağı",
+  "kapak_alt_baslik": "Çukurova'nın doğusunda Geç Hitit mirası, heybetli kaleler ve zengin yayla kültürü",
+  "kapak_gorsel_sorgulari": [
+    "Karatepe Aslantas Acik Hava Muzesi",
+    "Kastabala Antik Kenti",
+    "Toprakkale Kalesi",
+    "Haruniye Kalesi"
+  ],
+  "editoryal_giris": "Çukurova'nın doğu ucunda, Amanos Dağları'nın eteklerine yaslanan Osmaniye, tarih boyunca Anadolu ile Ortadoğu arasındaki geçiş güzergâhlarını denetleyen stratejik bir kavşak noktası olmuştur. Ceyhan Nehri'nin suladığı bereketli ovaları çevreleyen dik tepeler; Toprakkale, Kastabala ve Haruniye gibi görkemli tahkimatlarla donatılarak bölgeye kaleler kenti unvanını kazandırmıştır. Tarihsel katmanları Geç Hitit krallıklarından Roma ve Osmanlı dönemlerine kadar uzanan bu kadim coğrafya, savunma mimarisinin yanı sıra zengin bir kültürel sürekliliği de barındırır.\n\nKaratepe-Aslantaş Açık Hava Müzesi'ndeki çift dilli hiyeroglif yazıtlar ve taş kabartmalar, Akdeniz havzasının en kıymetli arkeolojik mirasları arasında yer alır. Asırlar boyunca Yörük boylarının göç yollarına tanıklık eden Amanos yaylaları, serin pınarları ve zengin orman örtüsüyle kentin doğal yaşamını şekillendirir. Geleneksel Çukurova lezzetleriyle harmanlanan Osmaniye mutfağı ise yer fıstığı, tirşik ve kömbe gibi özgün tatlarla ziyaretçilerine derinlikli bir gastronomi mirası sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Çukurova havzasının doğusunda yer alan ilde Akdeniz iklimi egemendir; ovalarda yazlar sıcak ve kurak geçerken, Amanos Dağları'na doğru yükseldikçe ormanlık ve serin yayla iklimi görülür.",
+    "en_iyi_mevsim": "Arkeolojik alanlar ve kaleler için ilkbahar ile sonbahar; dağ yaylaları için yaz ayları en uygun zamandır.",
+    "ulasim_mantigi": "Adana ve Gaziantep otoyol hattı üzerinde kavşak konumundadır; demiryolu bağlantısı ve çevre havalimanları üzerinden karayoluyla rahatça erişilir.",
+    "one_cikan_kimlik": [
+      "Karatepe-Aslantaş Geç Hitit mirası",
+      "Kastabala ve Çukurova kaleleri",
+      "Amanos Dağları yayla kültürü",
+      "Osmaniye yer fıstığı tarımı"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Geç Hitit Mirası ve Millî Park Rotası",
+      "duraklar": [
+        "Karatepe-Aslantaş Açık Hava Müzesi",
+        "Karatepe-Aslantaş Millî Parkı",
+        "Kadirli Ala Camii",
+        "Sumbas Çem Kalesi"
+      ],
+      "aciklama": "Günün ilk yarısında Aslantaş Baraj Gölü kıyısındaki açık hava müzesinde çift dilli Geç Hitit yazıtları ve bazalt kabartmalar incelenir. Ardından millî parkın fıstık çamı ormanları ve göl manzaraları eşliğinde Kadirli ilçe merkezine geçilerek Roma döneminden camiye dönüştürülen anıtsal Ala Camii ziyaret edilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Tarihi Kaleler ve Antik Kentler",
+      "duraklar": [
+        "Toprakkale Kalesi",
+        "Kastabala Antik Kenti",
+        "Karaçay Şelalesi",
+        "Haruniye Kalesi"
+      ],
+      "aciklama": "Ova geçidini denetleyen yığma tepe üzerindeki siyah bazalt taşlı Toprakkale Kalesi ile başlayan güzergâh, sütunlu caddesi ve tiyatrosu korunan Kastabala Antik Kenti ile sürer. Öğleden sonra Karaçay mesire alanının doğal kanyon dokusu görüldükten sonra Düziçi sırtlarındaki Abbasi dönemi yapısı Haruniye Kalesi'ne ulaşılır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Osmaniye Yer Fıstığı",
+      "aciklama": "Kentin verimli ovalarında yetiştirilen, coğrafi işaret tescilli, kavrulmuş veya şekerleme olarak tüketilen karakteristik tarım ürünü."
+    },
+    {
+      "ad": "Tirşik Çorbası",
+      "aciklama": "Yaban pancarı yapraklarının yoğurt ve yarma ile uzun süre mayalandırılıp pişirilmesiyle hazırlanan ekşimsi geleneksel çorba."
+    },
+    {
+      "ad": "Osmaniye Kömbesi",
+      "aciklama": "Özel baharat karışımı, un ve süt ile yoğrularak taş fırınlarda nar gibi kızartılan, uzun süre bayatlamayan bayram çöreği."
+    },
+    {
+      "ad": "Toğga Çorbası",
+      "aciklama": "Süzme yoğurt, dövme buğday, nohut ve taze nane ile pişirilen, hem sıcak hem soğuk içilebilen ferahlatıcı yöresel lezzet."
+    },
+    {
+      "ad": "Kadirli Turpu",
+      "aciklama": "Çukurova'nın alüvyonlu topraklarında yetiştirilen, kış sofralarının vazgeçilmezi olan gevrek ve sulu kırmızı turp."
+    }
+  ],
+  "editoryal_not": "Osmaniye, doğa yürüyüşü rotaları ve arkeoloji tutkunları için zengin seçenekler sunar. Yaz aylarında ova sıcağından kaçmak için Zorkun Yaylası rotası değerlendirilebilir."
+}

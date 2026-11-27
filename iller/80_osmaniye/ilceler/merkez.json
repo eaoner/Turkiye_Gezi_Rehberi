@@ -1,0 +1,68 @@
+{
+  "plaka": "80",
+  "il_adi": "Osmaniye",
+  "ilce_adi": "Osmaniye (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2519013",
+  "spot": "Amanos Dağları'nın eteklerinde Çukurova'nın doğu kapısını oluşturan Osmaniye Merkez, zengin kaleleri, serin yaylaları ve köklü Çukurova kültürüyle öne çıkar.",
+  "genel_bakis": "Osmaniye Merkez ilçesi, Çukurova düzlüğünün doğu ucunda, heybetli Amanos Dağları'nın batı yamaçlarına yaslanan stratejik konumuyla tarih boyunca Anadolu'yu Suriye ve Mezopotamya'ya bağlayan ana geçitlerin denetim noktası olmuştur. Bölgedeki yerleşim izleri antik dönemlere kadar uzanırken, kentin coğrafi konumu savunma amaçlı kalelerin ve gözetleme kulelerinin yükselmesine zemin hazırlamıştır. Cebelibereket sancağının mirasını taşıyan ilçe, verimli alüvyal toprakları ve dağlık arka bahçesiyle belirgin bir Akdeniz-Toros karakteri sergiler.\n\nİlçe coğrafyası ova tabanındaki tarım arazilerinden dik yamaçlarla yükselen serin yayla düzlüklerine kadar uzanan zengin bir biyolojik çeşitliliğe sahiptir. Yaz aylarında ovadan yaylalara göç eden yerel halkın oluşturduğu yaylacılık kültürü, merkez ilçenin yaşam ritmini doğrudan etkiler. Karaçay Deresi ve vadisinin oluşturduğu doğal koridor, kentin hemen yanı başında doğa yürüyüşleri ve dinlenme imkanı sunarken zengin Yörük-Türkmen folkloru günlük hayatın her köşesinde canlılığını korur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Toprakkale Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Hitit döneminden itibaren kullanılan ve Kilikya bölgesinin en stratejik kavşaklarından birinde yer alan kale, Orta Çağ'da Abbasi Halifesi Harun Reşid zamanında siyah bazalt taşlarla tahkim edilmiştir.",
+      "gorsel_arama_terimi": "Toprakkale Castle Osmaniye",
+      "wikidata_qid": "Q7824855"
+    },
+    {
+      "ad": "Karaçay Şelalesi ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Merkez ilçe sınırlarında dik kayalık vadilerin arasından süzülen Karaçay Şelalesi, Amanos Dağları'ndan beslenen soğuk suları ve etrafındaki zengin maki topluluklarıyla doğa yürüyüşü rotaları sunar.",
+      "gorsel_arama_terimi": "Osmaniye Karaçay Şelalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zorkun Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Amanos Dağları'nın yüksek sırtlarında çam ve sedir ormanlarıyla çevrili Zorkun Yaylası, geleneksel ahşap yayla evleri ve yaz aylarında canlanan köklü yaylacılık geleneğiyle ilçenin en önemli dağlık yaşam alanıdır.",
+      "gorsel_arama_terimi": "Zorkun Yaylası Osmaniye",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Osmaniye Kent Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Geleneksel Çukurova mimarisini yansıtan taş binasında hizmet veren müze, Çukurova ve Amanoslar çevresindeki Yörük yaşamını, tarım aletlerini, geleneksel zanaatları ve etnografik mirası belgeler.",
+      "gorsel_arama_terimi": "Osmaniye Kent Müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tirşik Çorbası",
+      "aciklama": "Yaban pancarı veya yılan yastığı olarak bilinen otun ince kıyılarak yoğurt, un ve nohutla fermantasyona bırakılması sonucu pişirilen, ekşimsi lezzetiyle kış aylarında tüketilen geleneksel bir yemektir."
+    },
+    {
+      "ad": "Osmaniye Yer Fıstığı",
+      "aciklama": "Bölgenin zengin alüvyal topraklarında yetişen ve coğrafi işaret tescili bulunan yer fıstığı, hem kavrulmuş kuruyemiş hem de ezme ve tatlı yapımında temel malzeme olarak kullanılır."
+    },
+    {
+      "ad": "Toğga Çorbası",
+      "aciklama": "Dövme buğday, nohut ve süzme yoğurtla hazırlanan, üzerine taze nane ve tereyağı kızdırılarak servis edilen ferahlatıcı yöresel bir çorbadır."
+    },
+    {
+      "ad": "Osmaniye Kömbesi",
+      "aciklama": "Yöreye özgü baharat karışımı, süt, tereyağı ve susamla yoğrulan hamurun özel ahşap kalıplarla şekillendirilip fırınlanmasıyla yapılan dayanıklı bir unlu mamuldür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbahar dönemi dağ ve vadi yürüyüşleri için en uygun zamandır; yaz aylarında ise Amanosların yaylaları tercih edilir.",
+    "ulasim_notu": "İlçe, Adana ve Gaziantep'i bağlayan D400 ve otoyol güzergahı üzerinde yer alır; merkezden yaylalara ve kalelere düzenli kara yolu bağlantısı mevcuttur.",
+    "kulturel_ipucu": "Bölgedeki yerel dokuyu anlamak için zengin fıstık hasadı dönemi ile yaylalarda süregelen geleneksel yaz göçü alışkanlıkları yakından gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Osmaniye",
+    "Toprakkale Castle Osmaniye",
+    "Zorkun Yaylası Osmaniye",
+    "Osmaniye Kent Müzesi"
+  ]
+}

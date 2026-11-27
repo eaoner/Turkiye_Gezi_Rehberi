@@ -1,0 +1,79 @@
+{
+  "plaka": "79",
+  "il_adi": "Kilis",
+  "il_slug": "kilis",
+  "il_qid": "Q128978",
+  "bolge": "Güneydoğu Anadolu",
+  "kapak_baslik": "Zeytin Ağaçlarının ve Kadim Höyüklerin Gölgesinde",
+  "kapak_alt_baslik": "Bereketli Hilal'in kuzey ucunda binlerce yıllık tarih ve zengin mutfak kültürü",
+  "kapak_gorsel_sorgulari": [
+    "Ravanda Kalesi",
+    "Kilis Ulu Camii",
+    "Oylum Höyük",
+    "Kilis tarihi taş evleri"
+  ],
+  "editoryal_giris": "Bereketli Hilal topraklarının kuzey ucunda yer alan Kilis, köklü geçmişi ve kendine has mimari dokusuyla Güneydoğu Anadolu ile Akdeniz coğrafyasının kesişim noktasında yükselir. Asırlar boyu farklı medeniyetlere ev sahipliği yapmış olan kent, tarih boyunca kervan yollarının kavşağında önemli bir ticaret ve kültür merkezi olmuştur. Geleneksel taş işçiliğinin en zarif örneklerini yansıtan dar sokakları, tonozlu kabaltıları ve avlulu konakları, geçmişin gündelik yaşam kültürünü günümüze taşır. Şehrin dört bir yanına yayılan camiler, hanlar ve hamamlar, Kilis'in yüzyıllar boyunca koruduğu anıtsal silüetini gözler önüne serer.\n\nKentin coğrafi kimliğini şekillendiren en belirleyici unsurlardan biri, dalgalı tepeleri süsleyen asırlık zeytin bahçeleridir. Mezopotamya ovasının başladığı verimli topraklarda binlerce yıldır süregelen zeytin tarımı ve bağcılık, kentin zengin gastronomi kültürünün temelini oluşturur. Oylum Höyük'ün bin yıllara meydan okuyan arkeolojik katmanlarından Ravanda Kalesi'nin sarp kayalıklarına kadar uzanan Kilis, köklü tarihi mirası ve sakin gündelik ritmiyle Güneydoğu'nun özgün keşif rotalarından birini sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Güneydoğu Anadolu ile Akdeniz geçiş kuşağında dalgalı platolar ve verimli ovalar; yazları sıcak ve kurak, kışları ılık ve yağışlı Akdeniz-karasal geçiş iklimi.",
+    "en_iyi_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-kasım) ayları ılıman hava koşullarıyla seyahat için en uygundur.",
+    "ulasim_mantigi": "Gaziantep Havalimanı üzerinden yaklaşık 45 dakikalık karayolu bağlantısıyla veya bölge karayolu ağıyla kolayca ulaşılır; il içi ulaşım minibüs ve araç kiralama ile sağlanır.",
+    "one_cikan_kimlik": [
+      "Zeytin ve Zeytinyağı Kültürü",
+      "Geleneksel Kabaltı Mimarisi",
+      "Oylum Höyük ve Arkeolojik Miras",
+      "Özgün Güneydoğu Gastronomisi"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Anıtsal Yapılar",
+      "duraklar": [
+        "Kilis Ulu Camii",
+        "Tekye Camii",
+        "Neşet Efendi Konağı",
+        "Tarihi Paşa Hamamı",
+        "Eski Kilis Sokakları ve Kabaltılar"
+      ],
+      "aciklama": "Günün ilk yarısında Kilis'in anıtsal dini yapıları olan Ulu Camii ve Tekye Camii ziyaret edilir. Ardından geleneksel taş işçiliğini yansıtan Neşet Efendi Konağı ve Paşa Hamamı çevresindeki sokak dokusu keşfedilir, kabaltıların altından geçen taş döşeli yollarda yürüyüş yapılır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Tarih Öncesi Miras ve Savunma Hatları",
+      "duraklar": [
+        "Oylum Höyük",
+        "Ravanda Kalesi",
+        "Söğütlüdere",
+        "Hisar Çamlığı Tabiat Parkı"
+      ],
+      "aciklama": "Tunç Çağı'na uzanan geçmişiyle bölgenin en büyük höyüklerinden Oylum Höyük'ün arkeolojik mirası incelenir. Polateli yönünde sarp kayalık tepeye kurulu Ravanda Kalesi'ne çıkılarak Afrin Vadisi izlenir; günün kalanı doğayla iç içe dinlenme alanlarında tamamlanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Kilis Tavası",
+      "aciklama": "Zırhla çekilmiş koyun kıymasının biber, sarımsak ve baharatlarla yoğrularak tepsiye yayılması ve fırında pişirilmesiyle hazırlanan kentin tescilli ana yemeğidir."
+    },
+    {
+      "ad": "Cennet Çamuru",
+      "aciklama": "Kadaifin tereyağıyla kavrulup şerbet ve bol Antep fıstığı ile buluşturularak kaymak eşliğinde sunulduğu köklü bir tatlıdır."
+    },
+    {
+      "ad": "Oruk",
+      "aciklama": "İnce bulgur, kıyma ve baharat harcının yoğrulup fırında veya tepside pişirilmesiyle yapılan yöreye özgü içli köfte çeşididir."
+    },
+    {
+      "ad": "Şıhıl Mahşi",
+      "aciklama": "Dolmalık kabakların içinin oyulup kıymalı ve nohutlu harçla doldurularak fırınlandığı, üzerine yoğurt dökülerek servis edilen geleneksel yemektir."
+    },
+    {
+      "ad": "Ekşili Malhıta",
+      "aciklama": "Kırmızı mercimek, dövme ve sumak ekşisi ile pişirilip üzerine sarımsaklı nane gezdirilen doyurucu yöresel çorbadır."
+    },
+    {
+      "ad": "Gerebiç",
+      "aciklama": "İrmikli hamurun içerisine ceviz veya fıstık konularak pişirilen ve çöven otu kökünden elde edilen beyaz köpükle sunulan geleneksel kurabiyedir."
+    }
+  ],
+  "editoryal_not": "Kilis'in geleneksel kent dokusu küçük bir alanda toplandığı için merkez yürüyerek rahatlıkla gezilebilir; kırsal miras alanlarına ulaşım için araç kullanımı planlanmalıdır."
+}

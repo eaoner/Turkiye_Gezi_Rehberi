@@ -1,0 +1,64 @@
+{
+  "plaka": "79",
+  "il_adi": "Kilis",
+  "ilce_adi": "Elbeyli",
+  "ilce_slug": "elbeyli",
+  "ilce_qid": "Q117219217",
+  "spot": "Güneydoğu Anadolu'nun bereketli topraklarında kadim höyükleri, asırlık zeytinlikleri ve tarihi Mercidabık Ovası ile öne çıkan sınır ilçesi.",
+  "genel_bakis": "Elbeyli, Kilis il merkezinin doğusunda, Suriye sınır hattı boyunca uzanan verimli düzlüklerin üzerinde yer alır. Tarih boyunca Mezopotamya ile Akdeniz havzası arasındaki ticari ve askeri geçiş güzergâhında bulunan ilçe, özellikle Osmanlı İmparatorluğu'nun Ortadoğu hâkimiyetini başlatan 1516 tarihli Mercidabık Muharebesi'ne tanıklık etmiş coğrafyasıyla bilinir. Bölgenin hafif dalgalı topoğrafyası ve alüvyal toprakları, Tunç Çağı'ndan Demir Çağı'na kadar uzanan çok sayıda tescilli höyüğe ev sahipliği yapar.\n\nİlçenin iktisadi ve kültürel dokusunu geniş zeytin bahçeleri, fıstık ağaçları ve bağcılık faaliyetleri belirler. Kırsal mimaride geleneksel Güneydoğu taş işçiliğinin yalın örnekleri gözlemlenirken, kırsal yerleşimler tarımsal üretimin ritmine göre şekillenmiştir. Sessiz ve dingin bir vaha niteliğindeki geniş tarlalar, yüzlerce yıllık zeytin ağaçları ve arkeolojik tepecikler, Elbeyli'yi tarihsel derinliği açık havada hissettiren özgün bir sınır durağı haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mercidabık Tarihi Ovası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Osmanlı Padişahı Yavuz Sultan Selim komutasındaki ordu ile Memlük Sultanlığı arasında 1516 yılında gerçekleşen dönüm noktası niteliğindeki muharebenin yaşandığı geniş ova sahasıdır. Düz ve açık arazisiyle tarihi askeri harekâtın ölçeğini gözler önüne seren alan, ilçenin geçmişteki stratejik önemini simgeler.",
+      "gorsel_arama_terimi": "Mercidabık Kilis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Elbeyli Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe yerleşiminin hemen yakınında yükselen ve tescilli arkeolojik sit alanı olan höyük, yüzey araştırmalarında tespit edilen seramik ve taş buluntularıyla bölgenin Neolitik ve Tunç Çağı'na uzanan ilk yerleşik dönemlerine ışık tutar.",
+      "gorsel_arama_terimi": "Elbeyli Höyüğü Kilis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kumsurun Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Geçerli Köyü sınırları içerisinde konumlanan tescilli tepe yerleşimidir. İlk Tunç Çağı'ndan itibaren iskân gördüğü bilinen höyük, kadim tarım topluluklarının Verimli Hilal hattındaki kadim yerleşim katmanlarını yansıtır.",
+      "gorsel_arama_terimi": "Geçerli Höyük Kilis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Elbeyli Zeytinlikleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe genelindeki kırsal yamaçlara yayılan ve asırlık gövdeleriyle dikkat çeken zeytin bahçeleri, bölgenin köklü tarımsal mirasını simgeler. Yağlık zeytin üretiminin geleneksel yöntemlerle sürdürüldüğü bu alanlar doğal bir peyzaj oluşturur.",
+      "gorsel_arama_terimi": "Kilis zeytin bahçeleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kilis Tavası",
+      "aciklama": "Zırhla ince çekilmiş koyun kıymasının biber ve sarımsakla yoğrularak tepsiye yayılması ve taş fırında közlenmiş sebzeler eşliğinde pişirilmesiyle hazırlanan yöresel fırın yemeği."
+    },
+    {
+      "ad": "Oruk",
+      "aciklama": "İnce bulgurlu hamurun yağsız kıymayla yoğrulup iç harçla doldurulduktan sonra fırında veya tepside pişirildiği, Kilis mutfağına özgü geleneksel içli köfte çeşidi."
+    },
+    {
+      "ad": "Şıhıl Mahşi",
+      "aciklama": "Küçük kabakların içi oyulup kıymalı ve nohutlu harçla doldurularak fırınlandığı, üzerine sarımsaklı süzme yoğurt dökülerek servis edilen klasik yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbahar dönemi, ılıman hava şartları ve zeytin hasadı dönemi sayesinde bölgeyi keşfetmek için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Kilis il merkezine yaklaşık 35 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla düzenli toplu taşıma araçları veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yörede sonbahar aylarında başlayan geleneksel zeytin hasadı ve zeytinyağı sıkım süreci, yerel kırsal kültürün gündelik yaşamına tanıklık etmek için zengin bir deneyim sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Kilis zeytinlikleri",
+    "Mercidabık ovası",
+    "Elbeyli Kilis",
+    "Kilis kırsalı"
+  ]
+}

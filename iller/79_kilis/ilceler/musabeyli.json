@@ -1,0 +1,64 @@
+{
+  "plaka": "79",
+  "il_adi": "Kilis",
+  "ilce_adi": "Musabeyli",
+  "ilce_slug": "musabeyli",
+  "ilce_qid": "Q117230975",
+  "spot": "Güneydoğu Anadolu ile Akdeniz geçiş kuşağında kadim höyükleri, engebeli zeytin vadileri ve dingin göletleriyle öne çıkan kırsal ilçe.",
+  "genel_bakis": "Musabeyli, Kilis il merkezinin kuzeybatısında, Kurt Dağları'nın doğu eteklerindeki dalgalı platolar ve vadiler üzerinde yer alır. Coğrafi konumu itibarıyla Akdeniz ardı dağlık alanları ile Güneydoğu Anadolu düzlükleri arasında doğal bir geçiş hattı oluşturan ilçe, tarih öncesi çağlardan bu yana yerleşime sahne olmuştur. İlçe merkezinin ve çevre köylerin üzerinde kurulduğu tescilli arkeolojik höyükler, bölgenin Tunç ve Demir çağlarından Roma dönemine kadar uzanan kesintisiz iskân geçmişini somutlaştırır.\n\nİlçenin kırsal kimliğini engebeli araziler boyunca teraslanan asırlık zeytinlikler, geleneksel bağlar ve tarımsal üretimi besleyen su kaynakları belirler. Doğal vadiler arasına kurulan göletler çevresinde oluşan sulak peyzaj, yerel ekosisteme hayat verir. Sessiz köy dokuları, taş mimari örnekleri ve dağ eteklerine yayılan zeytin ağaçları, Musabeyli'yi kadim tarım kültürünün açık havada gözlemlenebildiği huzurlu bir rota haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Murat Höyük (Murathöyüğü)",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçeye bağlı Murathöyüğü yerleşiminde bulunan tescilli arkeolojik sit alanıdır. Yüzey araştırmalarında Tunç Çağı ve Demir Çağı yerleşim katmanlarına ait seramik ile taş buluntular tespit edilmiş olup kadim tarım topluluklarının bölgedeki ilk izlerini barındırır.",
+      "gorsel_arama_terimi": "Murathöyüğü Kilis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Üçpınar Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Musabeyli'ye bağlı Üçpınar Köyü yakınlarında konumlanan gölet, çevresindeki ağaçlık alanlar ve doğal yürüyüş güzergâhlarıyla bölgenin en dingin açık alan dinlenme sahalarından biridir. Kuş türleri ve kırsal bitki örtüsü için doğal bir yaşam alanıdır.",
+      "gorsel_arama_terimi": "Üçpınar Göleti Kilis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Musabeyli Balıklı Barajı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe topraklarında tarımsal sulama amacıyla oluşturulan baraj gölü, engebeli tepe eteklerinde geniş su aynasıyla etkileyici bir kırsal peyzaj meydana getirir. Çevresindeki doğal topoğrafya yürüyüş ve seyir imkânı sunar.",
+      "gorsel_arama_terimi": "Musabeyli Barajı Kilis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Belentepe Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Musabeyli sınırları içerisinde yer alan tescilli arkeolojik tepe yerleşimidir. Bölgenin antik devirlerdeki stratejik gözetleme ve iskân noktalarından biri olup yüzey katmanlarında antik dönem yaşam izlerini yansıtır.",
+      "gorsel_arama_terimi": "Belentepe Höyük Kilis",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kilis Tavası",
+      "aciklama": "Zırhla kıyılmış koyun etinin taze biber, sarımsak ve baharatla yoğrularak tepsiye serilmesi ve fırında sebzelerle közlenmesiyle hazırlanan meşhur et yemeği."
+    },
+    {
+      "ad": "Ekşili Malhıta",
+      "aciklama": "Kırmızı mercimek, dövülmüş sarımsak ve nane ile hazırlanan, bölgeye özgü sumak ekşisiyle tatlandırılan geleneksel kırsal çorba."
+    },
+    {
+      "ad": "Cennet Çamuru",
+      "aciklama": "Tel kadayıfın tereyağı ve şerbetle kıvam alana dek kavrulması, ardından bol dövülmüş Antep fıstığı ve kaymakla sunulmasıyla yapılan Kilis tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar dönemi ve zeytin hasadının yapıldığı sonbahar ayları, ılıman hava şartlarıyla ilçeyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Kilis il merkezine yaklaşık 33 kilometre mesafede yer alan ilçeye kara yolu bağlantısıyla özel araçla veya yerel servislerle rahatça ulaşılır.",
+    "kulturel_ipucu": "İlçenin temel geçim kaynağı olan zeytincilik faaliyetleri ve bağ bozumu zamanı, kırsal yaşamın köklü geleneklerine yakından tanıklık etme fırsatı sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Kilis Musabeyli",
+    "Musabeyli zeytinlikleri",
+    "Üçpınar göleti Kilis",
+    "Kilis kırsal peyzaj"
+  ]
+}

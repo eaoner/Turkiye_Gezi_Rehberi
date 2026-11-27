@@ -1,0 +1,64 @@
+{
+  "plaka": "79",
+  "il_adi": "Kilis",
+  "ilce_adi": "Kilis (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2468544",
+  "spot": "Zeytin ağaçlarıyla çevrili kadim ovada yükselen tarihi kabaltıları, anıtsal camileri ve köklü gastronomi mirasıyla Güneydoğu'nun özgün sınır kenti.",
+  "genel_bakis": "Kilis Merkez ilçesi, bereketli Hilal'in kuzey ucunda, Akdeniz ile Mezopotamya havzalarının kesişim noktasında yer alır. Binlerce yıllık geçmişe tanıklık eden Oylum Höyük'ün eteklerinde kurulan yerleşim, Memlük ve Osmanlı dönemlerinden günümüze ulaşan zengin mimari mirasıyla dikkat çeker. Geleneksel kesme taş konakların üzerinden geçen ve sokağı örten tonozlu geçitler olan kabaltılar, kentin özgün kentsel dokusunu oluşturur.\n\nİlçe genelinde zeytincilik ve bağcılık kültürü gündelik hayatın ve mutfak mirasının temelini belirler. Ulu Cami, Tekye Camii ve Neşet Efendi Konağı gibi sivil ve anıtsal yapılar kentin tarihsel katmanlarını yansıtırken; Söğütlüdere mevkii ve kenti çevreleyen zeytinlik yamaçlar bölgenin dingin tabiatını gözler önüne serer.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kilis Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Memlükler ve Osmanlılar döneminde onarımlar görerek günümüze ulaşan yapı, kentin en eski ve en büyük ibadethanesidir. Geniş avlusu, kesme taş işçiliği ve mihrap bezemeleriyle dönemin mimari üslubunu yansıtır.",
+      "gorsel_arama_terimi": "Kilis Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Neşet Efendi Konağı (Kilis Müzesi)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Yirminci yüzyılın başlarında inşa edilen görkemli taş konak, geleneksel Kilis sivil mimarisinin seçkin örneklerindendir. Günümüzde arkeolojik buluntuların ve etnografik eserlerin sergilendiği müze olarak hizmet verir.",
+      "gorsel_arama_terimi": "Neşet Efendi Konağı Kilis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Kilis Kabaltıları ve Taş Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel sokak dokusunu biçimlendiren kabaltılar, evlerin sokak üzerine taşan kısımlarının oluşturduğu kemerli ve tonozlu geçitlerdir. Dar sokaklar boyunca sıralanan taş konaklar özgün kentsel silueti tamamlar.",
+      "gorsel_arama_terimi": "Kilis kabaltı tarihi evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Oylum Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "Tunç Çağı'ndan Helenistik ve Roma dönemlerine kadar kesintisiz yerleşim görmüş devasa bir höyüktür. Bölgenin en büyük höyüklerinden biri olup Güneydoğu Anadolu ile Suriye arasındaki ticaret yollarının kilit noktasında yer almıştır.",
+      "gorsel_arama_terimi": "Oylum Höyük Kilis",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kilis Tavası",
+      "aciklama": "Zırhla çekilmiş koyun kıymasının biber, sarımsak ve baharatlarla yoğrularak tepsiye yayılması ve fırında pişirilmesiyle hazırlanan tescilli bir et yemeğidir."
+    },
+    {
+      "ad": "Cennet Çamuru",
+      "aciklama": "Tel kadayıfın tereyağında kavrulup şerbetlendikten sonra bol kaymak ve dövülmüş Antep fıstığı ile servis edildiği meşhur şerbetli tatlıdır."
+    },
+    {
+      "ad": "Şıhıl Mahşi",
+      "aciklama": "İçi oyulup kızartılan dolmalık kabakların kıymalı ve nohutlu harçla doldurularak fırınlandığı, üzerine yoğurt gezdirilerek sunulan geleneksel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, sıcaklıkların ılıman seyrettiği en uygun gezi dönemleridir.",
+    "ulasim_notu": "Gaziantep Havalimanı üzerinden karayoluyla yaklaşık kırk beş dakikalık bir sürüşle ilçe merkezine kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Tarihi mahalleleri keşfederken kesme taş yapıların serinliğini ve dar kabaltı geçitlerinin sunduğu gölgelik yürüyüş yollarını takip ediniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kilis Ulu Camii",
+    "Neşet Efendi Konağı",
+    "Oylum Höyük",
+    "Kilis tarihi evler"
+  ]
+}

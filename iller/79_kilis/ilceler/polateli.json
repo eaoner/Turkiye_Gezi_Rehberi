@@ -1,0 +1,56 @@
+{
+  "plaka": "79",
+  "il_adi": "Kilis",
+  "ilce_adi": "Polateli",
+  "ilce_slug": "polateli",
+  "ilce_qid": "Q117219221",
+  "spot": "Güneydoğu Anadolu ile Akdeniz geçiş kuşağında yükselen Ravanda Kalesi ve köklü zeytin tarımı geleneğiyle tanınan sakin bir ilçe.",
+  "genel_bakis": "Polateli, Güneydoğu Anadolu Bölgesi'nin batısında, Kilis il merkezinin kuzeybatısında yer alan ve engebeli arazi yapısıyla dikkat çeken bir yerleşimdir. Tarih boyunca verimli Afrin Çayı vadisi ve çevresindeki stratejik geçit yollarını denetleyen ilçe, Hititlerden Bizans'a, Memlüklerden Osmanlılara uzanan zengin bir geçmişe sahiptir. Yörenin kırsal dokusunu yüzyıllardır sürdürülen zeytincilik, bağcılık ve küçükbaş hayvancılık faaliyetleri şekillendirir.\n\nİlçe coğrafyasının en belirgin simgesi, sarp bir tepe üzerine kurulu olan ve bölgenin savunma mimarisini yansıtan Ravanda Kalesi'dir. Akdeniz iklimi ile karasal iklimin kesişiminde yer alan Polateli, dalgalı tepeleri kaplayan zeytinlikleri, geleneksel taş yapıları ve sakin kırsal yaşamıyla özgün kültürel kimliğini korumayı başarmıştır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ravanda Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Afrin Çayı vadisine hâkim dik bir tepe üzerinde yükselen kale, bölgenin en önemli savunma yapılarındandır. Surları, sarnıçları ve tonozlu iç mekânlarıyla Orta Çağ askeri mimarisinin izlerini taşır.",
+      "gorsel_arama_terimi": "Ravanda Kalesi",
+      "wikidata_qid": "Q1018901"
+    },
+    {
+      "ad": "Polateli Göleti ve Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin engebeli arazisinde yer alan gölet ve çevresindeki vadi tabanı, bozkır ile Akdeniz bitki örtüsünün harmanlandığı doğal bir dinlenme ve yürüyüş güzergâhı oluşturur.",
+      "gorsel_arama_terimi": "Polateli Göleti Kilis",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Afrin Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırları boyunca uzanan çay yatağı, binlerce yıllık zeytinlikler ve meyve bahçeleriyle çevrili verimli kırsal peyzajıyla öne çıkar.",
+      "gorsel_arama_terimi": "Afrin Çayı Kilis",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Polateli Zeytini ve Zeytinyağı",
+      "aciklama": "İlçenin kireçli yamaçlarında yetiştirilen yerli zeytinlerden soğuk sıkım yöntemiyle elde edilen, yüksek polifenol oranına ve yoğun aromaya sahip zeytinyağı."
+    },
+    {
+      "ad": "Kilis Tavası",
+      "aciklama": "Zırhla kıyılmış kuzu eti, biber ve sarımsağın tepsiye yayılıp sebzelerle fırınlanmasıyla hazırlanan tescilli yöresel lezzet."
+    },
+    {
+      "ad": "Oruk",
+      "aciklama": "İnce bulgur, dövülmüş et ve baharatların harmanlanıp fırında veya tepside pişirilmesiyle yapılan geleneksel köfte türü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ile sonbaharda zeytin hasadı dönemi (ekim-kasım) en verimli ziyaret zamanıdır.",
+    "ulasim_notu": "Kilis il merkezine yaklaşık 25 kilometre mesafede bulunan ilçeye il merkezinden karayolu ve minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Sonbahar aylarında yöredeki zeytin hasadı ve geleneksel taş değirmenlerdeki sıkım kültürü yerel yaşamın en önemli parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Ravanda Kalesi",
+    "Ravanda Castle Kilis",
+    "Polateli Kilis zeytinlik"
+  ]
+}

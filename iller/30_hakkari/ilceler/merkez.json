@@ -1,0 +1,64 @@
+{
+  "plaka": "30",
+  "il_adi": "Hakkari",
+  "ilce_adi": "Hakkari (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2209990",
+  "spot": "Sarp dağ kütleleri ve derin vadiler arasında yükselen Hakkari Merkez, kadim medreseleri ve yüksek yayla coğrafyasıyla öne çıkar.",
+  "genel_bakis": "Hakkari Merkez ilçesi, Doğu Anadolu Bölgesi’nin en sarp ve yüksek dağ silsilelerine ev sahipliği yapan coğrafyasında, Zap Vadisi’nin yamaçlarında kuruludur. Bölgenin binlerce yıllık geçmişi, Urartulardan yerel beyliklere uzanan köklü bir kültürel birikimi barındırır. İlçe merkezindeki anıtsal taş mimari örnekleri, kentin tarihsel kimliğini yansıtırken topoğrafyanın getirdiği yalıtılmışlık, geleneksel yaşam biçiminin korunmasını sağlamıştır.\n\nİlçe çevresini kuşatan yüksek rakımlı yaylalar ve buzul vadileri, benzersiz jeolojik oluşumlar sunar. Kış sporlarından doğa yürüyüşlerine kadar uzanan açık hava potansiyeli, floristik zenginlik ve endemik türlerle birleşir. Coğrafyanın sertliği, yöre halkının zanaatkarlık becerilerini ve zengin mutfak kültürünü şekillendiren temel unsur olmuştur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Meydan Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hakkari kent merkezinde bulunan ve 18. yüzyıl başlarında inşa edilen yapı, kentin en önemli anıtsal Osmanlı dönemi eseridir. İki katlı, açık avlulu planı ve düzgün kesme taş işçiliğiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Meydan Medresesi Hakkari",
+      "wikidata_qid": "Q6038481"
+    },
+    {
+      "ad": "Merga Bütan Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yaklaşık 2 bin 800 metre rakımda yer alan yayla, kış aylarında kayak merkezi olarak hizmet verirken yaz mevsiminde zengin florası ve serin havasıyla öne çıkan geniş bir düzlüktür.",
+      "gorsel_arama_terimi": "Merga Bütan Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Berçelan Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "3 bin 300 metre rakımdaki bu yüksek yayla, buzul gölleri, erimeyen kar kütleleri ve ilkbahar aylarında açan ters laleleriyle tanınan zengin bir dağ ekosistemine sahiptir.",
+      "gorsel_arama_terimi": "Berçelan Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zap Suyu Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Hakkari boyunca uzanan derin kanyon ve dik yamaçlar arasından akan Zap Suyu, heybetli jeolojik katmanları ve doğal aşınım vadisiyle bölgenin en belirgin topoğrafik hattını oluşturur.",
+      "gorsel_arama_terimi": "Zap Suyu Vadisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Doğaba",
+      "aciklama": "Kıymalı köfteler, süzme yoğurt, buğday ve nohut ile hazırlanan, üzerine tereyağı gezdirilerek sunulan Hakkari yöresine özgü geleneksel bir çorbadır."
+    },
+    {
+      "ad": "Kıris",
+      "aciklama": "Kavrulmuş et, ceviz, kuru erik ve sumağın harmanlanmasıyla pişirilen, ekşi ile tatlı lezzet dengesini barındıran zengin bir tencere yemeğidir."
+    },
+    {
+      "ad": "Otlu Peynir",
+      "aciklama": "Yüksek yaylalarda yetişen sirmo, heliz ve mendo gibi aromatik dağ otlarının koyun sütüyle yoğrulup toprağa gömülerek olgunlaştırıldığı karakteristik bir lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve yaylaları görmek için haziran-eylül ayları, kış sporları için aralık-mart dönemi uygundur.",
+    "ulasim_notu": "Van veya Yüksekova Selahaddin Eyyubi Havalimanı üzerinden kara yolu bağlantısıyla merkeze ulaşım sağlanır.",
+    "kulturel_ipucu": "Geleneksel motiflerle dokunan Hakkari kilimleri ve el işçiliği yün çoraplar köklü bir el sanatı mirasını yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Meydan Medresesi Hakkari",
+    "Merga Bütan Yaylası",
+    "Berçelan Yaylası",
+    "Zap Vadisi Hakkari"
+  ]
+}

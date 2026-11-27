@@ -1,0 +1,82 @@
+{
+  "plaka": "30",
+  "il_adi": "Hakkari",
+  "il_slug": "hakkari",
+  "il_qid": "Q93209",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Buzul Göllerinin ve Dik Dorukların Yurdu",
+  "kapak_alt_baslik": "Sarp Cilo Dağları, derin Zap Vadisi ve köklü kültürel mirasıyla Anadolu topraklarının güneydoğu zirvesi",
+  "kapak_gorsel_sorgulari": [
+    "Cilo Dağları",
+    "Meydan Medresesi Hakkari",
+    "Cennet Cehennem Vadisi Hakkari",
+    "Sat Buzul Gölleri"
+  ],
+  "editoryal_giris": "Güneydoğu Toroslar zincirinin en sarp kıvrımlarında yükselen Hakkari, buzul vadileri, kanyonları ve akarsularıyla Anadolu coğrafyasının en etkileyici doğa parçalarından birini oluşturur. Derin vadiler boyunca sıralanan yerleşimler, binlerce yıllık kaya resimlerinden Selçuklu ve Osmanlı izleri taşıyan anıtsal medreselere kadar uzanan köklü bir kültürel mirasa ev sahipliği yapar. Zap Suyu tarafından yarılan dik yamaçlar ve Cilo Dağları doruklarındaki asırlık buzullar, coğrafyanın yabanıl ve dokunulmamış çehresini gözler önüne serer.\n\nBölgenin taş mimarisi, zengin kilim dokuma geleneği ve yüksek yaylaların sunduğu lezzet çeşitliliği, coğrafi yapının koruduğu özgün bir kültürel dokuyu yansıtır. İlkbaharda gürleşen akarsular ve yayla florası, yaz aylarında serin göletleri ve trekking rotalarıyla doğaseverleri karşılar. Tarihi kemer köprüleri, saray kalıntıları ve yerel mutfak kültürüyle kent, doğanın görkemi ile insan emeğinin uyumunu temsil eden bir dağ diyarıdır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Sarp dağlık kütleler, derin tektonik kanyonlar ve yüksek platolardan oluşur; kışları sert ve bol kar yağışlı, yazları kurak ve serin sert karasal iklim egemendir.",
+    "en_iyi_mevsim": "Doğa yürüyüşleri, buzul gölleri ve yayla ziyaretleri için haziran sonu ile eylül başı arasındaki yaz dönemi en uygundur.",
+    "ulasim_mantigi": "Yüksekova Selahaddin Eyyubi Havalimanı üzerinden havayoluyla veya Van güzergahından Zap Vadisi karayolu takip edilerek ulaşım sağlanır.",
+    "one_cikan_kimlik": [
+      "Cilo ve Sat Buzulları",
+      "Zap Kanyonu ve Vadisi",
+      "Geleneksel Kilim Dokumacılığı",
+      "Yüksek Dağ Yaylacılığı"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Merkez ve Tarihi Yapılar",
+      "duraklar": [
+        "Meydan Medresesi",
+        "Hakkari Kilim Müzesi",
+        "Zap Vadisi Seyir Noktası"
+      ],
+      "aciklama": "İl merkezinde yer alan tarihi Meydan Medresesi ziyaret edilir ve ardından geleneksel dokumaların sergilendiği Kilim Müzesi incelenir. Zap Suyu kıyısındaki doğal kanyon rotası boyunca seyir yapılır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Cilo Dağları ve Buzul Vadileri",
+      "duraklar": [
+        "Cennet-Cehennem Vadisi",
+        "Cilo Buzulları",
+        "Sat Buzul Gölleri"
+      ],
+      "aciklama": "Milli park sınırları içindeki vadide yer alan buzul gölleri ve derin kanyon hattında doğa yürüyüşü gerçekleştirilir. İrtifaya uygun donanımla bölgenin buzul oluşumları gözlemlenir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Şemdinli Tarihi ve Taş Köprüler",
+      "duraklar": [
+        "Kayme Sarayı",
+        "Şemdinli Taş Köprü",
+        "Kelat Sarayı Kalıntıları"
+      ],
+      "aciklama": "Şemdinli Vadisi boyunca uzanan tarihi Kayme Sarayı ve hemen yakınındaki taş kemer köprü ziyaret edilir. Dere yatakları çevresindeki tarihi kalıntılar incelenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Doğaba",
+      "aciklama": "Kıyma, buğday, nohut ve yoğurt sosunun bir araya getirilmesiyle hazırlanan, özel günlerde sunulan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Kıris",
+      "aciklama": "Kuşbaşı kuzu eti, ceviz içi, kuru sumak suyu ve buğday ile ağır ateşte pişirilen zengin kıvamlı yöresel yemektir."
+    },
+    {
+      "ad": "Kepaye",
+      "aciklama": "Özenle temizlenen işkembenin pirinç, kıyma ve baharatlı harçla doldurulup dikilerek haşlandığı geleneksel dolma çeşididir."
+    },
+    {
+      "ad": "Gulul Çorbası",
+      "aciklama": "Dövme buğday, yoğurt ve yöresel dağ otları ile tereyağı sosu eşliğinde pişirilen doyurucu bir çorbadır."
+    },
+    {
+      "ad": "Otlu Peynir",
+      "aciklama": "Yüksek yaylalardan toplanan sirmo ve heliz gibi yabani otlarla koyun sütünden mayalanıp küplerde olgunlaştırılan peynirdir."
+    }
+  ],
+  "editoryal_not": "Yüksek irtifa ve sarp topoğrafya nedeniyle doğa ve vadi rotalarında yerel rehberlik ve mevsime uygun arazi aracı tercih edilmelidir."
+}

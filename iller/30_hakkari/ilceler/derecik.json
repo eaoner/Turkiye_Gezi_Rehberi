@@ -1,0 +1,56 @@
+{
+  "plaka": "30",
+  "il_adi": "Hakkari",
+  "ilce_adi": "Derecik",
+  "ilce_slug": "derecik",
+  "ilce_qid": "Q116029774",
+  "spot": "Irak sınır hattında, Hacıbey Çayı'nın şekillendirdiği derin vadi tabanı ile Şemdinli dağ silsilesi arasında uzanan ve zengin bitki örtüsüyle öne çıkan sınır ilçesi.",
+  "genel_bakis": "Derecik, Hakkari ilinin en güneydoğu ucunda, Irak sınırında yer alan ve dağlık topoğrafyayı yaran akarsu vadileri boyunca konumlanmış bir yerleşimdir. Şemdinli'den ayrılarak ilçe statüsü kazanan bölge, yüksek zirvelerle çevrili olmasına karşın akarsu havzasının sağladığı mikroiklim sayesinde zengin bir bitki örtüsüne ve tarımsal potansiyele sahiptir. Coğrafyanın sert yapısı, akarsu kıyılarında yeşilin tonlarıyla dengelenir.\n\nVadi boyunca uzanan Hacıbey Çayı ve çevresindeki doğal boğazlar, ilçenin ana jeomorfolojik omurgasını meydana getirir. Çevredeki sarp yamaçlar, meşe korulukları ve geleneksel taş ile kerpiç mimarinin harmanlandığı köy yerleşimleri, yörenin pastoral dokusunu ve sınır coğrafyasının özgün karakterini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hacıbey Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sınır hattı boyunca derin yarıklar açarak ilerleyen Hacıbey Çayı, çevresini saran sarp kaya duvarları ve kıyı bitki örtüsüyle ilçenin belirleyici doğal koridorudur.",
+      "gorsel_arama_terimi": "Hacıbey Çayı Derecik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Balkaya Dağları Yamaçları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Güneydoğu Toroslar sisteminin uzantısı olan sarp kireçtaşı kütleleri, yükselti basamakları boyunca uzanan bodur meşe toplulukları ve derin boğazlarıyla panoramik doğal alanlar sunar.",
+      "gorsel_arama_terimi": "Balkaya Dağları Hakkari",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Derecik Kırsal Taş Mimarisi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yamaç eğimine uyumlu olarak inşa edilmiş, yerel moloz taş ve düz damlı toprak örtüyle karakterize edilen geleneksel kırsal konut dokusu.",
+      "gorsel_arama_terimi": "Derecik Hakkari evleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Derecik Balı",
+      "aciklama": "Yüksek dağ yamaçları ile vadi tabanındaki zengin kır çiçekleri ve geven florasından geleneksel kovanlarda üretilen doğal süzme ve petek bal."
+    },
+    {
+      "ad": "Doğaba",
+      "aciklama": "Süzme yoğurt, aşurelik yarma buğday ve nohut harmanına eklenen küçük et köfteleriyle pişirilen yöreye özgü çorba aşı."
+    },
+    {
+      "ad": "Kiriş Yemeği",
+      "aciklama": "İlkbaharda dağ yamaçlarından toplanan yabani çiriş otunun tereyağı, nohut ve etle harmanlanarak pişirilmesiyle yapılan mevsimsel tencere yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ve sonbahar başı, vadi tabanındaki ılıman iklimin ve dağ yamaçlarındaki yeşillenen floranın en dengeli olduğu ziyaret dönemidir.",
+    "ulasim_notu": "Ulaşım, Yüksekova ve Şemdinli üzerinden ayrılan virajlı dağ güzergahı ile sağlanır; güzergahtaki sarp geçitler nedeniyle dikkatli sürüş gereklidir.",
+    "kulturel_ipucu": "Dağ köylerinde süregelen arıcılık faaliyetlerini ve akarsu boylarındaki geleneksel bahçe tarımı kültürünü yerinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Hacıbey Çayı Derecik",
+    "Balkaya Dağları Hakkari",
+    "Derecik Hakkari"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "30",
+  "il_adi": "Hakkari",
+  "ilce_adi": "Yüksekova",
+  "ilce_slug": "yuksekova",
+  "ilce_qid": "Q2176882",
+  "spot": "Yüksek rakımlı geniş ovası, sarp Cilo ve İkiyaka dağ silsileleri ile kadim kervan yollarının kesiştiği Yüksekova, Doğu Anadolu'nun heybetli sınır coğrafyasını gözler önüne serer.",
+  "genel_bakis": "Yüksekova, deniz seviyesinden yaklaşık 1.950 metre yükseklikte uzanan geniş tektonik düzlüğü ve çevresini kuşatan dört bin metrelik dağ silsileleriyle Türkiye'nin en karakteristik coğrafi havzalarından birini oluşturur. Tarih boyunca Urartulardan Osmanlı dönemine dek kervan ve geçiş yollarının üzerinde konumlanan ilçe, zengin yayla kültürü ve heybetli doğa yapısıyla öne çıkar.\n\nİlçenin güney ve batı yamaçları boyunca yükselen Cilo ve İkiyaka Dağları; derin vadileri, buzul gölleri ve alpin çayırlarıyla dağcılık ile doğa yürüyüşü disiplinleri açısından dikkat çekici manzaralar sunar. Geniş ova tabanında geleneksel tarım ve hayvancılık yaşamının sürdüğü ilçe, coğrafyanın zorlu koşullarıyla uyum içinde şekillenen köklü kültürel belleğini günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Cilo ve Sat Dağları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye'nin en yüksek ikinci zirvesi olan Uludoruk'un da yer aldığı Cilo ve Sat dağ kütleleri; buzul vadileri, sarp zirveleri ve alpin gölleriyle bölgenin en görkemli tabiat alanını oluşturur.",
+      "gorsel_arama_terimi": "Cilo Dağı",
+      "wikidata_qid": "Q1092523"
+    },
+    {
+      "ad": "Sat Buzul Gölleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "İkiyaka Dağları yamaçlarında üç bin metreyi aşan rakımlarda yer alan buzul kökenli göller topluluğu, çevresindeki sarp kayalıklar ve ilkbaharda eriyen karların beslediği sularla eşsiz bir hidrografik yapı sunar.",
+      "gorsel_arama_terimi": "Sat Buzul Gölleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Geveruk Vadisi Kaya Resimleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yüksekova kırsalındaki kaya yüzeylerine tarih öncesi çağlarda kazınan dağ keçisi, geyik ve av figürleri; bölgedeki insan yerleşiminin binlerce yıllık geçmişine tanıklık eden önemli bir arkeolojik mirastır.",
+      "gorsel_arama_terimi": "Geveruk kaya resimleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yüksekova Ovası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çevresi yalçın dağ sıralarıyla kuşatılmış geniş bir çöküntü havzası niteliğindeki ova, zengin sulak alanları ve ilkbahar aylarında canlanan biyoçeşitliliğiyle bölgenin can damarıdır.",
+      "gorsel_arama_terimi": "Yüksekova Ovası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Doğaba",
+      "aciklama": "Yoğurt, aşurelik buğday, kıymalı küçük köfteler ve kemikli etin harmanlanarak tereyağında dağ naneli sosla sunulduğu geleneksel bir ziyafet yemeğidir."
+    },
+    {
+      "ad": "Yüksekova Balı",
+      "aciklama": "Yüksek rakımlı sarp yaylalarda yetişen zengin endemik ve yabani kır çiçeklerinin nektarından üretilen aromatik yayla balıdır."
+    },
+    {
+      "ad": "Otlu Peynir",
+      "aciklama": "Bahar aylarında dağlardan toplanan sirmo ve heliz gibi yabani şifalı otlar ile koyun sütünün mayalanmasıyla hazırlanan köklü bir lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yürüyüşleri, yaylalar ve buzul gölleri rotaları için en elverişli dönem karların eridiği temmuz ve ağustos aylarıdır.",
+    "ulasim_notu": "Yüksekova Selahaddin Eyyubi Havalimanı doğrudan hava ulaşımı sağlar; dağlık alanlara erişim için arazi aracı tercih edilmelidir.",
+    "kulturel_ipucu": "Yüksek dağ yaylalarında sürdürülen geleneksel göçer kültürü ve el dokuması kilim motifleri yöresel mirasın temel taşlarıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Cilo Dağı",
+    "Sat Buzul Gölleri",
+    "Yüksekova Ovası"
+  ]
+}

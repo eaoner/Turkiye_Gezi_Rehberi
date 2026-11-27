@@ -1,0 +1,56 @@
+{
+  "plaka": "30",
+  "il_adi": "Hakkari",
+  "ilce_adi": "Şemdinli",
+  "ilce_slug": "semdinli",
+  "ilce_qid": "Q4444751",
+  "spot": "Derin vadileri, tarihi taş köprüleri ve zengin bal üretimiyle Türkiye'nin güneydoğu ucunda yer alan kadim bir sınır yerleşimi.",
+  "genel_bakis": "Şemdinli, Türkiye'nin güneydoğu sınırında, sarp dağ silsileleri ile derin vadi tabanlarının buluştuğu dağlık bir coğrafyada konumlanır. Tarih boyunca Mezopotamya ile İran havzası arasındaki kervan yollarının ve kültürel geçiş hatlarının üzerinde yer almış olan ilçe, geçmiş uygarlıkların bıraktığı mimari izleri günümüze taşır. İlçe topraklarını sulayan Pesan Çayı ve Şemdinli Çayı vadileri, çetin kış şartlarının ardından gür su kaynakları ve zengin bitki örtüsüyle canlanır.\n\nBölgenin yerel mimarisi, kesme taş ve moloz taş işçiliğinin uyumunu sergileyen anıtsal yapılarla öne çıkar. Nehri Çayı üzerindeki tarihi taş köprü ve Osmanlı döneminin son dönemine tanıklık eden Kayme Sarayı, ilçenin en belirgin kültürel miras unsurları arasındadır. Sarp yamaçlara kurulan köyleri, zengin flora çeşitliliğine dayalı karakovan arıcılık geleneği ve yüksek yaylalarıyla ilçe, Güneydoğu Toroslar uzantısında özgün bir kültürel ve coğrafi kimlik barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şemdinli Taş Köprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şemdinli Çayı ile Nehri Çayı'nın kesiştiği boğazda yer alan köprü, 19. yüzyılın sonlarında kesme ve moloz taştan tek sivri kemerli olarak inşa edilmiştir. Yüksek kemer açıklığı ve sağlam taş örgüsüyle vadi geçişini sağlayan anıtsal bir mimari mirastır.",
+      "gorsel_arama_terimi": "Şemdinli Taş Köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kayme Sarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bağlar (Nehri) köyünde Seyyid Taha ve ailesi tarafından 20. yüzyıl başlarında yaptırılan iki katlı tarihi yapıdır. Düzgün kesme taş duvarları, kemerli pencereleri ve süslemeli kitabeleriyle dönemin bölge mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Kayme Sarayı Şemdinli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kelat Sarayı Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şemdinli Deresi kenarında sarp bir tepe üzerinde yükselen saray kalıntısı, moloz taş ve harç kullanılarak inşa edilmiş kalın duvar parçaları ve gözetleme kuleleriyle geçmişteki savunma ve yönetim işlevini belgeler.",
+      "gorsel_arama_terimi": "Kelat Sarayı Şemdinli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şemdinli Karakovan Balı",
+      "aciklama": "Yüksek rakımlı Şemdinli dağlarındaki zengin endemik çiçek florasından geleneksel sepet kovanlarda katkısız olarak üretilen tescilli bal çeşididir."
+    },
+    {
+      "ad": "Doğaba",
+      "aciklama": "İnce çekilmiş kıyma ve buğdayla hazırlanan küçük köftelerin yoğurt, aşurelik buğday ve kemikli et suyunda pişirildiği yöresel bir yemektir."
+    },
+    {
+      "ad": "Gulul Çorbası",
+      "aciklama": "Dövme buğday, mercimek ve yoğurt esaslı ayran karışımının pişirilmesiyle yapılan, üzerine tereyağında kavrulmuş dağ kekiği dökülen doyurucu bir çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının kardan temizlendiği ve doğanın yeşerdiği haziran ile eylül ayları arasındaki dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "İlçeye Yüksekova üzerinden kara yoluyla ulaşılır; virajlı ve yüksek irtifalı vadi geçişleri nedeniyle araziye uygun araçlar tercih edilmelidir.",
+    "kulturel_ipucu": "Tarihi Nehri yerleşimi ziyaret edilirken türbe ve saray çevrelerindeki yerel geleneklere ve köy yaşamının sükûnetine saygı gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Şemdinli Taş Köprü",
+    "Kayme Sarayı Şemdinli",
+    "Nehri Köyü Şemdinli"
+  ]
+}

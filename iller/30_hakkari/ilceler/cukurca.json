@@ -1,0 +1,64 @@
+{
+  "plaka": "30",
+  "il_adi": "Hakkari",
+  "ilce_adi": "Çukurca",
+  "ilce_slug": "cukurca",
+  "ilce_qid": "Q2533500",
+  "spot": "Zap Suyu vadisi boyunca uzanan sarp kayalıkların eteğinde, kendine özgü taş mimarisi ve kadim su değirmenleriyle geçmişi bugüne bağlayan sınır ilçesi.",
+  "genel_bakis": "Çukurca, Türkiye'nin güneydoğu sınırında, Zap Suyu'nun derin kanyonlar oluşturarak aktığı dağlık arazide yer alır. İlçe merkezi ve çevresindeki köyler, bölgenin sert coğrafyasına uyum sağlayan geleneksel taş mimarisiyle şekillenmiştir. Yüksek rakımlı zirveler ile vadinin ılıman mikroiklimi arasında uzanan topraklar, yüzyıllar boyunca yerel tarım ve su değirmeni kültürünün canlı kalmasını sağlamıştır.\n\nSarp yamaçlara basamaklar halinde yaslanan çok katlı tarihi taş evler, ahşap hatılları ve çamur sıvalı dokusuyla dikkat çeker. Yörenin temel geçim kaynaklarından biri olan susam üretimi ve tahin yapımı, asırlık taş değirmenlerin su gücüyle dönmesi sayesinde günümüzde de sürdürülmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çukurca Tarihi Taş Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezindeki yamaçlara teraslar halinde inşa edilen çok katlı taş evler, yöresel taş işçiliği ve ahşap hatılların uyumunu yansıtan özgün sivil mimari örnekleridir.",
+      "gorsel_arama_terimi": "Çukurca taş evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çukurca Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim sarp kalker kayalık üzerine kurulu olan kale, vadi geçişini denetleyen stratejik konumu ve kaya oyuklarıyla bölgenin savunma geçmişini gösterir.",
+      "gorsel_arama_terimi": "Çukurca kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zap Suyu Vadisi Çukurca Kesimi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Zap Suyu'nun kanyon yatakları açarak aktığı, sarp kaya duvarları ve sert jeolojik oluşumların çevrelediği vadi koridoru, doğal peyzaj bütünlüğü sunar.",
+      "gorsel_arama_terimi": "Zap vadisi Çukurca",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Taş Su Değirmenleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dağlardan gelen su kanallarıyla çalışan asırlık değirmenler, yörede yetiştirilen susamların geleneksel yöntemlerle tahine dönüştürüldüğü üretim mirası yapılarıdır.",
+      "gorsel_arama_terimi": "Çukurca su değirmeni",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çukurca Tahini",
+      "aciklama": "İlçenin mikroklima alanlarında yetiştirilen susamların geleneksel taş su değirmenlerinde öğütülmesiyle elde edilen yoğun kıvamlı katkısız tahin."
+    },
+    {
+      "ad": "Doğaba",
+      "aciklama": "Süzme yoğurt, dövme buğday ve nohut ile harmanlanan, kıymalı köftelerle zenginleştirilerek pişirilen yöresel çorba yemeği."
+    },
+    {
+      "ad": "Kıris",
+      "aciklama": "Kavrulmuş et, ince kıyılmış dağ otları ve bakliyatın ağır ateşte birlikte kaynatılmasıyla hazırlanan geleneksel tencere aşı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, nehir debisinin dengelendiği ve dağlık arazide iklim koşullarının yolculuğa elverişli olduğu en uygun dönemdir.",
+    "ulasim_notu": "İlçe merkezine ulaşım, Hakkari il merkezi üzerinden Zap Suyu Vadisi'ni takip eden kara yolu güzergahıyla sağlanır; virajlı dağ geçitlerinde dikkatli sürüş önerilir.",
+    "kulturel_ipucu": "Tarihi taş evler yerleşkesini yürüyerek dolaşırken geleneksel su değirmenlerinde süregelen susam işleme zanaatının aşamalarını gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Çukurca taş evleri",
+    "Çukurca kalesi",
+    "Zap vadisi Çukurca",
+    "Çukurca Hakkari"
+  ]
+}

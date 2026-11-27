@@ -1,0 +1,63 @@
+{
+  "plaka": "12",
+  "il_adi": "Bingöl",
+  "ilce_adi": "Adaklı",
+  "ilce_slug": "adakli",
+  "ilce_qid": "Q116824651",
+  "spot": "Peri Çayı Havzası etrafında şekillenen Adaklı, meşe ormanlarıyla bezeli vadileri, Akkoyunlu mirası tarihi su yapıları ve asırlık taş mimarisiyle Doğu Anadolu'nun sakin rotalarındandır.",
+  "genel_bakis": "Doğu Anadolu Bölgesi'nin Yukarı Fırat Bölümü'nde yaklaşık 1500 metre rakımda yer alan Adaklı, sarp sıradağlar ile derin kanyonların çevrelediği engebeli bir topoğrafyaya sahiptir. Tarih boyunca İslam coğrafyacıları tarafından Azakpert adıyla anılan yerleşim, antik devirlerden Akkoyunlulara ve Osmanlı İmparatorluğu'na uzanan köklü bir geçmişi barındırır. Peri Suyu'nun hayat verdiği geniş vadi boyunca sıralanan köyler, meşe koruları ve doğal su kaynaklarıyla çevrilidir.\n\nİlçe genelinde geleneksel taş mimarinin izlerini taşıyan konaklar, asırlık çeşmeler ve kayalık zirvelerde yükselen savunma kaleleri dikkat çeker. Dağcılık, doğa fotoğrafçılığı ve yayla rotaları sunan Adaklı, yöre halkının sürdürdüğü kadim gelenekler ve dingin kırsal atmosferiyle öne çıkar. Karasal iklimin hüküm sürdüğü bu yüksek coğrafya, tabiatla baş başa kalmak isteyen gezginler için özgün bir keşif durağı niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Adaklı Kalesi (Azakpert Kalesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim yüksek bir tepede yükselen kale kalıntısı, antik çağlardan itibaren vadiyi denetleyen stratejik bir savunma noktasıdır. Moloz ve kesme taşlarla örülen sur izleri günümüze ulaşmış olup tepeden Peri Çayı vadisi izlenebilir.",
+      "gorsel_arama_terimi": "Adakli Kalesi Bingol",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bağlarpınarı Köyü Tarihi Çeşmesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Akkoyunlu döneminin taş işçiliği geleneğini yansıtan ve üzerinde koç-koyun kabartmaları barındıran asırlık çeşme, Adaklı'nın en kıymetli su yapılarındandır. Çevresindeki taş yapılarla birlikte köy dokusunu tamamlar.",
+      "gorsel_arama_terimi": "Baglarpinari Koyu Cesmesi Bingol",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Peri Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri havzasının önemli kollarından biri olan Peri Çayı boyunca uzanan vadi, dik kanyon yamaçları, meşe ormanları ve doğal kaya sığınaklarıyla ilçenin ana doğa yürüyüşü ve seyir rotasını oluşturur.",
+      "gorsel_arama_terimi": "Peri Cayi Bingol",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacı Yusuf Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yeldeğirmeni Köyü sınırlarında yer alan ve yedi köşeli mimari planıyla tanınan türbe, bölgenin tescilli inanç ve kültür duraklarından biridir. Yapı kesme taş işçiliği ve sade mimarisiyle öne çıkar.",
+      "gorsel_arama_terimi": "Haci Yusuf Turbesi Adakli Bingol",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Löl (Gömme)",
+      "aciklama": "Tandırda veya fırında ağır ağır pişirilen, içi ceviz ve çökelekle harmanlanıp üzerine eritilmiş sıcak tereyağı gezdirilen geleneksel bir börek çeşididir."
+    },
+    {
+      "ad": "Mastuvalı Pilav",
+      "aciklama": "Süzme yoğurt, pirinç ve yayık tereyağının kısık ateşte demlenmesiyle hazırlanan, Bingöl yaylalarının hafif ve besleyici kadim yemeğidir."
+    },
+    {
+      "ad": "Adaklı Ketesi",
+      "aciklama": "Un ve tereyağı ile kavrulan özel iç harcın mayalı hamura sarılıp taş fırında gevrek pişirilmesiyle yapılan yöresel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve kış şartları nedeniyle Adaklı'yı gezmek için en uygun dönem mayıs sonundan ekim başına kadar uzanan ilkbahar sonu ve yaz aylarıdır.",
+    "ulasim_notu": "Bingöl il merkezine 74 kilometre mesafede bulunan ilçeye karayolu üzerinden minibüs veya özel taşıtla Kiğı yol ayrımı izlenerek yaklaşık bir saatte varılabilir.",
+    "kulturel_ipucu": "Geleneksel yaylacılık kültürünün devam ettiği köylerde yerel halkın misafirperverliği ve imece usulü hazırlanan tandır ekmekleri kırsal yaşamı yakından gözlemleme fırsatı tanır."
+  },
+  "gorsel_arama_terimleri": [
+    "Adakli Bingol",
+    "Peri Cayi Bingol",
+    "Baglarpinari Bingol"
+  ]
+}

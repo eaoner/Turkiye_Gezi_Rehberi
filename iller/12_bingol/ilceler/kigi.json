@@ -1,0 +1,56 @@
+{
+  "plaka": "12",
+  "il_adi": "Bingöl",
+  "ilce_adi": "Kiğı",
+  "ilce_slug": "kigi",
+  "ilce_qid": "Q116824585",
+  "spot": "Peri Çayı vadisine bakan sarp yamaçları, Urartulardan Akkoyunlulara uzanan köklü tarihi ve anıtsal kalesiyle Kiğı, Yukarı Fırat havzasının kadim yerleşimlerinden biridir.",
+  "genel_bakis": "Kiğı, Bingöl'ün kuzeybatısında, dağlık ve engebeli bir topoğrafya üzerinde kurulmuş köklü bir ilçedir. Peri Çayı vadisine hâkim konumuyla tarih boyunca Urartu, Roma, Bizans, Selçuklu, Akkoyunlu ve Osmanlı gibi çeşitli medeniyetlere ev sahipliği yapmıştır. İlçenin sarp kayalıklar üzerine kurulu yerleşimi, geleneksel taş işçiliği ve stratejik konumu geçmişte önemli bir sancak merkezi olarak öne çıkmasını sağlamıştır.\n\nİlçe merkezinde yer alan tarihi yapılar, Akkoyunlu ve Osmanlı dönemlerinin mimari izlerini taşır. Sarp tepeleri çevreleyen doğal orman örtüsü, vadi tabanındaki su kaynakları ve zengin yayla kültürü Kiğı'nın karakterini şekillendirir. Dağlık coğrafyanın koruduğu sakin dokusu, geleneksel taş ve ahşap konut yapılarıyla birleşerek Yukarı Fırat havzasının kültürel mirasını yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kiğı Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinin kuzeydoğusundaki sarp ve kayalık bir tepe üzerinde yükselen kale, antik çağlardan itibaren savunma ve gözetleme amacıyla kullanılmıştır. Urartu, Bizans ve Osmanlı dönemlerinde onarılan yapı, Peri Vadisi'ne hâkim konumuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Kiğı Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kiğı Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde bulunan ve Akkoyunlu dönemine tarihlenen cami, bölgenin en önemli anıtsal ibadethanelerindendir. Kesme taş mimarisi, ahşap hatıl detayları ve sade iç mekân düzeniyle Anadolu Türk-İslam mimarisinin özgün örnekleri arasında yer alır.",
+      "gorsel_arama_terimi": "Kiğı Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Peri Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri'nin önemli kollarından biri olan Peri Çayı'nın oluşturduğu derin kanyon ve vadi tabanı, sarp yamaçları ve zengin akarsu ekosistemiyle ilçenin güney sınırını belirler.",
+      "gorsel_arama_terimi": "Peri Çayı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Löl (Zerefet)",
+      "aciklama": "Pişirilen sert hamurun içinin oyularak ufalanması, ardından tereyağı ve sarmısaklı yoğurt dökülerek sıcak servis edilmesiyle hazırlanan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Mastuva",
+      "aciklama": "Pirinç, süzme yoğurt ve unun kısık ateşte sürekli karıştırılarak pişirilmesi ve üzerine kızdırılmış yayık tereyağı gezdirilmesiyle yapılan köklü bir yöre aşıdır."
+    },
+    {
+      "ad": "Kiğı Yayla Balı",
+      "aciklama": "İlçeyi çevreleyen yüksek rakımlı dağ yamaçları ve geven florasından elde edilen berrak, aromatik yayla balıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık arazide kış aylarının sert geçmesi nedeniyle mayıs ile ekim ayları arası ziyaret için en elverişli dönemdir.",
+    "ulasim_notu": "Bingöl il merkezine yaklaşık yetmiş beş kilometre mesafede yer alan ilçeye Bingöl ve Elazığ güzergâhındaki virajlı dağ yollarından ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki tarihi taş yapıları ve camiyi incelerken yöre halkının geçmiş sancak dönemine dair aktardığı sözlü anlatımlara kulak verilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kiğı Kalesi",
+    "Kiğı Camii",
+    "Peri Çayı"
+  ]
+}

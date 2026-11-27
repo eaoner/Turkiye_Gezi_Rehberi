@@ -1,0 +1,64 @@
+{
+  "plaka": "12",
+  "il_adi": "Bingöl",
+  "ilce_adi": "Bingöl (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q1812528",
+  "spot": "Yukarı Fırat Bölümü'nün dağlık coğrafyasında yükselen Bingöl Merkez, zengin termal kaynakları, kış sporları alanları ve derin kanyonlarıyla doğayla iç içe bir seyahat deneyimi sunar.",
+  "genel_bakis": "Yukarı Fırat Bölümü'nde konumlanan Bingöl il merkezi, Çapakçur Havzası etrafında kurulan yerleşimiyle köklü bir geçmişe dayanır. Tarih boyunca Urartular, Persler, Roma, Bizans, Selçuklu ve Osmanlı hâkimiyetinde kalan bölge, sarp vadileri ve stratejik geçitleriyle dikkat çeker. Çapakçur Ovası ile çevresindeki heybetli dağ sıraları, kentin coğrafi kimliğini belirlerken zengin su kaynakları ve verimli yaylalar hayatın sürekliliğini sağlamıştır.\n\nGünümüzde merkez ilçe, kış sporları için önemli bir merkez olan Hesarek Dağı, şifalı sularıyla öne çıkan Ilıcalar ve Kös kaplıcaları ile Çır Şelalesi gibi tabiat varlıklarına ev sahipliği yapar. Karasal iklimin etkisiyle şekillenen coğrafya, doğa yürüyüşü rotaları ve yayla kültürüyle öne çıkarken yörenin geleneksel taş işçiliği ve gastronomi mirası ziyaretçilere zengin bir keşif alanı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hesarek Kayak Merkezi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Hesarek Dağı eteklerinde yer alan merkez, kaliteli kar yapısı ve farklı zorluk derecelerine sahip pistleriyle bölgenin kış sporları açısından önde gelen rotalarındandır.",
+      "gorsel_arama_terimi": "Hesarek Kayak Merkezi Bingöl",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çır Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ilıcalar beldesi sınırlarında yaklaşık 50 metre yükseklikten sarp kayalıklar arasından dökülen şelale, çevresindeki vadi peyzajı ve kanyon dokusuyla etkileyici bir tabiat mirasıdır.",
+      "gorsel_arama_terimi": "Çır Şelalesi Bingöl",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kös Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karlıova kara yolu üzerindeki vadide kaynayan zengin mineralli jeotermal sular, asırlardır bölgenin önemli bir sağlık ve termal durak noktasıdır.",
+      "gorsel_arama_terimi": "Kös Kaplıcaları Bingöl",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çapakçur Kanyonu ve Köprüsü",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kenti iki yakaya ayıran derin vadi yarıntısı, modern viyadüğü ve yamaçlarındaki yürüyüş parkurlarıyla il merkezinin panoramik silüetini gözler önüne serer.",
+      "gorsel_arama_terimi": "Çapakçur Köprüsü Bingöl",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Löl (Gömme)",
+      "aciklama": "Taş fırınlarda veya közde pişirilen kalın ekmek içinin tereyağı, çökelek ve yoğurt sosuyla harmanlandığı köklü bir hamur aşı lezzetidir."
+    },
+    {
+      "ad": "Mastuvalık Aş (Mastuvan)",
+      "aciklama": "Pirinç, süzme yoğurt ve tereyağının ağır ateşte kıvam almasıyla hazırlanan geleneksel bir sıcak yemektir."
+    },
+    {
+      "ad": "Bingöl Balı",
+      "aciklama": "Yüksek rakımlı Bingöl yaylalarının endemik çiçek florasından elde edilen coğrafi işaret tescilli doğal yayla balıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kış sporları için aralık ve mart ayları, tabiat gezileri ve yayla turları için ise haziran ve eylül arası en elverişli dönemdir.",
+    "ulasim_notu": "İl merkezinde yer alan Bingöl Havalimanı ve çevre illere bağlanan kara yolları ile ilçeye karayolu veya havayolu üzerinden rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "Bölgenin zengin yaylacılık geleneğini ve ahşap-taş el sanatlarını yerel ustaların atölyelerinde inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Hesarek Dağı Bingöl",
+    "Çır Şelalesi",
+    "Çapakçur Vadisi Bingöl",
+    "Bingöl Dağları"
+  ]
+}

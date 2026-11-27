@@ -1,0 +1,64 @@
+{
+  "plaka": "12",
+  "il_adi": "Bingöl",
+  "ilce_adi": "Genç",
+  "ilce_slug": "genc",
+  "ilce_qid": "Q2369670",
+  "spot": "Murat Nehri'nin bereketli vadisinde yükselen Genç, Urartu ve Pers izlerini taşıyan kaleleri, geniş meşe ormanları ve sarp yaylalarıyla köklü bir geçmişi yansıtır.",
+  "genel_bakis": "Bingöl'ün güneyinde yer alan Genç, Murat Nehri vadisi boyunca uzanan verimli toprakları ve stratejik konumuyla bölgenin en eski yerleşim merkezleri arasında bulunur. Tarihsel kökleri Persler dönemine dayanan ilçe, geçmişte Daraheni adıyla anılmış ve Doğu Anadolu ile Güneydoğu Anadolu arasındaki doğal geçiş koridorlarından birini oluşturmuştur. Vadinin tabanında kıvrılarak akan Murat Nehri, engebeli coğrafyayı ikiye bölerek çevresinde zengin bir flora ve orman dokusu meydana getirir.\n\nİlçenin güney kesimlerini kuşatan sarp Çotla Dağı silsilesi ve çevresindeki yaylalar, geleneksel konar-göçer hayvancılığın ve arıcılığın merkezi konumundadır. Doğal su kaynakları, sarp kayalık sırtlar üzerine kurulu savunma yapıları ve kanyon vadileri, ilçeye hem zengin bir tabiat manzarası hem de arkeolojik derinlik kazandırır. Dört mevsim sert karasal iklimin izlerini taşıyan ilçe, ilkbaharda nehir debisinin yükselmesi ve dağ yamaçlarının yeşermesiyle belirgin bir canlılığa kavuşur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sebeterias Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Genç ile Bingöl il merkezi arasında, Murat Vadisi'ne hâkim yüksek bir kaya kütlesi üzerinde kurulmuştur. Urartu Kralı Menuas dönemine atfedilen ve halk arasında Diziktepe olarak da bilinen yapı, vadi güvenliğini sağlayan bir sınır karakolu niteliğindedir.",
+      "gorsel_arama_terimi": "Sebeterias Kalesi Bingöl Genç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kral Kızı Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine yakın bir noktada, vadilerin birleştiği stratejik kayalık tepe üzerinde yer alır. Pers Hükümdarı Darius dönemine dayandırılan efsanesiyle bilinen kale kalıntıları, ilçenin tarihi adı olan Darahini'ye de kaynaklık etmiştir.",
+      "gorsel_arama_terimi": "Kral Kızı Kalesi Genç Bingöl",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Murat Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Murat Nehri'nin ilçe boyunca açtığı geniş vadi tabanı, meşe korulukları ve akarsu kıyısı taşkın düzlükleriyle ilçenin ekolojik omurgasını oluşturur. Nehir yatağı boyunca uzanan kanyonlar ve söğütlükler doğal dinlenme rotaları sunar.",
+      "gorsel_arama_terimi": "Murat Nehri Bingöl Genç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çotla Dağı ve Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Genç ilçesinin güneyinde 2.900 metreyi aşan yükseltisiyle bölgenin en heybetli kütlelerinden birini oluşturan dağ, zengin endemik bitki örtüsü ve yaz aylarında kullanılan geleneksel yayla yerleşimleriyle öne çıkar.",
+      "gorsel_arama_terimi": "Çotla Dağı Bingöl Genç",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Löl (Zerefet)",
+      "aciklama": "Fırında pişirilen mayasız kalın ekmeğin içi oyularak hazırlanan, ufalanan ekmek parçalarının tereyağı, sarımsaklı süzme yoğurt veya ayranla harmanlanmasıyla sunulan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Mastuva",
+      "aciklama": "Süzme yoğurt, pirinç ve unun kısık ateşte sürekli karıştırılarak koyulaştırılması ve üzerine kızgın yayık tereyağı gezdirilmesiyle yapılan yöresel lezzettir."
+    },
+    {
+      "ad": "Sorina Pel",
+      "aciklama": "İnce açılmış yufka katlarının arasına sarımsaklı yoğurt dökülüp üzerine kızdırılmış tereyağı eklenerek hazırlanan sıcak hamur aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası; Murat Vadisi'nin yeşillendiği ve dağ geçitlerinin kar örtüsünden arındığı ilkbahar sonu en elverişli zamandır.",
+    "ulasim_notu": "Bingöl il merkezine yaklaşık 20 kilometre uzaklıktadır. İl merkezinden kalkan toplu taşıma araçları ve demiryolu bağlantısı ile kolayca ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin köklü yaylacılık geleneği gereği yerel el dokuması yün ürünleri ve meşe ormanlarında üretilen kaliteli bal çeşitleri bölgenin temel değerleridir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sebeterias Kalesi Bingöl Genç",
+    "Murat Nehri Bingöl Genç",
+    "Çotla Dağı Bingöl Genç",
+    "Genç Bingöl Murat Vadisi"
+  ]
+}

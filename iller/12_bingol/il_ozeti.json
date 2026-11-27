@@ -1,0 +1,77 @@
+{
+  "plaka": "12",
+  "il_adi": "Bingöl",
+  "il_slug": "bingol",
+  "il_qid": "Q79760",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Yüzen Adaların ve Vadilerin Dağlık Yurdu",
+  "kapak_alt_baslik": "Yukarı Fırat Havzası'nda volkanik göller, sarp kanyonlar ve kadim kalelerle çevrili yaylalar coğrafyası",
+  "kapak_gorsel_sorgulari": [
+    "Solhan Yüzen Adalar",
+    "Hesarek Kayak Merkezi Bingöl",
+    "Çır Şelalesi Bingöl"
+  ],
+  "editoryal_giris": "Doğu Anadolu Bölgesi'nin Yukarı Fırat Havzası'nda konumlanan Bingöl, zengin akarsu ağları, yüksek dağ silsileleri ve volkanik arazi oluşumlarıyla şekillenen sarp bir coğrafyaya sahiptir. Tarih boyunca Urartulardan Roma ve Selçuklu dönemlerine uzanan stratejik geçit yollarına ev sahipliği yapan kent, Murat Nehri ve Peri Çayı vadileri boyunca sıralanan tarihi kaleleri, kaya mezarlarını ve antik yerleşim izlerini günümüze taşır.\n\nYüksek rakımlı plato alanları, meşe ormanları ve zengin su kaynakları kentin doğal peyzajının temelini oluşturur. Solhan havzasındaki rüzgarla yer değiştiren doğal adacıklar, Peri Vadisi'nin jeolojik erozyon yapıları ve dik kaya duvarlarından dökülen şelaleler, Bingöl'ün kırsal dokusunu ve el değmemiş tabiat mirasını yansıtır. Geleneksel yaylacılık kültürü ve kadim yerel mutfak pratikleri bu coğrafyada kesintisiz biçimde yaşamaya devam eder.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Murat Nehri havzasında yer alan dağlık ve engebeli arazide karasal iklim hakimdir; kışlar uzun ve yoğun kar yağışlı, yazlar kurak geçer.",
+    "en_iyi_mevsim": "Doğa yürüyüşleri ve vadi rotaları için mayıs-ekim arası, kış sporları için ocak-mart dönemi uygundur.",
+    "ulasim_mantigi": "İl merkezine hava ve kara yolu bağlantısı bulunur; dağlık ilçeler ve vadiler arasındaki ulaşım kara yolu güzergahlarıyla sağlanır.",
+    "one_cikan_kimlik": [
+      "Yüzen Adalar Tabiat Anıtı",
+      "Urartu ve Orta Çağ Kaleleri",
+      "Yüksek Yaylalar ve Krater Gölleri",
+      "Geleneksel Mutfak Mirası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Merkez Çevresi ve Doğa Rotaları",
+      "duraklar": [
+        "Ilıcalar Kaplıcaları",
+        "Çır Şelalesi",
+        "Hesarek Dağı"
+      ],
+      "aciklama": "Günün ilk bölümünde Ilıcalar mevkisindeki termal kaynaklar ve ardından bazalt kayalıklar arasından dökülen Çır Şelalesi ziyaret edilir. Öğleden sonra Hesarek Dağı eteklerindeki yayla dokusu ve manzara noktaları gezilerek merkez havzası tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Solhan Havzası ve Arkeolojik İzler",
+      "duraklar": [
+        "Yüzen Adalar Tabiat Anıtı",
+        "Zağ Mağaraları",
+        "Kalkanlı Mağaraları"
+      ],
+      "aciklama": "Solhan ilçesindeki krater gölünde rüzgarın yönüyle hareket eden sazlık kök kitlelerinden oluşan Yüzen Adalar incelenir. Ardından Murat Vadisi'ne bakan sarp kayalıklara oyulmuş çok katlı Zağ ve Kalkanlı mağara yerleşimleri görülür."
+    },
+    {
+      "gun": 3,
+      "baslik": "Tarihi Kaleler ve Peri Vadisi",
+      "duraklar": [
+        "Genç Sebiterias Kalesi",
+        "Kiğı Kalesi",
+        "Kiğı Camii"
+      ],
+      "aciklama": "Murat Nehri kenarındaki Genç Sebiterias Kalesi kalıntılarıyla başlayan rota, Peri Vadisi'ni takip ederek Kiğı Kalesi ve çevresindeki tarihi taş cami ile eski yerleşim dokusunun incelenmesiyle son bulur."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Löl (Zerfet)",
+      "aciklama": "Fırında pişirilen kalın ekmek içinin oyulup ufalanması, süzme yoğurt ve eritilmiş tereyağı ile harmanlanmasıyla hazırlanan geleneksel hamur yemeği."
+    },
+    {
+      "ad": "Mastuvalık Aş (Mastuva)",
+      "aciklama": "Pirinç, yoğurt ve tereyağının ağır ateşte kıvam alana kadar kaynatılmasıyla yapılan kırsal yöre çorbası."
+    },
+    {
+      "ad": "Keldoş",
+      "aciklama": "Kurutulmuş yufka veya bayat köy ekmeklerinin üzerine sıcak kurut ezmesi ve kızdırılmış tereyağı gezdirilerek sunulan yöresel lezzet."
+    },
+    {
+      "ad": "Bingöl Balı ve Kavurması",
+      "aciklama": "Yüksek rakımlı çiçek yaylalarında üretilen coğrafi işaretli bal ile geleneksel yöntemlerle dinlendirilerek pişirilen kazan kavurması."
+    }
+  ],
+  "editoryal_not": "Bingöl'ün vadi ve kanyon yerleşimlerinde yükselti farkları belirgindir; arazi gezilerinde sağlam zeminli yürüyüş ayakkabıları tercih edilmeli ve kırsal etaplarda yerel güzergah yönlendirmelerine dikkat edilmelidir."
+}

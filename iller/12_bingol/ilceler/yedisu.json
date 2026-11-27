@@ -1,0 +1,64 @@
+{
+  "plaka": "12",
+  "il_adi": "Bingöl",
+  "ilce_adi": "Yedisu",
+  "ilce_slug": "yedisu",
+  "ilce_qid": "Q116824195",
+  "spot": "Kuzey Anadolu Fayı üzerindeki tektonik çöküntü ovasında, Peri Çayı vadisi ve meşe ormanlarıyla çevrili dağlık bir vaha.",
+  "genel_bakis": "Bingöl'ün en kuzeyinde yer alan Yedisu, Kuzey Anadolu Fay Hattı üzerinde oluşmuş tektonik bir çöküntü ovası tabanında kuruludur. Kuzeyinde Erzurum ve Erzincan, güneyinde Kiğı ve Adaklı dağlarıyla kuşatılmış olan ilçe, ortalama 1.500 metre rakıma sahiptir. İlçenin kalbinden geçen Peri Suyu, zengin alüvyon birikintileri oluşturarak çetin dağlık arazilerin ortasında verimli bir tarım ve yayla alanı meydana getirir.\n\nİlçenin topoğrafyası sarp kanyonlar, volkanik sırtlar ve geniş meşe ormanlarıyla karakterizedir. Karasal iklimin sert kışlarına karşın korunaklı vadi tabanında mikroklima özellikleri barındıran Yedisu, geleneksel ahşap hatıllı taş mimarisi ve bozulmamış köy yerleşimleriyle geçmişin izlerini korumaktadır. Berrak su kaynakları, yüksek dağ yaylaları ve doğal bitki örtüsü bölgenin kendine yeten sakin kırsal yaşamını şekillendirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Peri Çayı Yedisu Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yedisu Ovası boyunca menderesler çizerek akan ve vadinin daraldığı kesimlerde dik kaya duvarları oluşturan akarsu havzasıdır. Çevresindeki söğüt ve kavak topluluklarıyla birlikte doğa yürüyüşü ve balıkçılık için doğal yaşam alanı sunar.",
+      "gorsel_arama_terimi": "Peri Çayı Yedisu Bingöl",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yedisu Peri Bacaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Vadi yamaçlarındaki tüflü ve killi toprak tabakalarının rüzgâr ve yağmur sularıyla aşınması sonucu meydana gelen piramidal yer şekilleridir. Vadi tabanına hâkim dik yamaçlarda jeolojik bir peyzaj sergiler.",
+      "gorsel_arama_terimi": "Yedisu Peri Bacaları Bingöl",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dinarbey Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dinarbey köyü mülki sınırları içindeki yüksek kayalık basamaklardan dökülen doğal çağlayandır. İlkbahar ve erken yaz döneminde karların erimesiyle çoğalan suları, kayalık yamaçlar arasında serin bir mikroiklim oluşturur.",
+      "gorsel_arama_terimi": "Dinarbey Şelalesi Yedisu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yedisu Horhor Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kuzey Anadolu Fay kuşağı boyunca yüzeye çıkan mineral yönünden zengin doğal termal su kaynaklarıdır. Vadi tabanında kaynayan kükürtlü ılık sular, bölgenin jeotermal yapısını gözler önüne serer.",
+      "gorsel_arama_terimi": "Yedisu Horhor Kaplıcaları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yedisu Horoz Fasulyesi",
+      "aciklama": "Yedisu Ovası'nın alüvyonlu topraklarında geleneksel tohumlarla yetiştirilen, ince kabuklu, çabuk pişen ve kendine has lezzetiyle bilinen tescilli kuru fasulye çeşididir."
+    },
+    {
+      "ad": "Löl (Zerefet)",
+      "aciklama": "Fırında pişirilen kalın hamurun içinin oyulup ufalanması, ardından sarımsaklı süzme yoğurt ve kızgın tereyağı dökülerek servis edilmesiyle hazırlanan köklü bir hamur aşıdır."
+    },
+    {
+      "ad": "Mastuvalık Yayla Çorbası",
+      "aciklama": "Gendime buğdayı ve süzme yayla yoğurdunun kısık ateşte ağır ağır kaynatılması, üzerine dağ nanesi ve kızdırılmış tereyağı eklenmesiyle pişirilen geleneksel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ geçitlerinin kardan arındığı, Peri Çayı'nın coştuğu ve yaylaların yeşillendiği haziran ile eylül ayları arası seyahat için en elverişli zamandır.",
+    "ulasim_notu": "Bingöl il merkezinden Kiğı-Yayladere güzergâhı üzerinden ya da Erzurum Çat yol ayrımından ayrılan dağ yolları takip edilerek karayoluyla ulaşılır.",
+    "kulturel_ipucu": "Sonbahar aylarında tarlalarda gerçekleşen geleneksel fasulye hasadı ve yaylalardan köye dönüş hazırlıkları yerel üretimin en hareketli dönemidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yedisu Peri Bacaları Bingöl",
+    "Peri Çayı Yedisu",
+    "Dinarbey Şelalesi Yedisu",
+    "Yedisu Ovası Bingöl"
+  ]
+}

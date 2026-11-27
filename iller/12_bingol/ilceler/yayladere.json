@@ -1,0 +1,64 @@
+{
+  "plaka": "12",
+  "il_adi": "Bingöl",
+  "ilce_adi": "Yayladere",
+  "ilce_slug": "yayladere",
+  "ilce_qid": "Q116824410",
+  "spot": "Sülbüs Dağı'nın eteklerinde derin vadiler, kaya oyması yerleşimler ve Peri Çayı havzasıyla çevrili dağlık bir coğrafya.",
+  "genel_bakis": "Bingöl'ün batı kesiminde yer alan Yayladere, sarp dağ sıraları, derin vadi tabanları ve yüksek rakımlı yayla dokusuyla şekillenen dağlık bir yerleşimdir. Doğu Anadolu ile Yukarı Fırat havzası arasındaki geçiş kuşağında konumlanan ilçe, tarih boyunca farklı uygarlıkların iz bıraktığı stratejik bir dağ coğrafyasına ev sahipliği yapmıştır. İlçenin güney sınırını çizen Peri Çayı havzası ile 2.884 metreye ulaşan Sülbüs Dağı kütlesi, bölgenin belirleyici topoğrafik çatısını meydana getirir.\n\nYayladere'de yerleşim dokusu engebeli yamaçlara uyum sağlamış taş ve ahşap karkaslı geleneksel mimari örnekleriyle dikkat çeker. Yüksek kesimlerde meşe ormanları, alpin çayırlar ve soğuk su kaynakları geniş yer tutarken, derin kanyon tabanlarında mikroklima özellikleri gözlemlenir. Doğal izolasyonu sayesinde özgün kültürel geleneklerini ve kırsal yaşam pratiklerini koruyan ilçe, doğa sporları ve dağ yürüyüşü rotaları açısından önemli bir potansiyel sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sülbüs Dağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yayladere ilçe merkezinin kuzeyinde 2.884 metre rakıma ulaşan volkanik dağ kütlesi, sivri konik yapısı ve efsanelere konu olan silüetiyle yörenin simgesel zirvesidir. Dağcılık ve zirve tırmanışı rotalarına sahip alanda zengin dağ florası ve buzul izleri bulunur.",
+      "gorsel_arama_terimi": "Sülbüs Dağı Bingöl",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kalkanlı Mağaraları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kalkanlı köyü yakınlarındaki dik kayalıklara oyulmuş çok odalı tarihi barınma ve savunma alanıdır. İç duvarlarındaki taş işçiliği ve nişler, geçmiş dönemlerde vadiyi denetleyen yerleşim birimlerine işaret eder.",
+      "gorsel_arama_terimi": "Kalkanlı Mağaraları Bingöl",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pargasur Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kalkanlı vadisinde yaklaşık otuz metrelik sarp kaya basamağından dökülen doğal çağlayandır. İlkbahar aylarında karların erimesiyle su debisi en yüksek seviyesine ulaşır ve çevresinde zengin bir vadi ekosistemi barındırır.",
+      "gorsel_arama_terimi": "Pargasur Şelalesi Yayladere",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Peri Çayı Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin güney sınırını katederek Keban havzasına doğru uzanan akarsu kanyonudur. Derin yatak profili, dik yamaçları ve kıyı şeridindeki çınar topluluklarıyla vadi tabanı boyunca doğal yürüyüş güzergâhları oluşturur.",
+      "gorsel_arama_terimi": "Peri Çayı Yayladere Bingöl",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Löl (Zerefet)",
+      "aciklama": "Fırında pişirilen kalın hamur ekmeğinin içinin oyularak ufalanması, ardından süzme yoğurt veya ayran ile eritilmiş tereyağı dökülerek servis edilmesiyle hazırlanan geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Mastuvalık Yayla Aşı",
+      "aciklama": "Pirinç veya dövme buğdayın yoğurtla pişirilip üzerine kızdırılmış tereyağı gezdirilmesiyle yapılan ve yayla kültürünü yansıtan besleyici bir yemektir."
+    },
+    {
+      "ad": "Yayladere Dağ Balı",
+      "aciklama": "Yüksek rakımlı yaylalardaki kekik, geven ve çeşitli dağ çiçeklerinden beslenen arıların ürettiği yoğun aromalı doğal çiçek balıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının kardan temizlendiği ve yayla florasının canlandığı haziran ile eylül ayları arasındaki dönem ziyaret için en uygundur.",
+    "ulasim_notu": "Bingöl merkezden Kiğı üzerinden veya Elazığ Karakoçan güzergâhından dağ yolları takip edilerek karayoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yaz aylarında yaylacılık faaliyetlerinin yoğunlaştığı köylerde geleneksel süt ürünleri ve arıcılık üretim döngüsü gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sülbüs Dağı Yayladere",
+    "Pargasur Şelalesi Kalkanlı",
+    "Peri Çayı Bingöl",
+    "Yayladere Bingöl genel görünüm"
+  ]
+}

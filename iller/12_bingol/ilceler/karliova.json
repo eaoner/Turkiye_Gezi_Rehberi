@@ -1,0 +1,56 @@
+{
+  "plaka": "12",
+  "il_adi": "Bingöl",
+  "ilce_adi": "Karlıova",
+  "ilce_slug": "karliova",
+  "ilce_qid": "Q116846233",
+  "spot": "Bingöl Dağları'nın eteklerinde güneşin doğuşunu izleme noktaları, Göynük Çayı vadisi ve zengin yayla kültürüyle öne çıkan yüksek rakımlı ilçe.",
+  "genel_bakis": "Karlıova, Doğu Anadolu Bölgesi'nde Bingöl Dağları ve Şerafettin Dağları arasında uzanan yüksek platolar üzerinde yer alır. Kar örtüsünün yılın önemli bir bölümünde yerde kaldığı ilçe, adını da bu sert ve karakteristik kış coğrafyasından alır. Göynük Çayı havzasında şekillenen yerleşim dokusu; geniş meraları, serin pınarları ve volkanik arazi yapısıyla Doğu Anadolu yayla geleneğinin en canlı sürdürüldüğü merkezlerden biridir.\n\nİlçe sınırlarında yükselen Bingöl Dağları'nın zirveleri, özellikle Kale Tepesi mevkisinde yaz aylarında atmosferik kırılmalar neticesinde izlenen güneş doğuşu manzaralarıyla bilinir. Dağ eteklerindeki krater gölleri, zengin flora çeşitliliği ve geleneksel göçebe hayvancılık kültürü, Karlıova'yı doğa gözlemcileri ve dağ yürüyüşü meraklıları için özgün bir coğrafi durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bingöl Dağları Kale Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Karlıova ilçesinin kuzeyinde Bingöl Dağları üzerinde yer alan seyir noktası, temmuz ve ağustos aylarında güneşin ufuktan çok renkli kırılmalarla yükselişini izleme geleneğiyle tanınır. Yüksek rakımlı zirve, geniş dağ panoraması ve krater oluşumlarıyla bölgenin en bilinen doğal gözlem alanlarındandır.",
+      "gorsel_arama_terimi": "Bingol Daglari Gun Dogumu Karliova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göynük Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Murat Nehri'nin önemli kollarından biri olan Göynük Çayı, ilçe merkezi boyunca uzanarak tarım alanlarına ve yayla yerleşimlerine hayat verir. Vadi tabanı boyunca uzanan su kaynakları, söğüt korulukları ve sarp yamaçlar doğa yürüyüşleri için uygun rotalar sunar.",
+      "gorsel_arama_terimi": "Goynuk Cayi Karliova Bingol",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şerafettin Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güneyinde yükselen Şerafettin Dağları eteklerinde kurulu geniş yaylalar, zengin alpin bitki örtüsü ve soğuk su gözeleriyle geleneksel yaylacılık faaliyetlerinin sürdürüldüğü doğal otlak alanlarıdır.",
+      "gorsel_arama_terimi": "Serafettin Daglari Yayla Bingol",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mastuva",
+      "aciklama": "Yayla yoğurdu, pirinç ve unun kısık ateşte sürekli karıştırılarak pişirilmesi ve üzerine kızgın tereyağı dökülmesiyle hazırlanan geleneksel sıcak yemek."
+    },
+    {
+      "ad": "Löl (Zerfet)",
+      "aciklama": "Sert fırın hamurunun içi oyulduktan sonra ufalanan ekmek parçalarının tereyağı, sarımsaklı ayran veya süzme yoğurtla harmanlanmasıyla sunulan yöresel lezzet."
+    },
+    {
+      "ad": "Karlıova Yayla Balı",
+      "aciklama": "Bingöl Dağları'nın yüksek kesimlerindeki kekik, geven ve zengin kır çiçeklerinden elde edilen açık renkli ve yoğun kıvamlı yayla balı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Bingöl Dağları'nda güneşin doğuşunu izlemek ve yaylaları keşfetmek için en uygun dönem temmuz ve ağustos aylarıdır.",
+    "ulasim_notu": "İlçe merkezi Bingöl-Erzurum karayolu üzerinde bulunur. İl merkezine yaklaşık 70 kilometre mesafede olup karayolu ile düzenli ulaşım sağlanır.",
+    "kulturel_ipucu": "Yüksek rakım sebebiyle yaz aylarında dahi sabah erken saatlerde hava oldukça serindir; doğa gezilerinde katmanlı giysiler tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karliova Bingol Daglari manzara",
+    "Goynuk Cayi Karliova Bingol",
+    "Serafettin Daglari Bingol"
+  ]
+}

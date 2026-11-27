@@ -1,0 +1,57 @@
+{
+  "plaka": "12",
+  "il_adi": "Bingöl",
+  "ilce_adi": "Solhan",
+  "ilce_slug": "solhan",
+  "ilce_qid": "Q49109081",
+  "spot": "Turnalar Gölü'ndeki hareketli adacıkları ve kayalıklara oyulmuş çok katlı Zağ Mağaraları ile Solhan, Doğu Anadolu'nun özgün jeolojik ve arkeolojik miras duraklarından biridir.",
+  "genel_bakis": "Bingöl'ün doğusunda, Muş sınırında yer alan Solhan, sarp dağ sıraları ile volkanik platoların kesiştiği yüksek bir coğrafyada konumlanır. Tarih boyunca Doğu Anadolu'nun önemli kervan ve geçiş yolları üzerinde bulunan ilçe, Urartulardan Bizans'a uzanan köklü bir iskân geçmişine sahiptir. İlçenin dağlık yapısı, Murat Nehri havzasına bağlanan derin vadiler ve zengin kaynak sularıyla şekillenirken, tarım ve yaylacılık temel kırsal yaşam biçimini oluşturur.\n\nİlçenin en tanınmış simgesi, Hazarşah köyü Aksakal mezrasında yer alan ve krater gölü niteliğindeki Turnalar Gölü üzerinde bağımsız hareket eden Yüzen Adalar'dır. Doğal bir tabiat anıtı olan bu gölün yanı sıra Murat Vadisi sırtlarına oyulmuş erken Hristiyanlık dönemi kaya yerleşimleri, Solhan'ı hem doğa gözlemcileri hem de tarih meraklıları için çekici kılar. Karasal iklimin hüküm sürdüğü ilçe, ilkbahar aylarında karların erimesiyle canlanan zengin flora dokusu ve yaylalarıyla öne çıkar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yüzen Adalar Tabiat Anıtı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hazarşah köyü yakınlarındaki Turnalar Gölü üzerinde yer alan üç bağımsız çim ada, rüzgârın ve su akıntısının etkisiyle göl yüzeyinde serbestçe yer değiştirir. Orman içi krater çanağında bulunan bu jeolojik oluşum, Türkiye'nin tescilli nadir tabiat anıtları arasındadır.",
+      "gorsel_arama_terimi": "Yüzen Adalar Solhan Bingöl",
+      "wikidata_qid": "Q20472614"
+    },
+    {
+      "ad": "Zağ Mağaraları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kuşburnu köyü yakınlarında, Murat Nehri'ne bakan sarp kayalık yamaçlara oyulmuş çok katlı mağara kompleksidir. Erken Hristiyanlık ve Bizans dönemlerinde sığınak, ibadet ve yaşam alanı olarak kullanılan odalar birbirine geçit ve bacalarla bağlanır.",
+      "gorsel_arama_terimi": "Zağ Mağaraları Bingöl Solhan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Murat Vadisi ve Masala Çayı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güney sınırını çizen Murat Nehri ile ilçeyi baştan başa kat eden Masala Çayı'nın oluşturduğu vadi sistemi, söğüt ve kavak koruluklarıyla çevrili ferah yürüyüş hatları ve doğal dinlenme sahaları sunar.",
+      "gorsel_arama_terimi": "Murat Nehri Solhan Bingöl",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Löl (Zerefet)",
+      "aciklama": "Fırında pişirilen kalın mayasız ekmeğin içinin oyulup ufalanması, ardından sarımsaklı süzme yoğurt ve kızgın tereyağı ile harmanlanmasıyla sunulan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Mastuva",
+      "aciklama": "Pirinç, süzme yoğurt ve unun kısık ateşte sürekli karıştırılarak pişirilmesi ve üzerine eritilmiş yayık tereyağı gezdirilmesiyle hazırlanan sıcak bir aştır."
+    },
+    {
+      "ad": "Bingöl Balı",
+      "aciklama": "Solhan ve çevresindeki yüksek yaylalarda yetişen zengin kekik ve geven çiçeklerinden elde edilen, yoğun aromalı ve açık renkli yayla balıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüzen Adalar'ın çevresindeki yeşil dokuyu izlemek ve sarp yamaçlardaki tarihi alanları rahatça gezebilmek için mayıs ile ekim ayları arasındaki dönem en uygundur.",
+    "ulasim_notu": "İlçe merkezi, Bingöl-Muş D300 kara yolu üzerinde yer alır. Yüzen Adalar Tabiat Anıtı'na ilçe merkezinden ayrılan asfalt köy yolu üzerinden yaklaşık 20 dakikalık bir sürüşle ulaşılır.",
+    "kulturel_ipucu": "Turnalar Gölü çevresindeki hassas turba ve çim zemin örtüsünün korunması amacıyla adacıkların üzerine çıkılmaması ve çevre ahşap seyir teraslarının kullanılması tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yüzen Adalar Solhan Bingöl",
+    "Zağ Mağaraları Solhan Bingöl",
+    "Turnalar Gölü Solhan",
+    "Solhan Murat Vadisi"
+  ]
+}

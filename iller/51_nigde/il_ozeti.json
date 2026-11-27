@@ -1,0 +1,91 @@
+{
+  "plaka": "51",
+  "il_adi": "Niğde",
+  "il_slug": "nigde",
+  "il_qid": "Q155219",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Aladağların Gölgesinde Tarih ve Doğa",
+  "kapak_alt_baslik": "Antik Tyana su kemerlerinden Aladağlar Milli Parkı ve Gümüşler Manastırına uzanan kadim İç Anadolu rotası",
+  "kapak_gorsel_sorgulari": [
+    "Gümüşler Monastery",
+    "Tyana aqueduct",
+    "Aladağlar National Park",
+    "Niğde Alaeddin Mosque"
+  ],
+  "editoryal_giris": "Orta Anadolu bozkırının güneydoğu sınırında yükselen Niğde, Hititler ve Roma'dan Selçuklu ile Osmanlı mirasına uzanan derin bir kültürel sürekliliği temsil eder. Antik dönemde Kapadokya'nın güney kapısı sayılan Tyana Ören Yeri ve Kemerhisar Roma su kemerleri kentin kadim hafızasını taşırken, Gümüşler Manastırı kaya mimarisi ile günümüze ulaşan özgün duvar freskleriyle Anadolu sanatında benzersiz bir yere sahiptir. Selçuklu mimarisinin incelikli örneklerinden Alaaddin Camii ve Hüdavent Hatun Türbesi ise taş işçiliğinin bölgedeki doruk noktasını gözler önüne serer.\n\nKentin coğrafi kimliğini güney ve doğuda heybetle uzanan Toros silsilesi, özellikle Aladağlar ve Bolkar Dağları belirler. Demirkazık Zirvesi, Yedigöller Platosu ve Emli Vadisi dağcılık ile doğa yürüyüşü disiplinlerinin Türkiye'deki en önemli merkezleri arasında yer alır. Yüksek platolarda saklanan buzul gölleri ile volkanik Narlıgöl kraterinin dingin atmosferi, geniş elma bahçeleri ve köklü gastronomi kültürüyle birleşerek bölgeye dingin bir rota kimliği kazandırır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Anadolu ve Akdeniz geçiş kuşağında yer alır; kışları soğuk ve kar yağışlı, yazları kurak ve ılık geçen karasal iklim görülür. Güneyinde Aladağlar ve Bolkar dağ silsileleri yükselir.",
+    "en_iyi_mevsim": "Mayıs ile ekim ayları arasındaki dönem hem dağ yürüyüşleri hem de tarihi ören yerleri için ideal koşullar sunar.",
+    "ulasim_mantigi": "Kayseri, Nevşehir ve Adana havalimanlarına karayoluyla bağlıdır; Niğde Garı ve Adana-Konya demiryolu hattı raylı ulaşım alternatifleri sağlar.",
+    "one_cikan_kimlik": [
+      "Aladağlar ve dağcılık rotaları",
+      "Gümüşler Manastırı kaya freskleri",
+      "Tyana Antik Kenti ve Roma su kemerleri",
+      "Selçuklu taş işçiliği ve medreseler",
+      "Niğde elması ve bağcılık kültürü"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Kaya Manastırları",
+      "duraklar": [
+        "Niğde Kalesi",
+        "Alaaddin Camii",
+        "Hüdavent Hatun Türbesi",
+        "Ak Medrese",
+        "Gümüşler Manastırı"
+      ],
+      "aciklama": "Günün ilk yarısında kale eteklerindeki Selçuklu mirası Alaaddin Camii, Hüdavent Hatun Türbesi ve Ak Medrese incelenir. Öğleden sonra merkeze yakın mesafedeki Gümüşler Manastırı'na geçilerek kaya oyma kilise mimarisi ve meşhur duvar freskleri yerinde görülür."
+    },
+    {
+      "gun": 2,
+      "baslik": "Antik Tyana ve Kervan Yolları",
+      "duraklar": [
+        "Kemerhisar Roma Su Kemerleri",
+        "Tyana Ören Yeri",
+        "Bor Tarihi Çarşı",
+        "Öküz Mehmet Paşa Kervansarayı"
+      ],
+      "aciklama": "Kemerhisar bölgesindeki anıtsal Roma su kemerleri ve Tyana ören yeri kalıntılarıyla başlayan tur, Bor'un geleneksel sokak dokusu üzerinden Ulukışla güzergahındaki anıtsal Öküz Mehmet Paşa Kervansarayı ile tamamlanır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Aladağlar Platosu ve Krater Gölleri",
+      "duraklar": [
+        "Aladağlar Millî Parkı",
+        "Emli Vadisi",
+        "Demirkazık eteği",
+        "Narlıgöl Krater Gölü"
+      ],
+      "aciklama": "Çamardı ilçesi üzerinden Aladağlar eteklerine hareket edilerek Emli Vadisi boyunca doğa yürüyüşü yapılır. Zirvelerin manzarası izlendikten sonra kuzey hattına dönülerek jeotermal özellikler barındıran Narlıgöl krater gölü kıyısında rota noktalanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Niğde Tavası",
+      "aciklama": "Kuzu eti, domates, sarımsak ve biberin özel fırın tepsisinde ağır ateşte kendi yağında pişirilmesiyle hazırlanan geleneksel fırın yemeği."
+    },
+    {
+      "ad": "Mazaklı Köftesi",
+      "aciklama": "İnce bulgur, kıyma ve baharatların yoğrulup haşlanması ve tereyağlı sos eşliğinde sunulmasıyla hazırlanan yöresel köfte."
+    },
+    {
+      "ad": "Söğürme",
+      "aciklama": "Közlenmiş patlıcanların et veya tereyağı eşliğinde tavada harmanlanmasıyla yapılan köklü bir sıcak lezzet."
+    },
+    {
+      "ad": "Kaygana",
+      "aciklama": "Yumurta ve un harcının tavada pişirilip üzerine ceviz ve şerbet eklenmesiyle servis edilen geleneksel Niğde tatlısı."
+    },
+    {
+      "ad": "Ayva Boranisi",
+      "aciklama": "Kuşbaşı et, nohut ve dilimlenmiş ayvaların pekmez dengesiyle tencerede pişirildiği özgün bir meyveli et yemeği."
+    },
+    {
+      "ad": "Tahinli Pide",
+      "aciklama": "Geleneksel taş fırınlarda bol tahin ve şekerli harcın mayalı hamurla buluşturulmasıyla pişirilen çıtır hamur işi."
+    }
+  ],
+  "editoryal_not": "Aladağlar ve Demirkazık çevresinde doğa yürüyüşü planlayanların hava değişimlerine uygun teknik kıyafetler seçmesi, kış aylarında ise karayollarında zincir ve kış lastiği bulundurması önerilir."
+}

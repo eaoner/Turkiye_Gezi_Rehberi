@@ -1,0 +1,63 @@
+{
+  "plaka": "51",
+  "il_adi": "Niğde",
+  "ilce_adi": "Çamardı",
+  "ilce_slug": "camardi",
+  "ilce_qid": "Q14530264",
+  "spot": "Aladağlar'ın sarp zirveleri eteğinde kurulu Çamardı, derin kanyonları, buzulyalak gölleri ve dağcılık rotalarıyla Türkiye'nin önde gelen doğa sporları merkezidir.",
+  "genel_bakis": "Niğde'nin güneydoğusunda, Toros Dağları'nın en yüksek ve görkemli kesimi olan Aladağlar kütlesinin batı yamacında yer alan Çamardı, zengin jeomorfolojik yapısı ve dik kireçtaşı duvarlarıyla tanınır. Antik devirlerde madencilik faaliyetleri ve dağ geçitleriyle anılan bölge, Selçuklu ve Osmanlı dönemlerinde yarı göçebe Yörük-Türkmen kültürünün ve yaylacılık geleneğinin merkezi olmuştur. İlçe coğrafyası, üç bin metreyi aşan onlarca zirvesi ve karstik vadileriyle doğa araştırmacıları ve dağcılık camiası için uluslararası ölçekte bir çekim noktası oluşturur.\n\nAladağlar Millî Parkı sınırlarının büyük bir kısmına ev sahipliği yapan ilçe, Demirkazık Zirvesi, Emli Vadisi ve Yedigöller Platosu gibi eşsiz ekosistemleri bünyesinde barındırır. Ecemiş Çayı boyunca uzanan vadi tabanları bereketli elma ve ceviz bahçeleriyle kaplı olup, kırsal yaşamın yalın ritmini ve geleneksel İç Anadolu yayla kültürünü günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aladağlar Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toros Sıradağları'nın en yüksek zirvelerini, buzul göllerini ve zengin yaban hayatını barındıran millî park, dağcılık, tırmanış ve doğa yürüyüşü rotalarıyla öne çıkan geniş bir ekosistem koruma alanıdır.",
+      "gorsel_arama_terimi": "Aladağlar Millî Parkı Çamardı",
+      "wikidata_qid": "Q4705500"
+    },
+    {
+      "ad": "Demirkazık Zirvesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "3.756 metre yüksekliğiyle Aladağlar masifinin en ikonik kireçtaşı zirvesi olan Demirkazık, klasik dağcılık tırmanış hatları ve heybetli kuzey duvarıyla dağ sporları tarihinin en prestijli noktalarındandır.",
+      "gorsel_arama_terimi": "Demirkazık Zirvesi Aladağlar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Emli Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sedir ve karaçam ormanlarıyla kaplı tabanı, dik kanyon yamaçları ve yürüyüş patikalarıyla Emli Vadisi, Aladağlar'a yapılan doğa yürüyüşleri ve kamp faaliyetleri için ana başlangıç vadilerinden biridir.",
+      "gorsel_arama_terimi": "Emli Vadisi Aladağlar Çamardı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yedigöller Platosu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yaklaşık 3.100 metre irtifada yer alan bu karstik plato, buzul erimeleriyle beslenen irili ufaklı turkuaz renkli sirk gölleri ve yalçın kaya platolarıyla Aladağlar'ın en etkileyici yüksek irtifa rotalarındandır.",
+      "gorsel_arama_terimi": "Aladağlar Yedigöller platosu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Niğde Tavası",
+      "aciklama": "Kuzu eti, domates, yeşil biber, sarımsak ve kuyruk yağının taş fırınlarda bakır tepsilerde kısık ateşte ağır ağır pişirilmesiyle hazırlanan geleneksel et yemeği."
+    },
+    {
+      "ad": "Çamardı Dondurması",
+      "aciklama": "İlçenin yaylalarından toplanan doğal salep ve keçi sütüyle geleneksel yöntemlerle dövülerek üretilen, kıvamı ve aromasıyla ün yapmış yöresel dondurma."
+    },
+    {
+      "ad": "Tahinli Pide",
+      "aciklama": "Mayalı hamurun yoğun tahin harcıyla yoğrulup taş fırınlarda gevrek şekilde pişirilmesiyle yapılan, Niğde ve çevre ilçelerin en köklü fırın lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ tırmanışları, yayla gezileri ve vadi yürüyüşleri için en elverişli dönem haziran sonundan eylül sonuna kadar olan yaz ve erken sonbahar aylarıdır.",
+    "ulasim_notu": "Niğde il merkezinden güneydoğu yönüne uzanan kara yolu ile yaklaşık kırk dakikalık bir sürüşle Çamardı ilçe merkezine ve vadilere ulaşılır.",
+    "kulturel_ipucu": "Dağcılık ve trekking parkurlarına çıkmadan önce rota durumunu ve hava tahminlerini incelemek, yüksek irtifaya uygun donanımla hareket etmek emniyet açısından önemlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Aladağlar Demirkazık Niğde",
+    "Çamardı Aladağlar manzarası",
+    "Emli Vadisi Niğde"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "51",
+  "il_adi": "Niğde",
+  "ilce_adi": "Çiftlik",
+  "ilce_slug": "ciftlik",
+  "ilce_qid": "Q2129137",
+  "spot": "Melendiz Dağları ve Göllüdağ volkanik sahasında yer alan Çiftlik; Neolitik çağ höyükleri, tarih öncesi obsidiyen yatakları ve maar gölüyle Kapadokya'nın erken yerleşim belleğini barındırır.",
+  "genel_bakis": "Niğde'nin kuzeybatısında, sönmüş volkan kütleleri Melendiz ve Göllüdağ arasındaki yüksek platoda kurulu olan Çiftlik, prehistorik dönemlerden itibaren Anadolu'nun en kritik hammadde ve ticaret havzalarından biridir. Yörenin zengin volkanik cam yani obsidiyen kaynakları, Paleolitik ve Neolitik çağlardan başlayarak Yakın Doğu'nun dört bir yanına yayılan kesici alet üretiminin ve takas ağının merkez üssü olmuştur. İlçe coğrafyası, tüf tabakalarından oluşan sarp yükseltileri, krater çukurları ve geniş yayla düzlükleriyle Orta Anadolu'nun özgün bir jeomorfolojik kesitini sunar.\n\nÇiftlik kırsalı, Geç Hitit dönemine tarihlenen dağ zirvesi tahkimatlarından tüf kayalara oyulmuş yer altı sığınaklarına kadar katmanlı bir kültürel mirasa ev sahipliği yapar. Bereketli vadi tabanlarında sürdürülen patates ve tahıl tarımı ile yayla hayvancılığı, yerel halkın dingin yaşam tarzını şekillendirirken; bozulmamış volkanik doğa yürüyüş meraklıları ve arkeoloji araştırmacıları için değerli keşif rotaları vadeder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Göllüdağ Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Sönmüş Göllüdağ volkanının krater çanağı kenarında, Geç Hitit dönemine tarihlenen sur kalıntıları, saray temelleri ve tapınak izleri barındıran önemli bir yüksek irtifa yerleşimidir.",
+      "gorsel_arama_terimi": "Göllüdağ Ören Yeri Niğde",
+      "wikidata_qid": "Q51614"
+    },
+    {
+      "ad": "Tepecik Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezine yakın konumda yer alan, Çanak Çömleksiz Neolitik devirden Kalkolitik çağa uzanan kesintisiz yerleşim katmanları ve obsidiyen işleme atölyeleriyle dikkat çeken arkeolojik höyüktür.",
+      "gorsel_arama_terimi": "Tepecik Höyük Çiftlik Niğde",
+      "wikidata_qid": "Q2404102"
+    },
+    {
+      "ad": "Narlıgöl Maar Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Volkanik patlama sonucu oluşmuş bir krater gölü olan Narlıgöl, mineral yönünden zengin jeotermal suları, mevsimlere göre renk değiştiren su yüzeyi ve dik tüf yamaçlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Narlıgöl Krater Gölü",
+      "wikidata_qid": "Q20988477"
+    },
+    {
+      "ad": "Kömürcü Kaletepe Obsidiyen Atölyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Göllüdağ eteklerindeki Kaletepe Deresi boyunca uzanan, yüz binlerce yıllık Paleolitik ve Neolitik alet yongalama kalıntılarıyla dünyanın en eski taş işleme merkezlerinden biridir.",
+      "gorsel_arama_terimi": "Kömürcü Obsidiyen Kaletepe",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Niğde Tavası",
+      "aciklama": "Kuzu kuşbaşı eti, domates, yeşil biber, sarımsak ve kuyruk yağının taş fırında bakır tepside ağır ateşte pişirildiği yöresel fırın yemeği."
+    },
+    {
+      "ad": "Melendiz Patates Yahnisi",
+      "aciklama": "İlçenin volkanik tüflü topraklarında yetiştirilen yüksek lezzetli patateslerin kuşbaşı et, kuru soğan ve salçayla ağır ateşte tencerede kaynatılmasıyla hazırlanan geleneksel tencere aşı."
+    },
+    {
+      "ad": "Tahinli Pide",
+      "aciklama": "Mayalı hamurun bol tahin ile yoğrulup taş fırınlarda gevrek kıvama gelene dek pişirilmesiyle yapılan meşhur Niğde çöreği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım nedeniyle Göllüdağ ve Narlıgöl rotalarını gezmek için en uygun dönem mayıs ayından ekim ayının ortalarına kadar olan ılık yaz ve erken sonbahar mevsimidir.",
+    "ulasim_notu": "Niğde merkezden kuzeybatı yönündeki dağ yolu takip edilerek yaklaşık kırk beş kilometrelik asfalt karayolu ile Çiftlik ilçesine ve çevre köylere ulaşım sağlanır.",
+    "kulturel_ipucu": "Göllüdağ zirvesi ve Kaletepe sahasındaki prehistorik kalıntıları gezerken volkanik kayaç yapısına uygun yürüyüş ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Narlıgöl krater gölü",
+    "Göllüdağ Niğde",
+    "Çiftlik Melendiz manzarası",
+    "Tepecik Çiftlik kazısı"
+  ]
+}

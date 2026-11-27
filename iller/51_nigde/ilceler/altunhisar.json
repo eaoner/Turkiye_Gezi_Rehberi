@@ -1,0 +1,64 @@
+{
+  "plaka": "51",
+  "il_adi": "Niğde",
+  "ilce_adi": "Altunhisar",
+  "ilce_slug": "altunhisar",
+  "ilce_qid": "Q49100599",
+  "spot": "Hasan Dağı'nın bereketli eteklerinde yükselen Altunhisar, binlerce yıllık Kınık Höyük kazıları, Bizans dönemi taş mirası Sivri Kilise ve yemyeşil Zindan Vadisi ile Niğde'nin köklü tarihini ve doğasını buluşturur.",
+  "genel_bakis": "Niğde'nin batısında, volkanik Hasan Dağı ile Melendiz Dağları silsilesinin güneybatı eteklerinde kurulan Altunhisar, İç Anadolu'nun en eski yerleşim havzalarından birine ev sahipliği yapar. Antik Çağ'dan itibaren önemli ticaret yollarının ve kervan hatlarının geçiş noktasında yer alan ilçe, Hititlerden Perslere, Roma ve Bizans'tan Karamanoğulları ile Osmanlı'ya kadar uzanan çok katmanlı bir kültürel mirasa sahiptir. Yeşilyurt mevkiindeki Kınık Höyük'te sürdürülen arkeolojik kazılar, bölgenin Demir Çağı ve Akamenid (Pers) dönemlerinde anıtsal tapınaklara sahip stratejik bir merkez olduğunu kanıtlar.\n\nİlçenin tarıma dayalı ekonomik yaşamı; geniş elma ve meyve bahçeleri, patates tarlaları ve bağcılık faaliyetleri çevresinde şekillenir. Dik yamaçların arasından süzülen kaynak sularının hayat verdiği Zindan Vadisi, bozkır coğrafyasında serin bir vaha sunarken; ilçe merkezindeki Karamanoğlu mirası taş yapılar ve köylerdeki kaya oyma mekanlar tarih boyunca süregelen yerleşim sürekliliğini yansıtır. Altunhisar, tarih ve doğanın iç içe geçtiği sakin yapısıyla Kapadokya havzasının keşfe açık durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kınık Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "Yeşilyurt beldesi yakınlarında yer alan höyük, Demir Çağı, Helenistik ve Akamenid Pers dönemlerine ait anıtsal surlar ile bir tapınak kompleksini barındıran önemli bir arkeolojik merkezdir.",
+      "gorsel_arama_terimi": "Kınık Höyük Niğde",
+      "wikidata_qid": "Q22085863"
+    },
+    {
+      "ad": "Sivri Kilise",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yeşilyurt köyünde bulunan ve Orta Bizans dönemine tarihlenen yapı, kapalı Yunan haçı planı, kesme taş mimarisi, kubbe kasnağı ve duvarlarındaki fresk izleriyle dikkat çeker.",
+      "gorsel_arama_terimi": "Sivri Kilise Niğde",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zindan Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda uzanan vadi, dik kaya yamaçları, serin su kaynakları, söğüt ve kavak ağaçlarıyla çevrili yürüyüş rotaları sunan doğal bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Zindan Vadisi Altunhisar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karamanoğlu Yakup Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki Orta Mahalle'de yer alan cami ve yanı başındaki tarihi taş çeşme, bölgedeki Karamanoğulları Beyliği dönemine ait mimari işçiliği günümüze taşır.",
+      "gorsel_arama_terimi": "Karamanoğlu Yakup Bey Camii Altunhisar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Niğde Tavası",
+      "aciklama": "Kuzu eti, domates, yeşil biber, sarımsak ve kuyruk yağının taş fırında odun ateşinde ağır ağır pişirilmesiyle hazırlanan geleneksel tepsi yemeği."
+    },
+    {
+      "ad": "Ayva Boranisi",
+      "aciklama": "Kuşbaşı et, haşlanmış nohut ve dilimlenmiş ayvaların pekmez eşliğinde kısık ateşte pişirilmesiyle yapılan tatlı ve tuzlu dengesine sahip tencere yemeği."
+    },
+    {
+      "ad": "Mazaklı Köftesi",
+      "aciklama": "İnce bulgur, kıyma ve baharatlarla yoğrulup misket boyutunda yuvarlanan köftelerin salçalı ve tereyağlı sos eşliğinde kaynatılmasıyla hazırlanan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; meyve bahçelerinin yeşerdiği veya hasat döneminin yaşandığı, yürüyüş ve açık hava gezileri için elverişli serin havalar sunar.",
+    "ulasim_notu": "Niğde il merkezine yaklaşık 35 kilometre mesafede bulunan ilçeye Bor güzergahı üzerinden düzenli karayolu bağlantısı ve minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Yeşilyurt çevresindeki höyük ve tarihi kalıntıları gezerken köy içindeki geleneksel taş işçiliğine sahip eski konut yapıları da incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kınık Höyük",
+    "Sivri Kilise Niğde",
+    "Zindan Vadisi Altunhisar",
+    "Altunhisar Niğde"
+  ]
+}

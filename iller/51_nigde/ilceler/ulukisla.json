@@ -1,0 +1,52 @@
+{
+  "plaka": "51",
+  "il_adi": "Niğde",
+  "ilce_adi": "Ulukışla",
+  "ilce_slug": "ulukisla",
+  "ilce_qid": "Q3150097",
+  "spot": "İç Anadolu'yu Akdeniz'e bağlayan tarihî geçit güzergâhında yer alan Ulukışla, Osmanlı menzil mirası ve Bolkar Dağları'nın buzul gölleriyle öne çıkar.",
+  "genel_bakis": "Ulukışla, İç Anadolu Bölgesi'nin güney ucunda, Toros Dağları silsilesinin kuzey eteklerinde konumlanan tarihî bir kavşak noktasıdır. Antik Çağ'dan itibaren Kilikya Kapıları'na (Gülek Boğazı) uzanan kervan ve sefer güzergâhı üzerinde yer alması, ilçeyi stratejik bir lojistik merkez haline getirmiştir. 17. yüzyılda Sadrazam Damat Öküz Mehmet Paşa tarafından inşa ettirilen külliye, bölgenin klasik Osmanlı menzil mimarisindeki ağırlığını açıkça yansıtır.\n\nİlçenin güneyini çevreleyen Bolkar Dağları, zengin karstik ve buzul topoğrafyasıyla doğa araştırmacıları ve dağcılar için önemli bir merkezdir. Karagöl ve Çinili Göl gibi yüksek rakımlı buzul gölleri ile endemik flora ve fauna türlerine ev sahipliği yapan vadi ve yaylalar, Ulukışla'nın coğrafi kimliğini belirler. Tarih boyunca tüccarların, orduların ve yaylacıların kesişim noktası olan ilçe, geçmişin ulaşım mirasını günümüzde de demiryolu ve karayolu bağlantılarıyla korur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Öküz Mehmet Paşa Külliyesi ve Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1616-1619 yıllarında Sadrazam Damat Öküz Mehmet Paşa tarafından yaptırılan külliye; kervansaray, cami, hamam, sıbyan mektebi ve arastadan meydana gelir. Doğu seferleri sırasında konaklama ve menzil güvenliğini sağlayan yapı, kesme taş mimarisiyle ayaktadır.",
+      "gorsel_arama_terimi": "Öküz Mehmet Paşa Külliyesi Ulukışla",
+      "wikidata_qid": "Q115934527"
+    },
+    {
+      "ad": "Bolkar Dağları Karagöl ve Çinili Göl",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bolkar Dağları üzerinde yaklaşık 2.600 metre rakımda yer alan bu buzul gölleri, sirk çanakları içerisinde oluşmuştur. Yalnızca bu bölgede yaşayan Toros kurbağası (Rana holtzi) gibi endemik türlere ev sahipliği yapan alan, dağ yürüyüşü rotaları içerir.",
+      "gorsel_arama_terimi": "Bolkar Dağları Karagöl",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Porsuk Höyük (Zeyve Höyük)",
+      "kategori": "Antik Kent",
+      "aciklama": "Hitit, Frig ve Roma dönemlerine ait katmanların bulunduğu Porsuk Höyük, Toros geçitlerini denetleyen stratejik bir garnizon ve yerleşim merkezidir. Yapılan kazılarda özellikle Hitit dönemine ait sur duvarları ve kerpiç yapılar gün yüzüne çıkarılmıştır.",
+      "gorsel_arama_terimi": "Porsuk Höyük Ulukışla",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Niğde Tavası",
+      "aciklama": "Kuzu eti, domates, sarımsak ve biberin toprak kapta kuyruk yağıyla fırınlanmasıyla hazırlanan geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Tahinli Pide",
+      "aciklama": "İnce açılmış mayalı hamurun arasına bol miktarda tahin eklenerek taş fırında pişirilen, yöreye özgü hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Külliye ve tarihî yapılar yıl boyu gezilebilir; Bolkar Dağları ve buzul gölleri rotaları için haziran ile eylül ayları arasındaki dönem en elverişlidir.",
+    "ulasim_notu": "İlçe, Adana-Ankara karayolu ve tarihî Hicaz/Bağdat demiryolu hattı üzerinde yer alır; tren ve otobüs bağlantıları mevcuttur.",
+    "kulturel_ipucu": "Bolkar Dağları göller bölgesinde endemik Toros kurbağasını ve alp çayırlarını korumak amacıyla doğal yaşam alanına müdahaleden kaçınılmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Öküz Mehmet Paşa Külliyesi",
+    "Bolkar Dağları Karagöl",
+    "Bolkar Dağları Çinili Göl"
+  ]
+}

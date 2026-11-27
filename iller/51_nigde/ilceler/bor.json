@@ -1,0 +1,64 @@
+{
+  "plaka": "51",
+  "il_adi": "Niğde",
+  "ilce_adi": "Bor",
+  "ilce_slug": "bor",
+  "ilce_qid": "Q1938725",
+  "spot": "Kapadokya havzasının güney eşiğinde yer alan Bor, Roma döneminden Osmanlı mirasına uzanan tarihi dokusu ve kadim zanaat geleneğiyle öne çıkar.",
+  "genel_bakis": "Niğde il merkezinin güneybatısında, verimli volkanik düzlüklerin kenarında konumlanan Bor, Neolitik çağlardan günümüze kesintisiz iskân görmüş köklü bir yerleşim merkezidir. Kemerhisar beldesindeki Tyana Antik Kenti ve çevresindeki Roma su kemerleri, bölgenin antik çağlarda Kapadokya Krallığı'nın önemli metropollerinden biri olduğunu belgeler. Selçuklu ve Karamanoğulları idaresinde ticari canlılığını koruyan ilçe, Osmanlı döneminde ise deri işlemeciliği ve debbağlık zanaatıyla anadolu genelinde haklı bir ün kazanmıştır.\n\nİlçenin tarihi sokaklarında yükselen Alaaddin Camii ve Şeyh İlyas Külliyesi gibi anıtsal yapılar, geleneksel taş işçiliğinin yalın örneklerini sergiler. Verimli topraklarında yetiştirilen meyve bahçeleri, yerel fırın kültürü ve geçmişten devralınan el sanatları geleneği, Bor'un kültürel sürekliliğini günümüzde de hissettiren temel unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tyana Ören Yeri ve Roma Su Kemerleri",
+      "kategori": "Antik Kent",
+      "aciklama": "Bor'a bağlı Kemerhisar beldesinde yer alan antik kentin su ihtiyacını karşılamak amacıyla Roma döneminde inşa edilen anıtsal kemerler, kesme taş mimarisi ve sağlam mühendislik yapısıyla ilçenin en eski mirasları arasındadır.",
+      "gorsel_arama_terimi": "Tyana antik kenti su kemerleri Bor",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alaaddin Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde Karamanoğulları döneminde inşa edilmiş olan yapı, düzgün kesme taş örgüsü, mihrabındaki bezemeler ve ahşap işçiliğiyle Selçuklu-Beylikler dönemi mimarisinin temel özelliklerini yansıtır.",
+      "gorsel_arama_terimi": "Bor Alaaddin Camii Niğde",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şeyh İlyas Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin manevi ve kentsel belleğinde önemli yer tutan külliye; cami, türbe ve zaviyeden oluşan plan şemasıyla Osmanlı devri yerel taş işçiliğini bugüne taşır.",
+      "gorsel_arama_terimi": "Bor Şeyh İlyas Külliyesi Niğde",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Debbağhane ve Arasta Sokakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Tarih boyunca geleneksel deri tabaklama ve zanaatkârlık merkezi olan eski çarşı bölgesi, taş kemerli dükkânları ve dar sokaklarıyla ilçenin geçmişteki ticari gücünü gözler önüne serer.",
+      "gorsel_arama_terimi": "Bor tarihi arasta sokakları Niğde",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bor Söğürmesi",
+      "aciklama": "Kuzu eti, domates ve biberin taş fırın tepsisinde ağır ağır kendi yağıyla pişirilmesiyle hazırlanan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Tahinli Pide",
+      "aciklama": "Mayalı hamurun bol tahin ile katlanıp fırınlanmasıyla elde edilen, bölgenin tescilli hamur işleri arasında bulunan gevrek lezzettir."
+    },
+    {
+      "ad": "Bor Peynirli Pidesi",
+      "aciklama": "Yöresel çökelek ve tulum peynirinin ince hamur üzerinde odun ateşinde pişirilmesiyle servis edilen fırın lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ve sonbaharın başları, karasal iklimin ılıman seyrettiği ve açık hava tarihi alanlarının rahatça gezilebildiği en uygun dönemdir.",
+    "ulasim_notu": "Niğde merkezine yaklaşık 14 kilometre mesafede bulunan ilçeye şehir içi karayolu ve düzenli minibüs hatlarıyla kısa sürede ulaşılabilir.",
+    "kulturel_ipucu": "İlçenin köklü debbağlık geçmişini ve çarşı kültürünü kavramak için eski sanayi ve arasta sokaklarında kısa bir yürüyüş yapılması önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tyana Roma su kemerleri Niğde",
+    "Bor Alaaddin Camii Niğde",
+    "Kemerhisar su kemerleri Bor",
+    "Bor tarihi taş konakları Niğde"
+  ]
+}

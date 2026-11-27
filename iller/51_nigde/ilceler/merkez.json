@@ -1,0 +1,71 @@
+{
+  "plaka": "51",
+  "il_adi": "Niğde",
+  "ilce_adi": "Niğde (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2184900",
+  "spot": "Kapadokya'nın güney kapısında yükselen Niğde Merkez, Selçuklu taş işçiliğinin seçkin örnekleri ve kayalara oyulmuş manastır mirasıyla köklü bir geçmişi yaşatıyor.",
+  "genel_bakis": "Niğde il merkezi, Orta Anadolu bozkırının güney ucunda, Aladağlar ve Bolkarların çevrelediği stratejik bir coğrafi geçiş noktasında kurulmuştur. Antik çağlardan itibaren Kapadokya bölgesinin önemli yerleşimleri arasında bulunan kent; Hitit, Roma, Bizans, Selçuklu ve Karamanoğulları dönemlerinin izlerini taşır. Kent silüetini belirleyen tepe üzerinde yer alan kale ve saat kulesi, tarih boyunca bölgenin askeri ve idari savunma merkezi olduğunu somutlaştırır.\n\nMerkez ilçe sınırlarında Selçuklu mimarisinin bezeme ve taç kapı geleneğini sergileyen anıtsal camiler, medreseler ve türbeler kentsel dokunun temelini oluşturur. Gümüşler beldesindeki kayaya oyulmuş erken Hristiyanlık dönemi manastırı ise özgün duvar resimleriyle kentin kültürel çeşitliliğini tamamlar. Tarihi kentsel dokunun yanı sıra zengin meyve bahçeleri, yerel üretim kültürü ve köklü mutfak geleneği kentin kimliğinde belirleyici bir rol üstlenir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Niğde Kalesi ve Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Alaeddin Tepesi üzerinde yükselen kale, Selçuklu ve Osmanlı dönemlerinde onarımlar görmüş savunma surlarından oluşur. Kalenin güneybatı burcunda yer alan tarihi saat kulesi ise kentin simgesi niteliğindedir.",
+      "gorsel_arama_terimi": "Niğde Kalesi saat kulesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alaaddin Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1223 yılında inşa edilen Selçuklu dönemi eseri, kesme taş mimarisi ve anıtsal taç kapısıyla öne çıkar. Doğu taç kapısındaki taş süslemelerinde belirli saatlerde oluşan kadın başı gölgesiyle bilinir.",
+      "gorsel_arama_terimi": "Alaaddin Camii Niğde",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gümüşler Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kaya kütlesinin içine oyulmuş manastır kompleksi, yer altı yerleşimleri ve avlulu yapısıyla dikkat çeker. Duvarlarındaki freskler arasında yer alan gülümseyen Meryem Ana tasviri Anadolu'daki ender örneklerdendir.",
+      "gorsel_arama_terimi": "Gümüşler Manastırı Niğde",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hüdavent Hatun Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1312 yılında Anadolu Selçuklu hükümdarı IV. Rükneddin Kılıçarslan'ın kızı Hüdavent Hatun adına inşa edilmiştir. Sekizgen gövdeli kümbet, kabartma insan ve hayvan figürlü taş süslemeleriyle dikkat çeker.",
+      "gorsel_arama_terimi": "Hüdavent Hatun Türbesi Niğde",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ak Medrese",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1409 yılında Karamanoğulları döneminde inşa edilen medrese, iki katlı revaklı avlusu ve mermer taç kapısıyla beylikler dönemi taş işçiliğinin önemli örnekleri arasında yer alır.",
+      "gorsel_arama_terimi": "Ak Medrese Niğde",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Niğde Tavası",
+      "aciklama": "Kuzu eti, domates, biber ve kuyruk yağının özel güveç veya tavalarda taş fırınlarda yavaş yavaş pişirilmesiyle hazırlanan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Mazaklı Köftesi",
+      "aciklama": "İnce bulgur, kıyma ve baharatların yoğrulup şekillendirilmesiyle hazırlanan, bölgeye özgü yöresel bir köftedir."
+    },
+    {
+      "ad": "Tahinli Pide",
+      "aciklama": "Mayalı hamurun bol tahin ile açılarak taş fırında pişirilmesiyle yapılan, özellikle kahvaltılarda tüketilen geleneksel bir unlu mamuldür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, ılıman hava şartlarıyla kentsel açık hava mekanlarını ve tarihi yapıları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İl merkezine karayolu bağlantılarının yanı sıra demiryolu hattı üzerinden ulaşım sağlanabilir; ilçe içi tarihi duraklar yürüme mesafesindedir.",
+    "kulturel_ipucu": "Selçuklu taç kapılarındaki taş oymacılığını güneşin farklı açılarında incelemek mimari detayları kavramayı kolaylaştırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Niğde Kalesi",
+    "Gümüşler Manastırı",
+    "Alaaddin Camii Niğde",
+    "Hüdavent Hatun Türbesi"
+  ]
+}

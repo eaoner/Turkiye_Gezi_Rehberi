@@ -1,0 +1,81 @@
+{
+  "plaka": "75",
+  "il_adi": "Ardahan",
+  "il_slug": "ardahan",
+  "il_qid": "Q79840",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Kafkas Yaylalarının ve Tarihi Kalelerin Serhat Şehri",
+  "kapak_alt_baslik": "Kura Nehri'nin kıyısında yükselen kaleler, Çıldır Gölü'nün donan suları ve Yalnızçam'ın bakir ormanlarıyla Doğu Anadolu'nun kuzeydoğu eşiği.",
+  "kapak_gorsel_sorgulari": [
+    "Ardahan Kalesi",
+    "Şeytan Kalesi Çıldır",
+    "Çıldır Gölü Ardahan"
+  ],
+  "editoryal_giris": "Kafkasya sınırında, yüksek platolar ve derin kanyonların kesiştiği noktada uzanan Ardahan, Kura Nehri'nin bereketli havzası boyunca asırlar boyu farklı medeniyetlerin geçiş güzergâhında yer almıştır. Tarih boyunca Urartulardan Selçuklulara, Gürcü atabeyliklerinden Osmanlılara uzanan stratejik konumu, bölgeyi aşılması güç tahkimatlarla çevrilmiş bir savunma hattına dönüştürmüştür. Dik vadilerin yamaçlarına kondurulan anıtsal kaleler, taş köprüler ve yayla yerleşimleri, kentin serhat kimliğini şekillendiren başlıca unsurlardır.\n\nYüksek rakımın etkisiyle şekillenen sert karasal iklim, coğrafyanın doğal döngüsünü belirler. Kış aylarında kalın bir buz tabakasıyla kaplanan Çıldır Gölü, geleneksel buz balıkçılığına sahne olurken; yaz aylarında yemyeşil yaylalar, zengin flora ve endemik Kafkas arısının bal üretimiyle canlanır. Yalnızçam Dağları'nın sarıçam ormanlarından Posof Vadisi'nin ılıman mikroklimal vadilerine uzanan bu geçiş coğrafyası, ziyaretçilerine doğu yayla kültürünün yaşayan mirasını sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Yüksek platolar, Kura Nehri havzası ve volkanik dağ sıralarıyla çevrili il genelinde sert karasal yayla iklimi etkilidir; kışlar uzun ve karlı, yazlar serin geçer. Posof ilçesi ise Karadeniz ardı ılıman mikroklima özelliği taşır.",
+    "en_iyi_mevsim": "Çıldır Gölü'nün buz tuttuğu kış dönemi (ocak-mart) ile yaylaların ve dağların yeşerdiği yaz dönemi (haziran-ağustos) uygundur.",
+    "ulasim_mantigi": "En yakın havalimanları Kars ve Erzurum illerindedir. Bölge içi kaleler ve doğal alanlar arasındaki dağlık rotalar için özel araç veya kiralık araç kullanımı esneklik sağlar.",
+    "one_cikan_kimlik": [
+      "Serhat kaleleri ve kanyon savunmaları",
+      "Çıldır Gölü kış ekosistemi",
+      "Geleneksel yaylacılık ve süt ürünleri mirası",
+      "Posof biyolojik çeşitlilik havzası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kura Havzası ve Merkez Mirası",
+      "duraklar": [
+        "Ardahan Kalesi",
+        "Tarihi Taş Köprü",
+        "Ardahan Kongre ve Kent Müzesi"
+      ],
+      "aciklama": "Kura Nehri kıyısında yükselen Ardahan Kalesi'nin surları ve kuleleri incelenir. Nehir boyunca yürünerek kentin tarihi dokusu hissedilir; ardından kentin yakın dönem siyasi ve kültürel tarihine odaklanan kent müzesi ziyaret edilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kanyon Zirveleri ve Çıldır Gölü",
+      "duraklar": [
+        "Karaçay Kanyonu",
+        "Şeytan Kalesi",
+        "Çıldır Gölü Kıyısı"
+      ],
+      "aciklama": "Çıldır yönünde sarp kayalıklar üzerine kurulu Şeytan Kalesi'ne yürüyüş yapılarak Karaçay Kanyonu'nun jeolojik yapısı izlenir. Öğleden sonra göl kıyısına geçilerek mevsimine göre buz ekosistemi veya su kuşu yaşam alanları gözlemlenir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Yalnızçam Yaylaları ve Posof Vadisi",
+      "duraklar": [
+        "Yalnızçam Ormanları",
+        "Ilgar Dağı Geçidi",
+        "Posof Vadisi"
+      ],
+      "aciklama": "Yalnızçam Dağları'nın sarıçam ormanları eşliğinde yüksek dağ geçidi aşılarak Karadeniz ardı geçiş kuşağındaki Posof Vadisi'ne inilir; vadi tabanındaki geleneksel ahşap mimari doku ve tarım havzası gezilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Ardahan Kaşarı",
+      "aciklama": "Yüksek rakımlı yaylalarda zengin endemik otlarla beslenen ineklerin sütünden geleneksel yöntemlerle mayalanıp olgunlaştırılan sarı renkte teker peyniri."
+    },
+    {
+      "ad": "Kurutulmuş Kaz Eti",
+      "aciklama": "Sonbahar ayazında tuzlanarak kurutulan ve kış aylarında haşlanıp bulgur pilavı eşliğinde servis edilen yörenin geleneksel et yemeği."
+    },
+    {
+      "ad": "Hınkal",
+      "aciklama": "İç harcında kıyma veya patates bulunan, özel bohça biçiminde katlanarak suda haşlanan ve üzerine sarımsaklı yoğurt ile tereyağı gezdirilen hamur aşı."
+    },
+    {
+      "ad": "Feselli",
+      "aciklama": "İnce açılmış mayasız yufkaların tereyağı ile yağlanıp üst üste katlanması ve sac üzerinde pişirilmesiyle yapılan yöresel hamur işi."
+    },
+    {
+      "ad": "Posof Elması",
+      "aciklama": "Yalnızca Posof vadisinde yetişen, kabuğundan çekirdek evine kadar içi de kırmızı renkli olan kendine has aromatik elma çeşidi."
+    }
+  ],
+  "editoryal_not": "Kış seyahatlerinde kalın giysi, kış lastiği ve zincir donanımı şarttır; Çıldır Gölü üzerindeki buz kalınlığı yerel yetkililerin güvenlik uyarıları dikkate alınarak takip edilmelidir."
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "75",
+  "il_adi": "Ardahan",
+  "ilce_adi": "Posof",
+  "ilce_slug": "posof",
+  "ilce_qid": "Q116756252",
+  "spot": "Kafkas Dağları'nın eteklerinde, Karadeniz ikliminin Doğu Anadolu ile buluştuğu zengin orman dokusu, derin vadileri ve asırlık kalesiyle Posof.",
+  "genel_bakis": "Posof, Ardahan il merkezinin kuzeydoğusunda, Gürcistan sınır hattında Ilgar Dağı Geçidi'nin ardında yer alan korunaklı bir sınır ilçesidir. Coğrafi konumu ve derin vadi tabanları sayesinde Doğu Anadolu'nun sert karasal iklimi yerine Karadeniz ardı mikroklima özellikleri sergiler. Bu iklim geçişi bölgeye zengin karışık yapraklı orman örtüsü, bereketli meralar ve yüksek biyolojik çeşitlilik kazandırmıştır.\n\nİlçenin tarihi Orta Çağ Gürcü krallıkları, Selçuklular ve Osmanlı dönemlerine uzanan köklü bir geçmişe dayanır. İlçe merkezinde yükselen Posof Kalesi, vadiler boyunca uzanan tarihi gözetleme kuleleri ve geleneksel yayla yerleşimleri bölgenin stratejik askeri geçmişini yansıtır. Günümüzde el değmemiş yayla rotaları, endemik elma bahçeleri ve Kafkas arı ırkına ev sahipliği yapan zengin florasıyla Posof, sakin bir doğa ve kültür durağı niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Posof Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim bir tepe üzerinde yükselen kale, Orta Çağ döneminde inşa edilmiş olup Osmanlı devrinde de sınır güvenliği amacıyla onarılarak kullanılmıştır. Kesme ve moloz taş işçiliğiyle örülen sur kalıntıları vadiye hakim panoramik bir gözetleme açısı sunar.",
+      "gorsel_arama_terimi": "Posof Kalesi Ardahan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ilgar Dağı Geçidi ve Posof Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Ardahan ile Posof arasındaki 2.550 metre rakımlı dağ geçidi, sarp coğrafyası ve mevsim geçişlerindeki zengin bitki örtüsüyle dikkat çeker. Geçidin ardından açılan yemyeşil Posof Vadisi, Karadeniz ardı orman örtüsü ve derin kanyon kıvrımlarıyla etkileyici bir manzara sunar.",
+      "gorsel_arama_terimi": "Ilgar Dagi Ardahan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Savaşır (Cak) Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Posof Çayı Vadisi'ne bakan dik ve sarp kayalıklar üzerine kurulu olan Orta Çağ kalesi, doğal savunma imkanlarından azami ölçüde yararlanılarak inşa edilmiştir. Kule ve sur duvarlarının kalıntıları tarihi Kafkas kervan yollarını kontrol eden bir garnizon niteliğindedir.",
+      "gorsel_arama_terimi": "Savasir Kalesi Posof",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alabalık Gölü ve Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Posof'un yüksek yayla kuşağında çam ormanlarıyla çevrili kraterik göl, berrak suları ve etrafındaki zengin kır çiçekleriyle öne çıkar. Yaban hayatı göç yolları üzerinde bulunan göl çevresi, doğa yürüyüşleri ve yaylacılık kültürü için önemli bir doğal alandır.",
+      "gorsel_arama_terimi": "Posof Alabalik Golu Ardahan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Posof Elması (İçi Kırmızı Elma)",
+      "aciklama": "Kabuğu gibi meyve eti de kırmızı renkte olan, Posof'un korunaklı vadilerindeki mikroklimaya özgü tescilli ve endemik bir elma çeşididir."
+    },
+    {
+      "ad": "Posof Hınkalı",
+      "aciklama": "Kıyma veya patates harcıyla doldurulan, bohça şeklinde büyükçe kapatılarak haşlanan ve üzerine tereyağı gezdirilerek servis edilen geleneksel Kafkas hamur aşıdır."
+    },
+    {
+      "ad": "Kafkas Çiçek Balı",
+      "aciklama": "Posof florasındaki yüzlerce çeşit dağ çiçeği ve kekikten beslenen saf Kafkas arı ırkı tarafından üretilen aromatik ve yoğun kıvamlı yayla balıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğanın canlandığı ve ormanların yeşile büründüğü haziran ile eylül ayları arasındaki yaz dönemi en elverişli zamandır.",
+    "ulasim_notu": "İlçeye Ardahan il merkezinden 2.550 metre rakımlı Ilgar Geçidi aşılarak kara yoluyla yaklaşık 1 saatte ulaşılır.",
+    "kulturel_ipucu": "Bölgede saf Kafkas arı ırkının korunmasına yönelik çalışmalar yürütüldüğünden arıcılık kültürü köylerde temel bir gelenektir."
+  },
+  "gorsel_arama_terimleri": [
+    "Posof Kalesi",
+    "Ilgar Dagi Posof",
+    "Posof Vadisi Ardahan"
+  ]
+}

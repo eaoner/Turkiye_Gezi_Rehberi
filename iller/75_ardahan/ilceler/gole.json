@@ -1,0 +1,63 @@
+{
+  "plaka": "75",
+  "il_adi": "Ardahan",
+  "ilce_adi": "Göle",
+  "ilce_slug": "gole",
+  "ilce_qid": "Q116745194",
+  "spot": "Allahuekber Dağları eteklerinde sarıçam ormanları, geniş alüvyal ovası ve coğrafi işaretli kaşar peyniriyle öne çıkan serhat ilçesi.",
+  "genel_bakis": "Göle, Doğu Anadolu Bölgesi'nin kuzeydoğusunda, Ardahan il merkezinin güneyinde yer alan ve yaklaşık iki bin metre rakıma sahip dağlık bir yayla ilçesidir. İlçe, etrafını kuşatan Allahuekber Dağları ve zengin sarıçam ormanlarıyla kaplı yüksek sırtların ortasında geniş bir ova çanağına kurulmuştur. Kura Nehri'nin kollarınca beslenen geniş Göle Ovası, sulak alanları ve alüvyal toprak yapısıyla bölgenin en önemli mera alanlarından birini oluşturur. Tarih boyunca Urartular, Selçuklular ve Osmanlılar gibi farklı uygarlıkların geçiş güzergâhında yer alan ilçe, köklü yayla geleneğini günümüze taşımıştır.\n\nİlçede sert karasal iklim hâkim olup kışlar uzun ve yoğun kar yağışlı, yazlar ise serin ve nemli geçer. Yaz aylarında canlanan zengin dağ florası, Türkiye'nin en kaliteli kaşar peynirlerinin üretildiği geleneksel mandıracılık kültürünün temelini meydana getirir. Kalecik Kalesi kalıntıları ile Dedeşen Köyü'ndeki tarihi cami ve mimari izler, yörenin askeri ve kültürel geçmişini belgeler. Geniş sarıçam ormanları ve ferah yaylalar ise doğa yürüyüşü ve açık hava keşifleri için huzurlu rotalar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dedeşen Tarihi Yerleşimi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine bağlı Dedeşen Köyü sınırlarında bulunan tarihi cami, türbe kalıntısı ve taş mimari örnekleri, yörenin Osmanlı ve erken dönem İslam yerleşim dokusunu yansıtır.",
+      "gorsel_arama_terimi": "Göle Dedeşen camii Ardahan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kalecik Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kalecik Köyü yakınlarında sarp bir kayalık üzerine inşa edilmiş olan kale kalıntıları, antik çağlardan Orta Çağ'a uzanan bölgesel savunma ve gözetleme mimarisini sergiler.",
+      "gorsel_arama_terimi": "Göle Kalecik Kalesi Ardahan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göle Sarıçam Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe çevresini kuşatan yüksek rakımlı sarıçam ormanları, temiz havası, zengin yaban hayatı ve bakir yayla yürüyüş güzergâhlarıyla önemli bir doğa alanıdır.",
+      "gorsel_arama_terimi": "Göle ormanları Ardahan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göle Ovası ve Kura Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Allahuekber Dağları eteklerinde uzanan geniş mera ve sulak alan ekosistemi, ilkbahar ve yaz aylarında yayla manzaralarına ve zengin su kuşu popülasyonuna ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Göle Ovası Ardahan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Göle Kaşarı",
+      "aciklama": "Yüksek rakımlı yaylalardaki zengin çiçek florasıyla beslenen ineklerin tam yağlı sütünden geleneksel yöntemlerle mayalanıp gözeneksiz dinlendirilen tescilli sarı sert peynir."
+    },
+    {
+      "ad": "Hengel",
+      "aciklama": "İnce açılmış mayasız hamurların kare kesilip suda haşlanması, üzerine sarımsaklı süzme yoğurt ve tereyağında hafif kızartılmış kuru soğan dökülmesiyle hazırlanan yemek."
+    },
+    {
+      "ad": "Gevrek ve Çeçil Peyniri",
+      "aciklama": "Lif lif ayrılan geleneksel az yağlı çeçil peynirinin fırında veya sobada kurutulmuş tereyağlı çıtır gevrek ekmekle birlikte tüketildiği yöresel kahvaltılık lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaylaların yeşerdiği, orman içi yürüyüşlerin rahatça yapılabildiği ve mandıra üretiminin sürdüğü haziran ile eylül ayları arasındaki dönemdir.",
+    "ulasim_notu": "Ardahan il merkezine 45 kilometre, Kars il merkezine yaklaşık 70 kilometre mesafededir; her iki ilden de karayoluyla düzenli ulaşım sağlanır.",
+    "kulturel_ipucu": "Yörede mandıracılık köklü bir zanaattır; geleneksel gravyer ve kaşar üretimi yaylalardaki yüksek endemik bitki çeşitliliğine dayanır."
+  },
+  "gorsel_arama_terimleri": [
+    "Göle Ardahan",
+    "Göle ormanları Ardahan",
+    "Göle Ovası"
+  ]
+}

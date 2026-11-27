@@ -1,0 +1,67 @@
+{
+  "plaka": "75",
+  "il_adi": "Ardahan",
+  "ilce_adi": "Ardahan (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q1828238",
+  "spot": "Kura Nehri'nin ikiye böldüğü yüksek ova düzlüğünde yükselen Ardahan Merkez, anıtsal kalesi, köklü tabyaları ve yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Kafkasya geçiş hattında yer alan Ardahan Merkez, ortasından kıvrılarak akan Kura Nehri ve etrafını kuşatan yüksek dağ platolarıyla şekillenmiş sert karasal bir coğrafyaya sahiptir. Tarih boyunca Selçuklu, Gürcü atabeyleri ve Osmanlı idaresi altında stratejik bir sınır karakolu işlevi gören yerleşim, geçirdiği tarihi evrelerin izlerini günümüze ulaşan anıtsal taş mimarisinde yaşatmaktadır.\n\nİlçe dokusu, nehir kıyısındaki dik yamaçta kurulan görkemli Ardahan Kalesi etrafında gelişmiştir. Çevredeki zengin otlaklar ve serin yaylalar, bölgenin asırlardır sürdürülen hayvancılık ve peynir üretim geleneğinin temelini oluşturur. Kış aylarında nehir boyunca uzanan beyaz örtü, yaz mevsiminde ise serin yayla rüzgarları ve zengin kır çiçekleri ilçenin coğrafi karakterini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ardahan Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kura Nehri kıyısındaki sarp kayalık üzerinde yükselen kale, Selçuklu temelleri üzerine Kanuni Sultan Süleyman döneminde inşa edilmiştir. Sağlam kesme taş surları, kuleleri ve nehir manzarasıyla kentin simgesidir.",
+      "gorsel_arama_terimi": "Ardahan Kalesi",
+      "wikidata_qid": "Q6079975"
+    },
+    {
+      "ad": "Ardahan Kongre ve Kent Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "1919 tarihli Ardahan Kongrelerinin toplandığı tarihi taş binada hizmet veren müze, bölgenin milli mücadele sürecine, idari tarihine ve etnografik zenginliğine dair koleksiyonlar barındırır.",
+      "gorsel_arama_terimi": "Ardahan Kongre ve Kent Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kura Nehri Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kentin kalbinden akıp Hazar Denizi'ne uzanan Kura Nehri, kıyısındaki taşkın ovaları, kuş varlığı ve menderesleriyle doğal bir vadi koridoru oluşturur.",
+      "gorsel_arama_terimi": "Kura Nehri Ardahan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ramazan Tabyası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kentin savunması amacıyla stratejik hâkim tepelerde inşa edilen Osmanlı dönemi taş askeri tahkimatlarından biridir. Çevre platoya hâkim savunma mimarisini gözler önüne serer.",
+      "gorsel_arama_terimi": "Ardahan Ramazan Tabyası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ardahan Kaşarı",
+      "aciklama": "Yüksek rakımlı yaylalarda zengin meralarla beslenen hayvanların sütünden geleneksel yöntemlerle mayalanıp dinlendirilen aromatik sert peynir."
+    },
+    {
+      "ad": "Ardahan Balı",
+      "aciklama": "Kafkas arı ırkının bölgenin endemik yayla çiçeklerinden derlediği, berrak ve yüksek besin değerine sahip coğrafi işaretli çiçek balı."
+    },
+    {
+      "ad": "Feselli",
+      "aciklama": "İnce açılan mayalı hamurun arasına yerel tereyağı sürülerek sac üzerinde kızartılan katmer benzeri geleneksel hamur işi."
+    },
+    {
+      "ad": "Hengel",
+      "aciklama": "Kare kesilip haşlanan yufkaların üzerine sarımsaklı yoğurt ve tereyağında kavrulmuş soğan gezdirilerek sunulan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla çiçeklerinin açtığı ve doğanın canlandığı haziran ile eylül ayları arasındaki yaz dönemi en elverişli zamandır.",
+    "ulasim_notu": "Kars Harakani Havalimanı üzerinden kara yolu bağlantısıyla veya Doğu Anadolu karayolu aksı kullanılarak rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Aşık atışması ve ozanlık geleneğinin güçlü olduğu bölgede geleneksel yayla üretim süreçlerine ve köy imecelerine saygı gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ardahan Kalesi",
+    "Ardahan Kura Nehri",
+    "Ardahan Merkez"
+  ]
+}

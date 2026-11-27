@@ -1,0 +1,56 @@
+{
+  "plaka": "75",
+  "il_adi": "Ardahan",
+  "ilce_adi": "Çıldır",
+  "ilce_slug": "cildir",
+  "ilce_qid": "Q116745151",
+  "spot": "Buz tutan göl yüzeyi, sarp kanyonların doruğuna kurulu kaleleri ve bin yıllık sınır kültürüyle Doğu Anadolu'nun kış başkenti.",
+  "genel_bakis": "Ardahan'ın doğu sınırında, yüksek dağ platoları arasında konumlanan Çıldır, bin yılı aşkın köklü tarihi ve sert karasal iklimin biçimlendirdiği coğrafyasıyla bölgenin en özgün yerleşimlerinden biridir. Kış aylarında bütünüyle donan Çıldır Gölü'nün geniş düzlüğü, ilçe yaşamının ve yerel üretim kültürünün temel eksenini oluşturur. Sarp vadiler ve derin kanyonlar boyunca uzanan tarihi yerleşimler, antik çağlardan Orta Çağ Gürcü krallıklarına ve Osmanlı dönemine kadar uzanan çok katmanlı bir savunma ve ticaret mirasını barındırır.\n\nKaraçay Kanyonu'nun dik yamaçlarında göğe yükselen Şeytan Kalesi ve göl kıyısına dağılan taş mimari örnekleri, Çıldır'ın zorlu coğrafyasında asırlardır korunan hayat tarzını belgeler. Yaylacılık, geleneksel balıkçılık ve kış kültürüyle biçimlenen ilçe, doğa gözlemcileri ve tarih meraklıları için Doğu Anadolu'nun yüksek irtifa dokusunu en yalın haliyle yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çıldır Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Deniz seviyesinden 1.959 metre yükseklikte yer alan ve kış aylarında yüzeyi tamamen kalın bir buz tabakasıyla kaplanan tektonik göl. Geleneksel yöntemlerle buz kırılarak yapılan balıkçılık ve geniş kış peyzajı ile öne çıkar.",
+      "gorsel_arama_terimi": "Çıldır Gölü",
+      "wikidata_qid": "Q836263"
+    },
+    {
+      "ad": "Şeytan Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yıldırımtepe köyü yakınlarında, Karaçay Kanyonu'nun üç tarafı sarp kayalıklarla çevrili sivri bir kaya kütlesi üzerine Urartu veya Orta Çağ döneminde inşa edilen savunma kalesi. Gizli su yolları ve sarnıç kalıntılarına sahiptir.",
+      "gorsel_arama_terimi": "Şeytan Kalesi",
+      "wikidata_qid": "Q12869389"
+    },
+    {
+      "ad": "Akçakale Ada Şehri Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Çıldır Gölü içerisindeki Akçakale Yarımadası üzerinde yer alan, Neolitik çağdan Orta Çağ'a kadar kesintisiz yerleşim izleri taşıyan höyük ve sur kalıntıları. Sit alanı statüsündeki ada, çok sayıda mimari temel ve mezar yapısı barındırır.",
+      "gorsel_arama_terimi": "Çıldır Akçakale",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sarıbalık (Tatlısu Levreği / Sazan)",
+      "aciklama": "Kışın buz tutan Çıldır Gölü'nden geleneksel Eskimo usulü ağlarla çıkarılan ve tereyağında veya közde pişirilen taze tatlı su balığı."
+    },
+    {
+      "ad": "Kurutulmuş Kaz Eti ve Bulgur Pilavı",
+      "aciklama": "Kış öncesi tuzlanarak kurutulan ve haşlandıktan sonra suyunda pişirilen yöresel bulgur pilavı eşliğinde servis edilen geleneksel et yemeği."
+    },
+    {
+      "ad": "Feselli",
+      "aciklama": "İnce açılmış mayasız hamurun tereyağıyla kat kat yağlanıp saç üzerinde kızartılmasıyla hazırlanan yöresel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Gölün tamamen buz tuttuğu ocak ve mart arası kış manzaraları, göl kıyısı yürüyüşleri için ise haziran ve eylül ayları uygundur.",
+    "ulasim_notu": "Ardahan merkezine 45 kilometre uzaklıktadır. Kars ve Ardahan üzerinden karayoluyla ulaşılır; kış şartlarında kış lastiği gereklidir.",
+    "kulturel_ipucu": "Buz altı balıkçılığı bölgenin asırlık kış geleneğidir; yerel balıkçılar erken saatlerde buzu kırarak ağ toplar."
+  },
+  "gorsel_arama_terimleri": [
+    "Çıldır Gölü",
+    "Şeytan Kalesi Ardahan",
+    "Çıldır Akçakale"
+  ]
+}

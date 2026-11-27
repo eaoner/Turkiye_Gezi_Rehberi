@@ -1,0 +1,56 @@
+{
+  "plaka": "75",
+  "il_adi": "Ardahan",
+  "ilce_adi": "Damal",
+  "ilce_slug": "damal",
+  "ilce_qid": "Q116756120",
+  "spot": "Karadağ yamaçlarına yansıyan doğal silueti, köklü Türkmen kültürü ve geleneksel motifli el yapımı bebekleriyle tanınan yüksek rakımlı yayla ilçesi.",
+  "genel_bakis": "Damal, Doğu Anadolu Bölgesi'nin kuzeydoğusunda, Ardahan platosu ile Karadağ kütlesi arasında uzanan yüksek rakımlı bir yerleşim merkezidir. İlçe, her yıl haziran ve temmuz aylarında Karadağ'ın batı yamaçlarında dağ tepelerinin gölgesiyle doğal olarak beliren Atatürk silueti sayesinde geniş bir bilinirliğe kavuşmuştur. Bu coğrafi fenomen, güneş ışınlarının geliş açısına bağlı olarak vadide belirgin bir gölge oluşturur.\n\nİlçe aynı zamanda Orta Asya'dan günümüze taşınan giyim kuşam geleneklerini koruyan ve uluslararası alanda ödüllendirilmiş el yapımı Damal bebekleriyle öne çıkan zengin bir kültürel mirasa sahiptir. Geleneksel kumaş dokumaları, gümüş takıları ve zengin sözlü geleneği barındıran yerel Alevi-Türkmen kültürü, yörenin sosyal dokusunu şekillendiren temel unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Atatürk Silueti Seyir Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karadağ eteklerinde yer alan seyir alanı, haziran ve temmuz aylarında ikindi vaktinde dağ gölgelerinin oluşturduğu doğal siluetin izlendiği noktadır. Güneş ışığının açısıyla beliren gölge oyunu, her yıl doğaseverlerin ilgisini çeker.",
+      "gorsel_arama_terimi": "Damal Atatürk Silueti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Damal Kültür Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Yöresel Türkmen giyimiyle hazırlanan el yapımı geleneksel Damal bebeklerinin, yerel dokuma tezgâhlarının ve etnografik tarım ile ev aletlerinin sergilendiği kültür mekânıdır.",
+      "gorsel_arama_terimi": "Damal bebekleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karadağ Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin kuzeyini çevreleyen Karadağ sırtlarındaki yaylalar, zengin alpin bitki örtüsü, serin su kaynakları ve geleneksel hayvancılık pratikleriyle Doğu Anadolu yayla yaşamını yansıtır.",
+      "gorsel_arama_terimi": "Damal yaylaları Ardahan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hengel",
+      "aciklama": "Açılan hamurun kare kesilip haşlanması, üzerine sarımsaklı yoğurt ve tereyağında kavrulmuş soğan gezdirilmesiyle servis edilen geleneksel hamur yemeği."
+    },
+    {
+      "ad": "Feselli",
+      "aciklama": "Mayalı yufka hamurunun tereyağı ile katlanıp sac üzerinde nar gibi kızartılmasıyla hazırlanan yöresel hamur işi."
+    },
+    {
+      "ad": "Damal Yayla Balı",
+      "aciklama": "Karadağ yamaçlarındaki zengin çiçek ve kekik florasından elde edilen açık kehribar renkli doğal çiçek balı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğal siluetin izlenebildiği ve yayla florasının canlı olduğu haziran ile temmuz ayları ziyaret için en elverişli dönemdir.",
+    "ulasim_notu": "Ardahan merkezine yaklaşık 45 kilometre mesafede yer alan ilçeye karayolu üzerinden minibüs veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye özgü el yapımı tescilli Damal bebekleri, yerel kadınların geleneksel üç etek ve gümüş takılı kıyafetlerini birebir yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Damal Atatürk Silueti",
+    "Damal bebekleri",
+    "Damal Ardahan"
+  ]
+}

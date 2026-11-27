@@ -1,0 +1,56 @@
+{
+  "plaka": "75",
+  "il_adi": "Ardahan",
+  "ilce_adi": "Hanak",
+  "ilce_slug": "hanak",
+  "ilce_qid": "Q116756157",
+  "spot": "Kura Nehri vadisi boyunca uzanan verimli yaylaları, sarp kayalıklar üzerine kurulu Orta Çağ kaleleri ve geleneksel Kafkas arıcılığı kültürüyle tanınan huzurlu sınır ilçesi.",
+  "genel_bakis": "Hanak, Doğu Anadolu Bölgesi'nin kuzeydoğusunda, Ardahan platosunun Yalnızçam Dağları ile buluştuğu yüksek rakımlı bir havzada yer alır. İlçe arazisi, Kura Nehri ve bu nehre kavuşan Hanak Çayı'nın açtığı verimli vadiler ile çevresindeki geniş otlaklardan oluşur. Karasal iklimin hâkim olduğu bölgede kış mevsimi uzun ve karlı geçerken yaz aylarında yemyeşil bir yayla örtüsü hâkim olur.\n\nTarih boyunca Kafkasya ile Anadolu arasındaki geçiş koridorlarından birini oluşturan Hanak, Urartulardan Gürcü Krallığı'na ve Osmanlı İmparatorluğu'na uzanan çeşitli medeniyetlerin izlerini taşır. Stratejik vadilere hâkim tepelerde yükselen Sevimli ve Kırnav kaleleri, ilçenin savunma geçmişine tanıklık eder. Günümüzde temel geçim kaynağı geleneksel büyükbaş hayvancılık, kaşar üretimi ve zengin kır çiçeklerinden elde edilen Kafkas arı ırkı balcılığıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sevimli Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hanak ilçe merkezinin güneydoğusunda, Sevimli köyü yakınlarında Kura Nehri'nin çizdiği menderes üzerindeki sarp yarımada biçimli bir kayalık tepede yükselen savunma yapısıdır. Urartu ve Orta Çağ izlerini barındıran kale, kanyon vadisine hâkim stratejik konumuyla öne çıkar.",
+      "gorsel_arama_terimi": "Sevimli Kalesi Hanak Ardahan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırnav Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hanak Çayı vadisi güzergâhında, Çayağzı köyü yakınlarında yer alan Orta Çağ kalesidir. Moloz taş ve harç kullanılarak inşa edilen sur duvarlarının kalıntıları, bölgedeki tarihi kervan ve savunma hatlarının güvenliğini sağlayan karakol niteliğini yansıtır.",
+      "gorsel_arama_terimi": "Kırnav Kalesi Hanak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kura Vadisi ve Hanak Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kura Nehri ve kollarının şekillendirdiği akarsu vadileri boyunca uzanan doğal alan, zengin alpin florası ve soğuk su pınarlarıyla çevrilidir. Yaz aylarında geleneksel hayvancılık pratiklerinin sürdürüldüğü yaylalar doğa yürüyüşü rotaları sunar.",
+      "gorsel_arama_terimi": "Kura Nehri Hanak Ardahan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hanak Çiçek Balı",
+      "aciklama": "Hanak yaylalarındaki zengin kır çiçekleri ve endemik bitki florasından saf Kafkas arı ırkı tarafından üretilen coğrafi işaretli açık renkli doğal bal."
+    },
+    {
+      "ad": "Kafkas Hıngeli",
+      "aciklama": "İnce açılmış hamur parçalarının suda haşlanarak üzerine eritilmiş tereyağı, sarımsaklı süzme yoğurt ve kurutulmuş soğan gezdirilerek servis edilen yöresel lezzet."
+    },
+    {
+      "ad": "Ardahan Kaşar Peyniri",
+      "aciklama": "Yüksek rakımlı otlaklarda beslenen ineklerin taze sütünden geleneksel yöntemlerle mayalanıp dinlendirilerek üretilen tescilli sert sarı peynir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaylaların yeşillendiği ve tarihi kalelere ulaşımın rahat sağlandığı haziran ile eylül ayları arasındaki yaz dönemi ziyaret için idealdir.",
+    "ulasim_notu": "Ardahan kent merkezine yaklaşık 28 kilometre mesafede bulunan Hanak'a il merkezinden hareket eden minibüslerle veya asfalt karayolu üzerinden özel araçla ulaşılır.",
+    "kulturel_ipucu": "İlçe, saf Kafkas arı ırkının gen koruma alanı içerisinde yer alır; arıcılık ve yayla kültürü yörenin en belirgin geleneksel yaşam biçimidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sevimli Kalesi Hanak",
+    "Kırnav Kalesi Ardahan",
+    "Kura Nehri Hanak"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "39",
+  "il_adi": "Kırklareli",
+  "ilce_adi": "Demirköy",
+  "ilce_slug": "demirkoy",
+  "ilce_qid": "Q1023149",
+  "spot": "Yıldız Dağları'nın gür meşe ve kayın ormanlarıyla çevrili Demirköy, köklü demir döküm mirası ve karstik mağara oluşumlarıyla Trakya'nın doğa merkezidir.",
+  "genel_bakis": "Yıldız Dağları'nın (Istrancalar) eteklerinde konumlanan Demirköy, zengin orman örtüsü, karstik vadileri ve tarih boyunca sürdürdüğü metalurji geleneğiyle Kırklareli'nin en karakteristik dağ yerleşimlerinden biridir. Fatih Sultan Mehmet döneminde İstanbul'un fethinde kullanılan güllelerin döküldüğü tarihi dökümhane, ilçenin endüstriyel arkeoloji ve harp tarihi açısından taşıdığı önemi belgeler.\n\nİlçe coğrafyası, Istranca Dağları'nın nemli Karadeniz iklimiyle buluştuğu yüksek platolar ve derin karstik yarıklardan oluşur. Karadeniz sahil şeridine ve subasar orman ekosistemine komşu olan bu yemyeşil coğrafya, fauna çeşitliliği, yürüyüş parkurları ve yer altı nehirlerinin şekillendirdiği mağara sistemleriyle Trakya doğa turizminin ana durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Fatih Demir Dökümhanesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde askeri mühimmat üretiminde kritik rol oynayan, Fatih Sultan Mehmet'in İstanbul kuşatması için top güllesi döktürdüğü tarihi endüstri mirası alanıdır.",
+      "gorsel_arama_terimi": "Fatih Dökümhanesi Demirköy",
+      "wikidata_qid": "Q16954203"
+    },
+    {
+      "ad": "Dupnisa Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sarpdere Köyü yakınlarında yer alan, toplam uzunluğu iki kilometreyi aşan, iki katlı galerileri ve içerisinden geçen yer altı deresiyle bilinen karstik mağara sistemidir.",
+      "gorsel_arama_terimi": "Dupnisa Cave",
+      "wikidata_qid": "Q5315918"
+    },
+    {
+      "ad": "İğneada Longoz Ormanları Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tatlı su gölleri, kıyı kumulları ve subasar dişbudak ormanlarının bir arada bulunduğu, zengin biyolojik çeşitliliğe sahip koruma alanıdır.",
+      "gorsel_arama_terimi": "Igneada Floodplain Forests National Park",
+      "wikidata_qid": "Q6079973"
+    },
+    {
+      "ad": "İğneada Feneri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sultan Abdülmecid döneminde Fransız mühendisler tarafından inşa edilen, Karadeniz kıyısında deniz feneri mimarisini yansıtan sahil yapısıdır.",
+      "gorsel_arama_terimi": "Igneada Feneri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hardaliye",
+      "aciklama": "Ezilmiş koyu renkli yaş üzümlerin hardal tohumu ve vişne yaprağıyla fermantasyona uğratılmasıyla üretilen coğrafi işaretli fermente içecek."
+    },
+    {
+      "ad": "Kaçamak",
+      "aciklama": "Mısır ununun kaynar suda karıştırılarak pişirilmesi ve üzerine eritilmiş tereyağı, pekmez veya ufalanmış beyaz peynir eklenmesiyle hazırlanan geleneksel Balkan yemeği."
+    },
+    {
+      "ad": "Istranca Meşe Balı",
+      "aciklama": "Yıldız Dağları'nın meşe ormanlarında yetişen meşe palamudu salgılarından arıların ürettiği, koyu renkli ve yüksek antioksidan içerikli salgı balı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, karstik mağara florası ve rengârenk yaprak döken meşe ormanlarını yürüyerek keşfetmek için en elverişli zamanlardır.",
+    "ulasim_notu": "Kırklareli il merkezine yaklaşık 74 kilometre mesafede olup D020 ve bağlantılı dağ yolları üzerinden virajlı fakat manzaralı güzergâhla ulaşılır.",
+    "kulturel_ipucu": "Balkan muhacirleri ile Yörük kültürünün iç içe geçtiği köylerde meşe kömürü üretimi ve arıcılık geleneksel üretim biçimi olarak yaşatılmaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Fatih Dökümhanesi Demirköy",
+    "Dupnisa Cave",
+    "Igneada Floodplain Forests National Park"
+  ]
+}

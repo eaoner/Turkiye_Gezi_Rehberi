@@ -1,0 +1,64 @@
+{
+  "plaka": "39",
+  "il_adi": "Kırklareli",
+  "ilce_adi": "Pehlivanköy",
+  "ilce_slug": "pehlivankoy",
+  "ilce_qid": "Q14067206",
+  "spot": "Ergene Havzası'nın bereketli düzlüklerinde asırlık demiryolu hafızası, taş köprüsü ve köklü panayır geleneğiyle yaşayan sakin bir Trakya durağı.",
+  "genel_bakis": "Kırklareli'nin güneybatısında, Ergene Nehri'nin suladığı verimli tarım toprakları üzerinde kurulan Pehlivanköy, Trakya'nın en köklü yerleşim ve demiryolu merkezlerinden biridir. Tarih boyunca Pavli adıyla anılan ve Rumeli Demiryolu hattının önemli bir kavşak noktası haline gelen ilçe, sakin yaşam temposu, tarımsal üretimi ve düz ova coğrafyasıyla bölgenin özgün kırsal karakterini yansıtır. Osmanlı döneminden kalan taş mimari unsurları ve çevre köyleri bağlayan kadim yollarıyla yerel belleğini korumaktadır.\n\nİlçenin kültürel kimliğinde bir asrı aşkın süredir kesintisiz devam eden Pavli Panayırı ve demiryolu mirası belirleyici rol oynar. Ergene Nehri taşkın ovaları, söğüt korulukları ve geleneksel köy yerleşimleri çevresinde şekillenen günlük hayat, Trakya'nın tarım ve göç tarihine tanıklık eden anıt yapılarla bütünleşir. Karasal iklim koşullarının hâkim olduğu Pehlivanköy, gürültüden uzak yapısı ve sivil mimari izleriyle dingin bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Akarca Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ergene Nehri üzerinde 16. yüzyıl Osmanlı döneminde inşa edilen yedi gözlü tarihi taş köprü, bölgenin kadim kervan ve geçiş güzergahındaki anıtsal mirasını temsil eder.",
+      "gorsel_arama_terimi": "Pehlivankoy Akarca Koprusu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Pehlivanköy Tren Garı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyıl sonlarında Şark Demiryolları hattı kapsamında inşa edilen tarihi gar binası ve lojmanları, ahşap ve taş detaylarıyla dönemin demiryolu mimarisini yaşatır.",
+      "gorsel_arama_terimi": "Pehlivankoy Tren Gari",
+      "wikidata_qid": "Q7160853"
+    },
+    {
+      "ad": "Pehlivanköy Merkez Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kitabesine göre 1901-1902 yıllarında Sultan II. Abdülhamid döneminde kesme taş ve tuğla malzeme kullanılarak inşa edilmiş kırma çatılı tarihi ibadethanedir.",
+      "gorsel_arama_terimi": "Pehlivankoy Merkez Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pavli Panayır Alanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "1910 yılından bu yana her sonbahar mevsiminde kurulan asırlık panayır geleneğine ev sahipliği yapan, çınar ağaçları altındaki geniş düzlük ve buluşma sahasıdır.",
+      "gorsel_arama_terimi": "Pavli Panayiri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kaçamak",
+      "aciklama": "Mısır ununun kaynar suda karıştırılarak pişirilmesi ve üzerine eritilmiş tereyağı, pekmez ya da kavrulmuş kıyma gezdirilmesiyle hazırlanan geleneksel Balkan yemeğidir."
+    },
+    {
+      "ad": "Papara",
+      "aciklama": "Bayat köy ekmeklerinin et suyu veya tereyağlı sıcak sosla yumuşatılıp üzerine lor ya da tulum peyniri serpilmesiyle servis edilen yöresel lezzettir."
+    },
+    {
+      "ad": "Kırklareli Hardaliyesi",
+      "aciklama": "Olgun kırmızı üzüm şırasının hardal tohumu ve vişne yaprağıyla fermantasyonu geciktirilerek hazırlanan asırlık alkolsüz içecektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ve geleneksel açık hava panayırının düzenlendiği eylül ayı bölgeyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Kırklareli merkezden ve Babaeski üzerinden kalkan ilçe minibüsleriyle veya Edirne-İstanbul bölgesel tren hattıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Asırlık demiryolu güzergahı ve Ergene ovası kırsalında yürüyüş yaparken yerel dokuyu koruyan geleneksel köy mimarisi incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Pehlivankoy Akarca Koprusu",
+    "Pehlivankoy Tren Gari",
+    "Pavli Panayiri",
+    "Pehlivankoy Merkez Camii"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "39",
+  "il_adi": "Kırklareli",
+  "ilce_adi": "Kofçaz",
+  "ilce_slug": "kofcaz",
+  "ilce_qid": "Q55670379",
+  "spot": "Yıldız Dağları'nın kuzey yamaçlarında yer alan Kofçaz, asırlık meşe ormanları, zengin su havzaları ve köklü eren kültürüyle Trakya'nın en sakin dağ yerleşimidir.",
+  "genel_bakis": "Kırklareli'nin Bulgaristan sınırında ve Yıldız Dağları'nın (Istrancalar) engebeli platolarında yükselen Kofçaz, bozulmamış doğası ve dingin kırsal yapısıyla bölgenin en özgün dağ ilçelerinden biridir. Türkiye'nin nüfus yoğunluğu en düşük ilçeleri arasında yer alan bu coğrafya; gür meşe ve kayın korulukları, berrak dereleri ve orman içi patikalarıyla ziyaretçilerine sakin bir kır yaşamı vadeder. Erken Demir Çağı'ndan itibaren Trak kavimlerinin yerleşim izlerini taşıyan tepe düzlükleri ve tümülüsler, ilçenin kadim geçmişini belgeler.\n\nİlçe genelinde ormancılık ve hayvancılık temel yaşam kaynağı olup özellikle Amuca kabilesi kültürünün izlerini taşıyan köylerde Alevi-Bektaşi inanç dünyasının asırlık gelenekleri sürdürülmektedir. Her yıl düzenlenen anma buluşmaları, kurban ritüelleri ve türbeler çevresinde gelişen manevi atmosfer, Kofçaz'ın tarihsel ve kültürel kimliğini derinleştirir. Endüstriyel yerleşimlerden uzak kalması sayesinde temiz hava sahasını koruyan ilçe, doğa gözlemciliği ve kırsal rota keşifleri için elverişli bir zemin sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Topçu Baba Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Topçular Köyü'nde yüksek bir tepe üzerinde konumlanan, 14. yüzyıl sonu fetih gazilerinden Şeyh Mahmut adına inşa edilmiş ve her yıl geleneksel kurban buluşmalarına sahne olan manevi anıt yapıdır.",
+      "gorsel_arama_terimi": "Topcu Baba Turbesi Kofcaz",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gül Baba Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ahmetler Köyü sınırlarında meşe koruluğu içerisinde yer alan, on iki kenarlı mimari planıyla dikkat çeken ve yöre halkının manevi ziyaret merkezlerinden biri olan tarihi yatırdır.",
+      "gorsel_arama_terimi": "Gul Baba Turbesi Ahmetler Kofcaz",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kiraz Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yıldız Dağları silsilesi üzerinde yaklaşık 759 metre rakıma ulaşan, Istranca ormanlarının panoramik manzarasını sunan ve dağ yürüyüşü rotaları barındıran zirve noktasıdır.",
+      "gorsel_arama_terimi": "Kiraz Tepesi Kofcaz",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kula Manastırı ve Ayazması",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kula Köyü ormanlık arazisinde yer alan, geç Osmanlı dönemi taş işçiliğini ve doğal kaya oyuğu içerisinden çıkan şifalı su kaynağını barındıran tarihi manastır kalıntısıdır.",
+      "gorsel_arama_terimi": "Kula Manastiri Kofcaz",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Istranca Meşe Balı",
+      "aciklama": "Yıldız Dağları'nın meşe ormanlarında yetişen meşe palamutlarının salgılarından elde edilen, koyu kıvamlı ve yüksek antioksidan değerine sahip coğrafi işaretli salgı balı."
+    },
+    {
+      "ad": "Kaçamak",
+      "aciklama": "Kaynar suda pişirilen mısır unu lapasının üzerine eritilmiş taze tereyağı ve kavrulmuş lor ya da yöre peynirinin eklenmesiyle yapılan geleneksel Balkan yemeği."
+    },
+    {
+      "ad": "Kofçaz Dağ Kekikli Kuzu Eti",
+      "aciklama": "Istranca yaylalarının kekik ve yabani otlarıyla beslenen kıvırcık koyunlarının etinden güveçte veya fırında ağır ateşte pişirilen geleneksel yöre yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve haziran ayları doğanın canlandığı ve geleneksel anma törenlerinin yapıldığı en ideal dönemdir; sonbahar ise yaprak dökümü manzaraları için uygundur.",
+    "ulasim_notu": "Kırklareli il merkezine yaklaşık 40 kilometre mesafede bulunan ilçeye il merkezinden hareket eden minibüslerle veya kuzeye uzanan asfalt bağlantı yoluyla ulaşılır.",
+    "kulturel_ipucu": "Haziran ayının ilk haftalarında köylerde asırlık Amuca kabilesi gelenekleri çerçevesinde kazanlarda pişirilen kurban aşları birlik ve beraberlik ruhunu yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Topcu Baba Turbesi Kofcaz",
+    "Kiraz Tepesi Kofcaz",
+    "Kofcaz orman manzarasi"
+  ]
+}

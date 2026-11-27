@@ -1,0 +1,81 @@
+{
+  "plaka": "39",
+  "il_adi": "Kırklareli",
+  "il_slug": "kirklareli",
+  "il_qid": "Q131597",
+  "bolge": "Marmara",
+  "kapak_baslik": "Istranca Ormanlarının ve Suyla Yaşayan Mirasın Kenti",
+  "kapak_alt_baslik": "Trakya düzlüklerinden Karadeniz kıyılarına uzanan subasar ormanları, antik miras ve dingin coğrafya",
+  "kapak_gorsel_sorgulari": [
+    "Igneada Longoz Ormanlari Milli Parki",
+    "Dupnisa Magarasi",
+    "Kiyikoy Aya Nikola Manastiri"
+  ],
+  "editoryal_giris": "Yıldız Dağları’nın serin eteklerinden Karadeniz’in vahşi kıyılarına uzanan Kırklareli, Trakya yarımadasının kuzeyinde doğa ve tarihin iç içe geçtiği köklü bir yerleşim alanıdır. Tarih öncesi çağlardan bu yana verimli toprakları ve stratejik konumuyla birçok medeniyete yurtluk yapan şehir; Roma ve Bizans devirlerine uzanan kaya manastırları, antik tiyatro kalıntıları ve Osmanlı döneminde Mimar Sinan’ın zarif dokunuşlarıyla zenginleşen anıtsal menzil külliyeleriyle kültürel bir köprü vazifesi görür.\n\nKuzeydoğuda yer alan İğneada’nın nadir görülen subasar orman ekosistemi, karstik oluşumlarıyla öne çıkan Dupnisa Mağarası ve Trakya ovalarına yayılan tarımsal zenginlik, kente benzersiz bir coğrafi kimlik kazandırır. Asırlık çınar ağaçlarının gölgelediği meydanları, geleneksel bağcılık kültürüyle şekillenen hardaliye mirası ve sakin kıyı kasabalarıyla Kırklareli, Marmara havzasında doğallığını korumayı başaran dingin bir rota sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Kuzeyde Istranca Dağları ve Karadeniz kıyısı, güneyde Trakya Ergene havzası düzlükleri yer alır. Karadeniz kıyılarında nemli, iç kesimlerde sert karasal iklim görülür.",
+    "en_iyi_mevsim": "İlkbahar ve sonbahar ayları orman yürüyüşleri ve doğa keşifleri için en uygun dönemdir.",
+    "ulasim_mantigi": "İstanbul ve Edirne yönünden TEM otoyolu ve D-100 karayolu üzerinden karayoluyla kolayca ulaşılır; ilçe geçişlerinde özel araç önerilir.",
+    "one_cikan_kimlik": [
+      "Longoz Ormanları",
+      "Istranca Dağları",
+      "Osmanlı Menzil Külliyeleri",
+      "Kaya Kiliseleri ve Antik Miras"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Merkez ve Tarihi Bellek",
+      "duraklar": [
+        "Aşağı Pınar Höyüğü",
+        "Hızırbey Külliyesi",
+        "Arasta ve Tarihi Gar Binası"
+      ],
+      "aciklama": "Trakya’nın neolitik geçmişini sergileyen açık hava müzesinden başlayıp şehir merkezindeki Osmanlı dönemi anıtsal mirası ve tarihi sokaklar keşfedilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Istrancalar ve Karadeniz Kıyıları",
+      "duraklar": [
+        "Dupnisa Mağarası",
+        "İğneada Longoz Ormanları",
+        "Mert Gölü"
+      ],
+      "aciklama": "Sarp kayalıklar arasındaki yeraltı galerilerinden geçerek Karadeniz kıyısındaki subasar göl ve orman ekosistemine uzanan doğa keşfi yapılır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Vize Antik Dokusu ve Kıyıköy Kıyıları",
+      "duraklar": [
+        "Vize Antik Tiyatrosu",
+        "Küçük Ayasofya (Gazi Süleyman Paşa Camii)",
+        "Aya Nikola Kaya Manastırı"
+      ],
+      "aciklama": "Trak krallarının antik başkentindeki tarihi yapılar incelendikten sonra sarp kayalıklara oyulmuş manastır ve balıkçı koyları ziyaret edilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Hardaliye",
+      "aciklama": "Olgunlaşmış siyah üzüm şırasının hardal tohumu ve vişne yaprağıyla fermente edilmesiyle üretilen geleneksel alkolsüz içecektir."
+    },
+    {
+      "ad": "Kırklareli Köftesi",
+      "aciklama": "Trakya meralarında otlayan hayvanların etiyle hazırlanan, az baharatlı ve sulu yapısıyla öne çıkan ızgara köftedir."
+    },
+    {
+      "ad": "Kaçamak",
+      "aciklama": "Mısır ununun kaynar suda karıştırılarak pişirilmesi ve üzerine eritilmiş tereyağı ile peynir dökülmesiyle yapılan Balkan kökenli lezzettir."
+    },
+    {
+      "ad": "Sütlü Hamur Çorbası",
+      "aciklama": "Açılan hamur parçalarının taze süt ve et suyunda pişirilmesiyle yapılan yöresel başlangıç yemeğidir."
+    },
+    {
+      "ad": "Papara",
+      "aciklama": "Bayat ekmek dilimlerinin sıcak et veya kemik suyuyla ıslatılıp üzerine tereyağı ve lor peyniri eklenmesiyle hazırlanan geleneksel yemektir."
+    }
+  ],
+  "editoryal_not": "Kırklareli; Istranca Dağları’nın temiz havası, Karadeniz’e açılan bakir koyları ve Mimar Sinan’ın anıtsal menzil eserleriyle Trakya’nın sakin ve korunaklı ruhunu yansıtır."
+}

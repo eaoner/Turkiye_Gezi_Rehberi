@@ -1,0 +1,64 @@
+{
+  "plaka": "39",
+  "il_adi": "Kırklareli",
+  "ilce_adi": "Vize",
+  "ilce_slug": "vize",
+  "ilce_qid": "Q364021",
+  "spot": "Trak Krallığı'nın antik başkenti Vize; Roma tiyatrosu, Bizans dönemine ait Küçük Ayasofya Kilisesi ve Istranca eteklerindeki şelaleleriyle Trakya'nın en köklü kültür havzalarından biridir.",
+  "genel_bakis": "Kırklareli'nin doğusunda Istranca (Yıldız) Dağları'nın güney yamaçlarında yer alan Vize, antik dönemde Trakya'nın en önemli yerleşimlerinden biri olan Bizye kentine ev sahipliği yapmıştır. Trak Krallığı'na başkentlik yapan ilçe, daha sonra Roma, Bizans ve Osmanlı idaresi altında stratejik konumunu korumuştur. Trakya bölgesinde günümüze ulaşan tek antik Roma tiyatrosuna sahip olması ve 6. yüzyıla tarihlenen Küçük Ayasofya (Gazi Süleyman Paşa Camii) gibi anıtsal yapıları barındırması, ilçeyi açık hava müzesi niteliğinde tarihi bir merkez haline getirmektedir.\n\nTarihi mirasının yanı sıra meşe ve kayın ormanlarıyla çevrili coğrafyası, derin kanyonları ve akarsu vadileri Vize'ye zengin bir doğa dokusu kazandırır. Ergene Havzası ile Karadeniz iklim kuşaklarının kesişiminde yer alan ilçe, sakin yaşam temposu, korunmuş sokak dokusu ve asırlık çınar ağaçlarıyla şekillenen meydanlarıyla geleneksel Trakya kasaba kimliğini yaşatmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Vize Antik Tiyatrosu",
+      "kategori": "Antik Kent",
+      "aciklama": "Trakya genelinde bugüne kadar ortaya çıkarılmış tek antik tiyatro olma özelliğini taşır. Roma dönemine tarihlenen yapının oturma basamakları ve sahne kalıntıları Çömlekçi Tepe yamacında görülebilir.",
+      "gorsel_arama_terimi": "Vize Antik Tiyatrosu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Küçük Ayasofya (Gazi Süleyman Paşa Camii)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "6. yüzyılda Bizans İmparatoru I. Justinianus döneminde bazilika planında inşa edilen mabet, 14. yüzyılda Gazi Süleyman Paşa tarafından camiye çevrilmiştir. Akropol tepesindeki kubbeli yapı günümüzde ibadete açıktır.",
+      "gorsel_arama_terimi": "Küçük Ayasofya Vize",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Vize Kalesi ve Surları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik Trak döneminden itibaren kenti savunan ve Roma ile Bizans devirlerinde güçlendirilen surlar, kesme taş ve tuğla örgülü duvarlarıyla akropol tepesini çevreler.",
+      "gorsel_arama_terimi": "Vize Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cehennem Şelaleleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Istranca Dağları'nın derin vadileri arasında, Kızılağaç köyü yakınlarında yer alan şelaleler, kademeli kaya basamakları ve yoğun kayın ormanlarıyla çevrili bir yürüyüş parkuruna sahiptir.",
+      "gorsel_arama_terimi": "Cehennem Şelaleleri Vize",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Vize Ihlamur Balı",
+      "aciklama": "Istranca meşe ve ıhlamur ormanlarının zengin florasından elde edilen, berrak amber rengi ve yoğun aromaya sahip tescilli doğal bal."
+    },
+    {
+      "ad": "Kaçamak",
+      "aciklama": "Mısır ununun kaynar suda kavrulup pişirilmesiyle hazırlanan, üzerine eritilmiş tereyağı ve kavrulmuş kıyma ya da pekmez dökülerek servis edilen geleneksel Trakya yemeği."
+    },
+    {
+      "ad": "Kırklareli Hardaliyesi",
+      "aciklama": "Olgun kırmızı üzümlerin hardal tohumu ve vişne yaprağıyla mayalanması sonucu hazırlanan, alkolsüz ve coğrafi işaretli geleneksel üzüm içeceği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve tarihi alanları gezmek için orman örtüsünün canlandığı ilkbahar ayları ile meşe ormanlarının kızıla büründüğü sonbahar en uygun dönemdir.",
+    "ulasim_notu": "Kırklareli il merkezine yaklaşık 55 kilometre mesafede bulunan ilçeye Saray ve Kırklareli yönünden bağlanan karayoluyla doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki Küçük Ayasofya çevresindeki sur duvarlarını yürüyerek keşfedebilir, kale meydanındaki asırlık çınarların altında soluklanabilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Vize Antik Tiyatrosu",
+    "Küçük Ayasofya Vize",
+    "Vize Kalesi",
+    "Cehennem Şelaleleri Vize"
+  ]
+}

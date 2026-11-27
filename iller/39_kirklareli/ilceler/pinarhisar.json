@@ -1,0 +1,63 @@
+{
+  "plaka": "39",
+  "il_adi": "Kırklareli",
+  "ilce_adi": "Pınarhisar",
+  "ilce_slug": "pinarhisar",
+  "ilce_qid": "Q1003885",
+  "spot": "Ergene Ovası ile Istranca Dağları'nın kesişiminde yer alan Pınarhisar; Bizans kalesi kalıntıları, gür su kaynakları ve köklü Trakya kültürüyle öne çıkar.",
+  "genel_bakis": "Kırklareli'nin orta kesiminde, Istranca (Yıldız) Dağları'nın güney yamaçlarının verimli Ergene Havzası ile buluştuğu noktada konumlanan Pınarhisar, adını eteklerinden kaynayan berrak su kaynaklarından ve tepesindeki tarihi kaleden alır. Antik dönemde Brysis adıyla anılan yerleşim, Doğu Roma ve Osmanlı dönemlerinde önemli bir menzil ve garnizon merkezi işlevi görmüştür. Günümüzde zengin tarım arazileri, orman dokusu ve dingin Trakya kasabası kimliğiyle dikkat çeker.\n\nİlçe merkezinde Bizans devrinden kalan sur kalıntıları tarihin derin izlerini bugüne taşırken, ilçe genelindeki kaynak suları bölgenin can damarını oluşturur. Yakın çevresinde yer alan Poyralı köyü geleneksel dokumaları ve Trakya köy mimarisiyle, Tozaklı ve Kurudere gibi köyler ise bereketli toprakları ve asırlık çınarlarıyla öne çıkar. Kültürel zenginliğini mutfağına ve geleneksel yaşamına yansıtan Pınarhisar, sakin atmosferi ve coğrafi konumuyla Trakya rotalarının özgün duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pınarhisar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken Bizans döneminde inşa edilen ve kentin yüksek bir noktasında yer alan kale, bölgenin savunma mimarisini yansıtan sur duvarları ve burç kalıntılarıyla günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Pinarhisar Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacı Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde inşa edilmiş olan yapı, kesme taş mimarisi ve ahşap tavan detaylarıyla Pınarhisar ilçe merkezinin köklü dini mirasını temsil eder.",
+      "gorsel_arama_terimi": "Pinarhisar Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Poyralı Köyü ve Kültür Evi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Istrancaların eteklerinde yer alan Poyralı köyü, geleneksel ahşap Trakya evleri, asırlık dokuma tezgahları ve yerel kültürü sergileyen köy müzesiyle bilinir.",
+      "gorsel_arama_terimi": "Poyrali Koyu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pınarhisar Su Kaynakları ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeye adını veren doğal kaynak sularının etrafında şekillenen yeşil alan, ulu çınar ağaçları ve akan berrak sularıyla bölgenin öne çıkan dinlenme noktasıdır.",
+      "gorsel_arama_terimi": "Pinarhisar mesire",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hardaliye",
+      "aciklama": "Olgunlaşmış kırmızı üzüm şırası, hardal tohumu ve vişne yaprağıyla mayalanmadan hazırlanan coğrafi işaretli geleneksel Trakya içeceği."
+    },
+    {
+      "ad": "Trakya Kaçamağı",
+      "aciklama": "Mısır ununun kaynar suda özenle pişirilmesiyle yapılan, üzerine kızdırılmış tereyağı, pekmez veya ezilmiş yöre peyniri gezdirilerek sunulan geleneksel yemek."
+    },
+    {
+      "ad": "Pancar Pekmezi",
+      "aciklama": "Poyralı ve çevre köylerde yetişen şeker pancarlarının geleneksel kazanlarda saatlerce kaynatılmasıyla üretilen yoğun kıvamlı doğal tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, Istranca ormanlarının renk geçişlerini izlemek ve ılıman havada bölgeyi keşfetmek için en elverişli dönemdir.",
+    "ulasim_notu": "Kırklareli il merkezine yaklaşık 30 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla düzenli toplu taşıma seferleri ve özel araçla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Poyralı köyünde sürdürülen geleneksel dokumacılık zanaatını yerinde inceleyebilir ve yöresel pancar pekmezi üretim aşamalarına tanıklık edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Pinarhisar Kalesi",
+    "Poyrali Koyu",
+    "Pinarhisar Kirklareli"
+  ]
+}

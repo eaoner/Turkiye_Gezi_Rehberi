@@ -1,0 +1,64 @@
+{
+  "plaka": "39",
+  "il_adi": "Kırklareli",
+  "ilce_adi": "Kırklareli (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q13746545",
+  "spot": "Istranca Dağları'nın eteklerinde yükselen Kırklareli Merkez, köklü Trak mirasını, Osmanlı anıtsal mimarisini ve zengin Trakya kültürünü bir arada yaşatır.",
+  "genel_bakis": "Kırklareli il merkezi, antik çağlardan bu yana Trakya'nın stratejik geçiş hatları üzerinde yer alan ve Osmanlı döneminde önemli bir menzil noktası haline gelen kadim bir yerleşimdir. Şehir dokusu; Hızır Bey Külliyesi, Arasta ve tarihi konaklar gibi asırlık mimari örneklerle bezeli olup Istranca (Yıldız) Dağları'nın meşe ormanlarına uzanan doğal coğrafyayla bütünleşir. Tarih boyunca Lozengrad adıyla da anılan merkez, bağcılık geleneği ve kültürel çeşitliliğiyle Trakya coğrafyasının özgün karakterini yansıtır.\n\nİlçe genelinde korunan geleneksel mimari, özellikle Yayla Mahallesi'ndeki tescilli konaklar ve arnavut kaldırımlı sokaklarda somutlaşır. Osmanlı klasik dönem eserlerinden modern cumhuriyet yapılarına uzanan bu kültürel zenginlik, zengin arkeolojik buluntuların sergilendiği müzelerle desteklenir. Doğanın ve köklü kent kültürünün dengeli uyumu, Kırklareli Merkez'i Trakya tarihini kavramak adına temel bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hızır Bey Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1383 yılında Köse Mihalzade Hızır Bey tarafından inşa ettirilen külliye; cami, çifte hamam ve arasta yapılarından oluşur. Erken Osmanlı mimarisinin Trakya'daki en önemli örneklerindendir.",
+      "gorsel_arama_terimi": "Kırklareli Hızır Bey Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yayla Mahallesi ve Tarihi Konaklar",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Balkan ve Osmanlı sivil mimarisini yansıtan ahşap karkaslı tarihi konakların bulunduğu mahalle, kentin en eski yerleşim alanlarından biridir.",
+      "gorsel_arama_terimi": "Kırklareli Yayla Mahallesi konakları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırklareli Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Kentin tarihi belediye binasında hizmet veren müze; bölgedeki kazılardan elde edilen Trak dönemine ait arkeolojik buluntuları ve zengin etnografik koleksiyonu sergiler.",
+      "gorsel_arama_terimi": "Kırklareli Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aşağı Pınar Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Trakya'nın bilinen en eski tarım topluluklarına ait Neolitik döneme tarihlenen höyük, açık hava müzesi düzenlemesiyle ilk köy yerleşim modellerini tanıtır.",
+      "gorsel_arama_terimi": "Aşağı Pınar Höyüğü Kırklareli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kırklareli Köftesi",
+      "aciklama": "Bölgenin meralarında beslenen hayvanların etiyle hazırlanan, az baharatlı ve kendine has kıvamıyla öne çıkan tescilli lezzet."
+    },
+    {
+      "ad": "Kırklareli Beyaz Peyniri",
+      "aciklama": "Istranca florasında otlayan koyun ve keçilerin sütüyle geleneksel mayalama yöntemleri kullanılarak olgunlaştırılan yöresel peynir."
+    },
+    {
+      "ad": "Hardaliye",
+      "aciklama": "Kırmızı üzüm şırası, hardal tohumu ve vişne yaprağının mayalanmasıyla üretilen ferahlatıcı, alkolsüz geleneksel Trakya içeceği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman hava şartları ve Istranca yamaçlarındaki doğa tonları eşliğinde şehri yürüyerek keşfetmek için en elverişli dönemdir.",
+    "ulasim_notu": "İstanbul ve Edirne yönünden D020 kara yolu üzerinden doğrudan karayolu bağlantısıyla merkeze ulaşım sağlanır.",
+    "kulturel_ipucu": "Eylül ayında düzenlenen geleneksel bağ bozumu şenlikleri sırasında yerel kültürel gelenekler ve müzikler yakından gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kırklareli Hızır Bey Camii",
+    "Kırklareli Yayla Mahallesi",
+    "Kırklareli Müzesi",
+    "Aşağı Pınar Höyüğü"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "39",
+  "il_adi": "Kırklareli",
+  "ilce_adi": "Lüleburgaz",
+  "ilce_slug": "luleburgaz",
+  "ilce_qid": "Q1947903",
+  "spot": "Mimar Sinan imzasını taşıyan anıtsal menzil külliyesi, tarihi köprüsü ve canlı Trakya kültürüyle öne çıkan kadim kavşak noktası.",
+  "genel_bakis": "Ergene Havzası'nın bereketli düzlüklerinde konumlanan Lüleburgaz, antik çağlardan itibaren Trakya üzerinden geçen ana ticaret ve ordu yollarının merkezinde yer almıştır. Roma döneminde Bergula ve daha sonra Arcadiopolis adıyla anılan yerleşim, Osmanlı devrinde menzil teşkilatının Trakya'daki en hayati duraklarından biri haline gelmiştir. Bu stratejik konum, ilçeyi salt bir tarım merkezi olmaktan çıkarıp zengin bir imar hareketine sahne kılmıştır.\n\nİlçenin kentsel çehresi, 16. yüzyılda Sadrazam Sokollu Mehmet Paşa'nın Mimar Sinan'a inşa ettirdiği anıtsal menzil külliyesi etrafında şekillenmiştir. Cami, medrese, kervansaray, arasta ve hamamdan oluşan bu mimari başyapıt, Lüleburgaz'ın kültürel omurgasını oluşturur. Düz arazi yapısı, bereketli tarım arazileri, köklü Balkan göçmen gelenekleri ve canlı zanaat dokusuyla ilçe, Trakya coğrafyasının en dinamik kültür ve yerleşim odaklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sokollu Mehmet Paşa Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1569-1570 yıllarında Sadrazam Sokollu Mehmet Paşa tarafından Mimar Sinan'a inşa ettirilen külliye; cami, medrese, kervansaray, arasta ve çifte hamam yapılarıyla Trakya'daki en kapsamlı menzil tesisidir.",
+      "gorsel_arama_terimi": "Sokollu Mehmet Paşa Külliyesi Lüleburgaz",
+      "wikidata_qid": "Q12811881"
+    },
+    {
+      "ad": "Lüleburgaz Sokollu Mehmet Paşa Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Lüleburgaz Deresi üzerinde Mimar Sinan tarafından inşa edilen köprü; kesme taş işçiliği, sivri kemerleri ve selyaranlarıyla Osmanlı menzil mühendisliğinin sağlamlığını yansıtır.",
+      "gorsel_arama_terimi": "Sokollu Mehmet Paşa Köprüsü Lüleburgaz",
+      "wikidata_qid": "Q65123953"
+    },
+    {
+      "ad": "Lüleburgaz Zafer Çeşmesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1914 yılında Balkan Savaşları sonrası kentin geri alınması anısına kesme taştan inşa edilen anıt çeşme, dönemin neoklasik Osmanlı mimari üslubunu meydan dokusu içinde yansıtır.",
+      "gorsel_arama_terimi": "Lüleburgaz Zafer Çeşmesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kadı Ali Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "14. yüzyıl sonu ile 15. yüzyıl başı erken Osmanlı dönemine tarihlenen kare planlı ve kubbeli ibadethane, Lüleburgaz'ın en eski anıtsal dini yapıları arasında yer alır.",
+      "gorsel_arama_terimi": "Kadı Ali Camii Lüleburgaz",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Lüleburgaz Köftesi",
+      "aciklama": "Bölgenin yerli besi dana ve kuzu etlerinin harmanlanmasıyla yoğrulan, kömür ızgarasında pişirilen az baharatlı ve sulu kıvamlı yöresel lezzettir."
+    },
+    {
+      "ad": "Hardaliye",
+      "aciklama": "Olgun kırmızı üzüm şırası, hardal tohumu ve vişne yaprağıyla fermantasyonu kontrol altında tutularak hazırlanan geleneksel alkolsüz fermente içecektir."
+    },
+    {
+      "ad": "Kaçamak",
+      "aciklama": "Mısır ununun kaynar suda kıvam alana kadar pişirilmesi, üzerine kızdırılmış tereyağı, pekmez veya ezilmiş peynir gezdirilmesiyle servis edilen Balkan mirası yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, Ergene Ovası'nın açık hava yürüyüşleri ve tarihi menzil yapılarının incelenmesi açısından en dengeli iklim şartlarını sunar.",
+    "ulasim_notu": "D100 karayolu ve TEM otoyolu güzergâhında yer alan ilçeye İstanbul, Edirne ve Kırklareli il merkezinden kara yoluyla düzenli seferlerle ulaşım sağlanır.",
+    "kulturel_ipucu": "Sokollu Külliyesi arastası ve meydan çevresinde sürdürülen helvacılık geleneği ile zanaat atölyeleri kentin yaşayan ticari belleğini gözlemleme fırsatı verir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sokollu Mehmet Paşa Camii Lüleburgaz",
+    "Sokollu Mehmet Paşa Külliyesi Lüleburgaz",
+    "Lüleburgaz Köprüsü Mimar Sinan"
+  ]
+}

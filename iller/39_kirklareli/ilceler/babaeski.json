@@ -1,0 +1,63 @@
+{
+  "plaka": "39",
+  "il_adi": "Kırklareli",
+  "ilce_adi": "Babaeski",
+  "ilce_slug": "babaeski",
+  "ilce_qid": "Q15963247",
+  "spot": "Ergene Havzası'nın verimli topraklarında kurulu Babaeski, Mimar Sinan'ın anıtsal köprü ve camisiyle Trakya menzil mimarisinin seçkin örneklerini barındırır.",
+  "genel_bakis": "Ergene Nehri ve kollarının suladığı geniş düzlüklerde konumlanan Babaeski, antik çağlardan itibaren Trakya'nın ana ulaşım ve ticaret aksları üzerinde yer almış tarihi bir ilçedir. Roma ve Bizans devirlerinde Bulgurophygon adıyla bilinen ve önemli askeri menzil duraklarından biri olan yerleşim, Osmanlı döneminde payitaht İstanbul'u Rumeli ve Balkanlar'a bağlayan kervan yollarının merkez noktasına dönüşmüştür. İlçe, geniş tarım arazileri, düz ova coğrafyası ve asırlık çınar ağaçlarıyla çevrelenmiş su boylarıyla Trakya bozkırının geleneksel ritmini yaşatır.\n\nİlçenin mimari dokusunda Osmanlı klasik döneminin anıtsal izleri öne çıkar. Ergene Irmağı üzerine kurulan zarif köprüler, Mimar Sinan imzasını taşıyan külliye yapıları, tarihi hamam kalıntıları ve çeşmeler, ilçenin bir transit geçiş güzergahı olarak taşıdığı tarihi sorumluluğu belgeler. Babaeski, zengin tarımsal üretimi, asırlara meydan okuyan taş mimarisi ve canlı pazar kültürüyle Kırklareli'nin güney kesiminde özgün bir durak niteliği taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Cedid Ali Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1555 yılında Sadrazam Semiz Ali Paşa adına Mimar Sinan tarafından inşa edilen cami, klasik Osmanlı mimarisinin kubbe nizamını ve zarif taş işçiliğini sergiler.",
+      "gorsel_arama_terimi": "Babaeski Cedid Ali Paşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Babaeski Köprüsü (Dördüncü Murad Köprüsü)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1633 yılında Sultan IV. Murad döneminde Çoban Mustafa Paşa tarafından Şeytan Deresi üzerine kesme taştan inşa ettirilen altı gözlü tarihi köprüdür.",
+      "gorsel_arama_terimi": "Babaeski Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eski Cami (Fatih Camii)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fatih Sultan Mehmed devrinde 1467 yılında inşa edilen, ilçenin ayakta kalan en eski camisi niteliğindeki taş yapıdır.",
+      "gorsel_arama_terimi": "Babaeski Eski Cami",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Babaeski Hamamı Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cedid Ali Paşa Külliyesi'nin bir parçası olarak inşa edilen ve klasik dönem Osmanlı hamam mimarisini yansıtan tarihi yapı kalıntısıdır.",
+      "gorsel_arama_terimi": "Babaeski tarihi hamam",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kırklareli Kaşarı",
+      "aciklama": "Ergene Havzası meralarında beslenen koyun ve inek sütlerinden geleneksel dinlendirme yöntemleriyle üretilen tam yağlı sert peynir."
+    },
+    {
+      "ad": "Hardaliye",
+      "aciklama": "Olgun kırmızı üzüm şırası, hardal tohumu ve vişne yapraklarıyla fermente edilen ferahlatıcı geleneksel Trakya içeceği."
+    },
+    {
+      "ad": "Papara",
+      "aciklama": "Kurutulmuş köy ekmeklerinin sıcak et veya kemik suyu ile ıslatılıp üzerine tereyağı ve yöresel peynir gezdirilerek hazırlandığı kırsal lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Ergene Havzası'nda ılıman hava şartlarının sürdüğü nisan, mayıs, eylül ve ekim ayları açık alan gezileri için en elverişli zamanlardır.",
+    "ulasim_notu": "D100 karayolu ve O-3 otoyolu üzerinde bulunan ilçeye Kırklareli il merkezinden, Edirne'den ve çevre ilçelerden düzenli karayolu seferleriyle kolayca ulaşılır.",
+    "kulturel_ipucu": "İlçe merkezinde tarihi Mimar Sinan mirasını gezerken asırlık çınar ağaçlarının gölgesindeki kahvehanelerde dinlenebilir, haftalık ilçe pazarında taze çiftlik ürünlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Babaeski Cedid Ali Paşa Camii",
+    "Babaeski Köprüsü",
+    "Babaeski Ergene Nehri"
+  ]
+}

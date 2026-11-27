@@ -1,0 +1,75 @@
+{
+  "plaka": "73",
+  "il_adi": "Şırnak",
+  "ilce_adi": "Cizre",
+  "ilce_slug": "cizre",
+  "ilce_qid": "Q3961214",
+  "spot": "Dicle Nehri kıyısında yükselen kadim medreseleri, sibernetik öncüsü El-Cezeri'nin mirası ve köklü kültürel anıtlarıyla Mezopotamya'nın bilim ve edebiyat kavşağı.",
+  "genel_bakis": "Dicle Nehri'nin kıvrımları boyunca uzanan Cizre, Yukarı Mezopotamya'nın en eski ve en köklü yerleşim merkezlerinden biridir. Tarih boyunca Hurri, Mitanni, Asur, Pers, Roma, Emevi, Abbasi, Selçuklu ve Osmanlı medeniyetlerine ev sahipliği yapan ilçe, stratejik nehir geçiş noktası olması sebebiyle bölgesel ticaretin ve ilmi çalışmaların merkezi haline gelmiştir. Artuklu döneminde sibernetiğin ve robotik biliminin temellerini atan İsmail Ebul-İz El-Cezeri'nin yaşadığı ve icatlarını geliştirdiği bu topraklar, İslam medeniyetinin mühendislik hafızasını günümüze taşır.\n\nİlçe dokusu, kırmızı tuğlalarıyla tanınan medreseleri, taş işçiliğinin seçkin örneklerini barındıran ulu camisi ve divan edebiyatının başyapıtlarından Mem u Zin destanına ilham veren tarihi yapılarıyla biçimlenir. Dicle kıyısındaki sur kalıntıları ve anıtsal türbeler, geçmiş yüzyılların ilim ve edebiyat atmosferini korur. Cizre sokakları, binlerce yıllık Mezopotamya kültürel mirasının mimari ve kentsel sürekliliğini bir arada sergiler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kırmızı Medrese",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cizre Beyliği döneminde 14. yüzyılda inşa edilen yapı, kendine özgü kırmızı tuğla mimarisi, sivri kemerli revakları ve avlusuyla dikkat çeker. Divan şairi Melaye Ciziri'nin ders verdiği ve türbesinin yer aldığı medrese, ilçenin önemli ilim merkezlerindendir.",
+      "gorsel_arama_terimi": "Kırmızı Medrese Cizre",
+      "wikidata_qid": "Q6039572"
+    },
+    {
+      "ad": "Cizre Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken İslam döneminde kiliseden dönüştürülen ve Artuklu ile Atabeyler dönemlerinde onarılan cami, kesme taş mimarisi ve zengin geometrik süslemeleriyle öne çıkar. Bir dönem El-Cezeri'nin tasarladığı tunç ejder figürlü kapı tokmaklarıyla dünya sanat tarihine geçmiştir.",
+      "gorsel_arama_terimi": "Cizre Ulu Camii",
+      "wikidata_qid": "Q19870198"
+    },
+    {
+      "ad": "Mem u Zîn Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ahmed-i Hani'nin ünlü manzum destanına konu olan Mem ve Zin ile Bekir'in mezarlarını barındıran mekan, Abdaliye Camisi'nin alt katında yer alır. Taş tonozlu türbe odası, bölgenin edebiyat mirasının en çok bilinen simgesel duraklarındandır.",
+      "gorsel_arama_terimi": "Mem u Zin Türbesi Cizre",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bırca Belek (Cizre Kalesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dicle Nehri kenarında bazalt ve kalker taşları sıralı biçimde kullanılarak inşa edilen kale surları, Cizre Beyliği'nin yönetim merkezi olarak hizmet vermiştir. Nehir manzarasına hakim konumu ve kule kalıntılarıyla kentin askeri tarihini yansıtır.",
+      "gorsel_arama_terimi": "Cizre Kalesi Bırca Belek",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İsmail Ebul-İz El-Cezeri Türbesi ve Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Sibernetiğin ve mekanik mühendisliğin öncüsü kabul edilen El-Cezeri'nin mezarını ve bilimsel çalışmalarını konu alan mekan, tasarladığı su saatleri ve otomat düzeneklerinin modellerini ziyaretçilere aktarır.",
+      "gorsel_arama_terimi": "El Cezeri Cizre",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kutlık",
+      "aciklama": "İnce bulgur ve yarma hamurunun kıyma, soğan ve baharatlı iç harçla doldurularak suda haşlanmasıyla hazırlanan yöresel içli köfte çeşidi."
+    },
+    {
+      "ad": "Serbıdev",
+      "aciklama": "Haşlanmış yarma buğdayın üzerine süzme yoğurt ve kızdırılmış tereyağı dökülerek servis edilen geleneksel sıcak yemek."
+    },
+    {
+      "ad": "Hekeheşandi",
+      "aciklama": "Pirinç, kıyma ve baharat karışımının köfte formunda yoğrulup yumurtaya bulanarak kızartılmasıyla yapılan Cizre mutfağı lezzeti."
+    },
+    {
+      "ad": "Şımşıpe",
+      "aciklama": "Kurutulmuş veya taze mevsim sebzelerinin kıymalı ve pirinçli harçla doldurulup ağır ateşte pişirildiği yöresel dolma yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Güneydoğu Anadolu yaz sıcaklarının etkili olduğu ilçe için en elverişli gezi dönemi ilkbahar (mart-mayıs) ve sonbahar (eylül-kasım) aylarıdır.",
+    "ulasim_notu": "İlçeye Şırnak Şerafettin Elçi Havalimanı üzerinden yaklaşık 15 dakikalık karayolu transferiyle kolayca ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Dicle Nehri kıyısındaki tarihi medrese ve anıtları yürüyerek keşfederken El-Cezeri'nin mekanik icatlarını ve Mem u Zin destanını önceden incelemek geziyi zenginleştirir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kırmızı Medrese Cizre",
+    "Cizre Ulu Camii",
+    "Dicle Nehri Cizre",
+    "Bırca Belek Cizre"
+  ]
+}

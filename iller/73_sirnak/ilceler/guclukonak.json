@@ -1,0 +1,56 @@
+{
+  "plaka": "73",
+  "il_adi": "Şırnak",
+  "ilce_adi": "Güçlükonak",
+  "ilce_slug": "guclukonak",
+  "ilce_qid": "Q116147963",
+  "spot": "Dicle Nehri'nin derin kanyonları arasına kurulan Güçlükonak, sarp kayalıklara oyulmuş kadim Finik Kalesi ve binlerce yıllık şifa geleneğine sahip Belkıs Ana Kaplıcası ile öne çıkar.",
+  "genel_bakis": "Güçlükonak, Güneydoğu Anadolu Bölgesi'nde Dicle Nehri'nin hayat verdiği derin vadiler ve engebeli dağ silsileleri arasında yer alır. Coğrafi konumu itibarıyla kadim Mezopotamya uygarlıklarının geçiş güzergahında bulunan ilçe, yüzyıllar boyunca stratejik savunma hatlarına ve sarp kayalık yerleşimlerine ev sahipliği yapmıştır. Dicle'nin oluşturduğu vadi tabanları ile çevredeki dik yamaçlar, ilçenin hem çetin doğa yapısını hem de korunaklı tarihi yerleşim dokusunu şekillendirmiştir.\n\nİlçenin kültürel mirası, kayalara oyulmuş çok katlı barınaklar, antik su dehlizleri ve asırlardır kesintisiz kullanılan termal kaynaklarla zenginleşir. Özellikle Damlarca mevkiindeki Finik Ören Yeri ve Düğünyurdu kıyısındaki Belkıs Ana Kaplıcası, bölgenin jeolojik zenginliği ile insan emeğinin birleştiği anıtsal duraklar arasındadır. Geleneksel taş mimarisi kalıntıları ve Dicle kıyısı boyunca uzanan sarp kanyon peyzajı, ilçeyi sakin ve özgün bir kültür rotası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Finik Kalesi ve Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Damlarca köyü sınırlarında kireçtaşı kayalıklar üzerine inşa edilmiş kadim bir yerleşimdir. M.Ö. binli yıllara uzanan geçmişiyle bilinen alanda kayalara oyulmuş çok katlı konutlar, zindanlar, sarnıçlar ve Dicle Nehri'ne inen gizli su merdivenleri yer alır.",
+      "gorsel_arama_terimi": "Finik Kalesi Şırnak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Belkıs Ana Kaplıcası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Düğünyurdu köyü yakınlarında Dicle Nehri kıyısında kaynayan doğal termal su kaynağıdır. Yüksek mineral yoğunluğuna sahip sıcak suları, yüzyıllardır bölgesel şifa ve dinlenme amacıyla kullanılmaktadır.",
+      "gorsel_arama_terimi": "Belkıs Ana Kaplıcası Güçlükonak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dicle Nehri Vadisi ve Kanyonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Güçlükonak boyunca uzanan Dicle Nehri'nin oluşturduğu derin kanyon hattıdır. Nehir yatağını çevreleyen dik kireçtaşı yarlar, akarsu florası ve jeolojik kaya oluşumları trekking ve manzara seyri imkanı sunar.",
+      "gorsel_arama_terimi": "Dicle Nehri Güçlükonak kanyonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kutlık",
+      "aciklama": "İnce dövülmüş et ve bulgurdan hazırlanan dış harcın, kıyma ve baharatlı iç malzeme ile doldurularak haşlandığı geleneksel yöresel köftedir."
+    },
+    {
+      "ad": "Serbıdev",
+      "aciklama": "Haşlanmış yarma buğdayın üzerine koyun yoğurdundan yapılan süzme kurut ve kızdırılmış tereyağı dökülerek hazırlanan doyurucu bir ana yemektir."
+    },
+    {
+      "ad": "Hekeheşandi",
+      "aciklama": "Pirinç lapası, kıyma ve yerel baharatların yoğrulup yumurtaya bulanarak tereyağında kızartılmasıyla yapılan geleneksel köftedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ve sonbahar dönemi (eylül-ekim), vadideki hava sıcaklıklarının ve doğa yürüyüşü koşullarının en elverişli olduğu zamanlardır.",
+    "ulasim_notu": "İlçeye Şırnak merkez veya Cizre üzerinden karayoluyla ulaşılır. Vadi boyunca virajlı ve inişli çıkışlı dağ yolları bulunduğundan dikkatli sürüş önerilir.",
+    "kulturel_ipucu": "Finik Ören Yeri ve kaplıca bölgesindeki dik patikaları ile kaya merdivenlerini adımlarken kaymayan tabanlı arazi ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Finik Kalesi",
+    "Belkıs Ana Kaplıcası",
+    "Dicle Vadisi Şırnak"
+  ]
+}

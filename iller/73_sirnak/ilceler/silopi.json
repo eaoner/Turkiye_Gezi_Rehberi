@@ -1,0 +1,63 @@
+{
+  "plaka": "73",
+  "il_adi": "Şırnak",
+  "ilce_adi": "Silopi",
+  "ilce_slug": "silopi",
+  "ilce_qid": "Q116147973",
+  "spot": "Cudi Dağı'nın güney eteklerinde verimli Mezopotamya düzlükleri ve Hezil Çayı boyunca uzanan kadim sınır ilçesi.",
+  "genel_bakis": "Silopi, Cudi Dağı'nın güney yamaçlarından başlayıp Türkiye-Irak sınır hattına kadar uzanan geniş ve verimli ova üzerinde kuruludur. Tarih boyunca Yukarı Mezopotamya'nın ticaret ve göç yolları üzerinde kavşak noktası niteliği taşıyan ilçe, kadim geçmişi ve Dicle havzasına bağlanan su kaynaklarıyla zengin bir kültürel birikimi barındırır. Cudi eteklerinden Hezil Çayı vadisine doğru alçalan coğrafya, tarımsal bereketi ve stratejik konumu bir arada sunar.\n\nİlçe genelinde antik yerleşim izleri, höyükler, erken dönem kale kalıntıları ve inanç tarihi açısından önem taşıyan anıtsal yapılar dikkat çeker. Geleneksel yaşam biçiminin korunduğu kırsal yerleşimleri, yöresel taş dokusu ve zengin mutfak kültürüyle Silopi, Güneydoğu Anadolu'nun karakteristik sınır ve ova peyzajını yansıtan önemli duraklar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Cudi Dağı Etekleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Silopi'nin kuzeyini boydan boya kuşatan Cudi Dağı, kadim inanç gelenekleri ve heybetli kireçtaşı kayalıklarıyla bölgenin en belirgin coğrafi simgesidir. Yamaçlarındaki vadiler, zengin bitki örtüsü ve geniş ova manzarasıyla doğa gözlemi ve rota yürüyüşleri için etkileyici bir parkur sunar.",
+      "gorsel_arama_terimi": "Cudi Dagi Sirnak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Nuh Nebi Camii ve Medresesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Birlik Köyü mevkisinde yer alan ve Selçuklu mimarisinin izlerini taşıyan tarihi yapı kalıntıları, yerel taş işçiliği ve tonozlu mimari detaylarıyla ilçenin inanç turizmindeki köklü geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Silopi Nuh Nebi Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hezil Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye ile Irak sınır hattını oluşturan ve Dicle Nehri'ne dökülen Hezil Çayı, kıyı şeridindeki söğütlük alanlar, akarsu yatağı ve vad boyunca şekillenen doğal dokusuyla ilçenin öne çıkan akarsu ekosistemidir.",
+      "gorsel_arama_terimi": "Hezil Cayi Sirnak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Basurin Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yankale mevkisinde yüksek bir kaya kütlesi üzerine inşa edilen Basurin Kalesi, bölgenin savunma ve gözetleme amacıyla kullanılan eski taş sur kalıntılarını ve su sarnıcı izlerini bünyesinde barındırır.",
+      "gorsel_arama_terimi": "Basurin Kalesi Silopi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kutlık",
+      "aciklama": "İnce çekilmiş buğday ve bulgur harcının baharatlı kıyma ve soğan dolgusuyla buluştuğu, haşlama usulüyle pişirilen geleneksel içli köftedir."
+    },
+    {
+      "ad": "Serbıdev",
+      "aciklama": "Yarma buğdayın koyu kıvamda pişirilip ortasına dağlanmış tereyağı ve çökelek veya süzme yoğurt eklenmesiyle hazırlanan doyurucu yöresel yemektir."
+    },
+    {
+      "ad": "Hekeheşandi",
+      "aciklama": "Kıyma, haşlanmış pirinç ve yerel baharatların yoğrulup yumurtaya bulanarak yağda kızartılmasıyla yapılan klasik köftedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (mart-mayıs) ile sonbahar dönemi (ekim-kasım) ılıman hava şartları sayesinde bölgeyi gezmek için en uygun zamandır.",
+    "ulasim_notu": "Şırnak Şerafettin Elçi Havalimanı üzerinden veya D400 karayolu takip edilerek Cizre güzergahı ile ilçeye rahatça ulaşım sağlanır.",
+    "kulturel_ipucu": "Bölge insanının geleneksel konukseverliği yaygındır; yerel çayhanelerde ve çarşıda ikram edilen kaçak çay kültürüne rastlanır."
+  },
+  "gorsel_arama_terimleri": [
+    "Cudi Dagi Sirnak",
+    "Hezil Cayi Sirnak",
+    "Silopi Ovasi"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "73",
+  "il_adi": "Şırnak",
+  "ilce_adi": "Şırnak (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2264974",
+  "spot": "Cudi Dağı eteklerinde kurulan Şırnak Merkez, antik Kasrik Boğazı geçidi, taş dokusu ve köklü Mezopotamya kültürüyle dağlık coğrafyanın yönetim odağıdır.",
+  "genel_bakis": "Şırnak il merkezi, Cudi Dağı'nın kuzey yamaçlarında teraslar halinde yükselen engebeli bir topoğrafya üzerinde yer alır. Tarihsel kökleri Nuh Tufanı anlatılarına bağlanan yerleşim, adını tufan sonrası kurulan 'Şehr-i Nuh' rivayetinden almıştır. Antik Çağ'dan bu yana dağlık Botan havzası ile Mezopotamya düzlükleri arasındaki geçiş hattını denetleyen stratejik konumu, kenti ticaret kervanlarının ve bölgesel idare merkezlerinin uğrak noktası kılmıştır.\n\nİlçe sınırları içerisinde yer alan Kasrik Boğazı, kayalara oyulmuş kabartmaları, tarihi köprü kalıntıları ve antik su kanallarıyla açık hava müzesi niteliğindedir. Dağ eteklerindeki yerleşim dokusu, sert karasal iklim şartlarına uyum sağlayan taş mimari unsurları ve geleneksel el sanatlarıyla zenginleşir. Cudi Dağı'nın silueti eşliğinde derin vadiler ve sarp doruklarla çevrili olan Şırnak Merkez, bölgenin kadim tarihsel katmanlarını yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kasrik Boğazı ve Kaya Kabartmaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Cudi Dağı ile Gabar Dağı'nı birbirinden ayıran doğal geçit, kayalara oyulmuş antik kabartmaları, su kanalları ve tarihi taş köprü kalıntılarıyla açık hava müzesi niteliği taşır.",
+      "gorsel_arama_terimi": "Kasrik Boğazı Şırnak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şırnak Kent Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Yörenin geleneksel yaşam tarzını, kilim dokuma kültürünü, geleneksel tarım ve zanaat aletlerini ile bölgeden derlenen etnografik eserleri sergileyen kültür mekanıdır.",
+      "gorsel_arama_terimi": "Şırnak Kent Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cudi Dağı Yamaçları ve Seyir Terasları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Şehrin güneyini kuşatan dağ kütlesinin yamaçları, geniş vadileri ve çevredeki plato oluşumlarını panoramik açıyla izleme imkanı sunan doğal bir gözlem hattıdır.",
+      "gorsel_arama_terimi": "Cudi Dağı Şırnak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kutlık (Şırnak İçli Köftesi)",
+      "aciklama": "İnce çekilmiş buğday ve etle hazırlanan hamurun kıyma, kuru soğan ve baharat harcıyla doldurulup haşlanmasıyla yapılan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Serbıdev",
+      "aciklama": "Yarma buğdayın iyice pişirilmesi ve üzerine kurutulmuş yoğurt (çortan) ile kızdırılmış tereyağı dökülmesiyle hazırlanan köklü bir kış aşıdır."
+    },
+    {
+      "ad": "Suryaz Otu Yemeği",
+      "aciklama": "İlkbaharda yüksek yamaçlardan toplanan yabani suryaz otunun kavrularak soğan ve yumurtayla harmanlandığı hafif bir yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ile sonbahar başı (eylül-ekim), dağlık kesimlerde yürüyüş ve doğa gözlemi için en dengeli hava sıcaklıklarını sunar.",
+    "ulasim_notu": "İl merkezine ulaşım D380 karayolu üzerinden sağlanır; hava yolu ulaşımında Cizre-İdil güzergahındaki Şırnak Şerafettin Elçi Havalimanı kullanılır.",
+    "kulturel_ipucu": "Bölgeye özgü Jirki kilimi dokuma motifleri ve geleneksel kök boyalı yün işlemeler, Şırnak'ın yüzyıllardır korunan zanaat kültürünü yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kasrik Boğazı Şırnak",
+    "Cudi Dağı Şırnak",
+    "Şırnak şehir manzarası"
+  ]
+}

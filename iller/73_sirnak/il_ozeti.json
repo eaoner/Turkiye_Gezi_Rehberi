@@ -1,0 +1,89 @@
+{
+  "plaka": "73",
+  "il_adi": "Şırnak",
+  "il_slug": "sirnak",
+  "il_qid": "Q647378",
+  "bolge": "Güneydoğu Anadolu",
+  "kapak_baslik": "Nuh'un Gemisi Efsanesinden Cizre Medreselerine Kadim Coğrafya",
+  "kapak_alt_baslik": "Cudi Dağı eteklerinde yükselen taş yapılar, Dicle kıyısındaki ilim merkezleri ve köklü Mezopotamya mirası",
+  "kapak_gorsel_sorgulari": [
+    "Kırmızı Medrese Cizre",
+    "Cizre Ulu Camii",
+    "Kasrik Boğazı Şırnak",
+    "Mem u Zin Türbesi Cizre"
+  ],
+  "editoryal_giris": "Cudi Dağı'nın sarp silueti ile Dicle Nehri'nin bereketli havzası arasında uzanan Şırnak, kökleri tufan anlatılarına kadar uzanan kadim bir yerleşim alanıdır. Dağlık doruklardan geniş ovalara açılan topografyası, tarih boyunca ticaret ve kültür yollarının kesiştiği stratejik bir coğrafi eşik oluşturmuştur. Bölge; taş oyma kaya mezarları, stratejik boğaz geçitleri ve yüzyılların birikimini taşıyan sivil mimari örnekleriyle Mezopotamya uygarlıklarının izlerini bünyesinde barındırır.\n\nÖzellikle Cizre havzası, Orta Çağ İslam dünyasının bilim ve düşünce mirasında çığır açan İsmail Ebul-İz El-Cezeri gibi dehaların yetiştiği medreselere, anıtsal camilere ve beylik saraylarına ev sahipliği yapar. Kasrik Boğazı'nın dik yamaçlarındaki su kanallarından İdil'in erken dönem taş ibadethanelerine kadar geniş bir kültürel derinlik sunan Şırnak, doğanın sert hatlarıyla taş ustalığının zarafetini bir arada yaşatır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Cudi ve Kato dağları arasında kurulu ilde, dağlık kesimlerde karasal iklim, Cizre ve Silopi ovalarında ise subtropikal Akdeniz-Mezopotamya iklimi hakimdir.",
+    "en_iyi_mevsim": "İlkbahar ayları (nisan-mayıs) ile sonbahar dönemi (eylül-ekim), vadi geçişleri ve tarihi alan gezileri için en elverişli iklim koşullarını sunar.",
+    "ulasim_mantigi": "Şırnak Şerafettin Elçi Havalimanı (Cizre-İdil yolu) hava ulaşımını sağlarken, il genelindeki vadiler ve ilçeler arası bağlantılar D380 ve D400 karayollarıyla kurulur.",
+    "one_cikan_kimlik": [
+      "Cudi Dağı ve Tufan Geleneği",
+      "El-Cezeri ve Cizre Medreseleri",
+      "Kasrik Boğazı Kaya Geçidi",
+      "Taş Mimarisi ve Dicle Vadisi"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Cizre Kültür ve İlim Mirası",
+      "duraklar": [
+        "Kırmızı Medrese",
+        "Cizre Ulu Camii",
+        "Mem u Zin Türbesi",
+        "Cizre Kalesi ve Bırca Belek",
+        "El-Cezeri Türbesi ve Müzesi"
+      ],
+      "aciklama": "Dicle kıyısındaki Cizre'de kırmızı tuğlalarıyla ünlü medrese ve ejder motifli kabartmaları barındıran Ulu Camii incelenir; ardından Mem u Zin Türbesi ve tarihi kale kalıntıları gezilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kasrik Boğazı ve Şırnak Merkez",
+      "duraklar": [
+        "Kasrik Boğazı Kaya Kabartmaları",
+        "Kasrik Su Kanalları",
+        "Şırnak Kent Müzesi"
+      ],
+      "aciklama": "Antik dönemden günümüze ulaşan kaya kabartmaları ve su kanallarıyla doğal bir geçit niteliğindeki Kasrik Boğazı geçilerek il merkezine varılır, geleneksel yaşam kültürü gözlemlenir."
+    },
+    {
+      "gun": 3,
+      "baslik": "İdil Taş Eserleri ve Finik Kalıntıları",
+      "duraklar": [
+        "Meryem Ana Kilisesi",
+        "Bazebde Kalıntıları",
+        "Finik Ören Yeri ve Kalesi",
+        "Cehennem Deresi Kanyonu"
+      ],
+      "aciklama": "İdil'in kadim taş işçiliğine tanıklık eden tarihi yapıları ve Güçlükonak sınırındaki Finik kaya oyma kalıntıları ziyaret edilerek derin kanyon manzaraları keşfedilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Kutlık",
+      "aciklama": "İnce dövülmüş bulgur ve kıymalı iç harçla hazırlanan, suda haşlanarak sıcak servis edilen yöresel içli köfte çeşididir."
+    },
+    {
+      "ad": "Perde Pilavı",
+      "aciklama": "Özel ince hamur kılıfı içerisinde kekik, badem, kuş üzümü ve haşlanmış et parçalarıyla fırınlanan geleneksel ziyafet pilavıdır."
+    },
+    {
+      "ad": "Serbıdev",
+      "aciklama": "Öğütülmüş buğdayın kaynatılıp üzerine kurutulmuş süzme yoğurt ezmesi ve eritilmiş tereyağı dökülerek hazırlandığı doyurucu bir yöre yemeğidir."
+    },
+    {
+      "ad": "Hekeheşandi",
+      "aciklama": "Pirinç lapası, kıyma ve baharatların yoğrulup yumurtaya bulanarak tavada kızartılmasıyla yapılan geleneksel köfte türüdür."
+    },
+    {
+      "ad": "Şımşıpe",
+      "aciklama": "Kurutulmuş patlıcan, biber, domates ve asma yapraklarının etli pirinç harcıyla doldurulup kısık ateşte pişirildiği karışık dolmadır."
+    },
+    {
+      "ad": "Meyremok",
+      "aciklama": "Doğal ortamda yetişen yabani otların haşlanıp mercimek ve tereyağlı sosla harmanlanmasıyla yapılan geleneksel bir çorba yemeğidir."
+    }
+  ],
+  "editoryal_not": "Şırnak coğrafyası yüksek dağlar ile derin vadilerin kesişiminde yer aldığından, ilçe geçişlerinde mevsimsel sıcaklık farkları belirgindir; arazi yürüyüşleri için uygun tabanlı ayakkabı tercih edilmelidir."
+}

@@ -1,0 +1,68 @@
+{
+  "plaka": "73",
+  "il_adi": "Şırnak",
+  "ilce_adi": "Uludere",
+  "ilce_slug": "uludere",
+  "ilce_qid": "Q2322386",
+  "spot": "Tanin Dağları'nın eteklerinde derin kanyonları, serin yaylaları ve köklü dokuma geleneğiyle öne çıkan dağlık ilçe.",
+  "genel_bakis": "Şırnak'ın doğusunda, Irak sınırına komşu sarp bir coğrafyada konumlanan Uludere, heybetli Tanin ve Kelmehmet dağlarının çevrelediği vadiler boyunca kuruludur. Hezil Çayı havzasına hayat veren akarsuların açtığı derin boğazlar ve dik kanyonlar, ilçenin vahşi doğa karakterini belirler. Yüksek rakımlı plato alanları ve zengin su kaynakları, tarih boyunca dağlık arazide yarı göçebe hayvancılık kültürünün ve buna bağlı zengin dokuma sanatının gelişmesine zemin hazırlamıştır.\n\nİlçe genelinde orman örtüsü, kanyon tabanlarındaki berrak dereler ve yaz aylarında yaylacılık faaliyetlerinin sürdüğü geniş çayırlıklar hakimdir. Geleneksel kök boyalı Uludere kilimleri, simgesel motifleri ve özgün dokuma teknikleriyle ilçenin en önemli somut kültürel mirasıdır. Doğa yürüyüşü, kanyon geçişi ve yayla keşifleri açısından el değmemiş güzergahlar barındıran Uludere, Güneydoğu Toroslar uzantısındaki görkemli kaya oluşumları ve anıtsal peyzajıyla ziyaretçilere özgün bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kale Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hilal ve Şenoba beldeleri arasında uzanan vadi, kilometrelerce süren dik kaya duvarları ve arasından süzülen akarsuyu ile bölgenin en görkemli jeolojik oluşumlarındandır. Kanyon tabanındaki yürüyüş hatları zengin bitki örtüsü ve serin su gözleriyle doğa yürüyüşçüleri için elverişli bir güzergah oluşturur.",
+      "gorsel_arama_terimi": "Uludere Kale Kanyonu Şırnak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tanin Yaylası ve Tanin Geçidi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Uludere'yi Beytüşşebap'a bağlayan yüksek rakımlı Tanin Dağları üzerinde yer alan geçit ve yayla alanı, serin havası ve geniş dağ manzaralarıyla dikkat çeker. İlkbahar sonundan sonbahara kadar süren yaylacılık geleneğine sahne olan bölge, endemik çiçek türlerine ve zengin su kaynaklarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Tanin Dağları Uludere Şırnak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ewil Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ortabağ köyü kırsalında bulunan kanyon vadisi, sarp kayalık yamaçları, berrak şelaleleri ve doğal kaya havuzlarıyla tanınır. Akarsu boyunca uzanan doğal parkurlar kaya tırmanışı, doğa fotoğrafçılığı ve vadi yürüyüşü için ideal ortam sunar.",
+      "gorsel_arama_terimi": "Uludere Ewil Kanyonu Ortabağ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mir Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şenoba Beldesi sınırlarında, Hezil Çayı vadisine hakim sarp bir tepe üzerinde yükselen kale kalıntıları, antik dönemlerden günümüze ulaşan stratejik bir gözetleme noktasıdır. Savunma mimarisine ait taş duvar kalıntıları ve çevredeki vadiye tepeden bakan konumuyla tarihi öneme sahiptir.",
+      "gorsel_arama_terimi": "Şenoba Mir Kalesi Uludere Şırnak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kutlık",
+      "aciklama": "İnce bulgur ve yarma hamurunun kıymalı, soğanlı ve baharatlı iç harçla doldurularak haşlanmasıyla hazırlanan yöreye özgü içli köftedir."
+    },
+    {
+      "ad": "Suryaz Yemeği",
+      "aciklama": "İlkbaharda yüksek yaylalardan toplanan yabani suryaz otunun haşlandıktan sonra soğan ve kavurma ile birlikte tavada sotelenmesiyle pişirilen geleneksel bir yemektir."
+    },
+    {
+      "ad": "Meyre Çorbası",
+      "aciklama": "Dövme buğday, ayran, yumurta ve taze yayla pancarı veya kabak yapraklarının ağır ateşte kaynatılmasıyla yapılan, genellikle soğuk tüketilen ferahlatıcı bir çorbadır."
+    },
+    {
+      "ad": "Şımşıpe",
+      "aciklama": "Kurutulmuş veya taze sebzeler ile asma yapraklarının pirinçli, kıymalı harçla doldurulup sumak ekşisi suyuyla ağır ateşte pişirildiği geleneksel dolma çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının açık ve akarsuların en coşkulu olduğu mayıs ile ekim ayları arası bölgeyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Şırnak merkezden Şenoba güzergahı üzerinden kara yoluyla ulaşılır; sarp dağ yolları ve vadiler için yüksek tabanlı araçlar tercih edilmelidir.",
+    "kulturel_ipucu": "İlçeye özgü geleneksel tezgahlarda dokunan kök boyalı Uludere kilimlerinin motifleri nesiller boyu aktarılan hikayeleri barındırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Uludere Kale Kanyonu Şırnak",
+    "Tanin Dağları Uludere Şırnak",
+    "Uludere doğası Şırnak",
+    "Şenoba Hezil Çayı Uludere"
+  ]
+}

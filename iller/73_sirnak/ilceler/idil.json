@@ -1,0 +1,64 @@
+{
+  "plaka": "73",
+  "il_adi": "Şırnak",
+  "ilce_adi": "İdil",
+  "ilce_slug": "idil",
+  "ilce_qid": "Q49110525",
+  "spot": "Tur Abdin bölgesinin doğu ucunda köklü Süryani mirası, tarihi taş kiliseleri ve etkileyici bazalt kanyonlarıyla öne çıkan kadim yerleşim.",
+  "genel_bakis": "Tarih boyunca Hazak adıyla anılan ve Yukarı Mezopotamya ile kadim Tur Abdin bölgesinin doğu eşiğinde konumlanan İdil, çok katmanlı kültürel mirasıyla dikkat çeker. Hristiyanlığın ilk yüzyıllarından itibaren önemli bir dini ve yerleşim merkezi olan ilçe, geçmişten günümüze uzanan taş mimarisi, manastırları ve kadim cemaat dokusuyla bölgenin özgün inanç havzalarından birini temsil eder. Taş işçiliğinin yalın örnekleri, dar sokak aralarında yükselen asırlık avlulu konutlar ve ibadethaneler ilçenin kimliğini belirler.\n\nCoğrafi olarak Mardin eşiğinden Dicle Havzası'na doğru alçalan plato üzerinde yer alan ilçe kırsalı, derin bazalt vadiler ve akarsu yarıklarıyla çevrilidir. Bu jeolojik yapının en belirgin örneğini teşkil eden Cehennem Deresi Kanyonu ve çevresindeki mağara yerleşimleri, doğa ile erken dönem insan izlerinin iç içe geçtiği sahalardır. İdil, geleneksel bağcılık kültürü, yöresel mutfak mirası ve zengin arkeolojik geçmişiyle Şırnak'ın kültürel çeşitliliğini yansıtan kıymetli bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Meryem Ana Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İdil ilçe merkezinde yer alan ve kökleri erken Hristiyanlık dönemine kadar uzanan anıtsal taş kilise, ilçenin Süryani Ortodoks mirasının kalbidir. Tarihi taş avlusu, kesme bazalt kemerleri ve asırlık kitabeleriyle ayakta duran yapı, faal ibadet mekanlarından biridir.",
+      "gorsel_arama_terimi": "İdil Meryem Ana Kilisesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mor Dodo Manastırı ve Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İdil'e bağlı Öğündük köyünde bulunan tarihi taş manastır yapısı, bölgenin canlı Tur Abdin mimari geleneğini ve manastır yaşamını yansıtır. Geleneksel kesme taş ustalığı ve tonozlu iç mekanlarıyla korunmuştur.",
+      "gorsel_arama_terimi": "Mor Dodo Church Öğündük",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cehennem Deresi Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İdil ile Güçlükonak sınırında uzanan derin bazalt kanyon hattı; sarp kaya yamaçları, mağara sığınakları ve kanyon tabanındaki akarsu yatağıyla bölgenin dikkat çeken jeolojik oluşumları arasındadır.",
+      "gorsel_arama_terimi": "Cehennem Deresi Kanyonu Şırnak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bazebde Harabeleri",
+      "kategori": "Antik Kent",
+      "aciklama": "Dicle Nehri kenarında antik çağlardan itibaren stratejik bir sınır kenti ve geçit noktası vazifesi gören tarihi yerleşim kalıntılarıdır. Roma ve Sasani dönemlerine tanıklık etmiş taş sur ve savunma izleri barındırır.",
+      "gorsel_arama_terimi": "Bazebde Şırnak Dicle",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kutlık",
+      "aciklama": "İnce dövülmüş yarma ve bulgur hamurunun kıyma, soğan ve baharat harcıyla doldurulup haşlanmasıyla hazırlanan geleneksel Güneydoğu içli köftesi."
+    },
+    {
+      "ad": "Serbıdev",
+      "aciklama": "Haşlanmış yarma buğdayın süzme kurut (çortan) ayranı ve üzerinde gezdirilen kızdırılmış sadeyağ ile buluştuğu doyurucu yöresel yemek."
+    },
+    {
+      "ad": "Süryani Çöreği",
+      "aciklama": "Mahlep ve çeşitli baharatlar harmanlanarak taş fırınlarda pişirilen, uzun süre tazeliğini koruyan geleneksel aromatik çörek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki şiddetli kara iklimi sıcaklıklarından kaçınmak için nisan-mayıs ile eylül-ekim ayları bölgeyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Şırnak Şerafettin Elçi Havalimanı İdil ilçe sınırları içinde yer aldığından havayoluyla doğrudan ulaşım sağlanır; Cizre ve Midyat üzerinden karayolu bağlantıları mevcuttur.",
+    "kulturel_ipucu": "Tarihi kilise ve ibadethaneleri ziyaret ederken dini ritüellere ve cemaat geleneklerine saygı gösterilmeli, kırsal köylerdeki taş yapılar incelenirken yerel sakinlerin yönlendirmeleri dikkate alınmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "İdil Meryem Ana Kilisesi",
+    "Cehennem Deresi Kanyonu",
+    "Öğündük Süryani Kilisesi",
+    "İdil Şırnak"
+  ]
+}

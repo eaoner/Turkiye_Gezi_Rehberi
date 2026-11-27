@@ -1,0 +1,57 @@
+{
+  "plaka": "73",
+  "il_adi": "Şırnak",
+  "ilce_adi": "Beytüşşebap",
+  "ilce_slug": "beytussebap",
+  "ilce_qid": "Q116147978",
+  "spot": "Kato Dağı eteklerinde sarp vadiler, yaylalar ve termal su kaynaklarıyla çevrili kadim bir dağ yerleşimi.",
+  "genel_bakis": "Güneydoğu Toroslar'ın sarp dağ sıraları arasında yer alan Beytüşşebap, Habur Çayı'nın kollarından beslenen derin kanyonları, verimli yaylaları ve yüksek irtifalı coğrafyasıyla bölgenin en özgün dağ ilçelerinden biridir. İlçe toprakları, tarih boyunca sarp arazi yapısı sayesinde doğal bir sığınak işlevi görmüş; kadim medeniyetlerin yaylacılık ve savunma hatlarının kesişim noktasında şekillenmiştir. Çevresini kuşatan dik yamaçlar ve vadiler, geleneksel yaşam kültürünün ve mimari dokunun günümüze kadar korunmasını sağlamıştır.\n\nİlçenin doğal coğrafyası, zengin bitki örtüsü ve akarsu kaynaklarıyla geleneksel arıcılık ve yaylacılık faaliyetlerine ev sahipliği yapar. Kato Dağı silsilesi, Faraşin Yaylası ve vadi tabanındaki Zümrüt Kaplıcası, ilçenin en belirgin doğal miras alanlarını oluşturur. Zorlu coğrafi koşullara uyum sağlamış taş mimarisi, zengin dokuma kültürü ve asırlık mutfak gelenekleri, Beytüşşebap'ın kültürel kimliğinin temel taşlarıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zümrüt Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine bağlı Ilıcak mevkisinde yer alan kaplıca, kükürtlü ve mineralli sıcak sularıyla doğal bir termal dinlenme noktasıdır. Vadi tabanında, doğanın içinde çıkan termal sular geleneksel havuzlarda toplanır.",
+      "gorsel_arama_terimi": "Beytüşşebap Zümrüt Kaplıcası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Faraşin Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Beytüşşebap sınırlarında yüksek irtifada uzanan yayla, zengin endemik florası, buz gibi akarsuları ve geleneksel göçer kültürüyle bölgenin en geniş ve köklü yaylacılık merkezidir.",
+      "gorsel_arama_terimi": "Faraşin Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kato Dağı ve Vadileri",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçeyi çevreleyen heybetli sarp dağ kütlesi, dik kayalık yamaçları, derin vadileri ve doğal seyir noktalarıyla dağcılık ve doğa yürüyüşü rotalarına zemin oluşturur.",
+      "gorsel_arama_terimi": "Kato Dağı Şırnak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Beytüşşebap Balı",
+      "aciklama": "Kato Dağı ve Faraşin Yaylası'nın zengin kekik ve dağ çiçeği florasından elde edilen, aroması yoğun doğal yayla balı."
+    },
+    {
+      "ad": "Serbıdev",
+      "aciklama": "Dövülmüş buğdayın pişirilip ortasının havuz gibi açılarak eritilmiş taze yayla tereyağı ve süzme yoğurtla buluşturulduğu geleneksel yemek."
+    },
+    {
+      "ad": "Hekeheşandi",
+      "aciklama": "Haşlanmış pirinç, kıyma ve baharatların yoğrulup yumurtaya bulanarak tavada kızartılmasıyla yapılan yöresel köfte türü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ ikliminin yumuşadığı, yaylaların yeşerdiği ve yol koşullarının en elverişli olduğu haziran ile eylül ayları arasındaki dönemdir.",
+    "ulasim_notu": "Şırnak il merkezinden veya Cizre hattından virajlı dağ yolları takip edilerek kara yolu ile ulaşım sağlanır; kış şartlarında zincir bulundurulmalıdır.",
+    "kulturel_ipucu": "İlçeye özgü kök boyalı Jirki kilimleri ve geleneksel yayla arıcılığı hakkında bilgi edinmek yöre kültürünü anlamayı kolaylaştırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Beytüşşebap Zümrüt Kaplıcası",
+    "Faraşin Yaylası Şırnak",
+    "Kato Dağı Şırnak",
+    "Beytüşşebap vadisi"
+  ]
+}

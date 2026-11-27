@@ -1,0 +1,55 @@
+{
+  "plaka": "04",
+  "il_adi": "Ağrı",
+  "ilce_adi": "Hamur",
+  "ilce_slug": "hamur",
+  "ilce_qid": "Q116674263",
+  "spot": "Murat Nehri vadisinde yükselen tarihi kümbeti ve yayla kültürüyle öne çıkan sakin bir Doğu Anadolu ilçesi.",
+  "genel_bakis": "Ağrı il merkezinin güneyinde, Murat Nehri vadisi boyunca uzanan Hamur, köklü tarihi ve sarp coğrafyasıyla bölgenin geleneksel yaşam dokusunu koruyan yerleşimlerindendir. İlçe arazisi, volkanik platolar ve engebeli dağ silsileleriyle çevrili olup Aladağlar'ın yüksek kesimlerine doğru uzanan yaylalara ev sahipliği yapar. Karasal iklimin hâkim olduğu bu coğrafyada tarım ve özellikle küçükbaş hayvancılık temel geçim kaynağıdır.\n\nİlçenin tarihî simgesi olan Hamur Kümbeti, bölgedeki taş işçiliği geleneğini yansıtan en özgün anıtsal yapılardan biridir. İlçe merkezinde ve kırsal köylerde bulunan tescilli yapılar, bölgenin geçmişteki mimari hafızasına ışık tutar. Doğal yapısıyla doğa yürüyüşleri ve vadi keşifleri için elverişli olan Hamur, geleneksel yaylacılık kültürü ve yöresel lezzetleriyle sakin bir rota profili çizer.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hamur Kümbeti",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde bir tepe üzerinde yer alan ve İshak Paşa Sarayı mimarisiyle üslup benzerlikleri taşıyan anıtsal türbe yapısı, kesme taş işçiliği ve tonozlu mezar odasıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Hamur Kümbeti Ağrı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Murat Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Murat Nehri'nin ilçe topraklarından geçtiği hat boyunca uzanan vadi tabanı, dik yamaçları, taşkın düzlükleri ve nehir ekosistemiyle zengin bir doğal peyzaj sunar.",
+      "gorsel_arama_terimi": "Murat Nehri Ağrı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hamur Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim kayalık tepe üzerinde konumlanan ve antik çağlardan itibaren savunma amaçlı kullanıldığı bilinen tahkimat kalıntılarıdır.",
+      "gorsel_arama_terimi": "Hamur Kalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Abdigör Köftesi",
+      "aciklama": "Taş üzerinde tokmakla dövülerek macun kıvamına getirilen yağsız ve sinirsiz sığır etinin soğan ve baharatla yoğrulup haşlanmasıyla hazırlanan köklü bir et yemeğidir."
+    },
+    {
+      "ad": "Halise",
+      "aciklama": "Dövülmüş buğday ile kemikli koyun etinin tandırda uzun süre ağır ağır pişirilmesi ve üzerine kızdırılmış tereyağı dökülmesiyle yapılan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Haşıl",
+      "aciklama": "İnce çekilmiş yarma buğdayın suda pişirilip ortasına süzme yoğurt veya kurut koyularak üzerine bol kızdırılmış tereyağı gezdirilmesiyle servis edilen yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve sert karasal iklim nedeniyle ziyaret için en elverişli dönem haziran, temmuz ve ağustos aylarıdır.",
+    "ulasim_notu": "Ağrı il merkezine yaklaşık 15 kilometre uzaklıktadır. İl merkezinden kalkan yerel minibüslerle veya Ağrı-Van kara yolu üzerinden kara yoluyla rahatça ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki Hamur Kümbeti ziyaret edilirken taş oymacılığı detaylarının ve mezar odası mimarisinin incelenmesi tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hamur Kümbeti",
+    "Murat Nehri Ağrı"
+  ]
+}

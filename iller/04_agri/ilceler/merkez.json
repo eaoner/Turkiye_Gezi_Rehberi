@@ -1,0 +1,56 @@
+{
+  "plaka": "04",
+  "il_adi": "Ağrı",
+  "ilce_adi": "Ağrı (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q13432975",
+  "spot": "Murat Nehri vadisinde yükselen Ağrı Merkez, köklü yayla kültürü ve geleneksel dokusuyla Doğu Anadolu'nun kilit geçiş noktasıdır.",
+  "genel_bakis": "Ağrı Merkez, geniş Ağrı Ovası ile Murat Nehri'nin buluştuğu yüksek rakımlı düzlükte kuruludur. Tarih boyunca Doğu Anadolu ile Kafkasya ve İran arasındaki geçiş güzergâhında yer alan ilçe, sert karasal iklimin biçimlendirdiği dayanıklı bir yaşam kültürünü barındırır. Çevresini kuşatan Aladağlar ve çetin dağ sıraları, kentin hem doğal sınırlarını hem de temel hayvancılık coğrafyasını meydana getirir.\n\nİlçe merkezinde geleneksel zanaatların izleri sürülürken, geniş meralar ve yaylalar kentin asıl kimliğini oluşturur. Yaz aylarında serin sularıyla hayat bulan dereler ve verimli çayırlar etrafında şekillenen gündelik yaşam, köklü mutfak mirası ve asırlık misafirperverlik gelenekleriyle ziyaretçilere özgün bir Doğu Anadolu deneyimi sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Murat Nehri Vadisi ve Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat'ın ana kollarından biri olan Murat Nehri, Ağrı Ovası boyunca menderesler çizerek akar. Nehir boyu geniş taşkın düzlükleri, söğüt korulukları ve serin su kıyıları doğa yürüyüşü ile fotoğraf meraklıları için geniş peyzaj manzaraları sunar.",
+      "gorsel_arama_terimi": "Murat River Agri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağrı Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şehir merkezinde yer alan Ağrı Ulu Camii, kentin cumhuriyet dönemi geleneksel kesme taş işçiliğini ve anıtsal dini mimarisini yansıtan temel ibadet alanlarındandır. Şehrin kentsel hafızasında önemli bir toplanma noktasıdır.",
+      "gorsel_arama_terimi": "Agri Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağrı Kent Meydanı ve Taşlıçay Çayı Gezinti Alanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinin kalbini oluşturan kent meydanı ile içinden geçen Taşlıçay Çayı etki alanı, yöre halkının günlük buluşma noktasıdır. Çevre sokaklardaki geleneksel dükkanlar ve çarşı dokusu kentin ticari nabzını yansıtır.",
+      "gorsel_arama_terimi": "Agri Sehir Merkezi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Abdigör Köftesi",
+      "aciklama": "Taş üzerinde tokmakla dövülerek macun kıvamına getirilen yağsız ve sinirsiz dana etinin soğan ve baharatla yoğrulup suda haşlanmasıyla hazırlanan kadim bir lezzettir."
+    },
+    {
+      "ad": "Halise",
+      "aciklama": "Kemikli et ile kabuğu soyulmuş buğdayın tandırda uzun süre pişirilip tahta kaşıklarla dövülerek macun kıvamına getirilmesiyle yapılan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Haşıl",
+      "aciklama": "İnce yarma buğdayın kaynatılarak pişirilmesi, ortasına eritilmiş yayık tereyağı dökülmesi ve kenarlarına süzme yoğurt eklenmesiyle servis edilen doyurucu bir yayla yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile eylül ayları arasındaki dönem, yüksek rakımlı yayla serinliğini yaşamak ve doğa gezileri yapmak için en uygun zamandır.",
+    "ulasim_notu": "Ağrı Ahmed-i Hani Havalimanı ve Erzurum-Doğubayazıt karayolu hattı üzerinden ilçe merkezine düzenli ve rahat ulaşım sağlanır.",
+    "kulturel_ipucu": "Ağrı'da yerel esnaf ve yayla kültüründe çay ve ikram geleneği çok güçlüdür; çarşı sohbetlerinde yöre halkının anlatılarına kulak vermek deneyimi zenginleştirir."
+  },
+  "gorsel_arama_terimleri": [
+    "Murat River Agri",
+    "Agri Ulu Camii",
+    "Agri Sehir Merkezi"
+  ]
+}

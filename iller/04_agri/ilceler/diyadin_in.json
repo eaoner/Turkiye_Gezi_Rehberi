@@ -1,0 +1,64 @@
+{
+  "plaka": "04",
+  "il_adi": "Ağrı",
+  "ilce_adi": "Diyadin'in",
+  "ilce_slug": "diyadin_in",
+  "ilce_qid": "Q116674333",
+  "spot": "Murat Nehri'nin şekillendirdiği görkemli kanyonu, zengin jeotermal kaynakları ve kadim kalesiyle öne çıkan volkanik bir doğa coğrafyası.",
+  "genel_bakis": "Diyadin, Doğu Anadolu Bölgesi'nde Tendürek Dağı'nın volkanik mirası ve Murat Nehri'nin can verdiği derin vadiler üzerinde konumlanır. Karasal iklimin hüküm sürdüğü bu yüksek yayla coğrafyası, binlerce yıllık tortulanma süreçleriyle ortaya çıkan derin bazalt yarıkları ve zengin jeotermal su kaynaklarıyla bölgenin en özgün doğal peyzajlarından birini oluşturur. Tarih boyunca Urartulardan Selçuklulara ve Osmanlılara kadar uzanan stratejik geçiş yollarının üzerinde yer almıştır.\n\nİlçe topraklarında yükselen bazalt sütunlu kanyonlar, kaplıca travertenleri ve tarihi kaleler, ziyaretçilere jeolojik bir açık hava müzesi niteliğinde rota sunar. Murat Nehri boyunca uzanan vadilerde geleneksel yaylacılık ve tarım kültürü kesintisiz sürdürülürken, zengin termal su kaynakları bölgenin hem şifa hem de doğal ısınma potansiyelini simgeler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Diyadin Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Murat Nehri'nin binlerce yılda bazalt lav tabakalarını aşındırmasıyla oluşan kanyon, yaklaşık elli metreye varan dik yamaçları ve zengin kaya oluşumlarıyla etkileyici bir jeolojik koridordur.",
+      "gorsel_arama_terimi": "Diyadin Kanyonu Murat Nehri Ağrı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Diyadin Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tendürek Dağı volkanik kuşağının etkisiyle kanyon yamaçlarından kaynayan zengin mineralli termal sular ve oluşturduğu doğal traverten basamakları ilçenin en önemli doğal zenginliklerindendir.",
+      "gorsel_arama_terimi": "Diyadin Kaplıcaları Ağrı traverten",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Diyadin Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Murat Nehri kenarındaki sarp kayalık tepe üzerinde yükselen kale, antik çağlardan itibaren vadi geçişlerini denetlemek üzere inşa edilmiş stratejik bir savunma yapısıdır.",
+      "gorsel_arama_terimi": "Diyadin Kalesi Ağrı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Meya Mağaraları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Günbuldu Köyü sınırlarında yer alan sarp tüf kayalıklara oyulmuş tapınak, barınak ve mezar odalarından oluşan kadim bir kaya yerleşimidir.",
+      "gorsel_arama_terimi": "Meya Mağaraları Günbuldu Diyadin Ağrı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Abdigör Köftesi",
+      "aciklama": "Taş üzerinde tokmakla macun kıvamına gelene kadar dövülen yağsız dana etinin soğan ve baharatla yoğrularak haşlanmasıyla hazırlanan köklü bir et yemeğidir."
+    },
+    {
+      "ad": "Halise",
+      "aciklama": "Aşurelik buğday ile kemikli kırmızı etin tandır ateşinde saatlerce birlikte pişirilip lif lif ezilmesiyle yapılan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Haşıl",
+      "aciklama": "İnce yarmadan hazırlanan sıcak lapaya tereyağı havuzu açılarak sarımsaklı yoğurt veya kurut eşliğinde sunulan yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs başından ekim ayı sonuna kadar olan dönem kanyon ve doğa yürüyüşleri için en uygun hava koşullarını sunar.",
+    "ulasim_notu": "Ağrı-Doğubayazıt D100 karayolundan ayrılan bağlantı yolu üzerinden karayoluyla kolayca ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Bölgedeki jeotermal alanlar ile vadideki kaya oyma yerleşimleri gezerken zemin yapısına uygun yürüyüş ayakkabısı tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Diyadin Kanyonu Ağrı",
+    "Diyadin Kaplıcaları traverten",
+    "Diyadin Kalesi Murat Nehri",
+    "Meya Mağaraları Günbuldu"
+  ]
+}

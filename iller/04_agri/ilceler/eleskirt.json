@@ -1,0 +1,64 @@
+{
+  "plaka": "04",
+  "il_adi": "Ağrı",
+  "ilce_adi": "Eleşkirt",
+  "ilce_slug": "eleskirt",
+  "ilce_qid": "Q13576309",
+  "spot": "Kösedağ'ın eteklerinde uzanan geniş ovası, Urartu kalıntıları ve asırlık taş camisiyle Doğu Anadolu'nun kadim geçiş koridoru.",
+  "genel_bakis": "Eleşkirt, Doğu Anadolu Bölgesi'nin Yukarı Murat-Van Bölümü'nde, deniz seviyesinden yaklaşık 1.800 metre yükseklikteki geniş ve verimli ova düzlüğünde kurulmuştur. Kuzeyinde Kösedağ ve güneyinde Şeriyan Dağları ile çevrelenen ilçe, tarih boyunca Erzurum ile İran hattını birbirine bağlayan stratejik bir askeri ve ticari geçit noktası işlevi görmüştür. Urartu Krallığı döneminden itibaren yoğun iskâna sahne olan bölge; Roma, Bizans, Selçuklu, Safevi ve Osmanlı idaresi altında biçimlenerek çok katmanlı bir kültürel miras biriktirmiştir.\n\nİlçenin eski merkezi sayılan Toprakkale Köyü, barındırdığı savunma yapıları ve Osmanlı dönemine ait tarihi camisiyle Eleşkirt'in mimari mirasını temsil eder. Verimli tarım havzası niteliğindeki ova arazisi ile heybetli zirvelere uzanan yaylalar, yörenin geleneksel yaşam kültürünü ve hayvancılığa dayalı iktisadi yapısını belirler. Kış aylarında karla kaplanan yüksek dağ yamaçları, doğa yürüyüşü rotaları ve sarp geçitler ise ilçenin kendine has çetin coğrafi kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Toprakkale ve Antik Yerleşim Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geçmişi Urartu dönemine dayanan ve tarihi kaynaklarda Vağarşagerd adıyla anılan yerleşimde yükselen kale kalıntıları, savunma surları ve kaya oymalarıyla ilçenin köklü geçmişine tanıklık eder.",
+      "gorsel_arama_terimi": "Eleskirt Toprakkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Toprakkale Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "17. yüzyıl Osmanlı döneminde inşa edilen cami, kesme taş mimarisi, klasik hatları ve dayanıklı taş işçiliğiyle günümüze ulaşabilmiş önemli bir dini anıt yapıdır.",
+      "gorsel_arama_terimi": "Toprakkale Camii Eleskirt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kösedağ",
+      "kategori": "Doğal Alan",
+      "aciklama": "3.433 metrelik doruğuyla bölgeye hâkim olan heybetli volkanik dağ, geniş alpin çayırları, panoramik vadi manzaraları ve dağcılık rotalarıyla öne çıkan önemli bir tabiat varlığıdır.",
+      "gorsel_arama_terimi": "Kosedag Agri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eleşkirt Ovası ve Şeriyan Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek rakımlı plato üzerinde uzanan geniş ova düzlüğü ve Murat Nehri havzasına su taşıyan Şeriyan Çayı vadisi, tarımsal dokusu ve doğal yaşam alanlarıyla ilçenin coğrafi omurgasını oluşturur.",
+      "gorsel_arama_terimi": "Eleskirt Ovasi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Halise",
+      "aciklama": "Gendime buğdayı ile kemiksiz kırmızı etin fırın veya tandırda uzun süre ağır ağır pişirilip tahta kaşıkla lif lif ezilmesiyle yapılan koyu kıvamlı geleneksel yemektir."
+    },
+    {
+      "ad": "Haşıl",
+      "aciklama": "İnce çekilmiş buğday yarmasının suda haşlanması, ortasında açılan çukura eritilmiş tereyağı dökülmesi ve kenarlarına sarımsaklı yoğurt veya süzme yoğurt eklenmesiyle sunulan kış aşıdır."
+    },
+    {
+      "ad": "Hengel",
+      "aciklama": "Elde açılan hamurun kare şeklinde kesilip kaynar suda haşlanmasının ardından üzerine sarımsaklı yoğurt ve kızgın tereyağında çevrilmiş soğan sosu gezdirilerek hazırlanan yöresel hamur aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sert karasal iklim koşullarının yaşandığı bölgede rahat bir gezi için haziran başından eylül sonuna kadar süren yaz ve erken sonbahar dönemi uygundur.",
+    "ulasim_notu": "İlçe, Ağrı ile Erzurum arasındaki D100 karayolu üzerinde bulunur; Ağrı Ahmed-i Hani Havalimanı üzerinden karayoluyla kısa sürede erişim sağlanır.",
+    "kulturel_ipucu": "Toprakkale ve Kösedağ rotasındaki yüksek rakımlı yayla alanlarında rüzgâr geçirmez koruyucu kıyafetler ve kayalık patikalara uygun yürüyüş botları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Eleskirt Toprakkale",
+    "Toprakkale Camii Eleskirt",
+    "Kosedag Agri",
+    "Eleskirt Ovasi"
+  ]
+}

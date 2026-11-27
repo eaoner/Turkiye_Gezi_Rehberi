@@ -1,0 +1,55 @@
+{
+  "plaka": "04",
+  "il_adi": "Ağrı",
+  "ilce_adi": "Tutak",
+  "ilce_slug": "tutak",
+  "ilce_qid": "Q2785017",
+  "spot": "Murat Nehri vadisinde kurulan Tutak, köklü tarihi höyükleri, Urartu döneminden izler taşıyan kaya yapıları ve verimli tarım havzasıyla Ağrı platosunun önemli geçit noktalarından biridir.",
+  "genel_bakis": "Ağrı il merkezinin güneybatısında, Murat Nehri’nin verimli havzası boyunca uzanan Tutak, Doğu Anadolu Bölgesi’nin yüksek yayla iklimi ile ova yerleşimlerinin kesiştiği stratejik bir konumdadır. Tarih boyunca Urartulardan Osmanlı dönemine dek pek çok medeniyetin transit geçiş güzergâhında yer alan ilçe, çevresini saran plato düzlükleri ve nehir yatağının sunduğu tarımsal zenginlikle şekillenmiştir. İlçenin yerleşim dokusu, Murat Nehri kıyısına yayılan kırsal mimari ile tipik Doğu Anadolu yayla karakterini yansıtır.\n\nTutak ve çevresindeki köylerde yer alan höyükler, mağara yerleşimleri ve tarihi kale kalıntıları, bölgedeki yerleşik hayatın çok eski çağlara kadar uzandığını belgeler. Kılıç Dağı yamaçlarından süzülen kaynak suları, geniş mera alanları ve hayvancılık kültürü, ilçenin gündelik yaşamını ve yerel kimliğini belirleyen en temel unsurlardır. Tutak, sakin atmosferi, nehir ekosistemi ve kadim yayla kültürüyle Ağrı coğrafyasının özgün duraklarından biri niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Murat Nehri Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tutak ilçe merkezinin hemen yanından geçen ve Fırat Nehri’nin en önemli kollarından biri olan Murat Nehri, vadisi boyunca genişleyen söğütlük alanlar ve kıyı florasıyla ilçenin can damarını oluşturur.",
+      "gorsel_arama_terimi": "Murat Nehri Ağrı",
+      "wikidata_qid": "Q658742"
+    },
+    {
+      "ad": "Atabindi (Dornik) Mağaraları ve Kaya Yerleşimi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tutak sınırları içerisindeki sarp kayalıklara oyulmuş olan antik kaya mezarları ve sığınak amaçlı kullanılan mağara odaları, bölgedeki erken dönem kaya mimarisinin önemli izlerini taşır.",
+      "gorsel_arama_terimi": "Tutak mağaraları Ağrı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tutak Höyükleri",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe havzasında ve çevre köylerde yer alan Tunç Çağı ile Demir Çağı dönemlerine tarihlenen höyük yerleşimleri, Murat Vadisi’nin kadim iskân geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Tutak höyük Ağrı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Haşıl",
+      "aciklama": "İnce öğütülmüş buğday yarmasının pişirilip ortasına eritilmiş tereyağı ve süzme kurut ya da yoğurt dökülerek hazırlanan geleneksel kış yemeğidir."
+    },
+    {
+      "ad": "Hengel",
+      "aciklama": "Kare şeklinde kesilen hamur yapraklarının haşlandıktan sonra üzerine sarımsaklı yoğurt ve kızdırılmış tereyağlı soğan sosu gezdirilerek servis edildiği hamur işidir."
+    },
+    {
+      "ad": "Halise",
+      "aciklama": "Kemikli et ve aşurelik buğdayın toprak çömleklerde uzun süre fırınlanıp dövülerek pürüzsüz kıvama getirilmesiyle pişirilen yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve sert karasal iklim nedeniyle bölgeyi ziyaret etmek için en elverişli zaman mayıs ile eylül ayları arasındaki ilkbahar sonu ve yaz dönemidir.",
+    "ulasim_notu": "Tutak, Ağrı-Patnos ve Van karayolu güzergâhı üzerinde yer alır; Ağrı il merkezine yaklaşık 40 kilometre mesafede olup karayolu ile kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Yayla kültürü ve imece usulü hazırlanan tandır ekmeği geleneği köylerde canlılığını korur; misafirperverlik kadim Doğu Anadolu ananeleriyle yaşatılır."
+  },
+  "gorsel_arama_terimleri": [
+    "Murat Nehri Ağrı Tutak",
+    "Tutak Ağrı"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "04",
+  "il_adi": "Ağrı",
+  "ilce_adi": "Doğubayazıt",
+  "ilce_slug": "dogubayazit",
+  "ilce_qid": "Q2301990",
+  "spot": "Ağrı Dağı'nın eteklerinde yükselen İshak Paşa Sarayı ve binlerce yıllık ticaret yollarının kesiştiği kadim sınır coğrafyası.",
+  "genel_bakis": "Doğubayazıt, Doğu Anadolu Bölgesi'nin en doğu ucunda, Türkiye'nin en yüksek zirvesi olan Ağrı Dağı'nın gölgesinde kurulmuş kadim bir sınır yerleşimidir. Tarih boyunca İpek Yolu güzergâhında kilit bir konaklama ve savunma noktası işlevi gören ilçe; Urartulardan Selçuklulara, Safevilerden Osmanlı İmparatorluğu'na uzanan çok katmanlı bir kültürel mirasa ev sahipliği yapar. Çevresini kuşatan sarp volkanik dağlar ve geniş ova düzlüğü, bölgenin mimari ve kentsel gelişimini doğrudan etkilemiştir.\n\nİlçenin anıtsal simgesi sayılan İshak Paşa Sarayı, Osmanlı sivil ve askeri mimarisinin Doğu Anadolu'daki en seçkin örneği olarak kabul edilir. Sarayın yanı sıra Urartu kaya mezarları, tarihi kale surları, Ahmed-i Hani Türbesi ve jeolojik oluşumlar Doğubayazıt'ı hem tarihsel derinliği hem de tabiat varlıkları açısından bölgenin önemli kültür merkezlerinden biri haline getirir. Yüksek rakımlı sert karasal iklim koşulları yörenin özgün mutfak kültürünü ve geleneksel yaşam biçimini şekillendirmiştir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İshak Paşa Sarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "18. yüzyıl Osmanlı döneminde Çıldıroğulları ailesi tarafından inşa ettirilen külliye niteliğindeki saray; cami, divan, harem odaları ve kütüphane birimleriyle Selçuklu, Osmanlı ve Barok mimari unsurlarını harmanlar.",
+      "gorsel_arama_terimi": "Ishak Pasha Palace",
+      "wikidata_qid": "Q1502444"
+    },
+    {
+      "ad": "Eski Doğubayazıt Kalesi ve Urartu Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sarp kayalıklar üzerine kurulu köklü kale, Urartu dönemine tarihlenen kaya mezarları ve Osmanlı döneminde eklenen savunma duvarlarıyla bölgenin stratejik askeri geçmişini yansıtır.",
+      "gorsel_arama_terimi": "Dogubeyazit Castle",
+      "wikidata_qid": "Q16834005"
+    },
+    {
+      "ad": "Ahmed-i Hani Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mem û Zîn adlı eseriyle tanınan 17. yüzyıl şairi, düşünürü ve mutasavvıfı Ahmed-i Hani'nin kabrinin bulunduğu türbe, İshak Paşa Sarayı'na hâkim bir yamaçta yer alan önemli bir kültürel ziyaret noktasıdır.",
+      "gorsel_arama_terimi": "Ahmed-i Hani Mausoleum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağrı Dağı Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "5.137 metrelik doruğuyla Türkiye'nin en yüksek zirvesini kapsayan millî park; volkanik buzul alanları, alpin bitki örtüsü ve dağcılık rotalarıyla zengin bir ekosistem barındırır.",
+      "gorsel_arama_terimi": "Mount Ararat",
+      "wikidata_qid": "Q7381"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Abdigör Köftesi",
+      "aciklama": "Taş tezgâhta tokmakla macun kıvamına gelene kadar dövülen yağsız ve sinirsiz sığır etinin baharat ve soğanla yoğrulup haşlanmasıyla hazırlanan geleneksel bir saray yemeğidir."
+    },
+    {
+      "ad": "Halise",
+      "aciklama": "Gendime (aşurelik buğday) ile kemiksiz etin tandır veya fırında uzun saatler boyunca ağır ağır pişirilip lif lif ezilmesiyle yapılan doyurucu bir yöresel lezzettir."
+    },
+    {
+      "ad": "Doğubayazıt Hengeli",
+      "aciklama": "İnce açılan hamurun kare şeklinde kesilip suda haşlandıktan sonra sarımsaklı süzme yoğurt ve kızdırılmış tereyağlı sos ile harmanlanmasıyla sunulan geleneksel hamur aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğu Anadolu'nun yüksek rakımlı sert iklimi nedeniyle gezi için en uygun dönem mayıs sonundan ekim başına kadar uzanan yaz ve erken sonbahar aylarıdır.",
+    "ulasim_notu": "İlçeye Ağrı ve Iğdır havalimanlarından karayoluyla, Gürbulak sınır kapısı üzerinden ise uluslararası transit yol ağlarıyla rahatlıkla erişim sağlanır.",
+    "kulturel_ipucu": "İshak Paşa Sarayı ve çevresindeki dik yamaçlı vadileri gezerken zemin yapısına uygun yürüyüş ayakkabıları ile ani rüzgârlara karşı koruyucu giysiler tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ishak Pasha Palace",
+    "Dogubeyazit Castle",
+    "Mount Ararat from Dogubayazit",
+    "Ahmed-i Hani Tomb"
+  ]
+}

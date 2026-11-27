@@ -1,0 +1,80 @@
+{
+  "plaka": "04",
+  "il_adi": "Ağrı",
+  "il_slug": "agri",
+  "il_qid": "Q80051",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Zirvelerin ve Tarihin Kesiştiği Yaylalar",
+  "kapak_alt_baslik": "Heybetli dağ siluetleri, görkemli saray mimarisi ve kadim kervan yollarının birleştiği serhat coğrafyası",
+  "kapak_gorsel_sorgulari": [
+    "Ishak Pasha Palace",
+    "Mount Ararat",
+    "Diyadin Canyon"
+  ],
+  "editoryal_giris": "Doğu Anadolu Platosu'nun yüksek kuşağında yer alan Ağrı, Türkiye'nin en yüksek doruğunu barındıran jeolojik yapısı ve kıtaları birbirine bağlayan kadim geçitleriyle tanınır. Doğu sınırına doğru yükselen dağ silsileleri, volkanik platolar ve geniş otlaklar kente özgün bir coğrafi kimlik kazandırır. Asırlar boyunca İpek Yolu güzergâhında stratejik bir menzil olan bu topraklar, Urartulardan Selçuklulara ve Osmanlılara kadar uzanan çok katmanlı bir kültürel mirasa ev sahipliği yapar.\n\nİlin simgesel yapılarından İshak Paşa Sarayı, Osmanlı, Fars ve Selçuklu mimari üsluplarının iç içe geçtiği taş işçiliğiyle sarp kayalıkların üzerine kuruludur. Doğubayazıt ovasına bakan kaleler, kaya mezarları, derin kanyonlar ve yüksek rakımlı göller bölgenin hem tarihsel hem de doğal zenginliğini oluşturur. Sert karasal iklimin şekillendirdiği yayla kültürü ve yüzyıllık geleneksel mutfak pratikleri kentin kimliğini tamamlar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Yüksek dağlık platolar ve volkanik kütlelerle çevrilidir; kışları uzun ve sert, yazları kısa ve kurak geçen karasal iklim hâkimdir.",
+    "en_iyi_mevsim": "Doğa ve kültür gezileri için haziran-eylül ayları arası en uygun dönemdir.",
+    "ulasim_mantigi": "İl merkezindeki Ağrı Ahmed-i Hani Havalimanı ve Erzurum-İran D100 karayolu ana ulaşım omurgasını meydana getirir.",
+    "one_cikan_kimlik": [
+      "Ağrı Dağı Millî Parkı",
+      "İshak Paşa Sarayı",
+      "Kervan Yolları ve Yayla Kültürü"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Doğubayazıt ve Çevresindeki Anıtsal Miras",
+      "duraklar": [
+        "İshak Paşa Sarayı",
+        "Eski Doğubayazıt Kalesi",
+        "Ahmed-i Hani Türbesi"
+      ],
+      "aciklama": "Günün ilk bölümünde sarp tepeler üzerinde yükselen İshak Paşa Sarayı ve çevresindeki taş kabartmalar incelenir. Ardından ovaya bakan tarihi kale kalıntıları ve geleneksel mimari doku ziyaret edilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Jeolojik Oluşumlar ve Ağrı Dağı Çevresi",
+      "duraklar": [
+        "Ağrı Dağı Millî Parkı Seyir Alanı",
+        "Meteor Çukuru",
+        "Telçeker Doğal Oluşumu"
+      ],
+      "aciklama": "Ağrı Dağı eteklerinden doğuya doğru uzanan güzergâhta volkanik arazi morfolojisi, jeolojik çöküntü alanı ve doğal siluetler gözlemlenerek sınır vadileri boyunca ilerlenir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kanyonlar, Kaplıcalar ve Göller",
+      "duraklar": [
+        "Diyadin Kanyonu",
+        "Diyadin Kaplıcaları",
+        "Balık Gölü"
+      ],
+      "aciklama": "Murat Nehri kollarının aşındırdığı derin bazalt kanyon vadisi ve jeotermal alanlar gezildikten sonra yüksek rakımlı tatlı su gölü çevresindeki doğal peyzajda gün tamamlanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Abdigör Köftesi",
+      "aciklama": "Taş üzerinde tokmakla dövülerek macun kıvamına getirilen yağsız sığır eti, soğan ve baharatla yoğrulup haşlanarak servis edilir."
+    },
+    {
+      "ad": "Halise",
+      "aciklama": "Tandırda uzun süre buğday ve kemikli etin birlikte lif lif olana kadar pişirilmesiyle hazırlanan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kavrulmuş et, kurutulmuş yoğurt (çortan), nohut, mercimek ve dağ otlarının harmanlanmasıyla yapılan yöresel bir aştır."
+    },
+    {
+      "ad": "Haşıl",
+      "aciklama": "İnce yarma buğdayın suda pişirilip ortasına tereyağı ve süzme yoğurt eklenmesiyle tüketilen köklü bir kış yemeğidir."
+    },
+    {
+      "ad": "Hengel",
+      "aciklama": "Açılan yufkaların kare kesilip haşlanması, üzerine sarımsaklı yoğurt ve kızdırılmış tereyağlı soğan sosu dökülmesiyle sunulur."
+    }
+  ],
+  "editoryal_not": "Yüksek rakım ve belirgin sıcaklık farkları nedeniyle bahar aylarında bile koruyucu giysiler tercih edilmelidir; ilçeler arasındaki mesafeler için şahsi araç planlaması önerilir."
+}

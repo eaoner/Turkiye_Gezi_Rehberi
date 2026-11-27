@@ -1,0 +1,56 @@
+{
+  "plaka": "04",
+  "il_adi": "Ağrı",
+  "ilce_adi": "Taşlıçay",
+  "ilce_slug": "taslicay",
+  "ilce_qid": "Q116674072",
+  "spot": "Murat Nehri vadisinde yer alan Taşlıçay, yüksek irtifadaki Balık Gölü, köklü tarihi kalıntıları ve zengin yayla kültürüyle öne çıkan bir Doğu Anadolu ilçesidir.",
+  "genel_bakis": "Taşlıçay, Ağrı il merkezinin doğusunda, Murat Nehri vadisi boyunca uzanan düzlükler ile Aras Güneyi Dağları arasında konumlanır. Tarih boyunca Doğu Anadolu ile Kafkaslar ve İran arasındaki geçiş güzergâhında yer alan ilçe, Urartulardan itibaren farklı medeniyetlerin izlerini barındıran stratejik bir yerleşim sahasıdır. İlçenin en belirgin coğrafi ve doğal zenginliği, kuzeyinde Doğubayazıt sınırında yer alan ve deniz seviyesinden yaklaşık 2 bin 240 metre yükseklikte bulunan Balık Gölü havzasıdır.\n\nİlçede sert karasal iklim hâkim olup kışlar uzun ve karlı, yazlar ise serin geçer. Bu iklim yapısı ve verimli meralar, ilçede küçükbaş hayvancılık ve yaylacılık faaliyetlerini temel geçim kaynağı haline getirmiştir. Tarihi Üç Kilise kalıntıları ve çevresindeki doğal yürüyüş güzergâhları, yüksek rakımlı yayla dokusuyla birleşerek Taşlıçay'ı sakin ve özgün bir coğrafya rotası kılmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Balık Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Taşlıçay ile Doğubayazıt ilçe sınırları arasında, deniz seviyesinden yaklaşık 2.240 metre yükseklikte bulunan göl, Türkiye'nin en yüksek irtifalı tatlı su göllerindendir. Lav seti oluşumlu göl, kırmızı benekli alabalığı ve zengin kuş popülasyonuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Balık Gölü Ağrı",
+      "wikidata_qid": "Q1889456"
+    },
+    {
+      "ad": "Üç Kilise (Taşteker Kalıntıları)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Taşlıçay ilçe merkezine bağlı Taşteker köyü sınırlarında yer alan tarihi manastır ve yerleşim kalıntılarıdır. Erken dönem Hristiyanlık mimarisine ait temel izleri ve taş işçiliğiyle bölgenin kadim geçmişini yansıtır.",
+      "gorsel_arama_terimi": "Taşteker Üç Kilise Ağrı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Murat Nehri Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Fırat Nehri'nin ana kollarından Murat Nehri'nin ilçe topraklarından geçtiği vadi, çevresindeki geniş alüvyal düzlükler ve dağ etekleriyle doğal bir dinlenme ve gözlem rotası oluşturur.",
+      "gorsel_arama_terimi": "Murat Nehri Ağrı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Abdigör Köftesi",
+      "aciklama": "Taş üzerinde tokmakla macun kıvamına gelene kadar dövülen yağsız dana etinin özel baharatlar ve soğanla yoğrulup haşlanmasıyla hazırlanan köklü bir et yemeğidir."
+    },
+    {
+      "ad": "Halise",
+      "aciklama": "Kabuğu soyulmuş aşurelik buğday ile kemikli koyun etinin tandırda ya da kısık ateşte lif lif ayrılana dek saatlerce pişirilip dövülmesiyle yapılan yöresel lezzettir."
+    },
+    {
+      "ad": "Haşıl",
+      "aciklama": "İnce çekilmiş buğday yarmasının pişirilip ortasına kızdırılmış tereyağı dökülmesi ve çevresine süzme yoğurt veya kurut eklenmesiyle servis edilen geleneksel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve sert karasal iklim nedeniyle ziyaret için en elverişli zaman, karların tamamen eridiği ve yaylaların yeşillendiği haziran ile eylül ayları arasındaki dönemdir.",
+    "ulasim_notu": "İlçe, Ağrı ile Doğubayazıt arasındaki D100 karayolu üzerinde bulunur. Ağrı il merkezine yaklaşık 30 kilometre mesafede olup karayolu ile düzenli ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede yaylacılık ve hayvancılık kültürü köklüdür; özellikle yayla balı ve geleneksel kurut ile hazırlanan süt ürünleri yöre mutfağının ayrılmaz bir parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Balık Gölü Ağrı",
+    "Murat Nehri Ağrı",
+    "Ağrı Taşlıçay"
+  ]
+}

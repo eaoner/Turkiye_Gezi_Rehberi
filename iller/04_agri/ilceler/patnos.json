@@ -1,0 +1,55 @@
+{
+  "plaka": "04",
+  "il_adi": "Ağrı",
+  "ilce_adi": "Patnos",
+  "ilce_slug": "patnos",
+  "ilce_qid": "Q116674347",
+  "spot": "Süphan Dağı'nın kuzey eteklerinde uzanan Patnos, görkemli Urartu tapınakları, saray kalıntıları ve geniş bozkır coğrafyasıyla kadim Doğu Anadolu tarihinin kilit duraklarındandır.",
+  "genel_bakis": "Ağrı'nın güney ucunda yer alan Patnos, Van Gölü havzası ile Ağrı Ovası arasındaki geçiş koridorunu kontrol eden stratejik bir coğrafyada konumlanır. Süphan Dağı'nın heybetli silüetinin ufuk çizgisini belirlediği ilçe, bereketli ova tabanı ve doğal yolları denetleyen yüksek sırtlarıyla binlerce yıllık yerleşim geçmişine sahiptir. Bölgede egemenlik kurmuş Urartu Krallığı'nın en mühim idari ve askerî merkezlerinden biri kabul edilen yerleşim, Doğu Anadolu'nun erken dönem mimari mühendisliğinin izlerini taşır.\n\nİlçe genelinde yükselen Aznavurtepe ve Giriktepe gibi arkeolojik sit alanları, Urartu panteonunun baş tanrısı Haldi adına dikilen anıtsal tapınakları, taş işçiliğini ve saray yapılarını bugüne aktarır. Geniş otlakları ve yayla geleneği sayesinde hayvancılığın temel geçim kaynağı olduğu Patnos, taş binalarla çevrili kır yerleşimleri ve zengin mutfak kültürüyle Doğu Anadolu bozkırının köklü yaşam biçimini günümüzde de sürdürmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aznavurtepe Urartu Kalesi ve Haldi Tapınağı",
+      "kategori": "Antik Kent",
+      "aciklama": "Patnos Ovası'na hâkim yüksek bir tepede kurulu olan yerleşim, MÖ 8. yüzyılda inşa edilmiş anıtsal bir Urartu sitadelidir. Sitadelin merkezinde yer alan ve tanrı Haldi'ye adanan kare planlı tapınak, kalın savunma surları, kule kalıntıları ve taş teras mimarisiyle dikkat çeker. Alanda yapılan kazılarda çivi yazılı kitabeler ve renkli duvar resmi izleri saptanmıştır.",
+      "gorsel_arama_terimi": "Aznavurtepe Patnos Urartu Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Giriktepe Höyüğü ve Urartu Sarayı",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezine yakın mesafede konumlanan Giriktepe, Urartu dönemine ait anıtsal bir saray kompleksine ve yönetim binalarına ev sahipliği yapar. Kazılarda ortaya çıkarılan geniş avlular, kiler odaları, devasa erzak küpleri ve mutfak alanları, dönemin idari örgütlenmesini ve saray yaşantısını açıkça belgelemektedir.",
+      "gorsel_arama_terimi": "Giriktepe Höyüğü Urartu Patnos",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Patnos Ovası ve Süphan Dağı Seyir Hattı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Sönmüş bir stratovolkan olan Süphan Dağı'nın etekleri boyunca uzanan güzergâh, bozkır bitki örtüsü ve geniş gökyüzü manzaraları sunar. Dağın heybetli kütlesini ve ovanın tarımsal dokusunu geniş açıyla izleme imkânı veren kırsal yollar, bölgenin jeolojik karakterini gözlemlemek için elverişli noktalardan biridir.",
+      "gorsel_arama_terimi": "Süphan Dağı manzarası Ağrı Patnos",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Abdigör Köftesi",
+      "aciklama": "Kemiksiz sığır etinin taş üzerinde tahta tokmakla macun kıvamına gelene kadar dövülmesi, soğan ve tuzla yoğrulup kaynar suda haşlanmasıyla hazırlanan, Ağrı mutfağının en köklü et yemeğidir."
+    },
+    {
+      "ad": "Halise",
+      "aciklama": "Dövülmüş buğday (yarma) ve kemiksiz kırmızı etin büyük kazanlarda uzun saatler boyunca lif lif olana dek kaynatılıp tahta kaşıkla ezilerek pişirildiği, üzerine eritilmiş kızgın tereyağı dökülen geleneksel yemektir."
+    },
+    {
+      "ad": "Keledoş",
+      "aciklama": "Haşlanmış et, buğday, nohut, yeşil mercimek ve dağ otlarının (çiriş ve akpancar) kurutulmuş yoğurt (çorti veya kurut) ile harmanlanıp tereyağlı sosla zenginleştirildiği doyurucu bir yayla aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sert kara ikliminin hâkim olduğu bölgeyi ziyaret etmek için karların eridiği ve ovanın yeşerdiği mayıs sonundan ekim başına kadar uzanan dönem en uygun zamandır.",
+    "ulasim_notu": "Ağrı, Van, Muş ve Bitlis yollarının kesişim noktasında bulunan ilçeye çevre illerden düzenli kara yolu seferleriyle ve Ağrı Ahmed-i Hani Havalimanı üzerinden ulaşılabilir.",
+    "kulturel_ipucu": "Açık hava niteliğindeki arkeolojik höyük ve kale alanlarını incelerken zemin yapısı engebeli olduğundan yürüyüşe uygun dayanıklı tabanlı ayakkabılar tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Aznavurtepe Urartu Tapınağı Patnos",
+    "Süphan Dağı etekleri Patnos manzarası"
+  ]
+}

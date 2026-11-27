@@ -1,0 +1,56 @@
+{
+  "plaka": "78",
+  "il_adi": "Karabük",
+  "ilce_adi": "Karabük (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2167840",
+  "spot": "Cumhuriyet döneminin ilk ağır sanayi hamlesiyle kurulan Karabük Merkez, köklü emek mirasını Keltepe eteklerindeki çam ormanları ve yaylalarla buluşturur.",
+  "genel_bakis": "Karabük Merkez, 1930'lu yıllarda temelleri atılan demir-çelik fabrikası çevresinde şekillenerek Türkiye'nin ilk planlı sanayi kentlerinden birine dönüşmüştür. Araç ve Soğanlı çaylarının birleştiği vadide yer alan ilçe, sanayi kenti kimliğinin yanı sıra etrafını saran dik yamaçlar ve vadilerle Batı Karadeniz'in yeşil topoğrafyasını taşır. Kent merkezindeki Yenişehir Mahallesi, erken Cumhuriyet döneminin mimari ve şehircilik anlayışını yansıtan lojmanları ve ağaçlıklı caddeleriyle dikkat çeker.\n\nİlçe sınırlarının güney kesimi, çam ormanlarıyla kaplı Keltepe kütlesine doğru yükselir. Doğa yürüyüşü ve yayla rotaları sunan bu dağlık alanlar, endüstriyel kent merkezinin hemen yanı başında zengin bir orman ekosistemi barındırır. Karabük Merkez, geleneksel ahşap mimariden ziyade modern cumhuriyet mirasını, emek kültürünü ve dağ coğrafyasını bir arada deneyimlemek isteyenler için özgün bir güzergah niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Keltepe",
+      "kategori": "Doğal Alan",
+      "aciklama": "Batı Karadeniz'in önemli yükseltilerinden biri olan Keltepe, yoğun göknar ve çam ormanlarıyla kaplı yamaçları, yaylaları ve dağ yürüyüş parkurlarıyla merkez ilçenin en dikkat çeken doğa alanıdır.",
+      "gorsel_arama_terimi": "Karabük Keltepe",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yenişehir Mahallesi Cumhuriyet Mimarisi Doku Alanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Demir-çelik fabrikasının kuruluşuyla birlikte erken cumhuriyet döneminde tasarlanan Yenişehir bölgesi, dönemin modernist konut dokusu, sosyal tesisleri ve planlı cadde ağıyla endüstriyel kentsel mirası sergiler.",
+      "gorsel_arama_terimi": "Karabük Yenişehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kardemir Demir Çelik Fabrikaları Sanayi Mirası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Temeli 1937 yılında atılan Türkiye'nin ilk entegre demir-çelik tesisi, kentin varoluş sebebi niteliğindeki endüstriyel yapıları ve anıtsal bacalarıyla ağır sanayi tarihinin simgesidir.",
+      "gorsel_arama_terimi": "Kardemir Karabük",
+      "wikidata_qid": "Q839177"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Cevizli Yayım",
+      "aciklama": "Elde açılıp kurutulan ev eriştesinin haşlandıktan sonra bol dövülmüş ceviz içi ve eritilmiş tereyağı ile harmanlanmasıyla hazırlanan geleneksel bir hamur aşıdır."
+    },
+    {
+      "ad": "Peruhi",
+      "aciklama": "İnce açılmış mantı hamurunun içine süzme yoğurt ve nane harcı konularak üçgen biçiminde kapatılması ve tereyağlı sos eşliğinde sunulmasıyla yapılan yöresel lezzettir."
+    },
+    {
+      "ad": "Bandırma",
+      "aciklama": "Özel pişirilmiş kuru yufkaların sıcak hindi veya tavuk suyuna batırılarak kat kat dizilmesi ve üzerine ceviz serpilmesiyle yapılan köklü bir ziyafet yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Keltepe çevresindeki doğa gezileri ve orman yürüyüşleri için mayıs-ekim dönemi en elverişli zaman dilimidir.",
+    "ulasim_notu": "İlçe merkezi Karadeniz'i İç Anadolu'ya bağlayan kara yolu ağı üzerinde yer alır; tren garı ve otogar vasıtasıyla çevre illere düzenli seferler mevcuttur.",
+    "kulturel_ipucu": "İlçeyi gezerken Cumhuriyetin sanayileşme sürecini simgeleyen mimari detaylara ve işçi kenti kültürüne odaklanmak tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karabük Keltepe",
+    "Kardemir Karabük",
+    "Karabük Yenişehir"
+  ]
+}

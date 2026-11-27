@@ -1,0 +1,64 @@
+{
+  "plaka": "78",
+  "il_adi": "Karabük",
+  "ilce_adi": "Yenice",
+  "ilce_slug": "yenice",
+  "ilce_qid": "Q49110193",
+  "spot": "Anıt ağaçları, derin kanyonları ve zengin biyolojik çeşitliliğiyle Avrupa'nın korumada öncelikli orman alanlarından biri.",
+  "genel_bakis": "Yenice, Karabük il merkezinin batısında, Karadeniz Bölgesi'nin en geniş ve bakir blok orman dokusuna ev sahipliği yapan dağlık bir havzada konumlanır. Şeker Kanyonu ve İncesu Deresi gibi vadilerle yarılan engebeli coğrafya, mikroklima etkisi sayesinde zengin bir flora kuşağı barındırır. Dünya Doğayı Koruma Vakfı (WWF) tarafından Avrupa'nın biyolojik çeşitlilik açısından acil korunması gereken sıcak noktalarından biri olarak tanımlanan Yenice Ormanları, çok sayıda anıt ağacı ve karışık yapraklı türleriyle Türkiye'nin en değerli doğal ekosistemleri arasında yer alır.\n\nİlçe genelinde ormancılık ve ahşap kültürü yerel yaşamın temelini oluşturur. Tarih boyunca demiryolu hattıyla Karadeniz kıyısına ve iç kesimlere bağlanan Filyos Vadisi boyunca uzanan ilçe, doğa yürüyüşü, kanyon geçişi ve dağ bisikleti rotaları sunar. Orman içi göletleri, dinlenme noktaları ve doğa müzesi niteliğindeki florasıyla ilçe, açık hava rekreasyonu ve botanik meraklıları için sakin bir coğrafyadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yenice Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş ve iğne yapraklı ağaçların bir arada yetiştiği, anıt ağaçlar ve zengin biyolojik çeşitlilik barındıran koruma altındaki geniş orman ekosistemi.",
+      "gorsel_arama_terimi": "Yenice Ormanları Karabük",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şeker Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksekliği yer yer yüz metreyi aşan dik kalker kayalıkları, su geçişleri ve doğa yürüyüşü patikalarıyla öne çıkan dar vadi oluşumu.",
+      "gorsel_arama_terimi": "Seker Kanyonu Yenice",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eğriova Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Keltepe eteklerindeki orman dokusunun içerisinde yer alan, çevresi yürüyüş parkurları ve kamp alanlarıyla çevrili yapay gölet.",
+      "gorsel_arama_terimi": "Eğriova Göleti Yenice Karabük",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ihlamur Terası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yenice ilçe merkezine ve Filyos Vadisi orman kuşağına hakim bir tepede konumlanan, çevredeki vadi manzarasını seyretme imkanı sunan seyir alanı.",
+      "gorsel_arama_terimi": "Yenice Ihlamur Terası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Cevizli Yayım",
+      "aciklama": "Elde kesilip kurutulan ev eriştesinin haşlanıp dövülmüş ceviz içi ve kızdırılmış tereyağı ile harmanlandığı geleneksel hamur aşı."
+    },
+    {
+      "ad": "Mısır Çorbası",
+      "aciklama": "Kurutulmuş mısır daneleri ve barbunya fasulyenin kemik suyuyla uzun süre kaynatılmasıyla hazırlanan doyurucu çorba."
+    },
+    {
+      "ad": "Kestane Balı",
+      "aciklama": "Yenice'nin yoğun kestane ormanlarındaki zengin çiçek florasından elde edilen, kendine has buruk tadı ve koyu rengiyle bilinen doğal bal."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman örtüsünün renk geçişlerini izlemek ve yürüyüş parkurlarından faydalanmak için mayıs ile ekim ayları arası uygundur.",
+    "ulasim_notu": "Karabük ve Zonguldak yönünden düzenli tren seferleri ve D030 karayolu bağlantısıyla ilçeye ulaşım sağlanır.",
+    "kulturel_ipucu": "Orman içi patikalarda gezerken anıt ağaç tabelalarını takip edebilir, yerel ahşap oyma ve sepet işçiliği ürünlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Yenice ormanları Karabük",
+    "Seker Kanyonu Yenice",
+    "Egriova Goleti Yenice",
+    "Yenice Filyos vadisi"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "plaka": "78",
+  "il_adi": "Karabük",
+  "il_slug": "karabuk",
+  "il_qid": "Q483168",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Osmanlı Mimarisinin ve Endüstriyel Mirasın Kesiştiği Vadi",
+  "kapak_alt_baslik": "Geleneksel ahşap konakları, derin kanyonları ve anıtsal orman dokusuyla Batı Karadeniz'in tarihsel kavşağı.",
+  "kapak_gorsel_sorgulari": [
+    "Safranbolu Tarihi Evleri",
+    "İncekaya Su Kemeri",
+    "Hadrianopolis Antik Kenti mozaik",
+    "Yenice Ormanları Şeker Kanyonu"
+  ],
+  "editoryal_giris": "Batı Karadeniz'in iç kesimlerinde yer alan Karabük, geleneksel Türk kent mimarisinin en özgün örneklerini barındıran Safranbolu yerleşimi ile Cumhuriyet döneminin ağır sanayi mirasını aynı coğrafyada buluşturur. Ahşap çatkılı konakların çevrelediği arastalar, kervansaraylar ve anıtsal su kemerleri, kentin yüzyıllar boyunca ticaret yolları üzerindeki stratejik konumunu yansıtır.\n\nEngebeli karstik plato yapısının biçimlendirdiği derin vadiler, kanyonlar ve Yenice havzasının geniş yapraklı yaşlı ormanları, zengin bir biyolojik çeşitliliğe zemin hazırlar. Antik dönem mozaikleriyle öne çıkan Hadrianopolis'ten yaylalara uzanan coğrafya, mimari miras ile dağlık peyzajın dengeli birlikteliğini sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Kuzey Anadolu Dağları kuşağında, Karadeniz ardı vadi tabanları ve karstik kanyonlarla çevrili alanda Karadeniz ile İç Anadolu karasal iklimi arasında geçiş özellikleri görülür.",
+    "en_iyi_mevsim": "Orman dokusunun ve mimari ayrıntıların rahatça izlenebildiği mayıs-haziran ile eylül-ekim ayları uygundur.",
+    "ulasim_mantigi": "İç Anadolu ve Marmara yönünden karayolu bağlantıları gelişmiştir; ilçe merkezleri ve kanyon vadileri arasındaki güzergâhlarda asfalt yollar kullanılır.",
+    "one_cikan_kimlik": [
+      "Osmanlı Kentsel Mimarisi",
+      "UNESCO Dünya Mirası",
+      "Yenice Yaşlı Orman Ekosistemi",
+      "Karstik Kanyonlar ve Mağaralar",
+      "Hadrianopolis Mozaik Mirası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Safranbolu Koruma Alanı ve Tarihi Merkez",
+      "duraklar": [
+        "Cinci Hanı",
+        "Köprülü Mehmet Paşa Camii",
+        "Yemeniciler Arastası",
+        "Kaymakamlar Gezi Evi"
+      ],
+      "aciklama": "Geleneksel arasta çarşısı, han mimarisi ve koruma altındaki sivil mimarlık örnekleri adım adım incelenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kanyonlar, Su Kemerleri ve Kırsal Mimari",
+      "duraklar": [
+        "İncekaya Su Kemeri",
+        "Tokatlı Kanyonu ve Kristal Teras",
+        "Bulak Mencilis Mağarası",
+        "Yörük Köyü"
+      ],
+      "aciklama": "Karstik kanyon yatağı, İncekaya Su Kemeri, sarkıt ve dikitleriyle bilinen Mencilis Mağarası ve korunmuş köy dokusu gezilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Antik Mozaikler ve Doğa Havzaları",
+      "duraklar": [
+        "Hadrianopolis Antik Kenti",
+        "Şeker Kanyonu",
+        "Yenice Ormanları"
+      ],
+      "aciklama": "Eskipazar'daki erken dönem kilise taban mozaikleri incelenir; ardından Şeker Kanyonu ve anıt ağaçların bulunduğu Yenice orman kuşağına geçilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Safranbolu Bükmesi",
+      "aciklama": "İnce açılmış mayalı hamur içerisine kıyma, ıspanak veya kavurma harcı konularak fırınlanan geleneksel hamur işi."
+    },
+    {
+      "ad": "Peruhi",
+      "aciklama": "Süzme yoğurt ve nane dolgusuyla hazırlanan, haşlandıktan sonra tereyağı gezdirilerek sunulan yöresel mantı çeşidi."
+    },
+    {
+      "ad": "Cevizli Yayım",
+      "aciklama": "Elde kesilen eriştenin haşlanıp keş peyniri ve dövülmüş cevizle harmanlandığı doyurucu hamur aşı."
+    },
+    {
+      "ad": "Kuyu Kebabı",
+      "aciklama": "Özel tuğla kuyularda odun ateşi közünde uzun süre ağır ağır pişirilen et yemeği."
+    },
+    {
+      "ad": "Safranlı Zerde",
+      "aciklama": "Yörede yetiştirilen has safran ve pirinçle pişirilen, gül suyu ve çam fıstığıyla süslenen geleneksel tatlı."
+    },
+    {
+      "ad": "Safranbolu Lokumu",
+      "aciklama": "Hafif kıvamı ve safran, fındık veya ceviz katkısıyla üretilen köklü tatlıcılık ürünü."
+    }
+  ],
+  "editoryal_not": "Safranbolu'nun dar ve eğimli arnavut kaldırımlı sokakları yürüyüşe uygun tabanlı ayakkabılar gerektirir; kanyon ve mağara gezilerinde serin hava şartlarına dikkat edilmelidir."
+}

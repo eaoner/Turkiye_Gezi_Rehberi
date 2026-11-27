@@ -1,0 +1,60 @@
+{
+  "plaka": "78",
+  "il_adi": "Karabük",
+  "ilce_adi": "Ovacık",
+  "ilce_slug": "ovacik",
+  "ilce_qid": "Q3128670",
+  "spot": "Ormanlarla çevrili vadileri, yaylaları, kaya mezarları ve köklü kırsal gelenekleriyle Batı Karadeniz'in sakin ilçesi.",
+  "genel_bakis": "Ovacık, Karabük il merkezinin güneydoğusunda, Batı Karadeniz'in iç kesimlerinde engebeli plato ve vadi tabanları üzerine kuruludur. Antik Çağ'da Paflagonya sınırları içinde yer alan ilçe; Roma, Bizans, Candaroğulları Beyliği ve Osmanlı dönemlerinde küçük bir kırsal yerleşim ve geçiş noktası olarak varlığını sürdürmüştür. Dik yamaçlar, çam ve kayın ormanlarıyla bezeli tepe sıraları ve derin vadi yarıkları ilçenin coğrafi kimliğini meydana getirir.\n\nİlçe topraklarında yer alan yaylalar, geleneksel tarım ve hayvancılık kültürünün devam ettiği dağ köyleri ile karstik su kaynakları yöreye sakin bir kırsal karakter kazandırır. Yüzyıllardır korunan taş fırın kültürü, imece usulü hazırlanan hamur işleri ve düğün yemekleri Ovacık'ın yerel mirasını şekillendiren temel unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Boduroğlu Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ve köknar ormanlarıyla çevrili yüksek rakımlı yayla düzlüğü, temiz dağ havası ve geleneksel yaylacılık dokusuyla doğa yürüyüşleri için uygun bir alandır.",
+      "gorsel_arama_terimi": "Ovacık Boduroğlu Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karagöl",
+      "kategori": "Doğal Alan",
+      "aciklama": "Küçüksu Köyü sınırlarında orman örtüsü arasında yer alan doğal gölet alanı, çevresindeki yürüyüş patikaları ve dingin doğasıyla bilinir.",
+      "gorsel_arama_terimi": "Ovacık Karagöl Karabük",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gerdek Boğazı Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Soğanlı Çayı vadisi boyunca uzanan kayalıklara oyulmuş antik kaya mezarları, bölgedeki Paflagonya dönemi yerleşim izlerini günümüze aktaran arkeolojik kalıntılardır.",
+      "gorsel_arama_terimi": "Ovacık Gerdek Boğazı kaya mezarları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hatipoğlu Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dağ silsileleri eteğinde sulama amaçlı oluşturulan gölet havzası, etrafını saran çam ormanları ve dingin su yüzeyiyle öne çıkan bir kırsal duraktır.",
+      "gorsel_arama_terimi": "Ovacık Hatipoğlu Göleti",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çullu Börek",
+      "aciklama": "Sacda pişirilen ince yufkaların parçalanarak tereyağı, süt ve yumurta karışımıyla harmanlanıp tepsiye kat kat döşenmesiyle hazırlanan fırınlanmış börek."
+    },
+    {
+      "ad": "Ovacık Keşkeği",
+      "aciklama": "Dövülmüş buğdayın et veya sütle birlikte geleneksel fırınlarda uzun süre pişirilip macun kıvamına gelene kadar dövülmesiyle yapılan yöresel düğün yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları yaylaları gezmek ve doğa yürüyüşleri yapmak için en elverişli zamandır.",
+    "ulasim_notu": "Karabük merkezinden ilçe merkezine kara yolu üzerinden düzenli minibüs seferleri ve özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe köylerinde bayram ve düğünlerde sürdürülen keşkek dövme geleneği ile imece usulü fırıncılık kültürü korunmaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Ovacık Boduroğlu Yaylası",
+    "Ovacık Karagöl",
+    "Ovacık Hatipoğlu Göleti",
+    "Ovacık Karabük genel görünüm"
+  ]
+}

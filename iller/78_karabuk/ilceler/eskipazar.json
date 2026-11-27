@@ -1,0 +1,53 @@
+{
+  "plaka": "78",
+  "il_adi": "Karabük",
+  "ilce_adi": "Eskipazar",
+  "ilce_slug": "eskipazar",
+  "ilce_qid": "Q2317269",
+  "spot": "Hadrianopolis Antik Kenti'nin mozaikleri ve kaya mezarlarıyla Batı Karadeniz'in kadim tarihini bugüne taşıyan kültürel durak.",
+  "genel_bakis": "Karabük'ün güneyinde yer alan Eskipazar, Karadeniz Bölgesi ile İç Anadolu arasındaki doğal geçiş kuşağında konumlanır. Antik Çağ'da Paflagonya sınırları içinde kalan bölge, tarih boyunca stratejik bir ulaşım kavşağı niteliği taşımıştır. Vadiler boyunca uzanan tarım alanları, meşe ve çam ormanlarıyla kaplı tepeleri, ilçeye dingin bir coğrafi kimlik kazandırır.\n\nİlçenin arkeolojik mirasının merkezinde, 'Karadeniz'in Zeugması' olarak anılan Hadrianopolis Antik Kenti yer alır. Geç Roma ve Erken Bizans dönemlerine ait zemin mozaikleri, kiliseler, hamamlar ve kaya mezarları, Eskipazar'ı bölgenin önde gelen kültür turizmi merkezlerinden biri yapar. Doğal dokusunu koruyan yaylaları ve kaya mezarları da ziyaretçilere zengin bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hadrianopolis Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Roma ve Bizans dönemlerine ait kiliseler, hamamlar ve zengin zemin mozaiklerine ev sahipliği yapan kadim Paflagonya kenti.",
+      "gorsel_arama_terimi": "Hadrianopolis Karabuk",
+      "wikidata_qid": "Q1118182"
+    },
+    {
+      "ad": "Asar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hadrianopolis kenti ve çevresindeki antik ticaret yollarını denetlemek amacıyla sarp kayalık bir tepeye inşa edilmiş tarihi savunma kalesi.",
+      "gorsel_arama_terimi": "Eskipazar Asar Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şevkiler Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik Çağ'da yüksek kaya kütleleri oyularak meydana getirilen ve bölgedeki kaya mezarı geleneğini yansıtan anıtsal mezar yapıları.",
+      "gorsel_arama_terimi": "Eskipazar kaya mezarlari",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Eskipazar Mantısı (Peruhi)",
+      "aciklama": "İnce açılmış hamurun süzme yoğurt veya çökelek harcıyla doldurulup haşlanması ve üzerine kızdırılmış tereyağı dökülmesiyle hazırlanan yöresel hamur yemeği."
+    },
+    {
+      "ad": "Cevizli Helva",
+      "aciklama": "Geleneksel yöntemlerle un, tereyağı, şeker ve bol ceviz içi kullanılarak özenle kavrulan ve özel günlerde ikram edilen köklü bir tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik alanları ve açık hava yürüyüş parkurlarını rahatça gezebilmek için mayıs-ekim ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Karabük-Ankara karayolu üzerinde bulunan ilçeye Karabük merkezden düzenli minibüs seferleriyle yaklaşık 35 dakikada ulaşılabilir.",
+    "kulturel_ipucu": "Hadrianopolis kazı alanında yer alan koruma altındaki zemin mozaiklerini detaylıca incelemek için güzergah tabelalarını takip etmeniz önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hadrianopolis Karabuk",
+    "Hadrianopolis mozaik",
+    "Eskipazar Karabuk",
+    "Eskipazar Asar Kalesi"
+  ]
+}

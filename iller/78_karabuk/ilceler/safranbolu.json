@@ -1,0 +1,75 @@
+{
+  "plaka": "78",
+  "il_adi": "Karabük",
+  "ilce_adi": "Safranbolu",
+  "ilce_slug": "safranbolu",
+  "ilce_qid": "Q2662858",
+  "spot": "Geleneksel ahşap konak mimarisi, kanyonları ve zengin zanaat geleneğiyle koruma altına alınmış köklü Osmanlı yerleşimi.",
+  "genel_bakis": "Safranbolu, Karabük il merkezine yaklaşık sekiz kilometre mesafede, derin kanyon vadilerinin çevrelediği korunaklı bir havzada yer alır. Tarihi İpek Yolu güzergahında bulunan yerleşim, 18. ve 19. yüzyıllarda Osmanlı sivil mimarisinin özgün örnekleriyle donatılmıştır. Taş temeller üzerine ahşap karkas ve kerpiç dolgu tekniğiyle inşa edilen geleneksel konaklar, arazi eğimine uyumlu yerleşim planları ve komşuluk haklarını gözeten yapı düzeniyle öne çıkar. Kent, bu korunmuş kentsel dokusu sayesinde bütünüyle açık hava müzesi niteliği taşır.\n\nİlçe yalnızca anıtsal ve sivil yapılarıyla değil, çevresindeki karstik doğa oluşumlarıyla da bütüncül bir kültürel peyzaj sunar. Tokatlı Kanyonu ve İncekaya Su Kemeri gibi yapılar, yerleşimin coğrafyayla kurduğu tarihsel bağı simgeler. Tabakhane Deresi çevresinde şekillenen zanaat merkezleri, demircilik ve yemenicilik gibi geleneksel el sanatlarını yaşatırken, Akçasu ve Gümüş kanyonları ilçe merkezinin vadilerle olan doğal sınırlarını belirler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kaymakamlar Gezi Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "19. yüzyıl başında inşa edilen konak, Safranbolu geleneksel ev mimarisini iç mekan donatıları, ahşap tavan işçilikleri ve dönemsel yaşam düzeniyle sergiler.",
+      "gorsel_arama_terimi": "Safranbolu Kaymakamlar Evi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cinci Hanı ve Hamamı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "17. yüzyılda Kazasker Hüseyin Efendi tarafından yaptırılan iki katlı kesme taş kervansaray ve bitişiğindeki çifte hamam, kentin ticaret geçmişini yansıtır.",
+      "gorsel_arama_terimi": "Safranbolu Cinci Han",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İncekaya Su Kemeri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tokatlı Kanyonu üzerinde yükselen 116 metre uzunluğundaki 6 kemerli taş yapı, geçmişte kente su taşımak amacıyla inşa edilmiştir.",
+      "gorsel_arama_terimi": "Safranbolu Incekaya su kemeri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tokatlı Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kireçtaşı tabakalarının derin vadiler oluşturmasıyla meydana gelen kanyon, ahşap yürüyüş parkurları ve zengin bitki örtüsüyle doğal bir gezi rotasıdır.",
+      "gorsel_arama_terimi": "Tokatlı Kanyonu Safranbolu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yemeniciler Arastası",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Köprülü Mehmet Paşa Camii bitişiğinde yer alan ve ahşap dükkanların sıralandığı tarihi çarşı, geleneksel deri ayakkabı ve el zanaatı üretiminin merkezidir.",
+      "gorsel_arama_terimi": "Safranbolu Yemeniciler Arastası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Safranbolu Lokumu",
+      "aciklama": "Bölgede yetiştirilen safran ve fındık, fıstık gibi kuruyemişlerle hazırlanan, hafif kıvamlı geleneksel tatlı."
+    },
+    {
+      "ad": "Peruhi",
+      "aciklama": "İnce açılmış hamur üçgenlerinin süzme yoğurt ve nane dolgusuyla kapatılıp haşlanması ve tereyağı gezdirilmesiyle sunulan mantı türü."
+    },
+    {
+      "ad": "Safranlı Zerde",
+      "aciklama": "Pirinç, safran, gül suyu ve şekerle pişirilen, geleneksel kutlama ve ziyafetlerde ikram edilen hafif tatlı."
+    },
+    {
+      "ad": "Safranbolu Bükmesi",
+      "aciklama": "Mayalı yufka içerisine kıyma, ıspanak veya soğanlı iç harç konularak taş fırında pişirilen yöresel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi sokaklarda yürüyüş ve doğa rotaları için ilkbahar ile sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "Karabük merkezden minibüs seferleriyle veya D755 karayolu üzerinden özel araçla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Arasta çarşılarında zanaatkarların ahşap ve demir işçiliğini yerinde izleyebilir, konakları gezerken taban döşemelerine dikkat edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Safranbolu historical houses",
+    "Safranbolu Cinci Han",
+    "Incekaya Aqueduct Safranbolu",
+    "Tokatli Canyon"
+  ]
+}

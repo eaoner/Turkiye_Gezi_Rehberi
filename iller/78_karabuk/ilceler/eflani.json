@@ -1,0 +1,53 @@
+{
+  "plaka": "78",
+  "il_adi": "Karabük",
+  "ilce_adi": "Eflani",
+  "ilce_slug": "eflani",
+  "ilce_qid": "Q117542159",
+  "spot": "Karadeniz ardı dağlık coğrafyada göletleri, yaylaları ve çeltik tarımı geleneğiyle öne çıkan sakin bir yerleşim.",
+  "genel_bakis": "Eflani, Karabük il merkezinin kuzeydoğusunda, Batı Karadeniz'in iç kesimlerinde plato ve vadi tabanları üzerine kurulu dağlık bir ilçedir. Tarih boyunca Paflagonya sınırları içinde yer alan bölge; Roma, Bizans, Candaroğulları Beyliği ve Osmanlı dönemlerinde tarım ve hayvancılık merkezi olarak varlığını sürdürmüştür. Yüksek orman dokusu, karstik kayaç yapıları ve vadileriyle şekillenen ilçe coğrafyası, sakin kırsal yaşam kültürünü günümüze taşır.\n\nİlçe topraklarında sulama ve su tutma amaçlı inşa edilen göletler, zengin çam ormanlarıyla çevrelenerek yerel ekosisteme hayat verir. Karadeniz ile İç Anadolu geçiş ikliminin hâkim olduğu Eflani, bereketli vadilerinde yetişen geleneksel hindi varlığı, hindi bandırması ve çeltik üretimi gibi kadim mutfak pratikleriyle tanınan özgün bir yerleşim dokusuna sahiptir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bostancılar Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eflani ilçe merkezine yakın konumda yer alan gölet, çam ormanlarıyla çevrili kıyı şeridi ve sucul yaşamıyla ilçenin öne çıkan doğal duraklarından biridir.",
+      "gorsel_arama_terimi": "Eflani Bostancılar Göleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ortakçı Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karasal iklim ile Karadeniz dağ ormanlarının kesiştiği noktada bulunan yapay su tutma alanı, çevresindeki yürüyüş patikaları ve yeşil dokusuyla bilinir.",
+      "gorsel_arama_terimi": "Eflani Ortakçı Göleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kadıköy Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin geniş mera ve orman arazilerinin eteğinde yer alan gölet alanı, göçmen kuşların mola noktası ve dingin kırsal peyzajıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Eflani Kadıköy Göleti",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hindi Bandırması",
+      "aciklama": "Özel olarak pişirilen yufkaların sıcak hindi suyuna batırılıp tepsiye kat kat serilmesi ve üzerine didiklenmiş hindi eti ile tereyağı eklenmesiyle hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Eflani Çelengi (Karasal Ekmek)",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, ekşi mayalı ve dayanıklı yapısıyla bilinen yöresel somun ekmek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları gölet çevrelerinde doğa yürüyüşü yapmak için en uygun dönemdir.",
+    "ulasim_notu": "Karabük ve Safranbolu merkezlerinden kara yolu üzerinden kalkan minibüslerle veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Geleneksel hindi yetiştiriciliği ve kış aylarında yapılan imece usulü ziyafet kültürü ilçenin köklü kırsal adetlerindendir."
+  },
+  "gorsel_arama_terimleri": [
+    "Eflani Bostancılar Göleti",
+    "Eflani Ortakçı Göleti",
+    "Eflani Kadıköy Göleti",
+    "Eflani genel görünüm"
+  ]
+}

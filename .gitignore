@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+proje.db-wal
+proje.db-shm
+iller/*/gorseller/ham/
+iller/*/gorseller/islenmis/
+iller/*/cikti/

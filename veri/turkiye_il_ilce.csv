@@ -1,0 +1,974 @@
+﻿plaka,il_adi,il_slug,il_qid,bolge,buyuksehir,ilce_adi,ilce_slug,ilce_qid,merkez_mi
+01,Adana,adana,Q40549,Akdeniz,1,Aladağ,aladag,Q911286,0
+01,Adana,adana,Q40549,Akdeniz,1,Ceyhan,ceyhan,Q2784562,0
+01,Adana,adana,Q40549,Akdeniz,1,Çukurova,cukurova,Q272948,0
+01,Adana,adana,Q40549,Akdeniz,1,Feke,feke,Q2525100,0
+01,Adana,adana,Q40549,Akdeniz,1,İmamoğlu,imamoglu,Q2082058,0
+01,Adana,adana,Q40549,Akdeniz,1,Karaisalı,karaisali,Q533294,0
+01,Adana,adana,Q40549,Akdeniz,1,Karataş,karatas,Q1966556,0
+01,Adana,adana,Q40549,Akdeniz,1,Kozan,kozan,Q1911402,0
+01,Adana,adana,Q40549,Akdeniz,1,Pozantı,pozanti,Q1004432,0
+01,Adana,adana,Q40549,Akdeniz,1,Saimbeyli,saimbeyli,Q1017381,0
+01,Adana,adana,Q40549,Akdeniz,1,Sarıçam,saricam,Q1430729,0
+01,Adana,adana,Q40549,Akdeniz,1,Seyhan,seyhan,Q524349,0
+01,Adana,adana,Q40549,Akdeniz,1,Tufanbeyli,tufanbeyli,Q49109651,0
+01,Adana,adana,Q40549,Akdeniz,1,Yumurtalık,yumurtalik,Q1884223,0
+01,Adana,adana,Q40549,Akdeniz,1,Yüreğir,yuregir,Q765123,0
+02,Adıyaman,adiyaman,Q43924,Güneydoğu Anadolu,0,Adıyaman (Merkez),merkez,Q13428422,1
+02,Adıyaman,adiyaman,Q43924,Güneydoğu Anadolu,0,Besni,besni,Q2411923,0
+02,Adıyaman,adiyaman,Q43924,Güneydoğu Anadolu,0,Çelikhan,celikhan,Q116449235,0
+02,Adıyaman,adiyaman,Q43924,Güneydoğu Anadolu,0,Gerger,gerger,Q2408119,0
+02,Adıyaman,adiyaman,Q43924,Güneydoğu Anadolu,0,Gölbaşı,golbasi,Q2686000,0
+02,Adıyaman,adiyaman,Q43924,Güneydoğu Anadolu,0,Kahta,kahta,Q15989053,0
+02,Adıyaman,adiyaman,Q43924,Güneydoğu Anadolu,0,Samsat,samsat,Q2797741,0
+02,Adıyaman,adiyaman,Q43924,Güneydoğu Anadolu,0,Sincik,sincik,Q28076961,0
+02,Adıyaman,adiyaman,Q43924,Güneydoğu Anadolu,0,Tut,tut,Q116044330,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Afyonkarahisar (Merkez),merkez,Q1911729,1
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Başmakçı,basmakci,Q116548197,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Bayat,bayat,Q1910298,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Bolvadin,bolvadin,Q1915508,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Çay,cay,Q116548210,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Çobanlar,cobanlar,Q1948398,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Dazkırı,dazkiri,Q116609269,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Dinar,dinar,Q116609383,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Emirdağ,emirdag,Q18433361,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Evciler,evciler,Q2716780,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Hocalar,hocalar,Q116633372,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,İhsaniye,ihsaniye,Q116634166,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,İscehisar,iscehisar,Q49110554,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Kızılören,kiziloren,Q116632930,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Sandıklı,sandikli,Q2423834,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Sinanpaşa,sinanpasa,Q116634390,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Şuhut,suhut,Q2095388,0
+03,Afyonkarahisar,afyonkarahisar,Q45220,Ege,0,Sultandağı,sultandagi,Q4344916,0
+04,Ağrı,agri,Q80051,Doğu Anadolu,0,Ağrı (Merkez),merkez,Q13432975,1
+04,Ağrı,agri,Q80051,Doğu Anadolu,0,Diyadin'in,diyadin_in,Q116674333,0
+04,Ağrı,agri,Q80051,Doğu Anadolu,0,Doğubayazıt,dogubayazit,Q2301990,0
+04,Ağrı,agri,Q80051,Doğu Anadolu,0,Eleşkirt,eleskirt,Q13576309,0
+04,Ağrı,agri,Q80051,Doğu Anadolu,0,Hamur,hamur,Q116674263,0
+04,Ağrı,agri,Q80051,Doğu Anadolu,0,Patnos,patnos,Q116674347,0
+04,Ağrı,agri,Q80051,Doğu Anadolu,0,Taşlıçay,taslicay,Q116674072,0
+04,Ağrı,agri,Q80051,Doğu Anadolu,0,Tutak,tutak,Q2785017,0
+05,Amasya,amasya,Q80036,Karadeniz,0,Amasya (Merkez),merkez,Q21810719,1
+05,Amasya,amasya,Q80036,Karadeniz,0,Göynücek,goynucek,Q116730300,0
+05,Amasya,amasya,Q80036,Karadeniz,0,Gümüşhacıköy,gumushacikoy,Q116736245,0
+05,Amasya,amasya,Q80036,Karadeniz,0,Hamamözü,hamamozu,Q116730107,0
+05,Amasya,amasya,Q80036,Karadeniz,0,Merzifon,merzifon,Q2123173,0
+05,Amasya,amasya,Q80036,Karadeniz,0,Suluova,suluova,Q116736000,0
+05,Amasya,amasya,Q80036,Karadeniz,0,Taşova,tasova,Q49109452,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Akyurt,akyurt,Q49100504,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Altındağ,altindag,Q682981,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Ayaş,ayas,Q49100994,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Balâ,bala,Q264105,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Beypazarı,beypazari,Q2196741,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Çamlıdere,camlidere,Q49110402,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Çankaya,cankaya,Q2455942,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Çubuk,cubuk,Q49110497,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Elmadağ,elmadag,Q2671994,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Etimesgut,etimesgut,Q1029159,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Evren,evren,Q49103408,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Gölbaşı,golbasi,Q49103874,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Güdül,gudul,Q13649784,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Haymana,haymana,Q49104083,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Kalecik,kalecik,Q49105166,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Kazan,kazan,Q2318164,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Keçiören,kecioren,Q1021220,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Kızılcahamam,kizilcahamam,Q1020663,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Mamak,mamak,Q2055274,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Nallıhan,nallihan,Q49106812,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Polatlı,polatli,Q14141584,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Pursaklar,pursaklar,Q3056514,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Şereflikoçhisar,sereflikochisar,Q49110627,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Sincan,sincan,Q1020659,0
+06,Ankara,ankara,Q2297724,İç Anadolu,1,Yenimahalle,yenimahalle,Q1865363,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Akseki,akseki,Q15989046,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Aksu,aksu,Q3710598,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Alanya,alanya,Q1635214,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Demre,demre,Q2612378,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Döşemealtı,dosemealti,Q49103145,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Elmalı,elmali,Q49103271,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Finike,finike,Q49103504,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Gazipaşa,gazipasa,Q13640468,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Gündoğmuş,gundogmus,Q49103928,0
+07,Antalya,antalya,Q40249,Akdeniz,1,İbradı,ibradi,Q343180,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Kaş,kas,Q2413977,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Kemer,kemer,Q2740318,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Kepez,kepez,Q727065,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Konyaaltı,konyaalti,Q15995624,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Korkuteli,korkuteli,Q2225198,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Kumluca,kumluca,Q1954421,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Manavgat,manavgat,Q2218182,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Muratpaşa,muratpasa,Q49106734,0
+07,Antalya,antalya,Q40249,Akdeniz,1,Serik,serik,Q1850419,0
+08,Artvin,artvin,Q43745,Karadeniz,0,Artvin (Merkez),merkez,Q13430625,1
+08,Artvin,artvin,Q43745,Karadeniz,0,Ardanuç,ardanuc,Q2405579,0
+08,Artvin,artvin,Q43745,Karadeniz,0,Arhavi,arhavi,Q15960747,0
+08,Artvin,artvin,Q43745,Karadeniz,0,Borçka,borcka,Q2589142,0
+08,Artvin,artvin,Q43745,Karadeniz,0,Hopa,hopa,Q15960754,0
+08,Artvin,artvin,Q43745,Karadeniz,0,Kemalpaşa,kemalpasa,Q116776935,0
+08,Artvin,artvin,Q43745,Karadeniz,0,Murgul,murgul,Q116788501,0
+08,Artvin,artvin,Q43745,Karadeniz,0,Şavşat,savsat,Q49110614,0
+08,Artvin,artvin,Q43745,Karadeniz,0,Yusufeli,yusufeli,Q49110308,0
+09,Aydın,aydin,Q79846,Ege,1,Bozdoğan,bozdogan,Q896138,0
+09,Aydın,aydin,Q79846,Ege,1,Buharkent,buharkent,Q49101437,0
+09,Aydın,aydin,Q79846,Ege,1,Çine,cine,Q49110486,0
+09,Aydın,aydin,Q79846,Ege,1,Didim,didim,Q49102835,0
+09,Aydın,aydin,Q79846,Ege,1,Efeler,efeler,Q16836589,0
+09,Aydın,aydin,Q79846,Ege,1,Germencik,germencik,Q1868386,0
+09,Aydın,aydin,Q79846,Ege,1,İncirliova,incirliova,Q49110539,0
+09,Aydın,aydin,Q79846,Ege,1,Karacasu,karacasu,Q49105255,0
+09,Aydın,aydin,Q79846,Ege,1,Karpuzlu,karpuzlu,Q49105310,0
+09,Aydın,aydin,Q79846,Ege,1,Koçarlı,kocarli,Q1635301,0
+09,Aydın,aydin,Q79846,Ege,1,Köşk,kosk,Q49105720,0
+09,Aydın,aydin,Q79846,Ege,1,Kuşadası,kusadasi,Q1911818,0
+09,Aydın,aydin,Q79846,Ege,1,Kuyucak,kuyucak,Q2930323,0
+09,Aydın,aydin,Q79846,Ege,1,Nazilli,nazilli,Q2252014,0
+09,Aydın,aydin,Q79846,Ege,1,Söke,soke,Q49109217,0
+09,Aydın,aydin,Q79846,Ege,1,Sultanhisar,sultanhisar,Q49109159,0
+09,Aydın,aydin,Q79846,Ege,1,Yenipazar,yenipazar,Q49110200,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Altıeylül,altieylul,Q16028029,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Ayvalık,ayvalik,Q2438701,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Balya,balya,Q2598790,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Bandırma,bandirma,Q1826014,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Bigadiç,bigadic,Q2248715,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Burhaniye,burhaniye,Q2329262,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Dursunbey,dursunbey,Q1014114,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Edremit,edremit,Q49103171,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Erdek,erdek,Q109660219,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Gömeç,gomec,Q2598762,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Gönen,gonen,Q4989036,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Havran,havran,Q3165044,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,İvrindi,ivrindi,Q2598753,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Karesi,karesi,Q49105295,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Kepsut,kepsut,Q2447988,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Manyas,manyas,Q2473795,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Marmara,marmara,Q957486,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Savaştepe,savastepe,Q2384358,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Sındırgı,sindirgi,Q2145356,0
+10,Balıkesir,balikesir,Q47117,Marmara,1,Susurluk,susurluk,Q49109198,0
+11,Bilecik,bilecik,Q46763,Marmara,0,Bilecik (Merkez),merkez,Q2499235,1
+11,Bilecik,bilecik,Q46763,Marmara,0,Bozüyük,bozuyuk,Q49101408,0
+11,Bilecik,bilecik,Q46763,Marmara,0,Gölpazarı,golpazari,Q49103887,0
+11,Bilecik,bilecik,Q46763,Marmara,0,İnhisar,inhisar,Q49110545,0
+11,Bilecik,bilecik,Q46763,Marmara,0,Osmaneli,osmaneli,Q13970966,0
+11,Bilecik,bilecik,Q46763,Marmara,0,Pazaryeri,pazaryeri,Q2536721,0
+11,Bilecik,bilecik,Q46763,Marmara,0,Söğüt,sogut,Q1911884,0
+11,Bilecik,bilecik,Q46763,Marmara,0,Yenipazar,yenipazar,Q2023432,0
+12,Bingöl,bingol,Q79760,Doğu Anadolu,0,Bingöl (Merkez),merkez,Q1812528,1
+12,Bingöl,bingol,Q79760,Doğu Anadolu,0,Adaklı,adakli,Q116824651,0
+12,Bingöl,bingol,Q79760,Doğu Anadolu,0,Genç,genc,Q2369670,0
+12,Bingöl,bingol,Q79760,Doğu Anadolu,0,Karlıova,karliova,Q116846233,0
+12,Bingöl,bingol,Q79760,Doğu Anadolu,0,Kiğı,kigi,Q116824585,0
+12,Bingöl,bingol,Q79760,Doğu Anadolu,0,Solhan,solhan,Q49109081,0
+12,Bingöl,bingol,Q79760,Doğu Anadolu,0,Yayladere,yayladere,Q116824410,0
+12,Bingöl,bingol,Q79760,Doğu Anadolu,0,Yedisu,yedisu,Q116824195,0
+13,Bitlis,bitlis,Q83239,Doğu Anadolu,0,Bitlis (Merkez),merkez,Q2550582,1
+13,Bitlis,bitlis,Q83239,Doğu Anadolu,0,Adilcevaz,adilcevaz,Q49100380,0
+13,Bitlis,bitlis,Q83239,Doğu Anadolu,0,Ahlat,ahlat,Q15981193,0
+13,Bitlis,bitlis,Q83239,Doğu Anadolu,0,Güroymak,guroymak,Q49103938,0
+13,Bitlis,bitlis,Q83239,Doğu Anadolu,0,Hizan,hizan,Q2186592,0
+13,Bitlis,bitlis,Q83239,Doğu Anadolu,0,Mutki,mutki,Q1860747,0
+13,Bitlis,bitlis,Q83239,Doğu Anadolu,0,Tatvan,tatvan,Q2214840,0
+14,Bolu,bolu,Q82089,Karadeniz,0,Bolu (Merkez),merkez,Q2680945,1
+14,Bolu,bolu,Q82089,Karadeniz,0,Dörtdivan,dortdivan,Q116909460,0
+14,Bolu,bolu,Q82089,Karadeniz,0,Gerede,gerede,Q49103672,0
+14,Bolu,bolu,Q82089,Karadeniz,0,Göynük,goynuk,Q2664051,0
+14,Bolu,bolu,Q82089,Karadeniz,0,Kıbrıscık,kibriscik,Q116947587,0
+14,Bolu,bolu,Q82089,Karadeniz,0,Mengen,mengen,Q1881719,0
+14,Bolu,bolu,Q82089,Karadeniz,0,Mudurnu,mudurnu,Q2734899,0
+14,Bolu,bolu,Q82089,Karadeniz,0,Seben,seben,Q2671094,0
+14,Bolu,bolu,Q82089,Karadeniz,0,Yeniçağa,yenicaga,Q4456549,0
+15,Burdur,burdur,Q80088,Akdeniz,0,Burdur (Merkez),merkez,Q2198994,1
+15,Burdur,burdur,Q80088,Akdeniz,0,Ağlasun,aglasun,Q3454393,0
+15,Burdur,burdur,Q80088,Akdeniz,0,Altınyayla,altinyayla,Q49100571,0
+15,Burdur,burdur,Q80088,Akdeniz,0,Bucak,bucak,Q13635219,0
+15,Burdur,burdur,Q80088,Akdeniz,0,Çavdır,cavdir,Q116824523,0
+15,Burdur,burdur,Q80088,Akdeniz,0,Çeltikçi,celtikci,Q2936211,0
+15,Burdur,burdur,Q80088,Akdeniz,0,Gölhisar,golhisar,Q2464730,0
+15,Burdur,burdur,Q80088,Akdeniz,0,Karamanlı,karamanli,Q49105275,0
+15,Burdur,burdur,Q80088,Akdeniz,0,Kemer,kemer,Q1023156,0
+15,Burdur,burdur,Q80088,Akdeniz,0,Tefenni,tefenni,Q2187253,0
+15,Burdur,burdur,Q80088,Akdeniz,0,Yeşilova,yesilova,Q116824790,0
+16,Bursa,bursa,Q43690,Marmara,1,Büyükorhan,buyukorhan,Q2473756,0
+16,Bursa,bursa,Q43690,Marmara,1,Gemlik,gemlik,Q2392065,0
+16,Bursa,bursa,Q43690,Marmara,1,Gürsu,gursu,Q2384475,0
+16,Bursa,bursa,Q43690,Marmara,1,Harmancık,harmancik,Q49104043,0
+16,Bursa,bursa,Q43690,Marmara,1,İnegöl,inegol,Q2083281,0
+16,Bursa,bursa,Q43690,Marmara,1,İznik,iznik,Q1911918,0
+16,Bursa,bursa,Q43690,Marmara,1,Karacabey,karacabey,Q49105251,0
+16,Bursa,bursa,Q43690,Marmara,1,Keles,keles,Q2473777,0
+16,Bursa,bursa,Q43690,Marmara,1,Kestel,kestel,Q2607431,0
+16,Bursa,bursa,Q43690,Marmara,1,Mudanya,mudanya,Q856171,0
+16,Bursa,bursa,Q43690,Marmara,1,Mustafakemalpaşa,mustafakemalpasa,Q719537,0
+16,Bursa,bursa,Q43690,Marmara,1,Nilüfer,nilufer,Q49106944,0
+16,Bursa,bursa,Q43690,Marmara,1,Orhaneli,orhaneli,Q1948420,0
+16,Bursa,bursa,Q43690,Marmara,1,Orhangazi,orhangazi,Q49107350,0
+16,Bursa,bursa,Q43690,Marmara,1,Osmangazi,osmangazi,Q49107396,0
+16,Bursa,bursa,Q43690,Marmara,1,Yenişehir,yenisehir,Q1817979,0
+16,Bursa,bursa,Q43690,Marmara,1,Yıldırım,yildirim,Q2598734,0
+17,Çanakkale,canakkale,Q47813,Marmara,0,Çanakkale (Merkez),merkez,Q1967623,1
+17,Çanakkale,canakkale,Q47813,Marmara,0,Ayvacık,ayvacik,Q793377,0
+17,Çanakkale,canakkale,Q47813,Marmara,0,Bayramiç,bayramic,Q2456447,0
+17,Çanakkale,canakkale,Q47813,Marmara,0,Biga,biga,Q15966457,0
+17,Çanakkale,canakkale,Q47813,Marmara,0,Bozcaada,bozcaada,Q10259759,0
+17,Çanakkale,canakkale,Q47813,Marmara,0,Çan,can,Q49110410,0
+17,Çanakkale,canakkale,Q47813,Marmara,0,Eceabat,eceabat,Q49103159,0
+17,Çanakkale,canakkale,Q47813,Marmara,0,Ezine,ezine,Q16698797,0
+17,Çanakkale,canakkale,Q47813,Marmara,0,Gelibolu,gelibolu,Q1966963,0
+17,Çanakkale,canakkale,Q47813,Marmara,0,Gökçeada,gokceada,Q1559296,0
+17,Çanakkale,canakkale,Q47813,Marmara,0,Lapseki,lapseki,Q49106069,0
+17,Çanakkale,canakkale,Q47813,Marmara,0,Yenice,yenice,Q2498142,0
+18,Çankırı,cankiri,Q272662,İç Anadolu,0,Çankırı (Merkez),merkez,Q2739668,1
+18,Çankırı,cankiri,Q272662,İç Anadolu,0,Atkaracalar,atkaracalar,Q49100932,0
+18,Çankırı,cankiri,Q272662,İç Anadolu,0,Bayramören,bayramoren,Q117272495,0
+18,Çankırı,cankiri,Q272662,İç Anadolu,0,Çerkeş,cerkes,Q117286370,0
+18,Çankırı,cankiri,Q272662,İç Anadolu,0,Eldivan,eldivan,Q117286288,0
+18,Çankırı,cankiri,Q272662,İç Anadolu,0,Ilgaz,ilgaz,Q117286390,0
+18,Çankırı,cankiri,Q272662,İç Anadolu,0,Kızılırmak,kizilirmak,Q49105520,0
+18,Çankırı,cankiri,Q272662,İç Anadolu,0,Korgun,korgun,Q117289817,0
+18,Çankırı,cankiri,Q272662,İç Anadolu,0,Kurşunlu,kursunlu,Q117289869,0
+18,Çankırı,cankiri,Q272662,İç Anadolu,0,Orta,orta,Q117050574,0
+18,Çankırı,cankiri,Q272662,İç Anadolu,0,Şabanözü,sabanozu,Q49110602,0
+18,Çankırı,cankiri,Q272662,İç Anadolu,0,Yapraklı,yaprakli,Q49110135,0
+19,Çorum,corum,Q272947,Karadeniz,0,Çorum (Merkez),merkez,Q25399088,1
+19,Çorum,corum,Q272947,Karadeniz,0,Alaca,alaca,Q49100520,0
+19,Çorum,corum,Q272947,Karadeniz,0,Bayat,bayat,Q15966527,0
+19,Çorum,corum,Q272947,Karadeniz,0,Boğazkale,bogazkale,Q117322686,0
+19,Çorum,corum,Q272947,Karadeniz,0,Dodurga,dodurga,Q49103076,0
+19,Çorum,corum,Q272947,Karadeniz,0,İskilip,iskilip,Q117336584,0
+19,Çorum,corum,Q272947,Karadeniz,0,Kargı,kargi,Q117336541,0
+19,Çorum,corum,Q272947,Karadeniz,0,Laçin,lacin,Q117336400,0
+19,Çorum,corum,Q272947,Karadeniz,0,Mecitözü,mecitozu,Q117336553,0
+19,Çorum,corum,Q272947,Karadeniz,0,Oğuzlar,oguzlar,Q117336391,0
+19,Çorum,corum,Q272947,Karadeniz,0,Ortaköy,ortakoy,Q15961684,0
+19,Çorum,corum,Q272947,Karadeniz,0,Osmancık,osmancik,Q2628739,0
+19,Çorum,corum,Q272947,Karadeniz,0,Sungurlu,sungurlu,Q14421288,0
+19,Çorum,corum,Q272947,Karadeniz,0,Uğurludağ,ugurludag,Q117317341,0
+20,Denizli,denizli,Q82096,Ege,1,Acıpayam,acipayam,Q49100331,0
+20,Denizli,denizli,Q82096,Ege,1,Babadağ,babadag,Q49101041,0
+20,Denizli,denizli,Q82096,Ege,1,Baklan,baklan,Q2474230,0
+20,Denizli,denizli,Q82096,Ege,1,Bekilli,bekilli,Q49101257,0
+20,Denizli,denizli,Q82096,Ege,1,Beyağaç,beyagac,Q853055,0
+20,Denizli,denizli,Q82096,Ege,1,Bozkurt,bozkurt,Q49101391,0
+20,Denizli,denizli,Q82096,Ege,1,Buldan,buldan,Q1003598,0
+20,Denizli,denizli,Q82096,Ege,1,Çal,cal,Q272352,0
+20,Denizli,denizli,Q82096,Ege,1,Çameli,cameli,Q2195108,0
+20,Denizli,denizli,Q82096,Ege,1,Çardak,cardak,Q272634,0
+20,Denizli,denizli,Q82096,Ege,1,Çivril,civril,Q272867,0
+20,Denizli,denizli,Q82096,Ege,1,Güney,guney,Q49103932,0
+20,Denizli,denizli,Q82096,Ege,1,Honaz,honaz,Q4879771,0
+20,Denizli,denizli,Q82096,Ege,1,Kale,kale,Q2464681,0
+20,Denizli,denizli,Q82096,Ege,1,Merkezefendi,merkezefendi,Q16895027,0
+20,Denizli,denizli,Q82096,Ege,1,Pamukkale,pamukkale,Q420157,0
+20,Denizli,denizli,Q82096,Ege,1,Sarayköy,saraykoy,Q49108739,0
+20,Denizli,denizli,Q82096,Ege,1,Serinhisar,serinhisar,Q49108838,0
+20,Denizli,denizli,Q82096,Ege,1,Tavas,tavas,Q1004555,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Bağlar,baglar,Q15989052,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Bismil,bismil,Q1958994,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Çermik,cermik,Q1911118,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Çınar,cinar,Q3423261,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Çüngüş,cungus,Q49110506,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Dicle,dicle,Q2934131,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Eğil,egil,Q1023322,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Ergani,ergani,Q49103329,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Hani,hani,Q49104025,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Hazro,hazro,Q2526854,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Kayapınar,kayapinar,Q15989058,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Kocaköy,kocakoy,Q1023277,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Kulp,kulp,Q10782096,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Lice,lice,Q1942525,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Silvan,silvan,Q2273905,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Sur,sur,Q664716,0
+21,Diyarbakır,diyarbakir,Q83081,Güneydoğu Anadolu,1,Yenişehir,yenisehir,Q15989061,0
+22,Edirne,edirne,Q83102,Marmara,0,Edirne (Merkez),merkez,Q1911990,1
+22,Edirne,edirne,Q83102,Marmara,0,Enez,enez,Q1912026,0
+22,Edirne,edirne,Q83102,Marmara,0,Havsa,havsa,Q117272483,0
+22,Edirne,edirne,Q83102,Marmara,0,İpsala,ipsala,Q344021,0
+22,Edirne,edirne,Q83102,Marmara,0,Keşan,kesan,Q117272513,0
+22,Edirne,edirne,Q83102,Marmara,0,Lalapaşa,lalapasa,Q49106067,0
+22,Edirne,edirne,Q83102,Marmara,0,Meriç,meric,Q49106399,0
+22,Edirne,edirne,Q83102,Marmara,0,Süloğlu,suloglu,Q117455303,0
+22,Edirne,edirne,Q83102,Marmara,0,Uzunköprü,uzunkopru,Q14512178,0
+23,Elazığ,elazig,Q483091,Doğu Anadolu,0,Elazığ (Merkez),merkez,Q2963425,1
+23,Elazığ,elazig,Q483091,Doğu Anadolu,0,Ağın,agin,Q49101030,0
+23,Elazığ,elazig,Q483091,Doğu Anadolu,0,Alacakaya,alacakaya,Q115978659,0
+23,Elazığ,elazig,Q483091,Doğu Anadolu,0,Arıcak,aricak,Q116006581,0
+23,Elazığ,elazig,Q483091,Doğu Anadolu,0,Baskil,baskil,Q810374,0
+23,Elazığ,elazig,Q483091,Doğu Anadolu,0,Karakoçan,karakocan,Q1868543,0
+23,Elazığ,elazig,Q483091,Doğu Anadolu,0,Keban,keban,Q115978913,0
+23,Elazığ,elazig,Q483091,Doğu Anadolu,0,Kovancılar,kovancilar,Q116044805,0
+23,Elazığ,elazig,Q483091,Doğu Anadolu,0,Maden,maden,Q3032160,0
+23,Elazığ,elazig,Q483091,Doğu Anadolu,0,Palu,palu,Q2341599,0
+23,Elazığ,elazig,Q483091,Doğu Anadolu,0,Sivrice,sivrice,Q115978893,0
+24,Erzincan,erzincan,Q483173,Doğu Anadolu,0,Erzincan (Merkez),merkez,Q4881497,1
+24,Erzincan,erzincan,Q483173,Doğu Anadolu,0,Çayırlı,cayirli,Q117075012,0
+24,Erzincan,erzincan,Q483173,Doğu Anadolu,0,İliç,ilic,Q117462023,0
+24,Erzincan,erzincan,Q483173,Doğu Anadolu,0,Kemah,kemah,Q2544838,0
+24,Erzincan,erzincan,Q483173,Doğu Anadolu,0,Kemaliye,kemaliye,Q117462025,0
+24,Erzincan,erzincan,Q483173,Doğu Anadolu,0,Otlukbeli,otlukbeli,Q49107401,0
+24,Erzincan,erzincan,Q483173,Doğu Anadolu,0,Refahiye,refahiye,Q117468564,0
+24,Erzincan,erzincan,Q483173,Doğu Anadolu,0,Tercan,tercan,Q116986444,0
+24,Erzincan,erzincan,Q483173,Doğu Anadolu,0,Üzümlü,uzumlu,Q2570311,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Aşkale,askale,Q49101039,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Aziziye,aziziye,Q2641900,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Çat,cat,Q272652,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Hınıs,hinis,Q1946099,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Horasan,horasan,Q374068,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,İspir,ispir,Q2068148,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Karaçoban,karacoban,Q49105293,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Karayazı,karayazi,Q2070028,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Köprüköy,koprukoy,Q1939571,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Narman,narman,Q1872374,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Oltu,oltu,Q2546707,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Olur,olur,Q2690744,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Palandöken,palandoken,Q1004488,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Pasinler,pasinler,Q2744950,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Pazaryolu,pazaryolu,Q49107668,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Şenkaya,senkaya,Q49110623,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Tekman,tekman,Q49109455,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Tortum,tortum,Q49109576,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Uzundere,uzundere,Q1843445,0
+25,Erzurum,erzurum,Q376797,Doğu Anadolu,1,Yakutiye,yakutiye,Q2577943,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Alpu,alpu,Q49100557,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Beylikova,beylikova,Q49101306,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Çifteler,cifteler,Q2396990,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Günyüzü,gunyuzu,Q1919824,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Han,han,Q49104009,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,İnönü,inonu,Q49110548,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Mahmudiye,mahmudiye,Q2615120,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Mihalgazi,mihalgazi,Q2397202,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Mihalıççık,mihaliccik,Q377962,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Odunpazarı,odunpazari,Q49107201,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Sarıcakaya,saricakaya,Q3056019,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Seyitgazi,seyitgazi,Q1873555,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Sivrihisar,sivrihisar,Q1019915,0
+26,Eskişehir,eskisehir,Q483053,İç Anadolu,1,Tepebaşı,tepebasi,Q3906371,0
+27,Gaziantep,gaziantep,Q483154,Güneydoğu Anadolu,1,Araban,araban,Q623678,0
+27,Gaziantep,gaziantep,Q483154,Güneydoğu Anadolu,1,İslahiye,islahiye,Q4923745,0
+27,Gaziantep,gaziantep,Q483154,Güneydoğu Anadolu,1,Karkamış,karkamis,Q1018531,0
+27,Gaziantep,gaziantep,Q483154,Güneydoğu Anadolu,1,Nizip,nizip,Q13899160,0
+27,Gaziantep,gaziantep,Q483154,Güneydoğu Anadolu,1,Nurdağı,nurdagi,Q117195946,0
+27,Gaziantep,gaziantep,Q483154,Güneydoğu Anadolu,1,Oğuzeli,oguzeli,Q1022230,0
+27,Gaziantep,gaziantep,Q483154,Güneydoğu Anadolu,1,Şahinbey,sahinbey,Q2195037,0
+27,Gaziantep,gaziantep,Q483154,Güneydoğu Anadolu,1,Şehitkâmil,sehitkamil,Q388703,0
+27,Gaziantep,gaziantep,Q483154,Güneydoğu Anadolu,1,Yavuzeli,yavuzeli,Q49110175,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Giresun (Merkez),merkez,Q2912751,1
+28,Giresun,giresun,Q482779,Karadeniz,0,Alucra,alucra,Q117468427,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Bulancak,bulancak,Q117481270,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Çamoluk,camoluk,Q117481193,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Çanakçı,canakci,Q2008594,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Dereli,dereli,Q49102787,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Doğankent,dogankent,Q117528168,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Espiye,espiye,Q117528782,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Eynesil,eynesil,Q117529046,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Görele,gorele,Q117530223,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Güce,guce,Q117528288,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Keşap,kesap,Q49105439,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Piraziz,piraziz,Q117598950,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Şebinkarahisar,sebinkarahisar,Q1860390,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Tirebolu,tirebolu,Q49109527,0
+28,Giresun,giresun,Q482779,Karadeniz,0,Yağlıdere,yaglidere,Q117468421,0
+29,Gümüşhane,gumushane,Q482788,Karadeniz,0,Gümüşhane (Merkez),merkez,Q1999114,1
+29,Gümüşhane,gumushane,Q482788,Karadeniz,0,Kelkit,kelkit,Q49105410,0
+29,Gümüşhane,gumushane,Q482788,Karadeniz,0,Köse,kose,Q49105717,0
+29,Gümüşhane,gumushane,Q482788,Karadeniz,0,Kürtün,kurtun,Q13746538,0
+29,Gümüşhane,gumushane,Q482788,Karadeniz,0,Şiran,siran,Q2371499,0
+29,Gümüşhane,gumushane,Q482788,Karadeniz,0,Torul,torul,Q2390434,0
+30,Hakkari,hakkari,Q93209,Doğu Anadolu,0,Hakkari (Merkez),merkez,Q2209990,1
+30,Hakkari,hakkari,Q93209,Doğu Anadolu,0,Çukurca,cukurca,Q2533500,0
+30,Hakkari,hakkari,Q93209,Doğu Anadolu,0,Derecik,derecik,Q116029774,0
+30,Hakkari,hakkari,Q93209,Doğu Anadolu,0,Şemdinli,semdinli,Q4444751,0
+30,Hakkari,hakkari,Q93209,Doğu Anadolu,0,Yüksekova,yuksekova,Q2176882,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Altınözü,altinozu,Q117789884,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Antakya,antakya,Q49100745,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Arsuz,arsuz,Q49100847,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Belen,belen,Q3976906,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Defne,defne,Q49102747,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Dörtyol,dortyol,Q2451734,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Erzin,erzin,Q49103350,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Hassa,hassa,Q2469391,0
+31,Hatay,hatay,Q83274,Akdeniz,1,İskenderun,iskenderun,Q174341,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Kırıkhan,kirikhan,Q3032005,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Kumlu,kumlu,Q1015322,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Payas,payas,Q49107655,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Reyhanlı,reyhanli,Q49108069,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Samandağ,samandag,Q2782103,0
+31,Hatay,hatay,Q83274,Akdeniz,1,Yayladağı,yayladagi,Q1811157,0
+32,Isparta,isparta,Q268043,Akdeniz,0,Isparta (Merkez),merkez,Q2204619,1
+32,Isparta,isparta,Q268043,Akdeniz,0,Aksu,aksu,Q15995616,0
+32,Isparta,isparta,Q268043,Akdeniz,0,Atabey,atabey,Q49100894,0
+32,Isparta,isparta,Q268043,Akdeniz,0,Eğirdir,egirdir,Q1911174,0
+32,Isparta,isparta,Q268043,Akdeniz,0,Gelendost,gelendost,Q2623010,0
+32,Isparta,isparta,Q268043,Akdeniz,0,Gönen,gonen,Q2297581,0
+32,Isparta,isparta,Q268043,Akdeniz,0,Keçiborlu,keciborlu,Q1320304,0
+32,Isparta,isparta,Q268043,Akdeniz,0,Şarkikaraağaç,sarkikaraagac,Q1974411,0
+32,Isparta,isparta,Q268043,Akdeniz,0,Senirkent,senirkent,Q1937212,0
+32,Isparta,isparta,Q268043,Akdeniz,0,Sütçüler,sutculer,Q2581964,0
+32,Isparta,isparta,Q268043,Akdeniz,0,Uluborlu,uluborlu,Q1952991,0
+32,Isparta,isparta,Q268043,Akdeniz,0,Yalvaç,yalvac,Q49110068,0
+32,Isparta,isparta,Q268043,Akdeniz,0,Yenişarbademli,yenisarbademli,Q2002498,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Akdeniz,akdeniz,Q15995611,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Anamur,anamur,Q485575,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Aydıncık,aydincik,Q3283977,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Bozyazı,bozyazi,Q896218,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Çamlıyayla,camliyayla,Q14530265,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Erdemli,erdemli,Q988315,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Gülnar,gulnar,Q49103910,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Mezitli,mezitli,Q1367930,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Mut,mut,Q2000450,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Silifke,silifke,Q49109008,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Tarsus,tarsus,Q2800095,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Toroslar,toroslar,Q49109572,0
+33,Mersin,mersin,Q132637,Akdeniz,1,Yenişehir,yenisehir,Q15995630,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Adalar,adalar,Q14814766,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Arnavutköy,arnavutkoy,Q691764,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Ataşehir,atasehir,Q753882,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Avcılar,avcilar,Q340148,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Bağcılar,bagcilar,Q49101229,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Bahçelievler,bahcelievler,Q788634,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Bakırköy,bakirkoy,Q752528,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Başakşehir,basaksehir,Q791607,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Bayrampaşa,bayrampasa,Q791567,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Beşiktaş,besiktas,Q459495,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Beykoz,beykoz,Q794351,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Beylikdüzü,beylikduzu,Q49101303,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Beyoğlu,beyoglu,Q217411,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Büyükçekmece,buyukcekmece,Q840258,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Çatalca,catalca,Q1968049,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Çekmeköy,cekmekoy,Q49110456,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Esenler,esenler,Q378714,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Esenyurt,esenyurt,Q268983,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Eyüpsultan,eyupsultan,Q49103426,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Fatih,fatih,Q732923,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Gaziosmanpaşa,gaziosmanpasa,Q570826,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Güngören,gungoren,Q932166,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Kadıköy,kadikoy,Q932886,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Kağıthane,kagithane,Q284489,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Kartal,kartal,Q639014,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Küçükçekmece,kucukcekmece,Q639240,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Maltepe,maltepe,Q739547,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Pendik,pendik,Q857056,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Sancaktepe,sancaktepe,Q253182,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Sarıyer,sariyer,Q857107,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Şile,sile,Q241631,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Silivri,silivri,Q1967926,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Şişli,sisli,Q390637,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Sultanbeyli,sultanbeyli,Q673890,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Sultangazi,sultangazi,Q268747,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Tuzla,tuzla,Q938548,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Ümraniye,umraniye,Q334924,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Üsküdar,uskudar,Q49110521,0
+34,İstanbul,istanbul,Q534799,Marmara,1,Zeytinburnu,zeytinburnu,Q197095,0
+35,İzmir,izmir,Q344490,Ege,1,Aliağa,aliaga,Q1909973,0
+35,İzmir,izmir,Q344490,Ege,1,Balçova,balcova,Q2636596,0
+35,İzmir,izmir,Q344490,Ege,1,Bayındır,bayindir,Q2192593,0
+35,İzmir,izmir,Q344490,Ege,1,Bayraklı,bayrakli,Q812591,0
+35,İzmir,izmir,Q344490,Ege,1,Bergama,bergama,Q1911139,0
+35,İzmir,izmir,Q344490,Ege,1,Beydağ,beydag,Q1831365,0
+35,İzmir,izmir,Q344490,Ege,1,Bornova,bornova,Q894012,0
+35,İzmir,izmir,Q344490,Ege,1,Buca,buca,Q2672826,0
+35,İzmir,izmir,Q344490,Ege,1,Çeşme,cesme,Q1911051,0
+35,İzmir,izmir,Q344490,Ege,1,Çiğli,cigli,Q1908058,0
+35,İzmir,izmir,Q344490,Ege,1,Dikili,dikili,Q49102848,0
+35,İzmir,izmir,Q344490,Ege,1,Foça,foca,Q1921294,0
+35,İzmir,izmir,Q344490,Ege,1,Gaziemir,gaziemir,Q1496685,0
+35,İzmir,izmir,Q344490,Ege,1,Güzelbahçe,guzelbahce,Q1562333,0
+35,İzmir,izmir,Q344490,Ege,1,Karabağlar,karabaglar,Q3123584,0
+35,İzmir,izmir,Q344490,Ege,1,Karaburun,karaburun,Q743314,0
+35,İzmir,izmir,Q344490,Ege,1,Karşıyaka,karsiyaka,Q2670720,0
+35,İzmir,izmir,Q344490,Ege,1,Kemalpaşa,kemalpasa,Q1014125,0
+35,İzmir,izmir,Q344490,Ege,1,Kınık,kinik,Q2366554,0
+35,İzmir,izmir,Q344490,Ege,1,Kiraz,kiraz,Q2709049,0
+35,İzmir,izmir,Q344490,Ege,1,Konak,konak,Q1871530,0
+35,İzmir,izmir,Q344490,Ege,1,Menderes,menderes,Q2005403,0
+35,İzmir,izmir,Q344490,Ege,1,Menemen,menemen,Q49106391,0
+35,İzmir,izmir,Q344490,Ege,1,Narlıdere,narlidere,Q643505,0
+35,İzmir,izmir,Q344490,Ege,1,Ödemiş,odemis,Q293927,0
+35,İzmir,izmir,Q344490,Ege,1,Seferihisar,seferihisar,Q2523774,0
+35,İzmir,izmir,Q344490,Ege,1,Selçuk,selcuk,Q1966755,0
+35,İzmir,izmir,Q344490,Ege,1,Tire,tire,Q2747929,0
+35,İzmir,izmir,Q344490,Ege,1,Torbalı,torbali,Q1011344,0
+35,İzmir,izmir,Q344490,Ege,1,Urla,urla,Q2343342,0
+36,Kars,kars,Q83077,Doğu Anadolu,0,Kars (Merkez),merkez,Q2583548,1
+36,Kars,kars,Q83077,Doğu Anadolu,0,Akyaka,akyaka,Q117599942,0
+36,Kars,kars,Q83077,Doğu Anadolu,0,Arpaçay,arpacay,Q49100846,0
+36,Kars,kars,Q83077,Doğu Anadolu,0,Digor,digor,Q117599946,0
+36,Kars,kars,Q83077,Doğu Anadolu,0,Kağızman,kagizman,Q2097604,0
+36,Kars,kars,Q83077,Doğu Anadolu,0,Sarıkamış,sarikamis,Q2151715,0
+36,Kars,kars,Q83077,Doğu Anadolu,0,Selim,selim,Q49108817,0
+36,Kars,kars,Q83077,Doğu Anadolu,0,Susuz,susuz,Q117600859,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Kastamonu (Merkez),merkez,Q1958465,1
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Abana,abana,Q117230988,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Ağlı,agli,Q117230984,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Araç,arac,Q2909992,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Azdavay,azdavay,Q117231105,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Bozkurt,bozkurt,Q49101394,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Çatalzeytin,catalzeytin,Q117252895,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Cide,cide,Q2626226,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Daday,daday,Q2674056,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Devrekani,devrekani,Q117253542,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Doğanyurt,doganyurt,Q2861496,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Hanönü,hanonu,Q117252744,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,İhsangazi,ihsangazi,Q117252761,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,İnebolu,inebolu,Q2523477,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Küre,kure,Q49105723,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Pınarbaşı,pinarbasi,Q49107738,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Şenpazar,senpazar,Q117252778,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Seydiler,seydiler,Q14333722,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Taşköprü,taskopru,Q49109449,0
+37,Kastamonu,kastamonu,Q483191,Karadeniz,0,Tosya,tosya,Q117272530,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Akkışla,akkisla,Q2670788,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Bünyan,bunyan,Q49101511,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Develi,develi,Q2414650,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Felahiye,felahiye,Q2674038,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Hacılar,hacilar,Q785077,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,İncesu,incesu,Q14530299,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Kocasinan,kocasinan,Q2355838,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Melikgazi,melikgazi,Q2670975,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Özvatan,ozvatan,Q2671072,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Pınarbaşı,pinarbasi,Q4027128,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Sarıoğlan,sarioglan,Q49108756,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Sarız,sariz,Q2364235,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Talas,talas,Q49109327,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Tomarza,tomarza,Q49109541,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Yahyal,yahyal,Q2205869,0
+38,Kayseri,kayseri,Q483472,İç Anadolu,1,Yeşilhisar,yesilhisar,Q14523630,0
+39,Kırklareli,kirklareli,Q131597,Marmara,0,Kırklareli (Merkez),merkez,Q13746545,1
+39,Kırklareli,kirklareli,Q131597,Marmara,0,Babaeski,babaeski,Q15963247,0
+39,Kırklareli,kirklareli,Q131597,Marmara,0,Demirköy,demirkoy,Q1023149,0
+39,Kırklareli,kirklareli,Q131597,Marmara,0,Kofçaz,kofcaz,Q55670379,0
+39,Kırklareli,kirklareli,Q131597,Marmara,0,Lüleburgaz,luleburgaz,Q1947903,0
+39,Kırklareli,kirklareli,Q131597,Marmara,0,Pehlivanköy,pehlivankoy,Q14067206,0
+39,Kırklareli,kirklareli,Q131597,Marmara,0,Pınarhisar,pinarhisar,Q1003885,0
+39,Kırklareli,kirklareli,Q131597,Marmara,0,Vize,vize,Q364021,0
+40,Kırşehir,kirsehir,Q134187,İç Anadolu,0,Kırşehir (Merkez),merkez,Q1945209,1
+40,Kırşehir,kirsehir,Q134187,İç Anadolu,0,Akçakent,akcakent,Q13428856,0
+40,Kırşehir,kirsehir,Q134187,İç Anadolu,0,Akpınar,akpinar,Q2246741,0
+40,Kırşehir,kirsehir,Q134187,İç Anadolu,0,Boztepe,boztepe,Q4310459,0
+40,Kırşehir,kirsehir,Q134187,İç Anadolu,0,Çiçekdağı,cicekdagi,Q15982671,0
+40,Kırşehir,kirsehir,Q134187,İç Anadolu,0,Kaman,kaman,Q1837352,0
+40,Kırşehir,kirsehir,Q134187,İç Anadolu,0,Mucur,mucur,Q2094470,0
+41,Kocaeli,kocaeli,Q83965,Marmara,1,Başiskele,basiskele,Q16468567,0
+41,Kocaeli,kocaeli,Q83965,Marmara,1,Çayırova,cayirova,Q16468560,0
+41,Kocaeli,kocaeli,Q83965,Marmara,1,Darıca,darica,Q986398,0
+41,Kocaeli,kocaeli,Q83965,Marmara,1,Derince,derince,Q13572116,0
+41,Kocaeli,kocaeli,Q83965,Marmara,1,Dilovası,dilovasi,Q2473716,0
+41,Kocaeli,kocaeli,Q83965,Marmara,1,Gebze,gebze,Q49103654,0
+41,Kocaeli,kocaeli,Q83965,Marmara,1,Gölcük,golcuk,Q3130309,0
+41,Kocaeli,kocaeli,Q83965,Marmara,1,İzmit,izmit,Q1958650,0
+41,Kocaeli,kocaeli,Q83965,Marmara,1,Kandıra,kandira,Q1022149,0
+41,Kocaeli,kocaeli,Q83965,Marmara,1,Karamürsel,karamursel,Q2248693,0
+41,Kocaeli,kocaeli,Q83965,Marmara,1,Kartepe,kartepe,Q16468576,0
+41,Kocaeli,kocaeli,Q83965,Marmara,1,Körfez,korfez,Q1900670,0
+42,Konya,konya,Q81551,İç Anadolu,1,Ahırlı,ahirli,Q389815,0
+42,Konya,konya,Q81551,İç Anadolu,1,Akören,akoren,Q2313013,0
+42,Konya,konya,Q81551,İç Anadolu,1,Akşehir,aksehir,Q1958767,0
+42,Konya,konya,Q81551,İç Anadolu,1,Altınekin,altinekin,Q49100563,0
+42,Konya,konya,Q81551,İç Anadolu,1,Beyşehir,beysehir,Q1958793,0
+42,Konya,konya,Q81551,İç Anadolu,1,Bozkır,bozkir,Q2086324,0
+42,Konya,konya,Q81551,İç Anadolu,1,Çeltik,celtik,Q49110461,0
+42,Konya,konya,Q81551,İç Anadolu,1,Cihanbeyli,cihanbeyli,Q10452864,0
+42,Konya,konya,Q81551,İç Anadolu,1,Çumra,cumra,Q49110504,0
+42,Konya,konya,Q81551,İç Anadolu,1,Derbent,derbent,Q49102780,0
+42,Konya,konya,Q81551,İç Anadolu,1,Derebucak,derebucak,Q2671048,0
+42,Konya,konya,Q81551,İç Anadolu,1,Doğanhisar,doganhisar,Q13574171,0
+42,Konya,konya,Q81551,İç Anadolu,1,Emirgazi,emirgazi,Q2218549,0
+42,Konya,konya,Q81551,İç Anadolu,1,Ereğli,eregli,Q2308773,0
+42,Konya,konya,Q81551,İç Anadolu,1,Güneysınır,guneysinir,Q3056013,0
+42,Konya,konya,Q81551,İç Anadolu,1,Hadim,hadim,Q349498,0
+42,Konya,konya,Q81551,İç Anadolu,1,Halkapınar,halkapinar,Q3067447,0
+42,Konya,konya,Q81551,İç Anadolu,1,Hüyük,huyuk,Q49104560,0
+42,Konya,konya,Q81551,İç Anadolu,1,Ilgın,ilgin,Q2196201,0
+42,Konya,konya,Q81551,İç Anadolu,1,Kadınhanı,kadinhani,Q2313597,0
+42,Konya,konya,Q81551,İç Anadolu,1,Karapınar,karapinar,Q2140670,0
+42,Konya,konya,Q81551,İç Anadolu,1,Karatay,karatay,Q13741536,0
+42,Konya,konya,Q81551,İç Anadolu,1,Kulu,kulu,Q1948486,0
+42,Konya,konya,Q81551,İç Anadolu,1,Meram,meram,Q3055997,0
+42,Konya,konya,Q81551,İç Anadolu,1,Sarayönü,sarayonu,Q2073541,0
+42,Konya,konya,Q81551,İç Anadolu,1,Selçuklu,selcuklu,Q14329111,0
+42,Konya,konya,Q81551,İç Anadolu,1,Seydişehir,seydisehir,Q2192534,0
+42,Konya,konya,Q81551,İç Anadolu,1,Taşkent,taskent,Q49109446,0
+42,Konya,konya,Q81551,İç Anadolu,1,Tuzlukçu,tuzlukcu,Q2789550,0
+42,Konya,konya,Q81551,İç Anadolu,1,Yalıhüyük,yalihuyuk,Q2116467,0
+42,Konya,konya,Q81551,İç Anadolu,1,Yunak,yunak,Q2901077,0
+43,Kütahya,kutahya,Q126874,Ege,0,Kütahya (Merkez),merkez,Q1958902,1
+43,Kütahya,kutahya,Q126874,Ege,0,Altıntaş,altintas,Q49100568,0
+43,Kütahya,kutahya,Q126874,Ege,0,Aslanapa,aslanapa,Q2534870,0
+43,Kütahya,kutahya,Q126874,Ege,0,Çavdarhisar,cavdarhisar,Q2424690,0
+43,Kütahya,kutahya,Q126874,Ege,0,Domaniç,domanic,Q1816825,0
+43,Kütahya,kutahya,Q126874,Ege,0,Dumlupınar,dumlupinar,Q2421723,0
+43,Kütahya,kutahya,Q126874,Ege,0,Emet,emet,Q1859664,0
+43,Kütahya,kutahya,Q126874,Ege,0,Gediz,gediz,Q1958867,0
+43,Kütahya,kutahya,Q126874,Ege,0,Hisarcık,hisarcik,Q2598459,0
+43,Kütahya,kutahya,Q126874,Ege,0,Pazarlar,pazarlar,Q14062615,0
+43,Kütahya,kutahya,Q126874,Ege,0,Şaphane,saphane,Q49110607,0
+43,Kütahya,kutahya,Q126874,Ege,0,Simav,simav,Q1948344,0
+43,Kütahya,kutahya,Q126874,Ege,0,Tavşanlı,tavsanli,Q2512452,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Akçadağ,akcadag,Q424674,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Arapgir,arapgir,Q1830219,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Arguvan,arguvan,Q49100825,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Battalgazi,battalgazi,Q810916,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Darende,darende,Q1003964,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Doğanşehir,dogansehir,Q49103116,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Doğanyol,doganyol,Q49103109,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Hekimhan,hekimhan,Q2453246,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Kale,kale,Q49105164,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Kuluncak,kuluncak,Q49105640,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Pütürge,puturge,Q1019922,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Yazıhan,yazihan,Q1027147,0
+44,Malatya,malatya,Q131384,Doğu Anadolu,1,Yeşilyurt,yesilyurt,Q2438486,0
+45,Manisa,manisa,Q130553,Ege,1,Ahmetli,ahmetli,Q49277132,0
+45,Manisa,manisa,Q130553,Ege,1,Akhisar,akhisar,Q15963253,0
+45,Manisa,manisa,Q130553,Ege,1,Alaşehir,alasehir,Q15869633,0
+45,Manisa,manisa,Q130553,Ege,1,Demirci,demirci,Q2448237,0
+45,Manisa,manisa,Q130553,Ege,1,Gölmarmara,golmarmara,Q49277526,0
+45,Manisa,manisa,Q130553,Ege,1,Gördes,gordes,Q49277531,0
+45,Manisa,manisa,Q130553,Ege,1,Kırkağaç,kirkagac,Q49277723,0
+45,Manisa,manisa,Q130553,Ege,1,Köprübaşı,koprubasi,Q2911603,0
+45,Manisa,manisa,Q130553,Ege,1,Kula,kula,Q4027542,0
+45,Manisa,manisa,Q130553,Ege,1,Salihli,salihli,Q2187863,0
+45,Manisa,manisa,Q130553,Ege,1,Sarıgöl,sarigol,Q49278154,0
+45,Manisa,manisa,Q130553,Ege,1,Saruhanlı,saruhanli,Q49108766,0
+45,Manisa,manisa,Q130553,Ege,1,Şehzadeler,sehzadeler,Q16961654,0
+45,Manisa,manisa,Q130553,Ege,1,Selendi,selendi,Q49108814,0
+45,Manisa,manisa,Q130553,Ege,1,Soma,soma,Q16052713,0
+45,Manisa,manisa,Q130553,Ege,1,Turgutlu,turgutlu,Q847308,0
+45,Manisa,manisa,Q130553,Ege,1,Yunusemre,yunusemre,Q16968958,0
+46,Kahramanmaraş,kahramanmaras,Q482834,Akdeniz,1,Afşin,afsin,Q389650,0
+46,Kahramanmaraş,kahramanmaras,Q482834,Akdeniz,1,Andırın,andirin,Q49100689,0
+46,Kahramanmaraş,kahramanmaras,Q482834,Akdeniz,1,Çağlayancerit,caglayancerit,Q49110452,0
+46,Kahramanmaraş,kahramanmaras,Q482834,Akdeniz,1,Dulkadiroğlu,dulkadiroglu,Q49103124,0
+46,Kahramanmaraş,kahramanmaras,Q482834,Akdeniz,1,Ekinözü,ekinozu,Q1018536,0
+46,Kahramanmaraş,kahramanmaras,Q482834,Akdeniz,1,Elbistan,elbistan,Q1958104,0
+46,Kahramanmaraş,kahramanmaras,Q482834,Akdeniz,1,Göksun,goksun,Q939677,0
+46,Kahramanmaraş,kahramanmaras,Q482834,Akdeniz,1,Nurhak,nurhak,Q509011,0
+46,Kahramanmaraş,kahramanmaras,Q482834,Akdeniz,1,Onikişubat,onikisubat,Q49107333,0
+46,Kahramanmaraş,kahramanmaras,Q482834,Akdeniz,1,Pazarcık,pazarcik,Q49107663,0
+46,Kahramanmaraş,kahramanmaras,Q482834,Akdeniz,1,Türkoğlu,turkoglu,Q993676,0
+47,Mardin,mardin,Q131293,Güneydoğu Anadolu,1,Artuklu,artuklu,Q2002518,0
+47,Mardin,mardin,Q131293,Güneydoğu Anadolu,1,Dargeçit,dargecit,Q116169636,0
+47,Mardin,mardin,Q131293,Güneydoğu Anadolu,1,Derik,derik,Q176086,0
+47,Mardin,mardin,Q131293,Güneydoğu Anadolu,1,Kızıltepe,kiziltepe,Q2194160,0
+47,Mardin,mardin,Q131293,Güneydoğu Anadolu,1,Mazıdağı,mazidagi,Q116257412,0
+47,Mardin,mardin,Q131293,Güneydoğu Anadolu,1,Midyat,midyat,Q2314602,0
+47,Mardin,mardin,Q131293,Güneydoğu Anadolu,1,Nusaybin,nusaybin,Q3267420,0
+47,Mardin,mardin,Q131293,Güneydoğu Anadolu,1,Ömerli,omerli,Q4722370,0
+47,Mardin,mardin,Q131293,Güneydoğu Anadolu,1,Savur,savur,Q1004614,0
+47,Mardin,mardin,Q131293,Güneydoğu Anadolu,1,Yeşilli,yesilli,Q116205236,0
+48,Muğla,mugla,Q123934,Ege,1,Bodrum,bodrum,Q1960660,0
+48,Muğla,mugla,Q123934,Ege,1,Dalaman,dalaman,Q1966353,0
+48,Muğla,mugla,Q123934,Ege,1,Datça,datca,Q1838640,0
+48,Muğla,mugla,Q123934,Ege,1,Fethiye,fethiye,Q207998,0
+48,Muğla,mugla,Q123934,Ege,1,Kavaklıdere,kavaklidere,Q25399086,0
+48,Muğla,mugla,Q123934,Ege,1,Köyceğiz,koycegiz,Q2860284,0
+48,Muğla,mugla,Q123934,Ege,1,Marmaris,marmaris,Q4285705,0
+48,Muğla,mugla,Q123934,Ege,1,Menteşe,mentese,Q6817536,0
+48,Muğla,mugla,Q123934,Ege,1,Milas,milas,Q1966485,0
+48,Muğla,mugla,Q123934,Ege,1,Ortaca,ortaca,Q15963264,0
+48,Muğla,mugla,Q123934,Ege,1,Seydikemer,seydikemer,Q6620651,0
+48,Muğla,mugla,Q123934,Ege,1,Ula,ula,Q1803032,0
+48,Muğla,mugla,Q123934,Ege,1,Yatağan,yatagan,Q177880,0
+49,Muş,mus,Q131387,Doğu Anadolu,0,Muş (Merkez),merkez,Q2012030,1
+49,Muş,mus,Q131387,Doğu Anadolu,0,Bulanık,bulanik,Q2614475,0
+49,Muş,mus,Q131387,Doğu Anadolu,0,Hasköy,haskoy,Q2130495,0
+49,Muş,mus,Q131387,Doğu Anadolu,0,Korkut,korkut,Q3010236,0
+49,Muş,mus,Q131387,Doğu Anadolu,0,Malazgirt,malazgirt,Q2028809,0
+49,Muş,mus,Q131387,Doğu Anadolu,0,Varto,varto,Q49109855,0
+50,Nevşehir,nevsehir,Q430693,İç Anadolu,0,Nevşehir (Merkez),merkez,Q2440301,1
+50,Nevşehir,nevsehir,Q430693,İç Anadolu,0,Acıgöl,acigol,Q49100329,0
+50,Nevşehir,nevsehir,Q430693,İç Anadolu,0,Avanos,avanos,Q49100953,0
+50,Nevşehir,nevsehir,Q430693,İç Anadolu,0,Derinkuyu,derinkuyu,Q2401967,0
+50,Nevşehir,nevsehir,Q430693,İç Anadolu,0,Gülşehir,gulsehir,Q2557174,0
+50,Nevşehir,nevsehir,Q430693,İç Anadolu,0,Hacıbektaş,hacibektas,Q2404697,0
+50,Nevşehir,nevsehir,Q430693,İç Anadolu,0,Kozaklı,kozakli,Q4396809,0
+50,Nevşehir,nevsehir,Q430693,İç Anadolu,0,Ürgüp,urgup,Q4391092,0
+51,Niğde,nigde,Q155219,İç Anadolu,0,Niğde (Merkez),merkez,Q2184900,1
+51,Niğde,nigde,Q155219,İç Anadolu,0,Altunhisar,altunhisar,Q49100599,0
+51,Niğde,nigde,Q155219,İç Anadolu,0,Bor,bor,Q1938725,0
+51,Niğde,nigde,Q155219,İç Anadolu,0,Çamardı,camardi,Q14530264,0
+51,Niğde,nigde,Q155219,İç Anadolu,0,Çiftlik,ciftlik,Q2129137,0
+51,Niğde,nigde,Q155219,İç Anadolu,0,Ulukışla,ulukisla,Q3150097,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Akkuş,akkus,Q49100464,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Altınordu,altinordu,Q14489529,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Aybastı,aybasti,Q1855544,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Çamaş,camas,Q49110398,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Çatalpınar,catalpinar,Q2158475,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Çaybaşı,caybasi,Q2475341,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Fatsa,fatsa,Q2046545,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Gölköy,golkoy,Q2140352,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Gülyalı,gulyali,Q2670812,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Gürgentepe,gurgentepe,Q2329135,0
+52,Ordu,ordu,Q483180,Karadeniz,1,İkizce,ikizce,Q2568279,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Kabadüz,kabaduz,Q2502626,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Kabataş,kabatas,Q2687507,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Korgan,korgan,Q1885052,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Kumru,kumru,Q49105644,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Mesudiye,mesudiye,Q2429773,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Perşembe,persembe,Q49107694,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Ulubey,ulubey,Q49109755,0
+52,Ordu,ordu,Q483180,Karadeniz,1,Ünye,unye,Q334985,0
+53,Rize,rize,Q483481,Karadeniz,0,Rize (Merkez),merkez,Q2282923,1
+53,Rize,rize,Q483481,Karadeniz,0,Ardeşen,ardesen,Q49100806,0
+53,Rize,rize,Q483481,Karadeniz,0,Çamlıhemşin,camlihemsin,Q117148242,0
+53,Rize,rize,Q483481,Karadeniz,0,Çayeli,cayeli,Q117148419,0
+53,Rize,rize,Q483481,Karadeniz,0,Derepazarı,derepazari,Q2681203,0
+53,Rize,rize,Q483481,Karadeniz,0,Fındıklı,findikli,Q2712698,0
+53,Rize,rize,Q483481,Karadeniz,0,Güneysu,guneysu,Q1916684,0
+53,Rize,rize,Q483481,Karadeniz,0,Hemşin,hemsin,Q117148166,0
+53,Rize,rize,Q483481,Karadeniz,0,İkizdere,ikizdere,Q2571447,0
+53,Rize,rize,Q483481,Karadeniz,0,İyidere,iyidere,Q3245803,0
+53,Rize,rize,Q483481,Karadeniz,0,Kalkandere,kalkandere,Q2575554,0
+53,Rize,rize,Q483481,Karadeniz,0,Pazar,pazar,Q5490978,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Adapazarı,adapazari,Q1966518,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Akyazı,akyazi,Q424435,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Arifiye,arifiye,Q3696167,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Erenler,erenler,Q6044732,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Ferizli,ferizli,Q2340133,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Geyve,geyve,Q2248743,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Hendek,hendek,Q1011270,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Karapürçek,karapurcek,Q1728980,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Karasu,karasu,Q2191303,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Kaynarca,kaynarca,Q49105381,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Kocaali,kocaali,Q2955697,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Pamukova,pamukova,Q1947514,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Sapanca,sapanca,Q49108711,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Serdivan,serdivan,Q3906617,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Söğütlü,sogutlu,Q2804008,0
+54,Sakarya,sakarya,Q83069,Marmara,1,Taraklı,tarakli,Q2266583,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Alaçam,alacam,Q1947471,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Asarcık,asarcik,Q2262525,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Atakum,atakum,Q4812671,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Ayvacık,ayvacik,Q49101017,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Bafra,bafra,Q49101057,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Canik,canik,Q2634212,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Çarşamba,carsamba,Q49110417,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Havza,havza,Q49104079,0
+55,Samsun,samsun,Q483040,Karadeniz,1,İlkadım,ilkadim,Q3906369,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Kavak,kavak,Q49105369,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Ladik,ladik,Q1863975,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Ondokuzmayıs,ondokuzmayis,Q10802916,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Salıpazarı,salipazari,Q2671116,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Tekkeköy,tekkekoy,Q2530261,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Terme,terme,Q49109474,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Vezirköprü,vezirkopru,Q1819387,0
+55,Samsun,samsun,Q483040,Karadeniz,1,Yakakent,yakakent,Q1858384,0
+56,Siirt,siirt,Q482825,Güneydoğu Anadolu,0,Siirt (Merkez),merkez,Q2278307,1
+56,Siirt,siirt,Q482825,Güneydoğu Anadolu,0,Baykan,baykan,Q49101216,0
+56,Siirt,siirt,Q482825,Güneydoğu Anadolu,0,Eruh,eruh,Q116312072,0
+56,Siirt,siirt,Q482825,Güneydoğu Anadolu,0,Kurtalan,kurtalan,Q116482977,0
+56,Siirt,siirt,Q482825,Güneydoğu Anadolu,0,Pervari,pervari,Q116442640,0
+56,Siirt,siirt,Q482825,Güneydoğu Anadolu,0,Şirvan'ın,sirvan_in,Q116449296,0
+56,Siirt,siirt,Q482825,Güneydoğu Anadolu,0,Tillo'nun,tillo_nun,Q116449141,0
+57,Sinop,sinop,Q134413,Karadeniz,0,Sinop (Merkez),merkez,Q2598233,1
+57,Sinop,sinop,Q134413,Karadeniz,0,Ayancık,ayancik,Q2235310,0
+57,Sinop,sinop,Q134413,Karadeniz,0,Boyabat,boyabat,Q2168792,0
+57,Sinop,sinop,Q134413,Karadeniz,0,Dikmen,dikmen,Q2379923,0
+57,Sinop,sinop,Q134413,Karadeniz,0,Durağan,duragan,Q2026398,0
+57,Sinop,sinop,Q134413,Karadeniz,0,Erfelek,erfelek,Q1872912,0
+57,Sinop,sinop,Q134413,Karadeniz,0,Gerze,gerze,Q2014028,0
+57,Sinop,sinop,Q134413,Karadeniz,0,Saraydüzü,sarayduzu,Q1834901,0
+57,Sinop,sinop,Q134413,Karadeniz,0,Türkeli,turkeli,Q2166363,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Sivas (Merkez),merkez,Q2545979,1
+58,Sivas,sivas,Q483100,İç Anadolu,0,Akıncılar,akincilar,Q49100452,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Altınyayla,altinyayla,Q49100572,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Divriği,divrigi,Q2755924,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Doğanşar,dogansar,Q2198211,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Gemerek,gemerek,Q49103664,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Gölova,golova,Q3239548,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Gürün,gurun,Q49103942,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Hafik,hafik,Q1980478,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,İmranlı,imranli,Q2628979,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Kangal,kangal,Q4319786,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Koyulhisar,koyulhisar,Q2621637,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Şarkışla,sarkisla,Q2794185,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Suşehri,susehri,Q2319523,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Ulaş,ulas,Q2192942,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Yıldızeli,yildizeli,Q1011921,0
+58,Sivas,sivas,Q483100,İç Anadolu,0,Zara,zara,Q49110333,0
+59,Tekirdağ,tekirdag,Q129387,Marmara,1,Çerkezköy,cerkezkoy,Q2678987,0
+59,Tekirdağ,tekirdag,Q129387,Marmara,1,Çorlu,corlu,Q2834288,0
+59,Tekirdağ,tekirdag,Q129387,Marmara,1,Ergene,ergene,Q49103334,0
+59,Tekirdağ,tekirdag,Q129387,Marmara,1,Hayrabolu,hayrabolu,Q2924221,0
+59,Tekirdağ,tekirdag,Q129387,Marmara,1,Kapaklı,kapakli,Q49105242,0
+59,Tekirdağ,tekirdag,Q129387,Marmara,1,Malkara,malkara,Q2227273,0
+59,Tekirdağ,tekirdag,Q129387,Marmara,1,Marmara Ereğlisi,marmara_ereglisi,Q2025428,0
+59,Tekirdağ,tekirdag,Q129387,Marmara,1,Muratlı,muratli,Q2581023,0
+59,Tekirdağ,tekirdag,Q129387,Marmara,1,Saray,saray,Q1836514,0
+59,Tekirdağ,tekirdag,Q129387,Marmara,1,Şarköy,sarkoy,Q2193311,0
+59,Tekirdağ,tekirdag,Q129387,Marmara,1,Süleymanpaşa,suleymanpasa,Q16897309,0
+60,Tokat,tokat,Q483195,Karadeniz,0,Tokat (Merkez),merkez,Q25399091,1
+60,Tokat,tokat,Q483195,Karadeniz,0,Almus,almus,Q49100552,0
+60,Tokat,tokat,Q483195,Karadeniz,0,Artova,artova,Q13430613,0
+60,Tokat,tokat,Q483195,Karadeniz,0,Başçiftlik,basciftlik,Q2671099,0
+60,Tokat,tokat,Q483195,Karadeniz,0,Erbaa,erbaa,Q49103311,0
+60,Tokat,tokat,Q483195,Karadeniz,0,Niksar,niksar,Q5512183,0
+60,Tokat,tokat,Q483195,Karadeniz,0,Pazar,pazar,Q49107661,0
+60,Tokat,tokat,Q483195,Karadeniz,0,Reşadiye,resadiye,Q49108071,0
+60,Tokat,tokat,Q483195,Karadeniz,0,Sulusaray,sulusaray,Q3958464,0
+60,Tokat,tokat,Q483195,Karadeniz,0,Turhal,turhal,Q1999421,0
+60,Tokat,tokat,Q483195,Karadeniz,0,Yeşilyurt,yesilyurt,Q1966845,0
+60,Tokat,tokat,Q483195,Karadeniz,0,Zile,zile,Q3439134,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Akçaabat,akcaabat,Q2610839,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Araklı,arakli,Q764830,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Arsin,arsin,Q2763719,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Beşikdüzü,besikduzu,Q1973673,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Çarşıbaşı,carsibasi,Q2901047,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Çaykara,caykara,Q17993047,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Dernekpazarı,dernekpazari,Q49102803,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Düzköy,duzkoy,Q2670825,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Hayrat,hayrat,Q49104088,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Köprübaşı,koprubasi,Q49105710,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Maçka,macka,Q2144595,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Of,of,Q2260832,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Ortahisar,ortahisar,Q25399089,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Şalpazarı,salpazari,Q49110606,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Sürmene,surmene,Q1893951,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Tonya,tonya,Q14496723,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Vakfıkebir,vakfikebir,Q49109846,0
+61,Trabzon,trabzon,Q388995,Karadeniz,1,Yomra,yomra,Q2179932,0
+62,Tunceli,tunceli,Q620742,Doğu Anadolu,0,Tunceli (Merkez),merkez,Q202195,1
+62,Tunceli,tunceli,Q620742,Doğu Anadolu,0,Çemişgezek,cemisgezek,Q116797333,0
+62,Tunceli,tunceli,Q620742,Doğu Anadolu,0,Hozat,hozat,Q116947438,0
+62,Tunceli,tunceli,Q620742,Doğu Anadolu,0,Mazgirt,mazgirt,Q116783840,0
+62,Tunceli,tunceli,Q620742,Doğu Anadolu,0,Nazımiye,nazimiye,Q2286641,0
+62,Tunceli,tunceli,Q620742,Doğu Anadolu,0,Ovacık,ovacik,Q1848850,0
+62,Tunceli,tunceli,Q620742,Doğu Anadolu,0,Pertek,pertek,Q2540906,0
+62,Tunceli,tunceli,Q620742,Doğu Anadolu,0,Pülümür,pulumur,Q116954254,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Akçakale,akcakale,Q13428855,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Birecik,birecik,Q49101346,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Bozova,bozova,Q49101396,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Ceylanpınar,ceylanpinar,Q917838,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Eyyübiye,eyyubiye,Q49103423,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Halfeti,halfeti,Q49103996,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Haliliye,haliliye,Q49103997,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Harran,harran,Q1967756,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Hilvan,hilvan,Q990319,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Karaköprü,karakopru,Q49105274,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Siverek,siverek,Q3379626,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Suruç,suruc,Q2203170,0
+63,Şanlıurfa,sanliurfa,Q388469,Güneydoğu Anadolu,1,Viranşehir,viransehir,Q2430648,0
+64,Uşak,usak,Q483078,Ege,0,Uşak (Merkez),merkez,Q2346605,1
+64,Uşak,usak,Q483078,Ege,0,Banaz,banaz,Q49101138,0
+64,Uşak,usak,Q483078,Ege,0,Eşme,esme,Q2733614,0
+64,Uşak,usak,Q483078,Ege,0,Karahallı,karahalli,Q2198340,0
+64,Uşak,usak,Q483078,Ege,0,Sivaslı,sivasli,Q14358589,0
+64,Uşak,usak,Q483078,Ege,0,Ulubey,ulubey,Q1816898,0
+65,Van,van,Q80550,Doğu Anadolu,1,Bahçesaray,bahcesaray,Q49101082,0
+65,Van,van,Q80550,Doğu Anadolu,1,Başkale,baskale,Q812759,0
+65,Van,van,Q80550,Doğu Anadolu,1,Çaldıran,caldiran,Q2036619,0
+65,Van,van,Q80550,Doğu Anadolu,1,Çatak,catak,Q272667,0
+65,Van,van,Q80550,Doğu Anadolu,1,Edremit,edremit,Q2647150,0
+65,Van,van,Q80550,Doğu Anadolu,1,Erciş,ercis,Q1911586,0
+65,Van,van,Q80550,Doğu Anadolu,1,Gevaş,gevas,Q1004597,0
+65,Van,van,Q80550,Doğu Anadolu,1,Gürpınar,gurpinar,Q2342146,0
+65,Van,van,Q80550,Doğu Anadolu,1,İpekyolu,ipekyolu,Q49110550,0
+65,Van,van,Q80550,Doğu Anadolu,1,Muradiye,muradiye,Q1000878,0
+65,Van,van,Q80550,Doğu Anadolu,1,Özalp,ozalp,Q307726,0
+65,Van,van,Q80550,Doğu Anadolu,1,Saray,saray,Q49108732,0
+65,Van,van,Q80550,Doğu Anadolu,1,Tuşpa,tuspa,Q49109678,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Yozgat (Merkez),merkez,Q2705482,1
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Akdağmadeni,akdagmadeni,Q49100444,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Aydıncık,aydincik,Q2474862,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Boğazlıyan,bogazliyan,Q1869200,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Çandır,candir,Q2367349,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Çayıralan,cayiralan,Q2225384,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Çekerek,cekerek,Q2936772,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Kadışehri,kadisehri,Q1991466,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Saraykent,saraykent,Q2372316,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Sarıkaya,sarikaya,Q2007700,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Şefaatli,sefaatli,Q49110616,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Sorgun,sorgun,Q2595151,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Yenifakılı,yenifakili,Q3306177,0
+66,Yozgat,yozgat,Q75445,İç Anadolu,0,Yerköy,yerkoy,Q2854924,0
+67,Zonguldak,zonguldak,Q219956,Karadeniz,0,Zonguldak (Merkez),merkez,Q14528487,1
+67,Zonguldak,zonguldak,Q219956,Karadeniz,0,Alaplı,alapli,Q118898913,0
+67,Zonguldak,zonguldak,Q219956,Karadeniz,0,Çaycuma,caycuma,Q15961688,0
+67,Zonguldak,zonguldak,Q219956,Karadeniz,0,Devrek,devrek,Q117468494,0
+67,Zonguldak,zonguldak,Q219956,Karadeniz,0,Gökçebey,gokcebey,Q13649767,0
+67,Zonguldak,zonguldak,Q219956,Karadeniz,0,Karadeniz Ereğli,karadeniz_eregli,Q1012887,0
+67,Zonguldak,zonguldak,Q219956,Karadeniz,0,Kilimli,kilimli,Q49105464,0
+67,Zonguldak,zonguldak,Q219956,Karadeniz,0,Kozlu,kozlu,Q49105606,0
+68,Aksaray,aksaray,Q83073,İç Anadolu,0,Aksaray (Merkez),merkez,Q1977993,1
+68,Aksaray,aksaray,Q83073,İç Anadolu,0,Ağaçören,agacoren,Q116730136,0
+68,Aksaray,aksaray,Q83073,İç Anadolu,0,Eskil,eskil,Q49103364,0
+68,Aksaray,aksaray,Q83073,İç Anadolu,0,Gülağaç,gulagac,Q116674327,0
+68,Aksaray,aksaray,Q83073,İç Anadolu,0,Güzelyurt,guzelyurt,Q2303836,0
+68,Aksaray,aksaray,Q83073,İç Anadolu,0,Ortaköy,ortakoy,Q1434794,0
+68,Aksaray,aksaray,Q83073,İç Anadolu,0,Sarıyahşi,sariyahsi,Q116701049,0
+68,Aksaray,aksaray,Q83073,İç Anadolu,0,Sultanhanı,sultanhani,Q116692571,0
+69,Bayburt,bayburt,Q483063,Karadeniz,0,Bayburt (Merkez),merkez,Q2474878,1
+69,Bayburt,bayburt,Q483063,Karadeniz,0,Aydıntepe,aydintepe,Q1828886,0
+69,Bayburt,bayburt,Q483063,Karadeniz,0,Demirözü,demirozu,Q116824765,0
+70,Karaman,karaman,Q482975,İç Anadolu,0,Karaman (Merkez),merkez,Q2625002,1
+70,Karaman,karaman,Q482975,İç Anadolu,0,Ayrancı,ayranci,Q1958426,0
+70,Karaman,karaman,Q482975,İç Anadolu,0,Başyayla,basyayla,Q4040233,0
+70,Karaman,karaman,Q482975,İç Anadolu,0,Ermenek,ermenek,Q2432620,0
+70,Karaman,karaman,Q482975,İç Anadolu,0,Kazımkarabekir,kazimkarabekir,Q1866092,0
+70,Karaman,karaman,Q482975,İç Anadolu,0,Sarıveliler,sariveliler,Q1866949,0
+71,Kırıkkale,kirikkale,Q484392,İç Anadolu,0,Kırıkkale (Merkez),merkez,Q2317097,1
+71,Kırıkkale,kirikkale,Q484392,İç Anadolu,0,Bahşılı,bahsili,Q4668881,0
+71,Kırıkkale,kirikkale,Q484392,İç Anadolu,0,Balışeyh,baliseyh,Q117613008,0
+71,Kırıkkale,kirikkale,Q484392,İç Anadolu,0,Çelebi,celebi,Q2424608,0
+71,Kırıkkale,kirikkale,Q484392,İç Anadolu,0,Delice,delice,Q2499402,0
+71,Kırıkkale,kirikkale,Q484392,İç Anadolu,0,Karakeçili,karakecili,Q1916491,0
+71,Kırıkkale,kirikkale,Q484392,İç Anadolu,0,Keskin,keskin,Q49105431,0
+71,Kırıkkale,kirikkale,Q484392,İç Anadolu,0,Sulakyurt,sulakyurt,Q118875357,0
+71,Kırıkkale,kirikkale,Q484392,İç Anadolu,0,Yahşihan,yahsihan,Q117613001,0
+72,Batman,batman,Q80370,Güneydoğu Anadolu,0,Batman (Merkez),merkez,Q1902897,1
+72,Batman,batman,Q80370,Güneydoğu Anadolu,0,Beşiri,besiri,Q116777002,0
+72,Batman,batman,Q80370,Güneydoğu Anadolu,0,Gercüş,gercus,Q116769263,0
+72,Batman,batman,Q80370,Güneydoğu Anadolu,0,Hasankeyf,hasankeyf,Q2125354,0
+72,Batman,batman,Q80370,Güneydoğu Anadolu,0,Kozluk,kozluk,Q116788602,0
+72,Batman,batman,Q80370,Güneydoğu Anadolu,0,Sason,sason,Q14313280,0
+73,Şırnak,sirnak,Q647378,Güneydoğu Anadolu,0,Şırnak (Merkez),merkez,Q2264974,1
+73,Şırnak,sirnak,Q647378,Güneydoğu Anadolu,0,Beytüşşebap,beytussebap,Q116147978,0
+73,Şırnak,sirnak,Q647378,Güneydoğu Anadolu,0,Cizre,cizre,Q3961214,0
+73,Şırnak,sirnak,Q647378,Güneydoğu Anadolu,0,Güçlükonak,guclukonak,Q116147963,0
+73,Şırnak,sirnak,Q647378,Güneydoğu Anadolu,0,İdil,idil,Q49110525,0
+73,Şırnak,sirnak,Q647378,Güneydoğu Anadolu,0,Silopi,silopi,Q116147973,0
+73,Şırnak,sirnak,Q647378,Güneydoğu Anadolu,0,Uludere,uludere,Q2322386,0
+74,Bartın,bartin,Q83342,Karadeniz,0,Bartın (Merkez),merkez,Q2554791,1
+74,Bartın,bartin,Q83342,Karadeniz,0,Amasra,amasra,Q15960770,0
+74,Bartın,bartin,Q83342,Karadeniz,0,Kurucaşile,kurucasile,Q2238727,0
+74,Bartın,bartin,Q83342,Karadeniz,0,Ulus,ulus,Q14510654,0
+75,Ardahan,ardahan,Q79840,Doğu Anadolu,0,Ardahan (Merkez),merkez,Q1828238,1
+75,Ardahan,ardahan,Q79840,Doğu Anadolu,0,Çıldır,cildir,Q116745151,0
+75,Ardahan,ardahan,Q79840,Doğu Anadolu,0,Damal,damal,Q116756120,0
+75,Ardahan,ardahan,Q79840,Doğu Anadolu,0,Göle,gole,Q116745194,0
+75,Ardahan,ardahan,Q79840,Doğu Anadolu,0,Hanak,hanak,Q116756157,0
+75,Ardahan,ardahan,Q79840,Doğu Anadolu,0,Posof,posof,Q116756252,0
+76,Iğdır,igdir,Q125506,Doğu Anadolu,0,Iğdır (Merkez),merkez,Q2490719,1
+76,Iğdır,igdir,Q125506,Doğu Anadolu,0,Aralık,aralik,Q527626,0
+76,Iğdır,igdir,Q125506,Doğu Anadolu,0,Karakoyunlu,karakoyunlu,Q49105266,0
+76,Iğdır,igdir,Q125506,Doğu Anadolu,0,Tuzluca,tuzluca,Q2693219,0
+77,Yalova,yalova,Q483083,Marmara,0,Yalova (Merkez),merkez,Q1966811,1
+77,Yalova,yalova,Q483083,Marmara,0,Altınova,altinova,Q49100567,0
+77,Yalova,yalova,Q483083,Marmara,0,Armutlu,armutlu,Q2019343,0
+77,Yalova,yalova,Q483083,Marmara,0,Çiftlikköy,ciftlikkoy,Q2286178,0
+77,Yalova,yalova,Q483083,Marmara,0,Çınarcık,cinarcik,Q3104061,0
+77,Yalova,yalova,Q483083,Marmara,0,Termal,termal,Q2670606,0
+78,Karabük,karabuk,Q483168,Karadeniz,0,Karabük (Merkez),merkez,Q2167840,1
+78,Karabük,karabuk,Q483168,Karadeniz,0,Eflani,eflani,Q117542159,0
+78,Karabük,karabuk,Q483168,Karadeniz,0,Eskipazar,eskipazar,Q2317269,0
+78,Karabük,karabuk,Q483168,Karadeniz,0,Ovacık,ovacik,Q3128670,0
+78,Karabük,karabuk,Q483168,Karadeniz,0,Safranbolu,safranbolu,Q2662858,0
+78,Karabük,karabuk,Q483168,Karadeniz,0,Yenice,yenice,Q49110193,0
+79,Kilis,kilis,Q128978,Güneydoğu Anadolu,0,Kilis (Merkez),merkez,Q2468544,1
+79,Kilis,kilis,Q128978,Güneydoğu Anadolu,0,Elbeyli,elbeyli,Q117219217,0
+79,Kilis,kilis,Q128978,Güneydoğu Anadolu,0,Musabeyli,musabeyli,Q117230975,0
+79,Kilis,kilis,Q128978,Güneydoğu Anadolu,0,Polateli,polateli,Q117219221,0
+80,Osmaniye,osmaniye,Q281206,Akdeniz,0,Osmaniye (Merkez),merkez,Q2519013,1
+80,Osmaniye,osmaniye,Q281206,Akdeniz,0,Bahçe,bahce,Q2672796,0
+80,Osmaniye,osmaniye,Q281206,Akdeniz,0,Düziçi,duzici,Q15995620,0
+80,Osmaniye,osmaniye,Q281206,Akdeniz,0,Hasanbeyli,hasanbeyli,Q2218236,0
+80,Osmaniye,osmaniye,Q281206,Akdeniz,0,Kadirli,kadirli,Q2184902,0
+80,Osmaniye,osmaniye,Q281206,Akdeniz,0,Sumbas,sumbas,Q119507897,0
+80,Osmaniye,osmaniye,Q281206,Akdeniz,0,Toprakkale,toprakkale,Q2230001,0
+81,Düzce,duzce,Q432391,Karadeniz,0,Düzce (Merkez),merkez,Q2313103,1
+81,Düzce,duzce,Q432391,Karadeniz,0,Akçakoca,akcakoca,Q117354824,0
+81,Düzce,duzce,Q432391,Karadeniz,0,Çilimli,cilimli,Q117374142,0
+81,Düzce,duzce,Q432391,Karadeniz,0,Cumayeri,cumayeri,Q117354752,0
+81,Düzce,duzce,Q432391,Karadeniz,0,Gölyaka,golyaka,Q117421723,0
+81,Düzce,duzce,Q432391,Karadeniz,0,Gümüşova,gumusova,Q117421718,0
+81,Düzce,duzce,Q432391,Karadeniz,0,Kaynaşlı,kaynasli,Q2116204,0
+81,Düzce,duzce,Q432391,Karadeniz,0,Yığılca,yigilca,Q117421786,0

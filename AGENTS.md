@@ -24,3 +24,17 @@ Her ilçe şu sırayı atlamadan takip eder:
 
 - `02_dogrula.py` onayı almayan hiçbir ilçe `dogrulandi` durumuna geçirilemez.
 - Görsel lisans künyesi (`.meta.json`) bulunmayan hiçbir fotoğraf dergiye eklenemez.
+
+## 5. Teknik Çalıştırma ve Standart İl Üretim Protokolü
+- Terminaldeki TÜM Python komutlarını mutlaka `.\.venv\Scripts\python.exe` ile çalıştır (sistem Python'unu kullanma).
+- Bir il üzerine çalışmaya başlamadan önce şu 3 kaynağı oku:
+  1. `.\.venv\Scripts\python.exe betikler/durum.py --json il <PLAKA>` (resmi ad, slug ve Q-ID listesi)
+  2. `sablonlar/il_ozeti.schema.json`
+  3. `sablonlar/ilce.schema.json`
+- Her il için üretim sırası sabittir:
+  1. `il_ozeti.json` ve tüm ilçe `.json` dosyalarını üret (her oturumda en fazla 5 ilçe; büyük illerde partiler halinde ilerle).
+  2. `.\.venv\Scripts\python.exe betikler/02_dogrula.py --plaka <PLAKA> --guncelle --kati` çalıştır; tek bir hata veya klişe kalmayana kadar düzelt.
+  3. `.\.venv\Scripts\python.exe betikler/03_gorsel_cek.py --plaka <PLAKA> --yenile --guncelle` ve `.\.venv\Scripts\python.exe betikler/04_gorsel_isle.py --plaka <PLAKA> --yenile` çalıştır.
+  4. `iller/<PLAKA>_<slug>/gorseller/islenmis/*.jpg` görsellerini incele; konu dışı, filigranlı, harita veya hatalı mekan görseli varsa raporla. Onaylı ilçeleri `durum.py guncelle` ile `gorsel_onayli` yap.
+  5. `.\.venv\Scripts\python.exe betikler/05_derle.py --plaka <PLAKA> --guncelle` ile HTML ve PDF üret.
+  6. `.\.venv\Scripts\python.exe betikler/06_pdf_denetle.py --plaka <PLAKA> --onizleme --guncelle` ile otomatik QA yap ve `cikti/qa_onizleme/*.png` sayfalarını görsel taşma/hizalama açısından kontrol et.

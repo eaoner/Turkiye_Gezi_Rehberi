@@ -1,0 +1,87 @@
+{
+  "plaka": "69",
+  "il_adi": "Bayburt",
+  "il_slug": "bayburt",
+  "il_qid": "Q483063",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Çoruh'un Kıyısında Kadim Taşlar ve Çağdaş Sanat",
+  "kapak_alt_baslik": "Tarihi İpek Yolu güzergâhında yükselen kaleler, yer altı şehirleri ve bozkırın ortasında yeşeren çağdaş kültür mirası.",
+  "kapak_gorsel_sorgulari": [
+    "Bayburt Kalesi",
+    "Baksı Müzesi Bayraktar",
+    "Aydıntepe Yeraltı Şehri",
+    "Çoruh Nehri Bayburt"
+  ],
+  "editoryal_giris": "Doğu Karadeniz'in sarp dağ sıraları ile Doğu Anadolu'nun yüksek platoları arasında doğal bir geçit oluşturan Bayburt, binlerce yıllık İpek Yolu kervanlarının ayak izlerini taşıyan köklü bir yerleşim merkezidir. Çoruh Nehri'nin ikiye böldüğü bu kadim vadi, sarp kayalıklar üzerine kurulmuş Çinimaçin Kalesi'nden Dede Korkut hikâyelerine uzanan zengin anlatı geleneğiyle Anadolu'nun en yalın ve özgün kültür havzalarından birine ev sahipliği yapar.\n\nKentin coğrafi kimliği, derin kaya oyma yerleşimleri ve serin bozkır yaylalarıyla şekillenirken kırsal kesimdeki çağdaş sanat atılımları şehre özgün bir vizyon kazandırmıştır. Bayburt; sarp vadileri, tarihi taş yapıları, soğuk pınarları ve kadim taş işçiliği geleneğiyle Karadeniz'in ardındaki dingin dünyayı keşfetmek isteyen yolculara derinlikli bir rota sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Doğu Karadeniz ile Doğu Anadolu geçiş kuşağında yer alır. Sert karasal iklim hâkim olup kışlar soğuk ve karlı, yazlar kurak ve ılımandır. Çoruh Vadisi mikroklima etkisi yaratır.",
+    "en_iyi_mevsim": "Doğal alanları ve yaylaları rahatça gezmek için haziran başından eylül sonuna kadar olan yaz dönemi en elverişli zamandır.",
+    "ulasim_mantigi": "Erzurum, Trabzon ve Gümüşhane karayolu bağlantılarıyla ulaşılır. En yakın havalimanları Erzurum ve Trabzon üzerinden karayoluyla aktarma sağlar.",
+    "one_cikan_kimlik": [
+      "İpek Yolu Mirası",
+      "Çoruh Nehri Vadisi",
+      "Kaya Mimarisi ve Yer Altı Şehri",
+      "Baksı Çağdaş Sanat Müzesi"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Çoruh Kıyısı",
+      "duraklar": [
+        "Bayburt Kalesi",
+        "Ulu Camii",
+        "Yakutiye Camii",
+        "Çoruh Nehri Kıyısı"
+      ],
+      "aciklama": "Güne sarp kayalıklar üzerinde kenti selamlayan Çinimaçin Kalesi'ni inceleyerek başlayın. Ardından Selçuklu mirası Ulu Camii ve Ferrahşad Bey Camii'ni ziyaret edip nehir kenarındaki tarihi taş dokuyu keşfedin."
+    },
+    {
+      "gun": 2,
+      "baslik": "Yer Altı Mirası ve Doğa Kaçamağı",
+      "duraklar": [
+        "Aydıntepe Yeraltı Şehri",
+        "Sırakayalar Şelalesi",
+        "Helva Köyü Buz Mağarası"
+      ],
+      "aciklama": "Tüf kayalara oyulmuş galerileriyle Aydıntepe Yeraltı Şehri'ni adımlayın. Öğleden sonra serin suları ve vadi manzarasıyla öne çıkan Sırakayalar Şelalesi ile Helva Köyü Buz Mağarası'nın doğal jeolojik oluşumlarını inceleyin."
+    },
+    {
+      "gun": 3,
+      "baslik": "Çağdaş Sanat ve Destanlar Vadisi",
+      "duraklar": [
+        "Baksı Müzesi",
+        "Masat Köyü Dede Korkut Türbesi",
+        "Kop Dağı Geçidi ve Şehitliği"
+      ],
+      "aciklama": "Bayraktar Köyü sırtlarında geleneksel el sanatları ile modern sanatı buluşturan Baksı Müzesi'ni gezin. Dönüşte Masat Köyü'ndeki Dede Korkut Türbesi'ni ve tarihi savunma hattı Kop Dağı Şehitliği'ni ziyaret ederek rotayı tamamlayın."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Galacoş",
+      "aciklama": "Doğranmış bayat ekmeklerin üzerine pişmiş mercimek, kıymalı soğanlı harç ve süzme yoğurt eklenip eritilmiş tereyağı gezdirilerek sunulan geleneksel sıcak yemek."
+    },
+    {
+      "ad": "Lor Dolması",
+      "aciklama": "Haşlanmış pazı yapraklarına taze lor peyniri, bulgur ve kaymak harcının sarılması ve fırında pişirilmesiyle yapılan yöresel lezzet."
+    },
+    {
+      "ad": "Tatlı Çorba",
+      "aciklama": "Kuşburnu suyu, aşurelik buğday, kuru incir, kuru kayısı ve cevizle pişirilen, özellikle bayram ve davetlerde ikram edilen soğuk tatlı aşı."
+    },
+    {
+      "ad": "Bayburt Ketesi",
+      "aciklama": "Mayalı hamurun tereyağı ile katlanıp içine kavrulmuş unlu harç konularak taş fırınlarda altın sarısı kıvama gelene kadar pişirilen hamur işi."
+    },
+    {
+      "ad": "Ekşi Lahana",
+      "aciklama": "Salamura beyaz lahana, bulgur ve parça etin ağır ateşte birlikte pişirilmesiyle hazırlanan karakteristik kış yemeği."
+    },
+    {
+      "ad": "Ziron",
+      "aciklama": "Rulo yapılıp dilimlenen yufkaların tepsiye dizilip fırınlanması, et suyu, sarmısaklı yoğurt ve tereyağlı sosla buluşturulmasıyla yapılan hamur yemeği."
+    }
+  ],
+  "editoryal_not": "Bayburt yüksek rakımı nedeniyle kış aylarını oldukça sert geçirir. Gezi planınızı ilkbahar sonu veya yaz aylarına denk getirmek, hem yüksek yaylalara hem de Çoruh vadisi boyunca uzanan kırsal müzelere ulaşımı kolaylaştıracaktır."
+}

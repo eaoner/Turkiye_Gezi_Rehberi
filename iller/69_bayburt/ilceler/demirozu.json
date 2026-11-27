@@ -1,0 +1,64 @@
+{
+  "plaka": "69",
+  "il_adi": "Bayburt",
+  "ilce_adi": "Demirözü",
+  "ilce_slug": "demirozu",
+  "ilce_qid": "Q116824765",
+  "spot": "Lori Çayı vadisinde yükselen Demirözü; geleneksel mimariyi yaşatan müzeleri, geniş baraj gölü kıyısındaki dinlenme alanları ve köklü Akkoyunlu mirasıyla Bayburt'un güney kapısıdır.",
+  "genel_bakis": "Demirözü, Bayburt havzasının güney kesiminde, Lori Deresi etrafında şekillenen verimli tarım arazileri ve yüksek yaylalarla çevrili bir yerleşimdir. Tarih boyunca Doğu Anadolu ile Karadeniz arasındaki geçiş güzergâhında yer alan ilçe, Akkoyunlu ve Osmanlı dönemlerine uzanan mimari kalıntıları, geleneksel taş işçiliği ve kırsal kültür mirasıyla özgün bir kimlik sunar. İlçenin eski adı Kısanta olup, merkez yerleşimi geniş bir ova düzlüğünde konumlanır.\n\nSon yıllarda Lori Çayı üzerinde oluşturulan geniş baraj gölü ve çevresindeki rekreasyon sahaları, Demirözü'nü doğa yürüyüşleri, göl manzaralı dinlenme alanları ve su sporları açısından önemli bir çekim noktasına dönüştürmüştür. Beşpınar köyündeki geleneksel yaşamı belgeleyen uluslararası ödüllü etnografya müzesi, sarıçam korularıyla kaplı Yakupabdal Tabiat Parkı ve Gökçedere beldesindeki asırlık taş külliye, ilçenin çok yönlü kültürel zenginliğini ortaya koyar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kenan Yavuz Etnografya Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Beşpınar köyünde yer alan ve uluslararası müze ödüllerine sahip olan yapı kompleksi, bölgenin geleneksel taş ve ahşap mimarisini, tarım aletlerini ve unutulmaya yüz tutmuş kırsal yaşam kültürünü özgün bir doku içinde sergiler.",
+      "gorsel_arama_terimi": "Kenan Yavuz Etnografya Müzesi Bayburt",
+      "wikidata_qid": "Q118955949"
+    },
+    {
+      "ad": "Demirözü Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Lori Çayı üzerine kurulan ve geniş bir su aynası oluşturan baraj gölü, çevresindeki yürüyüş yolları, seyir noktaları, tekne gezintileri ve su sporları imkânlarıyla bölgenin önde gelen açık hava rekreasyon alanlarındandır.",
+      "gorsel_arama_terimi": "Demirözü Barajı Bayburt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ferahşad Bey Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gökçedere beldesinde Akkoyunlu emiri Ferahşad Bey tarafından 1517 yılında yaptırılan külliye; tek kubbeli kesme taş camisi, medresesi, hanı ve hamamıyla erken dönem taş işçiliğinin bölgedeki en anıtsal örneklerindendir.",
+      "gorsel_arama_terimi": "Ferahşad Bey Camii Gökçedere",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yakupabdal Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Demirözü sınırlarındaki yüksek rakımlı yayla sahasında yer alan park; sarıçam orman dokusu, göleti, yürüyüş patikaları ve zengin bitki örtüsüyle doğa yürüyüşü ve fotoğraf meraklıları için huzurlu bir mola noktasıdır.",
+      "gorsel_arama_terimi": "Yakupabdal Tabiat Parkı Demirözü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Galacoş",
+      "aciklama": "Kurutulmuş süzme yoğurt (süzme süzek) veya kurut ile pişirilen mercimek, soğan ve dana kıymasının bayat tandır ekmekleri üzerine dökülüp tereyağıyla buluşturulmasıyla hazırlanan köklü bir yöresel yemektir."
+    },
+    {
+      "ad": "Tatlı Çorba",
+      "aciklama": "Aşurelik buğday, kurutulmuş meyveler, kuşburnu suyu ve fındık taneleriyle pişirilen, özellikle davet ve bayram sofralarında yer alan soğuk tüketilen geleneksel bir lezzettir."
+    },
+    {
+      "ad": "Lor Dolması",
+      "aciklama": "Taze evelik otu yapraklarına taze lor peyniri ve bulgur harcının sarılması ve fırında kaymak ilavesiyle nar gibi kızartılmasıyla hazırlanan özgün bir fırın yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları (haziran-eylül arası), yaylaların yeşerdiği ve baraj gölü çevresindeki açık hava etkinliklerinin en verimli gerçekleştiği dönemdir.",
+    "ulasim_notu": "Bayburt il merkezine yaklaşık 32 kilometre mesafede bulunan ilçeye kara yoluyla ve merkezden kalkan düzenli minibüs seferleriyle Lori Vadisi takip edilerek kolayca ulaşılır.",
+    "kulturel_ipucu": "Beşpınar köyündeki etnografya müzesinde sergilenen tandır kültürü, değirmen ve çörten mimarisini incelemek yörenin kırsal belleğini kavramak için önemlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Demirözü Barajı Bayburt",
+    "Kenan Yavuz Etnografya Müzesi",
+    "Ferahşad Bey Camii Gökçedere",
+    "Yakupabdal Tabiat Parkı"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "plaka": "69",
+  "il_adi": "Bayburt",
+  "ilce_adi": "Bayburt (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2474878",
+  "spot": "Çoruh Nehri'nin serin sularıyla hayat bulan ilçe merkezi, kadim taş kalesi, asırlık camileri ve bozkırın ortasında yükselen çağdaş sanat müzeleriyle Doğu Karadeniz'in en özgün kültür duraklarından biridir.",
+  "genel_bakis": "Doğu Karadeniz dağ silsileleri ile Doğu Anadolu'nun yüksek platoları arasında stratejik bir geçit oluşturan Bayburt ilçe merkezi, binlerce yıllık İpek Yolu güzergâhının kilit duraklarından biri olarak tarihte önemli bir yer edinmiştir. Çoruh Nehri'nin iki yakasına kurulan yerleşim, sarp kayalıklar üzerine inşa edilmiş heybetli kalesi ve geleneksel taş mimarisiyle şekillenir. Dede Korkut destanlarının izlerini taşıyan bu coğrafya, köklü geçmişi ve dingin kentsel ritmiyle ziyaretçilerine geçmişin izlerini doğrudan hissettirir.\n\nİlçe sınırları, yalnızca şehir merkezindeki anıtsal yapılarla değil, kırsal köylerde yeşeren uluslararası sanat atılımlarıyla da dikkat çeker. Bayraktar Köyü'nde geleneksel zanaat ile çağdaş sanatı buluşturan müze yerleşkesi, bölgenin kültürel vizyonunu küresel ölçeğe taşır. Sarp vadiler, kireç taşı kayalıkları, soğuk su pınarları ve kadim taş işçiliği geleneği, Bayburt merkezini sakin ve derinlikli bir gezi noktası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bayburt Kalesi (Çinimaçin)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kenti yüksek bir tepe üzerinden kuşatan kale, mor ve firuze renkli çinileri sebebiyle tarihte Çinimaçin adıyla anılmıştır. Selçuklu ve Osmanlı dönemlerinde onarılan surlar, geniş bir kent manzarası sunar.",
+      "gorsel_arama_terimi": "Bayburt Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Baksı Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Bayraktar Köyü tepelerinde kurulan çağdaş sanat müzesi, modern sergileri ve geleneksel el sanatlarını harmanlayarak kırsal alanda özgün bir kültür vahası oluşturur.",
+      "gorsel_arama_terimi": "Baksi Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bayburt Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Anadolu Selçuklu döneminde inşa edilen ibadethane, ahşap direkli iç mekân yapısı, çinili minaresi ve özenli taş işçiliğiyle kentin önemli dini anıtları arasında yer alır.",
+      "gorsel_arama_terimi": "Bayburt Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ferrahşad Bey Camii (Yakutiye)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Akkoyunlu dönemine ait olan ve kesme taş mimarisiyle dikkat çeken külliye yapısı, medrese ve türbe birimleriyle dönemin zengin taş işçiliğini günümüze aktarır.",
+      "gorsel_arama_terimi": "Ferrahşad Bey Camii Bayburt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sırakayalar Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine bağlı Sırakayalar Köyü girişinde sarp kanyon vadisinden dökülen şelale, çevresindeki soğuk pınarları ve zengin bitki örtüsüyle ferahlatıcı bir mola noktasıdır.",
+      "gorsel_arama_terimi": "Sirakayalar Selalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Galacoş",
+      "aciklama": "Küp doğranmış bayat ekmeklerin üzerine pişmiş mercimek, kıymalı harç ve süzme yoğurt dökülüp eritilmiş tereyağı gezdirilerek hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Lor Dolması",
+      "aciklama": "Haşlanmış taze pazı yapraklarına taze lor peyniri, bulgur ve kaymak harcının sarılarak fırında pişirilmesiyle yapılan yöresel yemek."
+    },
+    {
+      "ad": "Tatlı Çorba",
+      "aciklama": "Kuşburnu suyu, aşurelik buğday, kuru incir, kayısı ve cevizle hazırlanan, yöreye özgü soğuk içilen tatlı aşı."
+    },
+    {
+      "ad": "Bayburt Ketesi",
+      "aciklama": "Kat kat açılan mayalı hamurun arasına tereyağı ve kavrulmuş un konularak taş fırınlarda pişirilen tescilli hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve sert karasal iklim nedeniyle bölgeyi keşfetmek için haziran başından eylül sonuna kadar olan yaz ayları en uygun zamandır.",
+    "ulasim_notu": "İlçe merkezine Erzurum, Erzincan ve Gümüşhane karayolları üzerinden düzenli otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Dede Korkut anlatı geleneği ve yerel ehram dokuma sanatı, ilçenin yaşayan en kıymetli somut olmayan kültürel miras unsurlarındandır."
+  },
+  "gorsel_arama_terimleri": [
+    "Bayburt Kalesi",
+    "Baksi Müzesi",
+    "Bayburt Ulu Camii",
+    "Coruh Nehri Bayburt"
+  ]
+}

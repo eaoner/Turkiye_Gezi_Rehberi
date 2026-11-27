@@ -1,0 +1,57 @@
+{
+  "plaka": "69",
+  "il_adi": "Bayburt",
+  "ilce_adi": "Aydıntepe",
+  "ilce_slug": "aydintepe",
+  "ilce_qid": "Q1828886",
+  "spot": "Doğu Karadeniz dağlarının güney yamaçlarında yer alan Aydıntepe, kayalara oyulmuş bin yıllık yeraltı sığınakları ve Soğanlı Dağları eteklerindeki yüksek rakımlı yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Bayburt Ovası'nın kuzeyinde, Soğanlı Dağları silsilesinin eteklerinde kurulan Aydıntepe, tarih boyunca Karadeniz kıyıları ile Doğu Anadolu yaylalarını birbirine bağlayan dağ geçitlerinin güney eşiğinde yer almıştır. Eski adıyla Hart olarak anılan yerleşim, volkanik tüf anakayanın oluşturduğu korunaklı coğrafyası sayesinde erken dönemlerden itibaren savunma ve iskân merkezi işlevi görmüştür. Yöre, sert karasal iklim ile Doğu Karadeniz dağ kuşağının serin yayla iklimi arasında belirgin bir geçiş kuşağı sunar.\n\nİlçenin kültürel kimliği, yerin metrelerce altına kazılmış tüf kaya galerilerinden Soğanlı Dağları'nın iki bin metreyi aşan doruklarına kadar uzanan zengin bir miras üzerine kuruludur. Tarım ve kadim yaylacılık geleneklerini günümüzde de sürdüren Aydıntepe, zengin bitki örtüsüne sahip yüksek otlakları, pınarları, taş mimarili köy dokusu ve geleneksel fırınlarda hazırlanan hamur işi mutfağıyla Bayburt coğrafyasının özgün duraklarından birini temsil eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aydıntepe Yeraltı Şehri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yüzeyin birkaç metre altında tüf anakayanın oyulmasıyla oluşturulan yeraltı şehri; tonozlu odaları, birbirine bağlanan dar galerileri, havalandırma bacaları ve su kanallarıyla bölgenin en önemli savunma ve sığınak yapılarından biridir.",
+      "gorsel_arama_terimi": "Aydıntepe Yeraltı Şehri Bayburt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aydıntepe Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Soğanlı Dağları eteklerinde yaklaşık iki bin dört yüz metre rakımda uzanan yayla, geniş çayırları, kaynak suları ve geleneksel yaylacılık kültürüyle Doğu Karadeniz dağ silsilesinin zengin florasını barındırır.",
+      "gorsel_arama_terimi": "Aydıntepe Yaylası Bayburt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aydıntepe Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kemer Dağı eteklerinde dağ derelerinin birleştiği çanakta yer alan gölet, çevresindeki yamaçlar, su yüzeyine yansıyan dağ manzaraları ve sulak alan ekosistemiyle ilçenin önemli dinlenme duraklarındandır.",
+      "gorsel_arama_terimi": "Aydıntepe Göleti Bayburt",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Galacoş",
+      "aciklama": "Kurutulmuş süzme yoğurdun suyla ezilmesiyle hazırlanan sıcak sosa bayat ekmeklerin doğranması, üzerine kavrulmuş soğan, kıyma ve kızdırılmış tereyağı dökülmesiyle yapılan geleneksel yemek."
+    },
+    {
+      "ad": "Lor Dolması",
+      "aciklama": "Taze pazı yapraklarına taze lor peyniri ve bulgur harcının sarılarak fırınlanması ve üzerine eritilmiş tereyağı gezdirilmesiyle pişirilen yöresel lezzet."
+    },
+    {
+      "ad": "Bayburt Ketesi",
+      "aciklama": "Katı yağ ile açılan mayalı yufkaların un ve tereyağıyla kavrulmuş iç harçla doldurularak fırında altın sarısı renginde pişirildiği hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek dağ yollarının açık olduğu, yaylaların canlandığı ve yeraltı galerilerinin serin kaldığı haziran başından eylül sonuna kadar olan yaz ve erken sonbahar dönemi.",
+    "ulasim_notu": "Bayburt il merkezinden kuzey yönünde yaklaşık yirmi beş kilometrelik asfalt karayoluyla doğrudan ulaşım sağlanır; yayla kesimlerine geçişlerde yüksek araçlar tercih edilmelidir.",
+    "kulturel_ipucu": "İlçe merkezindeki yeraltı galerilerini gezerken zemin yapısı nedeniyle kaymayan ayakkabılar giyilmesi ve yayla şenlikleri dönemindeki ortak imece kültürüne özen gösterilmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Aydıntepe Yeraltı Şehri",
+    "Aydıntepe Yaylası",
+    "Aydıntepe Bayburt",
+    "Soğanlı Dağları Bayburt"
+  ]
+}

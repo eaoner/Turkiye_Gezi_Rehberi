@@ -1,0 +1,57 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Kocaali",
+  "ilce_slug": "kocaali",
+  "ilce_qid": "Q2955697",
+  "spot": "Karadeniz kıyısındaki geniş kumsalları, Maden Deresi kanyonu ve fındık bahçeleriyle Sakarya'nın kuzeydoğu sahil kapısı.",
+  "genel_bakis": "Kocaali, Sakarya ilinin kuzeydoğusunda, Karadeniz kıyı şeridinde konumlanan ve zengin kıyı ekosistemine sahip bir sahil ilçesidir. Doğuda Düzce'nin Akçakoca ilçesi, batıda Karasu ve güneyde Hendek ile komşu olan yerleşim, Karadeniz ikliminin getirdiği nemli hava ve zengin bitki örtüsüyle şekillenmiştir. İlçenin ekonomisi ve gündelik yaşam kültürü büyük oranda fındık tarımına ve kıyı balıkçılığına dayanır. Yıl boyunca yeşil kalan tepeleri, Karadeniz boyunca uzanan geniş kumsal şeridi ve temiz su kaynaklarıyla bölgenin kıyı dokusunu temsil eder.\n\nİlçenin doğal coğrafyası, Karadeniz kıyısından güneye doğru yükselen Çam Dağı eteklerine kadar uzanır. Maden Deresi'nin doğu kolları ve vadi tabanları zengin orman dokusunu oluşturur. Karadeniz sahil yolu güzergahında yer alan Kocaali, sakin sahil yerleşimleri, sahil kumulları ve kanyon florası ile doğa yürüyüşleri ve deniz kıyısı rotaları için elverişli bir güzergah niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kocaali Sahili ve Kumulları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karadeniz boyunca uzanan geniş sahil şeridi, doğal kumul yapısı ve endemik kum zambağı habitatıyla ilçenin en belirgin kıyı alanını oluşturur. Uzun sahil bandı deniz yürüyüşleri ve kıyı gözlemi için uygundur.",
+      "gorsel_arama_terimi": "Kocaali Sahili Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Maden Deresi Kocaali Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karasu ve Kocaali sınırları boyunca uzanan vadi, kayın ve kestane ağaçlarıyla çevrili yürüyüş parkurları ve tarihi maden galerilerinin izlerini barındıran kanyon yapısıyla bilinir.",
+      "gorsel_arama_terimi": "Maden Deresi Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çam Dağı Ormanları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kocaali ile Hendek arasında uzanan yükseltiler, zengin kestane ve gürgen ormanları içerir. Doğa yürüyüşü rotaları ve yüksek noktalardan Karadeniz kıyılarını izleme olanağı sunar.",
+      "gorsel_arama_terimi": "Cam Dagi Sakarya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kocaali Fındığı",
+      "aciklama": "İlçenin verimli yamaçlarında yetiştirilen yüksek yağ oranına ve aromaya sahip yağlı tombul fındık."
+    },
+    {
+      "ad": "Melengüçceği Tatlısı",
+      "aciklama": "Bölgeye özgü manda kaymağı ve ceviz içi kullanılarak hazırlanan, şerbetle sunulan geleneksel bir hamur tatlısı."
+    },
+    {
+      "ad": "Karadeniz Mezgit ve Barbun Buğulama",
+      "aciklama": "Kocaali balıkçı barınaklarından sağlanan taze deniz balıklarının mevsim sebzeleriyle fırınlanmasıyla yapılan geleneksel balık yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı şeridi ve doğa gezileri için haziran ile eylül ayları arasındaki dönem en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "Adapazarı merkezine yaklaşık 70 kilometre mesafededir; D010 Karadeniz Sahil Yolu üzerinden kara yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Ağustos ayındaki fındık hasadı dönemi ilçenin en hareketli dönemidir; kıyı kumullarında yetişen koruma altındaki kum zambaklarına zarar verilmemelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kocaali Sahili Sakarya",
+    "Maden Deresi Sakarya",
+    "Kocaali Sakarya",
+    "Cam Dagi Sakarya"
+  ]
+}

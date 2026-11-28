@@ -1,0 +1,86 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "il_slug": "sakarya",
+  "il_qid": "Q83069",
+  "bolge": "Marmara",
+  "kapak_baslik": "Nehrin, Göllerin ve Kadim Konakların Buluşması",
+  "kapak_alt_baslik": "Marmara'nın doğusunda nehir deltalarından tarihi Osmanlı yerleşimlerine uzanan tabiat ve kültür rotası",
+  "kapak_gorsel_sorgulari": [
+    "Justinianus Bridge",
+    "Tarakli houses",
+    "Sapanca Lake"
+  ],
+  "editoryal_giris": "Marmara Bölgesi'nin doğusunda yer alan Sakarya, Sakarya Nehri'nin suladığı bereketli ovaları, yemyeşil platoları ve Karadeniz kıyılarına uzanan kıyı çizgisiyle dikkat çeker. Doğal zenginlikleri kadar zengin bir kültürel geçmişe de sahip olan şehir, Geç Roma ve Bizans devirlerinden günümüze ulaşan anıtsal Justinianus Köprüsü'nden Osmanlı sivil mimarisinin özgün örneklerini koruyan Taraklı evlerine uzanan köklü bir tarihsel birikimi barındırır. Farklı coğrafyalardan gelen toplulukların yüzyıllar boyunca harmanlandığı kültürel doku, şehrin hem sosyal yapısını hem de zengin mutfak mirasını şekillendirmiştir.\n\nSapanca Gölü'nün dingin su yüzeyi, Acarlar Longozu'nun zengin ekosistemi ve Maden Deresi'nin dik kanyonları, şehri doğa tutkunları için önemli bir cazibe merkezi haline getirir. Geyve boğazının bağları ve meyve bahçeleri, Adapazarı Ovası'nın verimli tarım alanlarıyla bütünleşir. Karadeniz kıyısındaki Karasu ve Kocaali sahillerinden Samanlı Dağları'nın yaylalarına kadar uzanan bu geniş coğrafya, hem sakin doğa molaları hem de anıtsal kültür durakları sunan çok yönlü bir seyahat rotası oluşturur.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Marmara ve Karadeniz iklim geçiş kuşağında yer alan il, kuzeyde Karadeniz kıyıları, güneyde Samanlı Dağları ve verimli Adapazarı Ovası ile şekillenir.",
+    "en_iyi_mevsim": "İlkbahar ve sonbahar ayları, göl çevresi ve yayla yürüyüşleri için en uygun hava koşullarını sunar.",
+    "ulasim_mantigi": "İstanbul ve Ankara aksındaki otoyol ve yüksek hızlı tren bağlantılarıyla merkezi ilçelere ve Sapanca'ya ulaşım kolaydır.",
+    "one_cikan_kimlik": [
+      "Sapanca Gölü ve Kıyı Hattı",
+      "Justinianus Köprüsü",
+      "Taraklı Osmanlı Konakları",
+      "Acarlar Longozu"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Sapanca Gölü ve Kent Merkezi Kültür Mirası",
+      "duraklar": [
+        "Sapanca Gölü",
+        "Justinianus Köprüsü",
+        "Sakarya Müzesi",
+        "Orhan Gazi Camii",
+        "Poyrazlar Gölü Tabiat Parkı"
+      ],
+      "aciklama": "Günün ilk saatlerinde Sapanca Gölü kıyısında yürüyüş yapın. Ardından Serdivan'da yer alan Geç Roma dönemi anıtı Justinianus Köprüsü'nü inceleyin. Adapazarı merkezinde Atatürk'ün konakladığı Sakarya Müzesi ve tarihi Orhan Gazi Camii'ni gezdikten sonra günü Poyrazlar Gölü Tabiat Parkı'nda tamamlayın."
+    },
+    {
+      "gun": 2,
+      "baslik": "Doğançay Vadisi ve Taraklı'nın Tarihi Sokakları",
+      "duraklar": [
+        "Doğançay Şelalesi",
+        "Geyve Boğazı",
+        "Taraklı Tarihi Evleri",
+        "Yunus Paşa Camii",
+        "Karagöl Yaylası"
+      ],
+      "aciklama": "Güne Geyve sınırlarında orman dokusu içinden akan Doğançay Şelalesi ile başlayın. İpek Yolu üzerindeki tarihi Taraklı ilçesine geçerek Osmanlı sivil mimarisini yansıtan ahşap konakları ve Mimar Sinan eseri Yunus Paşa Camii'ni keşfedin. Günün son durağında Karagöl Yaylası'nın serin havasını soluyun."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kuzey Kıyıları ve Subasar Orman Ekosistemi",
+      "duraklar": [
+        "Acarlar Longozu",
+        "Maden Deresi",
+        "Karasu Sahili",
+        "Sakarya Nehri Ağzı"
+      ],
+      "aciklama": "Günün erken vaktinde Türkiye'nin önemli tek parça subasar ormanlarından biri olan Acarlar Longozu'nu ahşap yürüyüş yollarından gözlemleyin. Maden Deresi boyunca uzanan kanyon yolunu yürüyüp ardından Sakarya Nehri'nin Karadeniz'e döküldüğü Yenimahalle mevkisinde nehir ve deniz buluşmasına tanıklık edin."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Adapazarı Islama Köftesi",
+      "aciklama": "Kemik suyu ve kırmızı toz biberle hazırlanan sosa batırılarak ızgarada kızartılan ekmek dilimleri üzerinde servis edilen köfte çeşididir."
+    },
+    {
+      "ad": "Adapazarı Kabak Tatlısı",
+      "aciklama": "Yörede yetişen kestane kabağının fırınlanıp üzerine bol tahin ve dövülmüş ceviz içi serpilmesiyle hazırlanan geleneksel tatlıdır."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Dövülmüş buğday ve etin uzun süre pişirilip üzerine kaymak tortusundan elde edilen yöresel dartı sosunun gezdirilmesiyle yapılır."
+    },
+    {
+      "ad": "Taraklı Uhut Tatlısı",
+      "aciklama": "Çimlendirilmiş buğday şırasının hiçbir ilave şeker katılmadan saatlerce kaynatılmasıyla üretilen geleneksel bir lezzettir."
+    },
+    {
+      "ad": "Çerkez Peyniri",
+      "aciklama": "Yörede yaşayan Kafkas göçmenlerinin geleneksel yöntemlerle mayalayıp bazen fümeler halinde hazırladığı tuzlu sert peynirdir."
+    }
+  ],
+  "editoryal_not": "Acarlar Longozu ve Maden Deresi rotalarında mevsimsel yağışlar zemin koşullarını etkileyebileceğinden kaydırmaz tabanlı yürüyüş ayakkabıları tercih edilmelidir. Taraklı ve yaylalar kış aylarında sert soğuklar alabildiğinden bahar dönemleri keşif için idealdir."
+}

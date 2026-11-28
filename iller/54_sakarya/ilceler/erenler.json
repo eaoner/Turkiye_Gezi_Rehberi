@@ -1,0 +1,55 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Erenler",
+  "ilce_slug": "erenler",
+  "ilce_qid": "Q6044732",
+  "spot": "Sakarya Nehri kıyısında yükselen Erenler Tepesi ve asırlık manevi duraklarıyla Sakarya'nın kadim geçiş kapısı.",
+  "genel_bakis": "Erenler, Sakarya Nehri'nin bereketli havzasında yer alan ve Adapazarı Ovası ile doğrudan bütünleşen köklü bir yerleşim merkezidir. İlçe, adını yamaçlarında Sakar Baba Türbesi'nin bulunduğu Erenler Tepesi'nden ve bölgeye yerleşen dervişlerin manevi mirasından alır. Tarih boyunca doğu ile batıyı bağlayan ana ulaşım güzergahlarının üzerinde bulunan ilçe, hem Osmanlı döneminden kalan mimari izleri hem de nehir kıyısındaki geniş dinlenme sahalarını bünyesinde barındırır.\n\nGünümüzde Sakarya Nehri kıyı boyunca uzanan rekreasyon alanları, geniş yeşil parkları ve yerel kültürü yaşatan mahalleleriyle dikkat çeken ilçe, sakin bir rota sunar. Büyükesence bölgesindeki tarihi ibadethaneler ve Sakarya Park sahası, doğayla iç içe dinlenme olanaklarıyla il merkezinin hemen yanı başında kültürel bir keşif fırsatı sağlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sakar Baba Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erenler Tepesi yamaçlarında yer alan türbe, nehre ve şehre adını verdiği rivayet edilen Sakar Baba'nın manevi hatırasını taşır. Tepe üzerinden Adapazarı Ovası manzarası izlenebilir.",
+      "gorsel_arama_terimi": "Sakar Baba Türbesi Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sakarya Park",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sakarya Nehri kıyı şeridinde yer alan geniş dinlenme alanı; kıyı yürüyüş parkurları, amfi tiyatro alanı, su değirmeni maketi ve nehir manzaralı yeşil alanlarıyla ilçenin açık hava merkezidir.",
+      "gorsel_arama_terimi": "Sakarya Park Sakarya Nehri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Büyükesence Orhan Gazi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken Osmanlı dönemine uzanan geçmişiyle bilinen tarihi ibadethane, asırlık ahşap işçiliği ve geleneksel mimari unsurlarıyla bölgedeki kırsal mirasın önemli bir örneğidir.",
+      "gorsel_arama_terimi": "Büyükesence Camii Erenler Sakarya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Islama Köfte",
+      "aciklama": "Kemik suyu ve toz kırmızı biberli sosla ıslatılıp ızgara edilen ekmek dilimleri eşliğinde sunulan yöresel lezzet."
+    },
+    {
+      "ad": "Kabak Tatlısı",
+      "aciklama": "Bölgenin coğrafi işaretli bal kabağından fırınlanarak hazırlanan, ceviz içi ve kaymakla tamamlanan tatlı."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Kaynatılan sütün tortusundan elde edilen dartı sosuyla tatlandırılan, buğday ve etle dövülen geleneksel düğün yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları nehir kenarında yürüyüş yapmak ve çevre parkları gezmek için en elverişli dönemdir.",
+    "ulasim_notu": "İlçe merkezine Adapazarı şehir merkezinden kalkan belediye otobüsleri ve minibüs hatlarıyla kısa sürede ulaşılabilir.",
+    "kulturel_ipucu": "Erenler Tepesi'ne çıkıldığında ovaya yayılan tarım arazileri ve Sakarya Nehri'nin menderesleri panoramik olarak izlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sakarya Nehri Erenler",
+    "Sakarya Park Erenler"
+  ]
+}

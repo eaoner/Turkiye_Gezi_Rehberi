@@ -1,0 +1,64 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Karasu",
+  "ilce_slug": "karasu",
+  "ilce_qid": "Q2191303",
+  "spot": "Sakarya Nehri'nin Karadeniz ile buluştuğu kıyı şeridinde yer alan Karasu, Türkiye'nin en büyük subasar ormanlarından birine ev sahipliği yapar.",
+  "genel_bakis": "Karasu, Sakarya ilinin kuzeyinde, Karadeniz kıyısı boyunca uzanan kumsalları ve taşkın ormanı ekosistemiyle öne çıkan bir sahil ilçesidir. Sakarya Nehri'nin denize döküldüğü deltayı barındıran coğrafyası, hem tatlı su hem de deniz habitatlarının iç içe geçtiği zengin bir biyolojik çeşitlilik sunar. İlçe merkezi ve çevresindeki yerleşimler, kıyı balıkçılığı ile tarım kültürünün harmanlandığı sakin bir Karadeniz karakteri taşır.\n\nİlçenin en belirleyici tabiat varlıkları arasında, Karasu ile Kaynarca sınırında yer alan Acarlar Longozu ve kıyı boyunca uzanan kumul ekosistemi bulunur. Maden Deresi kanyonu ve Sakarya Nehri ağzı gibi doğal odak noktaları, bölgenin jeolojik ve hidrolojik zenginliğini yansıtır. Bölge, sulak alan kuş türleri, su basar dişbudak ağaçları ve Karadeniz iklimine özgü bitki örtüsüyle doğa gözlemi için önemli bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Acarlar Longozu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye'nin tek parça halindeki en büyük subasar ormanlarından biri olan Acarlar Longozu, dişbudak ağaçları, su menekşeleri ve zengin göçmen kuş popülasyonuna ev sahipliği yapan birinci derece doğal sit alanıdır.",
+      "gorsel_arama_terimi": "Acarlar Longozu Sakarya",
+      "wikidata_qid": "Q3668383"
+    },
+    {
+      "ad": "Sakarya Nehri Ağzı (Yenimahalle)",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Sakarya Nehri'nin Karadeniz'e döküldüğü noktada yer alan Yenimahalle mevkisi, nehir kıyısına bağlı balıkçı tekneleri, mendirek yapısı ve tatlı su ile deniz suyunun kavuştuğu geniş su yüzeyiyle tanınır.",
+      "gorsel_arama_terimi": "Sakarya Nehri Karasu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Maden Deresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karasu ile Kocaali sınırındaki derin vadi boyunca uzanan Maden Deresi, kayalık geçitleri, sık orman örtüsü, şelaleleri ve tarihi maden işletmelerinden kalan tünel izleriyle dikkat çeken bir yürüyüş rotasıdır.",
+      "gorsel_arama_terimi": "Maden Deresi Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karasu Kumsalı ve Sahil Kordonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karadeniz kıyısı boyunca kilometrelerce kesintisiz devam eden geniş kumul bandı, kıyı kordonu boyunca yürüyüş olanakları ve dalgalı açık deniz manzarası sunan doğal sahil şerididir.",
+      "gorsel_arama_terimi": "Karasu Sakarya plaj",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karasu Kalkan Balığı",
+      "aciklama": "Karadeniz'in serin sularından avlanan kalkan balığı, mevsiminde mısır unu ile tavada veya ızgarada sade pişirilerek tüketilen ilçenin simge balık lezzetidir."
+    },
+    {
+      "ad": "Fındıklı Un Helvası",
+      "aciklama": "Bölgede yoğun olarak üretilen taze fındıkların kavrularak tereyağı, un ve şerbetle buluşturulmasıyla hazırlanan geleneksel bir yöre tatlısıdır."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Aşurelik buğday ile etin dövülerek pişirildiği, üzerine süt kaymağının ağır ateşte eritilmesiyle elde edilen dartı gezdirilerek servis edilen köklü bir lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Subasar ormanının yeşerdiği ve su seviyesinin yüksek olduğu ilkbahar ayları ile sakin doğa yürüyüşleri için sonbahar dönemi en uygun zamandır.",
+    "ulasim_notu": "Adapazarı merkezine yaklaşık elli kilometre mesafededir; D650 karayolu üzerinden karayoluyla doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Acarlar Longozu gibi hassas subasar ekosistemlerinde yalnızca ahşap yürüyüş platformlarının kullanılması doğal dengenin korunması açısından önemlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Acarlar Longozu Sakarya",
+    "Maden Deresi Sakarya",
+    "Sakarya Nehri Karasu",
+    "Karasu sahil Sakarya"
+  ]
+}

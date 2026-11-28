@@ -1,0 +1,52 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Karapürçek",
+  "ilce_slug": "karapurcek",
+  "ilce_qid": "Q1728980",
+  "spot": "Samanlı Dağları'nın eteklerinde fındık bahçeleri, berrak kaynak suları ve geleneksel köy mimarisiyle çevrili sakin bir yerleşim.",
+  "genel_bakis": "Karapürçek, Sakarya il merkezinin güneydoğusunda, Samanlı Dağları silsilesinin doğu uzantıları üzerinde yer alır. Tarihi Bizans dönemine kadar uzanan yerleşim, Osmanlı idaresine geçtikten sonra verimli toprakları ve orman varlığıyla öne çıkmıştır. İlçe coğrafyası, dik yamaçlardan vadi tabanlarına uzanan fındık bahçeleri, gür kayın ve meşe ormanları ile zengin yer altı su kaynaklarıyla şekillenmiştir.\n\nGünümüzde Karapürçek; ahşap ağırlıklı geleneksel köy yerleşimleri, yayla yolları ve doğa yürüyüşü rotalarıyla sakin bir kırsal doku sunar. Orman içi dereleri ve yüksek kesimlerdeki yaylaları, Sakarya Ovası ile dağlık kesim arasında geçiş niteliğinde özgün bir doğal peyzaj oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kanlıçay Kanyonu ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Samanlı Dağları yamaçlarından doğan berrak suların kayalık vadiler boyunca aktığı Kanlıçay, etrafını çevreleyen çınar ve gürgen ağaçlarıyla doğa yürüyüşü rotalarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Karapurcek Kanlıçay Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ahmediye Köyü ve Ahşap Mimarisi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Kafkas ve Karadeniz göçmenlerinin kırsal yaşam kültürünü barındıran Ahmediye, ahşap karkas mimari örnekleri ve fındık bahçeleri arasındaki tipik köy yerleşimiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Ahmediye Karapurcek Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yazılı Yaylası Yolu ve Orman İçi Rotası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Karapürçek'in güneyindeki yükseltilere tırmanan güzergah; kayın ve köknar ormanları içinden geçerek dağ silsilesinin panoramik vadilerine açılan seyir noktaları sunar.",
+      "gorsel_arama_terimi": "Karapurcek yayla orman Sakarya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Buğday ve etin uzun süre dövülerek pişirilmesiyle hazırlanan, üzerine süt kaymağının ağır ateşte kaynatılmasıyla elde edilen geleneksel dartı sosu dökülerek servis edilen zengin lezzet."
+    },
+    {
+      "ad": "Karapürçek Fındığı",
+      "aciklama": "İlçenin engebelik yamaçlarında yetişen, ince kabuğu ve yüksek yağ oranıyla bölge tarımının temelini oluşturan yağlı fındık."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, orman içi yürüyüşler ve yeşillenen fındık bahçelerini keşfetmek için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Adapazarı ve Akyazı yönünden düzenli karayolu bağlantısı bulunmaktadır; ilçe merkezinden köylere ve yüksek kesimlere giden yollar asfalt ve stabilize niteliktedir.",
+    "kulturel_ipucu": "Sonbahar aylarında fındık hasadı ve kışlık yiyecek hazırlığı telaşı köylerdeki kırsal yaşam döngüsünü yakından gözlemleme imkanı sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Karapürçek Sakarya",
+    "Kanlıçay Karapürçek Sakarya",
+    "Karapürçek orman doğa"
+  ]
+}

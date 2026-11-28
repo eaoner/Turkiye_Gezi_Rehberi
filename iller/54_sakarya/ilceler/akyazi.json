@@ -1,0 +1,64 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Akyazı",
+  "ilce_slug": "akyazi",
+  "ilce_qid": "Q424435",
+  "spot": "Samanlı Dağları eteklerinde uzanan geniş yaylaları, zengin jeotermal kaynakları ve köklü el sanatları geleneğiyle Sakarya'nın doğa odağı.",
+  "genel_bakis": "Akyazı, Sakarya Ovası'nın doğusunda, yemyeşil sıradağların eteklerinde konumlanan verimli toprakları ve zengin su varlığıyla öne çıkan bir yerleşimdir. İlçe merkezi düzlük bir alanda kurulmuş olmakla birlikte, güneye doğru yükselen arazi yapısı Karadeniz iklimi ile Marmara geçiş kuşağının oluşturduğu gür orman örtüsünü barındırır. Tarih boyunca önemli geçiş yolları üzerinde yer almış olan bölge, geleneksel ahşap mimarisi, zengin akarsu havzaları ve kırsal yaşam kültürüyle özgün karakterini muhafaza eder.\n\nİlçenin coğrafi kimliğini belirleyen en önemli unsurların başında Acelle, Davlumbaz ve Sultanpınar gibi yüksek rakımlı yaylalar ile şifalı termal su kaynakları gelir. Kuzuluk havzasında yüzeye çıkan zengin mineralli jeotermal sular, bölgeyi asırlardır önemli bir dinlenme ve arınma durağı haline getirmiştir. Dağlık kesimlerdeki yayla kültürü, geniş meralar, çam ve kayın ormanları yürüyüş rotaları için elverişli doğal güzergâhlar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kuzuluk Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Akyazı ilçe merkezine yakın konumda yer alan Kuzuluk havzası, zengin mineralli jeotermal kaynaklarıyla öne çıkar. Yeraltından doğal sıcaklıkla çıkan sular yüzyıllardır dinlenme amacıyla değerlendirilmektedir.",
+      "gorsel_arama_terimi": "Kuzuluk Akyazı Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Acelle Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş çayırları, içinden geçen deresi ve etrafını saran sık iğne yapraklı orman dokusuyla ilçenin en bilinen yaylalarındandır. Geleneksel yayla şenliklerine ev sahipliği yapan alan, doğa yürüyüşleri için elverişlidir.",
+      "gorsel_arama_terimi": "Acelle Yaylası Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sultanpınar Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek rakımda yer alan Sultanpınar Yaylası, ortasındaki küçük göleti ve ahşap yayla yerleşimleriyle sakin bir atmosfer sunar. Çevresindeki kayın ve köknar ormanları zengin bir flora barındırır.",
+      "gorsel_arama_terimi": "Sultanpınar Yaylası Akyazı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Davlumbaz Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Sülükügöl havzasına hâkim yüksek bir noktada bulunan Davlumbaz Yaylası, geniş görüş açısıyla çevre dağ sıralarını ve vadileri izleme imkânı veren bir seyir ve kamp alanıdır.",
+      "gorsel_arama_terimi": "Davlumbaz Yaylası Sakarya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Bölgeye özgü süt kaymağının ağır ateşte kaynatılmasıyla elde edilen dartı ile buğday ve etin dövülerek pişirilmesiyle hazırlanan geleneksel tören yemeğidir."
+    },
+    {
+      "ad": "Abaza Peyniri",
+      "aciklama": "Kafkas göçmen kültürünün ilçeye kazandırdığı, taze inek sütünden az tuzlu ve lifli yapıda üretilen geleneksel bir peynir çeşididir."
+    },
+    {
+      "ad": "Kabak Tatlısı",
+      "aciklama": "Sakarya ovasının verimli topraklarında yetişen bal kabağının fırınlanıp üzerine tahin ve dövülmüş ceviz ilave edilerek sunulduğu tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla yürüyüşleri ve serin hava etkinlikleri için haziran ile eylül arası; termal kaynak deneyimi için sonbahar ve kış ayları tavsiye edilir.",
+    "ulasim_notu": "Anadolu Otoyolu Akyazı çıkışı üzerinden ilçe merkezine kolayca ulaşılabilir; yaylalara çıkış için virajlı dağ yolları kullanılmaktadır.",
+    "kulturel_ipucu": "İlçede köklü sepet örücülüğü ve geleneksel ahşap oymacılığı zanaatları kırsal mahallelerde varlığını sürdürmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kuzuluk Sakarya",
+    "Acelle Yaylası Akyazı",
+    "Sultanpınar Yaylası",
+    "Akyazı Sakarya doğa manzarası"
+  ]
+}

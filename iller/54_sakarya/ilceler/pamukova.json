@@ -1,0 +1,64 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Pamukova",
+  "ilce_slug": "pamukova",
+  "ilce_qid": "Q1947514",
+  "spot": "Sakarya Nehri'nin bereketli havzasında yer alan Pamukova, binlerce yıllık İpek Yolu mirasını, verimli tarım topraklarını ve Samanlı Dağları'na uzanan yayla rotalarını bir arada sunar.",
+  "genel_bakis": "Pamukova, Sakarya'nın güney kesiminde, Samanlı Dağları ile Sakarya Nehri'nin suladığı geniş alüvyal ova arasında konumlanır. Antik Çağ'da Bithynia sınırları içinde yer alan ve tarih boyunca önemli kervan güzergâhlarının kesişim noktasında bulunan ilçe, Roma ve Bizans dönemlerinde 'Mela' ve sonrasında 'Geyve Ovası' adıyla anılmıştır. Osmanlı idaresine Orhan Gazi döneminde katılan yerleşim, Cumhuriyet devrinde pamuk tarımının yaygınlığı dolayısıyla Pamukova ismini almıştır.\n\nİlçenin coğrafi yapısı, tabandaki bereketli bağlar ve meyve bahçelerinden kuzey ve batıdaki çam ormanlarıyla kaplı yüksek yaylalara doğru kademeli olarak yükselir. Sakarya Nehri vadisinin sağladığı ılıman mikroklima sayesinde kavun, üzüm ve özellikle ayva üretiminde öne çıkan bölge; yayla turizmi, doğa yürüyüş parkurları ve tarihi su yapılarıyla sakin bir doğa ve kırsal kültür deneyimi sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İnönü Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Samanlı Dağları'nın üst kesimlerinde yaklaşık bin metre rakımda yer alan geniş düzlük, köknar ve çam ormanlarıyla çevrilidir. Dağ yürüyüşü ve açık hava etkinlikleri için elverişli doğal parkurlara sahiptir.",
+      "gorsel_arama_terimi": "Pamukova İnönü Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ercova Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin kuzeybatı sırtlarında konumlanan yayla, bozulmamış flora çeşitliliği ve orman içi yürüyüş hatlarıyla doğa sporcularının uğrak noktalarındandır. Yayla kuyu geleneğinin izleri görülebilir.",
+      "gorsel_arama_terimi": "Pamukova Ercova Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Paşalar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Paşalar Köyü yakınlarındaki sarp tepe üzerinde yükselen kale kalıntıları, Bizans devrinde Sakarya Nehri vadisindeki geçişleri ve İpek Yolu güvenliğini denetlemek amacıyla inşa edilen savunma surlarından oluşur.",
+      "gorsel_arama_terimi": "Paşalar Kalesi Pamukova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sakarya Nehri Kıyısı ve Pamukova Ovası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe boyunca kıvrılarak ilerleyen Sakarya Nehri ve çevresindeki meyve bahçeleri, bölgenin tarımsal peyzajını gözler önüne seren manzaralı kırsal yürüyüş ve bisiklet rotaları sunar.",
+      "gorsel_arama_terimi": "Sakarya Nehri Pamukova",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pamukova Ayvası",
+      "aciklama": "Sakarya vadisinin alüvyonlu topraklarında yetişen, sulu ve hafif mayhoş aromasıyla bilinen coğrafi tescilli sarı ayva; reçel, komposto ve tatlı yapımında kullanılır."
+    },
+    {
+      "ad": "Pamukova Kavunu",
+      "aciklama": "Ovanın yaz güneşiyle olgunlaşan, ince kabuğu ve yoğun kokusuyla öne çıkan geleneksel yerel kavun türüdür."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Dövülmüş buğday ve etin uzun süre pişirilip üzerine süt kaymağının ağır ateşte eritilmesiyle elde edilen dartı sosu dökülerek servis edilen geleneksel kutlama yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Meyve bahçelerinin çiçek açtığı ilkbahar ayları ile yayla serinliğinin hissedildiği yaz ve hasat dönemi olan erken sonbahar en uygun dönemdir.",
+    "ulasim_notu": "D-650 Adapazarı-Bilecik karayolu üzerinde bulunan ilçeye otobüs, minibüs ve Yüksek Hızlı Tren'in yakın istasyonları üzerinden kara yolu bağlantısıyla ulaşılır.",
+    "kulturel_ipucu": "Sonbahar aylarında ovanın dört bir yanında kurulan açık hava tezgâhlarında dalından yeni toplanmış ayva ve üzüm çeşitlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Pamukova İnönü Yaylası",
+    "Paşalar Kalesi Pamukova",
+    "Sakarya Nehri Pamukova",
+    "Pamukova Ovası"
+  ]
+}

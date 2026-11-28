@@ -1,0 +1,63 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Adapazarı",
+  "ilce_slug": "adapazari",
+  "ilce_qid": "Q1966518",
+  "spot": "Sakarya Nehri'nin bereketli havzasında yer alan Adapazarı; köklü çarşı kültürü, tarihi yapıları ve göl ekosistemiyle harmanlanan zengin bir merkezdir.",
+  "genel_bakis": "Adapazarı, Sakarya ilinin tarihi çekirdeğini ve yönetim merkezini oluşturan, verimli ova tabanında kurulmuş köklü bir yerleşimdir. Osmanlı döneminde askeri menzil ve ticaret yolu kavşağı olarak önem kazanan ilçe, yüzyıllar boyunca Kafkasya ve Balkanlar başta olmak üzere farklı coğrafyalardan göç almıştır. Bu çok katmanlı demografik yapı, ilçenin mimari dokusuna, toplumsal yaşamına ve zengin mutfak kültürüne doğrudan yansımıştır.\n\nİlçe merkezinde yer alan tarihi yapılar, geçmişin izlerini modern kent yaşamıyla buluşturur. Sakarya Nehri ve kentin kuzeyinde uzanan Poyrazlar Gölü, Adapazarı'nın sulak alan zenginliğini ortaya koyar. Hem tarımsal üretimin canlılığı hem de köklü zanaat geleneklerini yaşatan çarşı dokusu, Adapazarı'nı bölgenin kültürel ve ekonomik hafıza merkezi konumuna taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sakarya Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Cumhuriyet döneminin başlarında Atatürk'ün Sakarya ziyareti sırasında konakladığı tarihi konak, günümüzde arkeolojik ve etnografik eserlerin sergilendiği bir müze olarak hizmet verir.",
+      "gorsel_arama_terimi": "Sakarya Museum Adapazari",
+      "wikidata_qid": "Q28136525"
+    },
+    {
+      "ad": "Orhan Gazi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı fethinin ardından inşa edilen ve zaman içinde çeşitli onarımlar geçiren yapı, Adapazarı'nın bilinen en eski ibadethanelerinden biri olup sade ahşap ve taş mimarisiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Orhan Gazi Camii Adapazari",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Poyrazlar Gölü Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Adapazarı sınırları içinde yer alan göl, zengin kuş popülasyonu, sazlık alanları ve çevresini saran gürgen ile meşe ormanlarıyla kentin önemli doğal yaşam ve dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Poyrazlar Lake Nature Park",
+      "wikidata_qid": "Q108228340"
+    },
+    {
+      "ad": "Harmantepe Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Adapazarı'nın kuzeyinde yer alan ve Bizans döneminde Sakarya Nehri vadisini denetlemek amacıyla inşa edilen savunma kalesi, sur kalıntıları ve burçlarıyla günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Harmantepe Kalesi Adapazari",
+      "wikidata_qid": "Q20474472"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Adapazarı Islama Köftesi",
+      "aciklama": "Kemik suyu ve kırmızı toz biber karışımına batırılarak ızgarada kızartılan ekmek dilimleri üzerinde sunulan tescilli köfte çeşididir."
+    },
+    {
+      "ad": "Adapazarı Kabak Tatlısı",
+      "aciklama": "Bölgede yetişen kestane kabağının fırınlanıp üzerine tahin ve kıyılmış ceviz eklenmesiyle servis edilen coğrafi işaretli tatlıdır."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Dövülmüş buğdayın etle özleşene dek pişirilmesi ve üzerine kaymak tortusundan elde edilen yöresel dartı sosunun gezdirilmesiyle hazırlanır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları ılıman sıcaklıkları ve doğanın canlı renkleriyle kent merkezi ve göl gezileri için en elverişli zamandır.",
+    "ulasim_notu": "İstanbul ve Ankara otoyol bağlantılarına yakın konumu ve demiryolu erişimi sayesinde ilçeye ulaşım oldukça pratiktir.",
+    "kulturel_ipucu": "Tarihi çarşı aksında dolaşırken geleneksel zanaatların ve zengin göçmen mutfağının izlerini gözlemlemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Poyrazlar Lake Nature Park",
+    "Sakarya Museum Adapazari",
+    "Harmantepe Castle Sakarya"
+  ]
+}

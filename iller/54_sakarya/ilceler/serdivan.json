@@ -1,0 +1,64 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Serdivan",
+  "ilce_slug": "serdivan",
+  "ilce_qid": "Q3906617",
+  "spot": "Bizans döneminden miras kalan anıtsal Justinianus Köprüsü ve kenti çevreleyen panoramik yamaçlarıyla Serdivan, zengin tarih ile dinamik modern yaşamı buluşturur.",
+  "genel_bakis": "Serdivan, Sakarya'nın batısında yer alan ve hem köklü tarihi hem de canlı kentsel dokusuyla öne çıkan merkezi ilçelerinden biridir. Antik çağlardan itibaren stratejik bir geçiş güzergâhında bulunan ilçe, Doğu Roma İmparatoru I. Justinianus döneminde inşa edilen anıtsal Beşköprü ile uluslararası ölçekte tanınmaktadır. Sapanca Gölü havzasına komşu tepelik coğrafyası, yerleşime hem doğal hava koridoru sağlamakta hem de bölgeyi açık hava etkinlikleri için elverişli kılmaktadır.\n\nSakarya Üniversitesi ana yerleşkesine ev sahipliği yapmasıyla genç ve kültürel açıdan dinamik bir nüfusa kavuşan ilçe, geniş yeşil alanları ve düzenli yürüyüş parkurlarıyla dengeli bir kentsel yaşam sunar. Serdivan Tepesi yamaçlarından Adapazarı Ovası'na uzanan geniş görüş açısı, kentin doğal ve mimari katmanlarını bir arada deneyimleme olanağı tanır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Justinianus Köprüsü (Beşköprü)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken Bizans döneminde MS 6. yüzyılda İmparator I. Justinianus tarafından yaptırılan köprü, yaklaşık 375 metre uzunluğunda ve 12 kemerli anıtsal bir taş yapıdır. UNESCO Dünya Mirası Geçici Listesi'nde yer alır.",
+      "gorsel_arama_terimi": "Justinianus Köprüsü Sakarya",
+      "wikidata_qid": "Q1262846"
+    },
+    {
+      "ad": "Serdivan Planetaryumu",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Bilim ve gökbilim temalı etkinliklere ev sahipliği yapan kubbe yapılı planetaryum, simülasyon salonları ve eğitim atölyeleriyle bölgenin önemli kültür durakları arasındadır.",
+      "gorsel_arama_terimi": "Serdivan Planetaryum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Serdivan Gölpark",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sapanca Gölü'nün doğu kıyısında uzanan rekreasyon sahası; ahşap iskeleleri, kıyı yürüyüş bantları ve sazlık ekosistemiyle kentin doğal dinlenme alanlarındandır.",
+      "gorsel_arama_terimi": "Sapanca Gölü Serdivan Gölpark",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Serdivan Tepesi (Kırantepe)",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Adapazarı Ovası ile Sapanca Gölü manzarasına hâkim yamaç, rüzgâr yapısı sayesinde yamaç paraşütü kalkış pisti ve geniş açılı gün batımı seyir noktası olarak değerlendirilir.",
+      "gorsel_arama_terimi": "Serdivan Kırantepe Yamaç Paraşütü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Islama Köfte",
+      "aciklama": "Kemik suyu ve kırmızı toz biberli sosa batırılarak ızgarada kızartılan ekmek dilimleri üzerinde servis edilen, Sakarya mutfağının simge lezzetidir."
+    },
+    {
+      "ad": "Kabak Tatlısı",
+      "aciklama": "Bölgede yetiştirilen bal kabaklarının fırınlanıp tahin ve dövülmüş ceviz eşliğinde sunulmasıyla hazırlanan geleneksel tatlıdır."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Dövülmüş buğday ve liflendirilmiş etin harmanlanıp, süt kaymağının eritilerek tortulaştırılmasıyla elde edilen dartı sosuyla taçlandırıldığı törensel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; açık hava seyir alanları, göl kenarı yürüyüşleri ve tarihi köprü çevresini keşfetmek için en elverişli dönemdir.",
+    "ulasim_notu": "İlçe, Adapazarı merkezine bitişik konumdadır. Şehir içi minibüs hatları, belediye otobüsleri ve ana karayolu bağlantılarıyla rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Justinianus Köprüsü ziyaretinde köprü ayaklarındaki antik mimari detaylar ve kesme taş işçiliği yakından incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Justinianus Bridge Sakarya",
+    "Justinianus Köprüsü Beşköprü",
+    "Sapanca Gölü Serdivan kıyısı",
+    "Kırantepe Serdivan"
+  ]
+}

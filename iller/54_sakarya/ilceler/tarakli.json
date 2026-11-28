@@ -1,0 +1,63 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Taraklı",
+  "ilce_slug": "tarakli",
+  "ilce_qid": "Q2266583",
+  "spot": "Osmanlı sivil mimarisinin özgün ahşap konakları, asırlık çınarı ve dingin vadisiyle sakin şehir kimliğini koruyan kadim yerleşim.",
+  "genel_bakis": "Sakarya'nın güneydoğusunda, dik vadilerin arasına kurulan Taraklı, köklü tarihi ve bozulmamış geleneksel dokusuyla öne çıkar. Tarihi İpek Yolu güzergâhında yer alan ilçe, Helenistik dönemden Osmanlı'ya kadar uzanan köklü bir geçmişe sahiptir. Engebeli topoğrafyaya uyum sağlayan ahşap karkaslı, kerpiç dolgulu konaklar ve dar Arnavut kaldırımlı sokaklar, geçmiş yüzyılların gündelik yaşam kültürünü günümüze taşır.\n\nİlçe merkezini çevreleyen verimli tarım alanları, çam ormanları ve yüksek platolar, Taraklı'nın doğal peyzajını şekillendirir. Mimar Sinan eseri olan kubbeli camisi, tarihi hamamı, su değirmenleri ve korunmuş sivil mimarlık örnekleriyle ilçe, Cittaslow hareketinin temsil ettiği dingin yaşam temposunu ve geleneksel el sanatlarını yaşatmaya devam eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yunus Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yavuz Sultan Selim'in veziri Yunus Paşa tarafından 1517 yılında Mimar Sinan'a yaptırılan tek kubbeli klasik Osmanlı eseri, alttan ısıtma sistemiyle tanınır.",
+      "gorsel_arama_terimi": "Taraklı Yunus Paşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Taraklı Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Osmanlı dönemine ait iki ve üç katlı, ahşap hatıllı ve cumba mimarili sivil konut dokusu, Arnavut kaldırımlı sokaklarla birleşerek geleneksel bir siluet oluşturur.",
+      "gorsel_arama_terimi": "Taraklı evleri Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karagöl Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ve göknar ormanlarıyla çevrili yaklaşık bin iki yüz metre rakımdaki yayla, geniş meraları, temiz pınarları ve yürüyüş rotalarıyla zengin bir doğal mola alanıdır.",
+      "gorsel_arama_terimi": "Taraklı Karagöl Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Hamam",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yunus Paşa Camii ile aynı dönemde inşa edilen yapı, klasik kubbeli hamam mimarisini yansıtır ve caminin ısınma sistemini besleyen tesisatıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Taraklı Tarihi Hamam",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Uhut Tatlısı",
+      "aciklama": "Çimlendirilmiş buğday tanelerinin taş havanda ezilip şırasının saatlerce kaynatılmasıyla üretilen, ilave şeker içermeyen geleneksel bir tatlıdır."
+    },
+    {
+      "ad": "Köpük Helvası",
+      "aciklama": "Çöven otu suyu, şeker ve limon tuzunun uzun süre çırpılmasıyla hazırlanan, hafif ve beyaz renkli geleneksel bir helva çeşididir."
+    },
+    {
+      "ad": "Keşkek",
+      "aciklama": "Buğday ve etin tokmak yardımıyla dövülerek pürüzsüz kıvama getirilmesi ve üzerine eritilmiş tereyağı gezdirilmesiyle servis edilen tören yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları ılık hava koşulları ve fotoğraf için yumuşak ışık dengesi sunar.",
+    "ulasim_notu": "Adapazarı ve Geyve üzerinden kara yoluyla ulaşım sağlanır; ilçe merkezi yürüyerek keşfedilebilir.",
+    "kulturel_ipucu": "Tarihi çarşıdaki geleneksel ahşap kaşık oymacılığı ve dokuma tezgâhları yerel zanaat mirasını yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Taraklı evleri",
+    "Taraklı Yunus Paşa Camii",
+    "Taraklı Karagöl Yaylası"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Kaynarca",
+  "ilce_slug": "kaynarca",
+  "ilce_qid": "Q49105381",
+  "spot": "Karadeniz kıyısındaki doğal kumsalları, asırlık ahşap mimari mirası ve subasar orman ekosistemiyle Kaynarca, Sakarya'nın kuzeyinde sakin bir kırsal doku sunar.",
+  "genel_bakis": "Kaynarca, Sakarya ilinin kuzeybatısında, Kocaeli Yarımadası'nın Karadeniz'e uzanan dalgalı tepeleri ile verimli kıyı ovaları arasında kurulmuş tarihi bir yerleşimdir. Doğusunda Karasu, güneyinde Adapazarı ve Erenler, batısında Kocaeli'nin Kandıra ilçesi, kuzeyinde ise Karadeniz ile çevrilidir. Antik çağlardan bu yana tarım ve hayvancılıkla şekillenen ilçe coğrafyası, zengin orman dokusu, tatlı su göletleri ve bereketli lahana tarlalarıyla geleneksel kırsal karakterini muhafaza eder.\n\nİlçenin kültürel mirasının merkezinde, erken Osmanlı döneminin çivisiz ahşap mimari tekniğini günümüze ulaştıran Şeyh Muslihiddin Camii yer alır. Karadeniz kıyısı boyunca uzanan Karaboğaz mevkii ve doğusundaki Acarlar Longozu sulak alan havzası, ilçenin doğal cazibesini tamamlayan başlıca odak noktalarıdır. Sakin köy yerleşimleri ve tarımsal üretimiyle ilçe, dingin bir Karadeniz kırsalı deneyimi vadeder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Şeyh Muslihiddin Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken Osmanlı döneminde çantı tekniğiyle hiç metal çivi kullanılmadan meşe kütüklerinin birbirine geçirilmesiyle inşa edilen yapı, ahşap işçiliği ve avlusundaki tarihi haziresiyle öne çıkar.",
+      "gorsel_arama_terimi": "Şeyh Muslihiddin Camii Kaynarca",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Acarlar Longozu (Kaynarca Batı Yakası)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye'nin önemli subasar orman ekosistemlerinden biri olan Acarlar Longozu'nun batı havzası, su menekşeleri, dişbudak ağaçları ve zengin su kuşu popülasyonuyla doğal bir yaşam alanıdır.",
+      "gorsel_arama_terimi": "Acarlar Longozu Sakarya",
+      "wikidata_qid": "Q3668383"
+    },
+    {
+      "ad": "Karaboğaz Sahili",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin Karadeniz'e açılan kuzey şeridinde yer alan Karaboğaz kumsalı, kumul bitki örtüsü ve dalgalı açık deniz manzarasıyla doğallığını koruyan geniş bir kıyı bandıdır.",
+      "gorsel_arama_terimi": "Karaboğaz sahili Kaynarca",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Okçular Göleti",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezine yakın mesafede, ormanlık tepelerin çevrelediği tatlı su göleti, kıyısındaki yürüyüş hatları ve sakin dinlenme alanlarıyla doğa gözlemine elverişli bir rotadır.",
+      "gorsel_arama_terimi": "Okçular Göleti Kaynarca Sakarya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kaynarca Beyaz Lahanası ve Sarması",
+      "aciklama": "İlçenin bereketli topraklarında yetiştirilen tescilli beyaz lahananın yapraklarıyla hazırlanan zeytinyağlı veya kıymalı geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Ağır ateşte dövülerek pişirilen buğday ve et karışımının üzerine, inek sütü kaymağının kavrulmasıyla elde edilen yöreye özgü dartı gezdirilerek sunulur."
+    },
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Bölge kırsalından toplanan mancar ve pazı gibi yabani yeşilliklerin soğanla sotelenerek ince mayalı hamur içinde fırınlandığı yöresel börek çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğanın canlandığı ve subasar ormanının su seviyesinin yükseldiği ilkbahar ayları ile Karadeniz kıyılarının sakinleştiği erken sonbahar en uygun dönemdir.",
+    "ulasim_notu": "Adapazarı merkezine yaklaşık 35 kilometre mesafededir; D650 bağlantılı il yolu üzerinden karayoluyla doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Ahşap çantı mimarisine sahip Şeyh Muslihiddin Camii ziyaretinde iç mekandaki özgün kütük geçme işçiliği ve tavan süslemeleri dikkatle incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Şeyh Muslihiddin Camii Kaynarca",
+    "Acarlar Longozu Sakarya",
+    "Karaboğaz sahili Kaynarca",
+    "Okçular Göleti Sakarya"
+  ]
+}

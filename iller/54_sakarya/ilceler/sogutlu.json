@@ -1,0 +1,57 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Söğütlü",
+  "ilce_slug": "sogutlu",
+  "ilce_qid": "Q2804008",
+  "spot": "Aşağı Sakarya Havzası'nın verimli tarım toprakları üzerinde kurulan Söğütlü, Bizans dönemi askeri mirasını sulak alan ekosistemleriyle bir araya getirir.",
+  "genel_bakis": "Sakarya il merkezinin kuzeyinde konumlanan Söğütlü, Aşağı Sakarya Ovası'nın alüvyon zengini toprakları ile Çark Suyu ve Sakarya Nehri havzalarının çevrelediği düzlüklerde kuruludur. Bölgenin geçmişi Antik Çağ'da Bithynia sınırlarına dek uzanmakta olup, Bizans İmparatorluğu devrinde doğudan gelen akınlara karşı inşa edilen savunma hatlarıyla askeri bir önem kazanmıştır. Osmanlı idaresine geçişiyle birlikte tarım ve hayvancılık ağırlıklı kırsal bir doku kazanan ilçe, günümüzde modern tarım işletmeleri ve sanayi yatırımlarının kesişiminde dengeli bir gelişim sürdürmektedir.\n\nİlçenin fiziki coğrafyasında sazlıklarla çevrili göl ekosistemleri, nehir kıyısı korulukları ve meşe orman kalıntıları öne çıkar. Birinci derece doğal sit alanı statüsündeki Küçük Akgöl gibi sulak alanlar su kuşlarına barınma imkanı sunarken, tepe noktalarında yükselen Harmantepe Kalesi bölgenin stratejik geçmişini yansıtır. Geleneksel kültürün sürdürüldüğü köy yerleşimleri, geniş mera arazileri ve tarımsal üretim geleneği Söğütlü'nün karakteristik kimliğini belirler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Harmantepe Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Harmantepe Köyü yakınlarında alçak bir tepe üzerinde yükselen kale, 12. ve 13. yüzyıllarda Bizans İmparatorluğu tarafından Sakarya Nehri savunma hattı kapsamında inşa edilmiştir. Elips planlı savunma yapısı moloz taş ve tuğla örgülü sur duvarları, yarım yuvarlak burçları ve giriş kapısı kalıntılarıyla Aşağı Sakarya havzasındaki en belirgin Orta Çağ askeri mimari örneğidir.",
+      "gorsel_arama_terimi": "Harmantepe Kalesi Söğütlü",
+      "wikidata_qid": "Q20474472"
+    },
+    {
+      "ad": "Küçük Akgöl",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin kuzeydoğusunda yer alan sığ tatlı su gölü, sazlık kıyı kuşağı ve zengin sulak alan florasıyla birinci derece doğal sit alanıdır. Kıyı hattında yürüyüş ve gözlem imkanı sunan göl çevresi, göçmen su kuşlarının uğrak noktası niteliğindedir.",
+      "gorsel_arama_terimi": "Küçük Akgöl Sakarya",
+      "wikidata_qid": "Q19611798"
+    },
+    {
+      "ad": "Hasanfakı Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hasanfakı Köyü civarında tarımsal sulama amacıyla oluşturulan gölet ve çevresindeki ağaçlık alanlar, kırsal peyzajı ve dinlenme alanlarıyla öne çıkan sakin bir duraktır. Çevre tepelerden geniş ova manzarasını izleme olanağı tanır.",
+      "gorsel_arama_terimi": "Hasanfakı Göleti Söğütlü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Aşurelik buğday ve tavuk veya kırmızı etin uzun süre dövülerek pişirilmesiyle hazırlanan, üzerine süt kaymağının ağır ateşte tortulaştırılmasıyla elde edilen dartı gezdirilen geleneksel bir yemektir."
+    },
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Pazı, ıspanak veya doğadan toplanan yabani otların soğan ve baharatlarla harmanlanarak mayalı hamur içerisine konup fırınlanmasıyla yapılan yöresel bir hamur işidir."
+    },
+    {
+      "ad": "Söğütlü Süt Ürünleri",
+      "aciklama": "İlçedeki gelişmiş süt hayvancılığı sayesinde elde edilen taze sütlerden geleneksel yöntemlerle üretilen tuzlu yoğurt, taze köy peyniri ve tereyağıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, hem Harmantepe Kalesi çevre yürüyüşleri hem de sulak alanlardaki doğa gözlemleri için ılıman hava şartları sağlar.",
+    "ulasim_notu": "Adapazarı merkezine yaklaşık 18 kilometre mesafede bulunan ilçeye D650 karayolu üzerinden veya il merkezinden kalkan toplu taşıma araçlarıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Yaz aylarında düzenlenen tarım ve süt etkinlikleri ile köy pazarlarında yerel üreticilerin sunduğu doğal süt ürünleri ve taze köy ekmekleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Harmantepe Kalesi Söğütlü",
+    "Harmantepe Castle Sakarya",
+    "Küçük Akgöl Söğütlü Sakarya",
+    "Söğütlü Sakarya kırsal manzarası"
+  ]
+}

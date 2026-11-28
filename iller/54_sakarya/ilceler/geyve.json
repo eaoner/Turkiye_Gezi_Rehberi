@@ -1,0 +1,64 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Geyve",
+  "ilce_slug": "geyve",
+  "ilce_qid": "Q2248743",
+  "spot": "Sakarya Nehri'nin bereketli vadisinde konumlanan Geyve, verimli ayva bahçeleri, Milli Mücadele mirası ve gür ormanlarla çevrili kanyonlarıyla öne çıkar.",
+  "genel_bakis": "Sakarya Nehri vadisi boyunca uzanan verimli alüvyon ovaları ve engebeli dağ silsileleriyle çevrili olan Geyve, antik dönemlerden bu yana İpek Yolu ve ticaret hatlarının mola noktası olmuştur. İlçe, iklim geçiş kuşağında yer alması sayesinde zengin bir tarımsal çeşitliliğe sahiptir ve özellikle coğrafi işaretli ayvasıyla tanınır. Vadinin iki yakasında yükselen yamaçlar, doğa yürüyüşü ve açık hava etkinlikleri için elverişli orman dokuları sunar.\n\nİlçenin yakın tarihteki en kritik dönüm noktalarından biri Milli Mücadele yıllarıdır. Ali Fuat Cebesoy önderliğindeki kuvvetlerin stratejik savunma hattı kurduğu bu coğrafya, demir yolu köprüleri ve geçitleriyle cephe ikmalinde belirleyici bir rol oynamıştır. Günümüzde geleneksel nehir boyu yerleşim kültürünü koruyan ilçe, anıtsal köprüleri, kanyonları ve zengin meyve bağlarıyla sakin bir rota oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ali Fuat Paşa Kuvayı Milliye Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Milli Mücadele kahramanlarından Ali Fuat Cebesoy'un şahsi eşyaları, döneme ait askeri mühimmat, fotoğraflar ve tarihi belgelerin sergilendiği müze, Cumhuriyet tarihinin güney Sakarya cephesindeki savunma günlerini yansıtır.",
+      "gorsel_arama_terimi": "Ali Fuat Paşa Kuvayı Milliye Müzesi Geyve",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "II. Bayezid Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sakarya Nehri üzerinde 15. yüzyıl sonlarında inşa edilen kesme taş ayaklı köprü, Osmanlı menzil güzergahının batı Anadolu ile başkent arasındaki ana geçitlerinden biridir.",
+      "gorsel_arama_terimi": "Ali Fuat Paşa Köprüsü Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Doğançay Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geyve sınırlarında gür ormanlık vadi içerisinden dökülen şelale ve oluşturduğu doğal havuz, bölgenin en bilinen doğa yürüyüşü ve açık hava duraklarındandır.",
+      "gorsel_arama_terimi": "Doğançay Şelalesi Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırca Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geyve'nin yüksek rakımlı kesimlerinde çam ve köknar ormanlarıyla çevrelenen yayla, geniş çayırları ve temiz dağ havasıyla geleneksel yaylacılık kültürünü yaşatır.",
+      "gorsel_arama_terimi": "Geyve Kırca Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Geyve Ayvası",
+      "aciklama": "Coğrafi işaret tescilli Geyve ayvası; sulu yapısı, dengeli mayhoş aroması ve lifsiz dokusuyla taze olarak tüketildiği gibi reçel ve tatlı yapımında da kullanılır."
+    },
+    {
+      "ad": "Ayva Tatlısı",
+      "aciklama": "Geyve'nin coğrafi tescilli ayvalarının fırınlanıp kendi çekirdekleriyle doğal rengini almasıyla pişirilen hafif ve geleneksel meyve tatlısıdır."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Dövülmüş buğday ve etin uzun süre pişirilip üzerine süt kaymağının ağır ateşte eritilmesiyle elde edilen dartı sosunun dökülmesiyle servis edilen yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar aylarında çiçek açan meyve bahçeleri, sonbaharda ise ayva hasadı dönemi ve kanyon boyu sararan orman dokusu en uygun gezi ortamını sağlar.",
+    "ulasim_notu": "D-650 karayolu üzerinde bulunan ilçeye Adapazarı merkezden düzenli toplu taşıma araçlarıyla veya demir yolu hattı üzerinden rahatça ulaşılabilir.",
+    "kulturel_ipucu": "İlçenin köylerinde sonbahar aylarındaki ayva hasadı ve geleneksel pekmez kaynatma ritüelleri yerel tarım mirasının canlı örnekleridir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ali Fuat Paşa Köprüsü Sakarya",
+    "Doğançay Şelalesi Sakarya",
+    "Geyve ayva bahçeleri",
+    "Sakarya Nehri Geyve Boğazı"
+  ]
+}

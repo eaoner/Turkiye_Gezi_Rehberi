@@ -1,0 +1,64 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Hendek",
+  "ilce_slug": "hendek",
+  "ilce_qid": "Q1011270",
+  "spot": "Samanlı Dağları'nın kuzey eteklerindeki geniş yaylaları, gür ormanları ve zengin göçmen mutfağıyla Hendek, Sakarya'nın doğuya açılan yeşil kapısıdır.",
+  "genel_bakis": "Hendek, Sakarya ilinin doğusunda, Düzce Ovası ile Marmara Bölgesi geçiş kuşağında konumlanan geniş ve ormanlık bir ilçedir. Tarih boyunca Anadolu ile Karadeniz ve Marmara havzalarını birbirine bağlayan kervan yollarının üzerinde yer alması, bölgenin iskân yapısını doğrudan belirlemiştir. 19. yüzyılın son çeyreğinden itibaren Balkanlar ve Kafkasya'dan yoğun göç alan ilçe, günümüzde zengin kültürel geleneklerin bir arada yaşadığı çok katmanlı bir toplumsal yapıya ev sahipliği yapar.\n\nİlçenin güney kesiminde yükselen dik yamaçlar, Çam Dağı ve Samanlı Dağları'nın oluşturduğu zengin ekosistemle kaplıdır. Çiğdem Yaylası ve Dikmen Yaylası gibi yüksek rakımlı düzlükler; göknar, çam ve kayın ormanlarıyla çevrili ferah yürüyüş rotaları sunar. Geleneksel mimarisini koruyan yayla evleri, coşkun akan dereler ve mevsimlik kır çiçekleri, doğa yürüyüşü ve fotoğraf meraklıları için dengeli bir rota zemini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çiğdem Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hendek ve Akyazı sınırında yaklaşık bin dört yüz metre rakımda bulunan yayla, geniş çayırları ve geleneksel yayla evleriyle dikkat çeker. İlkbahar ve yaz aylarında açan yaban çiçekleri, yürüyüş patikaları ve temiz su kaynaklarıyla bölgenin en bilinen yaylalarından biridir.",
+      "gorsel_arama_terimi": "Çiğdem Yaylası Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dikmen Yaylası ve Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Sakarya'nın en yüksek noktalarından biri olan Dikmen Tepesi çevresinde uzanan yayla, gür orman dokusu ve panoramik vadi manzaraları sunar. Geniş yürüyüş rotaları ve temiz havasıyla doğa sporu tutkunları için ideal bir gezi noktasıdır.",
+      "gorsel_arama_terimi": "Dikmen Yaylası Hendek",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Selman Dede Mesire Alanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezine yakın konumda bulunan orman içi dinlenme alanı, asırlık meşe ve gürgen ağaçlarının gölgesinde uzanır. Bölgedeki tarihi Selman Dede Türbesi ve yürüyüş yolları, çevre sakinleri ve yolcular için huzurlu bir mola mekanı oluşturur.",
+      "gorsel_arama_terimi": "Selman Dede Mesire Alanı Hendek",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hendek Bayraktepe",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçeyi tepeden gören hakim bir tepede kurulu olan alan, Hendek Ovası'nın geniş manzarasını izleme olanağı sağlar. Bünyesindeki açık hava müze sergileri, Türk devletleri anıtları ve yürüyüş alanlarıyla ilçe belleğini yansıtan bir gezi noktasıdır.",
+      "gorsel_arama_terimi": "Hendek Bayraktepe",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çerkez Tavuğu",
+      "aciklama": "Bölgedeki Kafkas göçmen kültürünün vazgeçilmez lezzetlerinden olan bu yemek; haşlanmış lifli tavuk eti, ceviz içi, sarımsak ve özel biberli yağın harmanlanmasıyla soğuk meze kıvamında sunulur."
+    },
+    {
+      "ad": "Abaza Peyniri",
+      "aciklama": "Yöreye özgü mayalama ve örgü/dilimleme teknikleriyle üretilen, hafif tuzlu ve az yağlı taze bir peynir türüdür. Geleneksel kahvaltılarda ve sıcak hamur işlerinde sıkça tüketilir."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Dövülmüş buğday ve etin uzun süre kısık ateşte pişirilip dövülmesiyle hazırlanan keşkeğin üzerine, kaynatılan sütün kaymağından elde edilen kavrulmuş dartı sosu gezdirilerek servis edilir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaylalar ve orman içi rotalar için mayıs ile ekim ayları arasındaki dönem en elverişli zaman dilimidir; kış aylarında yüksek rakımlarda kar şartları hakimdir.",
+    "ulasim_notu": "Anadolu Otoyolu ve D-100 karayolu doğrudan ilçe merkezinden geçer; yaylalara ulaşım için zemin yapısı nedeniyle yüksek tabanlı araçlar tercih edilmelidir.",
+    "kulturel_ipucu": "Yaz aylarında düzenlenen yayla şenliklerinde Kafkas ve Karadeniz halk oyunları ile yerel el sanatları geleneklerini gözlemlemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Çiğdem Yaylası",
+    "Dikmen Yaylası Hendek",
+    "Hendek Bayraktepe",
+    "Selman Dede Hendek"
+  ]
+}

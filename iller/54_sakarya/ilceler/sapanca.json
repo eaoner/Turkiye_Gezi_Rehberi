@@ -1,0 +1,63 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Sapanca",
+  "ilce_slug": "sapanca",
+  "ilce_qid": "Q49108711",
+  "spot": "Samanlı Dağları'nın eteklerinde tektonik bir tatlı su gölünün kıyısına kurulan ilçe, zengin bitki örtüsü ve su havzasıyla öne çıkar.",
+  "genel_bakis": "Sapanca, Marmara Bölgesi'nin doğusunda, adını verdiği tatlı su gölünün güney kıyısında uzanan köklü bir yerleşim merkezidir. Kuzeyinde göl aynası, güneyinde ise Samanlı Dağları'nın gürgen, kayın ve kestane ormanlarıyla kaplı dik yamaçları arasında konumlanan ilçe, tarih boyunca İpek Yolu güzergâhında stratejik bir geçiş noktası niteliği taşımıştır. Günümüzde zengin su havzası ve gür bitki örtüsü, yerleşimin coğrafi karakterini belirleyen temel unsurlardır.\n\nİlçe yerleşim dokusu, sahil boyunca uzanan yürüyüş hatları ile iç kesimlerdeki yayla ve vadi koridorları etrafında şekillenir. Dört mevsim canlılığını koruyan orman örtüsü, yerel derelerin oluşturduğu vadiler ve göl ekosistemi, doğa yürüyüşü ve su sporları gibi açık hava faaliyetleri için elverişli bir zemin sunar. Doğu Marmara'nın önemli kültür ve su koridorlarından biri olan Sapanca, geleneksel yaşam pratiklerini koruyan köyleri ve zengin göl kıyısı peyzajıyla dikkat çeker.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sapanca Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tektonik kökenli bir tatlı su gölü olan havza, çevresini saran sazlık alanlar ve kıyı yürüyüş hatlarıyla sucul ekosistemin merkezidir.",
+      "gorsel_arama_terimi": "Sapanca Golu",
+      "wikidata_qid": "Q2169620"
+    },
+    {
+      "ad": "Rüstem Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kanuni Sultan Süleyman'ın veziriazamı Rüstem Paşa adına 16. yüzyılda Mimar Sinan tarafından inşa edilen tarihi ibadethane ve menzil menşeli yapıdır.",
+      "gorsel_arama_terimi": "Sapanca Rustem Pasa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırkpınar Sahili ve Parkı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Gölün güneybatı kıyısında geniş yeşil alanlar, asırlık çınarlar ve yürüyüş hatlarıyla çevrili seyir ve dinlenme noktasıdır.",
+      "gorsel_arama_terimi": "Sapanca Kirkpinar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İstanbuldere",
+      "kategori": "Doğal Alan",
+      "aciklama": "Samanlı Dağları'ndan göle dökülen derenin oluşturduğu vadi tabanı, kayın ormanları ve doğal su yataklarıyla çevrili bir yürüyüş parkurudur.",
+      "gorsel_arama_terimi": "Sapanca Istanbuldere",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çerkez Peyniri",
+      "aciklama": "Bölgedeki Kafkas göçmenlerinin geleneksel yöntemlerle sütü mayalayarak ürettiği, hafif tuzlu ve isli çeşidi de bulunan yerel peynir."
+    },
+    {
+      "ad": "Abaza Pastası (Aşampa)",
+      "aciklama": "Mısır ununun kaynar suyla yoğrulup pişirilmesiyle hazırlanan ve geleneksel peynir eşliğinde tüketilen yöresel lapa yemeği."
+    },
+    {
+      "ad": "Cevizli İncir Tatlısı",
+      "aciklama": "Kurutulmuş incirlerin ceviz içiyle doldurulup hafif şerbet kıvamında fırınlanmasıyla sunulan geleneksel bir tatlı çeşidi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar aylarında doğanın canlanması ve sonbaharda orman örtüsünün renk geçişleri ziyaret için en uygun dönemdir.",
+    "ulasim_notu": "Anadolu Otoyolu ve D-100 karayolu üzerinden karayoluyla, ayrıca ilçe merkezindeki istasyon üzerinden demiryolu hattıyla ulaşım sağlanabilir.",
+    "kulturel_ipucu": "İlçeye bağlı köylerde Kafkas ve Karadeniz göçmen kültürünün harmanlandığı yerel mimari ve geleneksel el sanatları izleri görülebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sapanca Golu",
+    "Sapanca Rustem Pasa Camii",
+    "Sapanca Kirkpinar"
+  ]
+}

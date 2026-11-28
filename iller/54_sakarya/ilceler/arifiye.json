@@ -1,0 +1,63 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Arifiye",
+  "ilce_slug": "arifiye",
+  "ilce_qid": "Q3696167",
+  "spot": "Sapanca Gölü'nün doğu kıyısında konumlanan Arifiye, zengin göl ekosistemi, yeşil korulukları ve Marmara ile Anadolu'yu buluşturan köklü demiryolu mirasıyla öne çıkar.",
+  "genel_bakis": "Arifiye, Sakarya Ovası'nın batı ucunda, Sapanca Gölü'nün doğu kıyı şeridi ile Sakarya Nehri vadisi arasında yer alır. Tarihsel süreçte Anadolu Bağdat Demiryolu hattının önemli kavşak noktalarından biri haline gelen yerleşim, Cumhuriyet döneminde kurulan Köy Enstitüsü mirasıyla eğitim ve kültür alanında derin bir hafıza kazanmıştır. Coğrafi konumu, ilçeyi hem lojistik bir merkez hem de sulak alan biyolojik çeşitliliğinin korunduğu doğal bir eşik yapmaktadır.\n\nGöl kıyısındaki sazlık habitatları, göçmen su kuşlarının dinlenme alanları arasında bulunur. İl Ormanı Tabiat Parkı'nın geniş meşe, gürgen ve kayın ormanlarıyla çevrili etekleri, doğa yürüyüşü ve açık hava etkinlikleri için dengeli bir çevre sağlar. Arifiye, göl kıyısı rekreasyon alanları, gölet çevresi parkları ve verimli tarım arazileriyle sakin bir tabiat rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İl Ormanı Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sapanca Gölü'ne bakan yamaçlarda yer alan tabiat parkı; meşe, kayın, gürgen ve çam ağaçlarından oluşan orman dokusu, yürüyüş parkurları ve temiz havasıyla ilçe sınırlarında korunan önemli bir yeşil alandır.",
+      "gorsel_arama_terimi": "Sakarya Il Ormani Tabiat Parki",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sapanca Gölü Arifiye Sahil Şeridi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Gölün doğu yakasını çevreleyen kıyı bandı; geniş sazlık ekosistemi, su kuşu gözlem noktaları ve kıyı boyunca uzanan bisiklet yollarıyla dingin bir göl manzarası sunar.",
+      "gorsel_arama_terimi": "Sapanca Golu Arifiye",
+      "wikidata_qid": "Q7420935"
+    },
+    {
+      "ad": "Arifiye Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede yer alan gölet; etrafındaki yürüyüş yolları, yeşil koruluk alanlar ve dinlenme noktalarıyla su kıyısında sakin çevre sunan bir doğal dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Arifiye Goleti Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Arifiye Tren Garı Binası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Anadolu demiryolu ağının önemli duraklarından biri olan gar yerleşkesi, kentin sanayi ve ulaşım tarihini yansıtan sivil mimari çizgileriyle demiryolu hafızasını yaşatır.",
+      "gorsel_arama_terimi": "Arifiye Tren Gari",
+      "wikidata_qid": "Q4795861"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Islama Köfte",
+      "aciklama": "Kemik suyu ve kırmızı toz biberli sosa batırılarak ızgarada kızartılan ekmek dilimleri üzerinde servis edilen, yöreye özgü geleneksel köfte türüdür."
+    },
+    {
+      "ad": "Kabak Tatlısı",
+      "aciklama": "Sakarya'nın beyaz kestane kabağından fırınlanarak hazırlanan, lifli ve yumuşak dokusuyla bilinen tescilli tatlıdır."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Dövülmüş buğday ve etin ağır ateşte pişirilmesiyle yapılan, üzerine süt kaymağının eritilip kızartılmasıyla elde edilen dartı gezdirilen yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, göl çevresinde doğa yürüyüşü ve tabiat parkı gezileri için en elverişli iklim şartlarını sunar.",
+    "ulasim_notu": "Yüksek hızlı tren ve anahat trenleri doğrudan Arifiye Garı'nda durur; D-100 ve otoyol bağlantılarıyla kara yolu erişimi kolaydır.",
+    "kulturel_ipucu": "Sapanca Gölü kıyısındaki sulak alanlarda mevsimlik su kuşlarını gözlemlerken doğal sazlık dokusuna ve sessizliğe özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sapanca Golu",
+    "Sakarya Il Ormani Tabiat Parki",
+    "Arifiye Tren Gari"
+  ]
+}

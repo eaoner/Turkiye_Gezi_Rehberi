@@ -1,0 +1,52 @@
+{
+  "plaka": "54",
+  "il_adi": "Sakarya",
+  "ilce_adi": "Ferizli",
+  "ilce_slug": "ferizli",
+  "ilce_qid": "Q2340133",
+  "spot": "Sakarya Nehri'nin bereketli havzasında yer alan Ferizli, tarihi kalıntıları ve dingin göl kıyılarıyla öne çıkan sakin bir kırsal duraktır.",
+  "genel_bakis": "Sakarya'nın kuzey kesiminde, Karadeniz kıyı şeridi ile iç kesimler arasında konumlanan Ferizli, verimli alüvyon ovaları ve ormanlık alanlarıyla çevrilidir. Tarih boyunca Sakarya Nehri'nin sağladığı su kaynakları ve stratejik geçiş güzergâhı sayesinde yerleşim gören bölge, Bizans dönemine uzanan savunma yapıları ve kırsal mimari örnekleriyle dikkat çeker.\n\nİlçenin doğal karakterini şekillendiren en önemli unsurlardan biri, sazlıklarla kaplı kıyı şeridi ve zengin kuş popülasyonuna ev sahipliği yapan Akgöl'dür. Tarımsal üretimin ve geleneksel köy yaşantısının sürdüğü Ferizli, doğayla baş başa vakit geçirmek ve bölgenin köklü geçmişine tanıklık eden taş yapı kalıntılarını keşfetmek isteyenler için özgün bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Seyifler Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Seyifler Köyü sınırları içinde yer alan ve Bizans döneminde Sakarya Nehri geçişini kontrol etmek amacıyla inşa edildiği değerlendirilen savunma yapısıdır. Nehir taşkınlarına ve zamana direnmiş olan kale surlarının kalıntıları, bölgenin Orta Çağ askeri mimarisine ışık tutar.",
+      "gorsel_arama_terimi": "Seyifler Kalesi Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akgöl",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ferizli ile Karasu sınırında uzanan tatlı su gölü, çevresini saran sazlıklar, nilüfer yatakları ve su kuşlarıyla zengin bir sulak alan ekosistemi oluşturur. Kıyı hattı, doğa yürüyüşleri ve kuş gözlemi için dingin bir ortam barındırır.",
+      "gorsel_arama_terimi": "Akgöl Sakarya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bakırlı Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bakırlı Köyü yakınlarındaki yükseltide bulunan antik dönem gözetleme ve savunma noktasıdır. Doğu Roma devrinden kalan duvar izleri ve taş temeller, ovanın geçmişteki savunma hattını belgeler.",
+      "gorsel_arama_terimi": "Bakırlı Ferizli Sakarya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Sütün kaynatılıp üzerindeki kaymağın hafif ateşte tortulaştırılmasıyla hazırlanan dartı sosu ile buğday ve etin dövülerek pişirilmesinden oluşan geleneksel tören aşıdır."
+    },
+    {
+      "ad": "Kabak Tatlısı",
+      "aciklama": "Bölgenin verimli topraklarında yetişen bal kabağının şekerle fırınlanıp üzerine dövülmüş fındık ve tahin serpilerek servis edildiği coğrafi işaretli tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; göl çevresinde yürüyüş yapmak ve doğal dokuyu ılıman hava şartlarında gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Adapazarı il merkezine yaklaşık yirmi beş kilometre uzaklıkta olup D650 karayolu üzerinden kuzeye doğru ilerleyen karayolu bağlantısıyla ulaşılır.",
+    "kulturel_ipucu": "İlçenin köylerinde yerel üreticilerin sunduğu bal kabağı, taze mısır ekmeği ve geleneksel dartı gibi doğal lezzetleri yerinde inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Akgöl Ferizli Sakarya",
+    "Seyifler Kalesi Sakarya",
+    "Ferizli Sakarya manzarası"
+  ]
+}

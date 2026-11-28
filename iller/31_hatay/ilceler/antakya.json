@@ -1,0 +1,67 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Antakya",
+  "ilce_slug": "antakya",
+  "ilce_qid": "Q49100745",
+  "spot": "Asi Nehri kıyısında kurulan Antakya, ilk çağlardan bu yana farklı inançların ve kadim kültürlerin bir arada harmanlandığı köklü bir Akdeniz merkezidir.",
+  "genel_bakis": "Habib-i Neccar Dağı eteklerinde ve Asi Nehri'nin bereketli havzasında konumlanan Antakya, Helenistik dönemde Seleukos İmparatorluğu tarafından kurulmuş kadim bir yerleşimdir. Roma ve Bizans çağlarında Doğu Akdeniz'in ticaret, kültür ve inanç kavşaklarından biri haline gelen kent, yüzyıllar boyunca çok katmanlı mimari dokusunu ve farklı toplulukların ortak yaşam geleneğini muhafaza etmiştir.\n\nAntik su yolları, taş döşeli dar sokakları ve tarihi ibadethaneleriyle ilçe, zengin arkeolojik mirası günümüze taşır. Akdeniz ile Levant coğrafyasının kesişim noktasında gelişen zengin mutfak kültürü ve asırlık taş yapıları, Antakya'yı bölgesel mirasın en belirgin simgelerinden biri konumuna getirmiştir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "St. Pierre Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Habib-i Neccar Dağı yamacındaki doğal bir mağaranın genişletilmesiyle oluşturulan kilise, Hristiyanlık tarihinin en erken ibadet mekanlarından biri kabul edilir.",
+      "gorsel_arama_terimi": "Church of Saint Peter Antakya",
+      "wikidata_qid": "Q1255562"
+    },
+    {
+      "ad": "Hatay Arkeoloji Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Antik Çağ mozaik koleksiyonları, heykelleri ve lahitleriyle dünya çapında önemli bir yere sahip olan kapsamlı arkeoloji müzesidir.",
+      "gorsel_arama_terimi": "Hatay Archaeology Museum",
+      "wikidata_qid": "Q2634341"
+    },
+    {
+      "ad": "Habib-i Neccar Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Anadolu'da inşa edilmiş ilk camilerden biri olarak kabul edilen yapı, bünyesindeki türbeler ve medrese avlusuyla kentin manevi merkezlerindendir.",
+      "gorsel_arama_terimi": "Habib-i Neccar Mosque",
+      "wikidata_qid": "Q3668383"
+    },
+    {
+      "ad": "Tarihi Antakya Evleri ve Dar Sokaklar",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yüksek taş duvarlar ardında saklı avluları ve ahşap cumbacı mimarisiyle geçmiş yüzyılların geleneksel yerleşim dokusunu yansıtan sokak dokusudur.",
+      "gorsel_arama_terimi": "Antakya old town street",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tepsi Kebabı",
+      "aciklama": "Zırhla kıyılan etin baharatlar ve sarımsakla yoğrularak tepsiye yayılması ve taş fırında közlenmiş sebzelerle pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Hatay Künefesi",
+      "aciklama": "İnce tel kadayıfın özel tuzsuz peynirle buluştuğu, iki yüzü de kömür ateşinde kızartılarak üzerine şerbet dökülen tescilli tatlıdır."
+    },
+    {
+      "ad": "Oruk",
+      "aciklama": "İnce çekilmiş bulgur hamurunun kıyma, ceviz ve yöresel baharatlarla doldurulup haşlanarak veya kızartılarak servis edildiği içli köftedir."
+    },
+    {
+      "ad": "Humus",
+      "aciklama": "Haşlanmış nohutun tahin, sarımsak, kimyon ve zeytinyağı ile pürüzsüz kıvama getirilip tereyağında kavrulmuş çam fıstığıyla sunulduğu mezedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki yüksek sıcaklıklar göz önüne alındığında, ilçeyi gezmek için en elverişli dönem ilkbahar ve sonbahar aylarıdır.",
+    "ulasim_notu": "İlçe merkezine şehir içi toplu taşıma hatları, çevre ilçelerden kalkan minibüsler ve karayolu bağlantılarıyla rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Tarihi ibadethaneleri gezerken yerel kılık-kıyafet kurallarına özen gösterilmeli, çarşı içinde zanaatkarların taş işçiliği ve dokuma gelenekleri yakından incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Church of Saint Peter Antakya",
+    "Hatay Archaeology Museum",
+    "Habib-i Neccar Mosque"
+  ]
+}

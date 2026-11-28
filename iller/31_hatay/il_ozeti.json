@@ -1,0 +1,87 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "il_slug": "hatay",
+  "il_qid": "Q83274",
+  "bolge": "Akdeniz",
+  "kapak_baslik": "Medeniyetlerin Kesiştiği Mozaik Coğrafya",
+  "kapak_alt_baslik": "Antik Seleukeia Pieria limanından Habib-i Neccar ve St. Pierre mirasına uzanan tarihi kavşak",
+  "kapak_gorsel_sorgulari": [
+    "Saint Peter Church Antakya Hatay",
+    "Titus Tunnel Samandag Hatay",
+    "Habib-i Neccar Mosque Hatay",
+    "Sokollu Mehmet Pasha Complex Payas"
+  ],
+  "editoryal_giris": "Akdeniz'in doğu ucunda Amanos Dağları ile Asi Nehri'nin kucaklaştığı bereketli Amik Ovası üzerinde konumlanan Hatay, tarih boyunca kıtaların, ticaret yollarının ve farklı inançların kesişim noktası olmuştur. Antik Çağ'da Doğu Roma'nın en önemli metropollerinden biri sayılan Antakya'dan Samandağ kıyısındaki Seleukeia Pieria antik limanına uzanan bu coğrafya; kaya kiliseleri, görkemli mozaikleri ve binlerce yıllık su mühendisliği anıtlarıyla zengin bir kültürel birikimi bugüne taşır.\n\nFarklı kültürlerin ortak bir yaşam kültürü etrafında yüzyıllardır yoğrulduğu kent, köklü geçmişini mimari mirasının yanı sıra gastronomi alanında da somutlaştırır. Asırlık defne korularından Harbiye'nin kanyon vadilerine, Payas Külliyesi'nden Musa Ağacı'nın gölgesine dek uzanan her köşe, geçmişin izlerini Akdeniz esintisiyle harmanlayan derin bir coğrafi kimlik barındırır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Amanos Dağları ile Akdeniz arasında yer alan ilde Akdeniz iklimi egemendir; kıyılarda ılıman hava görülürken iç kesimlerdeki vadi ve ovalarda yazlar sıcak ve kuraktır.",
+    "en_iyi_mevsim": "Tarihi alanları gezmek ve doğa yürüyüşleri yapmak için ılıman hava şartlarının sürdüğü ilkbahar (mart-mayıs) ve sonbahar (eylül-kasım) ayları uygundur.",
+    "ulasim_mantigi": "İl geneline karayolu ve Hatay Havalimanı üzerinden ulaşım sağlanır; ilçe ve ören yerleri arasındaki geçişler için minibüs hatları ile özel araç tercih edilir.",
+    "one_cikan_kimlik": [
+      "Mozaik ve Arkeoloji Mirası",
+      "Kültürlerin Kesişim Noktası",
+      "Geleneksel Gastronomi Merkezi",
+      "Antik Liman ve Su Mühendisliği"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Antakya ve Tarihi Çekirdek",
+      "duraklar": [
+        "Hatay Arkeoloji Müzesi",
+        "St. Pierre Kilisesi",
+        "Habib-i Neccar Camii"
+      ],
+      "aciklama": "Günün ilk bölümünde kentin zengin mozaik koleksiyonunu barındıran müze incelenir. Ardından erken Hristiyanlık döneminin önemli kaya kiliselerinden St. Pierre ve tarihi Habib-i Neccar Camii ziyaret edilerek geleneksel kentsel doku deneyimlenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Samandağ Kıyısı ve Antik Miras",
+      "duraklar": [
+        "Titus Tüneli",
+        "Beşikli Mağara",
+        "Hıdırbey Musa Ağacı",
+        "Vakıflı Köyü"
+      ],
+      "aciklama": "Roma mühendisliği eseri Titus Tüneli ve hemen yanındaki kaya mezarlarından oluşan Beşikli Mağara gezilir. Öğleden sonra asırlık çınar Musa Ağacı'nın bulunduğu Hıdırbey ile geleneksel mimarisini koruyan Vakıflı Köyü ziyaret edilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kuzey Koridoru ve Tarihi Yapılar",
+      "duraklar": [
+        "Bakras Kalesi",
+        "Payas Sokollu Mehmet Paşa Külliyesi",
+        "İssos Harabeleri"
+      ],
+      "aciklama": "Belen Geçidi boyunca ilerlenerek stratejik konumdaki Bakras Kalesi uzaktan izlenir. Mimar Sinan eseri Payas Külliyesi'nde kervansaray ve hamam yapıları incelendikten sonra Erzin yönündeki antik İssos kalıntılarıyla rota tamamlanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Hatay Künefesi",
+      "aciklama": "Tel kadayıfın özel tuzsuz peynirle harmanlanarak köz üzerinde pişirilmesi ve sıcak şerbetle buluşturulmasıyla hazırlanan tescilli tatlı."
+    },
+    {
+      "ad": "Tepsi Kebabı",
+      "aciklama": "Zırhla çekilmiş dana ve kuzu kıymasının sarımsak, biber ve baharatlarla yoğrularak yayvan tepside fırınlanmasıyla yapılan et yemeği."
+    },
+    {
+      "ad": "Kağıt Kebabı",
+      "aciklama": "Kıyılmış et ve baharat harcının yağlı kağıt üzerine ince biçimde serilerek fırında kendi buharında pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Humus",
+      "aciklama": "Haşlanmış nohut, tahin, limon ve sarımsak karışımının sıcak zeytinyağı veya tereyağı eşliğinde sunulduğu geleneksel meze."
+    },
+    {
+      "ad": "Oruk",
+      "aciklama": "İnce bulgur, et ve baharatla yoğrulan dış kabuğun cevizli ve kıymalı iç harçla doldurularak fırınlandığı veya kızartıldığı içli köfte çeşidi."
+    },
+    {
+      "ad": "Kaytaz Böreği",
+      "aciklama": "Elle açılan mayalı ince hamurun üzerine baharatlı kıymalı ve nar ekşili harç konularak fırınlanan yöresel hamur işi."
+    }
+  ],
+  "editoryal_not": "Hatay seyahatinde antik dönem eserleri ile kıyı kanyonlarını kapsayan rotaları gezerken coğrafi mesafeleri ve arazi yapısını dikkate almak, özellikle yaz aylarında sıcak hava şartlarına hazırlıklı olmak önerilir."
+}

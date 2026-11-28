@@ -1,0 +1,64 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Payas",
+  "ilce_slug": "payas",
+  "ilce_qid": "Q49107655",
+  "spot": "İskenderun Körfezi kıyısında yükselen anıtsal Sokollu Mehmet Paşa Külliyesi ve heybetli kalesiyle tarihin Akdeniz ile buluştuğu kadim durak.",
+  "genel_bakis": "Payas, Akdeniz kıyısında Amanos Dağları ile masmavi körfezin arasına kurulmuş, stratejik konumu sayesinde ilk çağlardan itibaren önemli bir geçiş güzergâhı olmuş köklü bir yerleşimdir. Antik dönemde İssos ovasının güney ucunda yer alan bölge, özellikle Osmanlı idaresi altında hac ve ticaret yollarının güvenliğini sağlayan anıtsal bir menzil merkezine dönüşmüştür. Tarih boyunca kervanların ve orduların mola verdiği bu kıyı kasabası, mimari zenginliğini günümüze kadar korumayı başarmıştır.\n\nİlçenin silüetini belirleyen en önemli unsur, Mimar Sinan imzasını taşıyan görkemli menzil külliyesi ve hemen yanı başındaki savunma kalesidir. Külliye bünyesindeki kervansaray, arasta ve cami, Osmanlı klasik mimarisinin bölgedeki en somut örneklerini oluşturur. Payas, denizden gelen esintiyi Amanosların yamaçlarıyla buluşturan coğrafyası, zeytin ağaçları ve derin tarihi mirasıyla Hatay'ın kıyı hattındaki en karakterli kültür duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sokollu Mehmet Paşa Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sadrazam Sokollu Mehmet Paşa tarafından Mimar Sinan'a inşa ettirilen 16. yüzyıl menzil külliyesidir. Kervansaray, cami, medrese, hamam ve kapalı arasta bölümlerinden oluşan anıtsal yapı, Osmanlı hac ve ticaret yolunun en önemli durakları arasındadır.",
+      "gorsel_arama_terimi": "Sokollu Mehmet Paşa Külliyesi Payas",
+      "wikidata_qid": "Q28828695"
+    },
+    {
+      "ad": "Payas Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Haçlılar döneminden itibaren kullanılan, Osmanlılar tarafından külliye ve liman güvenliğini sağlamak amacıyla tahkim edilen hendekli sahil kalesidir. Dörtgen planı ve sağlam burçlarıyla kıyı savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Payas Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cin Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Külliye ile sahil arasında gözetleme ve ileri karakol amacıyla inşa edilmiş silindirik taş kuledir. Körfezden yaklaşan deniz trafiğini ve çevredeki ovayı denetlemek üzere stratejik bir noktaya konumlandırılmıştır.",
+      "gorsel_arama_terimi": "Cin Kulesi Payas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Payas Arastası",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Sokollu Mehmet Paşa Külliyesi içerisinde yer alan tonozlu kapalı çarşıdır. Dönemin ticaret kervanlarına hizmet veren dükkân düzeni ve taş mimarisiyle külliyenin iktisadi kalbini temsil eder.",
+      "gorsel_arama_terimi": "Payas Arastası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Oruk",
+      "aciklama": "İnce çekilmiş bulgurlu harcın baharatlı kıyma ve cevizle doldurulup haşlanarak veya fırınlanarak hazırlandığı geleneksel Hatay usulü içli köftedir."
+    },
+    {
+      "ad": "Kaytaz Böreği",
+      "aciklama": "Mayalı hamurun elle incecik açılarak üzerine nar ekşisi, soğan ve baharatlı kıymalı harç konularak fırınlandığı yöresel bir hamur işidir."
+    },
+    {
+      "ad": "Kireçte Kabak Tatlısı",
+      "aciklama": "Bal kabağının kireç kaymağında dinlendirilip şerbette pişirilmesiyle yapılan, dışı çıtır içi yumuşak kıvamlı meşhur tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, Akdeniz ikliminin bunaltıcı yaz sıcakları olmadan tarihi yapıları ve sahil şeridini yürüyerek gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Payas, D817 karayolu üzerinde İskenderun ile Dörtyol arasında yer alır. Düzenli karayolu minibüs seferleri ve demiryolu bağlantısı ile kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Sokollu Mehmet Paşa Külliyesi bünyesindeki arastada yerel el sanatları ve zeytin ürünleri incelenebilir; avludaki anıt zeytin ağacı görülmeye değerdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sokollu Mehmet Paşa Külliyesi Payas",
+    "Payas Kalesi Hatay",
+    "Payas Külliyesi arasta",
+    "Cin Kulesi Payas"
+  ]
+}

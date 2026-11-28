@@ -1,0 +1,63 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "İskenderun",
+  "ilce_slug": "iskenderun",
+  "ilce_qid": "Q174341",
+  "spot": "Amanos Dağları'nın eteklerinde Akdeniz ile buluşan İskenderun, köklü liman mirası ve çok kültürlü mimarisiyle öne çıkar.",
+  "genel_bakis": "Büyük İskender'in doğu seferi sırasında MÖ 333 yılındaki İssos zaferinin ardından Alexandria ad Alexandrum adıyla kurulan İskenderun, tarih boyunca Akdeniz ile Mezopotamya arasındaki ticaret kapılarından biri olmuştur. Amanos Dağları ile Akdeniz'in kıvrımlı sahil şeridi arasında uzanan yerleşim, yüzyıllar boyunca Levant ticaretinin kalbinin attığı korunaklı bir liman kenti hüviyetini sürdürmüştür.\n\nİlçenin kentsel dokusu, geç Osmanlı ve erken Cumhuriyet döneminden kalan sivil mimari örnekleri, farklı inanç topluluklarına ait ibadethaneleri ve palmiyeli sahil kordonuyla biçimlenir. Doğu Akdeniz'in çok katmanlı kültürel mirasını yansıtan İskenderun; deniz ticareti, sahil parkları ve yöreye özgü zengin mutfak kültürüyle Hatay'ın kıyıya açılan önemli merkezidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İskenderun Deniz Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Cumhuriyet döneminin ilk deniz müzelerinden biri olan yapı, Türk denizcilik tarihi, gemi modelleri ve yöreye ait denizcilik objelerini sergiler.",
+      "gorsel_arama_terimi": "İskenderun Deniz Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İskenderun Sahil Kordonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Akdeniz kıyısı boyunca uzanan, palmiyelerle çevrili yürüyüş parkurları, anıt meydanı ve liman manzarası sunan sahil bandıdır.",
+      "gorsel_arama_terimi": "İskenderun Sahili",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kaptan Mehmet Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Osmanlı döneminde inşa edilen, taş işçiliği ve sade mimari hatlarıyla ilçenin tarihi kent merkezinde yer alan klasik ibadethanedir.",
+      "gorsel_arama_terimi": "Kaptan Mehmet Paşa Camii İskenderun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İskenderun Müjdeleme Latin Katolik Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ondokuzuncu yüzyılda inşa edilen ve ilçenin çok kültürlü dini mirasını yansıtan tarihi katedral niteliğindeki taş yapıdır.",
+      "gorsel_arama_terimi": "İskenderun Latin Katolik Kilisesi",
+      "wikidata_qid": "Q4179379"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İskenderun Döneri",
+      "aciklama": "Özel baharatlı sosu, lavaş ekmeği ve sarımsaklı sos dokunuşuyla hazırlanan, ilçeye özgü lezzet."
+    },
+    {
+      "ad": "Kireçte Kabak Tatlısı",
+      "aciklama": "Kireç suyunda bekletilerek dışı çıtır, içi yumuşak kıvamda pişirilen ve tahinle servis edilen geleneksel tatlı."
+    },
+    {
+      "ad": "Kaytaz Böreği",
+      "aciklama": "Mayalı hamurun kıymalı, nar ekşili ve soğanlı harçla fırınlanmasıyla yapılan yöresel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, yüksek nem ve sıcaklıkların azaldığı en uygun dönemdir.",
+    "ulasim_notu": "Hatay Havalimanı ve Adana yönünden otoyol bağlantısı ve demir yolu hattı ile ilçeye erişim sağlanır.",
+    "kulturel_ipucu": "Tarihi çarşı bölgesinde yürüyerek gezmek ve sahil boyunca gün batımını izlemek tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "İskenderun sahil kordonu",
+    "İskenderun Deniz Müzesi",
+    "İskenderun Latin Katolik Kilisesi"
+  ]
+}

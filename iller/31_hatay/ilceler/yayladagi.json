@@ -1,0 +1,64 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Yayladağı",
+  "ilce_slug": "yayladagi",
+  "ilce_qid": "Q1811157",
+  "spot": "Türkiye'nin en güney ucunda yer alan Yayladağı, Keldağ'ın eteklerinde uzanan verimli arazileri, köklü defne sabunu geleneği ve Akdeniz kıyısındaki koylarıyla tanınır.",
+  "genel_bakis": "Hatay'ın güney sınırında konumlanan Yayladağı, Akdeniz ile Amanos Dağları'nın kesiştiği engebeli bir topoğrafyaya sahiptir. Tarih boyunca farklı medeniyetlerin geçiş güzergâhında yer alan ilçe, antik çağlarda Kasion Dağı olarak adlandırılan Keldağ'ın heybetli siluetiyle çevrilidir. Dağlık yapısı ve vadi tabanları, Akdeniz iklimi ile karasal etkilerin harmanlandığı özel bir mikroiklim oluşturur. Bu coğrafi karakter, yörede zengin bir bitki örtüsünün ve asırlık zeytin ile defne ağaçlarının serpilmesine zemin hazırlamıştır.\n\nİlçenin kırsal mimarisi, taş işçiliğine dayalı geleneksel köy evleriyle dikkat çeker. Yörede tarım ve ormancılık başlıca geçim kaynakları arasında yer alırken, geleneksel yöntemlerle kaynatılan defne sabunları bölgenin en bilinen kültürel simgesidir. Hem Çabala Vadisi boyunca uzanan doğal oluşumlar hem de kıyı şeridindeki Karamağara koyu, doğaseverler için zengin güzergâhlar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karamağara Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Keldağ'ın eteklerinde dik kayalıklarla çevrili bir vadinin denizle buluştuğu noktada yer alır. Doğal korunaklı yapısı ve berrak deniziyle Akdeniz kıyısındaki önemli jeolojik koylardandır.",
+      "gorsel_arama_terimi": "Yayladagi Karamagara Koyu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Keldağ (Casius)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Antik dönemde kutsal kabul edilen ve Kasion adıyla bilinen dağ, Akdeniz'den dik yükselen kütlesiyle dikkat çeker. Zirve hattı geniş bir kıyı panoramasının izlenebildiği yürüyüş rotalarına sahiptir.",
+      "gorsel_arama_terimi": "Mount Casius Keldag",
+      "wikidata_qid": "Q1735100"
+    },
+    {
+      "ad": "Barış Manço Su Başı Parkı ve Çabala Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan vadi, gür su kaynakları ve ulu çınar ağaçlarıyla çevrili bir dinlenme alanıdır. Dağ yamaçlarından süzülen kaynak sularının geçtiği vadi, serin mikroiklimiyle öne çıkar.",
+      "gorsel_arama_terimi": "Yayladagi Cabala Vadisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Roma Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki dere yatağı üzerinde kesme taş işçiliğiyle inşa edilmiş olan tek kemerli köprü, Roma döneminden günümüze ulaşan sağlam mühendislik yapısını yansıtır.",
+      "gorsel_arama_terimi": "Yayladagi Roma Koprusu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yayladağı Lokumu",
+      "aciklama": "Geleneksel yöntemlerle kaynatılan, yoğun kıvamı ve yöreye özgü aromasıyla öne çıkan tescilli bir tatlı çeşididir."
+    },
+    {
+      "ad": "Defne Sabunu ve Yağı",
+      "aciklama": "Yabani defne ağaçlarının meyvelerinden geleneksel kazanlarda kaynatılarak elde edilen saf defne yağı ve sabunları yörenin kadim üretim mirasındandır."
+    },
+    {
+      "ad": "Katıklı Ekmek",
+      "aciklama": "Çökelek, biber salçası, zahter ve zeytinyağı ile hazırlanan harcın taş fırınlarda mayalı hamur üzerine sürülerek pişirilmesiyle yapılan yöresel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları hem doğa yürüyüşleri hem de ılıman hava şartları açısından en elverişli dönemdir.",
+    "ulasim_notu": "Antakya il merkezinden güneye doğru uzanan D825 karayolu üzerinden minibüs veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Sonbahar aylarında kırsal mahallelerde kurulan geleneksel defne kaynatma kazanlarını ve zeytin hasadı ritüellerini gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Yayladagi Keldag",
+    "Yayladagi Karamagara",
+    "Yayladagi Hatay",
+    "Mount Casius Turkey"
+  ]
+}

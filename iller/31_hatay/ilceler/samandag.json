@@ -1,0 +1,71 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Samandağ",
+  "ilce_slug": "samandag",
+  "ilce_qid": "Q2782103",
+  "spot": "Akdeniz kıyısında antik liman kenti Seleukeia Pieria, devasa Titus Tüneli ve uzanan kumsallarıyla öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Samandağ, Akdeniz'in doğu kıyısında Asi Nehri'nin denize döküldüğü verimli delta ovasında kurulmuştur. MÖ dördüncü yüzyılın sonlarında Seleukos İmparatorluğu'nun başkenti Antiokheia'ya liman olarak inşa edilen Seleukeia Pieria antik kenti, bölgenin kadim liman ve ticaret merkezi kimliğini oluşturur. Roma İmparatorluğu döneminde dağlardan inen taşkın sularının limanı doldurmasını engellemek amacıyla dağa oyulan Titus Tüneli ve yanındaki Beşikli Mağara, antik mühendisliğin günümüze ulaşan en somut örnekleri arasında yer alır.\n\nİlçe coğrafyası, Musa Dağı eteklerinden başlayarak kıyı boyu uzanan geniş kumsal şeridi ve narenciye bahçeleriyle biçimlenmiştir. Vakıflı ve Hıdırbey gibi yamaç köyleri geleneksel taş mimarisi, zengin ziraat kültürü ve asırlık çınar varlığıyla dikkat çeker. Kıyı ekosistemi, caretta caretta ve yeşil deniz kaplumbağalarının Doğu Akdeniz'deki önemli yumurtlama sahalarındandır. Kültürel doku ise ipek dokumacılığı, zeytincilik ve yerel Akdeniz mutfağı etrafında sürdürülmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Titus Tüneli",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma İmparatoru Vespasianus döneminde yapımına başlanan ve oğlu Titus tarafından tamamlanan tünel, antik limanı sel sularından korumak için dağ kütlesi tamamen insan gücüyle oyularak inşa edilmiştir.",
+      "gorsel_arama_terimi": "Titus Tüneli Samandağ",
+      "wikidata_qid": "Q1229715"
+    },
+    {
+      "ad": "Beşikli Mağara",
+      "kategori": "Antik Kent",
+      "aciklama": "Titus Tüneli'nin doğu yamacında kayalara oyulmuş Roma dönemi nekropol alanıdır. Kireçtaşı kayaya sütunlar, kemerler ve mezar nişleri şeklinde işlenmiş anıtsal mezar odalarını barındırır.",
+      "gorsel_arama_terimi": "Beşikli Mağara Samandağ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Seleukeia Pieria Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "I. Seleukos Nikator tarafından MÖ 300 civarında liman kenti olarak kurulan yerleşim; sur kalıntıları, tapınak izleri ve antik su yapılarıyla Çevlik mevkiinde yayılmaktadır.",
+      "gorsel_arama_terimi": "Seleucia Pieria Samandag",
+      "wikidata_qid": "Q1071190"
+    },
+    {
+      "ad": "Hıdırbey Musa Ağacı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Musa Dağı eteklerindeki Hıdırbey Köyü meydanında yer alan, devasa gövde çevresi ve geniş taç yapısıyla bilinen anıtsal Doğu çınarıdır. Yöresel kültürde çeşitli efsanelerle anılır.",
+      "gorsel_arama_terimi": "Musa Ağacı Hıdırbey Samandağ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Samandağ Sahili ve Çevlik Kumsalı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Asi Nehri ağzından Çevlik Limanı'na kadar uzanan kesintisiz sahil şeridi, deniz kaplumbağalarının yuvalama alanı ve göçmen kuşların mola noktası niteliğindedir.",
+      "gorsel_arama_terimi": "Samandağ sahili Çevlik",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Biberli Ekmek",
+      "aciklama": "Karahindiba ve çökelek peyniri, acı biber salçası, zahter ve zeytinyağı harcının mayalı hamur üzerine yayılmasıyla fırınlanan geleneksel yassı ekmek."
+    },
+    {
+      "ad": "Samandağ Biberi",
+      "aciklama": "İlçe topraklarında yetişen, ince kabuklu, sivri formlu ve yüksek acılık derecesiyle bilinen tescilli yerel biber çeşidi."
+    },
+    {
+      "ad": "Kireçte Kabak Tatlısı",
+      "aciklama": "Bal kabağının kireç suyunda bekletilerek dışının kıtır, içinin yumuşak kalması sağlanıp şerbetle kaynatılmasıyla hazırlanan yöresel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları antik alan gezileri ve kıyı yürüyüşleri için en uygun iklim şartlarını sunar; yaz ayları sıcak ve nemlidir.",
+    "ulasim_notu": "Antakya merkezden Samandağ ilçe merkezine ve Çevlik ören yerine karayolu üzerinden minibüs ve araçlarla düzenli ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye bağlı Vakıflı Köyü organik tarım ve geleneksel reçel üretimiyle; Hıdırbey Köyü ise asırlık çınar çevresindeki yerel pazarıyla bilinir."
+  },
+  "gorsel_arama_terimleri": [
+    "Titus Tüneli Samandağ",
+    "Beşikli Mağara Samandağ",
+    "Seleucia Pieria Samandag",
+    "Musa Ağacı Hıdırbey"
+  ]
+}

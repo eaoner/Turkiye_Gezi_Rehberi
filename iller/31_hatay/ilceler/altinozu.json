@@ -1,0 +1,57 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Altınözü",
+  "ilce_slug": "altinozu",
+  "ilce_qid": "Q117789884",
+  "spot": "Zeytin ağaçlarıyla çevrili tepeleri, köklü manastır geçmişi ve sarp vadilere kurulan ortaçağ kaleleriyle Altınözü, Hatay'ın güneydoğusunda sakin bir kültürel rota sunar.",
+  "genel_bakis": "Hatay'ın güneydoğu sınırında yer alan Altınözü, Akdeniz iklimi ile karasal iklim geçiş kuşağında, verimli zeytinliklerin ve engebeli kireçtaşı tepelerin arasında uzanır. Bölgenin geçmişi Antik Çağ'a ve Doğu Roma dönemine kadar uzanmaktadır. Tarih boyunca Antakya havzası ile Halep arasındaki ticaret yollarının güvenliğini sağlayan stratejik bir geçit noktası olmuş, bu özelliği nedeniyle sarp kayalıklar üzerine inşa edilen savunma kaleleriyle donatılmıştır. Yüzyıllardır süregelen zeytincilik geleneği, ilçenin hem ekonomik can damarını hem de peyzajını biçimlendirmiştir.\n\nİlçe coğrafyası, derin vadiler, asırlık zeytin bahçeleri ve kaya yerleşimleriyle zengin bir kırsal doku barındırır. Koz Kalesi gibi ortaçağ askeri mimarisini yansıtan kalıntılar, sarp tepelerde yükselirken; vadiler boyunca yer alan antik su yolları ve mağara manastırları bölgenin çok katmanlı inanç tarihini belgeler. Geleneksel taş mimarinin izlerini taşıyan köyleri, zeytinyağı kültürü ve sakin vadi manzaralarıyla Altınözü, kitle turizminden uzak, doğayla tarihin iç içe geçtiği özgün bir gezi rotasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Koz Kalesi (Kürşat Kalesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antakya Prensliği döneminde stratejik bir gözetleme ve savunma noktası olarak kullanılan kale, sarp bir tepe üzerinde yükselir. Kalın burçları ve kesme taş duvar kalıntıları günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Koz Kalesi Altinozu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mar Yuhanna Rum Ortodoks Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine bağlı Sarılar Mahallesi'nde yer alan tarihi taş yapı, yörenin çok kültürlü dini mirasını ve geleneksel taş işçiliğini günümüze taşır.",
+      "gorsel_arama_terimi": "Mar Yuhanna Kilisesi Sarilar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Altınözü Zeytin Bahçeleri ve Vadileri",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeyi çevreleyen engebeli yamaçlarda asırlık zeytin ağaçlarının oluşturduğu yeşil doku, vadi manzaraları ve yürüyüş yollarıyla doğaseverler için zengin bir kırsal peyzaj sunar.",
+      "gorsel_arama_terimi": "Altinozu zeytinlikleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Altınözü Zeytini ve Zeytinyağı",
+      "aciklama": "Bölgenin kireçli topraklarında yetişen halhalı ve saurani zeytinlerinden geleneksel yöntemlerle elde edilen, aroması yüksek doğal zeytinyağı."
+    },
+    {
+      "ad": "Zahter Salatası",
+      "aciklama": "Altınözü tepelerinden toplanan taze yaban kekiğinin zeytinyağı, nar ekşisi, pul biber ve taze soğan ile harmanlanmasıyla hazırlanan yöresel salata."
+    },
+    {
+      "ad": "Külçe",
+      "aciklama": "Zeytinyağı, un, rezene ve çörek otu ile yorularak fırınlanan, yöreye özgü geleneksel bir çörek türü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları kır çiçekleri ve yürüyüş için, sonbahar ayları ise zeytin hasadı dönemine tanıklık etmek için en uygun zamandır.",
+    "ulasim_notu": "Antakya il merkezinden kalkan ilçe minibüsleri veya özel araçla güneydoğu yönündeki kara yolu üzerinden yaklaşık 40 dakikada ulaşılabilir.",
+    "kulturel_ipucu": "Sonbahar mevsiminde köylerde kurulan geleneksel zeytinyağı sıkımhanelerini ve taş kırma ocaklarını gözlemlemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Koz Kalesi Hatay",
+    "Altinozu Hatay",
+    "Altinozu zeytin",
+    "Sarilar Mar Yuhanna Kilisesi"
+  ]
+}

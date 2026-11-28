@@ -1,0 +1,56 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Reyhanlı",
+  "ilce_slug": "reyhanli",
+  "ilce_qid": "Q49108069",
+  "spot": "Amik Ovası'nın bereketli topraklarında binlerce yıllık höyük yerleşimleri, zengin mozaik buluntuları ve sınır boyunun kadim ticaret hafızası bir araya gelir.",
+  "genel_bakis": "Hatay'ın doğusunda, verimli Amik Ovası üzerinde konumlanan Reyhanlı, tarih boyunca farklı uygarlıkların kesişim noktası olmuş stratejik bir yerleşim alanıdır. Tarihte İmma adıyla anılan bölge, Tunç Çağı'ndan itibaren önemli bir idari merkez işlevi görmüş; Geç Hitit krallıklarından Roma ve Bizans dönemlerine kadar uzanan kesintisiz bir yerleşim kültürüne ev sahipliği yapmıştır. Çevredeki höyüklerden çıkarılan anıtsal heykeller ve mimari kalıntılar, kentin kadim geçmişine dair somut tanıklıklar sunar.\n\nİlçe coğrafyası, düz tarım arazileri, sınır ticareti aksı ve çevresindeki sulak alanlarla şekillenir. Günümüzde ilçe sınırlarında yer alan höyükler, köprüler ve gölet havzaları, hem arkeolojik hem de doğal peyzaj açısından önemli duraklar barındırır. Reyhanlı, zengin Amik mutfak gelenekleri ve Akdeniz ile Levant havzasının harmanlandığı kültürel dokusuyla Hatay'ın doğu sınırındaki kimliğini korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tell Tayinat Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Demir Çağı'nda Patina (Unqi) Krallığı'nın başkenti olan höyük, saray yapıları, tapınak temelleri ve anıtsal bazalt heykelleriyle Yakın Doğu arkeolojisinde kritik bir yere sahiptir.",
+      "gorsel_arama_terimi": "Tell Tayinat",
+      "wikidata_qid": "Q1341071"
+    },
+    {
+      "ad": "Tell Açana (Alalah) Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Orta ve Geç Tunç Çağı'nda Mukiş Krallığı'nın başkenti olan yerleşim, İdrimi Heykeli ve çivi yazılı tabletleriyle Amik Ovası'nın en köklü arkeolojik alanlarından biridir.",
+      "gorsel_arama_terimi": "Alalakh",
+      "wikidata_qid": "Q287141"
+    },
+    {
+      "ad": "Yenişehir Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede yer alan gölet ve çevresindeki mesire alanı, tatlı su kaynakları ve sazlık ekosistemiyle ovada ferah bir dinlenme ve yürüyüş rotası oluşturur.",
+      "gorsel_arama_terimi": "Reyhanlı Yenişehir Gölü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kireçte Kabak Tatlısı",
+      "aciklama": "Bal kabağının durultulmuş kireç suyunda bekletilerek dışının kıtır, içinin yumuşak kıvama getirilmesi ve koyu şerbetle pişirilmesiyle hazırlanan geleneksel tatlı."
+    },
+    {
+      "ad": "Reyhanlı Usulü Oruk",
+      "aciklama": "İnce çekilmiş bulgur harcının içinin ceviz ve baharatlı kıymayla doldurularak fırınlandığı veya kızartıldığı içli köfte çeşidi."
+    },
+    {
+      "ad": "Tuzlu Yoğurt Çorbası",
+      "aciklama": "Bölgeye özgü süzme keçi yoğurdunun pişirilerek dayanıklı hale getirilmesiyle elde edilen tuzlu yoğurt ve buğdayla hazırlanan geleneksel çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (mart-mayıs) ve sonbahar (eylül-kasım) ayları, Amik Ovası'nın yüksek yaz sıcaklarından kaçınmak için en uygun dönemdir.",
+    "ulasim_notu": "Antakya merkezden kara yolu bağlantısıyla doğu yönünde yaklaşık 40 kilometrelik mesafede bulunur ve düzenli minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Tell Açana ve Tell Tayinat kazılarından çıkarılan ünik buluntuların bir bölümü Hatay Arkeoloji Müzesi'nde sergilenmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tell Tayinat",
+    "Alalakh Hatay",
+    "Reyhanlı Yenişehir Gölü"
+  ]
+}

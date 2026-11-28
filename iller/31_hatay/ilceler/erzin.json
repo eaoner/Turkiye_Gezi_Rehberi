@@ -1,0 +1,56 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Erzin",
+  "ilce_slug": "erzin",
+  "ilce_qid": "Q49103350",
+  "spot": "Amanos Dağları'nın eteklerinde narenciye bahçeleri, şifalı kaplıca suları ve antik çağın izlerini taşıyan İssos kalıntılarıyla Akdeniz'in sakin köşesi.",
+  "genel_bakis": "Hatay'ın en kuzeyinde yer alan Erzin, Amanos Dağları'nın batı yamaçları ile Akdeniz kıyısındaki İskenderun Körfezi arasında uzanan verimli bir ovaya kuruludur. Tarih boyunca Kilikya ile Suriye kapıları arasındaki stratejik geçiş güzergahında bulunan ilçe, Büyük İskender ile Pers Kralı III. Darius'un karşılaştığı ünlü İssos Savaşı'na sahne olan tarihi coğrafyanın merkezindedir. Yeşilin ve dağ yamaçlarının çevrelediği ilçe düzlüğü, geniş narenciye plantasyonlarıyla kaplıdır.\n\nİlçenin iklimi tipik Akdeniz karakteri taşırken, dağlardan gelen serin hava akımları ve zengin yer altı su kaynakları bölgeye özgün bir mikroiklim kazandırır. Erzin, içmeler mevkisindeki zengin mineralli termal kaynakları, Burnaz kıyı şeridindeki kumsalları ve Amanos yaylalarına uzanan yürüyüş rotalarıyla hem kültürel hem de dinlendirici bir seyahat rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İssos Antik Kenti ve Su Kemerleri",
+      "kategori": "Antik Kent",
+      "aciklama": "Büyük İskender ile III. Darius arasındaki tarihi savaşa tanıklık eden ovada yükselen antik kalıntılar, dönemin mühendislik becerisini yansıtan çok gözlü su kemerleri ve çevreye yayılan mimari bloklarla dikkat çeker.",
+      "gorsel_arama_terimi": "Issos aqueduct Erzin Hatay",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Erzin İçmeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Amanos Dağları eteklerinde yer alan ve zengin kükürt ile bikarbonat içeren maden suları, doğa içinde şifalı kaynak arayanların uğrak noktalarından biridir.",
+      "gorsel_arama_terimi": "Erzin kaplicalari Hatay",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Burnaz Sahili",
+      "kategori": "Doğal Alan",
+      "aciklama": "İskenderun Körfezi kıyısında uzanan geniş kumsalı ve kumul bitki örtüsüyle Erzin'in denize açılan doğal kapısı niteliğindedir.",
+      "gorsel_arama_terimi": "Burnaz sahili Erzin Hatay",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Erzin Narenciyesi",
+      "aciklama": "Amanos Dağları'nın alüvyonlu topraklarında yetişen, ince kabuklu, aromatik ve sulu portakal ile mandalinalardır."
+    },
+    {
+      "ad": "Kömbe",
+      "aciklama": "Özel baharat karışımı ve geleneksel ahşap kalıplarla şekillendirilen, uzun süre tazeliğini koruyan yöresel hamur tatlısıdır."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "İnce açılmış sac ekmeğinin içine yöresel çökelek, taze yeşillikler ve zeytinyağı sarılarak hazırlanan geleneksel atıştırmalıktır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ve portakal çiçeklerinin açtığı nisan dönemi ile sonbahar ayları bölgeyi gezmek için en uygun zamandır.",
+    "ulasim_notu": "D817 karayolu ve Adana-İskenderun otoyolu üzerinden kolayca ulaşılabilen ilçe, Dörtyol ve Osmaniye sınırlarına oldukça yakındır.",
+    "kulturel_ipucu": "Hasat döneminde yol boyunca kurulan tezgahlarda taze sıkılmış narenciye sularını tatmak ve yayla yollarında kısa yürüyüşler yapmak tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Issos aqueduct Erzin Hatay",
+    "Erzin Hatay",
+    "Amanos Mountains Hatay"
+  ]
+}

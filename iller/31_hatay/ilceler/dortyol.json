@@ -1,0 +1,64 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Dörtyol",
+  "ilce_slug": "dortyol",
+  "ilce_qid": "Q2451734",
+  "spot": "Amanos Dağları'nın Akdeniz ile buluştuğu verimli kıyılarda, Milli Mücadele'nin ilk kurşununa tanıklık etmiş tarihi ve yaylalarıyla öne çıkan sahil ilçesi.",
+  "genel_bakis": "Dörtyol, Hatay'ın kuzeyinde, heybetli Amanos Dağları ile İskenderun Körfezi arasında uzanan verimli Çukurova topraklarının doğu ucunda konumlanır. Narenciye bahçeleriyle çevrili ilçe, Akdeniz ikliminin getirdiği zengin bitki örtüsü ve denizden yükselen dağ silsilesiyle belirgin bir coğrafi karaktere sahiptir. Tarih boyunca Kilikya bölgesinin stratejik geçiş hatlarından biri olan Dörtyol, Milli Mücadele tarihinde 19 Aralık 1918'de işgal güçlerine karşı sıkılan ilk kurşunun adresi olarak simgesel bir öneme kavuşmuştur.\n\nİlçenin iç kesimlerinde yükselen Amanoslar, karstik su kaynakları, derin vadiler ve yaz aylarında serinlik sunan yayla yerleşimleriyle zengin bir kırsal doku oluşturur. Kıyı şeridi boyunca uzanan tarım alanları ve sahil düzlükleri, dağ yamaçlarındaki gür ormanlarla bütünleşir. Dörtyol; tarihi anıtları, yayla kültürü, narenciye üretimi ve Doğu Akdeniz'in geleneksel mutfak mirasını yansıtan özgün yapısıyla bölgenin çok yönlü yerleşimlerinden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İlk Kurşun Müzesi ve Atatürk Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Milli Mücadele döneminde işgal kuvvetlerine karşı atılan ilk kurşunun anısını yaşatmak amacıyla kurulan müzede, döneme ait tarihi belgeler, fotoğraflar, etnografik eserler ve canlandırmalar yer alır.",
+      "gorsel_arama_terimi": "Dörtyol İlk Kurşun Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İlk Kurşun Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19 Aralık 1918 tarihinde Karakese köyü civarında işgalcilere karşı başlatılan direnişi ve atılan ilk kurşunu simgeleyen anıt, ilçenin bağımsızlık mücadelesindeki tarihi rolünü temsil eder.",
+      "gorsel_arama_terimi": "Dörtyol İlk Kurşun Anıtı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuzuculu Kanyonu ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Amanos Dağları'nın eteklerinde derinleşen kanyon vadisi, içinden akan kaynak suları, çınar ağaçları ve zengin bitki örtüsüyle doğa yürüyüşleri için uygun bir açık alan güzergahıdır.",
+      "gorsel_arama_terimi": "Dörtyol Kuzuculu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çökek Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Amanos Dağları'nın yüksek kesimlerinde yer alan yayla, çam ve köknar ormanlarıyla çevrili ferah atmosferi, ahşap yayla evleri ve geleneksel yaylacılık kültürüyle bilinir.",
+      "gorsel_arama_terimi": "Dörtyol Çökek Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dörtyol Portakalı ve Narenciye Ürünleri",
+      "aciklama": "İlçenin mikroklima iklimi ve alüvyal topraklarında yetişen, ince kabuğu ve yüksek şeker oranıyla tanınan coğrafi işaret tescilli narenciye türü."
+    },
+    {
+      "ad": "Oruk",
+      "aciklama": "İnce bulgur kabuğunun zırhta çekilmiş baharatlı ve cevizli kıymayla doldurulup fırında ya da haşlanarak pişirilmesiyle hazırlanan geleneksel Hatay köftesi."
+    },
+    {
+      "ad": "Sıkma ve Börek Çeşitleri",
+      "aciklama": "Sacda pişirilen ince bazlama hamurunun içine çökelek, peynir, kavrulmuş soğan ve yöresel otların sarılmasıyla hazırlanan pratik bir lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları narenciye çiçekleri ve kıyı gezileri için elverişliyken, yüksek yaylalar yaz aylarında ziyaret edilebilir.",
+    "ulasim_notu": "Adana-İskenderun otoyolu ve D-817 karayolu üzerinden kolayca ulaşılabilen ilçede demiryolu istasyonu da bulunur.",
+    "kulturel_ipucu": "Aralık ayında düzenlenen kurtuluş ve ilk kurşun anma etkinlikleri ile yaz aylarındaki yayla şenlikleri ilçe kültüründe önemli yer tutar."
+  },
+  "gorsel_arama_terimleri": [
+    "Dörtyol İlk Kurşun Anıtı",
+    "Dörtyol İlk Kurşun Müzesi",
+    "Dörtyol portakal bahçeleri",
+    "Amanos Dağları Dörtyol"
+  ]
+}

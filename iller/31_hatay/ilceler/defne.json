@@ -1,0 +1,56 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Defne",
+  "ilce_slug": "defne",
+  "ilce_qid": "Q49102747",
+  "spot": "Asi Nehri vadisinde mitolojik anlatıların, çağlayan su kaynaklarının ve zengin Akdeniz kültür mirasının buluştuğu kadim yerleşim.",
+  "genel_bakis": "Defne, Hatay'ın zengin tarihsel ve kültürel dokusunu barındıran, antik çağlardan bu yana su kaynakları ve defne koruluklarıyla anılan önemli bir yerleşim merkezidir. Mitolojide Apollon ile Daphne efsanesinin geçtiği yer olarak bilinen bölge, Helenistik ve Roma devirlerinden itibaren mesire ve sayfiye alanı kimliğini korumuştur. İlçe coğrafyası, Amanos Dağları'nın eteklerinden doğarak Asi Nehri vadisine uzanan su kaynaklarıyla şekillenir.\n\nİlçenin kültürel kimliği ipek böcekçiliği, dokumacılık ve defne sabunu üretimi gibi yüzyıllara dayanan geleneksel el sanatlarıyla harmanlanmıştır. Çok katmanlı Akdeniz mirası, ilçenin gündelik yaşamında, taş mimari unsurlarında ve zengin mutfak kültüründe kendini gösterir. Vadi boyunca sıralanan çağlayanlar ve zeytinlikler, bölgenin kadim pastoral karakterini günümüze taşımaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Harbiye Şelaleleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Antik Daphne koruluğunun kaynaklarını oluşturan ve kireçtaşı basamaklarından dökülen doğal su kaynakları ile şelaleler bütünüdür. Çok sayıda pınarın oluşturduğu su akıntıları ve çevresindeki ulu ağaçlar, vadiye özgü mikroklimayı korur.",
+      "gorsel_arama_terimi": "Harbiye Şelaleleri Hatay",
+      "wikidata_qid": "Q6073117"
+    },
+    {
+      "ad": "Büyükkaraçay Baraj Gölü ve Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Amanos Dağları eteklerinden süzülen akarsu havzasında yer alan göl ve vadi bütünü, Akdeniz maki ve çam ormanlarıyla çevrilidir. Doğa yürüyüşü ve fotoğrafçılık rotaları barındırır.",
+      "gorsel_arama_terimi": "Büyükkaraçay Barajı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Harbiye İpek Dokuma Atölyeleri",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Bölgede yüzyıllardır sürdürülen sarı koza ipek böcekçiliği ve el tezgahı dokuma mirasının yaşatıldığı geleneksel üretim alanlarıdır. Ahşap tezgahlarda dokunan doğal ipek kumaşlar yörenin yaşayan el sanatı mirasını temsil eder.",
+      "gorsel_arama_terimi": "Defne Harbiye ipek dokuma",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Fellah Köftesi",
+      "aciklama": "İnce bulgur ve irmik yoğrularak hazırlanan küçük yuvarlak köftelerin haşlanıp sarımsaklı domates sosu ve maydanozla harmanlanmasıyla yapılan yöresel bir yemektir."
+    },
+    {
+      "ad": "Zahter Salatası",
+      "aciklama": "Taze dağ kekiği (zahter) yapraklarının ayıklanarak nar ekşisi, zeytinyağı, domates ve taze soğan ile harmanlandığı aromatik bir soğuk lezzettir."
+    },
+    {
+      "ad": "Oruk",
+      "aciklama": "Dövülmüş et ve bulgurun harmanlanıp hamur haline getirilmesi, ardından cevizli ve baharatlı kıymayla doldurularak fırınlanması veya haşlanmasıyla hazırlanan Hatay tarzı içli köftedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hem gür su debisiyle şelalelerin en canlı dönemine denk gelir hem de ılıman iklimiyle vadi yürüyüşleri için uygundur.",
+    "ulasim_notu": "Antakya kent merkezine bitişik konumda bulunan ilçeye il merkezinden kalkan toplu taşıma araçları ve dolmuş hatlarıyla düzenli olarak ulaşım sağlanır.",
+    "kulturel_ipucu": "Yörede yabani defne meyvelerinden çıkarılan yağ ile geleneksel yöntemlerle kaynatılan defne sabunları bölgenin asırlık üretim kültürünün bir parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Harbiye Şelaleleri Hatay",
+    "Harbiye şelalesi Daphne",
+    "Hatay Defne ipek dokuma"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Hassa",
+  "ilce_slug": "hassa",
+  "ilce_qid": "Q2469391",
+  "spot": "Amanos Dağları'nın doğu eteklerinde volkanik lav tüpleri, asırlık zeytinlikleri ve serin yaylalarıyla öne çıkan Hassa, zengin bir coğrafi mirasa sahiptir.",
+  "genel_bakis": "Hatay'ın kuzeydoğusunda yer alan Hassa, batısını boydan boya kuşatan Amanos Dağları ile doğusundaki verimli volkanik düzlüklerin kesiştiği noktada kuruludur. İlçe arazisi, geçmiş jeolojik dönemlerde yaşanan volkanik hareketliliğin izlerini taşıyan bazalt taşları ve lav akıntısı kalıntılarıyla şekillenmiştir. Yüzyıllar boyunca kervan yollarının ve yaylacılık kültürünün önemli duraklarından biri olan bu coğrafya, dağlık yapının getirdiği mikroklima sayesinde tarımsal çeşitlilik açısından da zengin bir yapı sunar.\n\nİlçenin kırsal dokusunda geleneksel Akdeniz mimarisiyle harmanlanmış taş yapılar, yemyeşil bağlar ve asırlık zeytin ağaçları belirleyici unsurlardır. Özellikle yaz aylarında çevre yerleşimlerin serinlemek amacıyla yöneldiği yüksek rakımlı yaylaları, zengin su kaynakları ve kendine özgü lav tüpü mağaraları bölgenin doğa odaklı rotalarını oluşturur. Sakin kırsal yaşamı ve kadim dağ kültürüyle Hassa, Hatay'ın özgün jeomorfolojik zenginliğini temsil eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hassa Lav Tüpü Mağaraları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Amanos Dağları eteklerindeki volkanik lav akıntılarının soğumasıyla oluşan lav tüpleri, Türkiye'nin ender jeolojik oluşumları arasında yer alır.",
+      "gorsel_arama_terimi": "Hassa lav tüpü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gazeluşağı Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Orta Çağ boyunca bölgedeki dağ geçitlerini ve kervan yollarını denetlemek amacıyla sarp bir tepeye inşa edilmiş tarihi gözetleme kalesidir.",
+      "gorsel_arama_terimi": "Gazeluşağı Kalesi Hassa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çardak Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Amanoslar'ın yüksek kesimlerinde çam ve sedir ormanları arasında yer alan, serin havası ve su kaynaklarıyla bilinen geleneksel yayla yerleşimidir.",
+      "gorsel_arama_terimi": "Çardak Yaylası Hassa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hassa Biberi ve Kurutmalıkları",
+      "aciklama": "Volkanik topraklarda yetiştirilen, kendine has aroması ve etli yapısıyla bilinen tescilli biber çeşidi ile kışlık kurutmalıklar."
+    },
+    {
+      "ad": "Tepsi Kebabı",
+      "aciklama": "Zırhla kıyılan kuzu etinin yöresel baharatlar ve biber salçasıyla harmanlanıp yuvarlak tepsilerde taş fırında pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Kömbe",
+      "aciklama": "Özel ahşap kalıplarla şekil verilen ve yedi çeşit baharat harcıyla tatlandırılan geleneksel bayram çöreği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve lav alanlarını gezmek için ilkbahar ile sonbahar; serin yaylaları ziyaret etmek için ise yaz ayları uygundur.",
+    "ulasim_notu": "İl merkezine yaklaşık seksen kilometre mesafede bulunan ilçeye D825 karayolu üzerinden karayoluyla rahatlıkla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede sürdürülen geleneksel yaylacılık kültürü ve sonbahar aylarında kurulan biber salçası kaynatma kazanları kırsal yaşamın önemli ritüellerindendir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hassa Amanos Dağları",
+    "Hassa Hatay"
+  ]
+}

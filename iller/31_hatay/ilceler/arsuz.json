@@ -1,0 +1,64 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Arsuz",
+  "ilce_slug": "arsuz",
+  "ilce_qid": "Q49100847",
+  "spot": "Amanos Dağları'nın Akdeniz ile buluştuğu kıyı şeridinde yer alan Arsuz, antik çağlardan günümüze uzanan tarihi dokusu ve sahil manzaralarıyla öne çıkar.",
+  "genel_bakis": "Hatay'ın batısında, Akdeniz kıyısında uzanan Arsuz, antik dönemde Rhosus adıyla bilinen ve Seleukoslar döneminden itibaren yerleşim gören köklü bir sahil merkezidir. Arka planını Amanos Dağları'nın gür bitki örtüsünün çevrelediği ilçe, kıyı boyunca devam eden yerleşim dokusu, doğal liman özelliği ve asırlık çınar ağaçlarının gölgelediği akarsu yataklarıyla belirginleşir. Bölgenin geçmişinde Roma, Bizans ve Osmanlı dönemlerine ait izler bir arada varlığını sürdürür.\n\nİlçe genelinde deniz turizminin yanı sıra kıyı boyunca uzanan tarihi sokaklar, ibadethaneler ve dağ eteklerinden Akdeniz'e dökülen dereler önemli keşif duraklarını oluşturur. Geleneksel Akdeniz kıyı mimarisi örneklerinin görülebildiği Arsuz, narenciye bahçeleri ve zeytinliklerle bezeli coğrafyasıyla bölgenin sakin kıyı yerleşimlerinden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mar Yuhanna Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Arsuz merkezinde yer alan tarihi Rum Ortodoks kilisesidir. Yüzyıllardır korunan taş mimarisi, ahşap ikonostasisi ve dini freskleriyle bölgenin çok kültürlü geçmişinin anıtsal simgelerindendir.",
+      "gorsel_arama_terimi": "Arsuz Mar Yuhanna Kilisesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Arsuz Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik dönemden günümüze ulaşan sahil gözetleme kulesi kalıntılarıdır. Denizden gelebilecek tehlikelere karşı inşa edilen savunma surlarının izleri kıyı hattında gözlemlenebilir.",
+      "gorsel_arama_terimi": "Arsuz Kalesi Hatay",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Meryem Ana Havuzu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Amanos Dağları eteklerinde, Hacıahmetli Deresi üzerinde yer alan doğal kaya havuzu ve kanyon formasyonudur. Serin kaynak suları ve çevreleyen gür bitki örtüsüyle bilinir.",
+      "gorsel_arama_terimi": "Arsuz Meryem Ana Havuzu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Arsuz Sahil Şeridi ve Deniz Feneri",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Akdeniz kıyısı boyunca uzanan yürüyüş rotası ve tarihi fenerin bulunduğu burun bölgesidir. Gün batımı izleme noktası olarak öne çıkan alan, kıyı boyunca açık deniz seyri imkanı sunar.",
+      "gorsel_arama_terimi": "Arsuz deniz feneri sahili",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kireçte Kabak Tatlısı",
+      "aciklama": "Balkabağının kireç suyunda bekletilerek dışının çıtır, içinin yumuşak kıvama getirilmesiyle hazırlanan ve tahin ile servis edilen geleneksel tatlı."
+    },
+    {
+      "ad": "Zahter Salatası",
+      "aciklama": "Amanos Dağları'ndan toplanan taze yabani dağ kekiğinin zeytinyağı, nar ekşisi, pul biber ve taze soğan ile harmanlanmasıyla yapılan yöresel meze."
+    },
+    {
+      "ad": "Kaytaz Böreği",
+      "aciklama": "Taş fırınlarda nar ekşili, soğanlı ve kıymalı harcın mayalı hamur üzerine konularak fındık büyüklüğünde açılıp pişirilmesiyle yapılan lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ve sonbaharın ilk dönemi yürüyüş, doğa keşfi ve tarihi mekan ziyaretleri için en uygun zaman dilimidir.",
+    "ulasim_notu": "İskenderun ilçe merkezinden sahil yolu üzerinden kalkan minibüsler ve karayolu bağlantısı ile kolayca ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki tarihi ibadethane ve taş sokakları incelerken yerel narenciye ve zeytinyağı kültürünü gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Arsuz Mar Yuhanna Kilisesi",
+    "Arsuz Hatay sahil",
+    "Arsuz deniz feneri",
+    "Arsuz Meryem Ana Havuzu"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Kırıkhan",
+  "ilce_slug": "kirikhan",
+  "ilce_qid": "Q3032005",
+  "spot": "Amik Ovası ile Amanos Dağları'nın kesişiminde yer alan Kırıkhan, kadim ticaret yollarının kavşağı ve zengin tarımsal mirasıyla öne çıkar.",
+  "genel_bakis": "Hatay il merkezinin kuzeydoğusunda konumlanan Kırıkhan, Amik Ovası'nın verimli toprakları ile Amanos Dağları'nın doğu yamaçları arasında kurulmuştur. Tarih boyunca doğudan batıya ve kuzeyden güneye uzanan kervan yollarının üzerinde önemli bir konaklama ve geçiş noktası olan ilçe, adını da bu güzergâhtaki tarihi han yapılarından almıştır. Çevresinde yer alan höyükler, kaleler ve antik yerleşim izleri, bölgenin Tunç Çağı'ndan Hitit, Roma ve Osmanlı dönemlerine kadar kesintisiz bir iskân geçmişine sahip olduğunu gösterir.\n\nGünümüzde ilçe ekonomisi büyük ölçüde verimli ovanın sunduğu pamuk, buğday, kavun ve narenciye tarımına dayanmaktadır. Amanos Dağları'na doğru yükselen engebeli coğrafya, yaylaları ve serin su kaynaklarıyla ova sıcağından uzaklaşmak isteyenler için doğal bir sığınak oluşturur. İlçede yetişen kendine has kokusu ve tatlı aromasıyla bilinen Kırıkhan kavunu ile ovadan dağlara uzanan zengin gastronomi kültürü, ilçenin özgün kimliğini tamamlayan unsurların başında gelir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Beyazıd-ı Bestami Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim bir tepede yer alan ve İslam tasavvufunun önemli isimlerinden Beyazıd-ı Bestami'ye atfedilen makam türbesi, çevresindeki cami ve sur kalıntılarıyla bölgenin en çok ziyaret edilen manevi durakları arasındadır.",
+      "gorsel_arama_terimi": "Beyazid-i Bestami Turbesi Kirikhan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Trapessac (Trapesak) Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Amanos Dağları'nın eteklerinde ovaya hâkim sarp bir kaya kütlesi üzerine inşa edilen Orta Çağ tahkimatı, Haçlılar ve Memlükler döneminde stratejik Belen Geçidi'ni ve kervan yollarını denetlemek amacıyla kullanılmıştır.",
+      "gorsel_arama_terimi": "Trapessac Castle Kirikhan Hatay",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gölbaşı Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eski Amik Gölü'nün günümüze ulaşan kalıntısı niteliğindeki bu sulak alan; zengin sazlıkları, nilüferleri ve göçmen su kuşlarına sağladığı doğal barınma ortamıyla biyolojik çeşitlilik açısından korunması gereken bir ekosistemdir.",
+      "gorsel_arama_terimi": "Golbasi Golu Kirikhan Hatay",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Darbısak Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Amik Ovası'na hâkim yüksek bir tepede kurulu olan kale kalıntıları, Antakya ile Halep arasındaki tarihi ticaret ve askeri intikal hatlarının gözetlenmesinde yüzyıllar boyunca kilit rol üstlenmiştir.",
+      "gorsel_arama_terimi": "Darbisak Kalesi Kirikhan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kırıkhan Kavunu",
+      "aciklama": "Amik Ovası'nın güneşli ikliminde ve killi-alüvyonlu topraklarında yetişen, yoğun aroması, ince kabuğu ve belirgin tatlılığı ile tanınan coğrafi işaret tescilli yöresel bir meyvedir."
+    },
+    {
+      "ad": "Tepsi Kebabı",
+      "aciklama": "Bıçak kıyması etin taze biberler, sarımsak ve yöresel baharatlarla yoğrularak yayvan dairesel tepsilere basılması ve taş fırında közlenmiş sebzeler eşliğinde pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Kömbe",
+      "aciklama": "Özel ahşap kalıplarla şekillendirilen, un, tereyağı, susam ve zencefil, tarçın, mahlep gibi yedi farklı baharat harmanıyla hazırlanan geleneksel bir fırın kurabiyesidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Ova ikliminin aşırı sıcak olmadığı nisan ve mayıs ile serinleyen eylül ve ekim ayları ilçe ve çevresini gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Antakya il merkezine yaklaşık 40 kilometre mesafede bulunan ilçeye D825 karayolu üzerinden düzenli karayolu seferleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "İlçede pazar tezgâhlarında mevsiminde taze kekik (zahter), yerli nar ekşisi ve kurutulmuş baharatlar temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kirikhan Hatay",
+    "Beyazid-i Bestami Turbesi Kirikhan",
+    "Trapessac Castle Kirikhan",
+    "Golbasi Golu Kirikhan"
+  ]
+}

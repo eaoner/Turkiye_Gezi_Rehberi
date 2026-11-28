@@ -1,0 +1,64 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Kumlu",
+  "ilce_slug": "kumlu",
+  "ilce_qid": "Q1015322",
+  "spot": "Amik Ovası'nın alüvyonlu düzlüklerinde kurulan Kumlu, binlerce yıllık höyük yerleşimleri, şifalı kaplıca suları ve zengin tarımsal peyzajıyla Hatay'ın sakin bir kırsal rotasıdır.",
+  "genel_bakis": "Hatay'ın doğu kesiminde, Amik Ovası'nın alüvyon tabanlı verimli toprakları üzerinde yer alan Kumlu, Akdeniz ile iç kara iklimi arasında uzanan bir tarım merkezidir. Antik çağlarda geniş bataklıklar ve göl alanlarıyla çevrili olan havza, tarih boyunca doğudan batıya ilerleyen kervan yollarının ve farklı medeniyetlerin geçiş koridoru olmuştur. 1940'lı yıllardan itibaren gölün kurutulması ve bataklıkların ıslah edilmesiyle modern yerleşim dokusu şekillenmiş, bölgeye zengin tarımsal potansiyel kazandırılmıştır.\n\nİlçe arazisi, ilk çağlardan bu yana tarımsal üretim amacıyla kullanılan ve yüzeyinde çok sayıda antik yerleşim katmanı barındıran höyüklerle çevrilidir. Kilis dağlarından gelerek ovayı sulayan Afrin Çayı'nın getirdiği alüvyon kumları ilçenin hem coğrafi kimliğini hem de adını belirlemiştir. Kumlu, güneyindeki Hamam bölgesinin zengin kükürtlü yeraltı suları, pamuk ve buğday tarlaları ve geleneksel ova kültürüyle sakin bir gezi profili sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kırcaoğlu Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Kırcaoğlu Mahallesi sınırlarında yer alan höyük, Kalkolitik Çağ'dan Roma dönemine kadar uzanan çok katmanlı seramik ve mimari kalıntılarıyla Amik Ovası'nın köklü yerleşim tarihine ışık tutar.",
+      "gorsel_arama_terimi": "Kircaoglu Hoyuk Hatay",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hamam Termal Kaynakları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eski Hamam bölgesinde yüzeye çıkan ve mineral açısından zengin kükürtlü termal su kaynakları, Roma döneminden bu yana şifa ve dinlenme amacıyla değerlendirilen doğal bir duraktır.",
+      "gorsel_arama_terimi": "Hamam Hatay kaplica",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kaletepe Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Amik Ovası'nın stratejik noktalarından birinde yükselen höyük, Tunç Çağı'na tarihlenen buluntuları ve yükseltisiyle dönemin savunma ve gözetleme yerleşimlerinin özelliklerini yansıtır.",
+      "gorsel_arama_terimi": "Kaletepe Hatay",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Afrin Çayı Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeye adını veren alüvyon kumlarını taşıyan ve ovayı boydan boya besleyen Afrin Çayı, kıyı şeridindeki sazlıklar ve geniş tarım arazileri arasında dingin bir kırsal doğa manzarası sunar.",
+      "gorsel_arama_terimi": "Afrin Cayi Hatay",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tepsi Kebabı",
+      "aciklama": "Zırhtan geçirilmiş dana veya koyun kıymasının baharatlar, sarımsak ve biberle yoğrulup yuvarlak siniye basılarak fırınlanmasıyla hazırlanan geleneksel bir Hatay yemeğidir."
+    },
+    {
+      "ad": "Hatay Humusu",
+      "aciklama": "Haşlanmış nohutların ince çekilerek tahin, zeytinyağı, kimyon ve sarımsakla harmanlanıp sıcak tereyağı ve pul biber gezdirilerek sunulan karakteristik bir mezedir."
+    },
+    {
+      "ad": "Oruk",
+      "aciklama": "İnce bulgur, et ve dövülmüş baharatların yoğrulmasıyla hazırlanan dış harcın içine cevizli ve soğanlı kıyma doldurularak fırında ya da haşlanarak pişirilen yöresel içli köftedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki yoğun ova sıcağından kaçınmak için bölgeyi nisan-mayıs veya eylül-ekim aylarında gezmek en elverişli koşulları sağlar.",
+    "ulasim_notu": "Kumlu, Antakya ve Reyhanlı ilçe merkezlerine düzenli karayolu bağlantısına sahiptir; çevre höyüklere ve kırsal alanlara şahsi araçla ulaşım önerilir.",
+    "kulturel_ipucu": "Amik Ovası'nın zengin tarım döngüsünü gözlemlemek adına hasat mevsimlerinde tarlalar arasındaki köy yollarında sakin yürüyüşler yapılabilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kumlu Hatay",
+    "Amik Ovasi Hatay",
+    "Afrin Cayi Hatay",
+    "Kircaoglu Hoyuk Hatay"
+  ]
+}

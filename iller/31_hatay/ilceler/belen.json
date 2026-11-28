@@ -1,0 +1,52 @@
+{
+  "plaka": "31",
+  "il_adi": "Hatay",
+  "ilce_adi": "Belen",
+  "ilce_slug": "belen",
+  "ilce_qid": "Q3976906",
+  "spot": "Amanos Dağları'nın stratejik geçit noktasında yükselen Belen, asırlık kervansaray mimarisi, dağ rüzgârları ve yayla geleneğiyle tarihin kilit kavşaklarından biridir.",
+  "genel_bakis": "Belen, Amanos Dağları üzerinde Çukurova havzasını Amik Ovası ve Suriye düzlüklerine bağlayan doğal dağ geçidinde kuruludur. Coğrafi konumu nedeniyle Antik Çağ'dan itibaren Roma, Haçlı, Memlûk ve Osmanlı dönemlerinde askeri ve ticari geçişlerin en önemli kontrol noktalarından biri olmuştur. Osmanlı İmparatorluğu devrinde Kanuni Sultan Süleyman tarafından inşa ettirilen külliye, cami ve kervansaray yapıları, yerleşimin kervan yolları üzerindeki güvenlik ve konaklama işlevini kalıcı hale getirmiştir.\n\nYüksek rakımı ve temiz dağ havası, ilçeyi Akdeniz sıcağından kaçış sağlayan tarihsel bir yayla merkezine dönüştürmüştür. Belen Geçidi'nin dik yamaçlarına kurulu taş mimari, vadi tabanındaki derin vadiler ve eteklerdeki orman dokusu, ilçenin karakteristik peyzajını belirler. Hem doğa yürüyüşü rotaları hem de derin askeri ve mimari mirasıyla ilçe, Hatay'ın dağlık omurgasını temsil eden özgün duraklardandır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bakras Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Amanos Dağları'nın doğu yamacındaki sarp kayalık tepeye inşa edilen kale, Antik Çağ'dan Haçlı ve Memlûk dönemlerine kadar Belen Geçidi'ni denetleyen en kritik savunma tahkimatıdır.",
+      "gorsel_arama_terimi": "Bakras Kalesi",
+      "wikidata_qid": "Q1018894"
+    },
+    {
+      "ad": "Belen Kanuni Sultan Süleyman Külliyesi ve Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kanuni Sultan Süleyman tarafından 16. yüzyılda inşa ettirilen külliye; kervansaray, cami ve hamam birimleriyle Osmanlı menzil mimarisinin bölgedeki en somut örneğidir.",
+      "gorsel_arama_terimi": "Belen Kanuni Sultan Süleyman Kervansarayı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Belen Geçidi Seyir Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Akdeniz kıyıları ile iç bölgeleri ayıran tarihi dağ geçidi, İskenderun Körfezi ve Amik Ovası yönündeki vadi manzaralarını gözlemleme imkânı sunar.",
+      "gorsel_arama_terimi": "Belen Gecidi Hatay",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Belen Tava",
+      "aciklama": "Kuşbaşı doğranmış kuzu eti, sarımsak, arpacık soğan, domates, biber ve tereyağının fırında toprak kapta pişirilmesiyle hazırlanan tescilli fırın yemeğidir."
+    },
+    {
+      "ad": "Belen Kömbe",
+      "aciklama": "Özel kömbe baharatı karışımıyla yorulan hamurun oyma ahşap kalıplarla şekillendirilip susamla fırınlanmasıyla yapılan geleneksel kuru kurabiyedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları ılık hava koşulları ve berrak dağ manzaraları açısından en elverişli dönemdir.",
+    "ulasim_notu": "İskenderun ile Antakya'yı birbirine bağlayan D-817 kara yolu doğrudan ilçe merkezinden ve geçit rotasından geçmektedir.",
+    "kulturel_ipucu": "Dağ yamaçlarındaki taş konut dokusunu incelerken yayla geleneğinin izlerini taşıyan sokak düzenine dikkat edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bakras Kalesi",
+    "Belen Kanuni Sultan Süleyman Kervansarayı",
+    "Belen Gecidi Hatay"
+  ]
+}

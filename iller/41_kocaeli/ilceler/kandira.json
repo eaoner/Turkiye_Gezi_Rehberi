@@ -1,0 +1,68 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "ilce_adi": "Kandıra",
+  "ilce_slug": "kandira",
+  "ilce_qid": "Q1022149",
+  "spot": "Karadeniz kıyısındaki jeolojik kaya oluşumları, mavi bayraklı koyları ve köklü manda yetiştiriciliği kültürüyle Kocaeli'nin kuzey sahil kapısı.",
+  "genel_bakis": "Kandıra, Kocaeli'nin Karadeniz kıyısı boyunca uzanan en geniş yüzölçümüne sahip ilçesidir. Antik çağlardan bu yana stratejik sahil konumu ve verimli kırsal alanlarıyla bilinen bölge, ormanlık tepelerin kıyı şeridiyle buluştuğu zengin bir topoğrafyaya sahiptir. İlçe merkezi iç kesimdeki düzlükte yer alırken kıyı hattı boyunca Kerpe, Kefken, Cebeci ve Babalı gibi önemli balıkçı yerleşimleri ile doğal limanlar sıralanır.\n\nİlçenin jeolojik yapısı, kıyı boyunca dalgaların ve rüzgârın aşındırmasıyla oluşan Pembe Kayalar ve Kerpe Kayalıkları gibi anıtsal kıyı şekillerini barındırır. Roma ve Bizans dönemlerinde taş ocağı olarak işletilen kıyı alanları, Osmanlı döneminde de mimari yapılara malzeme sağlamıştır. Kırsalında devam eden manda yetiştiriciliği, keten dokuma mirası ve meşe ormanları ilçenin sakin ve karakteristik kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kefken Pembe Kayalar",
+      "kategori": "Doğal Alan",
+      "aciklama": "Suyun içinde yumuşak olup çıkarıldıktan sonra sertleşen pembe kalker bloklarından oluşan kıyı formasyonudur. Roma, Bizans ve Osmanlı dönemlerinde mimari taş ocağı olarak kullanılmış tarihi izler taşır.",
+      "gorsel_arama_terimi": "Kefken Pembe Kayalar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kerpe Kayalıkları ve Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Rüzgâr ve dalga erozyonuyla katmanlı kuleler halinde şekillenmiş dik falezler ve korunaklı doğal bir limandır. Karadeniz sahilinde dalgalardan korunan sakin koy yapısıyla öne çıkar.",
+      "gorsel_arama_terimi": "Kerpe Kayalıkları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kefken Adası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kocaeli'nin Karadeniz'deki tek yerleşimli adası olup Helenistik, Roma ve Bizans dönemlerine ait sur kalıntıları, su sarnıçları ve tarihi bir deniz feneri barındırır.",
+      "gorsel_arama_terimi": "Kefken Adası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cebeci Sahili",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş kumsalı, kumul bitki örtüsü ve açık deniz manzarasıyla ilçenin doğu sahil şeridinde yer alan uzun kıyı bandıdır.",
+      "gorsel_arama_terimi": "Cebeci Kandıra",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kandıra Yoğurdu",
+      "aciklama": "Bölgede yetiştirilen manda sütü ile inek sütünün dengeli karışımından bakır kaplarda mayalanan, yoğun kıvamlı ve kaymaklı geleneksel süt ürünüdür."
+    },
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Mevsimlik yabani yeşillik ve pazı yapraklarının soğanla sotelenerek ince açılmış hamur arasına sarılması ve saçta pişirilmesiyle hazırlanan hamur işidir."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Sütün kaynatılması sırasında yüzeyde biriken yağın kavrulmasıyla elde edilen dartının, dövülmüş buğday aşı üzerine gezdirilmesiyle servis edilen törensel yemektir."
+    },
+    {
+      "ad": "Kandıra Hindisi",
+      "aciklama": "İlçenin meşe ormanlarında doğal olarak beslenen hindilerin etiyle hazırlanan, iç pilavla birlikte pişirilen kış mevsimi klasiğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı oluşumlarını ve koyları rahatça gezmek için ilkbahar sonu ve sonbahar ayları en dengeli iklimi sunar.",
+    "ulasim_notu": "İzmit ilçe merkezinden kuzeye ayrılan D605 karayolu takip edilerek Kandıra merkezine ve kıyı yerleşimlerine ulaşım sağlanır.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında köylülerin getirdiği taze süt ürünleri, dartı ve geleneksel Kandıra bezi dokumaları incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kefken Pembe Kayalar",
+    "Kerpe Kayalıkları",
+    "Kefken Adası",
+    "Kandıra sahil"
+  ]
+}

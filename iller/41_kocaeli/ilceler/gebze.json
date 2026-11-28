@@ -1,0 +1,67 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "ilce_adi": "Gebze",
+  "ilce_slug": "gebze",
+  "ilce_qid": "Q49103654",
+  "spot": "Tarihi İpek Yolu'nun Marmara kapısı Gebze, Mimar Sinan imzalı külliyesi, Hannibal Anıtı, Eskihisar Kalesi ve zengin doğasıyla öne çıkar.",
+  "genel_bakis": "Kocaeli'nin batısında yer alan Gebze, antik çağlardan itibaren Asya ile Avrupa arasındaki kara ve deniz ulaşımının en önemli geçiş kapılarından birini oluşturmuştur. Bitinya Krallığı döneminden Roma, Bizans ve Osmanlı devirlerine uzanan kesintisiz yerleşim geçmişi, kenti askeri sefer yollarının ve kervan güzergâhlarının stratejik bir menzili haline getirmiştir. Ünlü Kartacalı komutan Hannibal'ın yaşamının son dönemini geçirdiği topraklar olan ilçe, aynı zamanda Fatih Sultan Mehmed'in son otağını kurduğu Hünkar Çayırı gibi Osmanlı tarihinin dönüm noktalarına ev sahipliği yapar.\n\nGünümüzde sanayi ve teknoloji üretimiyle tanınan Gebze, bu modern dokusunun ardında asırlık anıtsal yapıları ve tabiat alanlarını titizlikle muhafaza eder. Çoban Mustafa Paşa Külliyesi'nin klasik Osmanlı mimarisi, sahil bandında Marmara Denizi'ne bakan tarihi Eskihisar Kalesi ve kanyon morfolojisiyle bilinen Ballıkayalar vadisi, ilçenin çok katmanlı kimliğini yansıtır. Kültürel miras, anıt mezarlar ve kentsel meydanlar ilçe dokusunda bütünlüklü bir gezi güzergâhı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çoban Mustafa Paşa Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "16. yüzyılda Mimar Sinan ve ekibi tarafından inşa edilen cami, medrese, kütüphane, kervansaray ve şadırvandan oluşan anıtsal menzil külliyesidir.",
+      "gorsel_arama_terimi": "Çoban Mustafa Paşa Külliyesi Gebze",
+      "wikidata_qid": "Q6073847"
+    },
+    {
+      "ad": "Eskihisar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İzmit Körfezi'nin geçiş noktasını ve liman güvenliğini denetlemek amacıyla Bizans döneminde inşa edilmiş sahil kalesidir.",
+      "gorsel_arama_terimi": "Eskihisar Kalesi Gebze",
+      "wikidata_qid": "Q5400269"
+    },
+    {
+      "ad": "Osman Hamdi Bey Evi ve Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Türk müzeciliğinin öncüsü Osman Hamdi Bey'in 19. yüzyıl sonunda Eskihisar kıyısında inşa ettirdiği ve atölye olarak kullandığı tarihi konaktır.",
+      "gorsel_arama_terimi": "Osman Hamdi Bey Müzesi Eskihisar",
+      "wikidata_qid": "Q7107085"
+    },
+    {
+      "ad": "Ballıkayalar Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kireçtaşı kanyon vadisi, jeolojik kaya oluşumları, yürüyüş patikaları ve göletleriyle zengin bir yaban hayatı barındıran koruma alanıdır.",
+      "gorsel_arama_terimi": "Ballıkayalar Kanyonu Gebze",
+      "wikidata_qid": "Q4851752"
+    },
+    {
+      "ad": "Hannibal Anıt Mezarı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kartacalı komutan Hannibal'ın Gebze topraklarındaki anısını yaşatmak üzere dikilmiş heykel ve kitabelerden oluşan anıt alandır.",
+      "gorsel_arama_terimi": "Hannibal Anıtı Gebze",
+      "wikidata_qid": "Q17596041"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Süt kaymağının ağır ateşte kaynatılmasıyla hazırlanan dartı sosunun dövülmüş buğday ve etle buluştuğu geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Yabani dağ otları ve pırasa harcının ince açılmış hamurla sac veya fırında pişirilmesiyle yapılan geleneksel bir hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi yapılar ve kanyon yürüyüşleri için hava sıcaklıklarının ılıman seyrettiği nisan-haziran ile eylül-kasım dönemleri uygundur.",
+    "ulasim_notu": "İlçe merkezine Marmaray banliyö hattı, şehirlerarası trenler ve karayolu bağlantıları üzerinden doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Eskihisar sahilindeki tarihi konak ve kale ile ilçe merkezindeki menzil külliyesini bir arada kapsayan bir rota kentin tarihini daha iyi aktarır."
+  },
+  "gorsel_arama_terimleri": [
+    "Çoban Mustafa Paşa Külliyesi",
+    "Eskihisar Kalesi Gebze",
+    "Ballıkayalar Tabiat Parkı",
+    "Osman Hamdi Bey Müzesi"
+  ]
+}

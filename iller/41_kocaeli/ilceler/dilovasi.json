@@ -1,0 +1,51 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "ilce_adi": "Dilovası",
+  "ilce_slug": "dilovasi",
+  "ilce_qid": "Q2473716",
+  "spot": "İzmit Körfezi'nin kuzey kıyısında, köklü ulaşım koridorları ile tarihi ve doğal miras alanlarını bir arada barındıran geçiş noktası.",
+  "genel_bakis": "Dilovası, Kocaeli'nin batısında İzmit Körfezi kıyısında yer alan, geçmişten günümüze önemli bir ticaret ve ulaşım geçidi olma niteliğini koruyan bir ilçedir. Dilderesi vadisi boyunca uzanan ilçe arazisi, kıyı şeridinden başlayarak kuzeydeki ormanlık tepelere kadar yükselir. Antik dönemlerden itibaren doğu ile batıyı birbirine bağlayan tarihi yolların kavşağında kurulmuş olan yerleşim, stratejik konumuyla bölgesel hareketliliğin merkezinde bulunmuştur.\n\nİlçenin tarihi dokusu, Osmanlı dönemi su mimarisinin zarif örnekleri ve anıtsal yapılarıyla zenginleşir. Mimar Sinan tarafından inşa edilen tarihi taş köprü ve Osmanlı ordularının sefer güzergâhında bulunan menzil yapıları, Dilovası'nın kültürel mirasının temelini oluşturur. Sahil şeridi ile kuzey platolarındaki orman varlığı, bölgenin sanayi kimliğinin ötesinde keşfedilmeyi bekleyen tarihi ve coğrafi derinliğini ortaya koymaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mimar Sinan Köprüsü (Sultan Süleyman Köprüsü)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dilderesi üzerinde 16. yüzyılda Kanuni Sultan Süleyman döneminde Mimar Sinan tarafından kesme taş bloklarla inşa edilen üç kemerli tarihi köprü, Osmanlı menzil güzergâhının kilit geçiş noktalarından biridir.",
+      "gorsel_arama_terimi": "Mimar Sinan Köprüsü Dilovası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dilderesi Vadisi ve Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kuzeydeki yüksek tepelerden doğup İzmit Körfezi'ne dökülen Dilderesi ve çevresindeki vadi, ilçenin jeolojik yapısını yansıtan doğal bir su koridoru oluşturmaktadır.",
+      "gorsel_arama_terimi": "Dilderesi Dilovası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tavşancıl Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İzmit Körfezi'ne hâkim yamaçlarda konumlanan Tavşancıl Mahallesi, geleneksel sivil mimari özelliklerini barındıran ahşap karkaslı Osmanlı ve erken Cumhuriyet dönemi evleriyle öne çıkar.",
+      "gorsel_arama_terimi": "Tavşancıl Dilovası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Kocaeli yöresine özgü, sütün kaymağından elde edilen dartının buğday ve etle uzun süre dövülerek pişirilmesiyle hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Pazı, ıspanak veya çeşitli dağ otlarının iç harç olarak kullanıldığı, fırında pişirilen yöresel otlu hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava yürüyüşleri ve tarihi köprü çevresini rahat hava şartlarında gezmek için en uygun dönemdir.",
+    "ulasim_notu": "D-100 kara yolu ve TEM otoyolu bağlantıları sayesinde İstanbul ve Kocaeli merkezden kara yolu veya bölgesel otobüslerle kolayca ulaşılır.",
+    "kulturel_ipucu": "Tavşancıl sokaklarındaki geleneksel sivil mimari dokusunu incelerken Osmanlı dönemi sahil menzil yerleşimlerinin plan şeması gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mimar Sinan Köprüsü Dilovası",
+    "Tavşancıl Dilovası"
+  ]
+}

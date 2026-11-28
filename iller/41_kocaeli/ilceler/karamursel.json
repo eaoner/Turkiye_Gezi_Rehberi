@@ -1,0 +1,63 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "ilce_adi": "Karamürsel",
+  "ilce_slug": "karamursel",
+  "ilce_qid": "Q2248693",
+  "spot": "İzmit Körfezi'nin güney kıyısında yer alan Karamürsel, Osmanlı denizcilik mirası, zengin sahil şeridi ve köklü el sanatları geleneğiyle öne çıkar.",
+  "genel_bakis": "Karamürsel, İzmit Körfezi'nin güney sahilinde Samanlı Dağları'nın eteklerine kurulan köklü bir yerleşim merkezidir. Adını Osmanlı Devleti'nin ilk kaptan-ı deryası kabul edilen Karamürsel Alp'ten alan ilçe, fethinden itibaren Türk denizciliğinin Marmara'daki en mühim üslerinden biri konumuna yükselmiştir. Tarihi boyunca tersaneleri, deniz ticareti ve bereketli kıyı topraklarıyla gelişimini sürdüren bölge, günümüzde de denizle kurduğu güçlü bağı muhafaza etmektedir.\n\nİlçe coğrafyası, kıyı şeridinin yanı sıra iç kesimlere doğru uzanan vadiler ve ormanlık yaylalarla çevrilidir. Tarımsal üretimde kiraz ve zeytin bahçeleri önemli bir yer tutarken, yöreye özgü sepet örücülüğü somut olmayan kültürel mirasın en belirgin temsilcisidir. Karamürsel, tarihi anıtları, sahil yürüyüş aksı ve doğayla iç içe yayla yollarıyla Marmara havzasında sakin bir gezi güzergahı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karamürsel Alp Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı Devleti'nin ilk amirali ve Karesi Beyliği sonrasında kurulan ilk donanmanın komutanı Karamürsel Alp'in ebedi istirahatgahıdır. İlçe merkezinde yer alan anıt yapı, Türk denizcilik tarihi açısından simgesel değere sahiptir.",
+      "gorsel_arama_terimi": "Karamürsel Alp Türbesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Karamürsel Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geç Osmanlı ve erken Cumhuriyet döneminin geleneksel sivil mimarisini yansıtan ahşap karkaslı konaklar, ilçe merkezinin eski sokak dokusunu meydana getirir. Çoğu iki veya üç katlı yapılar, dönemin kentsel yaşantısını belgeler.",
+      "gorsel_arama_terimi": "Karamürsel tarihi evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karamürsel Sahili ve Kordonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İzmit Körfezi boyunca uzanan geniş kordon boyu, körfez manzarası eşliğinde yürüyüş ve bisiklet imkanı sunan ferah bir açık alan düzenlemesidir. Akşam saatlerinde körfezin karşı kıyısını izlemek için sıklıkla tercih edilir.",
+      "gorsel_arama_terimi": "Karamürsel sahili Kocaeli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Başdeğirmen Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Samanlı Dağları eteklerinde, asırlık çınar ağaçları ve akarsu boyunca uzanan doğal bir dinlenme alanıdır. Yürüyüş parkurları ve su kaynakları ile ilçenin doğa yürüyüşü noktalarından biridir.",
+      "gorsel_arama_terimi": "Karamürsel Başdeğirmen Kocaeli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karamürsel Sepet Peyniri",
+      "aciklama": "Yöreye özgü hasır sepetlerde şekillendirilip olgunlaştırılan, hafif tuzlu ve gözenekli yapısıyla tanınan geleneksel bir peynir türüdür."
+    },
+    {
+      "ad": "Karamürsel Kirazı",
+      "aciklama": "Samanlı Dağları yamaçlarındaki mikroklimal etki sayesinde yetişen, iri taneli, sert ve tatlı meyve yapısıyla bilinen tescilli yerel ürün."
+    },
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Kandıra ve Karamürsel kırsalında yaygın olarak hazırlanan, pazı, ıspanak veya dağ otları karışımıyla harmanlanan fırınlanmış hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, hem sahil etkinlikleri hem de dağ yamaçlarındaki doğa gezileri için en elverişli dönemdir.",
+    "ulasim_notu": "Kocaeli merkezden ve Yalova yönünden D130 karayolu üzerinden minibüs veya şahsi araçla, ayrıca Körfez hattındaki deniz otobüsleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Fındık çıtalarından el işçiliğiyle örülen ve 'ufak tefek gördün de Karamürsel sepeti mi sandın' deyimine esin kaynağı olan meşhur sepetlerin atölyeleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karamürsel sahili",
+    "Karamürsel Alp Heykeli",
+    "Karamürsel Kocaeli"
+  ]
+}

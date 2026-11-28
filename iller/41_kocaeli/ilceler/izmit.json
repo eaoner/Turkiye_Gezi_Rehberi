@@ -1,0 +1,60 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "ilce_adi": "İzmit",
+  "ilce_slug": "izmit",
+  "ilce_qid": "Q1958650",
+  "spot": "Antik Nikomedia mirası üzerinde yükselen İzmit, körfez kıyısındaki anıtsal Osmanlı yapıları ve köklü sanayi mirasıyla Marmara'nın kilit tarih kavşaklarından biridir.",
+  "genel_bakis": "Kocaeli Yarımadası'nın doğusunda, İzmit Körfezi'nin iç kesiminde konumlanan ilçe, antik dönemde Roma İmparatorluğu'na başkentlik yapmış kadim Nikomedia kentinin mirasçısıdır. Tarih boyunca Asya ile Avrupa arasındaki ana kara ve deniz yolu güzergâhlarını birbirine bağlayan stratejik bir üs hüviyetini koruyan İzmit, Osmanlı döneminde saray erkânının uğrak noktası olmuş, denizcilik ve ticaret merkezi olarak önemini sürdürmüştür. Dik yamaçlardan kıyı şeridine doğru kademeli olarak inen yerleşim dokusu, antik sur kalıntıları ile Osmanlı dönemi konak ve dini yapılarını bir arada barındırır.\n\nCumhuriyet döneminde Türkiye sanayileşmesinin öncü merkezlerinden birine dönüşen ilçe, bugün hem sanayi mirasını müzeler aracılığıyla geleceğe taşıyan hem de korunmuş tarihi mahalleleriyle geçmişe tanıklık eden zengin bir kentsel yapı sergiler. Körfezin kıyısında yer alan parklar ve sahil bandı, kentin modern çehresini oluştururken yamaçlara serpiştirilmiş ahşap konaklar, camiler ve anıt yapılar geleneksel Marmara mimarisinin özgün örneklerini korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İzmit Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sultan II. Abdülhamid'in tahta çıkışının yirmi beşinci yıldönümü anısına 1902 yılında inşa edilen kule, Kemalettin Bey'in neoklasik tasarımıyla Körfez manzarasına hâkim bir yamaçta yükselir. Dört katlı kesme taş yapısı ve her cephesindeki mermer kabartma bezemeleriyle kentin en belirgin simgesidir.",
+      "gorsel_arama_terimi": "İzmit Saat Kulesi",
+      "wikidata_qid": "Q12813130"
+    },
+    {
+      "ad": "Kasr-ı Hümayun Saray Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Sultan Abdülaziz döneminde av köşkü ve konaklama yapısı olarak inşa edilen neobarok tarzındaki saray, İstanbul dışındaki nadir Osmanlı saray yapılarındandır. Tavan süslemeleri, dönemin mobilyaları ve mermer işçiliği dikkat çeker.",
+      "gorsel_arama_terimi": "Kasr-ı Hümayun İzmit",
+      "wikidata_qid": "Q6078712"
+    },
+    {
+      "ad": "Pertev Mehmet Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mimar Sinan'ın 16. yüzyılda inşa ettiği Yeni Cuma Külliyesi'nin ana yapısı olan cami, tek kubbeli klasik Osmanlı mimarisinin zarafetini taşır. Geniş avlusu, asırlık çınarları ve revaklı son cemaat yeriyle kentsel merkezde huzurlu bir duraktır.",
+      "gorsel_arama_terimi": "Pertev Mehmet Paşa Camii İzmit",
+      "wikidata_qid": "Q6043445"
+    },
+    {
+      "ad": "Kocaeli Bilim Merkezi ve SEKA Kâğıt Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Türkiye'nin ilk kâğıt fabrikası yerleşkesinde kurulan kompleks, endüstriyel mirasın korunarak kültür alanına dönüştürüldüğü geniş bir mekândır. Orijinal makineler, üretim hatları ve kâğıt tarihine ışık tutan zengin salonlar yer alır.",
+      "gorsel_arama_terimi": "SEKA Kağıt Müzesi İzmit",
+      "wikidata_qid": "Q28828068"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İzmit Pişmaniyesi",
+      "aciklama": "Un, şeker ve tereyağının geleneksel yöntemlerle ağdalaştırılıp tel tel çekilmesiyle hazırlanan, pamuksu dokuya sahip tescilli bir helva türüdür."
+    },
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Mancaroğlu veya çeşitli yerel yabani yeşilliklerin ince kıyılarak baharat ve çökelek ile harmanlanmasıyla fırınlanan köklü bir hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Marmara ikliminin yumuşak seyrettiği ilkbahar ve sonbahar ayları, açık hava yürüyüşleri ve tarihi alanları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İstanbul-Ankara yüksek hızlı tren hattı ve otoyol güzergâhı üzerinde yer alan ilçeye demiryolu ve karayolu ile kesintisiz ulaşım sağlanır.",
+    "kulturel_ipucu": "Kentin tarihi yamaçlarındaki eski konakların sokak dokusu ile sahil şeridindeki endüstri mirası yapıları arasındaki mimari dönüşümü izlemek derinlik katar."
+  },
+  "gorsel_arama_terimleri": [
+    "İzmit Saat Kulesi",
+    "Kasr-ı Hümayun İzmit",
+    "Pertev Mehmet Paşa Camii İzmit",
+    "SEKA Kağıt Müzesi İzmit"
+  ]
+}

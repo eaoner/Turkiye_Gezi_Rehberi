@@ -1,0 +1,60 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "ilce_adi": "Körfez",
+  "ilce_slug": "korfez",
+  "ilce_qid": "Q1900670",
+  "spot": "İzmit Körfezi'nin kuzey kıyısında uzanan ilçe, görkemli Hereke halı dokuma mirası, sahil kaleleri ve Samanlı Dağları'na uzanan yayla rotalarıyla öne çıkar.",
+  "genel_bakis": "Körfez, İzmit Körfezi'nin kuzey sahil şeridi boyunca uzanan stratejik konumuyla Kocaeli'nin köklü yerleşimlerinden biridir. Tarih boyunca Roma ve Bizans devirlerine uzanan kıyı tahkimatlarına ev sahipliği yapan bölge, Osmanlı İmparatorluğu döneminde bilhassa saray kumaşları ve el dokuması ipekli halılarıyla ün kazanan Hereke beldesi sayesinde uluslararası bir zanaat merkezine dönüşmüştür. Kıyı boyundaki yerleşim dokusu, arkasında yükselen tepeler ve Samanlı Dağları'na bakan deniz panoramasıyla dengeli bir coğrafi yerleşim sunar.\n\nİlçenin iç kesimleri, Marmara Bölgesi'nin tipik bitki örtüsünü barındıran yaylalar ve mesire alanlarıyla doğal yaşamı keşfetmek isteyenler için ideal yürüyüş rotaları oluşturur. Tarihi Kayser Wilhelm Köşkü gibi anıtsal köşkler, köklü dokuma mirası ve sahil boyunca sıralanan seyir alanları, Körfez'i kültür tarihi ile körfez manzarasının birleştiği zengin bir gezi rotası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hereke Halı Dokuma Fabrikası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde sarayların tefrişatı ve ipekli dokuma ihtiyacını karşılamak üzere 1843 yılında kurulan tesis, dünyaca tanınan ince işçilikli Hereke halılarının üretildiği anıtsal bir sanayi mirasıdır.",
+      "gorsel_arama_terimi": "Hereke Fabrika-i Hümayunu",
+      "wikidata_qid": "Q12809919"
+    },
+    {
+      "ad": "Kaiser Wilhelm Köşkü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Alman İmparatoru II. Wilhelm'in 1898 yılındaki Osmanlı ziyareti şerefine saray mimarı Raimondo D'Aronco planlarına göre Hereke sahilinde inşa edilen ahşap köşk, zarif mimari detaylarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Kaiser Wilhelm Köşkü Hereke",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hereke Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma ve Doğu Roma dönemlerinde İzmit Körfezi'nin sahil geçişini ve deniz güvenliğini denetlemek amacıyla kıyıya hakim bir tepe üzerinde inşa edilmiş taş sur kalıntılarıdır.",
+      "gorsel_arama_terimi": "Hereke Kalesi Körfez",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İlimtepe Mesire Alanı ve Seyir Noktası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Körfez ilçe merkezinin kuzey sırtlarında yükselen alan, İzmit Körfezi'ni bütünüyle gören geniş açılı manzarası, yürüyüş parkurları ve temiz hava eşliğinde doğa molası sunar.",
+      "gorsel_arama_terimi": "İlimtepe Körfez Kocaeli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Kocaeli yöresine özgü, sütün kaymağının ağır ateşte eritilip pıhtılaştırılmasıyla yapılan dartı ile lezzetlendirilen geleneksel buğday ve et yemeğidir."
+    },
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Bölgede yabani otlara verilen mancar otunun soğan ve baharatlarla harmanlanarak ince fırın hamuru içine sarılmasıyla hazırlanan köklü bir hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, açık hava yürüyüşleri, sahil gezileri ve köşk ziyaretleri için iklimin en elverişli olduğu dönemdir.",
+    "ulasim_notu": "D-100 karayolu ve TEM Otoyolu üzerinde yer alan ilçeye İzmit ve İstanbul yönünden banliyö treni ve karayolu toplu taşıma araçlarıyla rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Hereke bölgesinde dokuma sanatının inceliklerini ve geleneksel ipek çözgü tekniklerini yakından incelemek geziye derinlik katar."
+  },
+  "gorsel_arama_terimleri": [
+    "Hereke Fabrika-i Hümayunu",
+    "Kaiser Wilhelm Köşkü Hereke",
+    "Hereke Kalesi Körfez",
+    "İzmit Körfezi Hereke sahil"
+  ]
+}

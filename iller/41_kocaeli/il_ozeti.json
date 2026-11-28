@@ -1,0 +1,83 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "il_slug": "kocaeli",
+  "il_qid": "Q83965",
+  "bolge": "Marmara",
+  "kapak_baslik": "İki Denizin ve Sanayinin Kesiştiği Tarih",
+  "kapak_alt_baslik": "Antik Nikomedia'nın izlerinden Samanlı Dağları'na uzanan köklü sanayi, doğa ve kültür rotası",
+  "kapak_gorsel_sorgulari": [
+    "İzmit Saat Kulesi",
+    "Kasr-ı Hümayun Saray Müzesi İzmit",
+    "Ormanya Doğal Yaşam Parkı",
+    "Kerpe Kayalıkları Kandıra"
+  ],
+  "editoryal_giris": "Marmara ile Karadeniz arasında stratejik bir geçiş köprüsü oluşturan Kocaeli, antik Roma döneminin doğu başkentlerinden Nikomedia'nın zengin mirasından günümüz modern üretimine uzanan çok katmanlı bir geçmişe sahiptir. İzmit Körfezi'nin dingin sularından başlayıp Samanlı Dağları'nın sisli zirvelerine tırmanan coğrafya; bir yanda Osmanlı mimarisinin zarif örnekleri olan Kasr-ı Hümayun ve İzmit Saat Kulesi'ni, diğer yanda ise Karadeniz kıyısındaki Kerpe Kayalıkları gibi jeolojik oluşumları kucaklar.\n\nSanayi kimliğinin ötesinde geniş orman dokusu, yaylaları ve doğa koruma alanlarıyla dikkat çeken şehir; Gebze'de Osman Hamdi Bey'in izlerini taşıyan Eskihisar kıyılarından Kartepe'nin yüksek doruklarına kadar uzanan zengin gezi güzergahları sunar. Yuvacık Barajı çevresindeki vadiler ve Kandıra'nın dalgalı sahilleri, Marmara Bölgesi'nin bu kadim yerleşimine özgün bir kültürel derinlik kazandırır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Marmara ve Karadeniz iklim kuşaklarının kesiştiği ilde kışlar ılıman ve yağışlı, yazlar ise sıcak geçer. Samanlı Dağları eteklerinde nemli ve yoğun orman yapısı egemendir.",
+    "en_iyi_mevsim": "İlkbahar ve sonbahar ayları kültür turları ve doğa yürüyüşleri için en verimli dönemdir; kış ayları Kartepe zirvesinde kar manzaraları sunar.",
+    "ulasim_mantigi": "İstanbul ve Anadolu bağlantılı otoyollar, Yüksek Hızlı Tren (YHT) hatları ve banliyö trenleri ile şehre karayolu ve demiryolu üzerinden doğrudan ulaşım sağlanır.",
+    "one_cikan_kimlik": [
+      "Antik Nikomedia Mirası",
+      "Körfez Kültürü",
+      "Doğa Sporları ve Yaylalar",
+      "Seka Sanayi Mirası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "İzmit Körfezi ve Tarihi Miras",
+      "duraklar": [
+        "İzmit Saat Kulesi",
+        "Kasr-ı Hümayun Saray Müzesi",
+        "Pertev Mehmet Paşa Camii",
+        "SEKA Kağıt Müzesi"
+      ],
+      "aciklama": "Güne kentin simgesi İzmit Saat Kulesi ve Osmanlı döneminden günümüze ulaşan Kasr-ı Hümayun ile başlayıp Mimar Sinan eseri Pertev Mehmet Paşa Camii ve Türkiye'nin sanayi tarihini belgeleyen SEKA Kağıt Müzesi ile devam edin."
+    },
+    {
+      "gun": 2,
+      "baslik": "Batı Kocaeli: Sanat ve Doğa Kanyonu",
+      "duraklar": [
+        "Eskihisar Kalesi",
+        "Osman Hamdi Bey Evi ve Müzesi",
+        "Ballıkayalar Tabiat Parkı"
+      ],
+      "aciklama": "Gebze hattında Türk müzeciliğinin öncüsü Osman Hamdi Bey'in tarihi köşkü ve Eskihisar Kalesi gezildikten sonra, karstik kanyon yapısıyla öne çıkan Ballıkayalar Tabiat Parkı'nda yürüyüş parkurları keşfedilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Karadeniz Kıyıları ve Kerpe Doğası",
+      "duraklar": [
+        "Kandıra Tarihi Dokusu",
+        "Kerpe Kayalıkları",
+        "Kefken Pembe Kayalar"
+      ],
+      "aciklama": "Kuzeye Karadeniz kıyı şeridine yönelerek Kandıra üzerinden rüzgar ve dalgaların şekillendirdiği Kerpe Kayalıkları ile antik dönemde taş ocağı olarak da kullanılan Kefken Pembe Kayalar ziyaret edilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "İzmit Pişmaniyesi",
+      "aciklama": "Un, şeker ve tereyağının geleneksel yöntemlerle tel tel çekilerek işlendiği, kentin tescilli en bilinen tatlısıdır."
+    },
+    {
+      "ad": "Kandıra Yoğurdu",
+      "aciklama": "Manda ve inek sütünün karışımıyla geleneksel bakraçlarda mayalanan, kıvamı ve yağ oranı yüksek yöresel süt ürünüdür."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Sütün kaynatılmasıyla elde edilen tortunun (dartı) dövülmüş buğday ve etle ağır ateşte harmanlandığı doyurucu köy yemeğidir."
+    },
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Kandıra yöresinde pazı, ıspanak gibi çeşitli yabani otların mısır unu veya buğday unu harcıyla fırınlanmasıyla yapılan geleneksel hamur işidir."
+    },
+    {
+      "ad": "Kandıra Hindi Dolması",
+      "aciklama": "Kandıra meralarında beslenen hindilerin iç pilavla doldurularak fırında ağır ateşte pişirildiği bayram ve kutlama yemeğidir."
+    }
+  ],
+  "editoryal_not": "Kocaeli ziyaretinde Körfez hattındaki müzeler ile Karadeniz kıyısındaki doğal kayalıklar arasında mesafe bulunduğundan güzergahı ilçeler bazında gruplamak zaman kazandırır."
+}

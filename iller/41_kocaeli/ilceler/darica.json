@@ -1,0 +1,59 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "ilce_adi": "Darıca",
+  "ilce_slug": "darica",
+  "ilce_qid": "Q986398",
+  "spot": "İzmit Körfezi'nin batı ucunda yükselen Darıca, tarihi deniz feneri, sahil şeridi, tabiat parkı ve köklü kıyı kültürüyle öne çıkar.",
+  "genel_bakis": "Kocaeli'nin batısında, Marmara Denizi ile İzmit Körfezi'nin kesişim noktasında yer alan Darıca, antik dönemden itibaren korunaklı bir liman ve gözetleme noktası olarak gelişmiştir. Adını sahil şeridinde yer alan ve Bizans döneminde körfezin girişini denetleyen Darıca Kalesi'nden alan ilçe, tarih boyunca deniz ticaret yollarının güvenliğinde kritik bir rol oynamıştır. Kıyı boyunca uzanan yerleşim dokusu, Osmanlı döneminde balıkçılık ve meyve bahçeleriyle biçimlenmiş, Cumhuriyet döneminde ise sanayi eksenli kentsel genişleme içinde kendi sahil kimliğini korumuştur.\n\nGünümüzde ilçe, zengin bitki örtüsüne sahip kıyı parkları, asırlık deniz feneri ve geniş yeşil alanlarıyla Marmara kıyısında nefes alma alanı sunar. Sahil bandındaki yürüyüş parkurları, geniş kentsel dinlenme koridorları ve tabiat alanları, körfez manzarasını tarihi denizcilik mirasıyla bir araya getirir. İlçe coğrafyası, hem doğu Marmara havzasının deniz bağlantısını hem de kıyı şeridine özgü gündelik yaşam kültürünü yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Darıca Deniz Feneri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyılın sonlarında inşa edilen fener, İzmit Körfezi'nin girişinde seyrüsefer güvenliğini sağlayan tescilli bir denizcilik mirasıdır.",
+      "gorsel_arama_terimi": "Darıca Deniz Feneri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Darıca Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bizans döneminde körfez girişini kontrol altında tutmak amacıyla inşa edilen kalenin günümüze ulaşan sur ve kule kalıntılarıdır.",
+      "gorsel_arama_terimi": "Darıca Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Darıca Millet Bahçesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kıyı boyunca uzanan geniş yeşil dokusu, yürüyüş yolları ve seyir teraslarıyla körfez kıyısındaki en büyük rekreasyon alanlarındandır.",
+      "gorsel_arama_terimi": "Darıca Millet Bahçesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Balyanoz Koyu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Körfezin Marmara Denizi'ne açılan kıyısında yer alan koy, kıyı yürüyüş rotaları ve açık deniz manzaralı dinlenme alanları barındırır.",
+      "gorsel_arama_terimi": "Balyanoz Koyu Darıca",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Bölge köylerinde yabani otlar, ıspanak veya pazı harcıyla hazırlanıp sac ya da fırında pişirilen geleneksel bir börek türüdür."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Kaynatılan sütün kaymağından elde edilen dartı sosu ile dövülmüş buğdayın harmanlanmasıyla yapılan yöresel bir tören yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı şeridindeki açık alan gezileri ve sahil yürüyüşleri için ilkbahar ile sonbahar ayları en elverişli dönemdir.",
+    "ulasim_notu": "Gebze-Halkalı banliyö tren hattı durakları ve çevre karayolu bağlantıları sayesinde kara yolu veya demir yoluyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Sahil boyunca uzanan yürüyüş hattında gün batımı saatlerinde yürüyüş yapmak ve deniz feneri çevresini incelemek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Darıca Deniz Feneri",
+    "Darıca sahil parkı",
+    "Darıca Millet Bahçesi"
+  ]
+}

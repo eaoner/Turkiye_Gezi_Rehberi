@@ -1,0 +1,59 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "ilce_adi": "Gölcük",
+  "ilce_slug": "golcuk",
+  "ilce_qid": "Q3130309",
+  "spot": "İzmit Körfezi'nin güney kıyısında köklü denizcilik mirası, Samanlı Dağları'na uzanan yaylaları ve asırlık çınarlarıyla öne çıkan ilçe.",
+  "genel_bakis": "Gölcük, İzmit Körfezi'nin güney sahil şeridinde yer alan ve denizcilik tarihiyle özdeşleşmiş önemli bir yerleşim merkezidir. Donanma kenti kimliğiyle bilinen ilçe, Cumhuriyet devrinde kurulan tersane ve deniz üssüyle sanayi ve savunma alanında kilit bir rol üstlenmiştir. Sahil kesimindeki canlı yaşam, körfezin sakin sularıyla birleşerek ilçeye özgün bir kıyı kenti karakteri kazandırır.\n\nİlçenin güney kesimi, Samanlı Dağları'nın eteklerine doğru yükseldikçe zengin kestane, kayın ve meşe ormanlarıyla kaplı bir coğrafyaya dönüşür. Tarihi Değirmendere çınarları, Saraylı köyünün geleneksel sivil mimari örnekleri, Ilıca kaplıcaları ve yüksek rakımlı yaylalar, Gölcük'ün hem kültürel hem de kırsal dokusunu zenginleştiren temel unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gölcük Deniz Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Denizcilik tarihine ışık tutan müzede Türk deniz harp tarihi objeleri, gemi modelleri, tarihi torpidolar ve bahriye üniformaları sergilenmektedir.",
+      "gorsel_arama_terimi": "Gölcük Deniz Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yazlık Ilıcası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma döneminden günümüze uzanan şifalı su kaynağı ve restore edilen tarihi hamam kalıntılarıyla bölgenin en eski termal merkezlerinden biridir.",
+      "gorsel_arama_terimi": "Yazlık Ilıcası Gölcük",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Saraylı Köyü Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Samanlı Dağları eteklerinde yer alan köy, asırlık anıt çınarı ve Osmanlı döneminden kalma ahşap karkas sivil mimarlık örnekleriyle dikkat çeker.",
+      "gorsel_arama_terimi": "Saraylı Köyü Gölcük",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Değirmendere Çınarlık Sahili",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Körfez manzarasına karşı sıralanan asırlık çınar ağaçları ve açık hava heykel sempozyumlarından kalan eserlerle şekillenen kıyı gezi güzergahıdır.",
+      "gorsel_arama_terimi": "Değirmendere sahil Kocaeli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Değirmendere Fındığı",
+      "aciklama": "İlçenin mikroklima ikliminde yetişen, ince kabuğu ve belirgin yağ aromasıyla bilinen yöreye özgü tescilli fındık çeşidi."
+    },
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Ispanak, pazı veya yöreye özgü labada gibi yabani yeşilliklerin harmanlanmasıyla hazırlanan geleneksel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları hem kıyı şeridini gezmek hem de Samanlı Dağları eteklerindeki köyleri ziyaret etmek için uygundur.",
+    "ulasim_notu": "Kocaeli il merkezinden D130 karayolu üzerinden minibüs ve otobüs seferleriyle, ayrıca İzmit Marina'dan kalkan deniz vapurlarıyla ulaşılabilir.",
+    "kulturel_ipucu": "Değirmendere sahilindeki açık hava ahşap ve taş heykelleri inceleyebilir, Saraylı köy meydanındaki tescilli anıt çınarı görebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Gölcük Kocaeli",
+    "Değirmendere sahil",
+    "Yazlık Ilıcası Gölcük"
+  ]
+}

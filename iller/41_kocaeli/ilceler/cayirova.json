@@ -1,0 +1,51 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "ilce_adi": "Çayırova",
+  "ilce_slug": "cayirova",
+  "ilce_qid": "Q16468560",
+  "spot": "Marmara Bölgesi'nin kilit sanayi ve ulaşım koridorunda yer alan Çayırova, modern kent yaşamı ile tarihi menzil noktalarının kesiştiği stratejik bir konumdadır.",
+  "genel_bakis": "Kocaeli'nin batı ucunda, İstanbul ile sınır komşusu olan Çayırova, tarihi açıdan önemli bir menzil ve konaklama güzergâhında yer almaktadır. Antik çağlardan Osmanlı dönemine kadar başkenti Anadolu ve doğu eyaletlerine bağlayan kadim yolların üzerinde kurulan bölge, Fatih Sultan Mehmed'in son seferine çıktığı tarihi Hünkâr Çayırı'nın hemen yanı başında uzanır. Cumhuriyet dönemiyle birlikte tarımsal niteliğini zamanla modern sanayi tesislerine, teknoloji merkezlerine ve düzenli yerleşim alanlarına bırakarak dinamik bir ilçeye dönüşmüştür.\n\nGünümüzde ilçe, zengin yeşil alanları, kent parkları ve çevre düzenlemeleriyle çağdaş bir yaşam dokusu sunmaktadır. Marmara kıyısına ve önemli ulaşım akslarına yakınlığı sayesinde hareketli bir geçiş noktası hüviyeti taşırken, yerel kültür merkezleri ve dinlenme alanlarıyla sakinlerine dengeli bir kentsel çevre sağlamaktadır. Bölgenin geçmişinde iz bırakan köklü menzil kültürü, ilçenin bugünkü dinamik yapısını besleyen temel unsurlar arasında yer almaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hünkâr Çayırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fatih Sultan Mehmed'in 1481 yılında son seferi sırasında otağını kurduğu ve vefat ettiği simgesel tarihi alan, ilçenin hemen sınırında yükselen anıt çeşmesi ve açık hava dinlenme mekanlarıyla tarihi bir duraktır.",
+      "gorsel_arama_terimi": "Hünkar Çayırı Gebze Çayırova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çayırova Çağdaşkent Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş yürüyüş yolları, zengin ağaç dokusu ve dinlenme alanlarıyla kentin karmaşasından uzaklaşmak isteyenler için tasarlanmış geniş kapsamlı bir yeşil alandır.",
+      "gorsel_arama_terimi": "Çayırova Çağdaşkent parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuştepe Orman Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin yüksek kesimlerinde yer alan, çam ağaçlarıyla çevrili yürüyüş patikaları ve seyir noktaları sunan doğal bir açık hava alanıdır.",
+      "gorsel_arama_terimi": "Kuştepe Mesire Alanı Çayırova",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Kocaeli yöresine özgü, pazı, ıspanak veya dağ yeşillikleriyle hazırlanan iç harcın ince açılmış hamurla taş fırınlarda pişirilmesiyle yapılan geleneksel bir hamur işidir."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Sütün kaynatılıp tortusunun ayrıştırılmasıyla elde edilen geleneksel dartı ile buğday ve etin ağır ateşte harmanlandığı doyurucu bir yöre yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları açık alan yürüyüşleri ve tarihi çevre gezileri için ılıman hava koşullarıyla en elverişli dönemdir.",
+    "ulasim_notu": "D-100 kara yolu, TEM otoyolu ve Marmaray banliyö hattı bağlantıları sayesinde İstanbul ve Kocaeli merkezinden düzenli olarak ulaşım sağlanır.",
+    "kulturel_ipucu": "Osmanlı ordusunun doğu seferleri öncesinde toplandığı kadim menzil coğrafyasının tarihi dokusunu yerel anıtlar çevresinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Hünkar Çayırı",
+    "Çayırova Kocaeli park"
+  ]
+}

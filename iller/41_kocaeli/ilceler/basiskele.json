@@ -1,0 +1,60 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "ilce_adi": "Başiskele",
+  "ilce_slug": "basiskele",
+  "ilce_qid": "Q16468567",
+  "spot": "İzmit Körfezi'nin güney kıyılarından Samanlı Dağları'nın gür ormanlarına uzanan Başiskele, zengin su havzaları ve kanyonlarıyla öne çıkan bir doğa rotasıdır.",
+  "genel_bakis": "Başiskele, Marmara Bölgesi'nin doğusunda, İzmit Körfezi ile Samanlı Dağları arasına kurulmuş zengin bir coğrafi geçiş alanıdır. Tarihte Astakos antik yerleşiminin hinterlandında kalan ve İpek Yolu güzergahında önemli bir konaklama noktası olan ilçe, günümüzde sanayi aksından sıyrılan tabiat zenginlikleriyle tanınır. İlçe sınırları boyunca uzanan vadi tabanları, zengin su kaynakları ve orman varlığı, bölgeyi tarihsel süreçte su bentlerinin kurulduğu stratejik bir havza haline getirmiştir.\n\nİlçenin güney kesiminde yükselen ormanlık sırtlar, Yuvacık Barajı göl aynası ve derin kanyon sistemleriyle birleşerek yürüyüş parkurları ve doğa gözlemi için geniş olanaklar sunar. Karadeniz ile Akdeniz iklim özelliklerinin kesiştiği mikroklima sayesinde gürgen, kestane ve meşe ormanları vadi tabanlarına kadar iner. Başiskele sahili ise körfezin sakin kıyı şeridi boyunca uzanan yürüyüş yolları ve yeşil alanlarıyla ilçe merkezinin dingin yüzünü tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yuvacık Barajı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kirazdere üzerine kurulu baraj gölü, Samanlı Dağları'nın eteklerinde yer alan geniş su aynası ve çevresindeki orman örtüsüyle ilçenin en önemli doğal dinlenme ve yürüyüş rotasıdır.",
+      "gorsel_arama_terimi": "Yuvacık Barajı",
+      "wikidata_qid": "Q8062164"
+    },
+    {
+      "ad": "Beşkayalar Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sıcakdere ve Soğukdere kanyonlarının birleştiği derin vadi tabanı, dik kireçtaşı kayalıkları, zengin bitki örtüsü ve yaban hayatı çeşitliliğiyle koruma altındaki önemli bir doğa alanıdır.",
+      "gorsel_arama_terimi": "Beşkayalar Tabiat Parkı",
+      "wikidata_qid": "Q20472494"
+    },
+    {
+      "ad": "İnönü Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Samanlı Dağları'nın yüksek kesimlerinde yer alan, geniş düzlüğü ve etrafını saran köknar ile kayın ormanlarıyla bilinen yayla, doğa yürüyüşü ve yayla kültürü açısından dikkat çeker.",
+      "gorsel_arama_terimi": "İnönü Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Menekşe Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yuvacık vadisinin üst kısımlarından ulaşılan yayla, bahar aylarında açan yabani çiçekleri, zengin bitki florası ve panoramik orman manzaraları sunan yürüyüş güzergahlarıyla tanınır.",
+      "gorsel_arama_terimi": "Menekşe Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Süt kaymağının ağır ateşte eritilip tortusunun ayrıştırılmasıyla elde edilen geleneksel dartı ile harmanlanan buğday ve et yemeğidir."
+    },
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Yörede yabani pazı ve çeşitli dağ otlarının harç yapılarak açılan yufkalarla fırınlanması sonucu hazırlanan geleneksel bir hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve vadi rotaları için ilkbahar ile sonbahar ayları en dengeli iklim koşullarını sunar.",
+    "ulasim_notu": "Kocaeli merkezinden D130 kara yolu veya güney çevre yolu bağlantısıyla ilçeye ve vadi köylerine kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Yuvacık ve Servetiye köylerinde yerel üreticilerin hazırladığı doğal kestane balı ve süt ürünleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yuvacık Barajı",
+    "Beşkayalar Tabiat Parkı",
+    "İnönü Yaylası",
+    "Menekşe Yaylası"
+  ]
+}

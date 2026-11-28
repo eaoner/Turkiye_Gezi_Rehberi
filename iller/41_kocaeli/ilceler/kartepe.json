@@ -1,0 +1,64 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "ilce_adi": "Kartepe",
+  "ilce_slug": "kartepe",
+  "ilce_qid": "Q16468576",
+  "spot": "Samanlı Dağları'nın zirvesi ile Sapanca Gölü havzası arasında uzanan Kartepe; kış sporları pistleri, doğal yaşam parkı, vadileri ve zengin orman dokusuyla öne çıkar.",
+  "genel_bakis": "Kocaeli'nin doğusunda yer alan Kartepe, Samanlı Dağları silsilesinin en yüksek noktasını bünyesinde barındırır. İlçe coğrafyası, kuzeyde Sapanca Gölü kıyılarından başlayarak güneye doğru 1600 metreyi aşan dağ zirvelerine kadar dik bir yükselti profili çizer. Orman örtüsü ağırlıklı olarak kayın, kestane, meşe ve gürgen ağaçlarından meydana gelir; yüksek kesimlerde ise iğne yapraklı türler baskın hale gelir. Tarihsel süreçte Bitinya bölgesinin doğu geçitleri üzerinde konumlanan ilçe havzası, Osmanlı döneminde yaylacılık ve ormancılık faaliyetleriyle anılmıştır.\n\nGünümüzde ilçe, dört mevsime yayılan açık hava rekreasyonu ve doğa sporları altyapısıyla tanınır. Kış aylarında kar kalınlığının yüksek seviyelere ulaştığı dağlık platolar kış sporları için elverişli zemin sağlarken, ilkbahar ve yaz dönemlerinde yaylalar, kanyonlar ve göl kıyısı yürüyüş rotalarına ev sahipliği yapar. Ayrıca geniş ölçekli doğal yaşam projelerinden biri olan Ormanya Doğal Yaşam Parkı ve zengin su kaynaklarıyla beslenen Maşukiye vadisi, ilçenin ekoturizm kimliğini tamamlayan başlıca odak noktalarıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ormanya Doğal Yaşam Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Uzuntarla mevkiinde geniş bir meşe ormanı sahasına kurulan doğal yaşam parkı; yaban hayatı kurtarma merkezi, botanik patikalar, yürüyüş ve bisiklet parkurlarını barındırır.",
+      "gorsel_arama_terimi": "Ormanya Doğal Yaşam Parkı",
+      "wikidata_qid": "Q65196901"
+    },
+    {
+      "ad": "Kartepe Kayak Merkezi ve Zirve",
+      "kategori": "Doğal Alan",
+      "aciklama": "Samanlı Dağları'nın en yüksek noktasında yer alan zirve bölgesi, Marmara Bölgesi'nin kış sporları merkezlerindendir. Zirve hattı Sapanca Gölü ve İzmit Körfezi manzarasına hakimdir.",
+      "gorsel_arama_terimi": "Kartepe",
+      "wikidata_qid": "Q2126294"
+    },
+    {
+      "ad": "Maşukiye Vadisi ve Aygır Deresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kartepe eteklerinden kaynaklanan Aygır Deresi boyunca uzanan vadi; kestane, ceviz ve ıhlamur ormanları içerisindeki su kanalları, şelaleler ve doğa yürüyüşü rotalarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Maşukiye",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuzuyayla Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kartepe zirve yolu üzerinde yer alan tabiat parkı, gürgen ve kayın ağaçlarının çevrelediği yayla çayırları ve Sapanca Gölü seyir noktaları ile kontrollü çadır kamp alanlarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Kuzuyayla Tabiat Parkı",
+      "wikidata_qid": "Q55743606"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kiremitte Alabalık",
+      "aciklama": "Maşukiye vadisindeki soğuk su kaynaklarında yetiştirilen ve tereyağı eşliğinde toprak güveçte fırınlanan yerel alabalık."
+    },
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Bölge köylerinde pazı, ıspanak veya yabani dağ otlarının (mancar) soğanla sotelenip mayalı hamur içinde pişirilmesiyle yapılan yöresel lezzet."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Sütün kaynatılıp tortulaşmasıyla elde edilen dartının, dövülmüş aşurelik buğday ve etle uzun süre fırınlanıp dövülerek pişirilmesiyle sunulan geleneksel yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kayak aktiviteleri için aralık ve mart ayları arası; orman içi yürüyüşler, foto safari ve yayla gezileri için mayıs ile ekim ayları arası uygundur.",
+    "ulasim_notu": "İzmit il merkezine yaklaşık 20 kilometre mesafededir. D-100 karayolu ve TEM Otoyolu üzerinden Sapanca sapağıyla ilçeye ve zirve yoluna ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe genelinde Kafkas göçmenlerinin kurduğu köyler bulunmakta olup yerel peynir çeşitleri ve ahşap el sanatları geleneksel yaşam dokusunu yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kartepe",
+    "Ormanya Doğal Yaşam Parkı",
+    "Maşukiye",
+    "Kuzuyayla Tabiat Parkı"
+  ]
+}

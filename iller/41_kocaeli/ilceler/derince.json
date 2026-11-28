@@ -1,0 +1,63 @@
+{
+  "plaka": "41",
+  "il_adi": "Kocaeli",
+  "ilce_adi": "Derince",
+  "ilce_slug": "derince",
+  "ilce_qid": "Q13572116",
+  "spot": "İzmit Körfezi'nin kuzey sahilinde sanayi limanı ve yeşil yaylaları bir araya getiren ilçe, Çenesuyu kaynağı ve sahil rekreasyon alanlarıyla öne çıkar.",
+  "genel_bakis": "Derince, Kocaeli Yarımadası'nın güneyinde, İzmit Körfezi'ne bakan dik yamaçlar ile kıyı şeridi arasında kurulmuştur. Tarihsel gelişimi 19. yüzyılın sonunda Anadolu-Bağdat Demiryolu hattının bölgeye ulaşması ve ardından inşa edilen modern liman tesisleriyle hız kazanmıştır. Cumhuriyet döneminde deniz ticareti ve lojistik fonksiyonlarıyla büyüyen ilçe, güneyindeki sahil bandından kuzeydeki Çene Dağı eteklerine doğru kademeli olarak yükselen bir coğrafyaya sahiptir.\n\nİlçenin kuzey kesimleri ormanlık tepeler, yaylalar ve mesire alanlarıyla çevrilidir. Tarihi Evliya Çelebi Seyahatnamesi'nde de adı geçen Çenesuyu kaynağı, ilçenin en bilinen doğal zenginlikleri arasındadır. Kıyı kesimindeki Harikalar Sahili parkı ve sahil kordonu körfez manzarası eşliğinde yürüyüş olanakları sunarken, kırsal mahallelerde tarım ve hayvancılık kültürü devam etmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Derince Harikalar Sahili",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İzmit Körfezi kıyısında geniş bir alana yayılan rekreasyon alanı, sahil yürüyüş parkuru, seyir terasları, yeşil alanları ve masal temalı heykelleriyle ilçe sahilinin merkezidir.",
+      "gorsel_arama_terimi": "Derince Harikalar Sahili",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çenesuyu Mesire Alanı ve Tarihi Çeşme",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çene Dağı eteklerinden çıkan tarihi kaynak suyunun çevresinde yer alan mesire alanı, çam ağaçlarıyla kaplı doğası ve serin su pınarlarıyla dinlenme imkanı verir.",
+      "gorsel_arama_terimi": "Çenesuyu Derince Kocaeli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çenedere Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çene Dağı yamaçlarında vadi boyunca uzanan kanyon, yürüyüş patikaları, kayalık geçitleri ve zengin bitki örtüsüyle doğa yürüyüşü rotalarından biridir.",
+      "gorsel_arama_terimi": "Çenedere Kanyonu Derince",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tahtalı Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Derince'nin kuzeyindeki kırsal alanda bulunan gölet, çevresindeki ağaçlık alanlar, kuş türleri ve dingin atmosferiyle kamp ve doğa fotoğrafçılığı için tercih edilir.",
+      "gorsel_arama_terimi": "Tahtalı Göleti Derince",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mancarlı Pide",
+      "aciklama": "Kandıra ve Derince köylerinde pazı, ıspanak veya yabani otların mısır unu ve soğanla harmanlanıp hamur arasına konularak pişirildiği geleneksel börek türüdür."
+    },
+    {
+      "ad": "Dartılı Keşkek",
+      "aciklama": "Sütün kaynatılıp üzerindeki yağ tabakasının kavrulmasıyla elde edilen dartının buğday ve etle uzun süre pişirilmesiyle yapılan yöresel düğün yemeğidir."
+    },
+    {
+      "ad": "Çenesuyu",
+      "aciklama": "Çene Dağı'nın granit katmanlarından süzülerek çıkan, hafif içimi ve mineral dengesiyle Osmanlı'dan bugüne ününü koruyan doğal kaynak suyudur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sahil aktiviteleri ve kanyon yürüyüşleri için ilkbahar ve sonbahar ayları en elverişli dönemdir.",
+    "ulasim_notu": "D-100 kara yolu, otoyol bağlantısı ve İzmit Körfezi boyunca uzanan banliyö tren hattı ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Kuzey köylerinde manav kültürü gelenekleri, taş fırınlarda hazırlanan ekmekler ve el açması unlu mamullerle canlı tutulmaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Derince Kocaeli sahil",
+    "Derince Harikalar Sahili",
+    "Tahtalı Göleti Derince"
+  ]
+}

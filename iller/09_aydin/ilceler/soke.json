@@ -1,0 +1,64 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Söke",
+  "ilce_slug": "soke",
+  "ilce_qid": "Q49109217",
+  "spot": "Büyük Menderes Deltası'nın alüvyon ovalarıyla çevrelenen Söke, İyonya uygarlığının görkemli mirası Priene Antik Kenti ve korunmuş mimarisiyle öne çıkan tarihi yerleşimleriyle Ege'nin kadim kültür kavşağıdır.",
+  "genel_bakis": "Büyük Menderes Nehri'nin verimli deltası üzerine kurulan Söke, antik çağlardan bu yana tarım, ticaret ve yerleşim merkezi kimliğini kesintisiz sürdürmektedir. Mykale (Dilek) Dağları'nın güney eteklerine yaslanan ilçe, Batı Anadolu'nun en zengin ekosistemlerinden birine ve köklü bir tarihsel birikime ev sahipliği yapar. Alüvyon ovalarının bereketiyle şekillenen coğrafya, yüzyıllar boyunca pamuk tarımı ve dokumacılık gibi üretim geleneklerinin çekirdeği olmuştur.\n\nİlçenin kültürel omurgasını antik dönemin şehircilik ilkelerini kusursuzca yansıtan Priene Antik Kenti ile taş mimarisi bozulmadan günümüze ulaşan Doğanbey Tarihi Köyü oluşturur. Bafa Gölü havzası ve Dilek Yarımadası-Büyük Menderes Deltası Millî Parkı'nın güney kıyılarıyla komşu olan Söke, hem sulak alan faunası hem de zeytin ağaçlarıyla bezeli Akdeniz bitki örtüsüyle tarih ve doğa meraklıları için zengin bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Priene Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Güllübahçe sırtlarında dik bir yamaca kurulan Priene, Hippodamos tarzı ızgara kent planının dünyadaki en belirgin örneklerindendir. Athena Polias Tapınağı, iyi korunmuş antik tiyatrosu, agorası ve bouleuterion yapısıyla İyonya mimarisinin yalın estetiğini sergiler.",
+      "gorsel_arama_terimi": "Priene Athena Tapınağı",
+      "wikidata_qid": "Q217039"
+    },
+    {
+      "ad": "Eski Doğanbey Köyü",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Dilek Dağı yamaçlarında yer alan tarihi Rum köyü, geleneksel kesme taş evleri, Arnavut kaldırımlı dar sokakları ve korunmuş sivil mimarisiyle dikkat çeker. Milli park sınırında yer alan köy, aynı zamanda yürüyüş rotalarının başlangıç noktasıdır.",
+      "gorsel_arama_terimi": "Eski Doğanbey Köyü taş evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Büyük Menderes Deltası Millî Parkı Güney Bölgesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Nehrin Ege Denizi'ne döküldüğü lagünler, sazlıklar ve tuzcul bataklıklardan oluşan delta sahası, tepeli pelikan başta olmak üzere sayısız su kuşu türünün üreme ve kışlama alanıdır. Zengin biyolojik çeşitliliğe ve seyir imkanlarına sahiptir.",
+      "gorsel_arama_terimi": "Büyük Menderes Deltası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karina Dalyanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Dilek Yarımadası'nın güney ucunda yer alan Karina, doğal bir lagün gölü niteliğindeki dalyanı ve geleneksel balıkçılık yapılarıyla bilinir. Ege Denizi ile deltayı buluşturan kıyı çizgisi, sakin su yüzeyi ve gün batımı manzarasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Karina Dalyanı Söke",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Söke Pidesi",
+      "aciklama": "İnce açılmış mayalı hamur üzerine yöreye özgü kıyma veya çökelek harcı eklenerek odun ateşinde pişirilen, tereyağı ile servis edilen geleneksel hamur işi."
+    },
+    {
+      "ad": "Şevketi Bostan",
+      "aciklama": "Ege kırsalından toplanan yabani dikenin kök ve yaprak kısımlarının zeytinyağı, kuzu eti ve limonlu terbiye eşliğinde ağır ateşte pişirilmesiyle yapılan yöresel tencere yemeği."
+    },
+    {
+      "ad": "Çingene Pilavı",
+      "aciklama": "Taze çökelek peyniri, domates, yeşil biber ve soğanın zeytinyağı ile kekik ilavesiyle harmanlanmasıyla hazırlanan ferahlatıcı bir soğuk meze."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava yürüyüşleri ve antik kent gezileri için ılıman iklim şartları sunar.",
+    "ulasim_notu": "İzmir-Aydın-Bodrum ana güzergahında bulunan ilçeye kara yolu ve demir yolu ile düzenli seferlerle ulaşım mümkündür.",
+    "kulturel_ipucu": "Priene Antik Kenti dik eğimli arazide yer aldığından zemin taşlarına uygun yürüyüş ayakkabısı seçilmesi tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Priene ancient city",
+    "Eski Doğanbey",
+    "Büyük Menderes Deltası",
+    "Karina Dalyanı"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Sultanhisar",
+  "ilce_slug": "sultanhisar",
+  "ilce_qid": "Q49109159",
+  "spot": "Büyük Menderes Havzası'nın verimli topraklarında yükselen Sultanhisar, antik çağın eğitim ve kültür merkezi Nysa ile zeytin ve çilek bahçelerini buluşturur.",
+  "genel_bakis": "Bozdağlar'ın güney eteklerinde, Büyük Menderes Ovası'na hâkim bir yamaçta kurulan Sultanhisar, kadim Karya ve İyonya uygarlıklarının kesişim noktasında yer alır. İlçe, Helenistik dönemden Roma ve Doğu Roma çağlarına kadar uzanan zengin bir yerleşim dokusuna sahiptir. Kuzeyinde derin vadiler ve zeytinlikler uzanırken, güneyinde Menderes Nehri'nin suladığı bereketli tarım arazileri bulunur. Bölgenin en önemli tarihi zenginliği, antik çağın önemli bir eğitim ve kültür merkezi olan Nysa Antik Kenti'dir. Antik coğrafyacı Strabon'un gençlik yıllarında eğitim gördüğü kent, tünel tonozları ve topoğrafyaya uyumlu kentsel kurgusuyla öne çıkar.\n\nİlçe merkezine bağlı Atça Mahallesi ise Cumhuriyet döneminde Paris'in Yıldız Meydanı'ndan esinlenilerek tasarlanan dairesel ve ışınsal cadde planıyla Türkiye şehircilik tarihinde özgün bir yere sahiptir. Akdeniz ikliminin etkisi altındaki Sultanhisar, asırlık zeytin ağaçları, turunçgil bahçeleri ve meşhur çilek tarlalarıyla çevrilidir. Tarihi yapı kalıntıları ile kırsal üretimin iç içe geçtiği ilçe, kültür mirasını ve tarımsal kimliğini dengeli bir şekilde yaşatmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Nysa Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Bozdağlar eteklerindeki dik bir boğazın iki yakasına kurulan kent, Helenistik ve Roma dönemlerine ait tiyatrosu, iyi korunmuş kütüphanesi, meclis binası ve vadiyi aşan tonozlu köprüleriyle öne çıkar. Antik coğrafyacı Strabon'un da eğitim aldığı kent, çağının önemli kültür ve eğitim merkezlerindendir.",
+      "gorsel_arama_terimi": "Nysa Aydın",
+      "wikidata_qid": "Q1749877"
+    },
+    {
+      "ad": "Nysa Kütüphanesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Nysa Antik Kenti'nde yer alan yapı, Anadolu coğrafyasında Efes Celsus Kütüphanesi'nden sonra en iyi korunmuş antik kütüphane binalarından biridir. İki katlı sütunlu cephesi ve duvarlarındaki kitap nişleriyle Roma dönemi mimarisinin anıtsal örnekleri arasında bulunur.",
+      "gorsel_arama_terimi": "Nysa library",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Atça Kentsel Planlama Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Cumhuriyet'in ilk yıllarında yangın sonrası yeniden inşa edilen yerleşim, Paris'teki Place de l'Étoile meydanını temel alan dairesel ışınsal tasarımıyla Türkiye'nin ilk planlı modern yerleşim örneklerindendir.",
+      "gorsel_arama_terimi": "Atça Aydın",
+      "wikidata_qid": "Q2168582"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sultanhisar Çileği",
+      "aciklama": "Büyük Menderes Havzası'nın alüvyonlu topraklarında yetiştirilen, aroması, kokusu ve dayanıklılığı ile bilinen taze çilek."
+    },
+    {
+      "ad": "Paşa Böreği",
+      "aciklama": "İnce açılıp kızartılan yufka katlarının kıymalı harç ve et suyu ile ıslatılması, üzerine süzme yoğurt ve kızdırılmış tereyağı dökülmesiyle hazırlanan geleneksel Aydın lezzeti."
+    },
+    {
+      "ad": "Zeytinyağlı Kuru İncir Tatlısı",
+      "aciklama": "Yörenin meşhur kurutulmuş dağ incirlerinin ceviz içiyle doldurulup zeytinyağı ve az miktarda su ile kısık ateşte pişirilmesiyle yapılan yöresel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ve sonbahar dönemi (eylül-ekim), antik alan yürüyüşleri ve ılıman hava şartları açısından en elverişli zamandır.",
+    "ulasim_notu": "İzmir-Aydın-Denizli demiryolu hattı ve D320 karayolu üzerindedir; bölgesel trenler ve ilçe dolmuşlarıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Nysa Antik Kenti dik bir vadi yamacına yayıldığı için engebeli arazide rahat yürüyüş ayakkabısı kullanılması tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Nysa Aydın",
+    "Nysa library",
+    "Atça Aydın"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "İncirliova",
+  "ilce_slug": "incirliova",
+  "ilce_qid": "Q49110539",
+  "spot": "Büyük Menderes Havzası'nın verimli topraklarında incir bahçeleri, deve güreşi kültürü ve tarihi tren istasyonuyla öne çıkan ilçe.",
+  "genel_bakis": "İncirliova, Aydın il merkezinin batısında, Büyük Menderes Havzası'nın alüvyon zengini ovalarında konumlanır. Kuzeyinde Aydın Dağları'nın yükseltileri, güneyinde ise bereketli tarım arazileri uzanır. Bölgenin en önemli simgelerinden olan incir tarımı, ilçenin hem ekonomik hayatına hem de coğrafi kimliğine adını vermiştir. İlçe merkezinde yer alan tarihi tren istasyonu, Osmanlı İmparatorluğu döneminde inşa edilen İzmir-Aydın demiryolu hattının önemli duraklarından biri olarak ilçenin ticari gelişimine yön vermiştir.\n\nİlçede geleneksel Ege yaşam tarzı, incir ve zeytin hasadı dönemlerinde kurulan pazar yerleri ile kış aylarında düzenlenen deve güreşi festivalleri etrafında şekillenir. Gerenkova ve Dereağzı gibi çevre köyler, dağ eteklerindeki doğal su kaynakları ve zeytinliklerle kırsal bir doku sunar. Düzlük arazi yapısı ve ana ulaşım akslarına yakınlığı, ilçeyi Aydın ile İzmir arasındaki geçiş noktasında sakin bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi İncirliova Tren İstasyonu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyılda inşa edilen tarihi İzmir-Aydın demiryolu hattının mimarisini yansıtan istasyon binası, dönemin taş işçiliği ve demiryolu mirasını günümüze taşır.",
+      "gorsel_arama_terimi": "Incirliova Tren Istasyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dereağzı Çayı ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aydın Dağları eteklerinden doğan su kaynaklarının çevrelediği vadi, çınar ağaçları ve zeytinlikler arasında yürüyüş rotaları barındırır.",
+      "gorsel_arama_terimi": "Incirliova Dereagzi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gerenkova Kırsal Yerleşimi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel kırsal mimarisi, zeytin ağaçları ve incir kurutma alanlarıyla Ege ova köylerinin gündelik üretim kültürünü yansıtan tarihi yerleşimdir.",
+      "gorsel_arama_terimi": "Gerenkova Incirliova",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İncirliova Deve Sucuğu",
+      "aciklama": "Geleneksel baharat karışımlarıyla hazırlanan ve ilçenin köklü deve kültürüyle özdeşleşen kurutulmuş et ürünüdür."
+    },
+    {
+      "ad": "Aydın Kuru İnciri",
+      "aciklama": "Büyük Menderes Ovası'nın ikliminde doğal yollarla olgunlaşıp kurutulan yüksek kaliteli sarılop cinsi incirdir."
+    },
+    {
+      "ad": "İncir Uyutması",
+      "aciklama": "Kuru incirlerin ılık süt ile mayalanarak kıvam alması sağlanan geleneksel ve hafif bir sütlü tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbahardaki incir hasadı dönemi iklim koşulları ve doğa yürüyüşleri için en uygun zamandır.",
+    "ulasim_notu": "İzmir-Aydın kara yolu ve demiryolu güzergahında yer alan ilçeye Aydın merkezden düzenli toplu taşıma araçlarıyla ulaşılabilir.",
+    "kulturel_ipucu": "Kış mevsiminde düzenlenen deve güreşi etkinlikleri ve sonbahardaki incir kurutma sergileri bölgenin yerel kültürünü tanımak için idealdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Incirliova Tren Istasyonu",
+    "Incirliova Aydin incir",
+    "Incirliova deve",
+    "Incirliova Gerenkova"
+  ]
+}

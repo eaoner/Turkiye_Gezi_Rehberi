@@ -1,0 +1,56 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Buharkent",
+  "ilce_slug": "buharkent",
+  "ilce_qid": "Q49101437",
+  "spot": "Büyük Menderes Havzası'nın doğu ucunda yer alan Buharkent, zengin jeotermal kaynakları ve taze taze sofralara ulaşan erkenci incir bağlarıyla öne çıkar.",
+  "genel_bakis": "Buharkent, Aydın ilinin doğu sınırında, Denizli ile komşu stratejik bir geçiş noktasında konumlanır. Büyük Menderes Nehri'nin bereketli alüvyon ovaları ile dağ yamaçları arasında kurulan ilçe, verimli tarım arazileri ve yer altı jeotermal zenginlikleriyle tanınır. Antik dönemden bu yana tarımsal üretimin canlı olduğu havzada kurulu olan yerleşim, bölgenin ilk ürün veren turfanda incirleriyle ün kazanmıştır.\n\nİlçe coğrafyası, vadi boyunca uzanan meyve bahçeleri, termal kaynak alanları ve kırsal dokusunu koruyan mahalleleriyle sakin bir Ege atmosferi barındırır. Jeotermal enerjinin modern tarım seralarında ve konut ısıtmasında kullanıldığı Buharkent, kaplıca potansiyeli ve doğa yürüyüşlerine uygun dağ etekleriyle Menderes vadisinin özgün duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kızıldere Jeotermal Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Buharkent sınırlarında yer alan saha, Türkiye'nin ilk ve en önemli jeotermal enerji üretim merkezlerinden biridir. Yer altından çıkan yüksek sıcaklıktaki buhar ve termal sular, bölgenin jeolojik yapısını gözlemlemek ve vadinin enerji mirasını anlamak açısından kayda değer bir duraktır.",
+      "gorsel_arama_terimi": "Kizildere geothermal Buharkent Aydin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Buharkent İncir Bahçeleri ve Menderes Ovası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Büyük Menderes Nehri yatağının kıyısında uzanan geniş incir plantasyonları, ilçenin tarımsal kimliğini yansıtır. Yaz aylarında taze incir hasadının yapıldığı verimli bağlar ve kırsal patikalar, ova boyunca dingin yürüyüş imkânı sunar.",
+      "gorsel_arama_terimi": "Buharkent Aydin incir bahceleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Geleneksel Buharkent Kırsal Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin dağ eteklerine doğru yükselen köylerinde yer alan geleneksel taş ve kerpiç mimarili evler, tipik batı Anadolu kırsal yaşam tarzını yansıtır. Zeytinlikler arasına serpilmiş yerleşim dokusu, sakin bir çevre vadeder.",
+      "gorsel_arama_terimi": "Buharkent Aydin koy evleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Buharkent Erkenci Sarıtop İnciri",
+      "aciklama": "Mikroklima etkisiyle Türkiye'de sezonun en erken olgunlaşan taze sofralık inciridir; ince kabuğu ve yüksek şeker oranıyla öne çıkar."
+    },
+    {
+      "ad": "Zeytinyağlı Kuru Börülce",
+      "aciklama": "Yöre zeytinyağı, kuru börülce, soğan ve sarımsak ile ağır ateşte pişirilen, limon eşliğinde soğuk servis edilen geleneksel bir tencere yemeğidir."
+    },
+    {
+      "ad": "İncir Uyutması",
+      "aciklama": "Kuru incirlerin ılık sütle mayalanması yöntemiyle hazırlanan, ilave şeker içermeyen köklü bir Ege tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Taze incir hasadının başladığı temmuz ve ağustos ayları ile doğa yürüyüşleri için ilkbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "Aydın-Denizli kara yolu (D320) ve demir yolu hattı üzerinde yer alan ilçeye düzenli otobüs ve tren seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Hasat döneminde yol kenarındaki yerel üretici tezgâhlarından doğrudan taze incir ve zeytinyağı temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kizildere geothermal Buharkent",
+    "Buharkent Aydin incir bahceleri",
+    "Buharkent Buyuk Menderes"
+  ]
+}

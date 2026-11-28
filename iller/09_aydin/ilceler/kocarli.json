@@ -1,0 +1,52 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Koçarlı",
+  "ilce_slug": "kocarli",
+  "ilce_qid": "Q1635301",
+  "spot": "Büyük Menderes Havzası'nın güneyinde fıstık çamı ormanları ve zeytinliklerle çevrili Koçarlı, Cihanoğlu Kulesi ve Amyzon antik mirasıyla öne çıkar.",
+  "genel_bakis": "Büyük Menderes Ovası'nın verimli toprakları ile güneydeki dağlık kütlenin kesişiminde kurulan Koçarlı, tarımsal zenginliği ve köklü yerleşim tarihiyle Aydın'ın karakteristik duraklarından biridir. İlçe coğrafyası, zeytin ağaçlarıyla örtülü yamaçlardan geniş çam fıstığı ormanlarına uzanan çok katmanlı bir tabiat yapısına sahiptir. Tarih boyunca verimli vadinin sunduğu olanaklarla şekillenen bölge, antik dönem kalıntılarından Osmanlı devri sivil ve savunma mimarisine uzanan zengin bir mirası muhafaza eder.\n\nİlçe merkezinde yükselen savunma yapıları ve Osmanlı dönemine ait anıtsal eserler, Koçarlı'nın geçmişteki idari ve stratejik önemini yansıtır. Verimli alüvyal ova düzlükleri ile engebeli dağ köyleri arasındaki geçiş güzergâhında yer alan ilçe, geleneksel Ege köy yaşamını ve asırlık üretim pratiklerini kesintisiz biçimde sürdürmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Cihanoğlu Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "18. yüzyılda bölgenin ayan ailelerinden Cihanoğulları tarafından savunma ve gözetleme amacıyla inşa edilen kule, taş işçiliği ve dönemin yerel beylik mimarisini yansıtan özgün planıyla ilçenin simge anıtıdır.",
+      "gorsel_arama_terimi": "Cihanoglu Kulesi Kocarli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cihanoğlu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "18. yüzyıl Osmanlı taş işçiliğini ve Batılılaşma dönemi bezeme unsurlarını barındıran ibadethane, ahşap süslemeleri ve zengin kalem işi detaylarıyla dikkat çeken önemli bir tarihi yapıdır.",
+      "gorsel_arama_terimi": "Cihanoglu Camii Kocarli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Amyzon Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Gaffarlar köyü yakınlarındaki dağlık arazide konumlanan Amyzon, Helenistik ve Roma dönemlerine tarihlenen sur duvarları, tapınak terasları ve sarnıç kalıntılarıyla bilinen kadim bir Karia yerleşimidir.",
+      "gorsel_arama_terimi": "Amyzon Antik Kenti",
+      "wikidata_qid": "Q482089"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Koçarlı Çam Fıstığı",
+      "aciklama": "Bölgenin fıstık çamı ormanlarından geleneksel yöntemlerle hasat edilen, yöresel dolma ve tatlılarda yaygın biçimde kullanılan yüksek aromalı ürün."
+    },
+    {
+      "ad": "Koçarlı Pidesi",
+      "aciklama": "Gevrek hamur üzerine yerel kıyma veya çökelek ve taze ot harcı yerleştirilerek taş fırında odun ateşinde pişirilen geleneksel fırın lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hem kırsal yürüyüş rotaları hem de açık hava tarihi alanlarını gezmek için en elverişli dönemdir.",
+    "ulasim_notu": "Aydın il merkezinden karayolu bağlantısıyla kısa sürede ulaşılabilen ilçede dağ köylerine ve antik alanlara özel araçla gidilmesi önerilir.",
+    "kulturel_ipucu": "İlçe pazarında mevsimlik dağ otları, yerel zeytin ürünleri ve taze toplanmış çam fıstığı geleneksel tezgâhlarda sergilenir."
+  },
+  "gorsel_arama_terimleri": [
+    "Cihanoglu Kulesi Kocarli",
+    "Cihanoglu Camii Kocarli",
+    "Amyzon Antik Kenti"
+  ]
+}

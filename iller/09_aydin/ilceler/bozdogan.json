@@ -1,0 +1,63 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Bozdoğan",
+  "ilce_slug": "bozdogan",
+  "ilce_qid": "Q896138",
+  "spot": "Madran Dağı eteklerinde zengin su kaynakları, köklü zanaat kültürü ve Akçay Vadisi'nin doğal mirasıyla öne çıkan ilçe.",
+  "genel_bakis": "Bozdoğan, Aydın'ın doğusunda Madran Baba Dağı'nın sarp ve yeşil eteklerine kurulan, köklü geçmişi Menteşe Beyliği ve Osmanlı dönemlerine uzanan dağlık bir yerleşimdir. Büyük Menderes Havzası'na bağlanan Akçay Vadisi boyunca uzanan ilçe toprakları, asırlık kestane ve ceviz bahçeleri, zeytinlikleri ve yüksek debili su kaynaklarıyla tanınır. İlçe merkezi geleneksel dokusunu koruyan çarşısı ve zanaatkârlarıyla Ege kırsalının sakin karakterini yansıtır.\n\nİlçenin güney kesiminde Kemer Barajı ve Akçay'ın oluşturduğu derin kanyon yarıkları, bölgenin en dikkat çekici doğal hatlarını meydana getirir. Madran Dağı'ndan süzülen berrak memba suları tarih boyunca bölgenin hem içme suyu hem de tarımsal bereket kaynağı olmuştur. Geleneksel taş ve ahşap yapıların çevrelediği mahalleleri, yaylaları ve su bentleriyle Bozdoğan, Ege'nin iç kısımlarında özgün coğrafi ve kültürel kimliğini muhafaza eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kemer Barajı Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Akçay Nehri üzerinde kurulu baraj gölü, çam ormanlarıyla kaplı dik yamaçlar arasında uzanır. Vadi boyunca oluşan su havzası ve çevresindeki yürüyüş hatları bölgenin başlıca doğal odak noktasıdır.",
+      "gorsel_arama_terimi": "Kemer Baraji Aydin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Madran Dağı ve Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin batısını kuşatan Madran Dağı, gür orman dokusu, yayla yerleşimleri ve doğal kaynak sularıyla öne çıkar. Yaz aylarında serin havasıyla çevre sakinlerinin göç ettiği yayla rotalarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Madran Dagi Bozdogan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Arapapıştı Kanyonu Seyir Noktaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Akçay Vadisi'nin baraj sularıyla birleştiği alanda yükselen sarp kaya duvarları ve kanyon manzarası, vadiyi yüksekten gören kayalık yamaçlardan geniş bir seyir imkânı sunar.",
+      "gorsel_arama_terimi": "Arapapisti Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bozdoğan Çarşısı ve Çarşı Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde geleneksel dokusunu muhafaza eden çarşı alanında yer alan cami, haziresi ve çevreleyen asırlık çınarlarıyla Bozdoğan'ın kentsel ve dini hafızasını temsil eder.",
+      "gorsel_arama_terimi": "Bozdogan Aydin cami",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bozdoğan Pidesi",
+      "aciklama": "İnce açılmış mayalı hamur üzerine kıyma veya peynir harcı eklenip taş fırında odun ateşinde pişirilen, üzerine tereyağı sürülerek servis edilen coğrafi işaretli geleneksel hamur işi."
+    },
+    {
+      "ad": "Madran Menba Suyu",
+      "aciklama": "Madran Dağı'nın granit tabakalarından süzülerek çıkan, düşük kireç oranı ve yumuşak içimiyle bölge genelinde bilinen doğal kaynak suyu."
+    },
+    {
+      "ad": "Bozdoğan Kestanesi",
+      "aciklama": "Madran Dağı yamaçlarındaki yaşlı ağaçlardan hasat edilen, iri taneli ve yüksek şeker oranına sahip doğal kestane türü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları; baraj gölü çevresi ve yayla yürüyüşleri için ılıman hava şartlarının oluştuğu dönemler idealdir.",
+    "ulasim_notu": "Aydın il merkezine yaklaşık 70 kilometre mesafededir. Nazilli üzerinden ayrılan karayolu takip edilerek virajlı dağ güzergâhı üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede haftalık kurulan pazarda çevre dağ köylerinden getirilen taze yayla kestaneleri, zeytinyağı ve yöresel otlar sergilenir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kemer Baraji Aydin",
+    "Arapapisti Kanyonu",
+    "Bozdogan Aydin"
+  ]
+}

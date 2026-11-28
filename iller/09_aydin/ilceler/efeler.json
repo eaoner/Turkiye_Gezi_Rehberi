@@ -1,0 +1,68 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Efeler",
+  "ilce_slug": "efeler",
+  "ilce_qid": "Q16836589",
+  "spot": "Büyük Menderes Havzası'nın kalbinde yer alan Efeler, antik Tralleis kenti mirası, zengin zeytin ve incir tarımı ile canlı Ege kültürünü buluşturur.",
+  "genel_bakis": "Aydın'ın merkez ilçesi konumundaki Efeler, kuzeyini çevreleyen Aydın Dağları ile verimli Büyük Menderes Ovası arasında uzanır. Antik dönemde Karia ve İyonya bölgelerinin kesişiminde parlayan Tralleis kenti, ilçenin köklü geçmişine tanıklık eder. Kestane ve zeytin ağaçlarıyla bezeli dağ yamaçlarından ovaya inen coğrafyası, bin yıllar boyunca bereketli tarım faaliyetlerine ve kesintisiz yerleşime sahne olmuştur.\n\nGünümüzde Efeler, geniş bulvarları, asırlık çınarların gölgelediği meydanları ve tarihî yapılarıyla bölgenin idari ve kültürel merkezidir. Antik su kemerlerinden Osmanlı dönemi camilerine uzanan mimari dokusu, zengin Ege mutfak kültürü ve zeytincilik mirasıyla harmanlanarak ziyaretçilere çok katmanlı bir kent deneyimi sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tralleis Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Kestane Dağları eteklerindeki plato üzerine kurulu kent, özellikle Roma dönemi anıtsal gymnasium yapısı olan Üç Gözler ile tanınır. Tiyatro, stadyum ve agora kalıntıları Karia medeniyetinin mimari inceliklerini sergiler.",
+      "gorsel_arama_terimi": "Tralleis ancient city Aydin",
+      "wikidata_qid": "Q1474278"
+    },
+    {
+      "ad": "Aydın Arkeoloji Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Tralleis, Magnesia, Nysa ve Alabanda gibi çevre antik yerleşimlerden çıkarılan heykeller, lahitler, mozaikler ve Seikilos mezar yazıtı kopyası gibi seçkin arkeolojik eserleri barındıran modern sergi alanıdır.",
+      "gorsel_arama_terimi": "Aydin Archaeological Museum",
+      "wikidata_qid": "Q17508781"
+    },
+    {
+      "ad": "Cihanoğlu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "18. yüzyılda Cihanoğlu ailesi tarafından inşa ettirilen yapı, Osmanlı dönemi Batılılaşma mimarisinin ve Barok süsleme ögelerinin taş işçiliği ve kalem işleriyle harmanlandığı seçkin bir örnektir.",
+      "gorsel_arama_terimi": "Cihanoglu Mosque Aydin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pınarbaşı Mesire Alanı ve Su Kemerleri",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin kuzeyinde yer alan Tabakhane Deresi vadisi boyunca uzanan Roma dönemi su kemerleri kalıntıları, yeşil doku eşliğinde yürüyüş ve doğa gözlemi rotası oluşturur.",
+      "gorsel_arama_terimi": "Aydin Pinarbasi su kemeri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yuvarlama",
+      "aciklama": "İnce kıyma ve baharatların yoğrulup minik toplar halinde kızartılması, ardından nohutlu et suyu ve süzme yoğurtla buluşturulmasıyla hazırlanan düğün aşıdır."
+    },
+    {
+      "ad": "Paşa Böreği",
+      "aciklama": "El açması yufkaların kızartılıp et suyuyla ıslatılması ve aralarına kıymalı harç serilip üzerine yoğurt dökülmesiyle servis edilen kat kat bir yöresel lezzettir."
+    },
+    {
+      "ad": "Çingene Pilavı",
+      "aciklama": "Taze çökelek peyniri, domates, yeşil biber, taze soğan ve maydanozun sızma zeytinyağı ile harmanlanmasıyla yapılan ferahlatıcı bir kahvaltı ve meze tabağıdır."
+    },
+    {
+      "ad": "İncir Uyutması",
+      "aciklama": "Kuru Aydın incirlerinin sıcak sütle mayalanmaya bırakılması ve oda sıcaklığında bekletilerek puding kıvamına gelmesiyle hazırlanan geleneksel tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hem antik kent gezileri hem de ılıman iklimde açık hava yürüyüşleri için en uygun dönemdir.",
+    "ulasim_notu": "İzmir-Aydın otoyolu ve demiryolu hattı ilçe merkezine doğrudan bağlantı sunar; kent içi noktalara ve ören yerlerine minibüslerle kolayca ulaşılır.",
+    "kulturel_ipucu": "Salı günleri kurulan geleneksel halk pazarında dağ köylerinden getirilen taze otlar, kırma zeytinler ve kuru incir kültürü yakından incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tralleis Aydin Uc Gozler",
+    "Aydin Arkeoloji Muzesi",
+    "Cihanoglu Camii Aydin",
+    "Aydin Roma su kemeri"
+  ]
+}

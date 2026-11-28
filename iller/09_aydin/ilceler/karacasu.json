@@ -1,0 +1,59 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Karacasu",
+  "ilce_slug": "karacasu",
+  "ilce_qid": "Q49105255",
+  "spot": "Dandalaz Çayı vadisinde kurulu Karacasu; Afrodisias Antik Kenti'nin mermer mirası, asırlık çömlekçilik geleneği ve yaylalarıyla öne çıkar.",
+  "genel_bakis": "Aydın'ın güneydoğusunda, Karıncalı Dağı etekleri ile Dandalaz Çayı vadisi arasında yer alan Karacasu, antik dönemden günümüze uzanan zengin bir üretim ve yerleşim hafızasını barındırır. İlçe sınırları içinde bulunan ve UNESCO Dünya Mirası Listesi'nde yer alan Afrodisias Antik Kenti, Roma döneminin en yetkin mermer heykeltıraşlık merkezlerinden biri olarak bilinir. Verimli vadi tabanı, zeytinlikleri ve serin yaylaları ilçenin karakteristik coğrafyasını şekillendirir.\n\nİlçede yüzyıllardır kesintisiz sürdürülen geleneksel çömlekçilik ve dericilik zanaatı, yörenin somut olmayan kültürel mirasının temelini oluşturur. Kırmızı toprağın ustalıkla işlendiği atölyeler ve dağ yamaçlarına yayılan kırsal mimari, Karacasu'yu Batı Anadolu'nun zanaat ve kültür rotalarında önemli bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Afrodisias Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Aşk ve güzellik tanrıçası Afrodit'e adanmış antik kent, UNESCO Dünya Mirası Listesi'ndedir. Roma İmparatorluğu döneminin önde gelen heykelcilik okullarından birine ev sahipliği yapmış olan yerleşimde Tetrapylon anıtsal kapısı, otuz bin kişi kapasiteli görkemli antik stadyum ve Sebasteion tapınak kompleksi ayaktadır.",
+      "gorsel_arama_terimi": "Aphrodisias Tetrapylon",
+      "wikidata_qid": "Q1961622"
+    },
+    {
+      "ad": "Afrodisias Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Antik kent ören yeri sınırları içinde yer alan müze, Afrodisias kazılarında gün ışığına çıkarılan nadide mermer heykelleri, kabartmaları ve Sebasteion frizlerini sergiler. Roma dönemi heykeltıraşlık sanatının en nitelikli örnekleri burada korunmaktadır.",
+      "gorsel_arama_terimi": "Aphrodisias Museum",
+      "wikidata_qid": "Q4779693"
+    },
+    {
+      "ad": "Tarihi Karacasu Çömlek Atölyeleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin Dandalaz vadisinden temin edilen kırmızı killi toprağın tezgahlarda şekillendirildiği geleneksel zanaat merkezidir. Asırlardır kuşaktan kuşağa aktarılan tekniklerle testi, güveç kabı ve dekoratif pişmiş toprak kaplar üretilmektedir.",
+      "gorsel_arama_terimi": "Karacasu cömlek",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kahvederesi Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karıncalı Dağı eteklerinde, asırlık çınar ve kestane ağaçlarının gölgesinde uzanan yayla, Karacasu'nun geleneksel serinleme ve dinlenme alanıdır. Soğuk su kaynakları ve temiz orman havasıyla doğa yürüyüşleri için elverişlidir.",
+      "gorsel_arama_terimi": "Kahvederesi Yaylasi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karacasu Pidesi",
+      "aciklama": "İnce açılmış hamurun taş fırınlarda odun ateşinde pişirilmesiyle hazırlanır. Kıymalı, peynirli ve tahinli çeşitleriyle yöre mutfağının temel lezzetidir."
+    },
+    {
+      "ad": "Karacasu Güveci",
+      "aciklama": "Yörede üretilen toprak güveç kaplarında, kuzu eti ve taze sebzelerin ağır ateşte uzun süre pişirilmesiyle yapılan geleneksel fırın yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava ören yeri gezileri ve yayla yürüyüşleri için en uygun iklim koşullarını sunar.",
+    "ulasim_notu": "Aydın-Denizli kara yolu üzerinden Kuyucak ayrımı takip edilerek D585 kara yoluyla ilçeye ve Afrodisias ören yerine ulaşılır.",
+    "kulturel_ipucu": "Toprak kapların fırınlanma ve şekillendirilme aşamalarını görmek için çarşı içerisindeki çömlek fırınları incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Aphrodisias",
+    "Aphrodisias Stadium",
+    "Aphrodisias Tetrapylon"
+  ]
+}

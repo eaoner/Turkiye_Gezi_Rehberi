@@ -1,0 +1,64 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Çine",
+  "ilce_slug": "cine",
+  "ilce_qid": "Q49110486",
+  "spot": "Karya medeniyetinin izlerini taşıyan Alabanda ve Gerga antik kentleri ile Çine Çayı Vadisi'nin jeolojik dokusunu buluşturan köklü bir Ege yerleşimi.",
+  "genel_bakis": "Aydın Dağları ile Madran Dağı arasındaki verimli havzada konumlanan Çine, antik çağlardan bu yana Karya bölgesinin önemli geçiş güzergâhlarından biri olmuştur. Mitolojide Marsyas adıyla bilinen Çine Çayı'nın şekillendirdiği coğrafya, tarımsal zenginliğinin yanı sıra binlerce yıllık yerleşim izlerini günümüze taşır. İlçe sınırları içerisindeki granit kaya blokları ve vadi oluşumları, Akdeniz iklim kuşağının maki ve zeytinlik örtüsüyle birleşerek özgün bir peyzaj karakteri sunar.\n\nİlçenin kültürel kimliği, Helenistik ve Roma dönemlerinde parlak birer merkez olan antik kentlerin mirasıyla harmanlanmıştır. Ahi Bayram Ocağı geleneği, zeytincilik kültürü ve özgün mutfak mirası Çine'nin gündelik yaşamını biçimlendiren temel unsurlardır. Madran Yaylası'nın serin yayla iklimi ile Çine Vadisi'nin tarihi dokusu, ilçeyi hem arkeolojik hem de kırsal rota keşifleri açısından dikkat çekici bir odak noktası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Alabanda Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Araphisar Köyü sınırlarında yer alan Alabanda, antik Karya'nın önemli kent devletlerinden biridir. Bouleuterion, tiyatro, agora ve kenti çevreleyen sur duvarlarının kalıntıları geniş bir alana yayılır.",
+      "gorsel_arama_terimi": "Alabanda bouleuterion",
+      "wikidata_qid": "Q2141526"
+    },
+    {
+      "ad": "Gerga Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Kırsal dağlık alanda yer alan Gerga, Karya uygarlığının özgün dağ tapınaklarından ve kutsal alanlarından biridir. Sert granit bloklara kazınmış yazıtlar, anıtsal çeşme yapısı ve piramidal mezar anıtları ayaktadır.",
+      "gorsel_arama_terimi": "Gerga ancient city",
+      "wikidata_qid": "Q60787363"
+    },
+    {
+      "ad": "Çine Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Mitolojide Marsyas efsanesine konu olan vadi, devasa granit kaya blokları ve zengin bitki örtüsüyle biçimlenen jeolojik bir kanyon yapısına sahiptir. Doğa yürüyüşleri için doğal rotalar barındırır.",
+      "gorsel_arama_terimi": "Cine Cayi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ahmet Gazi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Menteşe Beyliği döneminden kalan ve ilçenin en eski Türk-İslam yapılarından biri olan cami, ahşap işçiliği ve sade taş mimarisiyle Anadolu beylikler dönemi mimari özelliklerini sergiler.",
+      "gorsel_arama_terimi": "Ahmet Gazi Camii Cine",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çine Köftesi",
+      "aciklama": "Yerli besi hayvanlarının eti, soğan ve az miktarda baharatla harmanlanıp meşe kömürü ızgarasında pişirilen, ilçeyle özdeşleşmiş geleneksel et lezzeti."
+    },
+    {
+      "ad": "Zeytinyağlı Şevketi Bostan",
+      "aciklama": "Yörede yabani olarak toplanan şevketi bostan bitkisinin taze zeytinyağı ve taze soğanla pişirilmesiyle hazırlanan Ege ot yemeği."
+    },
+    {
+      "ad": "Madran Kaynak Suyu ve Yayla Balı",
+      "aciklama": "Madran Dağı'nın maki ve çam florasından elde edilen doğal bal ile dağın granit katmanlarından süzülen berrak kaynak suları."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ve sonbahar başları, antik kent yürüyüşleri ve vadi keşifleri için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "Aydın-Muğla kara yolu üzerinde yer alan ilçeye Aydın merkezden kalkan minibüslerle veya özel araçla kesintisiz ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağ köylerinde geleneksel zeytinyağı sıkım yöntemleri ve el tezgâhlarında dokunan yöresel kilim motifleri görülebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Alabanda",
+    "Gerga",
+    "Cine Cayi",
+    "Aydin Cine"
+  ]
+}

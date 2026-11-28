@@ -1,0 +1,64 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Nazilli",
+  "ilce_slug": "nazilli",
+  "ilce_qid": "Q2252014",
+  "spot": "Büyük Menderes Havzası'nın verimli topraklarında yükselen Nazilli, köklü dokuma mirası, antik çağ kalıntıları ve asırlık kule evleriyle Ege'nin canlı kültür kavşaklarından biridir.",
+  "genel_bakis": "Büyük Menderes Nehri'nin suladığı verimli ovada konumlanan Nazilli, antik dönemlerden bu yana tarımsal zenginliği ve stratejik kavşak noktası olma özelliğiyle öne çıkar. Antik Karia ile Lydia sınırındaki konumu, kentin yüzyıllar boyunca ticaret yollarının merkezinde yer almasını sağlamıştır. Cumhuriyet döneminde temelleri atılan sanayi hamleleri ve pamuk üretimi, ilçenin modern kimliğini şekillendirirken kırsal yerleşimlerde korunan taş mimari geçmişle bağları canlı tutmaktadır.\n\nİlçe coğrafyası, zeytin ve incir bahçeleriyle kaplı yamaçlardan vadi tabanına kadar uzanan geniş bir üretim kültürünü barındırır. Tarihi Arpaz Kalesi ve çevresindeki sivil mimari örnekleri, Osmanlı dönemi malikane yaşantısını günümüze taşır. Menderes Vadisi boyunca uzanan ulaşım kolaylığı ve kültürel birikim, Nazilli'yi hem tarih meraklıları hem de geleneksel Ege yaşamını gözlemlemek isteyenler için dengeli bir gezi rotası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Arpaz Kalesi ve Beyler Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Esenköy sınırlarında yer alan Arpaz Kalesi, 19. yüzyıl başında savunma ve gözetleme amacıyla inşa edilmiş bir kule ev ile yanındaki ahşap süslemeli konaktan oluşur. Bölgenin feodal dönem sivil mimarisini yansıtan yapı kompleksi, dönemin güvenlik ve barınma ihtiyaçlarını bir arada sergiler.",
+      "gorsel_arama_terimi": "Arpaz Kalesi Nazilli",
+      "wikidata_qid": "Q6023348"
+    },
+    {
+      "ad": "Harpasa Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Arpaz Kalesi'nin yaslandığı tepe üzerinde kurulan Harpasa, Karia bölgesinin surlarla çevrili dağ kentlerinden biridir. Tiyatro kalıntıları, akropol surları ve Helenistik ile Roma dönemlerine tarihlenen kaya mezarları alanın zengin arkeolojik katmanlarını oluşturur.",
+      "gorsel_arama_terimi": "Harpasa antik kenti",
+      "wikidata_qid": "Q5686561"
+    },
+    {
+      "ad": "Mastaura Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Nazilli ilçe merkezinin kuzeyinde zeytinlikler arasında yer alan antik yerleşim, toprak altında iyi korunmuş amfitiyatro kalıntısıyla bilinir. Roma dönemi mühendisliğinin izlerini taşıyan kent, Menderes Havzası'ndaki antik kentler zincirinin önemli halkalarındandır.",
+      "gorsel_arama_terimi": "Mastaura Aydın",
+      "wikidata_qid": "Q6784918"
+    },
+    {
+      "ad": "Koca Cami",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Nazilli ilçe merkezinde yer alan Osmanlı dönemi yapısı, kesme taş işçiliği ve sade kubbe mimarisiyle kentin geleneksel dini mirasını simgeler. Geniş avlusu ve çevresindeki geleneksel ticaret dokusuyla kentsel hafızada önemli bir yere sahiptir.",
+      "gorsel_arama_terimi": "Nazilli Koca Cami",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Nazilli Pidesi",
+      "aciklama": "İnce açılmış mayalı hamurun kıymalı, peynirli veya otlu harçlarla taş fırınlarda odun ateşinde pişirilmesiyle hazırlanır; tereyağı ile servis edilen tescilli bir lezzettir."
+    },
+    {
+      "ad": "Nazilli Kar Helvası",
+      "aciklama": "Bozdağ ve Madran Dağları'ndan toplanan doğal kar kuyusu karının vişne veya karadut şerbetiyle harmanlanmasıyla hazırlanan geleneksel bir soğuk tatlıdır."
+    },
+    {
+      "ad": "Kuru İncir",
+      "aciklama": "Büyük Menderes Havzası'nın mikroklimal ikliminde doğal yollarla kurutulan sarılop incirler, yüksek şeker oranı ve ince kabuğuyla ilçenin temel tarımsal ürünüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman hava koşullarıyla antik kentleri ve tarihi köyleri yürüyerek gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İzmir-Aydın-Denizli karayolu ve demiryolu hattı üzerinde bulunan ilçeye tren ve şehirlerarası otobüslerle doğrudan ulaşılabilir.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında bölge dağlarından toplanan taze otlar, zeytin ürünleri ve kurutulmuş meyveler yerel üretim kültürünü yakından tanıma fırsatı verir."
+  },
+  "gorsel_arama_terimleri": [
+    "Arpaz Kalesi",
+    "Harpasa",
+    "Nazilli",
+    "Mastaura"
+  ]
+}

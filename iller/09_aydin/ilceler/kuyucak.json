@@ -1,0 +1,64 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Kuyucak",
+  "ilce_slug": "kuyucak",
+  "ilce_qid": "Q2930323",
+  "spot": "Büyük Menderes Havzası'nın bereketli topraklarında Antik Çağ kalıntıları, çam ormanlarıyla kaplı serin yaylaları ve narenciye bahçeleriyle öne çıkan sakin bir Ege ilçesi.",
+  "genel_bakis": "Kuyucak, Aydın ilinin doğusunda, Büyük Menderes Nehri'nin suladığı verimli ova ile kuzeydeki dağ silsilesi arasında konumlanır. Antik dönemde Karia ve Lidya kültür bölgelerinin kesişim sahasında yer alan ilçe, Menderes vadisinin stratejik geçiş güzergâhlarından birini oluşturmuştur. Yörenin tarımsal zenginliği, narenciye ve zeytin plantasyonlarının yanı sıra incir bahçeleriyle şekillenir.\n\nİlçenin coğrafi yapısı, ovadaki tarımsal üretim alanlarından yüksek rakımlı çam ormanlarına ve serin yaylalara doğru kademeli olarak yükselir. Helenistik döneme tarihlenen Antiochia ad Maeandrum Antik Kenti'nin kalıntıları, Osmanlı döneminden günümüze ulaşan geleneksel su yapıları ve kırsal mimari öğeler, ilçenin çok katmanlı geçmişini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Antiochia ad Maeandrum Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Büyük Menderes ile Dandalas Çayı'nın birleştiği vadiye hâkim bir tepe üzerinde kurulan kent, Helenistik ve Roma dönemlerinde önemli bir ticaret ve savunma merkezi olmuştur. Alanda sur duvarları, antik tiyatro kalıntıları, su kemerleri ve stadyum izleri görülebilmektedir.",
+      "gorsel_arama_terimi": "Antiochia ad Maeandrum",
+      "wikidata_qid": "Q579405"
+    },
+    {
+      "ad": "Belenova Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kuyucak'ın yüksek kesimlerinde, kızılçam ve karaçam ormanlarıyla çevrili ferah bir plato niteliğindedir. Temiz dağ havası, ahşap yürüyüş patikaları ve gölet çevresindeki dinlenme alanlarıyla bölgenin önemli bir doğa rotasıdır.",
+      "gorsel_arama_terimi": "Belenova Yaylası Kuyucak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yakup Paşa Maksemi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde ilçenin içme suyu dağıtımını sağlamak amacıyla kesme taş ve tuğla malzeme kullanılarak inşa edilen geleneksel bir su mühendisliği yapısıdır. Dönemin kentsel altyapı kültürünü belgeleyen mimari bir tanıktır.",
+      "gorsel_arama_terimi": "Yakup Paşa Maksemi Kuyucak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yamalak Şelalesi ve Mesire Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yamalak Mahallesi civarında kayalık vadiden dökülen doğal su kaynağı ve çevresindeki zengin bitki örtüsüyle şekillenen vadi tabanıdır. Dere yatağı boyunca uzanan çınar ağaçları gölgesinde yürüyüş ve doğa gözlemi imkânı sunar.",
+      "gorsel_arama_terimi": "Yamalak Şelalesi Kuyucak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kuyucak Portakalı",
+      "aciklama": "Menderes Ovası'nın alüvyal topraklarında ve ılıman mikroklimasında yetişen, ince kabuğu, yüksek usare oranı ve dengeli aromasıyla bilinen tescilli narenciye türüdür."
+    },
+    {
+      "ad": "Geleneksel Düğün Keşkeği",
+      "aciklama": "Aşurelik buğday ile etin büyük kazanlarda dövülerek sakız kıvamına getirilmesi ve üzerine kızdırılmış tereyağı gezdirilmesiyle hazırlanan köklü bir tören yemeğidir."
+    },
+    {
+      "ad": "Zeytinyağlı Kuru Börülce",
+      "aciklama": "Yöreye özgü kuru börülcenin yerel zeytinyağı, sarımsak ve koruk ekşisi veya limonla harmanlanmasıyla yapılan geleneksel bir Ege soğuk mezesidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Antik kent gezileri ve doğa yürüyüşleri için ılıman hava şartlarının hüküm sürdüğü ilkbahar ile yayla havası için yaz ayları en uygun dönemdir.",
+    "ulasim_notu": "İlçe, Aydın-Denizli devlet kara yolu üzerinde bulunur. Demir yolu hattı ve düzenli ilçe içi minibüs seferleriyle ulaşım oldukça rahattır.",
+    "kulturel_ipucu": "İlçenin haftalık pazarında bölge dağlarından toplanan şifalı otlar, ev yapımı narenciye reçelleri ve taze incir kuruları incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Antiochia ad Maeandrum",
+    "Belenova Yaylası",
+    "Kuyucak Aydın",
+    "Büyük Menderes Nehri"
+  ]
+}

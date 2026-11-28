@@ -1,0 +1,56 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Germencik",
+  "ilce_slug": "germencik",
+  "ilce_qid": "Q1868386",
+  "spot": "Büyük Menderes Havzası'nın bereketli topraklarında yer alan Germencik, Magnesia Antik Kenti'nin anıtsal mirası, asırlık incir bahçeleri ve zengin jeotermal kaynaklarıyla öne çıkar.",
+  "genel_bakis": "Büyük Menderes Ovası'nın kuzey kesiminde, Aydın Dağları'nın güney yamaçlarına yaslanan Germencik, verimli tarım arazileri ve bin yıllık yerleşim kültürüyle Batı Anadolu'nun kadim duraklarından biridir. Tarih boyunca İyonya ile Karia bölgeleri arasında stratejik bir kavşak noktası oluşturan ilçe, Anadolu'nun en eski demiryolu hatlarından birinin güzergâhında gelişmiş ve zengin jeotermal potansiyeliyle tanınmıştır.\n\nİlçenin tarihi dokusu, Helenistik dönemin en etkileyici dini merkezlerinden biri kabul edilen Magnesia ad Maeandrum Antik Kenti ile taçlanır. Bereketli alüvyon ovalarında yetişen coğrafi işaretli Aydın incirinin en yoğun üretildiği merkezlerin başında gelen Germencik, kaplıca kültürü ve geleneksel Ege yaşam tarzını günümüze taşıyan kırsal yerleşimleriyle sakin bir keşif rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Magnesia ad Maeandrum Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Ortaklar yakınlarında bulunan antik kent; Mimar Hermogenes tarafından tasarlanan Artemis Leukophryene Tapınağı kalıntıları, 30 bin kişilik anıtsal stadyumu, agora ve tiyatrosuyla Helenistik mimarinin en önemli merkezleri arasındadır.",
+      "gorsel_arama_terimi": "Magnesia ad Maeandrum",
+      "wikidata_qid": "Q1758651"
+    },
+    {
+      "ad": "Alangüllü Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Germencik'in kuzeyinde, zengin mineralli jeotermal kaynakların yüzeye çıktığı vadi boyunca uzanan kaplıca sahası, Roma döneminden bu yana şifa ve dinlenme amacıyla kullanılan geleneksel bir termal merkezdir.",
+      "gorsel_arama_terimi": "Alangüllü Kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Kanlıbahçe Şehitliği ve Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Milli Mücadele yıllarında bölgede yaşanan direnişin ve tarihi olayların hatırasını yaşatmak amacıyla inşa edilen anıt alan, ilçenin yakın dönem bağımsızlık mücadelesini yansıtır.",
+      "gorsel_arama_terimi": "Germencik Kanlıbahçe Şehitliği",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Germencik Kuru İnciri",
+      "aciklama": "Büyük Menderes vadisinin iklim koşullarıyla olgunlaşan, ince kabuğu ve yüksek bal oranıyla bilinen tescilli kuru incir."
+    },
+    {
+      "ad": "Zeytinyağlı Şevketi Bostan",
+      "aciklama": "Aydın Dağları eteklerinden toplanan yabani şevketi bostan bitkisinin yöre zeytinyağı ve taze soğanla ağır ateşte pişirildiği geleneksel zeytinyağlı yemek."
+    },
+    {
+      "ad": "Çingene Pilavı",
+      "aciklama": "Taze çökelek peyniri, domates, biber, maydanoz ve yöresel sızma zeytinyağının harmanlanmasıyla hazırlanan kahvaltılık meze."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Magnesia Antik Kenti ve açık hava alanlarını gezmek için en uygun dönem, aşırı sıcakların yaşanmadığı ilkbahar ve sonbahar aylarıdır.",
+    "ulasim_notu": "İzmir-Aydın otoyolu ve karayolu üzerinde yer alan ilçeye otobüs, minibüs ve İzmir-Aydın demiryolu hattı trenleriyle rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Sonbahar başında ovadaki incir sergilerini gözlemleyebilir, geleneksel haftalık semt pazarında taze Ege otlarını keşfedebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Magnesia ad Maeandrum",
+    "Magnesia ad Maeandrum stadium",
+    "Germencik incir bahçeleri"
+  ]
+}

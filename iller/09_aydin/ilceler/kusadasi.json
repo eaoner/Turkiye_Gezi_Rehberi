@@ -1,0 +1,64 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Kuşadası",
+  "ilce_slug": "kusadasi",
+  "ilce_qid": "Q1911818",
+  "spot": "Ege kıyısında yükselen tarihi Güvercinada Kalesi, Kadıkalesi kazıları ve Dilek Yarımadası'nın Akdeniz bitki örtüsüyle Kuşadası, deniz ticareti mirasını ve zengin doğasını bir arada sunar.",
+  "genel_bakis": "Kuşadası, Ege Denizi kıyısında antik çağlardan Osmanlı dönemine uzanan stratejik liman konumuyla batı Anadolu'nun önde gelen deniz kapılarından biridir. İlçe merkezinin kıyı hattını taçlandıran Güvercinada Kalesi, Bizans ve Osmanlı devirlerinde denizden gelebilecek tehditlere karşı inşa edilen savunma mimarisinin yetkin bir örneğini oluşturur. İlçe merkezine yayılan Öküz Mehmed Paşa Kervansarayı ve çevresindeki kentsel doku, tarih boyunca Akdeniz ticaret filolarının ve kervan yollarının bu noktada kesiştiğini kanıtlar.\n\nİlçenin güney sınırlarına uzanan coğrafyada Kadıkalesi (Anaia) gibi prehistorik dönemden itibaren iskân görmüş arkeolojik alanlar yer alırken, Dilek Yarımadası-Büyük Menderes Deltası Millî Parkı'nın kuzey yamaçları zengin Akdeniz maki florası ve yaban hayatı habitatlarıyla doğa yürüyüşü rotalarına zemin hazırlar. Kıyı şeridi, karstik su kaynaklarının oluşturduğu Zeus Mağarası ve korunmuş koylarıyla hem kültür mirasını hem de biyolojik çeşitliliği buluşturan dengeli bir coğrafi karaktere sahiptir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Güvercinada Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kuşadası Limanı ağzında mendirekle karaya bağlanan ada üzerinde yer alan kale, Bizans ve Osmanlı dönemlerinde liman güvenliğini sağlamak amacıyla tahkim edilmiştir. İç kale ve sur duvarları deniz peyzajıyla bütünleşir.",
+      "gorsel_arama_terimi": "Güvercinada Kalesi Kuşadası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Öküz Mehmed Paşa Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "17. yüzyıl başında Sadrazam Öküz Mehmed Paşa tarafından yaptırılan kervansaray, liman ticaretini desteklemek amacıyla inşa edilmiş revaklı avlusu ve kalın taş duvarlarıyla klasik Osmanlı menzil yapılarının izlerini taşır.",
+      "gorsel_arama_terimi": "Öküz Mehmed Paşa Kervansarayı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kadıkalesi (Anaia)",
+      "kategori": "Antik Kent",
+      "aciklama": "Kuşadası kıyı şeridinde yer alan Anaia Antik Kenti ve Kadıkalesi, Kalkolitik Çağ'dan Osmanlı'ya kadar kesintisiz yerleşim görmüş olup Bizans dönemi piskoposluk sarayı ve anıtsal kale kalıntılarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Kadıkalesi Kuşadası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zeus Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dilek Yarımadası girişinde konumlanan kireçtaşı karstik çöküntü mağarası, kayaların arasından sızan tatlı su ile deniz suyunun birleştiği serin ve berrak bir yeraltı su havuzuna ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Zeus Mağarası Kuşadası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şevketi Bostan",
+      "aciklama": "Ege kıyılarında ve dağ eteklerinde kendiliğinden yetişen şevketi bostan bitkisinin kök ve taze sürgünleriyle hazırlanan, zeytinyağı ve limon terbiyesiyle pişirilen geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Çingene Pilavı",
+      "aciklama": "Yöresel çökelek peyniri, taze domates, biber, soğan, maydanoz ve zeytinyağının harmanlanmasıyla hazırlanan, Aydın sofralarında soğuk tüketilen geleneksel bir mezedir."
+    },
+    {
+      "ad": "İncir Uyutması",
+      "aciklama": "Aydın yöresinin kuru incirlerinin ılık sütle mayalanması yöntemiyle kıvam alan, ilave şeker içermeyen köklü bir süt tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kültür ve doğa gezileri için havanın ılık ve yürüyüşe elverişli olduğu nisan-mayıs ile eylül-ekim ayları idealdir.",
+    "ulasim_notu": "Aydın il merkezine yaklaşık 60 kilometre mesafede yer alır; İzmir Adnan Menderes Havalimanı ve Selçuk üzerinden karayoluyla doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi kervansaray ve kale çevresindeki çarşı aksı, geleneksel denizcilik ve ticaret geçmişini anlamak adına yürüyerek keşfedilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Güvercinada Kalesi",
+    "Öküz Mehmed Paşa Kervansarayı",
+    "Zeus Mağarası Aydın",
+    "Kadıkalesi Kuşadası"
+  ]
+}

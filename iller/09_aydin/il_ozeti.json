@@ -1,0 +1,84 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "il_slug": "aydin",
+  "il_qid": "Q79846",
+  "bolge": "Ege",
+  "kapak_baslik": "Menderes Vadisi ve Antik Çağın İhtişamı",
+  "kapak_alt_baslik": "Mermer yontu sanatının başkenti Afrodisias'tan kıyı şeridinin kadim liman kentlerine uzanan kültürel miras",
+  "kapak_gorsel_sorgulari": [
+    "Aphrodisias Tetrapylon",
+    "Didyma Temple of Apollo",
+    "Miletus Ancient Theatre"
+  ],
+  "editoryal_giris": "Büyük Menderes Nehri'nin bereketli havzasında şekillenen Aydın, verimli alüvyon ovaları ve derin kanyonlarıyla Ege coğrafyasının en köklü yerleşim alanlarından birini temsil eder. Kuzeyde Aydın Dağları, güneyde ise Menteşe Dağları ile çevrili vadi boyunca zeytin ve incir ağaçları Akdeniz ikliminin karakteristik dokusunu meydana getirir. Antik Karya ve İyonya uygarlıklarının kesişim noktasında kurulan kent, heykeltıraşlık okuluyla ün kazanan Afrodisias'tan görkemli Apollon Tapınağı'na ev sahipliği yapan Didyma'ya kadar uzanan anıtsal bir miras koridoruna sahiptir.\n\nİlin batı sınırında Dilek Yarımadası ve Büyük Menderes Deltası Millî Parkı zengin yaban hayatını kıyı ekosistemiyle buluştururken, Bafa Gölü ve Arapapıştı Kanyonu iç kesimlerin sarp morfolojisini gözler önüne serer. Priene, Miletos, Nysa ve Tralleis gibi antik yerleşimler ızgara kent planı ve anıtsal tiyatrolarıyla arkeoloji meraklılarına geniş bir inceleme alanı sunar. İncir, zeytinyağlı yemekler ve geleneksel dokuma kültürü ise yörenin zamana direnen üretim geleneğini tamamlar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Büyük Menderes Ovası üzerine kurulu ilde tipik Akdeniz iklimi görülür. Dağların denize dik uzanmasıyla ılıman hava iç kesimlere dek sokulur; yazları sıcak ve kurak, kışları ılık geçer.",
+    "en_iyi_mevsim": "İlkbahar ve sonbahar ayları, açık hava arkeoloji alanlarını ve milli park parkurlarını yürümek için en uygun dönemdir.",
+    "ulasim_mantigi": "İzmir-Aydın otoyolu ve demiryolu hattı ana omurgayı oluşturur; il merkezinden Karacasu, Didim ve Kuşadası aksındaki ilçelere karayoluyla doğrudan ulaşım sağlanır.",
+    "one_cikan_kimlik": [
+      "Afrodisias Heykeltıraşlık Ekolü",
+      "Büyük Menderes Deltası",
+      "İyonya ve Karya Antik Kentleri",
+      "Zeytin ve İncir Tarımı"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Afrodisias ve Doğu Havzası",
+      "duraklar": [
+        "Afrodisias Antik Kenti",
+        "Karacasu Etnografya Müzesi",
+        "Nysa Antik Kenti",
+        "Arpaz Kalesi"
+      ],
+      "aciklama": "Günün ilk bölümünde Karacasu sınırlarında yer alan Afrodisias'taki Tetrapylon, Stadyum ve Sebasteion kabartmaları incelenir. Ardından Sultanhisar sırtlarındaki kütüphane ve tiyatrosuyla bilinen Nysa kalıntıları ile Nazilli yakınlarındaki savunma kulesi Arpaz Kalesi görülür."
+    },
+    {
+      "gun": 2,
+      "baslik": "Vadi Boyunca Tralleis ve Magnesia",
+      "duraklar": [
+        "Tralleis Antik Kenti Üç Gözler",
+        "Aydın Arkeoloji Müzesi",
+        "Magnesia ad Maeandrum",
+        "Çine Vadisi"
+      ],
+      "aciklama": "Efeler sırtlarında kentin simgesi sayılan Tralleis kalıntıları ve Aydın Arkeoloji Müzesi ziyaret edilir. Öğleden sonra Germencik yönüne ilerlenerek Artemis Tapınağı ve stadyumuyla öne çıkan Magnesia antik sahası gezilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kadim Limanlar ve Deltanın Kıyısı",
+      "duraklar": [
+        "Priene Antik Kenti",
+        "Miletos Antik Kenti ve İlyas Bey Külliyesi",
+        "Didyma Apollon Tapınağı",
+        "Dilek Yarımadası Millî Parkı"
+      ],
+      "aciklama": "Söke Ovası'na bakan sarp teraslardaki Priene'nin Athena Tapınağı'ndan güne başlanır. Miletos Tiyatrosu ve yanındaki beylikler dönemi eseri İlyas Bey Külliyesi incelendikten sonra Didim'deki devasa Apollon sütunlarına ve Dilek Yarımadası kıyılarına geçilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Aydın Yuvarlaması",
+      "aciklama": "Kıyma, un ve baharatla yoğrularak misket boyutunda yuvarlanan köftelerin tereyağında kavrulup yoğurtlu et suyuyla buluşturulduğu geleneksel kutlama yemeği."
+    },
+    {
+      "ad": "Paşa Böreği",
+      "aciklama": "El açması yufkaların kızartılıp et suyuyla ıslatılması, arasına kıymalı harç konularak kat kat hazırlanması ve üzerine süzme yoğurt dökülmesiyle servis edilen hamur işi."
+    },
+    {
+      "ad": "Çingene Pilavı",
+      "aciklama": "Çökelek peyniri, domates, biber, maydanoz ve zeytinyağının harmanlanmasıyla hazırlanan, özellikle kahvaltılarda ve sıcak günlerde tüketilen taze meze."
+    },
+    {
+      "ad": "İncir Uyutması",
+      "aciklama": "Kuru incirlerin ılık sütle mayalanarak dinlendirilmesi esasına dayanan, ilave şeker içermeyen kadim bir Ege tatlısı."
+    },
+    {
+      "ad": "Zeytinyağlı Şevketi Bostan",
+      "aciklama": "Yabani diken köklerinin zeytinyağı, kuzu eti veya sade limonlu terbiye eşliğinde ağır ateşte pişirilmesiyle yapılan yöresel lezzet."
+    }
+  ],
+  "editoryal_not": "Afrodisias ve Priene gibi eğimli zeminlere sahip antik ören yerlerini yürürken kaymayan tabanlı ayakkabı tercih edilmelidir. Didyma ve Miletos güzergahında yaz aylarında gölge alanlar sınırlı olduğundan güneş koruması ve erken saatlerde ziyaret planlanması önerilir."
+}

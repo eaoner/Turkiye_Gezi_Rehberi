@@ -1,0 +1,56 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Köşk",
+  "ilce_slug": "kosk",
+  "ilce_qid": "Q49105720",
+  "spot": "Büyük Menderes Havzası'nın bereketli topraklarında incir ve kestane bahçeleriyle çevrili, Milli Mücadele hatıralarını yaşatan huzurlu bir Ege ilçesi.",
+  "genel_bakis": "Aydın Dağları'nın güney yamaçlarından Büyük Menderes Ovası'na uzanan Köşk, verimli tarım arazileri ve köklü yerleşim dokusuyla öne çıkar. Tarih boyunca verimli vadinin sunduğu olanaklarla şekillenen ilçe, zeytin, taze incir ve yüksek kesimlerde yetiştirilen kestane üretimiyle Ege tarım kültürünün tipik temsilcilerindendir. İlçe merkezi ve çevresindeki kırsal yerleşimler, geleneksel tarımsal yaşam biçimini ve sakin kasaba karakterini muhafaza etmektedir.\n\nİlçenin yakın tarihinde Milli Mücadele dönemi belirleyici bir yer tutar. Yörük Ali Efe ve beraberindeki Kuva-yi Milliye müfrezelerinin bölgedeki direnişi, Köşk ve çevresini bağımsızlık mücadelesinin önemli savunma hatlarından biri haline getirmiştir. Günümüzde ilçe, vadi tabanındaki meyve bahçelerinden kuzeydeki dağlık yaylalara uzanan coğrafyasıyla doğa yürüyüşleri ve yerel üretim kültürünü yakından tanımak isteyenler için sade bir durak niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karatepe Şehitliği",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Milli Mücadele yıllarında yaşanan trajik olayların anısını yaşatmak üzere inşa edilen anıt alanıdır. Bölgedeki sivil direnişin ve savunma tarihinin önemli simgelerinden biri olarak kabul edilir.",
+      "gorsel_arama_terimi": "Karatepe Şehitliği Köşk Aydın",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yavuzköy Seyir Noktası ve Kırsal Dokusu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Köşk'ün kuzey sırtlarında yer alan Yavuzköy, Büyük Menderes Ovası'nı geniş açıdan gören konumu ve asırlık zeytin ile incir ağaçlarıyla çevrili kırsal yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Yavuzköy Köşk Aydın manzarası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aydın Dağları Yayla ve Kestane Korulukları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin yüksek rakımlı kuzey kesimlerinde uzanan ormanlık alanlar, gür kestane ağaçları ve serin kaynak sularıyla Ege'nin dağ ekosistemini yansıtan doğal bir mola noktasıdır.",
+      "gorsel_arama_terimi": "Aydın Dağları kestane ormanı Köşk",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Köşk Kestanesi",
+      "aciklama": "Aydın Dağları'nın yüksek yamaçlarında yetişen, iri taneli ve kendine has tatlı aromasıyla bilinen tescilli lezzet."
+    },
+    {
+      "ad": "Kuru İncir",
+      "aciklama": "Büyük Menderes Havzası'nın mikroklimasında doğal yöntemlerle kurutulan, ince kabuklu ve yüksek bal oranına sahip incir."
+    },
+    {
+      "ad": "Zeytinyağlı Kuru Börülce",
+      "aciklama": "Yöre zeytinyağları ve kuru börülcenin yerel otlarla harmanlanarak soğuk servis edildiği geleneksel Ege mezesi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları kır yürüyüşleri için, eylül ve ekim ayları ise incir ile kestane hasat dönemini gözlemlemek için en uygun zamandır.",
+    "ulasim_notu": "Aydın-Denizli kara yolu (D320) ve demir yolu hattı üzerinde yer alan ilçeye Aydın merkezden düzenli toplu taşıma ile ulaşılabilir.",
+    "kulturel_ipucu": "Haftalık pazar günlerinde dağ köylerinden getirilen taze otlar, zeytinler ve kestane çeşitleri doğrudan üreticilerden temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karatepe Şehitliği Köşk Aydın",
+    "Aydın Dağları kestane ormanı Köşk",
+    "Köşk Aydın Büyük Menderes Ovası"
+  ]
+}

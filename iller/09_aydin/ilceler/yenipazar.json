@@ -1,0 +1,55 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Yenipazar",
+  "ilce_slug": "yenipazar",
+  "ilce_qid": "Q49110200",
+  "spot": "Büyük Menderes Havzası'nın sakin ritmini koruyan Yenipazar, Milli Mücadele mirası, bereketli tarım arazileri ve geleneksel pide kültürüyle öne çıkar.",
+  "genel_bakis": "Aydın Dağları ile Madran Dağı arasında uzanan verimli ovada yer alan Yenipazar, sakin şehir felsefesini gündelik yaşamına yansıtan dingin bir Ege yerleşimidir. Tarih boyunca Büyük Menderes Havzası'nın tarımsal zenginliğinden beslenen ilçe, günümüzde narenciye bahçeleri, zeytinlikler ve geniş pamuk tarlalarıyla çevrilidir. Kurtuluş Savaşı döneminde Yörük Ali Efe'nin karargâh kurduğu merkezlerden biri olması, kentin tarihsel kimliğinde bağımsızlık mücadelesinin izlerini kalıcı kılmıştır.\n\nYenipazar'ın kentsel dokusu, geleneksel Ege mimarisinin yalın örnekleri ve haftalık pazarlarıyla şekillenir. Ziyaretçiler için ilçe, yalnızca tarımsal bir merkez değil, aynı zamanda yöreye özgü hamur işleri ve coğrafi işaretli pidesiyle bölgesel gastronominin önemli bir durağıdır. Madran Dağı eteklerinden ovaya inen serin rüzgârlar ve su kaynakları, yerleşimin çevresindeki rekreasyon alanlarına ve seyir noktalarına hayat verir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yörük Ali Efe Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Milli Mücadele kahramanlarından Yörük Ali Efe'nin yaşamının son dönemini geçirdiği ve aslına uygun biçimde restore edilen konut, efenin kişisel eşyaları ile döneme ait silah ve belgeleri sergiler.",
+      "gorsel_arama_terimi": "Yoruk Ali Efe Muzesi Yenipazar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çamlık Mesire Alanı ve Seyir Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezine hâkim çam korusu içerisinde yer alan alan, Büyük Menderes Ovası'nı ve tarım parsellerini panoramik açıdan izleme imkânı sunar.",
+      "gorsel_arama_terimi": "Yenipazar Camlik mesire alani Aydin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yenipazar Tarihi Yel Değirmeni",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin sırtlarında yer alan ve geçmiş dönemlerde buğday öğütümünde kullanılan taş gövdeli yel değirmeni, dönemin kırsal üretim teknolojisini yansıtan önemli bir mimari örnektir.",
+      "gorsel_arama_terimi": "Yenipazar yel degirmeni Aydin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yenipazar Pidesi",
+      "aciklama": "Kıymalı, peynirli, yuvarlak ve tahinli çeşitleriyle hazırlanan, incecik açılmış hamurun odun ateşinde pişirilmesiyle yapılan coğrafi işaret tescilli lezzet."
+    },
+    {
+      "ad": "Kıymalı Yuvarlak Pide",
+      "aciklama": "İlçeye özgü küçük dairesel biçimde hazırlanan, dana kıyması ve baharat harcıyla taş fırında gevrek şekilde pişirilen geleneksel hamur işi."
+    },
+    {
+      "ad": "Tahinli Pide",
+      "aciklama": "Fırından yeni çıkmış sıcak pidenin üzerine tahin ve isteğe bağlı olarak kaymak veya şeker ilave edilerek sunulan tatlı pide türü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman hava şartları ve açık alan gezileri için en elverişli dönemdir.",
+    "ulasim_notu": "Aydın il merkezine yaklaşık 40 kilometre mesafede bulunan ilçeye D320 karayolundan Nazilli veya Sultanhisar üzerinden ayrılan bağlantı yollarıyla ulaşılır.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında çevre köylerden getirilen taze otlar, kuru incir, zeytinyağı ve el yapımı tarhana gibi yerel ürünler doğrudan üreticiden temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yoruk Ali Efe Muzesi Yenipazar",
+    "Yenipazar Aydin manzarasi"
+  ]
+}

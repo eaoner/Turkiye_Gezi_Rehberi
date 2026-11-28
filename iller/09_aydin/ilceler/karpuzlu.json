@@ -1,0 +1,51 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Karpuzlu",
+  "ilce_slug": "karpuzlu",
+  "ilce_qid": "Q49105310",
+  "spot": "Alinda Antik Kenti'nin görkemli agorası ve zeytin ağaçlarıyla çevrili antik dokusuyla öne çıkan Karpuzlu, Karia uygarlığının izlerini taşır.",
+  "genel_bakis": "Karpuzlu, Aydın il merkezinin güneyinde, Beşparmak Dağları'nın kuzey eteklerindeki verimli ovada yer alan sakin bir yerleşimdir. İlçe merkezi, antik dönemde Karia bölgesinin önemli merkezlerinden biri olan Alinda Antik Kenti'nin terasları üzerine kurulmuştur. Zeytincilik ve organik tarımın temel geçim kaynağı olduğu ilçe, geleneksel Ege köy yaşamının doğallığını koruyan kırsal mimarisi ve dingin atmosferiyle dikkat çeker.\n\nİlçenin en belirgin simgesi, binlerce yıllık taş işçiliğini gözler önüne seren çok katlı agora kalıntısı ve akropol surlarıdır. Karya Kraliçesi Ada'nın sürgün yıllarını geçirdiği ve Büyük İskender ile buluştuğu tarihi Alinda kenti, tepeden Karpuzlu Ovası'na bakan anıtsal tiyatrosu, su kemerleri ve nekropol alanıyla bölgenin arkeolojik mirasını yansıtır. Doğal kaya oluşumları ve zeytinlikler arasında uzanan antik patikalar, bölgeyi kültürel yürüyüş rotaları açısından da değerli kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Alinda Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Karia döneminin önemli kentlerinden biri olan Alinda, üç katlı anıtsal agorası, yamaca yaslanmış tiyatrosu, kuleleri ve sur duvarlarıyla ayakta kalmayı başarmış etkileyici bir arkeolojik sit alanıdır.",
+      "gorsel_arama_terimi": "Alinda agora Karpuzlu",
+      "wikidata_qid": "Q1748834"
+    },
+    {
+      "ad": "Alinda Su Kemerleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik kentin su ihtiyacını karşılamak amacıyla çevre tepelerden vadiye doğru inşa edilen Roma dönemi su kemerleri, dönemin taş işçiliği ve mühendislik birikimini sergiler.",
+      "gorsel_arama_terimi": "Alinda aqueduct",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karpuzlu Yaylakavak Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karpuzlu Çayı üzerinde sulama amacıyla inşa edilen Yaylakavak Barajı çevresi, çam korulukları ve su havzasıyla kırsal doğa yürüyüşleri için uygun bir açık alandır.",
+      "gorsel_arama_terimi": "Yaylakavak Barajı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karpuzlu Çökeleği ve Zeytinyağı",
+      "aciklama": "Yörede yetiştirilen memecik türü zeytinlerden elde edilen soğuk sıkım zeytinyağı ve yayla sütlerinden hazırlanan taze çökelek sofraların temelini oluşturur."
+    },
+    {
+      "ad": "Karpuzlu Pidesi",
+      "aciklama": "İnce açılmış mayalı hamur üzerine taze otlar, peynir veya kıyma harcı konularak odun fırınında pişirilen geleneksel Ege pidesidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik kalıntıları ve açık arazileri rahat yürümek için ilkbahar ile sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "Aydın merkezden ve Çine ilçesinden düzenli kalkan minibüslerle veya D550 karayolu bağlantısı üzerinden özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Alinda Akropolü ve agora alanı dik yamaçta kurulu olduğundan zemin yürüyüşüne uygun sert tabanlı ayakkabılar tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Alinda agora Karpuzlu",
+    "Alinda ancient city"
+  ]
+}

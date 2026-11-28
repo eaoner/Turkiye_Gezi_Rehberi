@@ -1,0 +1,64 @@
+{
+  "plaka": "09",
+  "il_adi": "Aydın",
+  "ilce_adi": "Didim",
+  "ilce_slug": "didim",
+  "ilce_qid": "Q49102835",
+  "spot": "Ege kıyısında yükselen anıtsal Apollon Tapınağı ve dingin koylarıyla Didim, antik çağın kehanet merkezini zengin bir Akdeniz mirasıyla buluşturuyor.",
+  "genel_bakis": "Didim, antik dönemde Miletos'a bağlı kutsal bir kehanet merkezi olarak öne çıkan Didyma üzerinde şekillenmiştir. İon dünyasının en görkemli kült yapılarından biri kabul edilen Apollon Tapınağı, devasa sütunları ve heybetli mimarisiyle ilçenin tarihi karakterini belirler. Miletos'tan başlayıp tapınağa uzanan Kutsal Yol boyunca asırlarca hacıların ve elçilerin yürüdüğü bu coğrafya, Ege'nin zengin arkeolojik mirasını günümüze taşır.\n\nİlçe, derin tarihi köklerinin yanı sıra korunaklı koyları, ince kumlu sahil şeridi ve Akdeniz iklimine özgü maki örtüsüyle dingin bir sahil yerleşimidir. Tavşanburnu Tabiat Parkı'nın kıyı ormanları denizle buluşurken, Menderes Deltası'nın bereketli ekosistemine yakınlığı yöreye zengin bir doğa peyzajı kazandırır. Zeytinliklerle çevrili kırsal doku ve köklü kültürel geçmiş, Didim'i bölgenin en özgün duraklarından biri yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Apollon Tapınağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik dünyanın en büyük kehanet merkezlerinden biri olan yapı; anıtsal Medusa kabartmaları, devasa sütun kaideleri ve cella avlusuyla İon mimarisinin seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Didyma Apollon Tapınağı",
+      "wikidata_qid": "Q738604"
+    },
+    {
+      "ad": "Miletos Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Felsefe ve bilimin beşiği sayılan, iyi korunmuş Roma dönemi tiyatrosu, Faustina Hamamı ve ızgara kent planıyla antik Akdeniz ticaretinin en önemli liman kentlerindendir.",
+      "gorsel_arama_terimi": "Miletus ancient city",
+      "wikidata_qid": "Q698576"
+    },
+    {
+      "ad": "İlyas Bey Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Menteşe Beyliği dönemine tarihlenen, mermer işçiliği ve dönemin taş oyma sanatını yansıtan cami, medrese ve hamamdan oluşan anıtsal bir mimari külliyedir.",
+      "gorsel_arama_terimi": "Ilyas Bey Mosque Didim",
+      "wikidata_qid": "Q6073866"
+    },
+    {
+      "ad": "Tavşanburnu Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ağaçlarının Ege deniziyle buluştuğu kıyı şeridi, yürüyüş yolları ve zengin bitki örtüsüyle dinlenme ve açık hava etkinlikleri sunan koruma alanıdır.",
+      "gorsel_arama_terimi": "Tavşanburnu Tabiat Parkı Didim",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Zeytinyağlı Şevketi Bostan",
+      "aciklama": "Yabani bir kıyı ve tarla bitkisi olan şevketi bostanın, yöresel sızma zeytinyağı ve taze soğanla ağır ateşte pişirildiği geleneksel bir Ege yemeğidir."
+    },
+    {
+      "ad": "Çingene Pilavı",
+      "aciklama": "Yöresel çökelek peyniri, domates, biber, taze soğan ve soğuk sıkım zeytinyağının harmanlanmasıyla hazırlanan tazeleyici bir soğuk lezzettir."
+    },
+    {
+      "ad": "İncir Uyutması",
+      "aciklama": "Kuru Aydın incirlerinin ılık süt ile mayalandırılması yöntemiyle yapılan, ilave şeker içermeyen köklü bir sütlü tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik alanları rahat gezmek ve ılıman deniz havasından faydalanmak için nisan-mayıs ile eylül-ekim ayları en elverişli dönemdir.",
+    "ulasim_notu": "Aydın merkezden ve Söke üzerinden düzenli karayolu seferleriyle erişilebilir; çevre antik kentlere ulaşım ana güzergahlar üzerinden sağlanır.",
+    "kulturel_ipucu": "Didyma ve Miletos arasındaki tarihi Kutsal Yol hattı boyunca yer alan taş döşemeler ve antik kitabeler dikkatle incelenmeye değerdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Didyma Apollon Tapınağı",
+    "Miletus theatre",
+    "Ilyas Bey Mosque Didim",
+    "Tavşanburnu Didim"
+  ]
+}

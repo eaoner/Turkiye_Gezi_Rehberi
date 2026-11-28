@@ -1,0 +1,89 @@
+{
+  "plaka": "50",
+  "il_adi": "Nevşehir",
+  "il_slug": "nevsehir",
+  "il_qid": "Q430693",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Tüf Vadileri ve Yeraltı Şehirlerinin Mirası",
+  "kapak_alt_baslik": "Kapadokya havzasında peribacaları, kaya oyma kiliseler ve bin yıllık yerleşim kültürü",
+  "kapak_gorsel_sorgulari": [
+    "Goreme Open Air Museum",
+    "Uchisar Castle Cappadocia",
+    "Pasabag Cappadocia fairy chimneys",
+    "Derinkuyu underground city"
+  ],
+  "editoryal_giris": "Erciyes ve Hasan Dağı'nın milyonlarca yıl önce püskürttüğü volkanik tüf tabakalarının rüzgâr ve akarsu erozyonuyla biçimlenmesi, Nevşehir coğrafyasını dünya ölçeğinde tanınan bir jeolojik ve kültürel anıta dönüştürmüştür. Göreme Millî Parkı'ndan Zelve ve Paşabağları vadilerine uzanan tüf oluşumları, yalnızca peribacası formlarıyla değil, Erken Hristiyanlık döneminden itibaren kayalara oyulmuş manastırlar, şapeller ve fresklerle bezeli ibadethanelerle de derinleşen bir sığınak geleneğini temsil eder. Doğa ile insan emeğinin kaynaştığı bu plato, tarih boyunca farklı uygarlıkların yaşam izlerini tüf tabakasının içine nakşetmiştir.\n\nYüzeydeki vadilerin yanı sıra Derinkuyu ve Kaymaklı başta olmak üzere derin katmanlara inen yeraltı şehirleri, savunma ve depolama amacıyla inşa edilmiş gelişmiş havalandırma bacaları ve sürgü taşlarıyla bölgenin kendine özgü mimari dehasını sergiler. Kızılırmak'ın getirdiği alüvyonlu kırmızı kilden hayat bulan Avanos çömlekçiliği, Hacıbektaş'taki düşünce mirası ve üzüm bağlarından süzülen tarımsal süreklilik, kentin yaşayan kültürel omurgasını oluşturur.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Anadolu Bölgesi'nin orta kesiminde yer alan il, Kızılırmak havzasındaki volkanik tüf platoları üzerine kuruludur. Yazları kurak ve sıcak, kışları soğuk ve kar yağışlı karasal iklim egemendir.",
+    "en_iyi_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, ılıman hava koşulları ve vadi yürüyüşleri için en verimli dönemdir.",
+    "ulasim_mantigi": "Nevşehir Kapadokya Havalimanı doğrudan hava yolu bağlantısı sağlarken, il merkezinden Göreme, Ürgüp, Avanos ve Uçhisar gibi ana vadilere düzenli kara yolu hatları mevcuttur.",
+    "one_cikan_kimlik": [
+      "UNESCO Dünya Mirası Göreme ve Kapadokya",
+      "Kaya Oyma Yeraltı Şehirleri",
+      "Avanos Geleneksel Çömlekçilik Mirası",
+      "Hacı Bektaş Veli Külliyesi ve Felsefesi"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kaya Kiliseleri ve Heykelsi Vadiler",
+      "duraklar": [
+        "Uçhisar Kalesi",
+        "Göreme Açık Hava Müzesi",
+        "Paşabağları Vadisi",
+        "Devrent Vadisi"
+      ],
+      "aciklama": "Bölgenin en yüksek noktası olan Uçhisar Kalesi çevresindeki panoramadan başlayıp Göreme Açık Hava Müzesi'ndeki kaya kiliselerine geçilir. Günün devamında Paşabağları'nın çok başlı peribacaları ve Devrent Vadisi'nin doğal kaya oluşumları incelenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kızılırmak Kıyısı ve Vadi Kültürü",
+      "duraklar": [
+        "Avanos Çömlek Atölyeleri",
+        "Zelve Ören Yeri",
+        "Çavuşin",
+        "Kızılçukur Vadisi"
+      ],
+      "aciklama": "Kızılırmak yatağından çıkarılan kille üretim yapan geleneksel Avanos çömlek atölyeleri gezildikten sonra Zelve'nin kaya yerleşim dokusu ve Çavuşin'in eski yerleşimi ziyaret edilir; gün Kızılçukur Vadisi'nde tamamlanır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Yeraltı Katmanları ve Düşünce Mirası",
+      "duraklar": [
+        "Kaymaklı Yeraltı Şehri",
+        "Derinkuyu Yeraltı Şehri",
+        "Mustafapaşa",
+        "Hacı Bektaş Veli Külliyesi"
+      ],
+      "aciklama": "Tüf tabakalarının altına oyulmuş çok katlı havalandırma sistemlerine sahip Kaymaklı ve Derinkuyu yeraltı şehirleri keşfedilir. Ardından kesme taş konaklarıyla Mustafapaşa ve kültürel anıt niteliğindeki Hacı Bektaş Veli Külliyesi ziyaret edilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Testi Kebabı",
+      "aciklama": "Avanos çömleklerinde et, sarımsak ve domatesin kısık ateşte ağır ağır pişirilmesiyle hazırlanan ve serviste testisi kırılarak sunulan yöresel yemek."
+    },
+    {
+      "ad": "Nevşehir Tavası",
+      "aciklama": "Kuşbaşı kuzu eti, sivri biber, domates ve sarımsağın tepside taş fırında köz tadıyla harmanlanıp pişirilmesiyle yapılan et yemeği."
+    },
+    {
+      "ad": "Çömlek Fasulyesi",
+      "aciklama": "Kuru fasulyenin toprak güveç içinde et ve soğanla birlikte köz üzerinde saatlerce demlenerek pişirildiği kış lezzeti."
+    },
+    {
+      "ad": "Düğü Çorbası",
+      "aciklama": "İnce bulgur (düğü), salça, nane ve tereyağının kavrulmasıyla hazırlanan geleneksel bir başlangıç çorbası."
+    },
+    {
+      "ad": "Köftür",
+      "aciklama": "Yöreye özgü üzüm şırasının nişasta ile kaynatılıp tepsilere dökülerek güneşte kurutulmasıyla elde edilen geleneksel meyve pestili tatlısı."
+    },
+    {
+      "ad": "Kuru Kaymak",
+      "aciklama": "Kaymaklı beldesinde sütün geniş tepsilerde dinlendirilip üst zarının güneşte kurutulmasıyla kat kat hazırlanan nadir bir mandıra ürünü."
+    }
+  ],
+  "editoryal_not": "Nevşehir'de tüf zemin ve dik patikalar nedeniyle dayanıklı yürüyüş ayakkabıları tercih edilmelidir. Yeraltı şehirlerinin dar dehlizleri kapalı alan hassasiyeti olanlar için dikkat gerektirir; açık hava vadilerini gezmek için sabahın erken saatleri seçilmelidir."
+}

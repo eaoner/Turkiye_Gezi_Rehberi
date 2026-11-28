@@ -1,0 +1,51 @@
+{
+  "plaka": "50",
+  "il_adi": "Nevşehir",
+  "ilce_adi": "Derinkuyu",
+  "ilce_slug": "derinkuyu",
+  "ilce_qid": "Q2401967",
+  "spot": "Kapadokya'nın en derin yeraltı yerleşimi, çok katlı mimarlık mühendisliği ve taş miras dokusu.",
+  "genel_bakis": "Kapadokya coğrafyasının güney kesiminde yer alan Derinkuyu, binlerce yıllık volkanik tüf katmanlarının oyulmasıyla meydana getirilen çok katlı yeraltı şehriyle dünya çapında tanınır. Antik dönemde Malakopea adıyla anılan ilçe, savunma ve sığınma amacıyla kurulan geniş tünel ağları, havalandırma bacaları, su kuyuları ve ortak yaşam alanlarıyla kadim yerleşim kültürünü günümüze taşır.\n\nİlçe genelinde yeraltı mimarisinin yanı sıra Geç Osmanlı dönemine tarihlenen taş kiliseler ve kırsal sivil mimarlık örnekleri de yer alır. Bölgenin tarıma dayalı verimli ovası ile çevrelenen yerleşim, bölge tarihinin güvenlik ve yer altı savunma tekniklerini anlamak açısından açık hava müzesi niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Derinkuyu Yeraltı Şehri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sekiz kata kadar inilebilen, havalandırma bacaları, ahırlar, kilise, misyoner okulu ve su kuyuları barındıran devasa savunma ve sığınma kompleksi.",
+      "gorsel_arama_terimi": "Derinkuyu underground city",
+      "wikidata_qid": "Q179836"
+    },
+    {
+      "ad": "Aziz Theodoros Trion Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Osmanlı döneminde bölgede yaşayan Rum topluluğu tarafından kesme taştan inşa edilmiş, çan kulesi ve taş süslemeleriyle öne çıkan anıtsal ibadethane.",
+      "gorsel_arama_terimi": "Aziz Theodoros Trion Kilisesi Derinkuyu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Suvermez Yeraltı Yerleşimi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Derinkuyu ilçe sınırları içindeki Suvermez köyünde bulunan, kayaya oyulmuş tüneller ve erzak depolarından oluşan kaya yerleşimi.",
+      "gorsel_arama_terimi": "Suvermez Derinkuyu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Nevşehir Çömlek Fasulyesi",
+      "aciklama": "Kuru fasulyenin toprak güveç içerisinde et ve kemik suyu eşliğinde közde yavaş yavaş pişirilmesiyle yapılan geleneksel yemek."
+    },
+    {
+      "ad": "Kavrulmuş Kabak Çekirdeği",
+      "aciklama": "İlçe ve çevresindeki geniş tarım arazilerinde yetiştirilen çerezlik kabakların fırınlarda tuzla kavrulmasıyla elde edilen yöre ürünü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları yeraltı galerileri ile açık alanların rahat gezilebilmesi için en elverişli dönemdir.",
+    "ulasim_notu": "Nevşehir il merkezine yaklaşık otuz kilometre mesafedeki ilçeye karayolu üzerinden minibüs ve özel araçlarla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yeraltı şehrinin dar koridorları ve dik merdivenleri nedeniyle rahat yürüyüş ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Derinkuyu underground city",
+    "Derinkuyu church"
+  ]
+}

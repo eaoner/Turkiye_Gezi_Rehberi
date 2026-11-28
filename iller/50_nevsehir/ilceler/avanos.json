@@ -1,0 +1,71 @@
+{
+  "plaka": "50",
+  "il_adi": "Nevşehir",
+  "ilce_adi": "Avanos",
+  "ilce_slug": "avanos",
+  "ilce_qid": "Q49100953",
+  "spot": "Kızılırmak'ın bereketiyle şekillenen çömlekçilik geleneği ve Kapadokya'nın tüf vadileriyle harmanlanan köklü zanaat merkezi.",
+  "genel_bakis": "Kapadokya bölgesinin kuzeyinde yer alan Avanos, antik çağlardan bu yana bölgenin can damarı olan Kızılırmak'ın iki yakasında uzanır. Hititlerden günümüze kesintisiz aktarılan kırmızı toprak ve seramik işleme kültürü, nehir yatağından elde edilen alüvyonlu kil ile yerel halkın usta ellerinde yaşamaya devam etmektedir. Nehir kenarındaki tarihi taş yapılar, dar sokaklar ve asma köprü, ilçeye kendine özgü sakin bir nehir kenti karakteri kazandırır.\n\nİlçe coğrafyası aynı zamanda peri bacalarının, peribacası oluşumlarının ve tüf kayalara oyulmuş tarihi yerleşimlerin en yoğun görüldüğü sahalardan biridir. Paşabağları ve Devrent Vadisi gibi oluşumlar, rüzgar ve sel sularının volkanik tüf tabakalarını aşındırmasıyla meydana gelmiş jeolojik anıtlardır. Zelve Ören Yeri ve yeraltı şehirleri ise erken Hristiyanlık döneminden yakın döneme kadar uzanan kaya oyma yaşam kültürünün derin izlerini taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Paşabağları (Rahipler Vadisi)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çok gövdeli ve şapkalı peri bacalarının bölgedeki en belirgin örneklerini barındıran vadi, geçmişte münzevi keşişlerin inzivaya çekildiği kaya oyma mekanlara ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Pasabag Cappadocia",
+      "wikidata_qid": "Q6028562"
+    },
+    {
+      "ad": "Zelve Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Üç vadiden oluşan geniş bir kanyon sistemi içine oyulmuş kiliseler, manastırlar ve kaya yerleşimleri, bölgenin en eski dini yerleşim alanlarından birini gözler önüne serer.",
+      "gorsel_arama_terimi": "Zelve Open Air Museum",
+      "wikidata_qid": "Q2634358"
+    },
+    {
+      "ad": "Devrent Vadisi (Hayal Vadisi)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aşınma süreçleri sonucu hayvan ve insan siluetlerini andıran kaya oluşumlarının yer aldığı vadi, pembe ve sarı tonlardaki tüf yapısıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Devrent Valley Cappadocia",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Özkonak Yeraltı Şehri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İdiş Dağı'nın tüf tabakaları içine oyulmuş olan katlı savunma ve barınma kompleksi, sürgü taşları, hava bacaları ve haberleşme delikleriyle özgün bir mühendislik örneğidir.",
+      "gorsel_arama_terimi": "Ozkonak Underground City",
+      "wikidata_qid": "Q2504269"
+    },
+    {
+      "ad": "Avanos Tarihi Taş Köprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kızılırmak üzerinde yer alan ve 19. yüzyıl sonlarında kesme taş malzeme kullanılarak inşa edilen köprü, ilçenin iki yakasını bağlayan ana mimari simgelerdendir.",
+      "gorsel_arama_terimi": "Avanos bridge Kizilirmak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Testi Kebabı",
+      "aciklama": "Kuzu eti, sarımsak ve domatesin geleneksel toprak çömlek içerisine mühürlenip odun ateşinde ağır ağır pişirilmesiyle hazırlanan ve sunumda testi kırılarak servis edilen yöresel yemektir."
+    },
+    {
+      "ad": "Çömlek Fasulyesi",
+      "aciklama": "Yerel kuru fasulye ve etin Avanos yapımı toprak güveçlerde köz ateşinde uzun süre demlenerek pişirilmesiyle yapılan yoğun lezzetli bir yemektir."
+    },
+    {
+      "ad": "Nevşehir Tavası",
+      "aciklama": "Kuşbaşı et, sivri biber, domates ve sarımsağın fırın tepsisinde harmanlanarak taş fırında közlenmesiyle hazırlanan fırın lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, açık hava vadilerini gezmek ve yürüyüş rotalarını keşfetmek için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Nevşehir il merkezine yaklaşık 18 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla rahatça ulaşılabilir; vadi geçişleri asfalt güzergahlarla bağlıdır.",
+    "kulturel_ipucu": "Kızılırmak çamuru ile yapılan geleneksel çark çömlekçiliğinde kilin yoğrulması ve fırınlanma aşamalarını gözlemlemek zanaatın geçmişine ışık tutar."
+  },
+  "gorsel_arama_terimleri": [
+    "Avanos Kizilirmak",
+    "Pasabag Cappadocia",
+    "Zelve Open Air Museum",
+    "Devrent Valley"
+  ]
+}

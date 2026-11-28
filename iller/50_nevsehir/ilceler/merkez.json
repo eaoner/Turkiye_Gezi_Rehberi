@@ -1,0 +1,64 @@
+{
+  "plaka": "50",
+  "il_adi": "Nevşehir",
+  "ilce_adi": "Nevşehir (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2440301",
+  "spot": "Kaya sırtına kurulu tarihi kalesi, Lale Devri mimarisi Damat İbrahim Paşa Külliyesi ve derin tüf tabakalarına yayılan kaya oyma yamaç yerleşimiyle kentin köklü idari ve kültürel merkezi.",
+  "genel_bakis": "Nevşehir il merkezi, antik dönemde Muşkara adıyla bilinen küçük bir yerleşimken Osmanlı Sadrazamı Nevşehirli Damat İbrahim Paşa tarafından imar edilerek yeni bir şehir kimliğine kavuşturulmuştur. İlçe, tüf ve bazalt sırtlar üzerine kurulu tarihi çekirdeği ile modern yerleşim dokusunu bir arada barındırır. Yamaç boyunca yükselen Nevşehir Kalesi ve eteğindeki kaya oyma yer altı yamaç kenti, bin yılı aşan savunma ve iskân sürekliliğinin somut kanıtlarıdır.\n\nKentin anıtsal silüetini oluşturan Damat İbrahim Paşa Külliyesi, Lale Devri klasik Osmanlı mimarisinin İç Anadolu'daki en nitelikli temsilcileri arasında yer alır. Cami, medrese, kütüphane ve imaretten oluşan bu yapı topluluğu, taş işçiliği ve dönemin kentsel planlama anlayışını yansıtır. İlçe, çevresindeki Kapadokya vadilerine açılan yolların kesişim noktasında idari, kültürel ve ticari merkez olma niteliğini korur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Nevşehir Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yüksek bir tüf tepesi üzerine inşa edilen kale, Selçuklu ve Osmanlı dönemlerinde kentin savunma merkezi olarak hizmet vermiştir. Kale surları, kentin panoramasını ve volkanik coğrafyayı kuşbakışı izleme imkânı sunar.",
+      "gorsel_arama_terimi": "Nevsehir Castle",
+      "wikidata_qid": "Q60852781"
+    },
+    {
+      "ad": "Kayaşehir (Kaya Oyma Yamaç Şehri)",
+      "kategori": "Antik Kent",
+      "aciklama": "Nevşehir Kalesi yamaçlarında ortaya çıkarılan çok katmanlı kaya oyma yerleşimidir. İçerisinde kaya galerileri, yaşam alanları, tüneller, su kanalları ve şapeller barındıran kompleks, yeraltı iskânının önemli bir örneğidir.",
+      "gorsel_arama_terimi": "Kayasehir Nevsehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Damat İbrahim Paşa Külliyesi (Kurşunlu Camii)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Nevşehirli Damat İbrahim Paşa tarafından 18. yüzyılın ilk yarısında yaptırılan külliye; cami, medrese, imaret, hamam ve kütüphaneden oluşur. Kurşun kaplı kubbesi ve taş süslemeleri Lale Devri estetiğini taşır.",
+      "gorsel_arama_terimi": "Kursunlu Mosque Nevsehir",
+      "wikidata_qid": "Q12811197"
+    },
+    {
+      "ad": "Nevşehir Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Kapadokya bölgesinde yürütülen arkeolojik kazılardan elde edilen Neolitik, Tunç Çağı, Hitit, Frig, Roma ve Bizans eserleri ile Osmanlı dönemine ait etnografik değerlerin sergilendiği ana il müzesidir.",
+      "gorsel_arama_terimi": "Nevsehir Museum",
+      "wikidata_qid": "Q108785641"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Nevşehir Tavası",
+      "aciklama": "Kuşbaşı doğranmış kuzu eti, sivri biber, sarımsak ve domatesin özel tepsilerde taş fırınlarda közlenerek ağır ateşte pişirildiği geleneksel fırın yemeği."
+    },
+    {
+      "ad": "Düğü Çorbası",
+      "aciklama": "Yörede düğü olarak adlandırılan ince bulgurun tereyağı, salça ve nane ile kaynatılmasıyla hazırlanan doyurucu bir geleneksel çorba."
+    },
+    {
+      "ad": "Nevşehir Simidi",
+      "aciklama": "Nohut mayası kullanılarak hazırlanan, kendine has dikdörtgen basık formu ve hafif tatlımsı aromasıyla kente özgü tescilli bir unlu mamul."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları ılık hava koşullarıyla yürüyüş ve kale çevresini gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Nevşehir il merkezi, çevre il ve ilçelerden kara yolu bağlantılarına sahip olup Kapadokya Havalimanı'na yaklaşık otuz kilometre mesafededir.",
+    "kulturel_ipucu": "Damat İbrahim Paşa Külliyesi kütüphanesinde dönemin el yazması eserleri ve vakfiye belgeleri korunmuş köklü bir ilim mirasını temsil eder."
+  },
+  "gorsel_arama_terimleri": [
+    "Nevsehir Castle",
+    "Kursunlu Mosque Nevsehir",
+    "Kayasehir Nevsehir",
+    "Damat Ibrahim Pasha Complex Nevsehir"
+  ]
+}

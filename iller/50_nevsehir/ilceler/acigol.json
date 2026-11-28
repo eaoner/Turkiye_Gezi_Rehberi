@@ -1,0 +1,63 @@
+{
+  "plaka": "50",
+  "il_adi": "Nevşehir",
+  "ilce_adi": "Acıgöl",
+  "ilce_slug": "acigol",
+  "ilce_qid": "Q49100329",
+  "spot": "Kapadokya havzasının batı ucunda yer alan Acıgöl, volkanik maar gölü kalıntısı, kadim kaya yerleşimleri ve zengin tarımsal kimliğiyle öne çıkar.",
+  "genel_bakis": "Nevşehir il merkezinin batısında uzanan Acıgöl, volkanik patlamalar sonucu biçimlenmiş özgün bir jeolojik havza üzerinde yer alır. İlçe merkezine adını veren volkanik krater çanağı ve maar oluşumu, Orta Anadolu düzlüklerinde dikkat çekici bir topoğrafik kırılma meydana getirir. Yüzyıllar boyunca Kapadokya ve Aksaray arasındaki doğal geçiş güzergâhında konumlanan yöre, Hitit, Roma ve Bizans çağlarından itibaren tarımsal yerleşimlere ve savunma amaçlı kaya oyma barınaklara ev sahipliği yapmıştır.\n\nİlçenin kırsal dokusunda tüf kayalara oyulmuş yeraltı sığınakları, kaya mezarları ve asırlık tahıl saklama mahzenleri geniş yer tutar. Yöredeki verimli volkanik topraklar, başta kabak çekirdeği olmak üzere tahıl ve bakliyat tarımının gelişmesini sağlamıştır. Acıgöl, yoğun turizm rotalarının kıyısında sakin coğrafyası, kendine has volkanik yer şekilleri ve köklü tarım kültürüyle Kapadokya bölgesinin özgün bir kesitini sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Acıgöl Maar Çanağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kuvaterner dönemindeki volkanik patlamalarla oluşan maar krateri, ilçenin tabanında geniş bir çöküntü alanı meydana getirir. Çevresindeki volkanik tüf ve cüruf tabakaları jeolojik süreçleri gözler önüne serer.",
+      "gorsel_arama_terimi": "Acigol crater lake Cappadocia",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tatlarin Yeraltı Şehri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tatlarin Kasabası'nda yer alan çok katlı yeraltı şehri; geniş erzak depoları, ibadet mekânları ve savunma amaçlı sürgü taşlarıyla Erken Hristiyanlık döneminin korunaklı mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Tatlarin underground city",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tatlarin Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tüf kayalara oyulmuş iki nefli kilise, duvarlarındaki İncil sahnelerini betimleyen freskleri ve sütunlu mimarisiyle bölgedeki Bizans dini sanatının önemli örnekleri arasındadır.",
+      "gorsel_arama_terimi": "Tatlarin Church Cappadocia",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kurugöl Kaya Yerleşimleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kurugöl köyü çevresinde tüf kayalıklara oyulmuş konutlar, kaya mezarları ve sığınaklar, Kapadokya'nın kırsal savunma ve sivil yerleşim geleneğini günümüze taşır.",
+      "gorsel_arama_terimi": "Kurugol rock settlements Nevsehir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kavrulmuş Kabak Çekirdeği",
+      "aciklama": "Acıgöl ve yöresinde yetişen çerezlik kabaklardan elde edilen, fırınlarda tuzlanarak kavrulan iri taneli çekirdek."
+    },
+    {
+      "ad": "Çömlek Fasulyesi",
+      "aciklama": "Yörede yetiştirilen kuru fasulyelerin toprak çömlek içerisinde ağır ateşte ve etle birlikte pişirilmesiyle hazırlanan geleneksel yemek."
+    },
+    {
+      "ad": "Nevşehir Tavası",
+      "aciklama": "Kuşbaşı et, sivri biber, sarımsak ve domatesin harmanlanarak fırın tepsisinde közlenmesiyle yapılan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, karasal iklimin ılıman seyrettiği ve arazi yürüyüşlerinin rahat yapıldığı en uygun dönemdir.",
+    "ulasim_notu": "Nevşehir ile Aksaray kara yolu üzerinde bulunan ilçeye il merkezinden hareket eden minibüslerle ve şahsi araçla kısa sürede ulaşılabilir.",
+    "kulturel_ipucu": "Tüf kayalara oyulmuş yerleşimleri gezerken zemin basamaklarına dikkat edilmeli ve taş yapı dokusu korunmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Tatlarin underground city",
+    "Tatlarin Church Cappadocia",
+    "Acigol crater lake Cappadocia"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "plaka": "50",
+  "il_adi": "Nevşehir",
+  "ilce_adi": "Ürgüp",
+  "ilce_slug": "urgup",
+  "ilce_qid": "Q4391092",
+  "spot": "Kapadokya'nın kalbinde yükselen peribacaları, kaya oyması mimarisi ve zengin bağcılık geleneğiyle öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Kapadokya bölgesinin en köklü yerleşimlerinden biri olan Ürgüp, volkanik tüf tabakasının binlerce yıllık doğal aşınımı sonucu oluşan peribacaları ve kayalara oyulmuş konut kültürüyle tanınır. Selçuklu ve Osmanlı dönemlerinden kalan taş konaklar ile kaya oyma mekanlar, kentin özgün mimari dokusunu biçimlendirir. Tarih boyunca farklı medeniyetlere ev sahipliği yapan yerleşim, bölgenin kültürel ve ticari merkezlerinden biri olarak gelişimini sürdürmüştür.\n\nİlçenin vadilerle çevrili coğrafi yapısı, hem savunma hem de barınma amacıyla tüf kayaların içine inşa edilen yerleşimlerin günümüze kadar ulaşmasını sağlamıştır. Gomeda ve Pancarlık gibi vadiler, kaya kiliseleri ve tarihi freskleriyle bölgenin Hristiyanlık mirasını yansıtır. Verimli tüf topraklarında asırlardır sürdürülen bağcılık ve meyvecilik üretimi ise yörenin kırsal yaşam kültürünü ve gastronomi kimliğini belirler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Üç Güzeller Peribacaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ürgüp girişinde yer alan ve şapkalı formlarıyla Kapadokya'nın simgelerinden sayılan yan yana üç peribacası oluşumudur. Arka planda Erciyes Dağı silüetiyle bütünleşen alan, doğal jeolojik aşınım süreçlerinin belirgin örneklerindendir.",
+      "gorsel_arama_terimi": "Üç Güzeller Ürgüp",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Temenni Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Ürgüp kent merkezinde yükselen ve ilçe manzarasını panoramik açıdan sunan tarihi kaya tepesidir. Zirvesinde Selçuklu dönemine ait anıt mezarlar ile seyir noktası bulunur.",
+      "gorsel_arama_terimi": "Temenni Tepesi Ürgüp",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mustafapaşa Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Eski adıyla Sinasos olarak bilinen beldede yer alan, kesme taş işçiliği ve kabartma bezemeleriyle ünlü geleneksel konut dokusudur. 19. yüzyıl Osmanlı dönemi taş ustalığını ve çok kültürlü mimari mirası yansıtır.",
+      "gorsel_arama_terimi": "Mustafapaşa Sinasos evleri",
+      "wikidata_qid": "Q1021481"
+    },
+    {
+      "ad": "Ortahisar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yüksek bir tüf kayasının oyulmasıyla meydana getirilmiş heybetli bir kale yapısıdır. Askeri korunma ve sığınma amacıyla kullanılan yapı, çevresindeki kaya oyma yerleşim dokusuyla birlikte bölgenin önemli savunma anıtlarındandır.",
+      "gorsel_arama_terimi": "Ortahisar Kalesi",
+      "wikidata_qid": "Q3356877"
+    },
+    {
+      "ad": "Gomeda Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırlarında uzanan, dik yamaçlarında kaya kiliseleri ve güvercinliklerin yer aldığı doğal vadidir. İçerisindeki dere yatağı ve bitki örtüsüyle yürüyüş rotası niteliği taşır.",
+      "gorsel_arama_terimi": "Gomeda Vadisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Testi Kebabı",
+      "aciklama": "Kuzu eti, sarımsak ve domatesin toprak testiye konularak fırında ağır ateşte pişirildiği, kırılarak servis edilen geleneksel et yemeğidir."
+    },
+    {
+      "ad": "Çömlek Fasulyesi",
+      "aciklama": "Kuru fasulye ve etin yöreye özgü toprak güveçlerde köz veya fırın ısısıyla uzun süre kaynatılarak hazırlandığı yöresel yemektir."
+    },
+    {
+      "ad": "Köftür",
+      "aciklama": "Ürgüp bağlarında yetişen üzümlerin şırasının nişasta ile kaynatılıp kalıplarda kurutulmasıyla yapılan katkısız geleneksel üzüm lokumudur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları; aşırı sıcak ve sert kış soğuklarından uzak, vadileri gezmek ve açık hava keşifleri yapmak için en uygun dönemdir.",
+    "ulasim_notu": "Nevşehir il merkezine yaklaşık yirmi kilometre mesafededir. İl merkezinden ve çevre ilçelerden karayolu bağlantısıyla düzenli toplu taşıma araçları çalışır.",
+    "kulturel_ipucu": "Kayaya oyulmuş mekanlarda ve vadilerdeki freskli kiliselerde flaşlı fotoğraf çekilmemeli, tüf yapıların yüzeylerine zarar verilmemelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Üç Güzeller Ürgüp",
+    "Ortahisar Kalesi",
+    "Mustafapaşa Sinasos evleri",
+    "Temenni Tepesi Ürgüp"
+  ]
+}

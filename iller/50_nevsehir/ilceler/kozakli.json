@@ -1,0 +1,56 @@
+{
+  "plaka": "50",
+  "il_adi": "Nevşehir",
+  "ilce_adi": "Kozaklı",
+  "ilce_slug": "kozakli",
+  "ilce_qid": "Q4396809",
+  "spot": "Nevşehir'in kuzeyinde zengin jeotermal kaynaklarıyla öne çıkan Kozaklı, şifalı kaplıca suları ve dingin bozkır atmosferiyle sağlık turizminin merkezidir.",
+  "genel_bakis": "Kozaklı, İç Anadolu Bölgesi'nin kadim yerleşim dokusunda, Nevşehir'in en kuzey ucunda yer alır. Kırşehir ve Yozgat sınırlarına komşu olan ilçe, yer altından fışkıran yüksek mineralli termal kaynakları sayesinde Türkiye'nin önemli kaplıca ve sağlık odaklı durakları arasında konumlanır. Çevresindeki volkanik jeolojik katmanların etkisiyle oluşan sıcak sular, asırlardır bölge halkına ve çevre illerden gelen yolculara dinlenme imkânı sunar.\n\nİlçe genelinde bozkır ikliminin dinginliği hâkimdir. Tarım ve seracılık faaliyetlerinin de jeotermal kaynaklarla desteklendiği Kozaklı'da, doğal sazlıklar ve çevredeki höyükler geçmiş dönemlerin izlerini taşır. Yıl boyunca şifa ve dinginlik arayanları ağırlayan ilçe, modern kür uygulamaları ile geleneksel İç Anadolu konukseverliğini bir araya getiren özgün bir kaplıca yerleşimidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kozaklı Kaplıcaları ve Jeotermal Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sodyum, kalsiyum ve klor içeren yüksek mineralli termal suların yeryüzüne ulaştığı ana kaynak havzasıdır. Dinlenme ve sağlık kürleri için kullanılan alan, ilçenin temel cazibe merkezidir.",
+      "gorsel_arama_terimi": "Kozaklı kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karasenir Doyduk Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeye bağlı Karasenir ve Doyduk mevkisinde yer alan gölet çevresi, su kuşlarının dinlenme noktası olup bozkırın ortasında sakin doğa yürüyüşleri yapma imkânı sağlar.",
+      "gorsel_arama_terimi": "Doyduk Barajı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kozaklı Millet Bahçesi ve Park Alanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinde geniş yeşil dokusu, yürüyüş yolları ve açık hava dinlenme sahalarıyla kaplıca ziyareti sonrası vakit geçirilebilecek ferah kentsel rekreasyon alanıdır.",
+      "gorsel_arama_terimi": "Kozaklı park",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Düğü Çorbası",
+      "aciklama": "İnce bulgur, tereyağı, nane ve salça ile hazırlanan, bölgenin geleneksel ve iç ısıtan sıcak kış aşıdır."
+    },
+    {
+      "ad": "Kozaklı Jeotermal Domatesi",
+      "aciklama": "Bölgedeki jeotermal enerjiyle ısıtılan seralarda üretilen, lezzeti ve aromasıyla tanınan yöresel domates."
+    },
+    {
+      "ad": "Nevşehir Tavası",
+      "aciklama": "Kuzu eti, sarımsak, domates ve biberin taş fırınlarda tepsi içinde ağır ateşte pişirilmesiyle yapılan et yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kaplıca sularından en verimli şekilde yararlanmak için sonbahar ve kış ayları tercih edilir.",
+    "ulasim_notu": "Kayseri-Ankara demiryolu hattındaki Karasenir istasyonu ve karayolu güzergâhları üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "Termal banyolardan sonra açık havada ani sıcaklık değişimlerine karşı dikkatli olunması önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kozaklı kaplıcaları",
+    "Kozaklı Nevşehir",
+    "Doyduk Barajı"
+  ]
+}

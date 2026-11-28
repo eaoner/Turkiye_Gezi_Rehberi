@@ -1,0 +1,64 @@
+{
+  "plaka": "50",
+  "il_adi": "Nevşehir",
+  "ilce_adi": "Gülşehir",
+  "ilce_slug": "gulsehir",
+  "ilce_qid": "Q2557174",
+  "spot": "Kızılırmak kıyısında yükselen mantar kaya oluşumları, iki katlı kaya oyma St. Jean Kilisesi ve Osmanlı dönemine ait külliyesiyle Kapadokya'nın köklü geçmişini yansıtan sakin bir yerleşimdir.",
+  "genel_bakis": "Nevşehir'in kuzeybatısında, Kızılırmak'ın güney kıyısında konumlanan Gülşehir, antik çağdaki adıyla Zoropassos veya Arapsun olarak bilinir. Bölgenin tüflü jeolojik yapısı, rüzgâr ve akarsu erozyonuyla şekillenerek ilçe çevresinde mantar formunda özgün kaya oluşumlarının ortaya çıkmasını sağlamıştır. Erken Hristiyanlık döneminden itibaren kayalara oyulan ibadethaneler ve sığınak alanları, ilçeyi Kapadokya havzasının önemli inanç duraklarından biri haline getirmiştir.\n\nOsmanlı Sadrazamı Silahtar Seyyid Mehmet Paşa'nın 18. yüzyılda memleketine yaptırdığı cami, medrese ve hamamdan oluşan külliye, ilçenin kentsel dokusunu ve idari önemini pekiştirmiştir. Kızılırmak boyunca uzanan vadi tabanındaki tarım alanları, bağcılık faaliyetleri ve kaya yerleşimleri, Gülşehir'i Kapadokya'nın yoğun ziyaretçi trafiğinden uzakta sakin ve derinlikli bir açık hava merkezine dönüştürür.",
+  "gorulecek_yerler": [
+    {
+      "ad": "St. Jean Kilisesi (Karşı Kilise)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İki katlı olarak tüf kayaya oyulmuş kilise, alt katındaki mezar odaları ve üst katındaki tonozlu ana mekânıyla dikkat çeker. Üst kattaki duvarlarda yer alan Son Yargı ve İncil sahnelerini betimleyen 13. yüzyıl Bizans freskleri özgün renklerini büyük ölçüde korumuştur.",
+      "gorsel_arama_terimi": "St. Jean Church Gulsehir",
+      "wikidata_qid": "Q60787127"
+    },
+    {
+      "ad": "Açıksaray Ören Yeri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gülşehir ilçe merkezine yakın tüf vadide yer alan ören yeri, 9. ve 10. yüzyıllara tarihlenen çok katlı kaya manastırları, tonozlu salonları, şapelleri ve boğa başı kabartması gibi bezemeleri barındıran geniş bir dini yerleşim kompleksidir.",
+      "gorsel_arama_terimi": "Aciksaray Gulsehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mantar Kaya Oluşumları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gülşehir girişinde yer alan ve farklı sertlikteki tüf ile bazalt katmanlarının rüzgâr ve yağmur erozyonuna uğramasıyla şekillenen jeolojik anıtlardır. Mantar şapkasını andıran tepe blokları bölgenin simge siluetini oluşturur.",
+      "gorsel_arama_terimi": "Mantar Kaya Gulsehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karavezir Seyyid Mehmet Paşa Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1779 yılında Osmanlı Sadrazamı Seyyid Mehmet Paşa tarafından yaptırılan külliye; kesme taştan inşa edilmiş kubbeli camisi, medresesi, kütüphanesi ve hamamıyla klasik Osmanlı mimarisinin bölgedeki yetkin bir örneğidir.",
+      "gorsel_arama_terimi": "Karavezir Camii Gulsehir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çömlek Fasulyesi",
+      "aciklama": "Yörede yetiştirilen kuru fasulyenin toprak güveç kaplara kuşbaşı et, tereyağı ve salçayla konulup tandır ateşinde yavaşça pişirilmesiyle hazırlanan geleneksel yemektir."
+    },
+    {
+      "ad": "Köftür",
+      "aciklama": "Gülşehir bağlarından toplanan üzümlerin şırasının nişasta ile kaynatılıp tepsilere dökülerek güneşte kurutulmasıyla yapılan katkısız üzüm pestili tatlısıdır."
+    },
+    {
+      "ad": "Nevşehir Tavası",
+      "aciklama": "Kuzu eti, sivri biber, domates ve sarımsağın sac tavada harmanlanıp taş fırında köz tadıyla pişirilmesiyle hazırlanan yöreye özgü fırın yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları vadilerde yürüyüş ve açık hava kaya yerleşimlerini gezmek için hava sıcaklığının en uygun olduğu dönemdir.",
+    "ulasim_notu": "Nevşehir il merkezine yaklaşık 20 kilometre uzaklıkta bulunan ilçeye düzenli karayolu seferleriyle ve Kapadokya Havalimanı üzerinden kolayca ulaşılır.",
+    "kulturel_ipucu": "Açıksaray ve çevresindeki kayaya oyulmuş manastır mekânlarında yer alan boğa figürü ve geometrik kabartmalar bölgenin erken dönem Hristiyan ikonografisini yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "St. Jean Church Gulsehir",
+    "Aciksaray Gulsehir",
+    "Mantar Kaya Gulsehir",
+    "Karavezir Camii Gulsehir"
+  ]
+}

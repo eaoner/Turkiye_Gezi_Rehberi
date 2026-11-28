@@ -1,0 +1,64 @@
+{
+  "plaka": "50",
+  "il_adi": "Nevşehir",
+  "ilce_adi": "Hacıbektaş",
+  "ilce_slug": "hacibektas",
+  "ilce_qid": "Q2404697",
+  "spot": "Anadolu hümanizminin ve Alevi-Bektaşi felsefesinin merkezi olan ilçe, köklü tasavvuf mirası ve özgün mimarisiyle öne çıkar.",
+  "genel_bakis": "Hacıbektaş, Nevşehir'in kuzeyinde yer alan ve 13. yüzyıldan bu yana Anadolu tasavvuf düşüncesinin en önemli odaklarından biri kabul edilen tarihi bir yerleşimdir. İlçe, adını Anadolu'nun düşünce dünyasını şekillendiren Hacı Bektaş-ı Veli'den alır. Yüzyıllar boyunca farklı inanç ve kültürlerin hoşgörü temelinde buluştuğu ilçe, felsefi derinliğini yansıtan mimari yapıları, kütüphaneleri ve kutsal sayılan doğal mekanlarıyla kültürel dokusunu muhafaza etmiştir.\n\nİç Anadolu bozkırının yalın coğrafyasında yükselen ilçe, geleneksel taş işçiliğiyle biçimlenmiş külliyesi, derviş dergahı yapıları ve felsefi ritüellerin gerçekleştiği açık alanlarıyla benzersiz bir kültürel gezi güzergahı sunar. Hacıbektaş Veli Müzesi başta olmak üzere Bektaşilik kültürünün yazılı ve somut mirasını barındıran yapılar, ziyaretçilere Anadolu'nun hoşgörü mirasını derinlemesine keşfetme imkanı verir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hacıbektaş Müzesi (Hacı Bektaş-ı Veli Külliyesi)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "13. yüzyıldan itibaren inşa edilen ve genişleyen külliye; Nadar Avlusu, Dergah Avlusu ve Hazret Avlusu olmak üzere üç ana bölümden oluşur. Aşevi, meydanevi, türbe ve derviş odalarıyla Bektaşi mimarisinin en özgün örneğidir.",
+      "gorsel_arama_terimi": "Hacıbektaş Veli Müzesi avlu",
+      "wikidata_qid": "Q16954203"
+    },
+    {
+      "ad": "Çilehane (Deliklitaş)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hacı Bektaş-ı Veli'nin inzivaya çekildiği rivayet edilen mağara ve kayalık alandır. İnanışa göre içinden geçilen Deliklitaş'ın yanı sıra çevresinde Ozanlar Anıtı ve açık hava tiyatrosu da yer almaktadır.",
+      "gorsel_arama_terimi": "Hacıbektaş Çilehane Deliklitaş",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacıbektaş Arkeoloji ve Etnografya Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçe sınırları içindeki Sulucakarahöyük kazılarından çıkarılan Eski Tunç Çağı, Hitit, Frig, Helenistik ve Roma dönemlerine ait buluntular ile yöresel etnografik eserlerin sergilendiği müzedir.",
+      "gorsel_arama_terimi": "Hacıbektaş Arkeoloji ve Etnografya Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Balım Sultan Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bektaşiliğin teşkilatlanmasında önemli rol oynayan Balım Sultan'a atfedilen türbe, külliyenin üçüncü avlusunda yer alır. Selçuklu taş süsleme geleneğini yansıtan piramidal külahı ve taş işlemeleriyle dikkat çeker.",
+      "gorsel_arama_terimi": "Balım Sultan Türbesi Hacıbektaş",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bektaşi Çorbası",
+      "aciklama": "Kıyma, bulgur, yoğurt ve nane ile hazırlanan, geleneksel dergah mutfağından günümüze ulaşmış yöresel bir çorbadır."
+    },
+    {
+      "ad": "Hacıbektaş Pidesi",
+      "aciklama": "Taş fırınlarda hazırlanan kıymalı veya çökelekli iç harç ile yapılan ince hamurlu yerel bir pide çeşididir."
+    },
+    {
+      "ad": "Aside Tatlısı",
+      "aciklama": "Un, tereyağı ve üzüm pekmezinin kısık ateşte ağır ağır kavrulmasıyla hazırlanan geleneksel bir kış tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ve sonbaharın başı, bozkır ikliminin aşırı sıcak ve kuru havasına maruz kalmadan ilçeyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Nevşehir il merkezine yaklaşık 45 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ulaşım sağlanır; Nevşehir ve Kırşehir yönünden düzenli minibüs seferleri mevcuttur.",
+    "kulturel_ipucu": "Külliye ve türbe ziyaretlerinde kutsal kabul edilen mekanların sükunetine ve yerel geleneklere saygı gösterilmesi ziyaret adabının önemli bir parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Hacıbektaş Veli Müzesi",
+    "Hacıbektaş Külliyesi avlu",
+    "Hacıbektaş Çilehane",
+    "Balım Sultan Türbesi"
+  ]
+}

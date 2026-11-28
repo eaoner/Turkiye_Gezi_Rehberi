@@ -1,0 +1,70 @@
+{
+  "plaka": "46",
+  "il_adi": "Kahramanmaraş",
+  "ilce_adi": "Onikişubat",
+  "ilce_slug": "onikisubat",
+  "ilce_qid": "Q49107333",
+  "spot": "Toros Dağları'nın eteklerinde doğal su kaynakları, yaylaları, derin mağaraları ve baraj gölleriyle çevrili Onikişubat, kentin modern yüzü ile zengin doğasını buluşturur.",
+  "genel_bakis": "Onikişubat, Kahramanmaraş'ın batı kesimini oluşturan, adını kentin Kurtuluş Savaşı'ndaki tarihi kurtuluş gününden alan merkezi ve en kalabalık ilçesidir. Ahir Dağı ve Engizek Dağları'nın uzantılarıyla çevrelenen ilçe coğrafyası, Ceyhan Nehri havzası ve Menzelet Baraj Gölü'nün beslediği sulak alanlarla Akdeniz ile karasal iklim geçiş kuşağında konumlanır. Hem kentin batıya doğru genişleyen çağdaş yerleşim alanlarını hem de Toroslar'a uzanan dağlık köyleri kapsayan geniş bir alana yayılır.\n\nİlçe sınırları, zengin karstik oluşumları, soğuk su kaynakları ve yüksek irtifalı ormanlık yaylalarıyla öne çıkar. Karstik bir çöküntü alanı olan Yeşilgöz Obruğu, kentin önemli kanyon oluşumları ve Paleolitik çağlardan itibaren yerleşim izleri taşıyan Döngel Mağaraları ilçenin doğal mirasının temel taşlarıdır. Yüksek kesimlerde yer alan Başkonuş Yaylası ve Yavşan Yaylası sedir, göknar ve ardıç ormanlarıyla kaplı ekosistemleriyle dört mevsim doğa yürüyüşü rotalarına zemin hazırlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yeşilgöz Obruğu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tekir Vadisi'nde yer alan karstik kaynak, dağlardan gelen yer altı sularının yüzeye çıktığı derin obruk gölü ve turkuaz renkli suyuyla tanınan doğal bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Kahramanmaras Yesilgoz Obrugu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Başkonuş Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sedir, köknar, meşe ve karaçam ormanlarıyla kaplı yüksek rakımlı yayla, zengin bitki örtüsü ve yürüyüş parkurlarıyla kentin önemli doğa koruma ve rekreasyon sahalarındandır.",
+      "gorsel_arama_terimi": "Baskonus Yaylasi Kahramanmaras",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Döngel Mağaraları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tekir Deresi kıyısında dik kayalık yamaçlara oyulmuş kat kat mağara dizisi, Paleolitik çağlara dayanan yerleşim kalıntıları ve şelaleleriyle tarih öncesi döneme tanıklık eder.",
+      "gorsel_arama_terimi": "Dongel Magaralari Kahramanmaras",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ali Kayası ve Menzelet Baraj Gölü",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Menzelet Barajı havzasına dik inen kayalık falezler ve kanyon dokusu, göl manzarası eşliğinde doğa gözlemi ve su yolu seyri imkânı sunan panoramik bir coğrafi oluşumdur.",
+      "gorsel_arama_terimi": "Ali Kayasi Kahramanmaras",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Ceyhan Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ceyhan Nehri üzerinde Dulkadiroğulları veya Memlükler döneminde inşa edildiği düşünülen altı gözlü taş köprü, kesme taş kemer mimarisiyle ayakta duran anıtsal bir su geçişidir.",
+      "gorsel_arama_terimi": "Ceyhan Koprusu Kahramanmaras",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Maraş Dondurması",
+      "aciklama": "Ahir Dağı yaylalarından toplanan yabani orkide salebi ve taze keçi sütünün dövülerek harmanlanmasıyla hazırlanan, sert kıvamlı ve dünyaca tanınan tescilli tatlı."
+    },
+    {
+      "ad": "Ekşili Aya Sulusu",
+      "aciklama": "Kıyma ve ince bulgurla hazırlanan ufak köftelerin nohut, semizotu veya pancar sapı ile sumak ekşili et suyunda pişirildiği geleneksel ana yemek."
+    },
+    {
+      "ad": "Fıstık Ezmesi",
+      "aciklama": "Bölgede yetişen taze Antep fıstığının şeker şerbetiyle ezilip yoğrulmasıyla elde edilen, kentin köklü tatlıcılık geleneğini yansıtan özgün lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, yüksek yaylalarda serinlemek ve göl ile kanyon rotalarında doğa gezileri yapmak için en uygun zamandır.",
+    "ulasim_notu": "İlçe merkezinden Tekir, Başkonuş ve Menzelet havzasına giden asfalt kara yolu bağlantılarıyla ve ilçe içi toplu taşıma hatlarıyla rahatça ulaşım sağlanır.",
+    "kulturel_ipucu": "Yayla güzergahlarında keçi sütünden üretilen geleneksel taze peynirleri ve yayla çiçeklerinden derlenen doğal balları yerel üreticilerden doğrudan inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Yesilgoz Kahramanmaras",
+    "Baskonus Yaylasi",
+    "Dongel Magarasi Kahramanmaras"
+  ]
+}

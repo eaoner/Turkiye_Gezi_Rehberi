@@ -1,0 +1,85 @@
+{
+  "plaka": "46",
+  "il_adi": "Kahramanmaraş",
+  "il_slug": "kahramanmaras",
+  "il_qid": "Q482834",
+  "bolge": "Akdeniz",
+  "kapak_baslik": "Kadim Kalelerin, Edebiyatın ve Bakırın Şehri",
+  "kapak_alt_baslik": "Toroslar'ın eteklerinde bin yıllık tarihi çarşıları, zengin su kaynakları ve köklü kültürel mirasıyla Doğu Akdeniz'in kavşak noktası.",
+  "kapak_gorsel_sorgulari": [
+    "Kahramanmaras Castle",
+    "Afsin Eshab-i Kehf Kulliyesi",
+    "Tarihi Ceyhan Koprusu Kahramanmaras",
+    "Yesilgoz Obrugu Kahramanmaras"
+  ],
+  "editoryal_giris": "Akdeniz Bölgesi'nin doğusunda, Toros Sıradağları'nın heybetli yamaçlarına yaslanan Kahramanmaraş, tarih boyunca stratejik geçit yolları üzerinde kurulmuş köklü bir medeniyet merkezidir. Antik çağlardan Roma ve Dulkadiroğulları dönemine kadar pek çok kültüre ev sahipliği yapan kent, taş mimarisi, kaleleri ve geleneksel çarşı dokusuyla Doğu Akdeniz ile Anadolu platosu arasındaki tarihsel bağı simgeler. Ahşap konakları, asırlık camileri ve kentin merkezine hâkim tepede yükselen kalesi, yerleşimin derin tarihsel sürekliliğini yansıtır.\n\nZengin coğrafyası; Ceyhan Nehri'nin can verdiği bereketli havzalar, karstik vadiler, serin platolar ve göknar ormanlarıyla çevrili tabiat parklarıyla donatılmıştır. Menzelet Barajı'nın oluşturduğu su yolları ve dağ eteklerindeki doğal su kaynakları, bölgenin peyzaj zenginliğini pekiştirir. Zanaat geleneğini koruyan geleneksel çarşıları, bakırcılık ve ahşap oymacılığı mirasıyla birleşerek kente özgün bir editoryal kimlik kazandırmaktadır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Akdeniz iklimi ile karasal iklimin geçiş kuşağında yer alır; dağlık kuzey kesimlerde kışlar soğuk ve karlı, güney havzalarda ise yazlar sıcak ve kuraktır.",
+    "en_iyi_mevsim": "Doğal alanlar, tarihi kaleler ve açık hava yürüyüşleri için en elverişli zaman ilkbahar ve sonbahar aylarıdır.",
+    "ulasim_mantigi": "İç Anadolu, Güneydoğu Anadolu ve Akdeniz'i bağlayan karayolu ağı ile havalimanı üzerinden ulaşım sağlanır; çevre ilçelere karayolu ile geçilir.",
+    "one_cikan_kimlik": [
+      "Tarihi Çarşılar ve Geleneksel El Sanatları",
+      "Külliye ve Kale Mimarisi",
+      "Toros Göknarı ve Yayla Ekosistemi",
+      "Karstik Kaynaklar ve Kanyonlar"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Zanaat Çarşıları",
+      "duraklar": [
+        "Kahramanmaraş Kalesi",
+        "Ulu Camii",
+        "Taş Medrese",
+        "Tarihi Kapalıçarşı",
+        "Bakırcılar Çarşısı"
+      ],
+      "aciklama": "Günün ilk bölümünde kentin simgesi olan tarihi kale ve çevresindeki beylikler dönemi anıtsal yapıları ziyaret edilir. Ardından asırlık bakırcılık ve oyma zanaatının sürdürüldüğü geleneksel çarşılar yürüyerek gezilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kuzey Vadileri ve İnanç Mirası",
+      "duraklar": [
+        "Döngel Mağaraları",
+        "Eshab-ı Kehf Külliyesi",
+        "Hurman Kalesi"
+      ],
+      "aciklama": "Kuzey aksına doğru ilerlenerek tarih öncesi dönem izleri barındıran mağara oluşumları incelenir. UNESCO Geçici Miras Listesi'nde yer alan anıtsal külliye ve sarp kayalıklar üzerindeki tarihi savunma yapısı yerinde görülür."
+    },
+    {
+      "gun": 3,
+      "baslik": "Doğal Göletler ve Kanyon Peyzajı",
+      "duraklar": [
+        "Yeşilgöz Obruğu",
+        "Başkonuş Yaylası",
+        "Ali Kayası",
+        "Tarihi Ceyhan Köprüsü"
+      ],
+      "aciklama": "Berrak karstik su kaynağının çevresinde başlayan rota, sedir ve göknar ormanlarıyla kaplı yayla ekosistemine uzanır. Gün, baraj gölüne bakan sarp kaya kütlesi ve tarihi taş köprü ziyaretiyle tamamlanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Maraş Dondurması",
+      "aciklama": "Ahir Dağı eteklerinde yetişen yabani orkide yumrularından elde edilen salep ve keçi sütüyle dövülerek hazırlanan, kıvamı ve aromasıyla öne çıkan geleneksel tatlı."
+    },
+    {
+      "ad": "Eli Böğründe (Yan Yana)",
+      "aciklama": "Kuzu eti, arpacık soğan, sarımsak, biber ve domatesin fırın tepsisinde ayrı öbekler halinde yerleştirilerek taş fırında ağır ateşte pişirildiği yöresel et yemeği."
+    },
+    {
+      "ad": "Maraş Tarhanası",
+      "aciklama": "Dövme buğday ve süzme yoğurdun pişirilip dağ kekiğiyle harmanlanmasının ardından çiğ adı verilen hasırlarda güneşte kurutulmasıyla üretilen çorbalık ve çıtır cips lezzeti."
+    },
+    {
+      "ad": "Ekşili Aya Sulusu",
+      "aciklama": "İnce bulgur ve kıymayla hazırlanan minik yuvarlak köftelerin, nohut ve semizotu veya pancar yapraklarıyla sumak ekşili et suyunda pişirildiği geleneksel sulu yemek."
+    },
+    {
+      "ad": "Maraş Biberi",
+      "aciklama": "Bölgenin alüvyal topraklarında yetişen, kurutulup zeytinyağı ile işlenerek kendine has parlak kırmızı rengi ve aromasıyla yemeklere katılan coğrafi işaretli baharat."
+    }
+  ],
+  "editoryal_not": "Kenti gezerken tarihi merkezdeki taş sokaklar ve çarşılar yürüyerek rahatça keşfedilebilir. Kuzeydeki Afşin ve Elbistan yönündeki kültürel miras odaklarına ve yüksek irtifalı yaylalara yapılan yolculuklarda mevsimsel sıcaklık farkları dikkate alınmalıdır."
+}

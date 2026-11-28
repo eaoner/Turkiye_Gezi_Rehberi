@@ -1,0 +1,52 @@
+{
+  "plaka": "46",
+  "il_adi": "Kahramanmaraş",
+  "ilce_adi": "Çağlayancerit",
+  "ilce_slug": "caglayancerit",
+  "ilce_qid": "Q49110452",
+  "spot": "Engin kanyonları, gürleyen su kaynakları ve coğrafi işaretli ceviziyle öne çıkan Çağlayancerit, Toroslar'ın doğu uzantısında serin bir dağ ilçesidir.",
+  "genel_bakis": "Kahramanmaraş'ın doğusunda, Güneydoğu Toroslar'ın eteklerinde konumlanan Çağlayancerit, zengin karstik su kaynakları ve dağlık topoğrafyasıyla tanınır. İlçe toprakları, derin vadilerden çağıldayan akarsuların bereket kattığı dar tarım alanları ve sarp kayalık yamaçlarla çevrilidir. Tarih boyunca farklı medeniyetlerin geçiş güzergâhında yer alan yöre, özellikle geleneksel yaylacılık kültürü ve tarımsal üretimiyle özgün bir kırsal yaşam dokusunu günümüze taşımaktadır.\n\nİlçenin simgesi haline gelen ve ince kabuğuyla bilinen tescilli cevizi, bölge ikliminin sunduğu en önemli değerler arasındadır. Çağlayancerit genelinde yer alan kanyonlar, pınarlar ve serin yaylalar, doğa yürüyüşü ve açık hava keşifleri için elverişli güzergâhlar sunar. Akdeniz ile Doğu Anadolu geçiş kuşağında bulunması, hem bitki örtüsünün hem de yerel kültürün katmanlı bir yapıda şekillenmesini sağlamıştır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aksu Gözü Kaynağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aksu Çayı'nın çıkış noktalarından birini oluşturan bu karstik kaynak, kayaların arasından gür debiyle fışkıran soğuk suyu ve etrafındaki ulu çınarlarla ilçenin en bilinen mesire alanıdır.",
+      "gorsel_arama_terimi": "Aksu Gözü Çağlayancerit",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göz Deresi Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sarp kayalıkların arasından akan berrak suların şekillendirdiği kanyon, vadi boyunca uzanan doğal kaya oluşumları ve zengin bitki örtüsüyle doğa yürüyüşü rotalarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Göz Deresi Çağlayancerit",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Engizek Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Engizek Dağı'nın eteklerinde geniş çayırlıklar ve soğuk su gözenekleriyle çevrili yaylalar, geleneksel göçer hayvancılığın ve yayla kültürünün sürdürüldüğü geniş bir doğal alandır.",
+      "gorsel_arama_terimi": "Engizek Dağı Kahramanmaraş",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çağlayancerit Cevizi",
+      "aciklama": "Avrupa Birliği ve Türk Patent coğrafi işaret tesciline sahip ceviz; ince kabuğu, kolay ayrılan beyaz içi ve yüksek yağ oranıyla bölgenin en ayırt edici tarımsal ürünüdür."
+    },
+    {
+      "ad": "Cevizli Maraş Tarhanası",
+      "aciklama": "Dövme buğday ve yoğurtla güneşte kurutularak hazırlanan cips kıvamındaki gevrek tarhana, yöre ceviziyle birlikte tüketilen geleneksel bir atıştırmalıktır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arası, su kaynaklarının coştuğu ve yaylaların yeşillendiği en uygun ziyaret dönemidir.",
+    "ulasim_notu": "Kahramanmaraş il merkezine yaklaşık 65 kilometre uzaklıktadır; D360 karayolundan ayrılan virajlı dağ yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Sonbahar aylarında ceviz hasadı telaşına ortak olabilir, köy pazarından taze kabuklu ceviz temin edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Aksu Gözü Çağlayancerit",
+    "Çağlayancerit ceviz bahçeleri",
+    "Engizek Dağı manzarası"
+  ]
+}

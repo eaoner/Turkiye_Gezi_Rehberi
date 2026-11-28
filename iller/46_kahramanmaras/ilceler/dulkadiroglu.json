@@ -1,0 +1,70 @@
+{
+  "plaka": "46",
+  "il_adi": "Kahramanmaraş",
+  "ilce_adi": "Dulkadiroğlu",
+  "ilce_slug": "dulkadiroglu",
+  "ilce_qid": "Q49103124",
+  "spot": "Kahramanmaraş'ın tarihi kent çekirdeğini barındıran Dulkadiroğlu, anıtsal kalesi, beylik dönemi camileri, geleneksel konakları ve yaşayan zanaat çarşılarıyla öne çıkar.",
+  "genel_bakis": "Dulkadiroğlu, Kahramanmaraş kent merkezinin doğu ve güney kesimlerini kapsayan, kentin köklü tarihsel birikimini bünyesinde toplayan merkezi bir ilçedir. Ahir Dağı eteklerinden güneydeki ovaya doğru uzanan coğrafi konumu, yerleşimin tarih boyunca stratejik bir kavşak noktası olmasını sağlamıştır. Dulkadiroğulları Beyliği döneminde şekillenen mimari miras; camiler, medreseler ve bedestenlerle kentin ana kimliğini meydana getirir. Kurtuluş Savaşı mücadelesinin fitillendiği tarihi mekanlar da bu sınırların kalbinde yer alır.\n\nİlçenin dar sokaklarında sıralanan geleneksel sivil mimari örnekleri ve ahşap karkaslı konaklar, Maraş ev kültürünü günümüze taşır. Bakırcılar Çarşısı ve Kapalıçarşı hattında devam eden geleneksel maden işlemeciliği, oymacılık ve semercilik gibi el sanatları, ilçeyi yaşayan bir kültür vahası kılar. Roma dönemine ait taban mozaiklerinin açığa çıkarıldığı Germenicia Antik Kenti kalıntıları ise ilçenin antik çağlardan bu yana kesintisiz süren yerleşim tarihine ışık tutar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kahramanmaraş Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kentin merkezindeki hâkim bir tepe üzerine inşa edilen kale, Hititlerden Osmanlılara kadar pek çok uygarlık tarafından kullanılmıştır. Dikdörtgen planlı sur duvarları ve kentin bağımsızlık mücadelesindeki simgesel konumuyla tanınır.",
+      "gorsel_arama_terimi": "Kahramanmaras Kalesi",
+      "wikidata_qid": "Q6073809"
+    },
+    {
+      "ad": "Kahramanmaraş Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dulkadir Beyliği hükümdarı Alaüddevle Bozkurt Bey tarafından 15. yüzyıl sonlarında yenilenen yapı, ahşap tavan örtüsü ve oyma işçilikli özgün minberiyle beylik mimarisinin kente kazandırdığı en anıtsal ibadethanelerdendir.",
+      "gorsel_arama_terimi": "Kahramanmaras Ulu Camii",
+      "wikidata_qid": "Q6073007"
+    },
+    {
+      "ad": "Taş Medrese",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ulu Cami'nin hemen yanında yer alan ve 15. yüzyılda inşa edilen medrese, kesme taş mimarisi ve avlulu yapısıyla Dulkadiroğulları devrinin eğitim ve kültür mirasını sergiler.",
+      "gorsel_arama_terimi": "Kahramanmaras Tas Medrese",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Germenicia Antik Kenti Mozaikleri",
+      "kategori": "Antik Kent",
+      "aciklama": "Geç Roma ve Erken Bizans dönemlerine tarihlenen taban mozaikleri, mitolojik sahneler ve günlük yaşam tasvirleriyle bölgenin antik çağdaki sanatsal zenginliğini gün ışığına çıkarır.",
+      "gorsel_arama_terimi": "Germenicia Mozaikleri Kahramanmaras",
+      "wikidata_qid": "Q12809664"
+    },
+    {
+      "ad": "Tarihi Kapalıçarşı ve Bakırcılar Çarşısı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel ticaret dokusunun sürdüğü çarşılar bölgesinde bakır işçiliği, sim sırma ve ahşap oymacılığı zanaatları nesillerdir aynı sokaklarda yaşatılmaktadır.",
+      "gorsel_arama_terimi": "Kahramanmaras Bakircilar Carsisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Maraş Dondurması",
+      "aciklama": "Ahir Dağı eteklerinde yetişen salebin keçi sütüyle dövülerek harmanlanmasıyla elde edilen, kendine has kıvamı ve aromasıyla ünlü geleneksel tatlı."
+    },
+    {
+      "ad": "Eli Böğründe",
+      "aciklama": "Kuşbaşı kuzu eti, sarımsak, arpacık soğan, domates ve biberlerin fırın tepsisinde özenle ayrıştırılarak taş fırında ağır ateşte pişirildiği yöresel et yemeği."
+    },
+    {
+      "ad": "Maraş Tarhanası",
+      "aciklama": "Dövme buğday ve yoğurdun mayalanmasıyla hazırlanan, çiğler üzerinde güneşte kurutularak hem çorbalık hem de gevrek atıştırmalık olarak tüketilen coğrafi işaretli lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman hava şartlarıyla kentin tarihi çarşılarını ve yürüyüş rotalarını rahatça keşfetmek için en elverişli dönemdir.",
+    "ulasim_notu": "Kahramanmaraş merkezinde yer alan Dulkadiroğlu'na şehir içi toplu taşıma araçlarıyla kolayca ulaşılabilir; tarihi çekirdek yürüyerek gezilmeye elverişlidir.",
+    "kulturel_ipucu": "Tarihi çarşılarda çalışan bakır ve ahşap oyma ustalarının el emeği üretim süreçlerini yerinde gözlemlemek kentin yaşayan zanaat kültürünü yakından tanımayı sağlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Kahramanmaras Kalesi",
+    "Kahramanmaras Ulu Camii",
+    "Kahramanmaras Bakircilar Carsisi"
+  ]
+}

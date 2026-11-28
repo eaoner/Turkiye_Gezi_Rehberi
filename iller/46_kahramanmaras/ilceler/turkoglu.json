@@ -1,0 +1,56 @@
+{
+  "plaka": "46",
+  "il_adi": "Kahramanmaraş",
+  "ilce_adi": "Türkoğlu",
+  "ilce_slug": "turkoglu",
+  "ilce_qid": "Q993676",
+  "spot": "Akdeniz ile Güneydoğu Anadolu arasındaki geçit koridorunda verimli ovası ve kadim yerleşim izleriyle öne çıkan kavşak noktası.",
+  "genel_bakis": "Türkoğlu, Kahramanmaraş il merkezinin güneybatısında, Akdeniz iklim kuşağı ile iç bölgelerin kesişim noktasında yer alır. Verimli Sağlık Ovası ve çevresindeki sulak alanlarla beslenen ilçe, tarih boyunca stratejik kervan ve göç yolları üzerinde önemli bir konaklama sahası vazifesi görmüştür. Eski adı Eloğlu olan yerleşim, bereketli tarım arazileri, yaylaları ve çevresindeki arkeolojik höyükleriyle köklü bir geçmişi temsil eder.\n\nİlçenin doğal peyzajı, zengin flora ve faunaya ev sahipliği yapan sulak alan ekosistemleri ile Nur Dağları'nın eteklerine uzanan serin yaylalardan meydana gelir. Hem demiryolu hem de karayolu bağlantılarının kesiştiği lojistik konumu sayesinde kolayca ulaşılabilen Türkoğlu; zengin dokuma geleneği, yerel tarım ürünleri ve sakin kır yaşamı ile bölgenin özgün durakları arasında bulunur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gavur Gölü ve Sulak Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geçmişte geniş bir bataklık göl ekosistemi olan havza, kuş göç yolları üzerinde yer alması ve paleolitik çağlara ait fosil kalıntıları barındırmasıyla bilinir. Ekolojik ve sulak alan niteliği taşıyan bölge, flora ve fauna çeşitliliğiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Gavur Gölü Türkoğlu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Domuztepe Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Geç Neolitik ve Halaf dönemlerine tarihlenen, bölgenin en büyük yerleşim höyüklerinden biridir. Arkeolojik kazılarda ortaya çıkarılan damga mühürler, seramik buluntular ve taş yapılar, Yakın Doğu'nun erken dönem ticaret ağlarını belgeler.",
+      "gorsel_arama_terimi": "Domuztepe Höyüğü Türkoğlu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Doluca Tepesi ve Tabiat Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezine yakın mesafede yer alan ve çevre ovayı geniş bir açıdan izleme imkânı sunan seyir noktasıdır. Çam korulukları ve yürüyüş patikalarıyla doğa yürüyüşü ve açık hava molaları için elverişlidir.",
+      "gorsel_arama_terimi": "Doluca Türkoğlu Kahramanmaraş",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Türkoğlu Biberi",
+      "aciklama": "Verimli ovada yetiştirilen, kurutularak veya pul biber şeklinde hazırlanan aromatik ve etli bir biber çeşididir."
+    },
+    {
+      "ad": "Maraş Tarhanası",
+      "aciklama": "Dövme buğday ve süzme yoğurdun kekikle harmanlanarak çiğler üzerinde kurutulmasıyla üretilen geleneksel tarhana."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen taze yufka ekmeğinin içine çökelek, tereyağı veya taze otlar sarılarak hazırlanan pratik börek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman hava koşulları ve açık alan gezileri açısından en elverişli zaman dilimidir.",
+    "ulasim_notu": "Kahramanmaraş kent merkezine güney yönünde uzanan D835 devlet yolu üzerinden yaklaşık yirmi dakikalık bir yolculukla ulaşılır.",
+    "kulturel_ipucu": "Haftalık pazar yerlerinde taze tarım mahsulleri ve kurutulmuş baharatlar sergilenir; yerel zanaat ürünleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Türkoğlu Kahramanmaraş",
+    "Domuztepe Höyüğü",
+    "Gavur Gölü Türkoğlu"
+  ]
+}

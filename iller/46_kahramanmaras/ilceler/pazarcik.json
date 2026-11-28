@@ -1,0 +1,52 @@
+{
+  "plaka": "46",
+  "il_adi": "Kahramanmaraş",
+  "ilce_adi": "Pazarcık",
+  "ilce_slug": "pazarcik",
+  "ilce_qid": "Q49107663",
+  "spot": "Kartalkaya Baraj Gölü kıyısında yükselen Pazarcık, zengin arkeolojik höyükleri, kaya mezarları ve köklü dokuma geleneğiyle öne çıkar.",
+  "genel_bakis": "Pazarcık, Kahramanmaraş il merkezinin güneydoğusunda, Akdeniz Bölgesi ile Güneydoğu Anadolu Bölgesi'nin kesişim noktasında konumlanır. Aksu Çayı vadisi ve verimli Pazarcık Ovası üzerinde yer alan ilçe, prehistorik çağlardan bu yana yerleşim görmüş stratejik bir coğrafyadır. Paleolitik ve Tunç Çağı buluntularıyla bilinen höyükler, Roma ve Bizans devirlerine uzanan kaya mezarları ile sivil mimari izleri ilçenin kadim tarihini gözler önüne serer.\n\nİlçenin çehresini şekillendiren en önemli unsurlardan biri Aksu Çayı üzerinde kurulu Kartalkaya Barajı'dır. Baraj gölü çevresindeki sulak alanlar ve yükseltiler, göçmen kuşların mola verdiği ferah bir su havzası meydana getirir. Kırsal mahallelerinde kök boyalı kilim dokumacılığı ve geleneksel tarım faaliyetlerinin sürdüğü Pazarcık, sakin kırsal dokusu ve kültürel katmanlarıyla dingin bir keşif rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kartalkaya Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aksu Çayı üzerinde sulama ve taşkın önleme amacıyla kurulan gölet sahası, etrafındaki tepeler ve su aynasıyla ilçenin en geniş doğal dinlenme alanını oluşturur. Su kuşlarının uğrak noktası olan göl çevresi doğa yürüyüşü ve fotoğrafçılık için elverişlidir.",
+      "gorsel_arama_terimi": "Kartalkaya Barajı Kahramanmaraş",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızkapanlı Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kızkapanlı Mahallesi sınırlarında kayalık yamaçlara oyulmuş antik mezar odaları, Roma ve geç antik dönem ölü gömme geleneklerini yansıtır. Doğal taş blokların içine ustalıkla oyulmuş girişler ve nişler günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Pazarcık Kızkapanlı kaya mezarı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aksu Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ceyhan Nehri'nin önemli kollarından biri olan Aksu Çayı, ilçe toprakları boyunca geniş kıvrımlar çizerek akar. Kıyı boyu söğüt ve kavak ağaçlarıyla çevrili vadi tabanı, serin su sesi eşliğinde kırsal yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Aksu Çayı Kahramanmaraş",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pazarcık Dokuma Tavası",
+      "aciklama": "Kuşbaşı kuzu eti, bol sarımsak, sivri biber ve domatesin harmanlanarak taş fırınlarda odun ateşinde ağır ağır pişirilmesiyle hazırlanan yöresel bir fırın yemeğidir."
+    },
+    {
+      "ad": "Maraş Tarhanası",
+      "aciklama": "Dövme buğday ve yoğurdun harmanlanıp çiğler üzerinde kurutulmasıyla elde edilen, hem çorba olarak pişirilen hem de fırınlanıp gevrek cips gibi tüketilen coğrafi işaretli lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbaharın ılıman günleri ilçeyi gezmek için en uygun dönemdir; yaz aylarında sıcaklık oldukça yükselir.",
+    "ulasim_notu": "Kahramanmaraş ve Gaziantep karayolu aksı üzerinden ilçeye düzenli minibüs ve otobüs seferleriyle rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Yörede dokunan kök boyalı el kilimleri ve kırsal mahallelerdeki geleneksel taş fırın kültürü ilçenin köklü mirasını oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Kartalkaya Barajı Kahramanmaraş",
+    "Aksu Çayı Kahramanmaraş",
+    "Pazarcık Kahramanmaraş"
+  ]
+}

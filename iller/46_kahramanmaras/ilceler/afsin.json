@@ -1,0 +1,52 @@
+{
+  "plaka": "46",
+  "il_adi": "Kahramanmaraş",
+  "ilce_adi": "Afşin",
+  "ilce_slug": "afsin",
+  "ilce_qid": "Q389650",
+  "spot": "Antik dönemden günümüze uzanan Eshab-ı Kehf Külliyesi ve köklü tarihi mirasıyla Doğu Akdeniz ile İç Anadolu geçiş kuşağında yer alan tarihi bir yerleşimdir.",
+  "genel_bakis": "Afşin, köklü geçmişi Hitit, Roma, Bizans, Selçuklu, Dulkadiroğulları ve Osmanlı dönemlerine uzanan önemli bir kültür ve yerleşim merkezidir. İlçe merkezine ve çevre dağ yamaçlarına yayılan tarihi kalıntılar, bölgenin tarih boyunca hem ticaret kervanları hem de inanç yolları üzerinde stratejik bir geçiş noktası olduğunu göstermektedir. Özellikle inanç turizmi açısından simgeleşen yapı toplulukları, ilçenin kültürel kimliğinin ana omurgasını meydana getirir.\n\nCoğrafi olarak geniş Afşin-Elbistan Ovası'nın batı ucunda konumlanan ilçe, karasal iklim özellikleri ve verimli tarım arazileriyle çevrilidir. Tarihi taş mimarisini yansıtan anıtsal yapılar, sarp kayalık vadiler boyunca uzanan eski kaleler ve zengin halk edebiyatı geleneği, Afşin'i geçmişle bağını koruyan dingin bir kültür rotası haline getirmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Eshab-ı Kehf Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "UNESCO Dünya Mirası Geçici Listesi'nde yer alan külliye; Roma, Bizans, Selçuklu, Dulkadirli ve Osmanlı dönemlerinin mimari izlerini bir arada barındıran mağara ve anıtsal yapılardan oluşmaktadır.",
+      "gorsel_arama_terimi": "Afşin Eshab-ı Kehf Külliyesi",
+      "wikidata_qid": "Q23920677"
+    },
+    {
+      "ad": "Hurman Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hurman Çayı kenarındaki sarp kayalıklar üzerine inşa edilmiş tarihi savunma kalesidir. Kervan yollarının kontrolünü sağlayan stratejik konumu ve sağlam sur duvarlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Hurman Kalesi Afşin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Afşin Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dulkadiroğulları Beyliği döneminden günümüze ulaşan, kesme taş mimarisi ve geleneksel tonozlu örtü sistemiyle bölgenin klasik beylikler devri dini mimarisini yansıtan tarihi ibadethanedir.",
+      "gorsel_arama_terimi": "Afşin Ulu Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Afşin Tarhanası",
+      "aciklama": "Dövme buğday ve süzme yoğurdun yoğrulup kekik ile harmanlanması ve güneşte kurutulmasıyla hazırlanan, hem çorba olarak tüketilen hem de gevrek olarak yenilen yöresel lezzettir."
+    },
+    {
+      "ad": "Tirşik Çorbası",
+      "aciklama": "Yabani pancar yapraklarının nohut ve dövme buğdayla mayalandırılarak ekşi bir kıvamda ağır ateşte pişirilmesiyle yapılan geleneksel kış çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Karasal iklimin yumuşadığı, hava koşullarının kültür gezileri için uygun olduğu nisan ile ekim ayları arası ziyaret için en elverişli dönemdir.",
+    "ulasim_notu": "Kahramanmaraş ve Elbistan yönünden düzenli karayolu bağlantısı bulunmaktadır; il merkezine yaklaşık 140 kilometre mesafededir.",
+    "kulturel_ipucu": "Eshab-ı Kehf efsanesi ve zengin halk edebiyatı, yöre kültürünün en önemli anlatı geleneğini ve sözlü mirasını oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Afşin Eshab-ı Kehf Külliyesi",
+    "Hurman Kalesi",
+    "Afşin Kahramanmaraş"
+  ]
+}

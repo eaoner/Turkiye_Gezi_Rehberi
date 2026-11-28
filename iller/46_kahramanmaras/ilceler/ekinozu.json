@@ -1,0 +1,56 @@
+{
+  "plaka": "46",
+  "il_adi": "Kahramanmaraş",
+  "ilce_adi": "Ekinözü",
+  "ilce_slug": "ekinozu",
+  "ilce_qid": "Q1018536",
+  "spot": "Doğu Akdeniz ile İç Anadolu geçiş kuşağında yer alan Ekinözü, zengin mineral içeriğine sahip doğal içmeleri ve dağlık topoğrafyasıyla şifa odaklı bir duraktır.",
+  "genel_bakis": "Kahramanmaraş'ın kuzeydoğusunda, Berit Dağı'nın eteklerinde kurulu olan Ekinözü, tarih boyunca doğal maden suyu kaynaklarıyla anılan dağlık bir yerleşimdir. İlçe merkezi ve çevresindeki köyler, Ceyhan Nehri havzasının yukarı kesiminde yer alır. Karasal iklimin hâkim olduğu bölgede yüksek rakım ve engebeli arazi yapısı, vadi tabanlarında tarım ve meyveciliğe, yüksek yamaçlarda ise yaylacılık geleneklerine zemin hazırlamıştır.\n\nİlçenin en belirgin kimliğini oluşturan doğal içmeler; Aşağı, Orta ve Yukarı İçme mevkilerinde yüzeye çıkan mineralli kaynak sularından beslenir. Çevresi meşe ve ardıç topluluklarıyla çevrili vadiler, yaz aylarında serin havası ve su kaynaklarıyla dinlenme imkânı sunar. Geleneksel kırsal mimarinin izlerini taşıyan köyleri ve yayla yollarıyla Ekinözü, tabiatın sadeliğini koruyan karakteristik bir Anadolu ilçesidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ekinözü Doğal İçmeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aşağı, Orta ve Yukarı İçme olmak üzere üç ayrı noktadan kaynayan doğal mineralli sular, ilçenin en bilinen tabiat varlığıdır. Kaynaklar çevresinde yürüyüş yolları ve çeşmeler yer alır.",
+      "gorsel_arama_terimi": "Ekinözü İçmeleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ceyhan Nehri Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe topraklarından geçerek Elbistan Ovası'na doğru uzanan nehir vadisi, akarsu boyu kavaklıkları ve dik vadi yamaçlarıyla yürüyüş ve doğa gözlemi için elverişli alanlar sunar.",
+      "gorsel_arama_terimi": "Ceyhan Nehri Ekinözü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ekinözü Yaylaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Berit Dağı yamaçlarında yer alan yayla yerleşimleri, yaz aylarında temiz dağ havası, geleneksel yaylacılık faaliyetleri ve geniş vadi manzaraları sunan trekking güzergâhlarına sahiptir.",
+      "gorsel_arama_terimi": "Ekinözü yaylası Kahramanmaraş",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Maraş Tarhanası",
+      "aciklama": "Dövme buğday ve yoğurdun mayalanıp çitlerde kurutulmasıyla hazırlanan, hem çorba olarak tüketilen hem de fırınlanarak kıtır atıştırmalık biçiminde yenen geleneksel lezzettir."
+    },
+    {
+      "ad": "Ekinözü İçme Suyu Çorbası",
+      "aciklama": "Doğal maden suyu ve tahılların yöresel otlarla buluştuğu, ilçeye özgü hafif ekşimsi tada sahip geleneksel çorba çeşididir."
+    },
+    {
+      "ad": "Eli Böğründe",
+      "aciklama": "Kuzu eti, sarımsak, biber ve domateslerin tepsiye dizilip taş fırında kendi suyunda ağır ağır pişirilmesiyle yapılan yöresel et yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kaynak sularının ve yayla yollarının en rahat deneyimlendiği mayıs ile eylül ayları arası seyahat için en uygun dönemdir.",
+    "ulasim_notu": "Elbistan ilçesine yaklaşık 20 kilometre mesafede bulunan Ekinözü'ne karayolu ve düzenli minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "İçmeler bölgesinde doğal mineralli suları kaynağından denerken yöre halkının yayla ve bağ kültürüne tanıklık edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Ekinözü İçmeleri",
+    "Ekinözü Kahramanmaraş",
+    "Ceyhan Nehri Ekinözü"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "46",
+  "il_adi": "Kahramanmaraş",
+  "ilce_adi": "Nurhak",
+  "ilce_slug": "nurhak",
+  "ilce_qid": "Q509011",
+  "spot": "Güneydoğu Toroslar'ın sarp zirveleriyle çevrili Nurhak, yayla kültürü, temiz dağ pınarları ve kadim taş yapı mirasıyla öne çıkar.",
+  "genel_bakis": "Nurhak, Kahramanmaraş'ın doğu kesiminde, sarp Nurhak Dağları'nın eteklerinde kurulmuş yüksek rakımlı bir dağ ilçesidir. Tarih boyunca Doğu Anadolu ile Akdeniz havzası arasındaki kervan yollarının ve yaylacılık güzergâhlarının kesişim noktasında yer almıştır. Engebeli coğrafyası, zengin su kaynakları ve kireçtaşı kaya oluşumlarıyla şekillenen ilçe, sakin ve doğayla iç içe bir yerleşim dokusu sunar.\n\nİlçenin kültürel kimliği köklü yaylacılık gelenekleri, taş işçiliği ve samimi dağ köyleri etrafında şekillenmiştir. Yaz aylarında yüksek platolardaki otlaklara göç eden yöre halkı, kadim gelenekleri ve sözlü anlatı mirasını günümüze kadar taşımıştır. Nurhak, el değmemiş dağ boğazları, serin pınarları ve yürüyüş rotalarıyla doğaseverler için özgün bir keşif rotası niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Nurhak Dağı ve Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Üç bin metreyi aşan doruklarıyla Güneydoğu Toroslar'ın heybetli silsilesini oluşturan dağ, dağcılık parkurları, endemik bitki türleri ve serin su kaynaklarına sahip yaylalarıyla bilinir.",
+      "gorsel_arama_terimi": "Nurhak Dağı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alişar Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçeye bağlı Alişar mevkisindeki stratejik bir tepe üzerinde yer alan kale kalıntıları, antik ve orta çağ dönemlerinde vadi geçişlerini denetlemek amacıyla inşa edilmiş savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Nurhak Alişar Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tatkale Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sarp kayalık yamaçlar arasından süzülen akarsuyun şekillendirdiği kanyon, doğa yürüyüşü rotaları ve kireçtaşı formasyonlarıyla görsel açıdan etkileyici bir jeolojik koridordur.",
+      "gorsel_arama_terimi": "Nurhak Tatkale Kanyonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Nurhak Yayla Çorbası",
+      "aciklama": "Yüksek yaylalarda elde edilen koyun yoğurdu, dövme buğday ve dağ nanesiyle kısık ateşte pişirilen ferahlatıcı geleneksel çorba."
+    },
+    {
+      "ad": "Kavurmalı Sıkma Dürüm",
+      "aciklama": "Sacda pişirilen ince yufka ekmeğine yöreye özgü yayla kavurması ve çökelek sarılarak hazırlanan pratik bir lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ ikliminin yumuşadığı, yaylaların canlandığı ve pınarların gür aktığı haziran ve eylül ayları arasındaki dönem ziyaret için en elverişlidir.",
+    "ulasim_notu": "Elbistan ve Gölbaşı yönünden karayolu ile ulaşım sağlanır; yüksek yayla rotaları ve köy yolları için arazi kabiliyeti yüksek taşıtlar önerilir.",
+    "kulturel_ipucu": "Yaz aylarında yaylacılık geleneğini sürdüren köylerde misafirperverlik yaygındır; dağ yürüyüşlerinde bölgeyi iyi tanıyan yerel rehberlerden yararlanılmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Nurhak Dağı",
+    "Nurhak Yaylaları",
+    "Nurhak kanyon dağ manzarası"
+  ]
+}

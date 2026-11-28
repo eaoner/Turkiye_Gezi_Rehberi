@@ -1,0 +1,60 @@
+{
+  "plaka": "46",
+  "il_adi": "Kahramanmaraş",
+  "ilce_adi": "Andırın",
+  "ilce_slug": "andirin",
+  "ilce_qid": "Q49100689",
+  "spot": "Toroslar'ın eteklerinde zengin orman dokusu, tarihî kaleleri ve serin yaylalarıyla öne çıkan kadim yerleşim.",
+  "genel_bakis": "Andırın, Akdeniz Bölgesi'nin doğusunda, Toros Dağları'nın engebeli ve ormanlık yükseltileri üzerinde kuruludur. Çukurova ile İç Anadolu arasındaki tarihî geçiş güzergâhlarını kontrol eden stratejik konumu sayesinde ilk çağlardan Orta Çağ'a kadar savunma odaklı yerleşimlere sahne olmuştur. İlçe coğrafyası, derin vadiler, karstik su kaynakları, gür çam ve meşe ormanlarıyla bezeli yaylalarla çevrilidir.\n\nİlçenin tarihî kimliğinde Roma, Bizans, Selçuklu ve Dulkadiroğulları dönemlerinde inşa edilen veya tahkim edilen çok sayıda gözetleme kalesi belirleyici rol oynar. \"Kaleler kenti\" unvanıyla anılan yörede zengin bitki örtüsü geleneksel yaşamı şekillendirmiş, başta tirşik olmak üzere orman ve dağ florasına dayalı özgün bir mutfak kültürü gelişim göstermiştir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Meryemçil Kalesi (Geben Kalesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geben Vadisi'ne hâkim yüksek bir kayalık tepe üzerinde yer alan kale, Orta Çağ kervan yollarını denetlemek amacıyla inşa edilmiştir. Sur duvarları ve sarnıç kalıntıları büyük ölçüde ayaktadır.",
+      "gorsel_arama_terimi": "Meryemçil Kalesi Andırın",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Haştırın Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Andırın-Kadirli yolu üzerindeki kayalık yükseltide bulunan yapı, bölgenin savunma zincirini oluşturan önemli gözetleme kalelerindendir. Duvar işçiliği dönemin askerî mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Hastirin Kalesi Andirin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çığşar Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toroslar'ın yüksek rakımlarında yer alan yayla, zengin sedir ve ardıç ormanları ile serin dağ havasıyla öne çıkar. Yörede geleneksel yaylacılık kültürü canlılığını korur.",
+      "gorsel_arama_terimi": "Cigsar Yaylasi Andirin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karasu Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karstik kayalıklardan süzülen soğuk kaynak sularının oluşturduğu şelale ve vadisi, gür kanyon dokusu ve çevresindeki çınar ağaçlarıyla doğal bir dinlenme alanı sunar.",
+      "gorsel_arama_terimi": "Karasu Selalesi Andirin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tirşik Çorbası",
+      "aciklama": "Andırın doktoru olarak da anılan yabanî tirşik pancarının yoğurt ve nohutla saatlerce fermente edilip kaynatılmasıyla hazırlanan ekşimsi geleneksel çorba."
+    },
+    {
+      "ad": "Andırın Ekşili Çorbası",
+      "aciklama": "Dövme buğday, nohut, mercimek ve dağ kekiği ile sumak ekşisinin harmanlanmasıyla pişirilen, besleyici yöresel bir lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının açık ve yaylaların en canlı olduğu mayıs ile ekim ayları arasındaki dönem ziyaret için en elverişli zamandır.",
+    "ulasim_notu": "Kahramanmaraş il merkezine yaklaşık seksen kilometre mesafededir; dağlık arazi yapısı nedeniyle virajlı güzergâh temkinli sürüş gerektirir.",
+    "kulturel_ipucu": "Bölgede kış aylarının vazgeçilmezi olan şifalı tirşik otunun toplanması ve mayalanması nesillerdir aktarılan köklü bir imece geleneğidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Meryemcil Kalesi Andirin",
+    "Geben Vadisi Andirin",
+    "Cigsar Yaylasi Andirin",
+    "Andirin Kalesi Kahramanmaras"
+  ]
+}

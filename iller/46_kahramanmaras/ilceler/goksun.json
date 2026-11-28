@@ -1,0 +1,56 @@
+{
+  "plaka": "46",
+  "il_adi": "Kahramanmaraş",
+  "ilce_adi": "Göksun",
+  "ilce_slug": "goksun",
+  "ilce_qid": "Q939677",
+  "spot": "Toros Dağları'nın eteklerinde, köklü tarihi kavşak noktası ve verimli yaylalarıyla öne çıkan Göksun, zengin coğrafi mirasıyla Akdeniz ile İç Anadolu arasında doğal bir köprü kurar.",
+  "genel_bakis": "Göksun, antik dönemdeki adıyla Kokussos, Roma ve Bizans çağlarından bu yana stratejik bir geçit ve konaklama merkezi kimliği taşımıştır. Akdeniz havzasını İç Anadolu ve Doğu Anadolu yaylalarına bağlayan vadiler boyunca kurulan yerleşim, binlerce yıllık kesintisiz kültürel birikimi geniş tarım arazileri ve ormanlık alanlarıyla harmanlar.\n\nİlçenin yüksek rakımlı yaylaları, karstik kaynak suları ve berrak akarsuları, sert kara iklimi ile Akdeniz iklimi arasında özel bir geçiş ekolojisi meydana getirir. Çevresini kuşatan heybetli dağlar, derin vadiler ve bereketli ovalar, Göksun'u doğa sporları, yayla gezileri ve kırsal tarih araştırmaları açısından bölgenin önemli merkezlerinden biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Berit Dağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek zirvesi, zengin alpin bitki örtüsü ve derin kanyon vadileriyle dikkat çeken dağ silsilesi, dağcılık ve doğa yürüyüşü rotalarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Berit Dağı Göksun Kahramanmaraş",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Adatepe Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Göksun Ovası'nı çevreleyen dağların eteklerinde yer alan baraj gölü, durgun su yüzeyi ve kıyısındaki doğal dinlenme alanlarıyla bölgenin önemli su varlıklarındandır.",
+      "gorsel_arama_terimi": "Adatepe Barajı Göksun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çırık Höyük",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Göksun ilçe merkezinin yakınlarında bulunan ve Tunç Çağı'ndan Demir Çağı ve Roma dönemine kadar uzanan yerleşim katmanlarını barındıran arkeolojik sit alanıdır.",
+      "gorsel_arama_terimi": "Göksun Höyük Kahramanmaraş",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Göksun Elması",
+      "aciklama": "Yüksek rakım, bol güneş ve gece-gündüz sıcaklık farkının sağladığı gevreklik ve yüksek aroma ile tescilli meyve kültürü."
+    },
+    {
+      "ad": "Tirşik Çorbası",
+      "aciklama": "Yabani pancar yapraklarının yoğurt ve nohutla fermente edilmesiyle hazırlanan, bölgeye özgü ekşimsi geleneksel çorba."
+    },
+    {
+      "ad": "Maraş Tarhanası",
+      "aciklama": "Dövme buğday ve süzme yoğurdun pişirilip güneşte kurutulmasıyla elde edilen, hem çorba yapılan hem de çerez olarak tüketilen lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ havasının ve yayla serinliğinin en rahat hissedildiği mayıs ile eylül ayları arasındaki dönem geziler için en elverişli zamandır.",
+    "ulasim_notu": "Kahramanmaraş merkezinden Kayseri yönüne bağlanan ana karayolu üzerinden karayoluyla doğrudan ve düzenli toplu taşıma araçlarıyla ulaşılabilir.",
+    "kulturel_ipucu": "İlçede sonbahar mevsiminde elma hasadı geleneksel yayla yaşamının dinamizmini gözlemlemek için benzersiz bir kültürel fırsat sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Berit Dağı",
+    "Adatepe Barajı Göksun",
+    "Göksun Kahramanmaraş doğa"
+  ]
+}

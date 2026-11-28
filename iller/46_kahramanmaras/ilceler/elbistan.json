@@ -1,0 +1,51 @@
+{
+  "plaka": "46",
+  "il_adi": "Kahramanmaraş",
+  "ilce_adi": "Elbistan",
+  "ilce_slug": "elbistan",
+  "ilce_qid": "Q1958104",
+  "spot": "Ceyhan Nehri'nin doğduğu bereketli ovada yükselen Elbistan, Dulkadiroğulları Beyliği'nin köklü mirasını ve zengin mutfak kültürünü günümüze taşır.",
+  "genel_bakis": "Güneydoğu Toroslar'ın eteklerinde, Türkiye'nin dördüncü büyük ovasında yer alan Elbistan, Neolitik çağlardan bu yana kesintisiz yerleşime sahne olmuş kadim bir coğrafyadır. Hitit, Roma ve Bizans çağlarının ardından özellikle Dulkadiroğulları Beyliği'ne başkentlik yaptığı dönemde bölgenin en önemli siyasi, iktisadi ve mimari merkezlerinden biri haline gelmiştir. İçinden geçen Ceyhan Nehri'nin hayat verdiği ova, yüzyıllar boyunca ticaret yollarının kesişim noktası olma hüviyetini korumuştur.\n\nİlçenin kentsel dokusu, Selçuklu ve beylikler devrinden miras kalan taş anıtlar ile geleneksel sivil mimari unsurlarını harmanlar. Elbistan Ulu Camii gibi görkemli yapılar şehrin geçmişteki gücünü simgelerken, nehrin kaynak noktası olan Pınarbaşı çevresi yerel yaşamın ve dinlenme kültürünün odağını oluşturur. Düz arazi yapısı ve köklü kültürel birikimiyle Elbistan, Doğu ve Güneydoğu Anadolu geçiş kuşağının karakteristik miras merkezlerindendir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Elbistan Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dulkadiroğulları Beyliği döneminde inşa edilen ve beyliğin mimari üslubunu yansıtan yapı, kesme taş işçiliği ve klasik plan şemasıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Elbistan Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ceyhan Nehri Pınarbaşı Gözü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Akdeniz'e dökülen Ceyhan Nehri'nin ana kaynağını oluşturan karstik su çıkış alanı, berrak kaynak suları ve çevresindeki yeşil korulukla ilçenin önemli doğal alanıdır.",
+      "gorsel_arama_terimi": "Elbistan Pınarbaşı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kız Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kalealtı köyü yakınlarında sarp kayalık bir tepe üzerinde yükselen savunma yapısı, Roma ve Orta Çağ dönemlerinde ovayı denetim altında tutmak amacıyla kullanılmıştır.",
+      "gorsel_arama_terimi": "Elbistan Kız Kalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Elbistan Tava",
+      "aciklama": "Bölge meralarında beslenen kuzu eti, sarımsak, biber ve domatesin taş fırınlarda bakır tepsilerde ağır ağır pişirilmesiyle hazırlanan tescilli fırın yemeğidir."
+    },
+    {
+      "ad": "Elbistan Lahana Sarması",
+      "aciklama": "Ovanın verimli topraklarında yetişen iri yapraklı beyaz lahanaların kıyma ve bulgur karışımı harçla sarılmasıyla hazırlanan geleneksel tencere yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; karasal iklimin hâkim olduğu ovada yaz sıcaklarının hafiflediği dönemler gezi için en elverişli zamanlardır.",
+    "ulasim_notu": "Kahramanmaraş ve Malatya yönünden kara yolu bağlantılarıyla ulaşım sağlanır; il merkezinden düzenli otobüs seferleri mevcuttur.",
+    "kulturel_ipucu": "Dulkadiroğlu Beyliği mimari eserlerini incelerken kullanılan taş süsleme detayları ve su kaynaklarının yerleşim planına etkisi dikkat çekicidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Elbistan Ulu Camii",
+    "Elbistan Pınarbaşı"
+  ]
+}

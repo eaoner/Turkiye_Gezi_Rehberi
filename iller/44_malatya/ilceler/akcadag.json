@@ -1,0 +1,52 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Akçadağ",
+  "ilce_slug": "akcadag",
+  "ilce_qid": "Q424674",
+  "spot": "Milyonlarca yıllık jeolojik kanyonu, zengin vadi tabanları ve köklü at yetiştiriciliği kültürüyle Doğu Anadolu'nun batı eşiğindeki doğa durağı.",
+  "genel_bakis": "Malatya havzasının batısında yer alan Akçadağ, Doğu Toroslar'ın uzantısı olan engebeli dağ silsileleri ile verimli vadi tabanlarının buluştuğu stratejik bir coğrafyada konumlanır. Neojen dönemine tarihlenen kaya formasyonları ve tektonik hareketlerle şekillenen arazi yapısı, ilçeye karakteristik bir jeomorfolojik kimlik kazandırır. Tarih boyunca Anadolu ile Mezopotamya arasındaki geçiş koridorlarından biri üzerinde bulunması, bölgedeki yerleşim izlerinin erken devirlere kadar uzanmasını sağlamıştır.\n\nİlçenin en belirgin doğal mirasını oluşturan kanyon yarıkları ve kaya sığınakları, jeolojik zenginliğin yanı sıra biyolojik çeşitliliğe de ev sahipliği yapar. Tarımsal üretimde kayısı bahçeleri geniş yer tutarken, Sultansuyu harasında yüzyıllardır sürdürülen safkan Arap atı yetiştiriciliği kültürel belleğin en önemli yapı taşlarından biridir. Akçadağ, sert karasal iklim şartlarına rağmen vadilerin sağladığı mikroklima sayesinde kendine özgü kırsal peyzajını korumayı sürdürür.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Levent Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yaklaşık 65 milyon yıl öncesine dayanan kaya oluşumları, sarp uçurumları ve dik kanyon yapısıyla Anadolu'nun en dikkat çekici jeomorfolojik alanlarından biridir.",
+      "gorsel_arama_terimi": "Levent Vadisi Akçadağ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Levent Vadisi Seyir Terası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kanyon tabanından yüzlerce metre yükseklikteki sarp kayalıkların üzerine inşa edilen teras, vadi morfolojisini ve jeolojik tabakaları panoramik olarak inceleme imkanı verir.",
+      "gorsel_arama_terimi": "Levent Vadisi Seyir Terası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sultansuyu Harası",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Kökeni Osmanlı dönemine uzanan ve Sultansuyu Çayı vadisinde konumlanan tarihi tarım işletmesi, Türkiye'nin en köklü safkan Arap atı ıslah ve yetiştirme merkezlerinden biridir.",
+      "gorsel_arama_terimi": "Sultansuyu Tarım İşletmesi Malatya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akçadağ Kömbesi",
+      "aciklama": "Mayalı yufkaların arasına kıymalı harç konularak saç veya fırında kat kat pişirilen geleneksel bir hamur işidir."
+    },
+    {
+      "ad": "Kurut Çorbası",
+      "aciklama": "Kışlık olarak hazırlanan kurutulmuş yoğurt (kurut), dövme buğday ve nohut ile pişirilen, tereyağlı nane sosuyla servis edilen sıcak bir çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, vadi yürüyüşleri ve seyir noktalarındaki kanyon manzarasını açık havada deneyimlemek için en uygun zamandır.",
+    "ulasim_notu": "Malatya il merkezine yaklaşık 35 kilometre mesafede bulunan ilçeye D300 kara yolu üzerinden düzenli minibüs seferleri ve özel araçla rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "İlçe kırsalındaki taş mimari doku ve geleneksel kayısı kurutma sergileri, hasat dönemi olan temmuz ve ağustos aylarında bölgeye hareketlilik katar."
+  },
+  "gorsel_arama_terimleri": [
+    "Levent Vadisi Akçadağ",
+    "Levent Vadisi Seyir Terası Malatya",
+    "Sultansuyu Harası Akçadağ"
+  ]
+}

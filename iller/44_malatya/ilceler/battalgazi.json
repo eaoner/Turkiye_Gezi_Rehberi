@@ -1,0 +1,64 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Battalgazi",
+  "ilce_slug": "battalgazi",
+  "ilce_qid": "Q810916",
+  "spot": "Arslantepe Höyüğü'nün bin yıllık kerpiç saray mimarisi ve Selçuklu mirası anıtsal yapılarıyla Fırat havzasının köklü yerleşim merkezi.",
+  "genel_bakis": "Eski Malatya olarak bilinen Battalgazi, Fırat Nehri havzasında binlerce yıllık yerleşim sürekliliğini temsil eden tarihî bir merkezdir. UNESCO Dünya Mirası Listesi'nde yer alan Arslantepe Höyüğü, erken devlet bürokrasisinin ve anıtsal kerpiç mimarinin doğduğu alan olarak öne çıkar. Bölge, Geç Hitit ve Roma dönemlerinden başlayarak Bizans ve Selçuklu egemenlikleri boyunca stratejik bir kavşak noktası niteliğini korumuştur.\n\nİlçenin tarihî çekirdeğinde yer alan sur kalıntıları, kervansaraylar ve Anadolu Selçuklu döneminden kalan camiler, eski kentin mimari kimliğini gözler önüne serer. Karakaya Baraj Gölü kıyısına uzanan tarım arazileri, kayısı bahçeleri ve geleneksel kerpiç dokulu sokaklar, kentin geçmişteki yönetim ve ticaret merkezi olma vasfını yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Arslantepe Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "UNESCO Dünya Mirası Listesi'nde yer alan höyük, MÖ 4. binyıla tarihlenen kerpiç saray kompleksi, duvar resimleri ve ilk bürokratik mühür baskılarıyla erken devlet yapılanmasının önemli kalıntılarını barındırır.",
+      "gorsel_arama_terimi": "Arslantepe Höyüğü kerpiç saray",
+      "wikidata_qid": "Q699505"
+    },
+    {
+      "ad": "Battalgazi Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "I. Alaeddin Keykubad döneminde 1224 yılında inşa edilen yapı, Selçuklu tuğla işçiliği, çini mozaik bezeli kubbesi ve eyvanlı plan şemasıyla Anadolu İslam mimarisinin seçkin örnekleri arasındadır.",
+      "gorsel_arama_terimi": "Battalgazi Ulu Camii",
+      "wikidata_qid": "Q6094198"
+    },
+    {
+      "ad": "Silahtar Mustafa Paşa Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "IV. Murad'ın silahtarı Mustafa Paşa tarafından 1637 yılında yaptırılan kervansaray, kesme taş ve tuğla mimarisi, geniş avlusu ve revaklı mekânlarıyla Osmanlı menzil ticaret yolunun sağlam kalmış bir temsilcisidir.",
+      "gorsel_arama_terimi": "Silahtar Mustafa Paşa Kervansarayı",
+      "wikidata_qid": "Q6038318"
+    },
+    {
+      "ad": "Eski Malatya Surları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma İmparatoru Titus devrinde inşasına başlanan ve Bizans ile Selçuklu dönemlerinde onarılarak kullanılan surlar, eski kenti çevreleyen anıtsal taş savunma hattının günümüze ulaşan bölümlerini içerir.",
+      "gorsel_arama_terimi": "Eski Malatya surları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Analı Kızlı",
+      "aciklama": "İç harcı kıymayla doldurulan büyük köfteler ile irmikli küçük yuvarlak köftelerin, nohut ve et suyuyla pişirildiği köklü bir çorba yemeğidir."
+    },
+    {
+      "ad": "Kiraz Yaprağı Sarması",
+      "aciklama": "Taze kiraz yapraklarının ince bulgur harcıyla sarılıp süzme yoğurt ve erimiş tereyağlı karamelize soğan sosuyla sunulduğu ekşi aromalı geleneksel yemektir."
+    },
+    {
+      "ad": "Malatya Kağıt Kebabı",
+      "aciklama": "Kuzu eti ve kuyruk yağının yağlı kağıda sarılarak taş fırında kendi buharında uzun süre pişirilmesiyle hazırlanan yöresel fırın lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik ve açık hava gezileri için hava sıcaklıklarının ılıman olduğu nisan, mayıs ayları ile sonbahar dönemi en elverişli zamandır.",
+    "ulasim_notu": "Malatya kent merkezinden Battalgazi ilçe merkezine ve Arslantepe Açık Hava Müzesi'ne düzenli kalkan minibüs ve belediye otobüsleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Tarihî çarşı bölgesinde yerel aktarlardan ve üreticilerden kuru kayısı, gün kurusu ve yöresel pestil çeşitlerini temin edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Arslantepe Höyüğü",
+    "Battalgazi Ulu Camii",
+    "Silahtar Mustafa Paşa Kervansarayı",
+    "Eski Malatya surları"
+  ]
+}

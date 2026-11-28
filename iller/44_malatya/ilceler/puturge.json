@@ -1,0 +1,56 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Pütürge",
+  "ilce_slug": "puturge",
+  "ilce_qid": "Q1019922",
+  "spot": "Güneydoğu Toroslar'ın sarp vadilerinde kurulan Pütürge, Şiro Çayı havzası ve Nemrut Dağı'na uzanan tarihi patikalarıyla Malatya'nın dağlık doğasını yansıtır.",
+  "genel_bakis": "Malatya'nın güneydoğusunda, Güneydoğu Toroslar'ın engebeli silsileleri arasında yer alan Pütürge, derin kanyonları, dik yamaçları ve Şiro Çayı vadisiyle şekillenen karakteristik bir topoğrafyaya sahiptir. Tarihsel süreçte Fırat havzası ile Mezopotamya geçitleri arasında doğal bir hat oluşturan ilçe, kadim patikaları ve kırsal yerleşim dokusuyla geleneksel yayla kültürünü günümüze taşır. Coğrafi yapının getirdiği yalçın dağ manzaraları, bölgenin iklimsel ve kültürel karakterini belirler.\n\nİlçenin güney yamaçları, Kommagene Krallığı'nın anıtsal heykellerine ev sahipliği yapan Nemrut Dağı zirvesine Malatya yönünden açılan tarihi erişim güzergâhını barındırır. Tarım arazilerinin vadi tabanlarına sıkıştığı coğrafyada, cevizlikler, dut ağaçları ve zengin arıcılık faaliyetleri kırsal üretimin temelini oluşturur. Ahşap hatıllı taş mimari örnekleri ve dağ köylerinin özgün yerleşim biçimleri, Pütürge'nin geçmişten devraldığı kültürel mirası görünür kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Nemrut Dağı Pütürge Rotası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kommagene Krallığı'nın anıtsal heykellerine ev sahipliği yapan Nemrut Dağı zirvesine Malatya yönünden tırmanan dağ yolu, sarp vadiler ve Toros manzaraları eşliğinde eşsiz bir coğrafi kesit sunar.",
+      "gorsel_arama_terimi": "Nemrut Dağı Malatya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şiro Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe topraklarını baştan başa kat ederek Karakaya Barajı havzasına dökülen Şiro Çayı, çevresindeki sarp kayalıklar, söğütlükler ve vadi tabanındaki tarım arazileriyle ilçenin temel su kaynağıdır.",
+      "gorsel_arama_terimi": "Şiro Çayı Pütürge",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Babik Tarihi Taş Kemer Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şiro havzasındaki eski kervan ve yayla patikaları üzerinde kesme taş işçiliğiyle inşa edilen tarihi taş köprü, bölgenin geleneksel mimari mühendisliğini yansıtır.",
+      "gorsel_arama_terimi": "Pütürge taş köprü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pütürge Balı",
+      "aciklama": "Güneydoğu Toroslar'ın yüksek rakımlı dağ yaylalarında yetişen kekik ve geven florasından elde edilen aromatik yayla balı."
+    },
+    {
+      "ad": "Şiro Çayı Cevizi",
+      "aciklama": "Vadi tabanındaki mikroklimal alanlarda asırlık ceviz ağaçlarından toplanan ince kabuklu, dolgun içli geleneksel ceviz."
+    },
+    {
+      "ad": "Dut Pekmezi",
+      "aciklama": "İlçenin güneşli yamaçlarında yetişen beyaz dutların geleneksel yöntemlerle kaynatılmasıyla üretilen doğal pekmez."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının kardan temizlendiği ve doğanın yeşerdiği mayıs ile ekim ayları arası ziyaret için en verimli dönemdir.",
+    "ulasim_notu": "Malatya il merkezinden Güneydoğu Toroslar'ın virajlı dağ geçitlerini aşan asfalt karayolu üzerinden minibüs veya şahsi araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağ köylerinde yaylacılık ve arıcılık gelenekleri korunmakta olup Şiro Çayı boyundaki kırsal yerleşimlerde imece kültürü canlılığını korur."
+  },
+  "gorsel_arama_terimleri": [
+    "Pütürge genel görünüm",
+    "Şiro Çayı Pütürge",
+    "Nemrut Dağı Malatya yolu"
+  ]
+}

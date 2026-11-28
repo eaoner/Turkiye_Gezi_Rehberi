@@ -1,0 +1,56 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Doğanşehir",
+  "ilce_slug": "dogansehir",
+  "ilce_qid": "Q49103116",
+  "spot": "Toros Dağları'nın eteklerinde verimli vadileri, antik sur kalıntıları ve gür su kaynaklarıyla Doğanşehir, Malatya'nın güney kapısını oluşturur.",
+  "genel_bakis": "Malatya havzası ile Akdeniz geçiş kuşağı arasında uzanan Doğanşehir, tarihte Ziypet veya Viranşehir adlarıyla anılmış kadim bir yerleşimdir. İlçe toprakları, Doğu Toroslar'ın kuzey yamaçlarında dağlık morfolojisi ve verimli ovalarıyla köklü bir iskân geleneğini barındırır. Roma ve Bizans dönemlerinde stratejik bir geçit noktası işlevi gören bölge, sonrasında Danişmendliler, Selçuklular ve Osmanlı idaresi altında varlığını sürdürmüştür. İlçenin geçmişi, etrafını saran antik sur kalıntıları ve nekropol alanlarıyla somut olarak takip edilebilir.\n\nİlçenin iklimi karasal nitelik taşırken güneyden sokulan vadiler sayesinde belirli mikroiklim cepleri meydana gelir. Sürgü Baraj Gölü ve çevresindeki karstik su kaynakları, bölgenin tarımsal zenginliğini ve tatlı su potansiyelini destekler. Özellikle elma bahçeleri ve cevizlikleri ile bilinen Doğanşehir, vadi tabanlarındaki doğal peyzajı, kanyon oluşumları ve dağ yamaçlarındaki tarihî kalıntılarıyla sakin bir keşif coğrafyası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Doğanşehir Tarihi Surları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma ve Bizans dönemlerinde inşa edildiği düşünülen ve ilçenin merkezini çevreleyen savunma duvarlarıdır. Kesme taş ve moloz taş örgüsüyle dikkat çeken surlar, bölgenin antik geçitler üzerindeki askerî önemini kanıtlar.",
+      "gorsel_arama_terimi": "Doğanşehir surları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sürgü Baraj Gölü ve Takaz Gözeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sürgü Çayı'nın kaynak noktası olan karstik gözeler ve göl havzası, zengin su kaynakları ile çevrelenir. Soğuk suları ve kıyı boyunca uzanan çınar ağaçlarıyla Doğanşehir'in en bilinen dinlenme alanlarından biridir.",
+      "gorsel_arama_terimi": "Sürgü Barajı Malatya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Polat Kanyonu ve Sulu Mağara",
+      "kategori": "Doğal Alan",
+      "aciklama": "Polat Mahallesi yakınlarındaki dik kayalık vadide yer alan kanyon ve karstik mağara oluşumudur. Doğa yürüyüşü ve jeolojik gözlemler için uygun olan saha, yaban hayatı ve su yarıklarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Doğanşehir Polat kanyonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Doğanşehir Elması",
+      "aciklama": "İlçenin mikroklimasında yetişen, sert dokusu, aroması ve sulu yapısıyla tanınan coğrafi işaret tescilli yerel elma türü."
+    },
+    {
+      "ad": "Sürgü Alabalığı",
+      "aciklama": "Sürgü Çayı'nın soğuk ve kaynak sularında yetiştirilen, tazeliği ve lezzetiyle bilinen tatlı su balığı."
+    },
+    {
+      "ad": "Polat Kömbesi",
+      "aciklama": "Polat yöresinde geleneksel sac veya taş fırınlarda un, yağ ve özel baharat karışımlarıyla hazırlanan katmerli hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası; kanyon yürüyüşleri, baraj çevresi gezileri ve meyve hasadı dönemi için en elverişli zamandır.",
+    "ulasim_notu": "Malatya kent merkezine yaklaşık 58 kilometre mesafede yer alır; D-850 Malatya-Adıyaman kara yolu üzerinden düzenli minibüs ve otobüslerle ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezinde antik dönem kalıntılarını incelerken çevre köylerdeki geleneksel taş mimariyi ve elma bahçelerini fotoğraflayabilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Doğanşehir surları",
+    "Sürgü Barajı Malatya",
+    "Doğanşehir Malatya manzarası"
+  ]
+}

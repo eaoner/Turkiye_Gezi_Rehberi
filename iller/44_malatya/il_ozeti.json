@@ -1,0 +1,88 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "il_slug": "malatya",
+  "il_qid": "Q131384",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Arslantepe'nin Gölgesinde Fırat Havzası",
+  "kapak_alt_baslik": "Binlerce yıllık kerpiç saray mimarisi, derin Tohma ve Levent kanyonları ile Fırat Nehri'nin bereketli vadilerinde yükselen kadim kültür mirası.",
+  "kapak_gorsel_sorgulari": [
+    "Arslantepe",
+    "Tohma Kanyonu",
+    "Silahtar Mustafa Pasa Kervansarayi",
+    "Battalgazi Ulu Camii"
+  ],
+  "editoryal_giris": "Yukarı Fırat Havzası'nın bereketli topraklarında konumlanan Malatya, insanlık tarihindeki ilk devlet aygıtının, bürokrasinin ve saray mimarisinin şekillendiği köklü bir yerleşim merkezidir. UNESCO Dünya Mirası Listesi'nde yer alan Arslantepe Höyüğü, MÖ 4. binyıldan itibaren kerpiç mimarisi ve mühür baskılarıyla erken devlet yapılanmasının somut temellerini günümüze taşır. Kadim Battalgazi surları, Selçuklu dönemi anıtları ve Arapgir ile Yeşilyurt'un sivil mimari örnekleri, kentin tarih boyunca doğu ile batı arasındaki kervan yollarının kilit kavşağı olduğunu belgeler.\n\nFırat Nehri'nin ana kollarından Tohma Çayı'nın şekillendirdiği dik kanyonlar, Akçadağ sınırlarında milyonlarca yıllık jeolojik tabakalanmayı sergileyen Levent Vadisi ve Günpınar Şelalesi, kentin dağlık ve kanyon morfolojisini tamamlar. Geniş düzlükleri kuşatan yüksek platolar, ilkbahardan sonbahara uzanan dönemde zengin bir doğa gözlemi ve trekking alanı sunar. Geleneksel kentsel dokusu, anıtsal taş eserleri ve özgün mutfak kültürüyle Malatya, Doğu Anadolu Bölgesi'nin en çok katmanlı kültür havzalarından biridir.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Doğu Anadolu Bölgesi'nin Yukarı Fırat Bölümü'nde yer alır. Karasal iklim özellikleri görülmekle birlikte baraj göllerinin etkisiyle vadi tabanlarında ılımanlaşan mikroklima alanları bulunur.",
+    "en_iyi_mevsim": "İlkbahar sonu ve sonbahar ayları (mayıs-haziran ile eylül-ekim), vadi yürüyüşleri ve tarihi alanları gezmek için en uygun dönemdir.",
+    "ulasim_mantigi": "Havalimanı, demiryolu ve karayolu bağlantıları gelişmiştir. Darende, Arapgir ve Akçadağ gibi dış ilçelere merkezden karayolu hatlarıyla ulaşım sağlanır.",
+    "one_cikan_kimlik": [
+      "Arslantepe Arkeolojik Alanı",
+      "Kanyonlar ve Jeolojik Vadiler",
+      "Selçuklu ve Osmanlı Mimari Mirası",
+      "Karakaya Barajı Kıyıları"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihin Kökleri ve Eski Malatya Mirası",
+      "duraklar": [
+        "Arslantepe Höyüğü",
+        "Battalgazi Ulu Camii",
+        "Silahtar Mustafa Paşa Kervansarayı",
+        "Beşkonaklar Etnografya Müzesi"
+      ],
+      "aciklama": "Günün ilk saatlerinde UNESCO tescilli kerpiç saray kalıntılarını barındıran Arslantepe Höyüğü incelenir. Ardından Eski Malatya (Battalgazi) bölgesine geçilerek Selçuklu çini bezemeli Ulu Camii ile 17. yüzyıl eseri Silahtar Mustafa Paşa Kervansarayı gezilir. Gün, kent merkezindeki geleneksel sivil mimari örneği Beşkonaklar ziyaretiyle tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kanyonlar ve Tabiat Parkları",
+      "duraklar": [
+        "Tohma Kanyonu",
+        "Somuncu Baba Külliyesi",
+        "Günpınar Şelalesi Tabiat Parkı"
+      ],
+      "aciklama": "Darende yönüne hareket edilerek Tohma Çayı'nın açtığı dik kayalık kanyon vadisi ve tarihi Somuncu Baba Külliyesi çevresi gezilir. Sonrasında Günpınar Şelalesi Tabiat Parkı'na geçilerek suyun kayalardan döküldüğü jeolojik oluşum ve vadi boyunca uzanan doğal parkur yürünür."
+    },
+    {
+      "gun": 3,
+      "baslik": "Jeolojik Miras ve Taş Konaklar",
+      "duraklar": [
+        "Levent Vadisi Seyir Terası",
+        "Arapgir Tarihi Taş Evleri",
+        "Millet Hanı",
+        "Taşhoron Kilisesi"
+      ],
+      "aciklama": "Akçadağ ilçesinde yer alan 28 kilometre uzunluğundaki Levent Vadisi'nin jeolojik kayaç katmanları seyir terasından izlenir. Ardından kuzeye yönelerek Arapgir'in ahşap karkaslı konakları, restore edilen Millet Hanı ve Çavuşoğlu Mahallesi'ndeki tarihi yapılar incelenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Analı Kızlı",
+      "aciklama": "İnce bulgur kabuğunun kıymayla doldurulduğu büyük köfteler ile nohutlu salçalı et suyunda pişirilen küçük yuvarlak bulgurların bir arada sunulduğu geleneksel yemek."
+    },
+    {
+      "ad": "Kağıt Kebabı",
+      "aciklama": "Kuzu etinin yağlı kağıt içinde kendi buharında taş fırında uzun süre pişirilmesiyle hazırlanan yöresel fırın yemeği."
+    },
+    {
+      "ad": "Kiraz Yaprağı Sarması",
+      "aciklama": "Taze kiraz yapraklarının ince yarmalı bulgur harcıyla sarılıp süzme yoğurtlu sos ve tereyağında karamelize soğan eşliğinde servis edildiği özgün lezzet."
+    },
+    {
+      "ad": "Gırık",
+      "aciklama": "Yarma ve bulgur hamurunun yuvarlanarak yoğurt sosu ve eritilmiş tereyağlı baharatlarla buluşturulduğu sıcak servis edilen geleneksel hamur aşı."
+    },
+    {
+      "ad": "Arapgir Tandır Kebabı",
+      "aciklama": "Özel tandır kuyularında odun ateşinde saatlerce asılı kalarak yumuşatılan Arapgir yöresine özgü kuzu eti hazırlığı."
+    },
+    {
+      "ad": "Kayısı Kavurması",
+      "aciklama": "Kuru sarı ve gün kurusu kayısıların tereyağında badem veya cevizle birlikte hafifçe sotelenmesiyle yapılan geleneksel sıcak tatlı ikramı."
+    }
+  ],
+  "editoryal_not": "Malatya'da Arslantepe Höyüğü ve kanyon yürüyüş rotaları geniş açık arazilerden oluştuğu için hava sıcaklığının yüksek olduğu yaz ortası yerine bahar dönemlerini tercih etmek, güneşten koruyucu donanım ve arazi yürüyüşüne uygun ayakkabı kullanmak önerilir."
+}

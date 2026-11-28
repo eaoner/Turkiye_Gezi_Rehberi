@@ -1,0 +1,63 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Yeşilyurt",
+  "ilce_slug": "yesilyurt",
+  "ilce_qid": "Q2438486",
+  "spot": "Beydağları'nın eteklerinde verimli bağları, köklü dokumacılık geçmişi ve asırlık konaklarıyla öne çıkan Yeşilyurt, Malatya'nın doğa ve kültür merkezidir.",
+  "genel_bakis": "Malatya havzasının güneybatısında yer alan Yeşilyurt, sırtını Beydağları'na yaslayan köklü bir yerleşimdir. Derme Çayı'nın hayat verdiği ilçe toprakları, tarih boyunca bereketli meyve bahçeleri, su değirmenleri ve geleneksel çıkrık dokumacılığıyla tanınmıştır. Tarihi Çırmıktı yerleşimi, kerpiç ve ahşap karkas mimarinin seçkin örneklerini barındıran sokak dokusuyla Malatya'nın sivil mimari birikimini günümüze taşır.\n\nİlçe, zengin kiraz bahçeleri ve su boyu mesire alanlarıyla kentin önemli dinlenme noktalarından biridir. Gündüzbey havzasından Beylerderesi Vadisi'ne uzanan coğrafyası, hem doğa yürüyüşleri hem de geleneksel mutfak kültürünü tanımak için zengin olanaklar sunar. Tarihi konakların kültürel mekanlara dönüştürüldüğü Yeşilyurt, geleneksel yaşam tarzı ile modern şehir dokusunu dengeli bir biçimde harmanlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Yeşilyurt Konakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Çırmıktı bölgesinde yer alan tarihi konaklar, geleneksel Malatya sivil mimarisinin ahşap ve kerpiç işçiliğini yansıtır. Koruma altına alınan yapılar sokak dokusunu canlı tutar.",
+      "gorsel_arama_terimi": "Yeşilyurt konakları Malatya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gündüzbey Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Derme Deresi su kaynaklarının çıktığı mevkide yer alan bölge, ulu çınar ağaçları ve soğuk su gözenekleriyle ilçenin önemli bir doğal soluklanma noktasıdır.",
+      "gorsel_arama_terimi": "Gündüzbey Malatya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Güreşçi Baba Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim bir tepe üzerinde konumlanan türbe, bölgenin inanç ve kültür tarihinde önemli bir yere sahip manevi duraklardan biridir.",
+      "gorsel_arama_terimi": "Güreşçi Baba Türbesi Yeşilyurt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Beylerderesi Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin kuzey sınırında uzanan derin vadi ve su havzası, etkileyici topoğrafyası ve geniş seyir terası alanlarıyla açık hava etkinliklerine ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Beylerderesi Malatya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kiraz Yaprağı Sarması",
+      "aciklama": "İnce kiraz yapraklarına sarılan bulgurlu harcın yoğurtlu ve erik ekşili sosla pişirilmesiyle hazırlanan yöresel bir yemektir."
+    },
+    {
+      "ad": "Yeşilyurt Tava",
+      "aciklama": "Kuzu eti, biber ve sarımsağın fırın tepsisinde ağır ateşte pişirilmesiyle yapılan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Dalbastı Kirazı",
+      "aciklama": "İlçenin iklim ve toprak yapısında yetişen, iri taneli, etli ve kendine has aromasıyla tescilli kiraz çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kiraz hasadının yapıldığı ve doğanın canlandığı mayıs sonundan ekim ayına kadar olan dönem ziyaret için en verimli zamandır.",
+    "ulasim_notu": "Malatya şehir merkezinden kalkan belediye otobüsleri ve minibüs hatlarıyla ilçeye düzenli olarak ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Tarihi mahallelerdeki geleneksel dokuma atölyelerini ve restore edilen konakların iç avlularını inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Yeşilyurt Malatya konakları",
+    "Gündüzbey Derme Malatya",
+    "Beylerderesi Vadisi Malatya"
+  ]
+}

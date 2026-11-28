@@ -1,0 +1,64 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Hekimhan",
+  "ilce_slug": "hekimhan",
+  "ilce_qid": "Q2453246",
+  "spot": "Tarihi İpek Yolu üzerinde Selçuklu mirası kervansarayı, zengin maden yatakları ve köklü ceviz kültürüyle Doğu Anadolu ile İç Anadolu geçişinde yer alan Hekimhan, anıtsal taş mimarisiyle öne çıkar.",
+  "genel_bakis": "Hekimhan, Malatya'nın kuzeyinde, Yama Dağı eteklerinde kurulmuş olup tarih boyunca Sivas ile Malatya arasındaki stratejik kervan yollarının merkezinde bulunmuştur. İlçenin kuruluşu ve isimlendirilmesi, 13. yüzyılda Selçuklu Devleti hizmetindeki hekim Ebu'l-Hasan el-Şammas tarafından inşa ettirilen kervansaraya dayanır. Farklı medeniyetlerin izlerini taşıyan ilçe coğrafyası, hem askeri ve ticari geçiş hatlarını hem de madencilik faaliyetlerini barındıran zengin bir kültürel birikime ev sahipliği yapar.\n\nİlçenin engebeli morfolojisi ve karasal iklim şartları, taş mimari gelenekleri ile ziraat kültürünün şekillenmesinde temel belirleyici olmuştur. Yüksek vadiler boyunca uzanan ceviz bahçeleri ve dutluklar, bölgenin kırsal kimliğini tamamlar. İlçe merkezindeki anıtsal Taşhan ile çevre köylerdeki tarihi konaklar ve kanyon vadileri, ziyaretçilere zengin bir tarihi ve coğrafi keşif rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Taşhan (Köprülü Mehmed Paşa Kervansarayı)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan kervansaray, 13. yüzyılda Selçuklu döneminde yapılmış, 17. yüzyılda Sadrazam Köprülü Mehmed Paşa tarafından kapsamlı biçimde onarılarak genişletilmiştir. Üç farklı dilde (Arapça, Süryanice ve Ermenice) yazılmış kitabesiyle Anadolu'daki nadir çok dilli kitabeli han örneklerinden biridir.",
+      "gorsel_arama_terimi": "Hekimhan Taşhan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Köprülü Mehmed Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Taşhan'ın hemen yanında yer alan cami, 17. yüzyılda Sadrazam Köprülü Mehmed Paşa tarafından kervansaray ile bütünleşik bir külliye mantığıyla inşa ettirilmiştir. Kesme taş işçiliği ve sade mimari hatlarıyla klasik Osmanlı dönemi taş yapılarının karakterini yansıtır.",
+      "gorsel_arama_terimi": "Hekimhan Köprülü Mehmet Paşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Güzelyurt Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Eski adıyla Cendere olan Güzelyurt beldesinde yer alan taş ve kerpiç yapılı geleneksel konaklar, Yama Dağı yamaçlarındaki kırsal mimariyi sergiler. Ahşap tavan işlemeleri, avlulu yerleşimleri ve vadiye hâkim konumlarıyla özgün dokusunu korumaktadır.",
+      "gorsel_arama_terimi": "Hekimhan Güzelyurt tarihi evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuruçay Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Havzası'na bağlanan Kuruçay Vadisi boyunca uzanan kanyon, dik kalker kayalıkları, jeolojik katmanları ve doğal yürüyüş güzergâhlarıyla ilçenin en önemli doğal coğrafya alanlarından biridir.",
+      "gorsel_arama_terimi": "Hekimhan Kuruçay Kanyonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hekimhan Cevizi",
+      "aciklama": "İlçenin mikroklima alanlarında yetiştirilen, ince kabuğu, dolgun iç yapısı ve yüksek yağ oranıyla coğrafi işaret tescili bulunan ceviz çeşididir."
+    },
+    {
+      "ad": "Karakovan Balı",
+      "aciklama": "Yama Dağı yaylalarındaki zengin kır çiçekleri ve endemik bitki florasından geleneksel kovanlarda üretilen doğal yayla balıdır."
+    },
+    {
+      "ad": "Cevizli Pestil",
+      "aciklama": "Yörede yetiştirilen dutların kaynatılmasıyla elde edilen şıranın nişastayla pişirilip bezlere serilmesi ve yerel cevizle harmanlanmasıyla hazırlanan kışlık tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; vadilerin yeşerdiği mayıs-haziran ile ceviz hasadı dönemi olan eylül-ekim zamanı hava koşulları geziler için en uygundur.",
+    "ulasim_notu": "Malatya il merkezine yaklaşık 85 kilometre mesafede bulunan ilçeye D850 karayolu ve Malatya-Sivas demiryolu hattı üzerinden düzenli ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki Taşhan'ın çok dilli kitabesi, bölgenin tarih boyunca farklı inanç ve kültürlerin ortak kervan kavşağı olduğunu gösteren önemli bir belgedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hekimhan Taşhan",
+    "Hekimhan Köprülü Mehmet Paşa Camii",
+    "Hekimhan genel görünüm",
+    "Kuruçay Kanyonu Hekimhan"
+  ]
+}

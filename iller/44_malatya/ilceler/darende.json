@@ -1,0 +1,59 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Darende",
+  "ilce_slug": "darende",
+  "ilce_qid": "Q1003964",
+  "spot": "Tohma Kanyonu'nun dik kayalıkları, Günpınar Şelalesi ve Somuncu Baba Külliyesi ile şekillenen köklü tarihî ve doğal miras merkezi.",
+  "genel_bakis": "Darende, Malatya'nın batısında, Yukarı Fırat Havzası ile İç Anadolu platolarının kesişim noktasında yer alır. Binlerce yıllık geçmişi boyunca Hitit, Roma, Bizans ve Selçuklu medeniyetlerine ev sahipliği yapmış olan ilçe, sarp kayalık vadilerin ortasında serin su kaynaklarıyla gelişen canlı bir vaha niteliğindedir. Tohma Çayı'nın kireçtaşı kütlelerini derinlemesine aşındırmasıyla meydana gelen kanyon morfolojisi, yerleşimin savunma ve su imkânlarını tarih boyunca belirlemiştir.\n\nİlçe kimliğinin manevi ve kültürel merkezini Somuncu Baba Külliyesi oluşturur. Tarihî köprüler, sarp kayalıklara kurulu Zengibar Kalesi ve traverten basamaklardan dökülen Günpınar Şelalesi Tabiat Parkı, ilçenin doğal ve mimari bütünlüğünü tamamlar. Doğal zenginliklerini korumayı başaran Darende, bölgenin köklü kültür havzalarından biri olarak öne çıkar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Somuncu Baba Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şeyh Hamid-i Veli anısına Tohma Çayı kıyısına inşa edilen külliye; cami, türbe, hazire ve avludan meydana gelir. Vadi tabanındaki konumu ve kesme taş mimarisiyle öne çıkar.",
+      "gorsel_arama_terimi": "Somuncu Baba Külliyesi Darende",
+      "wikidata_qid": "Q23992209"
+    },
+    {
+      "ad": "Günpınar Şelalesi Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Günpınar Deresi üzerinde yer alan şelale, yaklaşık kırk metre yükseklikten üç kademeli olarak dökülür. Çevresindeki kanyon vadi ve kaynak suları zengin bir doğal peyzaj sunar.",
+      "gorsel_arama_terimi": "Günpınar Şelalesi Darende",
+      "wikidata_qid": "Q111586523"
+    },
+    {
+      "ad": "Tohma Kanyonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Tohma Çayı'nın dik kireçtaşı kayalıklarını aşındırarak açtığı kanyon boyunca ahşap yürüyüş yolları uzanır. Kanyon sarp kaya yüzeyleri ve serin su kaynaklarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Tohma Kanyonu Darende",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zengibar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Darende yerleşimine hâkim sarp kayalık bir tepe üzerinde yükselen kale, antik çağlardan itibaren savunma amacıyla kullanılmıştır. Günümüze sur kalıntıları ve anıtsal giriş kapısı ulaşmıştır.",
+      "gorsel_arama_terimi": "Zengibar Kalesi Darende",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Darende Kebabı",
+      "aciklama": "Kuzu etinin odun ateşinde ağır ağır pişirilmesiyle hazırlanan ve taş fırınlarda servis edilen geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Darende Hurması",
+      "aciklama": "İlçenin mikroklima vadilerinde yetiştirilen ve kurutularak tüketilen özel aromaya sahip yerel bir trabzon hurması çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı, Tohma Kanyonu ile Günpınar Şelalesi çevresindeki su debisinin yüksek ve iklimin ılıman olduğu en uygun dönemdir.",
+    "ulasim_notu": "Malatya-Kayseri karayolu (D300) üzerinde bulunan ilçeye Malatya kent merkezinden düzenli kara yolu seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Somuncu Baba Külliyesi ve Tohma Kanyonu vadisinde ahşap patikalarda yürürken sessizliğe ve çevre temizliğine dikkat edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Somuncu Baba Külliyesi Darende",
+    "Günpınar Şelalesi Tabiat Parkı Darende",
+    "Tohma Kanyonu Darende"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Arapgir",
+  "ilce_slug": "arapgir",
+  "ilce_qid": "Q1830219",
+  "spot": "Fırat havzasının köklü geçmişini barındıran Arapgir, özgün taş ve ahşap konakları, derin vadileri ve zengin mutfak kültürüyle öne çıkar.",
+  "genel_bakis": "Malatya'nın kuzeyinde, Doğu Anadolu ile Yukarı Fırat Havzası'nın kesişiminde yer alan Arapgir, zengin tarihi ve korunan sivil mimarisiyle bölgenin dikkat çeken yerleşimlerindendir. Tarih boyunca farklı medeniyetlerin geçiş güzergâhında bulunan ilçe; taş temelli geleneksel konakları, tarihi ibadethaneleri, taş köprüleri ve serin akarsu vadileriyle şekillenen kendine has bir kentsel kimliğe sahiptir.\n\nİlçenin geleneksel dokusunu oluşturan sokaklar, ahşap işçiliği ve taş işçiliğinin uyumunu sergileyen yapılarla çevrilidir. Kozluk Çayı ve çevresindeki kanyon vadileri doğa yürüyüşü rotaları sunarken, köklü geçmişten devralınan manafusa dokuması ve yöreye özgü bağcılık faaliyetleri bölgenin yaşayan kültürel değerleri arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Millet Hanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve Osmanlı döneminden günümüze ulaşan iki katlı tarihi kervansaray, kesme taş mimarisi ve avlulu yapısıyla dikkat çeker. Günümüzde kültürel etkinlikler ve sosyal buluşmalar için değerlendirilen han, geçmişin ticaret hayatını yansıtır.",
+      "gorsel_arama_terimi": "Arapgir Millet Hanı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kozluk Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kozluk Çayı boyunca uzanan kanyon, dik kaya duvarları, zengin bitki örtüsü ve akarsu yatağı ile doğa yürüyüşü rotaları barındırır. Vadi tabanındaki patikalar jeolojik oluşumları ve su kaynaklarını yakından gözlemleme olanağı tanır.",
+      "gorsel_arama_terimi": "Kozluk Kanyonu Arapgir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kaşkaloğlu Konağı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Arapgir sivil mimarisini yansıtan konak, zemin katta taş işçiliği ve üst katlarda ahşap karkas tekniğiyle inşa edilmiştir. Geniş saçakları, ahşap tavan işlemeleri ve avlusu bölgenin yerel yaşam kültürünü belgeler.",
+      "gorsel_arama_terimi": "Arapgir tarihi konakları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eski Arapgir Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eski Arapgir yerleşiminde bulunan ve İlhanlılar dönemine tarihlenen cami, tonozlu örtü sistemi ve taş işçiliğiyle ilçenin köklü mimari mirasını temsil eder. Çevresindeki tarihi kalıntılarla birlikte geçmiş yerleşimin merkezini oluşturur.",
+      "gorsel_arama_terimi": "Arapgir Ulu Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Arapgir Tandır Kebabı",
+      "aciklama": "Özel tuğlalı tandır ocaklarında, meşe odunu közünde uzun süre yavaşça pişirilen ve yumuşak kıvamıyla tanınan geleneksel et yemeği."
+    },
+    {
+      "ad": "Köhnü Üzümü",
+      "aciklama": "Arapgir bağlarında yetiştirilen, kendine has aroması ve koyu rengiyle bilinen tescilli yerel üzüm çeşidi."
+    },
+    {
+      "ad": "Peynirli Ekmek",
+      "aciklama": "Yöreye has tuzsuz taze peynir ve ince hamurun taş fırınlarda pişirilmesiyle hazırlanan geleneksel hamur işi lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları vadilerin serinliği, bağ bozumu dönemi ve açık hava yürüyüşleri için en elverişli zamanlardır.",
+    "ulasim_notu": "Malatya il merkezine yaklaşık 120 kilometre mesafede olup D877 karayolu üzerinden karayoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye özgü geleneksel tezgâhlarda dokunan tescilli manafusa kumaşı ve ahşap oymacılık ürünleri yerel zanaat kültürünün simgeleridir."
+  },
+  "gorsel_arama_terimleri": [
+    "Arapgir Millet Hanı",
+    "Kozluk Kanyonu Arapgir",
+    "Arapgir tarihi evleri"
+  ]
+}

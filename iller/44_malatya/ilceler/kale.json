@@ -1,0 +1,51 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Kale",
+  "ilce_slug": "kale",
+  "ilce_qid": "Q49105164",
+  "spot": "Karakaya Baraj Gölü kıyısında uzanan Kale, verimli çilek bahçeleri, göl manzaraları ve köklü vadi tarihiyle öne çıkan sakin bir Malatya ilçesidir.",
+  "genel_bakis": "Malatya'nın doğusunda, Fırat Nehri yatağında kurulan Karakaya Baraj Gölü kıyısında yer alan Kale, sular altında kalan eski yerleşimi İzollu'nun mirasını yaşatmaktadır. İlçe, Fırat havzasının ılıman mikroiklimi sayesinde zengin meyve bahçelerine ve geniş tarım alanlarına ev sahipliği yapar. Karayolu ulaşım hattı üzerinde yer alması, ilçeyi Malatya ile Doğu Anadolu'nun iç kesimleri arasında doğal bir geçiş noktası konumuna taşır.\n\nİlçenin bereketli topraklarında yetişen ve tescillenen İzollu çileği yörenin tarımsal kimliğini belirler. Kıyı boyunca uzanan su havzası, doğa yürüyüşleri ve göl manzarası eşliğinde dinlenme olanakları sunar. Tarihi kalıntıların su kaynaklarıyla bütünleştiği bu kıyı yerleşimi, Malatya'nın tarımsal üretimi ve su kültürünü bir arada barındıran özgün duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karakaya Baraj Gölü Kıyısı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri üzerinde oluşturulan Karakaya Baraj Gölü'nün ilçe sınırlarında kalan kıyı şeridi, geniş su yüzeyi ve kıyı bitki örtüsüyle ferah bir seyir alanı oluşturur.",
+      "gorsel_arama_terimi": "Karakaya Barajı Malatya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kömürhan Köprüsü Çevresi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fırat Nehri üzerinde Malatya ile Elazığ arasındaki tarihi geçişi sağlayan Kömürhan mevkisi, sarp kaya oluşumları ve köprü mühendisliği mirasıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Kömürhan Köprüsü",
+      "wikidata_qid": "Q60787127"
+    },
+    {
+      "ad": "İzollu Höyüğü Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Baraj gölü suları altında kalmadan önce Fırat kıyısında yer alan eski yerleşimden geriye kalan yüksek kesimlerdeki arkeolojik izler, bölgenin kadim geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Malatya Kale Fırat",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kale Çileği (İzollu Çileği)",
+      "aciklama": "Mikroiklim sayesinde aromatik lezzeti ve kokusuyla öne çıkan, ilçe ekonomisinde önemli yer tutan coğrafi işaretli taze çilek."
+    },
+    {
+      "ad": "Kayısı Kavurması",
+      "aciklama": "Yörede yetiştirilen kuru kayısıların tereyağında hafifçe sotelenip ceviz içiyle harmanlanmasıyla hazırlanan geleneksel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Çilek hasadının yapıldığı ilkbahar sonu ve doğanın hareketlendiği sonbahar ayları ziyaret için en elverişli zamanlardır.",
+    "ulasim_notu": "Malatya-Elazığ D300 devlet karayolu üzerinde bulunan ilçeye il merkezinden kalkan toplu taşıma araçlarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "İlçe genelinde geleneksel meyve kurutma ve pekmez yapımı yöntemleri açık alanlarda kültürel bir ritüel olarak sürdürülmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karakaya Barajı",
+    "Kömürhan Köprüsü"
+  ]
+}

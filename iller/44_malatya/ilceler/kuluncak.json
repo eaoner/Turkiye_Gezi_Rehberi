@@ -1,0 +1,56 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Kuluncak",
+  "ilce_slug": "kuluncak",
+  "ilce_qid": "Q49105640",
+  "spot": "Tohma Çayı vadisinde kurulu Kuluncak; termal kaynakları, meyve bahçeleri ve köklü yayla kültürüyle Malatya'nın kuzeybatı eşiğini oluşturur.",
+  "genel_bakis": "Kuluncak, Malatya'nın kuzeybatısında, Sivas sınırına komşu engebeli bir plato üzerinde konumlanır. Tohma Çayı'nın kollarından biri olan Tohma Suyu havzasında kurulan ilçe, zengin vadi tabanları ile çevresini saran kıraç yükseltiler arasında belirgin bir tezat barındırır. Tarih boyunca Doğu ve İç Anadolu geçiş hatlarının kesişim noktasında yer alan bölge; Hitit, Roma ve Selçuklu dönemlerinden izler taşıyan kırsal yerleşimleri ve doğal su kaynaklarıyla dikkat çeker.\n\nİlçenin iktisadi ve sosyal hayatında tarım, özellikle de kayısı yetiştiriciliği ve hayvancılık temel eksendir. İlçe merkezine bağlı Mehmet Akif Ersoy Mahallesi civarında çıkan doğal kükürtlü termal su kaynakları, yörenin şifalı kaplıca kültürünü yaşatırken yüksek rakımlı yaylalar yaz aylarında geleneksel yaylacılık pratiklerine ev sahipliği yapar. Tohma Vadisi boyunca uzanan kavaklıklar, bahçeler ve vadinin dik yamaçları ilçe coğrafyasının belirleyici peyzaj öğeleridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kuluncak Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda, Tohma Vadisi tabanında yer alan termal kaynaklar, mineral bakımından zengin kükürtlü suyuyla öne çıkar. Yörede uzun yıllardır kullanılan kaplıca kaynağı, çevresindeki vadi peyzajı ve dinlenme alanlarıyla ilçenin en bilinen doğal ziyaret noktasıdır.",
+      "gorsel_arama_terimi": "Kuluncak kaplıcaları Malatya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tohma Çayı Kuluncak Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin içinden geçerek Tohma Çayı'na kavuşan akarsu boyu, söğüt ve kavak ağaçlarıyla çevrili yeşil bir hat çizer. Yamaçlardaki kayalık oluşumlar ile vadi tabanındaki tarım alanlarının oluşturduğu peyzaj, yürüyüş ve doğa gözlemi için uygundur.",
+      "gorsel_arama_terimi": "Kuluncak Tohma Çayı Malatya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılhisar Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kızılhisar köyü sınırlarında yer alan sarp tepe üzerindeki kale kalıntıları, eski dönemlerde vadi geçişlerini denetlemek amacıyla inşa edilmiştir. Sur izleri ve taş temeller günümüze kadar ulaşmıştır.",
+      "gorsel_arama_terimi": "Kızılhisar Kalesi Kuluncak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kuluncak Kayısısı",
+      "aciklama": "Mikroklima özellikli Tohma Vadisi bahçelerinde yetiştirilen, aroması ve yüksek şeker oranıyla bilinen taze ve güneşte kurutulmuş Malatya kayısısı çeşididir."
+    },
+    {
+      "ad": "İçli Köfte",
+      "aciklama": "İnce çekilmiş bulgur harcının açılarak içine kıyma, ceviz ve yöresel baharatların doldurulup haşlanmasıyla hazırlanan geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Gırık Çorbası",
+      "aciklama": "Minik bulgur köfteleri, nohut ve yoğurtlu terbiye ile kaynatılarak üzerine tereyağlı nane gezdirilen doyurucu bir yöre çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-ekim ayları arası vadinin yeşillendiği, kayısı hasadının yapıldığı ve açık hava gezileri için havanın elverişli olduğu en uygun dönemdir.",
+    "ulasim_notu": "Malatya il merkezine yaklaşık 110 kilometre mesafededir; Darende ve Hekimhan yol ayrımlarından asfalt il yolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Yaz aylarında çevre köylerde sürdürülen geleneksel yaylacılık ve kış hazırlıkları kapsamında yapılan pestil ve dut pekmezi üretimini gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kuluncak Malatya",
+    "Kuluncak kaplıcaları",
+    "Tohma vadisi Kuluncak"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Arguvan",
+  "ilce_slug": "arguvan",
+  "ilce_qid": "Q49100825",
+  "spot": "Fırat Havzası'nın bozkır dokusunda köklü ozanlık geleneği, türküleri ve zengin halk kültürü mirasıyla öne çıkan kadim bir yerleşim yeri.",
+  "genel_bakis": "Arguvan, Malatya havzasının kuzey kesiminde, Fırat Nehri'nin kollarının şekillendirdiği engebeli plato ve tepeler üzerinde konumlanan kadim bir yerleşim merkezidir. Bölgenin köklü tarihi, Hitit, Roma ve Bizans dönemlerinden başlayarak Anadolu Selçuklu ve Osmanlı miraslarıyla harmanlanan katmanlı bir kültürel derinliğe dayanır. Coğrafi yapının sunduğu yalın bozkır manzaraları, yüzyıllar boyunca sözlü edebiyatın, felsefi halk düşüncesinin ve ozanlık geleneğinin yeşerdiği bereketli bir kültürel zemin oluşturmuştur.\n\nİlçenin kimliğini biçimlendiren en belirgin unsur, Anadolu müziğinin özgün formlarından biri sayılan Arguvan türküleri ve güçlü âşıklık mirasıdır. Karakaya Barajı su toplama sahasının ilçe sınırlarına uzanan kıyıları, tarihi köprü kalıntıları, höyükler ve kutsal kabul edilen doğal ziyaret yerleri çevresinde şekillenen yerleşim dokusu, ziyaretçilere dingin bir kültürel keşif imkânı sunar. Arguvan, zengin yerel folklörünün yanı sıra tarımsal üretimi ve kendine has mutfak kültürüyle de Doğu Anadolu'nun özgün kimliğini yaşatmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karakaya Baraj Gölü Arguvan Kıyıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri üzerinde kurulan Karakaya Barajı'nın Arguvan sınırlarına sokulan su aynası, bozkırın ortasında dingin bir göl manzarası ve kıyı şeridi oluşturur. Su kuşlarının göç rotasında mola verdiği kıyılar çevresinde doğa gözlemi yapılabilir.",
+      "gorsel_arama_terimi": "Karakaya Baraji Arguvan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Morhamam Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Arguvan sınırlarında yer alan Morhamam mevkiindeki antik höyük, Tunç Çağı'ndan Demir Çağı'na uzanan yerleşim katmanlarıyla yörenin tarih öncesi dönemlerdeki tarım ve ticaret hareketliliğini belgeler.",
+      "gorsel_arama_terimi": "Morhamam Hoyugu Arguvan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İsaköy Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İsaköy çevresindeki kalker kaya kütlelerine oyulmuş antik mezar odaları, Roma ve Bizans dönemlerinde bölgedeki kayalık yamaçların mezar mimarisinde nasıl ustalıkla işlendiğini gösterir.",
+      "gorsel_arama_terimi": "Isakoy Kaya Mezarlari Arguvan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Arguvan Sarı Çiçek Balı",
+      "aciklama": "Yüksek rakımlı bozkır bitki örtüsü ve kır çiçeklerinin nektarından üretilen, kendine has aromatik dokuya sahip doğal süzme bal."
+    },
+    {
+      "ad": "Dövme Aşı",
+      "aciklama": "Kabuğu soyulmuş buğdayın (dövme) nohut ve ayran ile ağır ateşte pişirilmesiyle hazırlanan, nane ve eritilmiş tereyağı ile tatlandırılan doyurucu çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı, bozkırın serin rüzgârları ve ılık hava koşulları eşliğinde bölgeyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Malatya kent merkezine yaklaşık 65 kilometre uzaklıkta bulunan ilçeye D875 karayolu üzerinden minibüs veya şahsi araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin temel kültürel değeri olan âşıklık geleneğini ve Arguvan ağzı deyişlerini yerel halkın sözlü hafızasından dinlemek geziye derinlik katar."
+  },
+  "gorsel_arama_terimleri": [
+    "Karakaya Baraji Malatya",
+    "Arguvan Malatya manzara"
+  ]
+}

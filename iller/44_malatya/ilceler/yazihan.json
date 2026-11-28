@@ -1,0 +1,56 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Yazıhan",
+  "ilce_slug": "yazihan",
+  "ilce_qid": "Q1027147",
+  "spot": "Fırat Havzası'nın bereketli düzlüklerinde uzanan Yazıhan, binlerce yıllık kaya sığınakları, Osmanlı dönemi taş mimarisi ve dingin su havzalarıyla kadim bir bozkır mirası sunar.",
+  "genel_bakis": "Malatya havzasının kuzey kesiminde yer alan Yazıhan, geniş tarım arazileri, tarih boyunca doğu ile batıyı birbirine bağlayan kervan güzergâhları ve sarp kalker kayalıklarıyla biçimlenen bir coğrafyaya sahiptir. Tarih öncesi çağlardan itibaren kesintisiz iskân gören ilçe toprakları, Paleolitik devirden Hitit, Roma ve Bizans çağlarına uzanan derin bir kültürel tabakalanma barındırır. İlçe merkezi ve çevresindeki kırsal yerleşimler, Fırat Nehri'ne kavuşan Kuruçay Vadisi boyunca sıralanan doğal peyzajıyla Doğu Anadolu bozkırının yalın karakterini yansıtır.\n\nİlçenin mimari ve arkeolojik mirası, sarp tepelere oyulmuş kaya yerleşimlerinden Osmanlı klasik mimarisinin taş işçiliğine kadar geniş bir yelpazeye yayılır. Yörede tarımsal üretimin temelini oluşturan geniş ovalar, kayısı bahçeleri ve modern sulama barajı göletleri, kırsal yaşam kültürünün özgün ritmini korur. Yazıhan, gürültüden uzak coğrafyası, açık hava arkeolojisi izleri ve geleneksel mutfak kültürüyle bölgenin dikkat çekici durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ansır Buzluk Mağaraları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Buzluk Mahallesi yakınlarındaki sarp kalker kayalıklarda yer alan mağara kompleksi, prehistorik dönemlerden Bizans devrine kadar barınma ve savunma amacıyla kullanılmıştır. Kayalara oyulmuş odalar, mezar nişleri ve ibadet alanlarının yanı sıra jeolojik yapısı sayesinde yaz aylarında serin hava akımı oluşturan galerileriyle tanınır.",
+      "gorsel_arama_terimi": "Ansır Mağaraları Buzluk Yazıhan Malatya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hasan Badırık Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fethiye Mahallesi sınırlarında bulunan ve 1566 yılında Malatya Beylerbeyi Abdüsselam oğlu Mustafa Paşa tarafından inşa ettirilen yapı, erken devir Osmanlı zaviyeli ve tabhaneli mimarisinin taş taş işlenmiş anıtsal bir örneğidir. Düzgün kesme taş örgüsü, merkezi kubbesi ve yan mekanlarıyla bölgedeki özgün klasik dönem mirasını temsil eder.",
+      "gorsel_arama_terimi": "Hasan Badırık Camii Fethiye Yazıhan Malatya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Boztepe Recai Kutan Barajı Gölü",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kuruçay Vadisi üzerinde kurulan barajın oluşturduğu geniş su aynası, bozkırın ortasında açık mavi bir peyzaj alanı meydana getirir. Çevresindeki kıyı şeridi boyunca uzanan yürüyüş hatları ve seyir noktaları, su kuşlarını gözlemlemek ve vadi topoğrafyasını fotoğraflamak için elverişli bir güzergâhtır.",
+      "gorsel_arama_terimi": "Boztepe Barajı Yazıhan Malatya",
+      "wikidata_qid": "Q2885070"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kayısı Kavurması",
+      "aciklama": "Yörede kurutulan organik günkurusu kayısıların tereyağında hafifçe sotelenip ceviz içiyle buluşturulmasıyla hazırlanan geleneksel bir lezzettir."
+    },
+    {
+      "ad": "Kağıt Kebabı",
+      "aciklama": "Kuzu etinin sarımsak ve kaya tuzuyla harmanlanıp yağlı kağıda sarılarak taş fırınlarda saatlerce kendi buharında pişirilmesiyle yapılan et yemeğidir."
+    },
+    {
+      "ad": "Analı Kızlı",
+      "aciklama": "İç harçlı büyük köfteler ile irmikli minik hamur köftelerinin nohutlu ve salçalı et suyunda pişirildiği köklü bir ziyafet aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ile sonbahar ayları, bozkır sıcaklarının hafiflediği ve kayısı hasadının gözlemlenebildiği en uygun dönemdir.",
+    "ulasim_notu": "Malatya-Sivas kara yolu üzerinde bulunan ilçe merkezine Malatya kent merkezinden kalkan toplu taşıma araçlarıyla yarım saatte ulaşılabilir.",
+    "kulturel_ipucu": "Buzluk Mağaraları kayalık bir arazide yer aldığından yürüyüşe uygun tabanlı ayakkabı tercih edilmesi tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hasan Badırık Camii Yazıhan Malatya",
+    "Boztepe Barajı Malatya",
+    "Ansır Mağaraları Yazıhan"
+  ]
+}

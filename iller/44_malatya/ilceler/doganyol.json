@@ -1,0 +1,56 @@
+{
+  "plaka": "44",
+  "il_adi": "Malatya",
+  "ilce_adi": "Doğanyol",
+  "ilce_slug": "doganyol",
+  "ilce_qid": "Q49103109",
+  "spot": "Fırat Nehri ile Karakaya Baraj Gölü kıyısında uzanan Doğanyol, verimli vadi tabanları, bereketli nar ve kayısı bahçeleriyle sakin bir Doğu Anadolu ilçesidir.",
+  "genel_bakis": "Malatya'nın doğu sınırında, Elazığ ile doğal sınır oluşturan Fırat Nehri kıyısında yer alan Doğanyol, engebeli dağ silsileleri ile Karakaya Baraj Gölü'nün mavi suları arasında kuruludur. Geçmişte Keferdiz adıyla bilinen ve köklü bir yerleşim geçmişine sahip olan ilçe, mikroklimal iklim özellikleri sayesinde çevresindeki sert karasal iklime kıyasla daha yumuşak hava koşullarına sahiptir. Dağ yamaçlarından göl havzasına doğru alçalan coğrafya, geleneksel tarım ve bağcılık faaliyetlerinin yüzyıllardır kesintisiz sürmesini sağlamıştır.\n\nİlçenin iktisadi ve kültürel dokusu meyve yetiştiriciliği ve balıkçılık etrafında şekillenir. Özellikle kendine has aromasıyla öne çıkan Doğanyol narı, kayısı, dut ve ceviz bahçeleri ilçe silüetinin belirleyici unsurlarıdır. Karakaya Baraj Gölü kıyısındaki doğal iskeleler, tatlı su ekosistemi ve sarp yamaçları süsleyen geleneksel taş ve kerpiç mimari doku, Fırat Havzası'nın dingin kırsal karakterini ziyaretçilere yakından hissettirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karakaya Baraj Gölü Doğanyol Kıyıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri'nin göllenmesiyle oluşan geniş havza, ilçe boyunca dingin bir kıyı şeridi meydana getirir. Kıyı boyunca uzanan doğal koylar ve vadi yamaçları, su ekosistemi ile bozkır dağlarının oluşturduğu kontrastı izleme olanağı tanır.",
+      "gorsel_arama_terimi": "Karakaya Baraj Gölü Malatya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gökçe Mahallesi Yerleşimi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Tarihi adı Ağvan olan Gökçe yerleşimi, geleneksel kırsal mimarisi ve baraj gölüne bakan yamaç yerleşimiyle dikkat çeker. Sinema sanatçısı Kemal Sunal'ın aile köklerinin dayandığı mahalle, özgün taş yapıları ve meyve bahçeleriyle öne çıkar.",
+      "gorsel_arama_terimi": "Doğanyol Gökçe köyü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Koldere İskele Mevkii",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Fırat su yolu taşımacılığının ve kıyı balıkçılığının geçmişten bu yana sürdürüldüğü alan, baraj gölüne uzanan geniş görüş açısıyla ilçe coğrafyasının en etkileyici seyir noktalarından biridir.",
+      "gorsel_arama_terimi": "Doğanyol Koldere Fırat kıyısı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Doğanyol Narı",
+      "aciklama": "İlçenin mikroklima ikliminde yetişen, iri taneli, ince kabuklu ve dengeli ekşilik oranına sahip tescilli yerel nar çeşididir."
+    },
+    {
+      "ad": "Dut Pekmezi",
+      "aciklama": "Geleneksel yöntemlerle dev kazanlarda kaynatılarak hazırlanan, katkısız ve yoğun kıvamlı yöresel lezzettir."
+    },
+    {
+      "ad": "Analı Kızlı",
+      "aciklama": "İnce çekilmiş bulgurla hazırlanan kıymalı içli köfteler ve minik bulgur köftelerinin nohutlu salçalı et suyunda pişirildiği köklü Malatya yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve haziran ayları doğanın yeşerdiği dönemler iken, eylül ve ekim ayları nar ile meyve hasadının yapıldığı en verimli zaman dilimidir.",
+    "ulasim_notu": "Malatya il merkezinden hareket eden minibüslerle veya Battalgazi-Pütürge karayolu bağlantısı üzerinden özel araçla yaklaşık 1,5 saatte ulaşılabilir.",
+    "kulturel_ipucu": "Sonbahar aylarında nar hasadına ve geleneksel pekmez kaynatma imecelerine tanıklık edilebilir; Fırat kıyısında taze göl balığı temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karakaya Baraj Gölü",
+    "Doğanyol Malatya",
+    "Fırat Nehri Malatya"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Babadağ",
+  "ilce_slug": "babadag",
+  "ilce_qid": "Q49101041",
+  "spot": "Sarp dağ yamaçlarına kurulu tarihi evleri ve köklü dokumacılık mirasıyla öne çıkan geleneksel bir Ege yerleşimi.",
+  "genel_bakis": "Babadağ, Denizli havzasının güneybatısında dik yamaçlara basamaklar halinde yaslanan özgün mimarisi ve asırlık el tezgahı geleneğiyle tanınır. İlçe merkezinde birbirinin ışığını ve manzarasını kesmeyecek biçimde konumlandırılmış ahşap karkaslı, rengarenk cumbalı evler, tipik bir Osmanlı dönemi dokuma kasabası kimliğini günümüze ulaştırır. Engebeli topoğrafyaya uyum sağlayan dar sokaklar ve taş döşeli yollar, kentsel dokunun ana omurgasını oluşturur.\n\nİlçe ekonomisi ve gündelik yaşamı, yüzyıllardır nesilden nesile aktarılan tekstil kültürü etrafında şekillenmiştir. Pamuklu dokuma, peştamal ve bez üretimi yerel hafızanın en güçlü yapı taşlarındandır. Yüksek rakımlı yaylaları, asırlık kestane korulukları ve serin dağ havasıyla Babadağ, doğal çevre ile yerel üretim kültürünün bir arada tecrübe edilebildiği karakteristik bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Babadağ Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Sarp vadi yamaçlarında kademeli olarak yükselen geleneksel ahşap karkaslı ve cumbalı konutlar, ilçenin özgün mimari kimliğini yansıtır. Birçoğu restore edilen rengarenk yapılar dar sokak dokusunu biçimlendirir.",
+      "gorsel_arama_terimi": "Babadağ Denizli tarihi evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kelleci Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırlarında yüksek rakımda yer alan yayla, zengin çam ve kestane ormanlarıyla çevrilidir. Dağ havası, açık alan yürüyüş parkurları ve doğal su kaynaklarıyla sakin bir mola noktası sunar.",
+      "gorsel_arama_terimi": "Babadağ Kelleci Yaylası Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Geleneksel Dokuma Atölyeleri Sokağı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçe merkezinde kara tezgah seslerinin duyulduğu sokaklarda geleneksel peştamal, havlu ve pamuklu bez dokuma zanaatının aşamaları incelenebilir; dokuma kültürü canlı tutulmaktadır.",
+      "gorsel_arama_terimi": "Babadağ dokuma tezgahı Denizli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Babadağ Kestanesi",
+      "aciklama": "İlçenin yüksek ve nemli yamaçlarındaki asırlık ağaçlardan hasat edilen, iriliği ve aromatik lezzetiyle bilinen doğal kestane."
+    },
+    {
+      "ad": "Yen Böreği",
+      "aciklama": "Yöreye özgü ince açılmış yufka arasına kıymalı veya otlu harç konularak saçta ya da fırında pişirilen geleneksel bir hamur işi."
+    },
+    {
+      "ad": "Çaput Aşı",
+      "aciklama": "Asma yaprağı, pirinç ve çeşitli baharatların bir araya getirilmesiyle pişirilen, Denizli yöresine has tencere yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; hava sıcaklığının ılıman olduğu, yaylaların yeşillendiği veya bağ bozumu ile kestane hasadının yapıldığı dönem en uygundur.",
+    "ulasim_notu": "Denizli il merkezine yaklaşık kırk kilometre mesafededir. İl merkezinden kalkan ilçe minibüsleri veya Sarayköy üzerinden ayrılan asfalt virajlı dağ yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezinde gezerken ahşap tezgahlardan gelen dokuma seslerini dinleyebilir, geleneksel el dokuması peştamalların yapım tekniklerini gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Babadağ Denizli tarihi evleri",
+    "Babadağ genel görünüm Denizli",
+    "Babadağ dokuma Denizli"
+  ]
+}

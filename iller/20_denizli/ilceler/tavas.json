@@ -1,0 +1,64 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Tavas",
+  "ilce_slug": "tavas",
+  "ilce_qid": "Q1004555",
+  "spot": "Verimli Tavas Ovası'nın merkezinde yükselen ilçe, köklü dokumacılık mirası, zeybek geleneği ve antik çağ kalıntılarıyla tanınır.",
+  "genel_bakis": "Denizli'nin güneybatısında uzanan Tavas, Batı Akdeniz ile Ege coğrafyası arasındaki geçiş kuşağında konumlanır. Yüksek dağlarla çevrili geniş ovaya adını veren ilçe, antik devirlerde Karya ile Frigya sınırında yer almıştır. Tarih boyunca önemli kervan yollarının kesişim noktasında bulunan yerleşim, Selçuklu ve Osmanlı dönemlerinde tarımsal üretimi ve dokumacılık kültürüyle öne çıkmıştır. İlçeye bağlı Kızılcabölük başta olmak üzere kırsal yerleşimlerde asırlardır sürdürülen el tezgâhı geleneği, Tavas'ın kültürel kimliğinin temelini oluşturur.\n\nİlçenin verimli topraklarında yetiştirilen tarım ürünleri ve geleneksel fırıncılık kültürü yöre mutfağına doğrudan yansır. Dağ eteklerindeki yaylalar, ormanlık vadiler ve antik yerleşim izleri, doğa yürüyüşü ve kültür meraklıları için dengeli bir rota sunar. Ege'nin zeybek ezgileri ve folklorik mirasıyla harmanlanan Tavas, tarihi camileri, kaya mezarları ve asırlık dokuma tezgâhlarıyla ziyaretçilerine geçmişin izlerini doğrudan aktarır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Herakleia Hieronu ve Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Tavas'ın Vakıf Mahallesi yakınlarında yer alan antik yerleşim, kabartmalı anıt mezarları ve tapınak kalıntılarıyla öne çıkar. Helenistik ve Roma dönemlerine tarihlenen kabartmalarda mitolojik sahneler ile gladyatör dövüşleri tasvir edilmiştir.",
+      "gorsel_arama_terimi": "Herakleia Hieronu Tavas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılcabölük Dokuma ve Kültür Alanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel el dokumacılığı mirasının canlı tutulduğu mahallede asırlık tahta tezgâhlar, peştamal ve bez üretim alanları ile tarihi mahalle sokakları görülebilir.",
+      "gorsel_arama_terimi": "Kızılcabölük dokuma",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yorulmazlar Tarihi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel ahşap tavan işçiliği ve dönemin kırsal mimarisini yansıtan süslemeleriyle bölgenin özgün Osmanlı dönemi ibadethanelerinden biridir.",
+      "gorsel_arama_terimi": "Tavas tarihi cami",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tavas Kent Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Yörenin folklorik zenginliğini, zeybek kıyafetlerini, geleneksel tarım aletlerini ve el dokuma örneklerini kronolojik bir düzenle sergileyen yerel kültür alanıdır.",
+      "gorsel_arama_terimi": "Tavas müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tavas Pidesi",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, ince çıtır hamur üzerine tahin, kıyma veya yöresel peynir harcı eklenerek hazırlanan meşhur hamur işidir."
+    },
+    {
+      "ad": "Kuru Biber Dolması",
+      "aciklama": "Yaz aylarında iplere dizilerek güneşte kurutulan yerel etli biberlerin pirinç ve zengin baharat harcıyla doldurulmasıyla pişirilir."
+    },
+    {
+      "ad": "Tavas Baklavası",
+      "aciklama": "El açması incecik yufkaların arasına bol yöre cevizi konularak odun fırınında yavaş yavaş pişirilen geleneksel şerbetli tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbaharın ılık günleri ova yürüyüşleri ve antik kent gezileri için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Denizli il merkezine yaklaşık 45 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ve düzenli seferlerle ulaşım sağlanır.",
+    "kulturel_ipucu": "Kızılcabölük bölgesindeki geleneksel ahşap tezgâhlarda dokunan yöresel bezler ve el emeği peştamallar yerel kültürün simgesidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tavas Ovası Denizli",
+    "Herakleia Salbace Tavas",
+    "Kızılcabölük Denizli",
+    "Tavas kentsel doku"
+  ]
+}

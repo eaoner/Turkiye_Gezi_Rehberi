@@ -1,0 +1,52 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Kale",
+  "ilce_slug": "kale",
+  "ilce_qid": "Q2464681",
+  "spot": "Antik Tabae kentinin bin yıllık katmanlarını barındıran Kale, yayla iklimi, tescilli biberi ve sarp kayalık sırtlarıyla Denizli'nin güneybatı kapısıdır.",
+  "genel_bakis": "Denizli ile Muğla arasındaki dağlık geçiş kuşağında yer alan Kale, bin yılı aşkın bir süre kesintisiz iskân gören Tabae Antik Kenti'nin mirasçısıdır. Doğal bir kale görünümündeki yalçın kayalık tepe üzerinde Helenistik dönemden 1960'lara kadar süren yerleşim, terk edilen Eski Kale kalıntıları, Osmanlı dönemi camisi ve sarnıçlarıyla açık hava müzesi niteliğindedir. İlçe, derin vadilerle çevrili coğrafyasında geleneksel yayla kültürünü yaşatmaya devam eder.\n\nİlçenin verimli tarım arazilerinde yetişen coğrafi işaretli tescilli Kale biberi, yöre kimliğinin en belirgin simgesidir. Çam ormanları, kanyonlar ve yayla düzlükleriyle şekillenen çevre dokusu; antik çağlardan Türkmen beyliklerine uzanan tarihi kalıntılarla harmanlanır. Kale, hem kültür tarihi meraklıları hem de doğa yürüyüşü rotalarını keşfetmek isteyenler için özgün bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tabae Antik Kenti (Eski Kale)",
+      "kategori": "Antik Kent",
+      "aciklama": "Doğal bir kaya kütlesi üzerine kurulan ve Helenistik dönemden 1960'lı yıllara kadar kesintisiz yerleşim gören sit alanında sur kalıntıları, kaya mezarları ve sarnıçlar yer alır.",
+      "gorsel_arama_terimi": "Tabae Denizli",
+      "wikidata_qid": "Q12812036"
+    },
+    {
+      "ad": "Cevher Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eski Kale ören yeri içerisinde yükselen yapı, ahşap sütunları, kalem işi bitkisel süslemeleri ve mihrap detaylarıyla Geç Osmanlı dönemi ahşap mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Cevher Pasa Camii Kale Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnceğiz Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kale ve Aydın sınırında Akçay Nehri yatağında uzanan sarp kanyon, yüksek seyir terasları ve dik kireçtaşı yarlarıyla etkileyici bir jeolojik koridordur.",
+      "gorsel_arama_terimi": "Inceğiz Kanyonu Denizli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kale Biberi Tatarı",
+      "aciklama": "Yöreye özgü iri ve etli Kale biberlerinin kurutulup kızartılması, ardından yoğurt ve sarımsak sosuyla harmanlanmasıyla hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Kuyu Kebabı",
+      "aciklama": "Köz haline getirilmiş kuyu ocaklarında saatlerce ağır ateşte pişirilen kuzu etiyle yapılan, ilçenin köklü et pişirme geleneğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, yayla ikliminin ferahlığı ve Tabae ören yeri yürüyüşleri için en uygun zamandır.",
+    "ulasim_notu": "Denizli merkezine yaklaşık 70 kilometre mesafededir; Denizli-Muğla kara yolu üzerinden düzenli minibüs ve otobüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Eski Kale ören yerinde arazi engebeli olduğundan zemin yürüyüşüne uygun sert tabanlı ayakkabı tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tabae Denizli",
+    "Cevher Pasa Camii Kale Denizli",
+    "Inceğiz Kanyonu Denizli"
+  ]
+}

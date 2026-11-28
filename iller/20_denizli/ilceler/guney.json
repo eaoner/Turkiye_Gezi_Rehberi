@@ -1,0 +1,52 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Güney",
+  "ilce_slug": "guney",
+  "ilce_qid": "Q49103932",
+  "spot": "Büyük Menderes Havzası'nın kuzeyinde yer alan Güney, kireç taşı basamakları üzerinden akan çağlayanı, geniş bağ alanları ve kanyon vadileriyle öne çıkan bir kırsal yerleşimdir.",
+  "genel_bakis": "Denizli'nin kuzeybatısında, Uşak sınırında yer alan Güney ilçesi, Büyük Menderes Nehri'nin şekillendirdiği derin vadiler ve engebeli plato yüzeyleri üzerine kuruludur. Akdeniz ile İç Ege karasal iklimi arasında geçiş özelliği gösteren coğrafya, yüzyıllardır bağcılık ve bağ ürünleri kültürüyle anılmaktadır. Bölgenin jeolojik yapısı, kalkerli zemin üzerinden süzülen kaynak sularının doğal traverten ve şelale basamakları oluşturmasına olanak tanımıştır.\n\nİlçenin kırsal dokusu, tarımsal üretim havzaları ve hidroelektrik enerji üretimine ev sahipliği yapan Adıgüzeller ve Cindere baraj gölleriyle çevrilidir. Tarihsel süreçte Lidyalılar, Helenistik krallıklar, Roma, Selçuklu ve Osmanlı hâkimiyetinde kalan yöre, su kaynaklarının çevresindeki anıtsal oluşumlar ve geleneksel bağ bozumu mirasıyla sakin bir gezi rotası sunmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Güney Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yaklaşık 4 kilometre mesafede bulunan şelale, Cindere Dağı yamaçlarından doğan karstik kaynak sularının traverten basamakları üzerinden Büyük Menderes Vadisi'ne dökülmesiyle oluşmuştur. Birinci derece doğal sit alanı statüsündeki alanda kireç taşı çökeltileri ve zengin yosun örtüsü dikkat çeker.",
+      "gorsel_arama_terimi": "Güney Şelalesi Denizli",
+      "wikidata_qid": "Q6073747"
+    },
+    {
+      "ad": "Cindere Baraj Gölü ve Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Büyük Menderes Nehri üzerinde kurulu olan baraj gölü ve ardındaki dik yamaçlı kanyon, su tutma havzasının etrafındaki sedir ve meşe ormanlarıyla bütünleşen jeolojik bir koridor oluşturur. Kanyon boyunca uzanan yamaçlar kırsal yürüyüş hatlarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Cindere Barajı Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Adıgüzeller Baraj Havzası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Denizli ile Uşak sınırında yer alan baraj gölü, Büyük Menderes Vadisi'nin derin tabanında su yüzeyi oluşturmaktadır. Yamaç boyu uzanan seyir noktaları, vadi jeomorfolojisini ve su ekosistemini gözlemleme imkânı verir.",
+      "gorsel_arama_terimi": "Adıgüzeller Barajı Denizli",
+      "wikidata_qid": "Q850389"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Güney Bağ Pekmezi ve Üzüm Şırası",
+      "aciklama": "İlçenin mikroklimasında yetişen bağ üzümlerinin geleneksel yöntemlerle kaynatılmasıyla elde edilen yoğun kıvamlı, katkısız üzüm pekmezi."
+    },
+    {
+      "ad": "Ege Usulü Tarhana Çorbası",
+      "aciklama": "Yaz sonunda bölgede üretilen biber, domates ve süzme yoğurt fermantasyonuyla hazırlanan kuru tarhananın tereyağı ve nane ile pişirilmesiyle yapılan çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Su debisinin yüksek olduğu ve bağların yeşerdiği ilkbahar ayları ile bağ bozumu dönemine denk gelen eylül ve ekim ayları ziyaret için en elverişli zamanlardır.",
+    "ulasim_notu": "İlçe merkezine Denizli il merkezinden yaklaşık 70 kilometrelik karayolu bağlantısıyla ulaşılır; şelale ve baraj göllerine giden tali yollar asfalt ve kırsal virajlıdır.",
+    "kulturel_ipucu": "Bölgede bağcılık köklü bir gelenektir; yerel üretim havzalarını incelerken kırsal mimarideki pekmez kaynatma ocakları görülebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Güney Şelalesi Denizli",
+    "Cindere Barajı Denizli",
+    "Adıgüzeller Barajı Denizli"
+  ]
+}

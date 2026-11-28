@@ -1,0 +1,52 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Çardak",
+  "ilce_slug": "cardak",
+  "ilce_qid": "Q272634",
+  "spot": "Büyük Selçuklu mirası Han-ı Âbâd Kervansarayı ve Acıgöl kıyısındaki biyolojik zenginliğiyle Çardak, Denizli'nin doğu kapısıdır.",
+  "genel_bakis": "Denizli'nin doğu ucunda, Göller Yöresi geçiş kuşağında yer alan Çardak, tarih boyunca İç Anadolu ile Ege havzalarını birbirine bağlayan stratejik kervan yollarının merkezinde bulunmuştur. Antik dönemden itibaren iskân gören ilçe toprakları, özellikle 13. yüzyılda Selçuklu hâkimiyetiyle birlikte önemli bir menzil noktası hâline gelmiştir. İlçe merkezinde yer alan ve Selçuklu kervansaray mimarisinin seçkin örneklerinden biri kabul edilen Han-ı Âbâd (Çardak Kervansarayı), dönemin ticaret ağlarının anıtsal bir tanığı olarak varlığını sürdürmektedir.\n\nİlçenin coğrafi karakterini güneybatı sınırındaki Maymun Dağı kütlesi ile doğusundaki tektonik kökenli Acıgöl havzası şekillendirir. Yüksek oranda sodyum sülfat içeren Acıgöl, Türkiye'nin en özgün sulak alan ekosistemlerinden biri olup flamingolar başta olmak üzere çok sayıda göçmen su kuşuna ev sahipliği yapar. Düzlük tarım arazilerinde geleneksel buğday ve nohut tarımı yaygın şekilde sürdürülürken, kentin havalimanına ev sahipliği yapması Çardak'ı bölgenin ana ulaşım arterlerinden biri kılmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çardak Kervansarayı (Han-ı Âbâd)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "I. Alaeddin Keykubad döneminde 1230 yılında inşa edilen Selçuklu kervansarayı; anıtsal taçkapısı, kitabeleri ve payeli kapalı holüyle bölgenin en önemli Selçuklu anıtlarındandır.",
+      "gorsel_arama_terimi": "Çardak Kervansarayı Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Acıgöl Sulak Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Denizli ile Afyonkarahisar sınırında uzanan yüksek tuzluluk ve sodyum sülfat oranına sahip tektonik göl, flamingo kolonileri ve çorak göl aynası manzarası sunar.",
+      "gorsel_arama_terimi": "Acıgöl Denizli",
+      "wikidata_qid": "Q4828131"
+    },
+    {
+      "ad": "Maymun Dağı Yamaçları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çardak Ovası'nı güneyden çevreleyen dağ silsilesi, ardıç ve çam ormanlarıyla kaplı yürüyüş parkurları ve geniş ova manzarasına sahip seyir noktaları barındırır.",
+      "gorsel_arama_terimi": "Maymun Dağı Çardak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çardak Nohut Mayalı Ekmeği",
+      "aciklama": "Doğal nohut mayası kullanılarak geleneksel yöntemlerle mayalanan ve odun fırınlarında pişirilen gözenekli, aromatik köy ekmeği."
+    },
+    {
+      "ad": "Çaput Aşı",
+      "aciklama": "Denizli ve çevresinde bağ yaprağı, bulgur ve kuzu eti harmanıyla ağır ateşte pişirilen geleneksel bir tencere yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; göl çevresinde kuş gözlemi ve serin hava eşliğinde tarihi yapıyı gezmek için en elverişli dönemdir.",
+    "ulasim_notu": "Denizli Çardak Havalimanı ilçe sınırlarında olup il merkezinden D320 kara yolu üzerinden toplu taşıma ve servislerle ulaşım sağlanır.",
+    "kulturel_ipucu": "Selçuklu kervansarayının taş işçiliğinde kullanılan devşirme antik bloklar ve giriş cephesindeki aslan kabartmaları incelenmeye değerdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çardak Kervansarayı Denizli",
+    "Acıgöl Denizli",
+    "Cardak Caravanserai"
+  ]
+}

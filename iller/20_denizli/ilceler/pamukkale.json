@@ -1,0 +1,71 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Pamukkale",
+  "ilce_slug": "pamukkale",
+  "ilce_qid": "Q420157",
+  "spot": "Beyaz traverten terasları, antik sütunlarla bezeli şifalı termal havuzları ve köklü Hierapolis kalıntılarıyla dünya mirasının merkezidir.",
+  "genel_bakis": "Pamukkale, kalsiyum oksit içeren termal suların binlerce yıllık tortulaşmasıyla oluşan basamaklı beyaz travertenleri ve hemen yanı başındaki Hierapolis Antik Kenti ile öne çıkan bir kültür merkezidir. Çökelez Dağı eteklerinden kaynayan mineral yüklü sular, ovaya doğru süzülürken geniş kireçtaşı terasları meydana getirmiştir. Helenistik ve Roma çağlarından bu yana önemli bir termal tedavi ve inanç merkezi olarak kabul gören bölge, UNESCO Dünya Mirası Listesi'nde yer almaktadır.\n\nİlçe coğrafyası sadece beyaz teraslarla sınırlı kalmayıp Akhan Kervansarayı gibi Selçuklu mirasını ve Laodikeia antik yerleşimine uzanan tarihi geçiş hatlarını da kapsar. Karahayıt bölgesindeki kırmızı termal kaynaklar ile Kaklık Mağarası'nın yer altı traverten oluşumları, jeolojik zenginliği tamamlayan unsurlardır. Yıl boyunca kültür ve doğa odaklı ziyaretçileri ağırlayan Pamukkale, Denizli havzasının arkeolojik omurgasını oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pamukkale Travertenleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Termal kaynak sularının bünyesindeki kalsiyum karbonatın çökelmesiyle oluşan basamaklı beyaz havuzlar ve kaya teraslarıdır.",
+      "gorsel_arama_terimi": "Pamukkale travertenleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hierapolis Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Bergama Krallığı döneminde kurulan, anıtsal tiyatrosu, geniş nekropolü, agora kalıntıları ve antik havuzuyla tanınan Frigya yerleşimidir.",
+      "gorsel_arama_terimi": "Hierapolis Denizli tiyatro",
+      "wikidata_qid": "Q189704"
+    },
+    {
+      "ad": "Hierapolis Antik Havuz",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Marmara depremiyle yıkılan sütunların su altında kalması sonucu meydana gelen ve Roma döneminden bu yana kullanılan berrak termal havuzdur.",
+      "gorsel_arama_terimi": "Hierapolis antik havuz Kleopatra",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hierapolis Arkeoloji Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Antik kentin tarihi Roma hamamı yapısında yer alan; lahitler, heykeller ve çevre kazılardan çıkarılan kabartmaları barındıran kültür merkezidir.",
+      "gorsel_arama_terimi": "Hierapolis Arkeoloji Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akhan Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Anadolu Selçuklu döneminde inşa edilen, beyaz kesme mermer taş işçiliği ve anıtsal taçkapısıyla dikkat çeken tarihi menzil kervansarayıdır.",
+      "gorsel_arama_terimi": "Akhan Kervansarayı Denizli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Denizli Tandır Kebabı",
+      "aciklama": "Özel tuğla ocaklarda sakız odunu ateşinde saatlerce asılı kalarak pişirilen, kemikli kuzu etinin pide üzerinde sunulduğu geleneksel lezzettir."
+    },
+    {
+      "ad": "Çaput Aşı",
+      "aciklama": "Asma yapraklarının pirinç veya bulgurla harmanlanıp baharatlarla ağır ateşte pişirilmesiyle hazırlanan yöresel bir pilav türüdür."
+    },
+    {
+      "ad": "Yen Böreği",
+      "aciklama": "Elde açılan ince yufkaların içerisine kıymalı veya otlu iç harç konularak fırında kızartılan Denizli mutfağına özgü börektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık alandaki travertenler ve antik kalıntıları ılıman hava şartlarında yürüyerek gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Denizli il merkezinden kalkan toplu taşıma araçları ve servislerle karayolu üzerinden kuzey yönüne doğru kısa bir yolculukla ulaşım sağlanır.",
+    "kulturel_ipucu": "Beyaz traverten terasları üzerinde gezinirken jeolojik oluşumların korunması amacıyla ayakkabısız dolaşma kuralına dikkat edilmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Pamukkale travertenleri",
+    "Hierapolis antik kenti tiyatro",
+    "Hierapolis antik havuz",
+    "Akhan Kervansarayı"
+  ]
+}

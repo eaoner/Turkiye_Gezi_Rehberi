@@ -1,0 +1,56 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Buldan",
+  "ilce_slug": "buldan",
+  "ilce_qid": "Q1003598",
+  "spot": "Asırlık el dokuma geleneği, ahşap cumbalı geleneksel konakları ve Büyük Menderes vadisine bakan antik mirasıyla öne çıkan zanaat merkezi.",
+  "genel_bakis": "Denizli'nin kuzeybatısında yer alan Buldan, köklü dokumacılık geçmişi ve sivil mimari örnekleriyle Ege havzasının en özgün yerleşimlerinden biridir. Yamaçlara kademeli olarak kurulan ilçe yerleşimi, geleneksel ahşap cumbalı konakları ve dar sokaklarıyla Osmanlı ile erken Cumhuriyet döneminin kentsel dokusunu günümüze taşır. Roma döneminden bu yana kesintisiz süren dokuma kültürü, ilçenin gündelik hayatını ve mekânsal yapısını doğrudan şekillendirmiştir.\n\nİlçenin bereketli toprakları Yenicekent çevresindeki antik kalıntılardan Süleymanlı Yaylası'ndaki sulak alan ekosistemine kadar geniş bir coğrafi çeşitlilik barındırır. Tarihi ticaret aksları üzerinde yer alan Buldan, el tezgâhlarından çıkan geleneksel dokumaları, zengin mutfak mirası ve verimli bağcılık kültürüyle bölgenin önemli kültür ve zanaat durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tripolis Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Yenicekent sınırlarında Büyük Menderes Nehri kıyısına kurulan Tripolis, Helenistik ve Roma dönemlerine ait tiyatro, hamam, sütunlu cadde ve agora kalıntılarıyla geniş bir arkeolojik sahaya sahiptir.",
+      "gorsel_arama_terimi": "Tripolis on the Meander",
+      "wikidata_qid": "Q117411"
+    },
+    {
+      "ad": "Tarihi Buldan Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Çarşıbaşı ve Düzalan mahallelerinde yoğunlaşan, alt katları dokuma atölyesi olarak tasarlanmış ahşap karkaslı ve cumbalı tescilli sivil mimari konaklarıdır.",
+      "gorsel_arama_terimi": "Buldan evleri Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Süleymanlı Yayla Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin yayla kuşağında yer alan tatlı su gölü, nilüfer yatakları ve çevresindeki zengin flora ile kuş türlerine ev sahipliği yapan doğal sulak alandır.",
+      "gorsel_arama_terimi": "Süleymanlı Yayla Gölü Buldan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Buldan Balcan Soğan Dürümü",
+      "aciklama": "Közlenmiş patlıcan, hafif kavrulmuş soğan, dövülmüş çitlembik ve çökelek harcının yufka ekmeğe sarılmasıyla hazırlanan geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Buldan Usulü Soğan Kapama",
+      "aciklama": "Bütün arpacık soğanların et suyu ve parça etle toprak güveçte kısık ateşte ağır ağır pişirildiği tencere yemeğidir."
+    },
+    {
+      "ad": "Buldan Düğün Keşkeği",
+      "aciklama": "Aşurelik buğday ile kuzu veya oğlak etinin saatlerce kaynatılıp dövülmesiyle sakız kıvamına getirilen, tereyağlı biber soslu tescilli lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri ve antik kent gezileri için nisan-haziran ile eylül-ekim ayları en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Denizli il merkezine yaklaşık 46 kilometre mesafede olup D585 karayolu üzerinden minibüs ve özel araçla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Geleneksel dokuma çarşısında peştamal ve el tezgâhı kumaşlarını inceleyebilir, zanaatkârların üretim yöntemlerine tanıklık edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Tripolis on the Meander Denizli",
+    "Buldan geleneksel evleri",
+    "Süleymanlı Yayla Gölü Denizli"
+  ]
+}

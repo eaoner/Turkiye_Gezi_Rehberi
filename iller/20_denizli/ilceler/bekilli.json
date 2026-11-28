@@ -1,0 +1,56 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Bekilli",
+  "ilce_slug": "bekilli",
+  "ilce_qid": "Q49101257",
+  "spot": "Büyük Menderes Nehri'nin şekillendirdiği kanyon vadileri, asırlık bağcılık kültürü ve köklü el dokuma geleneğiyle öne çıkan sakin bir Ege ilçesi.",
+  "genel_bakis": "Denizli'nin kuzeydoğusunda, Çal Platosu ile İç Batı Anadolu geçiş kuşağında konumlanan Bekilli, binlerce yıllık tarım ve yerleşim geçmişine sahip bir coğrafyada yer alır. İlçe arazilerini batı sınırından çevreleyen Büyük Menderes Nehri, derin kanyon yarıkları ve verimli teraslar oluşturarak bölgenin kendine özgü mikroklimasını meydana getirir. Yamaçlarda geniş yer tutan bağ sahaları, yörenin asırlardır süregelen bağcılık ve meyve yetiştiriciliği mirasını günümüze taşır.\n\nİlçenin kırsal dokusunda geleneksel taş ve ahşap karkas mimariye sahip köy evleri, zengin el dokuma tezgahları ve asırlık çınar altı meydanları dikkat çeker. Doğal aşınmayla şekillenen kanyon hatları yürüyüşçüler ve doğa gözlemcileri için görsel zenginlik sunarken, yerel halkın asırlardır toprağa ve nehre bağlı yaşam biçimi sakin ve otantik bir Ege atmosferi oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bekilli Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Büyük Menderes Nehri'nin ilçe sınırlarında kalker tabakaları derinlemesine aşındırmasıyla oluşan kanyon, dik kaya yamaçları ve zengin nehir ekosistemiyle dikkat çeker. Vadide yürüyüş ve doğa fotoğrafçılığı rotaları yer alır.",
+      "gorsel_arama_terimi": "Bekilli Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mangırcıaltı Kanyonu ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Menderes Nehri kıyısında sarp kayalıklar, gür söğüt ve çınar ağaçlarıyla çevrili kanyon tabanı, vadi boyu yürüyüşler ve doğal peyzaj seyri açısından ilçenin öne çıkan doğal alanlarındandır.",
+      "gorsel_arama_terimi": "Mangırcıaltı Bekilli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Büyük Menderes Asma Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Nehir yatağının iki kıyısını bağlayan ahşap tabanlı asma yaya köprüsü, vadinin doğal topoğrafyası üzerinde yerel geçişi sağlayan karakteristik bir kırsal mimari öğedir.",
+      "gorsel_arama_terimi": "Büyük Menderes asma köprü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bekilli Üzüm Pekmezi",
+      "aciklama": "İlçenin güneşli yamaçlarında yetiştirilen yerel üzümlerin geleneksel taş havuzlarda ezilip odun ateşinde koyulaştırılmasıyla hazırlanan katkısız pekmez."
+    },
+    {
+      "ad": "Tarhana Aşı",
+      "aciklama": "Yerel süzme yoğurt, un ve güneşte kurutulmuş sebzelerle mayalanıp tereyağı ve kuru nane sosu eşliğinde pişirilen geleneksel kış çorbası."
+    },
+    {
+      "ad": "Börek Aşı (Çaput Aşı)",
+      "aciklama": "Yufka parçalarının haşlanmış nohut, bakliyat ve tereyağlı et suyuyla harmanlanmasıyla yapılan yöreye özgü doyurucu bir tencere yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Bağ bozumunun gerçekleştiği, vadilerin renk değiştirdiği eylül ve ekim ayları ile havaların ılındığı ilkbahar sonu en ideal gezi dönemidir.",
+    "ulasim_notu": "Denizli il merkezine yaklaşık 85 kilometre mesafededir; Çal güzergâhından ayrılan karayolu üzerinden minibüs veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye bağlı kırsal mahallelerde geleneksel çulfallık dokuma tezgahları ve sonbaharda avlularda kaynatılan üzüm pekmezi ocakları incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bekilli Kanyonu Denizli",
+    "Büyük Menderes Kanyonu",
+    "Bekilli bağları"
+  ]
+}

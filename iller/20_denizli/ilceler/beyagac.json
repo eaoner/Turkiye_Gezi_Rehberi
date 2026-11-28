@@ -1,0 +1,52 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Beyağaç",
+  "ilce_slug": "beyagac",
+  "ilce_qid": "Q853055",
+  "spot": "Kartal Gölü Tabiatı Koruma Alanı ve anıt karaçam ormanlarıyla Sandıras Dağı eteklerinde yükselen dağlık bir coğrafya.",
+  "genel_bakis": "Denizli'nin güneybatısında, Sandıras Dağı'nın doğu eteklerinde kurulan Beyağaç, zengin orman dokusu ve yaylalarıyla öne çıkan bir yerleşimdir. İl merkezine yaklaşık 90 kilometre mesafede bulunan ilçe, bakir doğası ve derin vadileriyle botanik meraklıları ve doğa yürüyüşçüleri için elverişli açık alanlar barındırır.\n\nİlçe coğrafyasının en önemli doğal mirası, bin yılı aşan yaşlarıyla koruma altına alınan anıt karaçamların bulunduğu Kartal Gölü havzasıdır. Asırlık Eren Günü geleneklerinin yaşatıldığı dağlık kesimler, buzul gölü oluşumları ve geleneksel yaylacılık kültürüyle şekillenen sakin bir Ege ilçesi kimliği sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kartal Gölü Tabiatı Koruma Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sandıras Dağı zirvesine yakın buzul çanağında yer alan göl, çevresindeki 1000 yılı aşkın anıt karaçam ağaçlarıyla Türkiye'nin en eski orman ekosistemlerinden birini barındırır.",
+      "gorsel_arama_terimi": "Kartal Gölü Beyağaç",
+      "wikidata_qid": "Q19611684"
+    },
+    {
+      "ad": "Topuklu Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş çayırlıkları, temiz su kaynakları ve çam ormanlarıyla kaplı yüksek rakımlı bir yayladır. Doğa yürüyüşü ve açık hava dinlenmesi için ilçenin en bilinen yayla merkezidir.",
+      "gorsel_arama_terimi": "Topuklu Yaylası Beyağaç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sandıras Dağı ve Çiçekbaba Zirvesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Batı Toroslar silsilesinin yüksek zirvelerinden biri olan saha, panoramik dağ manzaraları ve her yıl düzenlenen geleneksel Eren Günü buluşmasına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Sandıras Dağı",
+      "wikidata_qid": "Q6018318"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Beyağaç Tarhanası",
+      "aciklama": "Yörede yetişen domates, biber ve dağ otlarıyla mayalanarak güneşte kurutulan geleneksel bir çorba harcı."
+    },
+    {
+      "ad": "Yayla Tereyağı ve Tulum Peyniri",
+      "aciklama": "Sandıras Dağı meralarında otlayan hayvanların sütünden geleneksel yöntemlerle elde edilen doğal mandıra lezzetleri."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakımlı yaylalar ve göl çevresi için yol koşullarının en uygun olduğu haziran-eylül arası yaz ayları tavsiye edilir.",
+    "ulasim_notu": "Denizli il merkezinden Tavas veya Kale kara yolu üzerinden ulaşılır; Kartal Gölü ve yüksek yayla güzergahı için yüksek araçlar daha elverişlidir.",
+    "kulturel_ipucu": "Her yıl ağustos ayında Sandıras Dağı zirvesinde gerçekleştirilen Eren Günü ritüelleri, köklü Yörük-Türkmen kültürünü yakından tanıma imkanı verir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kartal Gölü Beyağaç",
+    "Topuklu Yaylası",
+    "Sandıras Dağı"
+  ]
+}

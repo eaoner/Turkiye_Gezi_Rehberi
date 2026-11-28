@@ -1,0 +1,64 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Çivril",
+  "ilce_slug": "civril",
+  "ilce_qid": "Q272867",
+  "spot": "Büyük Menderes Havzası'nda zengin sulak alan ekosistemi, nilüfer tarlaları ve Tunç Çağı'na uzanan Beycesultan Höyüğü ile öne çıkan Çivril, doğa ve arkeolojiyi buluşturur.",
+  "genel_bakis": "Denizli'nin kuzeydoğusunda yer alan Çivril, Büyük Menderes Nehri'nin beslediği bereketli ovaları ve kadim yerleşim katmanlarıyla Ege Bölgesi'nin dikkate değer kültür coğrafyalarındandır. Akdağ silsilesinin eteklerinde uzanan ilçe toprakları, Neolitik dönemden itibaren kesintisiz iskân görmüş olup Tunç Çağı'nın önemli merkezlerinden Beycesultan Höyüğü gibi anıtsal arkeolojik mirasa ev sahipliği yapar.\n\nİlçe coğrafyasının en karakteristik doğal zenginliğini Işıklı Gölü ve gölü çevreleyen sazlık ekosistemi oluşturur. Yaz aylarında yüzeyi kaplayan nilüfer tarlaları, zengin su kuşu popülasyonu ve geleneksel elma üretimiyle şekillenen tarımsal kimlik, Çivril'in hem ekolojik hem de kırsal yaşam dengesini koruyan özgün yapısını yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Işıklı Gölü ve Nilüfer Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Büyük Menderes Nehri kaynaklarıyla beslenen göl, zengin tatlı su faunası ve göçmen kuş türlerine barınma alanı sunar. Yaz başından itibaren su yüzeyini kaplayan geniş nilüfer kolonileriyle tanınır.",
+      "gorsel_arama_terimi": "Isikli Golu Civril Denizli",
+      "wikidata_qid": "Q6576856"
+    },
+    {
+      "ad": "Beycesultan Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Geç Kalkolitik Çağ'dan Geç Tunç Çağı sonuna kadar kesintisiz yerleşim gören höyük, Batı Anadolu arkeolojisinde saray mimarisi ve kentsel tabakalanmanın aydınlatılmasında kilit rol oynar.",
+      "gorsel_arama_terimi": "Beycesultan hoyugu Civril",
+      "wikidata_qid": "Q853245"
+    },
+    {
+      "ad": "Gümüşsu Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Akdağ yamaçlarındaki kayalık yarıntılardan dökülen kireçli kaynak sularının oluşturduğu çağlayan, çevresindeki söğüt ve çınar ağaçlarıyla birlikte serin bir vadi peyzajı meydana getirir.",
+      "gorsel_arama_terimi": "Gumussu Selalesi Civril",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tokalı Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Akdağ Tabiat Parkı sınırlarında uzanan kanyon, yer yer yüzlerce metreyi bulan dik kaya duvarları ve sarp geçitleriyle kanyon yürüyüşü ve jeomorfolojik gözlem için doğal bir koridor niteliğindedir.",
+      "gorsel_arama_terimi": "Tokali Kanyonu Akdag",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çivril Elması",
+      "aciklama": "İlçenin mikroklima özellikleri ve alüvyal toprak yapısı sayesinde kendine has aroma, sert doku ve sululuk kazanan tescilli meyve ürünüdür."
+    },
+    {
+      "ad": "Işıklı Gölü Turna Balığı",
+      "aciklama": "Işıklı Gölü'nün tatlı su ortamında yetişen turna balığının geleneksel yöntemlerle unlanarak tavada pişirilmesiyle hazırlanan yerel balık yemeğidir."
+    },
+    {
+      "ad": "Denizli Tarhana Çorbası",
+      "aciklama": "Bölgede yaz sonunda domates, kırmızı biber, nane ve yoğurdun mayalanmasıyla hazırlanan, kış aylarında pişirilen geleneksel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Nilüferlerin açtığı haziran ve temmuz ayları ile doğa yürüyüşleri için uygun olan sonbahar dönemi ilçeyi ziyaret etmek için en uygun zaman dilimidir.",
+    "ulasim_notu": "Denizli kent merkezine yaklaşık 95 kilometre mesafede bulunan ilçeye Denizli-Uşak karayolu bağlantısı üzerinden düzenli otobüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Beycesultan kazı buluntularının önemli bir kısmı Denizli Hierapolis Arkeoloji Müzesi'nde sergilenmektedir; saha ziyareti öncesi müze incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Isikli Golu Civril Denizli",
+    "Beycesultan hoyugu",
+    "Gumussu Selalesi Civril",
+    "Civril Denizli genel"
+  ]
+}

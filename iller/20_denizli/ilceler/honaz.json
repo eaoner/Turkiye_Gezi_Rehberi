@@ -1,0 +1,64 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Honaz",
+  "ilce_slug": "honaz",
+  "ilce_qid": "Q4879771",
+  "spot": "Ege Bölgesi'nin en yüksek zirvesine sırtını yaslayan Honaz; bereketli kiraz bahçeleri, görkemli milli parkı ve kadim antik yerleşimleriyle öne çıkar.",
+  "genel_bakis": "Denizli kent merkezinin doğusunda yer alan Honaz, 2 bin 571 metre yüksekliğiyle Ege Bölgesi'nin en yüksek noktası olan Honaz Dağı'nın kuzey eteklerinde kuruludur. Antik çağda Frigya sınırları içerisinde gelişen ve önemli bir ticaret kavşağı olan Kolossai antik kenti, ilçenin köklü geçmişine tanıklık eder. Dağın sunduğu mikroklima ve zengin su kaynakları, Honaz'ı bölgesel tarımın ve meyveciliğin önemli merkezlerinden biri haline getirmiştir.\n\nİlçe coğrafyası, sarp dağ yamaçlarından Büyük Menderes Havzası'na uzanan verimli vadi tabanlarına doğru açılır. Yaban hayatı, zengin orman dokusu ve karstik oluşumları barındıran Honaz Dağı Millî Parkı, doğa yürüyüşü ve botanik meraklıları için doğal bir çekim merkezidir. Tarihi su kaynakları, vadiler boyunca uzanan kanyon oluşumları ve geleneksel tarım kültürü, ilçenin kırsal kimliğini bütünler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Honaz Dağı Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ege Bölgesi'nin en yüksek doruğunu barındıran millî park, karaçam ve ardıç ormanları, zengin endemik bitki türleri ve yaban keçisi popülasyonuyla biyolojik çeşitlilik açısından korunmaktadır.",
+      "gorsel_arama_terimi": "Honaz Dagi Milli Parki",
+      "wikidata_qid": "Q12809961"
+    },
+    {
+      "ad": "Kolossai Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Akropol tepesi, kaya mezarları ve sur kalıntıları görülebilen antik kent, Klasik ve Helenistik dönemlerde Frigya bölgesinin tekstil ve yün ticaretinde öne çıkan en büyük merkezlerinden biriydi.",
+      "gorsel_arama_terimi": "Colossae Denizli",
+      "wikidata_qid": "Q1110292"
+    },
+    {
+      "ad": "Saklıgöl Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Honaz Dağı eteklerinde orman dokusuyla çevrili bu gölet alanı, nilüferleri, göl çevresindeki yürüyüş patikaları ve temiz dağ havasıyla dingin bir dinlenme alanı oluşturur.",
+      "gorsel_arama_terimi": "Honaz Sakligol Tabiat Parki",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Honaz Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim bir tepe üzerinde yükselen kale, antik çağlardan itibaren vadiyi ve dağ geçitlerini kontrol etmek amacıyla kullanılmış sur duvarlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Honaz Kalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Honaz Kirazı",
+      "aciklama": "Mikroklima etkisi ve dağ sularıyla beslenen topraklarda yetiştirilen, iri taneli, sert dokulu ve yüksek aromalı tescilli kiraz türüdür."
+    },
+    {
+      "ad": "Kuru Cennet Elması",
+      "aciklama": "Sonbahar aylarında toplanıp geleneksel yöntemlerle asılarak kurutulan, yöreye özgü hurma çeşididir."
+    },
+    {
+      "ad": "Çaput Aşı",
+      "aciklama": "Taze asma yapraklarının bulgur, kuru soğan ve zeytinyağı ile pişirilmesiyle hazırlanan geleneksel Denizli yöre yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yürüyüşleri ve doğa gezileri için mayıs ile ekim ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Denizli kent merkezinden karayoluyla yaklaşık 20 kilometre doğuya gidilerek ilçeye ulaşılır.",
+    "kulturel_ipucu": "Haziran ayında kiraz hasadının başlamasıyla kırsal yerleşimlerde yoğun tarımsal hareketlilik yaşanır."
+  },
+  "gorsel_arama_terimleri": [
+    "Honaz Dagi Milli Parki",
+    "Colossae Denizli",
+    "Honaz Sakligol",
+    "Honaz Kalesi"
+  ]
+}

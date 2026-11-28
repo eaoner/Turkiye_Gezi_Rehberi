@@ -1,0 +1,51 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Bozkurt",
+  "ilce_slug": "bozkurt",
+  "ilce_qid": "Q49101391",
+  "spot": "Hambad Ovası'nın verimli topraklarında yükselen Bozkurt, Karagöl ve Başçeşme mesire alanları ile Maymun Dağı yamaçlarındaki doğal dokusuyla öne çıkar.",
+  "genel_bakis": "Denizli'nin doğusunda, Çardak ve Honaz ilçeleri arasında konumlanan Bozkurt, geniş Hambad Ovası üzerinde kurulmuş sakin bir yerleşimdir. Bölgenin geçmişi Antik Çağ'a kadar uzanmakla birlikte, 19. yüzyılın sonlarında Balkanlar'dan gelen muhacirlerin iskân edilmesiyle modern kentsel kimliğini kazanmıştır. İlçe coğrafyası, kuzeyini kuşatan Maymun Dağı kütlesi ile güneyindeki düzlük tarım arazilerinin dengeli bir birleşimini sunar.\n\nBozkurt ve çevresi, zengin su kaynakları, meşe korulukları ve geniş yaylaları ile karakterizedir. Yüksek rakımlı kesimlerde yer alan Karagöl ve çam ormanlarıyla çevrili mesire alanları, bölgenin tipik Ege-İç Anadolu geçiş iklimine özgü serin havasını yansıtır. Verimli ovada yetiştirilen tahıl ve meyveler, yerel mutfak kültürünün ve kırsal yaşam ritminin temel taşlarını oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karagöl",
+      "kategori": "Doğal Alan",
+      "aciklama": "Maymun Dağı eteklerinde orman dokusu içerisinde yer alan karstik kökenli gölet, çevresindeki yürüyüş patikaları ve zengin flora çeşitliliğiyle bilinir.",
+      "gorsel_arama_terimi": "Bozkurt Karagöl Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Başçeşme Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan saha, ulu çınar ve çam ağaçları ile gür kaynak sularının çevrelediği ferah bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Bozkurt Denizli Başçeşme",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Maymun Dağı Seyir Terası ve Yamaçları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Bozkurt ile Hambad Ovası'nı yüksekten gören dağ silsilesi, yamaç paraşütü kalkış noktaları ve ova manzarasını sunan seyir güzergâhlarına sahiptir.",
+      "gorsel_arama_terimi": "Maymun Dağı Denizli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bozkurt Muhacir Böreği",
+      "aciklama": "İlçeye Balkan göçmenleri tarafından taşınan, incecik açılan yufkaların lor peyniri ve taze otlarla harmanlanarak fırınlandığı geleneksel hamur işidir."
+    },
+    {
+      "ad": "Tarhana Çorbası",
+      "aciklama": "Yaz aylarında yoğurt, domates, kırmızı biber ve baharatlarla mayalanıp gölgede kurutulan hamurun kışın et suyuyla pişirilmesiyle yapılan yöresel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, Hambad Ovası'nın doğasını keşfetmek ve yaylalarda yürüyüş yapmak için en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "Denizli şehir merkezine yaklaşık 50 kilometre mesafede bulunan ilçeye D320 kara yolu üzerinden ve Denizli Çardak Havalimanı bağlantısıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Balkan muhacir kültürünün izlerini taşıyan köy yerleşimlerinde geleneksel fırıncılık ve dokuma pratikleri günümüzde de sürdürülmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bozkurt Denizli Karagöl",
+    "Maymun Dağı Bozkurt Denizli"
+  ]
+}

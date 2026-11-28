@@ -1,0 +1,56 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Acıpayam",
+  "ilce_slug": "acipayam",
+  "ilce_qid": "Q49100331",
+  "spot": "Batı Toroslar ile Ege havzasının kesişiminde uzanan Acıpayam, kanyonları, mağara oluşumları ve köklü Yörük kültürüyle tanınır.",
+  "genel_bakis": "Denizli il merkezinin güneydoğusunda, geniş bir ova üzerinde yer alan Acıpayam, zengin tarihi ve kendine has coğrafi dokusuyla öne çıkar. Antik dönemde Themisonion yerleşimiyle bilinen yöre, Anadolu Selçukluları ve İnançoğulları döneminden bu yana önemli bir kültür ve ticaret kavşağı vazifesi görmüştür. Çam ormanlarıyla çevrili vadileri, karstik su kaynakları ve yaylaları, ilçenin doğal karakterini belirler.\n\nİlçe sınırları içindeki derin kanyonlar ve milyonlarca yıllık karstik oluşumlar, doğa yürüyüşü ve fotoğrafçılık meraklıları için geniş olanaklar sunar. Dokuma geleneği, zengin mutfak kültürü ve geleneksel köy mimarisi, Acıpayam'ın somut olmayan kültürel mirasını geleceğe taşımaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Keloğlan Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dodurga Mahallesi yakınlarında yer alan karstik mağara, zengin sarkıt, dikit ve traverten sütunlarıyla dikkat çeker. Aydınlatılmış yürüyüş yolları sayesinde rahatlıkla incelenebilen jeolojik yapı, bölgenin en bilinen tabiat duraklarındandır.",
+      "gorsel_arama_terimi": "Keloğlan Mağarası Dodurga",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Acıpayam Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Olukbaşı ve Benlik mahalleleri civarında uzanan kanyon, dik kaya duvarları ve arasından akan berrak su kaynağıyla etkileyici bir jeolojik koridor sunar. Ahşap yürüyüş platformları boyunca zengin vadi peyzajı gözlemlenebilir.",
+      "gorsel_arama_terimi": "Acıpayam Kanyonu Olukbaşı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yazır Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yazır Mahallesi'nde 13. yüzyılda inşa edilen ahşap direkli cami, geleneksel Türk ahşap işçiliğinin ve bitkisel tavan kök boya süslemelerinin seçkin bir örneğidir.",
+      "gorsel_arama_terimi": "Yazır Camii Acıpayam ahşap",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Acıpayam Kavurması",
+      "aciklama": "Yayla otlaklarında beslenen küçükbaş hayvan etiyle, kendi yağı ve bakır kazanlarda ağır ateşte pişirilen geleneksel et yemeği."
+    },
+    {
+      "ad": "Yen Böreği",
+      "aciklama": "İnce açılmış yufkaların içerisine kıymalı, soğanlı veya çökelekli harç konularak sac veya fırında pişirilen yöresel hamur işi."
+    },
+    {
+      "ad": "Darı Çorbası",
+      "aciklama": "Kurutulmuş mısır yarması ve yoğurt terbiyesiyle hazırlanan, üzerine nane ve tereyağı gezdirilen besleyici çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, kanyon yürüyüşleri ve yayla keşifleri için en ılıman iklim şartlarını sunar.",
+    "ulasim_notu": "Denizli-Antalya kara yolu (D585) üzerinden ilçe merkezine düzenli minibüs ve otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye bağlı kırsal mahallelerde sürdürülen Yörük dokumacılığı ve geleneksel tarım pazarları yerel yaşamı yakından tanıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Keloğlan Mağarası",
+    "Acıpayam Kanyonu",
+    "Yazır Camii Acıpayam"
+  ]
+}

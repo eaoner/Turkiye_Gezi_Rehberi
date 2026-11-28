@@ -1,0 +1,51 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Çameli",
+  "ilce_slug": "cameli",
+  "ilce_qid": "Q2195108",
+  "spot": "Batı Toroslar'ın çam ormanlarıyla çevrili yüksek yaylalarında kurulan Çameli, kanyonları, alabalık vadileri ve kadim teke zortlatması geleneğiyle öne çıkar.",
+  "genel_bakis": "Denizli'nin en güneyinde, Muğla ve Burdur sınırlarının kesiştiği yüksek bir yayla havzasında yer alan Çameli, etrafını saran sarp dağlar ve yoğun çam ormanlarıyla kendine özgü bir coğrafi karaktere sahiptir. Akdeniz ile Ege iklim kuşaklarının buluşma noktasındaki ilçe, engebeli topografyası sayesinde asırlardır yayla kültürünü, geleneksel ahşap mimarisini ve el sanatlarını korumayı başarmıştır. Yüksek rakımın getirdiği serin yayla havası ve gür su kaynakları, bölgenin tarım ve ormancılık pratiklerini doğrudan şekillendirir.\n\nİlçenin derin vadileri boyunca uzanan Emecik Kanyonu gibi doğal koridorlar ile berrak dağ sularının beslediği vadiler, doğa sporları ve kırsal keşifler için elverişli güzergahlar sunar. Teke Yöresi kültürel mirasının canlı bir parçası olan Çameli, üç telli bağlama geleneği, yerel cura ustaları ve coğrafi işaretli kuru fasulyesiyle Anadolu'nun yüksek dağ eteklerindeki köklü yaşam tarzını kesintisiz yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Emecik Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çameli ilçe sınırlarında yer alan Emecik Kanyonu, yüksek kaya duvarları, zengin bitki örtüsü ve kanyon tabanından akan berrak su kaynaklarıyla yürüyüş meraklılarına zorlu ve etkileyici bir parkur sunar.",
+      "gorsel_arama_terimi": "Emecik Kanyonu Çameli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yaylapınar Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek dağ yamaçlarından kayalık zemin üzerine dökülen Yaylapınar Şelalesi, çam ağaçlarının gölgesindeki serin ortamı ve etrafındaki yürüyüş patikalarıyla ilçenin başlıca doğal duraklarındandır.",
+      "gorsel_arama_terimi": "Yaylapınar Şelalesi Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kibyra Antik Yolu ve Paşaderesi Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Antik dönemde Kibyra havzası ile Akdeniz kıyılarını birbirine bağlayan tarihi patikaların izlerini taşıyan Paşaderesi Vadisi, asırlık çınar ağaçları ve dağ pınarları eşliğinde uzanan bir doğa rotasıdır.",
+      "gorsel_arama_terimi": "Paşaderesi Vadisi Çameli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çameli Fasulyesi",
+      "aciklama": "Yüksek yayla rakımı ve kireçli toprak yapısı sayesinde çabuk pişen, ince kabuklu ve dolgun taneli coğrafi işaret tescilli kuru fasulye çeşididir."
+    },
+    {
+      "ad": "Çameli Alabalığı",
+      "aciklama": "Dağ eteklerinden kaynayan soğuk ve berrak pınar sularında yetiştirilen, tereyağında veya kiremitte fırınlanarak hazırlanan lezzetli tatlı su balığıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım sebebiyle kış mevsimi sert geçtiğinden, kanyon ve yayla gezileri için haziran ile ekim ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Denizli il merkezine yaklaşık 110 kilometre uzaklıktaki ilçeye Acıpayam üzerinden virajlı ve manzaralı dağ yollarıyla ulaşılır.",
+    "kulturel_ipucu": "Teke Yöresi ezgilerini yaşatan üç telli bağlama ustalığı ve yerel kilim dokumacılığı kültürü ilçede hâlen devam ettirilmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Emecik Kanyonu Çameli",
+    "Yaylapınar Şelalesi Denizli"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Baklan",
+  "ilce_slug": "baklan",
+  "ilce_qid": "Q2474230",
+  "spot": "Baklan Ovası'nın verimli tarım toprakları ve Selçuklu döneminden kalan köklü mimari mirasıyla öne çıkan ilçe.",
+  "genel_bakis": "Denizli'nin kuzeydoğusunda, kendi adını taşıyan verimli ova üzerinde kurulan Baklan, tarih boyunca İç Batı Anadolu'yu Ege kıyılarına bağlayan doğal geçiş hatlarından biri olmuştur. Antik Çağ'da Frigya ve Lidya sınır bölgeleriyle etkileşim içinde bulunan ilçe coğrafyası, 13. yüzyıldan itibaren Selçuklu uç beylerinin ve Türkmen boylarının yerleşimine sahne olmuştur. Günümüzde geniş tarım arazileri, geleneksel ova köyleri ve sakin yaşam ritmiyle özgün bir Anadolu kasabası kimliğini korumaktadır.\n\nİlçenin tarihi ve kültürel dokusu, özellikle Selçuklu ve Beylikler döneminden günümüze ulaşan anıtsal türbeler ve geleneksel cami mimarisiyle şekillenir. Başta Alpereen Kümbeti ve Boğaziçi Mahallesi'ndeki zengin kalem işleriyle bezeli tarihi ahşap direkli cami olmak üzere, bölgedeki mimari eserler Türk-İslam sanatının bölgedeki erken izlerini sergiler. Verimli ovaları sulayan su kaynakları ve geleneksel tarım kültürü, ilçenin kültürel kimliğini tamamlayan başlıca unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Alperen Camii ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu döneminde bölgenin fethinde ve imarında etkili olan Alperen Gazi adına inşa edilen türbe ve yanındaki tarihi ibadethane, sade kesme taş işçiliği ve dönemin manevi mimari üslubunu yansıtır.",
+      "gorsel_arama_terimi": "Baklan Alperen Türbesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Boğaziçi Tarihi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Baklan'a bağlı Boğaziçi köyünde yer alan yapı, ahşap sütunları, tavan göbekleri ve duvarlarını süsleyen bitkisel motifli geleneksel kök boyalı kalem işleriyle dikkat çeken anıtsal bir köy camisidir.",
+      "gorsel_arama_terimi": "Baklan Boğaziçi Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Baklan Ovası Tarım Peyzajı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Büyük Menderes Nehri havzasının yukarı kesiminde uzanan ova, buğday, arpa ve ayçiçeği tarlalarıyla çevrelenen geniş düzlükleri ve mevsimsel renk dönüşümleriyle tipik bir kırsal peyzaj sunar.",
+      "gorsel_arama_terimi": "Baklan Ovası Denizli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Baklan Tarhanası",
+      "aciklama": "Yaz aylarında yöresel yoğurt, buğday kırması ve aromatik dağ otlarıyla yoğrulup güneşte kurutulan geleneksel kışlık çorba harcı."
+    },
+    {
+      "ad": "Ova Böreği",
+      "aciklama": "Geleneksel saclarda pişirilen, yerel otlar veya taze çökelek harcıyla hazırlanan ince yufkalı katmer ve börek çeşitleri."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı, tarlaların yeşerdiği ve ova sıcaklıklarının ılıman seyrettiği en elverişli dönemdir.",
+    "ulasim_notu": "Denizli il merkezine yaklaşık 60 kilometre mesafede olup D320 karayolu üzerinden ilçe minibüsleri veya şahsi araçla rahatça ulaşılır.",
+    "kulturel_ipucu": "Boğaziçi Camii içerisindeki tarihi ahşap oymaları ve kök boyalı tavan süslemelerini gün ışığında detaylıca incelemek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Baklan Boğaziçi Camii",
+    "Baklan Alperen Türbesi",
+    "Baklan Ovası Denizli"
+  ]
+}

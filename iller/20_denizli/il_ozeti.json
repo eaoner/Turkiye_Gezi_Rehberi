@@ -1,0 +1,85 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "il_slug": "denizli",
+  "il_qid": "Q82096",
+  "bolge": "Ege",
+  "kapak_baslik": "Beyaz Travertenlerin ve Antik Mirasın Kavşağı",
+  "kapak_alt_baslik": "Termal kaynakların şekillendirdiği doğası, köklü dokuma geleneği ve zengin Frigya-Karya kültürüyle Batı Anadolu'nun kadim kenti.",
+  "kapak_gorsel_sorgulari": [
+    "Pamukkale travertenleri",
+    "Hierapolis Antik Tiyatro",
+    "Laodikeia Antik Kenti tapınak",
+    "Kaklık Mağarası"
+  ],
+  "editoryal_giris": "Büyük Menderes Havzası'nın bereketli topraklarında konumlanan Denizli, binlerce yıllık jeolojik süreçlerin ve köklü medeniyetlerin birbiriyle harmanlandığı istisnai bir coğrafyadır. Kireçli termal suların yamaçlardan süzülerek oluşturduğu beyaz traverten terasları, kente küresel ölçekte tanınan simgesel bir siluet kazandırır. Bu tabiat anıtının hemen üzerinde yükselen Hierapolis ve Çürüksu Vadisi'ne bakan Laodikeia antik kentleri; anıtsal tiyatroları, sütunlu caddeleri, tapınakları ve erken Hristiyanlık dönemine ait kutsal yapılarıyla bölgenin bin yıllara yayılan idari, dinsel ve ticari kudretini gözler önüne serer.\n\nKentin coğrafi kimliği yalnızca vadilerdeki anıtsal harabelerle sınırlı değildir. Honaz Dağı'nın eteklerinden Çivril'deki nilüferli tatlı su havzalarına, yer altındaki traverten oluşumlarıyla bilinen Kaklık Mağarası'ndan Çameli ve Beyağaç yaylalarına uzanan hat, ziyaretçilere çok katmanlı bir keşif sahası sunar. Dağ köylerinde ve geleneksel tezgâhlarda yüzyıllardır yaşatılan el dokumacılığı, Buldan'ın karakteristik mimarisiyle bütünleşerek Denizli'nin zanaat ve üretim hafızasını tamamlar. Tarih boyunca şifalı suları, ticaret yolları ve bereketli ovalarıyla öne çıkan bu kadim merkez, Anadolu'nun kültürel sürekliliğini en duru biçimde yansıtır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Ege ve Akdeniz ile İç Anadolu geçiş kuşağında yer alır; ovalarda Akdeniz iklimi, yüksek kesimlerde ise karasal iklim özellikleri görülür.",
+    "en_iyi_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, açık hava yürüyüşleri ve antik kent gezileri için en elverişli dönemdir.",
+    "ulasim_mantigi": "İzmir-Aydın-Antalya otoyol ve demiryolu hatlarının merkezindedir; Çardak Havalimanı ve kara yolu bağlantılarıyla her noktaya erişim mümkündür.",
+    "one_cikan_kimlik": [
+      "Pamukkale Travertenleri",
+      "Hierapolis ve Laodikeia Antik Kentleri",
+      "Buldan El Dokuması ve Ahşap Konakları",
+      "Jeotermal Kaplıcalar ve Kaklık Mağarası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Beyaz Teraslar ve Hierapolis'in Kutsal Mirası",
+      "duraklar": [
+        "Pamukkale Travertenleri",
+        "Hierapolis Antik Kenti",
+        "Hierapolis Arkeoloji Müzesi",
+        "Karahayıt Kırmızı Su"
+      ],
+      "aciklama": "Günün ilk saatlerinde traverten terasları üzerinde yürüyüş yaparak kalsiyum karbonat oluşumları incelenir. Ardından yamaca yayılan Hierapolis Antik Kenti'nde anıtsal tiyatro, Frontinus Caddesi ve Nekropol alanı gezilir; antik hamam yapısında yer alan arkeoloji müzesi ve Karahayıt'taki termal su çıkışları ziyaret edilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Çürüksu Vadisi ve Zanaatın İzinde",
+      "duraklar": [
+        "Laodikeia Antik Kenti",
+        "Akhan Kervansarayı",
+        "Kaklık Mağarası",
+        "Honaz Dağı Millî Parkı Etekleri"
+      ],
+      "aciklama": "Sabah İncil'de adı geçen yedi kiliseden birine ev sahipliği yapan Laodikeia kazı alanı ve restore edilen sütunlu caddeler incelenir. Öğleden sonra Selçuklu eseri Akhan Kervansarayı ve mağara içi travertenleriyle ünlü Kaklık Mağarası görülerek gün tamamlanır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Geleneksel Doku, Kanyonlar ve Göller",
+      "duraklar": [
+        "Buldan Tarihi Evleri",
+        "Tripolis Antik Kenti",
+        "Işıklı Gölü",
+        "Yeşildere Şelalesi"
+      ],
+      "aciklama": "Yolculuk ahşap saçaklı geleneksel mimarisi ve dokuma atölyeleriyle Buldan'da başlar; ardından Menderes kıyısındaki Tripolis Antik Kenti kalıntıları gezilir. Rota Çivril tarafındaki nilüfer popülasyonuyla tanınan Işıklı Gölü ve serin sularıyla Yeşildere Şelalesi ile noktalanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Denizli Tandır Kebabı",
+      "aciklama": "Sakız ağacı odunuyla ısıtılan taş fırınlarda asılı olarak uzun süre kendi yağıyla pişirilen, kemikli kuzu etinin pide üzerinde servis edildiği geleneksel fırın yemeği."
+    },
+    {
+      "ad": "Çaput Aşı",
+      "aciklama": "Asma yaprağı, bulgur, soğan ve yöresel baharatların harmanlanmasıyla hazırlanan, ekşimsi tadıyla öne çıkan geleneksel tencere aşı."
+    },
+    {
+      "ad": "Yen Böreği",
+      "aciklama": "Elde açılan ince yufkaların içerisine kıymalı, soğanlı ve baharatlı harcın yerleştirilerek tepside fırınlanmasıyla sunulan hamur işi."
+    },
+    {
+      "ad": "Kale Biberi Tatarı",
+      "aciklama": "Coğrafi işaretli kurutulmuş Kale biberlerinin zeytinyağında kızartıldıktan sonra sarımsaklı süzme yoğurt üzerine eklenmesiyle yapılan iştah açıcı yöresel lezzet."
+    },
+    {
+      "ad": "Denizli Tarhanası",
+      "aciklama": "Yoğurt, göce, domates, biber ve yabani nane ile mayalanıp kurutulduktan sonra öğütülerek kış aylarında pişirilen aromatik çorba."
+    }
+  ],
+  "editoryal_not": "Denizli'yi gezerken antik kentlerdeki geniş mermer alanlar ve traverten zeminler nedeniyle kaydırmaz tabanlı yürüyüş ayakkabıları tercih edilmelidir. Pamukkale ve Laodikeia'da açık alanda uzun süre kalınacağından mevsim koşullarına uygun şapka ve koruyucu giysiler önerilir."
+}

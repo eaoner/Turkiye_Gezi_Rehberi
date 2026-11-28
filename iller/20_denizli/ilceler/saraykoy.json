@@ -1,0 +1,52 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Sarayköy",
+  "ilce_slug": "saraykoy",
+  "ilce_qid": "Q49108739",
+  "spot": "Büyük Menderes Havzası'nın bereketli topraklarında yer alan Sarayköy, zengin jeotermal kaynakları, köklü dokumacılık mirası ve Milli Mücadele tarihindeki onurlu direnişiyle öne çıkar.",
+  "genel_bakis": "Denizli il merkezinin batısında, Büyük Menderes Ovası'nın verimli alüvyon tabanında konumlanan Sarayköy, tarih boyunca tarımsal üretimin ve bölgesel ticaret yollarının kilit kavşaklarından biri olmuştur. Antik Çağ'da Hierapolis ve Laodikeia gibi büyük merkezlerin etki sahasında yer alan ilçe coğrafyası, zengin jeotermal akiferleri sayesinde binlerce yıldır şifalı suların ve termal kültürün merkezi konumundadır. İlçe merkezindeki geleneksel mimari doku ve tarımsal üretim havzaları, Ege kırsal yaşamının tipik özelliklerini yansıtır.\n\nİlçenin yakın tarihindeki en belirleyici dönüm noktası, Kurtuluş Savaşı yıllarında sergilenen sivil direniştir. Müftü Ahmet Hulusi Efendi önderliğinde teşkilatlanan Sarayköy Heyet-i Milliyesi, Menderes Köprüsü hattında savunma kurarak işgal kuvvetlerinin Denizli içlerine ilerlemesini durdurmuştur. Günümüzde modern seracılık, jeotermal enerji üretimi ve çevre köylerdeki geleneksel el dokumacılığı ilçenin ekonomik ve kültürel omurgasını oluşturmayı sürdürmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sarayköy Kaplıcaları ve Jeotermal Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırları boyunca uzanan zengin jeotermal havza, yüksek mineral oranına sahip termal suları ve doğal buhar çıkışlarıyla bölgenin en önemli şifa kaynaklarındandır. Yüzyıllardır geleneksel hamam kültürünün yaşatıldığı kaplıca sahası, günümüzde tarımsal seracılıkta da değerlendirilmektedir.",
+      "gorsel_arama_terimi": "Sarayköy kaplıcaları termal Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Menderes Köprüsü Savunma Hattı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Milli Mücadele sırasında işgal güçlerinin Denizli'ye geçişini engellemek amacıyla savunma hattı kurulan Büyük Menderes üzerindeki stratejik geçiş noktasıdır. Sarayköy müdafaasının simgesi olan köprü çevresi, yerel tarihin en kritik direniş hatıralarını barındırır.",
+      "gorsel_arama_terimi": "Sarayköy Menderes Köprüsü Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarayköy Şehitlik Parkı ve Milli Mücadele Anıtı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinde yer alan alan, Kurtuluş Savaşı yıllarında vatan savunmasında yer alan yerel kahramanların anısını yaşatır. Park alanı içerisinde bulunan anıt, ilçenin işgale karşı sergilediği sivil direniş ruhunu simgeler.",
+      "gorsel_arama_terimi": "Sarayköy Milli Mücadele Anıtı Denizli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sarayköy Pidesi",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, ince çıtır hamur üzerine yerel dana kıyması veya çökelek peyniri ile hazırlanan yöreye has pide çeşididir."
+    },
+    {
+      "ad": "Çaput Aşı",
+      "aciklama": "Yöreye özgü asma yapraklarının taze pirinç veya bulgurla harmanlanıp zeytinyağı ile pişirilmesiyle yapılan geleneksel bir tencere yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları ılık hava koşulları ve jeotermal alanların ziyareti için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Denizli merkezine yaklaşık 25 kilometre mesafede bulunan ilçeye İzmir-Denizli karayolu üzerinden minibüs ve otobüs hatlarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "İlçede haftalık kurulan üretici pazarında taze Ege otları, yerel zeytin ürünleri ve çevre köylerde dokunan peşkirler yakından incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sarayköy Denizli",
+    "Sarayköy kaplıcaları",
+    "Büyük Menderes Nehri Sarayköy"
+  ]
+}

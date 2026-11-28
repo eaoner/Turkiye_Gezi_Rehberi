@@ -1,0 +1,53 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Serinhisar",
+  "ilce_slug": "serinhisar",
+  "ilce_qid": "Q49108838",
+  "spot": "Kızılhisar Kalesi kalıntıları, asırlık leblebicilik ve bıçakçılık geleneğiyle Denizli-Antalya geçiş yolunda zanaat hafızasını yaşatan ilçe.",
+  "genel_bakis": "Denizli'nin güneydoğusunda, Honaz Dağı'nın güney yamaçları ile Acıpayam Ovası'nın kesişiminde yer alan Serinhisar, tarih boyunca Ege kıyılarını Akdeniz havzasına bağlayan stratejik bir kervan ve geçit güzergâhında konumlanmıştır. Geçmişte Kızılhisar adıyla bilinen ve Selçuklu döneminden itibaren yoğun bir yerleşime sahne olan ilçe, merkezinde yükselen höyük ve kale izleriyle kadim savunma hatlarının sürekliliğini taşır. Coğrafi olarak dağlık kütleler arasında uzanan yüksek rakımlı düzlükleri, sert karasal rüzgârlarla Akdeniz'in ılıman etkilerini bir araya getirerek karakteristik bir yayla mikrokliması oluşturur.\n\nİlçenin kültürel kimliği, nesillerdir aktarılan üretim kültürü ve el zanaatlarıyla doğrudan biçimlenmiştir. Özellikle Türkiye genelinde leblebi imalatının ve işleme ticaretinin en önemli merkezlerinden biri sayılan yerleşimde, nohuttan leblebiye dönüşüm sürecindeki kavurma ve tavlama ustalığı özgün bir gastronomi mirası oluşturur. Bunun yanı sıra Yatağan Mahallesi'nde Selçuklu devrinden bu yana kesintisiz sürdürülen demircilik ve geleneksel çelik bıçakçılık üretimi, kentin zanaat belleğini ayakta tutan temel dinamikler arasında bulunur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kızılhisar Kalesi ve Höyüğü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve antik dönemlerden Selçuklu'ya uzanan geçmişe sahip höyük üzerinde yükselen savunma yapısı kalıntılarıdır. Harçlı moloz taş örgüsüyle inşa edilen duvar izleri, yerleşimin kervan yollarını denetleyen tarihi güvenlik merkezini temsil eder.",
+      "gorsel_arama_terimi": "Kızılhisar Kalesi Serinhisar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yatağan Zanaat Dokusu ve Bıçakçılık Atölyeleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yatağan Baba kültü etrafında Selçuklu döneminde kurulan mahallede, yüzyıllardır örs ve çekiç sesleriyle sürdürülen geleneksel demircilik ve el dövmesi çelik bıçak üretiminin yaşatıldığı kadim zanaat merkezidir.",
+      "gorsel_arama_terimi": "Yatağan Denizli demircilik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Geleneksel Leblebi İmalathaneleri",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçe genelinde nohutların odun ateşiyle ısıtılan özel bakır tavalarda haftalarca dinlendirilerek aşamalı olarak kavrulduğu, Türkiye'nin en köklü kuru yemiş işleme ocaklarını barındıran yaşayan üretim sahasıdır.",
+      "gorsel_arama_terimi": "Serinhisar leblebisi kavurma",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Serinhisar Leblebisi",
+      "aciklama": "Coğrafi işaretli Denizli leblebisinin çekirdeğini oluşturan, nohutların bakır tavalarda özel ısı ve aşamalı bekletme yöntemleriyle kavrulmasıyla üretilen gevrek kuruyemiş."
+    },
+    {
+      "ad": "Biber Tatarı",
+      "aciklama": "Yörede kurutulan yerli kırmızı ve yeşil biberlerin zeytinyağında hızlıca kavrulup sarımsaklı koyu süzme yoğurt üzerine dökülmesiyle hazırlanan sade ve geleneksel meze."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, yüksek rakımın sağladığı serin hava ve açık hava keşifleri için en uygun zamandır.",
+    "ulasim_notu": "Denizli-Antalya kara yolu (D585) üzerinde yer alan ilçeye Denizli Şehirlerarası Otobüs Terminali'nden kalkan minibüslerle gün boyu kolayca ulaşılır.",
+    "kulturel_ipucu": "Yatağan bölgesindeki asırlık demir dövme ocaklarını ziyaret ederken ustaların el işçiliği çelik işleme yöntemleri yakından incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kızılhisar Kalesi Serinhisar",
+    "Yatağan Denizli demircilik",
+    "Serinhisar leblebi tavası",
+    "Serinhisar genel görünüm"
+  ]
+}

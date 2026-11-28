@@ -1,0 +1,63 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Çal",
+  "ilce_slug": "cal",
+  "ilce_qid": "Q272352",
+  "spot": "Büyük Menderes Nehri'nin bereketli havzasında yer alan Çal, köklü bağcılık geleneği, derin kanyonu ve Selçuklu döneminden günümüze ulaşan tarihi ahşap köprüleriyle öne çıkar.",
+  "genel_bakis": "Denizli'nin kuzeydoğusunda, Büyük Menderes Havzası'nın plato düzlüklerinde konumlanan Çal, Antik Çağ'dan bu yana kesintisiz süregelen tarım ve yerleşim kültürüyle bilinir. Yörede Menderes Nehri'nin açtığı derin vadiler ve kanyon oluşumları, sarp kayalık peyzajlar ile bereketli bağ alanlarını bir arada sunar. Tarih boyunca Frigya ve Lidya sınır hatları arasında stratejik bir geçit vazifesi gören ilçe, Selçuklu ve Beylikler döneminde önemli bir Türkmen yerleşim merkezine dönüşmüştür.\n\nİlçenin somut kültürel mirasını asırlık ahşap direkli camiler, tarihi taş ve ahşap köprüler ile kırsal sivil mimarlık örnekleri şekillendirir. Çal Kanyonu ve Hançalar Köprüsü gibi anıtsal noktalar, nehrin coğrafyaya kattığı karakteri açıkça yansıtır. Bölge, binlerce yıllık bağcılık hafızası ve geleneksel pekmez üretimi gibi yerel üretim pratikleriyle Batı Anadolu'nun özgün kırsal kimliğini korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çal Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Büyük Menderes Nehri'nin kalker tabakalarını aşındırmasıyla meydana gelen kanyon, dik kaya duvarları ve tabanındaki yürüyüş parkurlarıyla bölgenin en önemli jeomorfolojik oluşumlarındandır.",
+      "gorsel_arama_terimi": "Çal Kanyonu Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Hançalar Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Büyük Menderes Nehri üzerinde yer alan ve geçmişi Selçuklu dönemine kadar uzanan kesme taş ayaklı tarihi köprü, bölgenin kadim kervan ve geçiş güzergahının önemli bir anıtıdır.",
+      "gorsel_arama_terimi": "Hançalar Köprüsü Çal Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kayı Pazarı Tarihi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel ahşap direkli ve ahşap tavan süslemeli cami mimarisinin yöredeki temsilcilerinden biri olup, dönemin bezeme sanatını ve yerel marangozluk işçiliğini yansıtır.",
+      "gorsel_arama_terimi": "Kayı Pazarı Camii Çal",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Apollon Lairbenos Kutsal Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "Çal ve Bekilli sınırına yakın yüksek bir tepe üzerinde kurulan kutsal alan, Antik Çağ'da yerel tanrı Apollon Lairbenos adına adanmış anıtsal tapınak kalıntılarını ve yazıtları barındırır.",
+      "gorsel_arama_terimi": "Apollon Lairbenos kutsal alanı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çal Pekmezi",
+      "aciklama": "Yörenin geleneksel bağlarında yetiştirilen üzümlerin şıra haline getirilip kaynatılmasıyla üretilen koyu kıvamlı ve doğal pekmez."
+    },
+    {
+      "ad": "Çal Üzümü ve Kuru Üzüm",
+      "aciklama": "Büyük Menderes vadisinin ikliminde olgunlaşan, sofralık ve kurutmalık olarak değerlendirilen ince kabuklu aromatik yöre üzümü."
+    },
+    {
+      "ad": "Kuru Patlıcan Dolması",
+      "aciklama": "Yaz aylarında ipe dizilerek kurutulan yerli patlıcanların baharatlı pirinç harcıyla doldurulup pişirildiği geleneksel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Bağbozumu zamanı olan sonbahar ayları ile kanyon ve nehir çevresinin canlı olduğu ilkbahar dönemi idealdir.",
+    "ulasim_notu": "Denizli il merkezine yaklaşık 65 kilometre mesafede bulunan ilçeye kara yolu ve düzenli ilçe dolmuşlarıyla ulaşılır.",
+    "kulturel_ipucu": "Yörede asırlardır sürdürülen Koyun Atlatma Festivali gibi kadim çobanlık ve Yörük-Türkmen gelenekleri halen yaşatılmaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Çal Kanyonu Denizli",
+    "Hançalar Köprüsü Denizli",
+    "Apollon Lairbenos tapınağı"
+  ]
+}

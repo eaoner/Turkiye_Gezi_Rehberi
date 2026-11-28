@@ -1,0 +1,64 @@
+{
+  "plaka": "20",
+  "il_adi": "Denizli",
+  "ilce_adi": "Merkezefendi",
+  "ilce_slug": "merkezefendi",
+  "ilce_qid": "Q16895027",
+  "spot": "Büyük Menderes Havzası'nın kadim dokuma geleneğini çağdaş kent yaşamı, tematik parklar ve zengin mutfak kültürüyle harmanlayan modern merkez.",
+  "genel_bakis": "Denizli'nin batı kesimini kapsayan Merkezefendi, adını tıp bilgini ve mutasavvıf Merkez Efendi'den alan, kentin en dinamik yerleşim alanlarından biridir. Sanayi ve ticaretin getirdiği canlılığın yanı sıra asırlık dokuma hafızasını yaşatan ilçe, geniş rekreasyon alanları, gölet parkları ve kültürel merkezleriyle öne çıkar. Geniş caddeleri, düzenli yerleşimi ve kentin modern yüzünü yansıtan yapılarıyla ziyaretçilerine ferah bir kentsel ortam sunar.\n\nİlçe genelinde yer alan kültürel duraklar, geleneksel el sanatlarından tıp tarihine uzanan köklü bir geçmişi görünür kılar. Babadağlılar İşhanı gibi ticaret noktaları el dokuması tekstil ürünlerinin üretim ve dağıtım zincirini sergilerken, yeşil alanlar gün boyu dinlenme imkanı tanır. Ege mutfağının zeytinyağlıları ile yöreye has fırın kebaplarının buluştuğu Merkezefendi, Denizli'nin gündelik ritmini ve üretim enerjisini yakından deneyimlemek isteyenler için ideal bir gezi güzergahıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Servergazi Türbesi ve Mesire Alanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Denizli'nin fethinde önemli rol oynayan Selçuklu komutanı Servergazi'ye adanan türbe, çam ormanlarıyla çevrili ferah bir koruluk içinde yer alır. Tarihi manevi atmosferi temiz orman havasıyla birleştiren alan, kentin en köklü ziyaret noktalarındandır.",
+      "gorsel_arama_terimi": "Servergazi Türbesi Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Merkezefendi Geleneksel Tıp Bahçesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Mesir macununun mucidi kabul edilen tıp bilgini Merkez Efendi'nin mirasını yaşatan tematik bahçede yüzlerce çeşit tıbbi ve aromatik bitki yetiştirilmektedir. Bitkilerin geleneksel tedavi yöntemlerindeki kullanımını tanıtan alan, doğa ve sağlık tarihini buluşturur.",
+      "gorsel_arama_terimi": "Merkezefendi Tıp Bahçesi Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ornaz Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güneybatı eteklerinde uzanan vadi; yürüyüş yolları, ahşap köprüler, dinlenme alanları ve içinden geçen berrak su kaynaklarıyla kentin doğal sığınaklarından biridir. Çınar ve çam ağaçları eşliğinde vadi tabanı boyunca keyifli doğa gezileri sunar.",
+      "gorsel_arama_terimi": "Ornaz Vadisi Denizli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Babadağlılar İşhanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Denizli ve Buldan dokuma kültürünün merkezdeki en canlı vitrini olan işhanı; peştamal, bornoz, havlu ve geleneksel pamuklu dokumaların satıldığı onlarca dükkana ev sahipliği yapar. Kentin el sanatları ticaret hafızasını yakından yansıtır.",
+      "gorsel_arama_terimi": "Babadağlılar İşhanı Denizli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Denizli Tandır Kebabı",
+      "aciklama": "Özel tuğla fırınlarda sakız ağacı veya çam odunu ateşiyle asılarak pişirilen kuzu etinin, çatal bıçak kullanılmadan tırnak pide üzerinde sunulduğu tescilli lezzet."
+    },
+    {
+      "ad": "Çaput Aşı",
+      "aciklama": "Asma yaprağı, pirinç ve tereyağı ile hazırlanan, yaprakların doğranarak tencerede pilav kıvamında pişirilmesiyle yapılan Denizli'ye özgü yöresel yemek."
+    },
+    {
+      "ad": "Yen Böreği",
+      "aciklama": "Mısır unu ve buğday unu harmanıyla açılan hamurun arasına kıymalı ve soğanlı iç harç konularak fırınlanan geleneksel bir Ege hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava parkları ve rekreasyon alanlarını ılıman havada gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İlçe merkezine şehirlerarası otobüs terminalinden ve tren garından sık kalkan belediye otobüsleri ve dolmuş hatlarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Dokuma alışverişi yaparken geleneksel tezgahlarda dokunan doğal pamuklu peştamal ve bezlerin dokusunu incelemeyi ihmal etmeyin."
+  },
+  "gorsel_arama_terimleri": [
+    "Servergazi Parkı Denizli",
+    "Ornaz Vadisi Denizli",
+    "Merkezefendi Denizli park",
+    "Babadağlılar İşhanı Denizli"
+  ]
+}

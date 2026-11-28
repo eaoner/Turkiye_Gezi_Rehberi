@@ -1,0 +1,56 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Kozan",
+  "ilce_slug": "kozan",
+  "ilce_qid": "Q1911402",
+  "spot": "Kilikya ovasına tepeden bakan görkemli kalesi, Anavarza Antik Kenti ve narenciye bahçeleriyle Çukurova tarihinin ve kültürünün köklü merkezlerinden biri.",
+  "genel_bakis": "Kozan, Adana'nın kuzeydoğusunda Toros Dağları'nın etekleri ile bereketli Çukurova havzasının kesişim noktasında yer alır. Antik dönemde Sis adıyla anılan ve Kilikya bölgesinin stratejik savunma ile idare merkezlerinden birine dönüşen ilçe, sarp bir tepe üzerine inşa edilmiş kalesi ve çevresindeki köklü yerleşim dokusuyla dikkat çeker.\n\nİlçe sınırları içerisinde bulunan ve UNESCO Dünya Mirası Geçici Listesi'nde yer alan Anavarza Antik Kenti, anıtsal sütunlu caddeleri, kaya kabartmaları ve surlarıyla bölgenin en değerli arkeolojik alanlarındandır. Akdeniz ikliminin getirdiği zengin tarımsal potansiyel, narenciye üretimi ve Toros yaylalarına uzanan yollarıyla Kozan, tarihsel miras ile coğrafi karakteri bir arada sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kozan Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim dik bir kalker kayalığın üzerine kurulan yapı, iki ayrı kale bölümünden oluşur. Çukurova ovasını geniş bir açıyla gören tahkimat, sur duvarları, iç kale sarnıçları ve burçlarıyla bölgenin savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Kozan Castle",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Anavarza Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "UNESCO Dünya Mirası Geçici Listesi'nde yer alan antik yerleşim, anıtsal zafer kapısı, sütunlu ana caddesi, su kemerleri ve sarp kayalık üzerindeki kalesiyle Kilikya ovasının en büyük metropol kalıntılarındandır.",
+      "gorsel_arama_terimi": "Anazarbus",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hoşkadem Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Memlükler döneminde inşa edilen tarihi ibadethane, düzgün kesme taş işçiliği ve dönemin mimari oranlarını yansıtan sade yapısıyla ilçe merkezindeki Osmanlı öncesi eserler arasında yer alır.",
+      "gorsel_arama_terimi": "Hoskadem Camii Kozan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kozan Ciğeri",
+      "aciklama": "Kuzu ciğerinin küçük parçalar halinde şişe dizilip meşe kömürü ateşinde pişirilmesiyle hazırlanır; kimyon, sumaklı soğan ve yeşilliklerle sunulur."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "İnce açılmış sac ekmeğinin içerisine çökelek, kavrulmuş soğan veya tereyağlı iç harç konularak rulo biçiminde sarılan geleneksel hamur işidir."
+    },
+    {
+      "ad": "Kozan Balı",
+      "aciklama": "Toros Dağları eteklerindeki yabani kır çiçekleri ve sedir ormanlarından derlenen, kendine has yoğun aromaya sahip yayla balıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, Çukurova'nın yüksek yaz sıcaklarından kaçınmak ve açık hava ören yerlerini gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Adana kent merkezinden D815 karayolu takip edilerek kuzeydoğu yönünde yaklaşık bir saatlik kara yolu yolculuğuyla ilçeye ulaşılır.",
+    "kulturel_ipucu": "Anavarza Antik Kenti geniş bir araziye yayıldığından yürüyüşe uygun ayakkabı tercih edilmesi ve açık alanda su bulundurulması önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kozan Castle",
+    "Anazarbus",
+    "Hoskadem Camii Kozan"
+  ]
+}

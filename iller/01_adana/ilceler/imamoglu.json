@@ -1,0 +1,56 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "İmamoğlu",
+  "ilce_slug": "imamoglu",
+  "ilce_qid": "Q2082058",
+  "spot": "Çukurova'nın verimli tarım toprakları ile Toroslar'ın etekleri arasında uzanan İmamoğlu, köklü kırsal kültürü ve tarihi geçiş yollarıyla öne çıkar.",
+  "genel_bakis": "Adana kent merkezinin kuzeydoğusunda, Çukurova havzasının yukarı kesiminde konumlanan İmamoğlu; zengin alüvyonlu toprakları, narenciye ve pamuk üretimiyle öne çıkan tarımsal bir yerleşimdir. Bölgenin geçmişi Antik Dönem'deki Kilikya uygarlıklarına kadar uzanmakta, ilçe arazisi Çukurova ile Kozan Dağları arasındaki kadim kervan ve geçiş yollarının üzerinde bulunmaktadır. Tarih boyunca farklı medeniyetlerin iz bıraktığı bu coğrafya, kırsal yaşam geleneğini günümüze taşımaktadır.\n\nİlçenin çevresinde yer alan yükseltiler, vadiler ve akarsu yatakları tipik Akdeniz iklimi ile Toroslar'ın geçiş kuşağı coğrafyasını sergiler. Çukurova düzlüklerinden yükselen tepelerin eteğinde kurulmuş olan ilçe, özellikle bahar aylarında çiçek açan narenciye bahçeleri ve geniş tarlalarıyla pastoral bir kırsal manzara oluşturur. İmamoğlu, yöre halkının yüzyıllardır sürdürdüğü üretim kültürü ve doğayla uyumlu geleneksel yaşam tarzıyla Çukurova'nın sakin dokusunu yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Koyunevi Mozaikli Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "İmamoğlu ilçesi sınırlarında yer alan Koyunevi kırsalında tespit edilen Roma ve Geç Antik Çağ kalıntıları, taban mozaikleri ve mimari taş parçalarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Imamoglu Koyunevi mozaik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çörten Höyüğü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin verimli tarım ovasında yükselen bu kadim yerleşim tepesi, Çukurova'daki Tunç Çağı ve Demir Çağı kırsal yerleşim katmanlarına ışık tutan önemli bir arkeolojik noktadır.",
+      "gorsel_arama_terimi": "Imamoglu Corten hoyuk",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sayca Kırsalı ve Narenciye Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş narenciye bahçeleri, akarsu kolları ve hafif dalgalı tepeleriyle İmamoğlu kırsalının tipik Akdeniz tarım coğrafyasını ve doğal zenginliğini gözler önüne serer.",
+      "gorsel_arama_terimi": "Imamoglu Sayca Adana tarim",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkma ve Börek",
+      "aciklama": "Sac üzerinde taze açılan yufka içerisine çökelek, peynir veya baharatlı soğan harcı konularak rulo şeklinde hazırlanan geleneksel Çukurova kahvaltılığıdır."
+    },
+    {
+      "ad": "Yüksük Çorbası",
+      "aciklama": "El açması mini mantı hamurları, haşlanmış nohut ve et suyunun nane ile tereyağlı salça eşliğinde pişirilmesiyle yapılan yöresel çorbadır."
+    },
+    {
+      "ad": "Analı Kızlı",
+      "aciklama": "İç harçlı büyük köfteler ile irmikli küçük bulgur köftelerinin nohutlu ve etli salçalı ekşili sosla pişirildiği zahmetli bir geleneksel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hava sıcaklıklarının ılıman seyrettiği ve doğanın yeşerdiği en uygun dönemdir.",
+    "ulasim_notu": "Adana merkezinden Kozan istikametine uzanan karayolu üzerinden minibüs veya şahsi araçla rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "İlçe kırsalında devam eden geleneksel salça ve kurutmalık hazırlıkları, yörenin imece kültürünü yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Adana Imamoglu ovasi",
+    "Adana Imamoglu tarim arazileri",
+    "Imamoglu Koyunevi kalintilari"
+  ]
+}

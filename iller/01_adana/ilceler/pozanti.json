@@ -1,0 +1,52 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Pozantı",
+  "ilce_slug": "pozanti",
+  "ilce_qid": "Q1004432",
+  "spot": "Toros Dağları'nın eteklerinde, Akdeniz ile İç Anadolu'yu birbirine bağlayan tarihi geçitler ve serin yaylalar diyarı.",
+  "genel_bakis": "Pozantı, Çukurova havzasını İç Anadolu düzlüklerine bağlayan stratejik Gülek Boğazı'nın kuzey çıkışında, Toros Dağları'nın vadileri arasına kurulmuştur. İlçe, antik çağlardan bu yana orduların, kervanların ve yolcuların Akdeniz kıyılarına ulaşmak için kullandığı en önemli geçit güzergahlarından biri olma özelliğini korur. Çakıt Çayı boyunca uzanan vadi yatağı ve çevresindeki sarp dağ kütleleri, ilçeye karakteristik bir dağ kenti kimliği kazandırmıştır.\n\nYaz aylarında sahil kesiminin yüksek sıcaklıklarından kaçan bölge halkı için serin yaylalarıyla öne çıkan Pozantı, gür çam ormanları, kanyonları ve demiryolu mirasıyla dikkat çeker. Yirminci yüzyılın başlarında inşa edilen ve vadileri viyadüklerle aşan tarihi Bağdat Demiryolu hattı, Belemedik çevresindeki tüneller ve istasyon binalarıyla ilçenin kültürel belleğinde derin izler bırakmıştır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Belemedik Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çakıt Çayı kıyısında yer alan tabiat parkı, asırlık çınar ve çam ağaçlarının yanı sıra tarihi Bağdat Demiryolu'na ait tünel kalıntıları ve taş yapılarıyla doğa ile sanayi mirasını buluşturur.",
+      "gorsel_arama_terimi": "Belemedik Tabiat Parkı Adana",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Anahşa Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Toros geçidini denetlemek amacıyla sarp bir tepe üzerine inşa edilmiş olan Orta Çağ tahkimatı, vadiye hakim konumu ve taş sur kalıntılarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Anahşa Kalesi Pozantı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akçatekir Yaylası",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Toros Dağları'nın serin yamaçlarında yer alan, geleneksel yaylacılık kültürünün sürdürüldüğü ve çam ormanlarıyla çevrili geniş bir dağ yerleşimidir.",
+      "gorsel_arama_terimi": "Akçatekir Yaylası Pozantı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen ince yufka ekmeğinin içine çökelek, peynir veya soğanlı iç harç konularak rulo şeklinde sarılan geleneksel hamur işi."
+    },
+    {
+      "ad": "Yüksük Çorbası",
+      "aciklama": "Küçük mantı taneleri, haşlanmış nohut, nane ve salçalı et suyuyla pişirilen doyurucu yöresel çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve yayla serinliği için ilkbahar sonundan sonbahar ortasına kadar olan dönem en uygun zamandır.",
+    "ulasim_notu": "Adana ve Mersin'i İç Anadolu'ya bağlayan otoyol ve demiryolu güzergahı üzerinde yer alan ilçeye karayolu ve trenle kolayca ulaşılır.",
+    "kulturel_ipucu": "Tarihi Bağdat Demiryolu güzergahındaki taş mimari kalıntıları ve tünelleri görmek için Belemedik çevresinde yürüyüş rotaları takip edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Belemedik Tabiat Parkı",
+    "Pozantı Belemedik",
+    "Akçatekir Yaylası"
+  ]
+}

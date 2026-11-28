@@ -1,0 +1,68 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Seyhan",
+  "ilce_slug": "seyhan",
+  "ilce_qid": "Q524349",
+  "spot": "Seyhan Nehri kıyısında yükselen kadim Roma mirası Taşköprü, Ramazanoğulları döneminin anıtsal camileri ve Saat Kulesi ile Adana'nın tarihi kalbi.",
+  "genel_bakis": "Seyhan, Adana'nın tarihsel çekirdeğini ve kültürel belleğini barındıran merkezi ilçesidir. Seyhan Nehri'nin bereketli havzasında şekillenen yerleşim; Roma, Bizans, Ramazanoğulları Beyliği ve Osmanlı dönemlerinin mimari katmanlarını bir arada sunar. Antik çağlardan bu yana Çukurova'nın can damarı olan bölge, ticaret yollarının kesişiminde yer alması sayesinde köklü bir kentsel miras geliştirmiştir.\n\nİlçenin tarihi dokusu, nehir kıyısındaki anıtsal yapılarla belirginleşir. Roma İmparatorluğu döneminden kalan Taşköprü, Ramazanoğlu Külliyesi ve kentin simgesi haline gelen Büyük Saat Kulesi, Seyhan'ın karakteristik siluetini oluşturur. Geleneksel çarşıları ve anıtsal meydanlarıyla ilçe, kentin yüzyıllardır süregelen sosyal ve ekonomik hareketliliğinin odağıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Taşköprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Seyhan Nehri üzerinde 4. yüzyılda Roma İmparatoru Hadrianus döneminde inşa edilen köprü, dünyanın araç ve yaya trafiğine açık kalmış en eski köprülerinden biridir. Kesme taş mimarisi ve anıtsal kemerleriyle kentin iki yakasını birleştirir.",
+      "gorsel_arama_terimi": "Adana Taşköprü Seyhan",
+      "wikidata_qid": "Q930953"
+    },
+    {
+      "ad": "Büyük Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1882 yılında inşası tamamlanan ve 32 metre yüksekliğiyle Türkiye'nin en yüksek saat kuleleri arasında bulunan yapı, kesme taştan kare prizma gövdesiyle Seyhan'ın tarihi çarşı merkezinde yükselir.",
+      "gorsel_arama_terimi": "Adana Büyük Saat Kulesi",
+      "wikidata_qid": "Q4906326"
+    },
+    {
+      "ad": "Adana Ulu Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "16. yüzyılda Ramazanoğulları Beyliği döneminde inşa edilen cami, Selçuklu, Memlük ve Osmanlı mimari öğelerini sentezleyen çinileri, revaklı avlusu ve taş işçiliğiyle kentin en önemli anıtsal ibadethanesidir.",
+      "gorsel_arama_terimi": "Adana Ulu Camii",
+      "wikidata_qid": "Q7879163"
+    },
+    {
+      "ad": "Ramazanoğlu Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ramazanoğulları Beyliği'nin idare merkezi olarak 15. yüzyılda inşa edilen harem ve selamlık bölümlerinden oluşan konak, Anadolu'daki en eski sivil mimarlık örnekleri arasında yer alır.",
+      "gorsel_arama_terimi": "Ramazanoğlu Konağı Adana",
+      "wikidata_qid": "Q7289417"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Adana Kebabı",
+      "aciklama": "Erkek koyun eti, kuyruk yağı, pul biber ve tuzun zırhla kıyılarak demir şişlerde pişirilmesiyle hazırlanan, lavaş ve közlenmiş sebzelerle sunulan tescilli lezzet."
+    },
+    {
+      "ad": "Şalgam Suyu",
+      "aciklama": "Mor havuç, şalgam turpu, bulgur unu mayası ve tuzun fermantasyonuyla elde edilen, bölgeye özgü geleneksel içecek."
+    },
+    {
+      "ad": "Analı Kızlı",
+      "aciklama": "İçli köfte hamurundan yapılan kıymalı büyük köfteler ile nohut ve küçük hamur toplarının salçalı et suyunda pişirildiği yöresel çorba."
+    },
+    {
+      "ad": "Bici Bici",
+      "aciklama": "Nişasta muhallebisinin rendelenmiş buz, pudra şekeri ve gül suyu şerbeti ile bir araya getirilmesiyle hazırlanan geleneksel Çukurova tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Çukurova yazlarının aşırı sıcak ve nemli geçmesi sebebiyle ziyaret için en elverişli zamanlar sonbahar, kış ve ilkbahar aylarıdır.",
+    "ulasim_notu": "Adana merkezinde bulunan ilçeye şehirlerarası hatlar, demiryolu ve Adana Havalimanı üzerinden kolaylıkla ulaşım sağlanır; tarihi noktalara yürüyerek erişilebilir.",
+    "kulturel_ipucu": "Seyhan kıyısındaki Taşköprü ve tarihi çarşılar çevresinde yürüyüş yaparken geleneksel bakırcılar ve ahşap zanaatkarlarının üretim dokusu gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Adana Taşköprü",
+    "Adana Büyük Saat Kulesi",
+    "Adana Ulu Camii",
+    "Ramazanoğlu Konağı"
+  ]
+}

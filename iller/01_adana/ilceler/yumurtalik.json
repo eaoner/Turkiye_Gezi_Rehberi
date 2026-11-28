@@ -1,0 +1,63 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Yumurtalık",
+  "ilce_slug": "yumurtalik",
+  "ilce_qid": "Q1884223",
+  "spot": "Akdeniz kıyısında antik çağlardan günümüze uzanan liman geçmişi, Orta Çağ kaleleri ve zengin lagün ekosistemiyle öne çıkan sahil ilçesi.",
+  "genel_bakis": "Adana'nın Akdeniz kıyısında yer alan Yumurtalık, antik dönemde Aigeai adıyla bilinen ve Kilikya bölgesinin en işlek deniz ticaret kapılarından biri olan köklü bir yerleşimdir. Roma ve Orta Çağ evrelerinde donanma üssü ile gümrük limanı olarak hizmet veren ilçe, kıyıda yükselen savunma yapılarıyla geçmişin izlerini bugüne taşır. Sahil boyunca uzanan kuleler ve sur kalıntıları, Ceyhan Nehri'nin Akdeniz ile buluştuğu verimli coğrafyada yüzyıllar boyunca süren hareketli deniz ticaretinin tanığıdır.\n\nİlçe coğrafyası yalnızca tarihi mirasıyla değil, Çukurova Deltası'nın önemli bir parçasını oluşturan sulak alanlarıyla da dikkat çeker. Yumurtalık Lagünü Millî Parkı sınırları içinde kalan tatlı ve tuzlu su gölleri, kumullar ve geniş tuzcul bataklıklar, Doğu Akdeniz göç yolu üzerinde bulunan yüzlerce su kuşu için kritik bir beslenme ve üreme sahası sunar. Hem denizel kültürün hem de biyoçeşitliliğin bir arada korunduğu ilçe, Akdeniz kıyı kuşağında sakin bir gezi rotası vadeder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ayas Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik Aigeai Limanı'nı korumak amacıyla inşa edilen ve Orta Çağ'da güçlendirilen kale, ilçe merkezinde sahil boyunca uzanır. Tarihi gümrük ve liman savunmasının ana merkezi konumundadır.",
+      "gorsel_arama_terimi": "Ayas Castle Yumurtalik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kız Kalesi (Deniz Kalesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kıyıdan yaklaşık yüz metre açıkta küçük bir ada üzerine inşa edilen yapı, limana yaklaşan gemilerin kontrolü ve savunulması için kullanılmış bir gözetleme kulesidir.",
+      "gorsel_arama_terimi": "Yumurtalik Kiz Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Süleyman Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kanuni Sultan Süleyman döneminde denizden gelebilecek saldırıları erken haber almak amacıyla inşa edilen sekizgen planlı askeri gözetleme kulesidir.",
+      "gorsel_arama_terimi": "Suleyman Kulesi Yumurtalik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yumurtalık Lagünü Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ceyhan Nehri deltasında yer alan lagün gölleri, kıyı kumulları ve Halep çamı ormanıyla zenginleşen saha; göçmen kuşların ve caretta caretta deniz kaplumbağalarının doğal yaşam alanıdır.",
+      "gorsel_arama_terimi": "Yumurtalik Lagunu Milli Parki",
+      "wikidata_qid": "Q8061141"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Lagos Balığı Buğulama",
+      "aciklama": "Yumurtalık kıyılarından çıkarılan lagos (grida) balığının domates, sarımsak, defne yaprağı ve zeytinyağı ile kısık ateşte pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Mavi Yengeç",
+      "aciklama": "Lagün deltası ve deniz birleşimindeki acı sularda yetişen mavi yengeçlerin haşlanarak veya közlenerek tüketildiği yöresel bir deniz mahsulüdür."
+    },
+    {
+      "ad": "Kaya Koruğu Salatası",
+      "aciklama": "Kıyı kayalıklarında yetişen ekşimsi kaya koruğu otunun haşlanıp sarımsak, limon ve zeytinyağıyla tatlandırılmasıyla sunulan geleneksel meze."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları hem göçmen kuş gözlemi hem de açık alandaki tarihi kalelerin serin havada gezilmesi için en uygun dönemdir.",
+    "ulasim_notu": "Adana il merkezinden yaklaşık kırk beş kilometre uzaklıkta olup Ceyhan üzerinden ayrılan bölünmüş sahil yolu takip edilerek ulaşılır.",
+    "kulturel_ipucu": "Antik çağda tıp tanrısı Asklepios'a adanmış sağlık tapınağıyla ünlenen Aigeai liman kalıntıları ve deniz feneri çevresi gün batımında fotoğraflanabilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ayas Castle Yumurtalik",
+    "Yumurtalik Kiz Kalesi",
+    "Yumurtalik Lagunu Milli Parki"
+  ]
+}

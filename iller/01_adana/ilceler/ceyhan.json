@@ -1,0 +1,57 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Ceyhan",
+  "ilce_slug": "ceyhan",
+  "ilce_qid": "Q2784562",
+  "spot": "Çukurova'nın bereketli topraklarında Ceyhan Nehri boyunca uzanan ilçe, sarp kayalıklar üzerindeki Yılankale ve köklü tarım kültürüyle öne çıkar.",
+  "genel_bakis": "Ceyhan, verimli Çukurova havzasının merkezinde yer alan, içinden geçen nehir ve tarımsal zenginliğiyle şekillenmiş tarihi bir yerleşimdir. İlçe coğrafyası, geniş alüvyal ovalar ile ovaya hakim tepelik alanların buluştuğu stratejik bir noktada kurulmuştur. Antik Kilikya Pedias bölgesinin önemli geçiş hatları üzerinde yer alan Ceyhan, çağlar boyu kervan yollarının ve nehir taşımacılığının kavşak noktalarından biri olmuştur.\n\nİlçenin siluetini taçlandıran Orta Çağ kalesi Yılankale, Şahmeran efsanesiyle anılan mistik geçmişi günümüze taşır. Verimli topraklarında yetişen pamuk, narenciye ve buğday tarımı ilçe kimliğinin temelini oluşturur. Tarihi su yapıları, verimli nehir kıyıları ve geleneksel Çukurova mutfağı, Ceyhan'ın kültürel dokusunu tamamlayan başlıca unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yılankale",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ceyhan Ovası'na hakim sarp bir tepe üzerine inşa edilmiş olan Orta Çağ kalesi, Kilikya Ermeni Krallığı ve Haçlılar dönemine ait etkileyici sur duvarlarına sahiptir. Halk arasında Şahmeran efsanesiyle de ilişkilendirilen yapı, üç katlı savunma mimarisi ve gözetleme kuleleriyle bölgenin en görkemli tahkimatları arasında yer alır.",
+      "gorsel_arama_terimi": "Yılankale Ceyhan Adana",
+      "wikidata_qid": "Q838426"
+    },
+    {
+      "ad": "Kurtkulağı Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Menzil yolu üzerinde 17. yüzyıl Osmanlı döneminde inşa edilmiş olan yapı, kervan ticaretinin güvenliğini sağlamak amacıyla kale-kervansaray mimarisinde tasarlanmıştır. Kalın taş duvarları, kubbeli bölümleri ve tonozlu mimarisiyle günümüze ulaşan önemli bir menzil anıtıdır.",
+      "gorsel_arama_terimi": "Kurtkulağı Kervansarayı Ceyhan",
+      "wikidata_qid": "Q20473950"
+    },
+    {
+      "ad": "Sirkeli Höyüğü ve Muvattalli Kabartması",
+      "kategori": "Antik Kent",
+      "aciklama": "Ceyhan Nehri kıyısında yer alan höyük, Geç Hitit ve Luvi dönemlerine ait önemli bir yerleşimdir. Nehir kenarındaki kaya yüzeyine işlenmiş olan Hitit Kralı II. Muvattalli kabartması, Anadolu'daki en eski tarihli kral kabartmalarından biri olarak kabul edilir.",
+      "gorsel_arama_terimi": "Sirkeli Höyüğü Ceyhan",
+      "wikidata_qid": "Q1747833"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkma",
+      "aciklama": "Taze açılmış sıcak sac ekmeğinin içerisine çökelek, tulum peyniri, soğan ve tereyağlı harç konularak rulo şeklinde sarılan geleneksel Çukurova kahvaltı lezzetidir."
+    },
+    {
+      "ad": "Analı Kızlı Çorbası",
+      "aciklama": "İnce bulgurdan hazırlanan kıymalı büyük köfteler ile ufak köftelerin, nohut ve et suyuyla harmanlandığı, ekşili ve naneli sosla sunulan zengin bir yöresel yemektir."
+    },
+    {
+      "ad": "Bici Bici",
+      "aciklama": "Nişastadan hazırlanan pelteli tabanın buz rendesi, pudra şekeri ve doğal gül suyu şerbetiyle buluşturulduğu, yaz aylarında serinletici geleneksel bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Çukurova yazlarının aşırı sıcak ve nemli olması nedeniyle, tarihi alanları ve nehir kıyısını keşfetmek için ilkbahar (mart-mayıs) ve sonbahar (ekim-kasım) ayları en elverişli dönemdir.",
+    "ulasim_notu": "Adana il merkezine yaklaşık 45 kilometre mesafede bulunan ilçeye D400 karayolu, otoyol bağlantısı veya Adana Otogarı'ndan kalkan düzenli minibüslerle ulaşım sağlanır.",
+    "kulturel_ipucu": "Halk anlatılarında Yılankale ile özdeşleşen Şahmeran masallarını yerel kaynaklardan dinlemek ve nehir kenarındaki tarımsal yaşamı gözlemlemek ilçe kültürünü kavramayı kolaylaştırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Yılankale Ceyhan Adana",
+    "Kurtkulağı Kervansarayı Ceyhan",
+    "Sirkeli Höyüğü Muvattalli",
+    "Ceyhan Nehri köprüsü"
+  ]
+}

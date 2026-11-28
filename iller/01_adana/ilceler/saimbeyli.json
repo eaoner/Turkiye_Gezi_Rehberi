@@ -1,0 +1,51 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Saimbeyli",
+  "ilce_slug": "saimbeyli",
+  "ilce_qid": "Q1017381",
+  "spot": "Doğu Toroslar'ın sarp vadilerinde yükselen tarihi kalesi ve endemik kelebek çeşitliliğiyle öne çıkan dağ yerleşimi.",
+  "genel_bakis": "Adana'nın en kuzeyinde, Doğu Toros Dağları silsilesinin derin vadileri arasında kurulan Saimbeyli, tarih boyunca Çukurova ile İç Anadolu arasındaki dağ geçitlerini kontrol eden stratejik bir savunma noktası olmuştur. Eski adı Badimon veya Haçin olan yerleşim, dik kayalık yamaçlara basamaklar halinde kurulu özgün mimari dokusu ve Orta Çağ kalesiyle dikkat çeker. Dağlık arazi yapısı, bölgenin tarih boyunca korunaklı bir yerleşim olarak kalmasını sağlamıştır.\n\nİlçe coğrafyası, Göksu Çayı ve besleyici kollarının açtığı derin kanyonlar, sedir ve çam ormanlarıyla kaplı yüksek dağ silsilelerinden oluşur. Zengin flora çeşitliliği sayesinde ilçede dünya ölçeğinde önem taşıyan Saimbeyli mavisi kelebeği yaşam alanı bulmuştur. Serin yaylaları, gür suları ve el değmemiş doğasıyla Saimbeyli, tipik bir Akdeniz yüksek dağ karakteri taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Saimbeyli Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim sarp bir kayalığın üzerine inşa edilmiş olan Orta Çağ kalesidir. Kilikya döneminde vadi boyunca uzanan tarihi kervan yolunu denetlemek amacıyla kullanılmıştır.",
+      "gorsel_arama_terimi": "Saimbeyli Kalesi Adana",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Obruk Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Saimbeyli-Feke güzergahında dağlık kayaların arasından dökülen şelale, çevresindeki gür bitki örtüsü ve serin su havzasıyla ilçenin önemli doğal alanlarındandır.",
+      "gorsel_arama_terimi": "Saimbeyli Obruk Şelalesi Adana",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çatak Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek rakımda çam ve sedir ormanlarıyla çevrili olan yayla, serin kaynak suları ve geleneksel yayla yerleşim dokusuyla bölgenin doğa yürüyüşü rotalarındandır.",
+      "gorsel_arama_terimi": "Saimbeyli Çatak Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Saimbeyli Kirazı",
+      "aciklama": "Yüksek rakım ve mikroklima etkisi sayesinde geç olgunlaşan, sert dokusu ve belirgin aromasıyla bilinen tescilli yayla kirazıdır."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sac üzerinde taze pişirilen yufka ekmeğinin içerisine çökelek, tereyağı veya kavrulmuş soğan harcı sarılarak yapılan geleneksel dürüm lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının ulaşıma elverişli ve yayla havasının ılıman olduğu haziran ile eylül ayları arası ziyaret için en uygun dönemdir.",
+    "ulasim_notu": "Kozan ve Feke üzerinden devam eden kıvrımlı dağ kara yolu takip edilerek ilçeye ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin dik yamaçlara kurulmuş tarihi yerleşim dokusu ve taş işçiliği mimari açıdan belirgindir."
+  },
+  "gorsel_arama_terimleri": [
+    "Saimbeyli Kalesi",
+    "Saimbeyli Obruk Şelalesi Adana"
+  ]
+}

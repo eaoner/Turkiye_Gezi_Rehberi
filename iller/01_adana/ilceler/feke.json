@@ -1,0 +1,51 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Feke",
+  "ilce_slug": "feke",
+  "ilce_qid": "Q2525100",
+  "spot": "Toros Dağları'nın sarp yamaçlarında yükselen Feke Kalesi ve Göksu Nehri vadisiyle çevrili dağ yerleşimi.",
+  "genel_bakis": "Adana'nın kuzeyinde, Doğu Toroslar'ın engebeli coğrafyasında kurulan Feke, tarih boyunca Çukurova ile İç Anadolu arasındaki dağ geçitlerini denetleyen stratejik bir noktada yer almıştır. Antik çağlardan itibaren yerleşim gören ilçe, dik kayalıklar üzerine inşa edilmiş tahkimatları ve derin kanyon vadileriyle korunaklı bir topoğrafyaya sahiptir. Tarihi kaynaklarda Vahka adıyla anılan bölge, Orta Çağ boyunca Kilikya bölgesindeki dağ kaleleri ağının kilit savunma merkezlerinden biri olmuştur.\n\nİlçenin doğal omurgasını Göksu Nehri ve çevresindeki dik vadiler şekillendirir. Çam, sedir ve meşe ormanlarıyla kaplı yüksek yaylalar, geleneksel konar-göçer Yörük kültürünün yaşam alanıdır. Karasal dağ ikliminin hissedildiği Feke, sarp dağ silüeti ve vadiler boyunca uzanan patikalarıyla doğa keşifleri için karakteristik bir Akdeniz dağ yerleşimi kimliği sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Feke Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine yakın sarp bir tepe üzerine inşa edilmiş olan kale, Orta Çağ savunma mimarisinin bölgedeki belirgin örneklerindendir. Bizans ve Kilikya dönemlerinde kervan yollarını denetlemek amacıyla kullanılmıştır.",
+      "gorsel_arama_terimi": "Feke Kalesi Adana",
+      "wikidata_qid": "Q1401344"
+    },
+    {
+      "ad": "Göksu Nehri Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Feke sınırlarından geçerek Seyhan Nehri ile birleşen Göksu Nehri, derin kanyonlar ve dik yamaçlar oluşturur. Kıyı boyunca uzanan doğal bitki örtüsü ve su akıntıları yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Feke Göksu Nehri kanyon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tenkerli Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Feke çevresinde yüksek kireçtaşı kayalıklar arasından süzülen akarsuların oluşturduğu kanyon, dik duvarları ve el değmemiş vadi yapısıyla bölgenin sarp jeolojisini yansıtır.",
+      "gorsel_arama_terimi": "Feke kanyon manzarası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen ince yufka ekmeğinin içerisine çökelek, tereyağı veya kavrulmuş soğan harcı konularak sıcak şekilde rulo yapılan geleneksel bir börek türüdür."
+    },
+    {
+      "ad": "Feke Balı",
+      "aciklama": "Toros Dağları'nın yüksek rakımlı yaylalarında ve ormanlık alanlarında yetişen kekik, geven ve kır çiçeklerinden elde edilen aromatik yayla süzme balıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının açık ve yayla havasının ılıman olduğu mayıs ile ekim ayları arasındaki dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Kozan üzerinden kuzeye uzanan kıvrımlı ve rampalı dağ yolu takip edilerek ilçeye kara yolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin yüksek köylerinde geleneksel yaylacılık ve dokuma kültürü halen varlığını sürdürmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Feke Kalesi",
+    "Feke Adana kanyon vadi"
+  ]
+}

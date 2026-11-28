@@ -1,0 +1,52 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Karataş",
+  "ilce_slug": "karatas",
+  "ilce_qid": "Q1966556",
+  "spot": "Çukurova'nın Akdeniz'e açılan kıyısında antik Magarsus mirası, Akyatan Lagünü'nün zengin yaban hayatı ve deniz kültürüyle öne çıkan sahil ilçesi.",
+  "genel_bakis": "Adana'nın güney ucunda, Akdeniz kıyısında yer alan Karataş, Seyhan ve Ceyhan nehirlerinin deltaları arasında kurulmuş köklü bir sahil yerleşimidir. Antik dönemde Kilikya bölgesinin stratejik limanlarından biri olan Magarsus'a ev sahipliği yapan ilçe, yüzyıllar boyunca Akdeniz deniz ticaretinde önemli bir durak olmuştur. Günümüzde geniş kıyı şeridi, balıkçı barınağı ve tarihi kalıntılarıyla Çukurova'nın denize açılan en belirgin kapılarından birini oluşturmaktadır.\n\nİlçenin doğal omurgasını uluslararası öneme sahip sulak alanlardan biri olan Akyatan Lagünü meydana getirir. Zengin flora ve faunaya ev sahipliği yapan lagün, özellikle flamingolar başta olmak üzere yüzlerce göçmen kuş türünün sığınma alanıdır. Geniş kumulları, deniz kaplumbağalarının üreme alanları ve Akdeniz ekosistemi, Karataş'ı Çukurova havzasında tarih ile kıyı coğrafyasının buluştuğu özgün bir odak noktası haline getirmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Magarsus Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "MÖ 5. yüzyıla kadar uzanan geçmişiyle Kilikya'nın önemli liman kenti olan Magarsus, denize bakan yamaçta yer alan antik tiyatrosu, tapınak kalıntıları ve surlarıyla dikkat çeker. Athena Magarsia Tapınağı ile anılan kent, Büyük İskender'in Doğu seferi öncesi kurban sunduğu tarihi alanlar arasındadır.",
+      "gorsel_arama_terimi": "Magarsus Ancient Theatre Karatas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akyatan Lagünü ve Yaban Hayatı Geliştirme Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Seyhan ve Ceyhan nehirlerinin oluşturduğu delta bölgesinde yer alan, uluslararası Ramsar Sözleşmesi ile korunan geniş bir kıyı lagünüdür. Flamingolar ve çok sayıda sukuşu türünün kışlama alanı olmasının yanı sıra deniz kaplumbağalarının yumurtlama sahili olan geniş kumullarıyla korunmaktadır.",
+      "gorsel_arama_terimi": "Akyatan Lagoon Adana",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karataş Tarihi Deniz Feneri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinin burun noktasında denize hakim kayalıklar üzerine inşa edilmiş fener, Akdeniz rotasındaki denizcilere uzun yıllar rehberlik etmiştir. Fener çevresi kıyı jeolojisini ve Akdeniz panoramasını izlemek için önemli bir seyir noktası niteliğindedir.",
+      "gorsel_arama_terimi": "Karatas Deniz Feneri Adana",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karataş Karidesi ve Lagos Balığı",
+      "aciklama": "Akdeniz'in sığ ve besin bakımından zengin kıyılarından çıkarılan lagos balığı ile iri boyuttaki yerel karides, Karataş kıyı mutfağının temel lezzetlerindendir."
+    },
+    {
+      "ad": "Kıyı Usulü Balık Çorbası",
+      "aciklama": "Günün taze beyaz etli deniz balıkları, Akdeniz yeşillikleri ve yöresel baharatlarla hazırlanan geleneksel kıyı çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbahar dönemi; göçmen kuşların gözlemi, antik alan incelemeleri ve kıyı yürüyüşleri için en elverişli iklim koşullarını sunar.",
+    "ulasim_notu": "Adana şehir merkezinden güney yönünde ilerleyen il yolu üzerinden yaklaşık 50 kilometrelik bir yolculukla karayolu vasıtasıyla ilçeye doğrudan ulaşılır.",
+    "kulturel_ipucu": "Akyatan Lagünü ve çevresindeki hassas sulak alanlar ile kaplumbağa kuluçka kumsallarında ekosistemin korunması için belirlenen sınır çizgilerine ve yönlendirmelere özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Magarsus Ancient Theatre Karatas",
+    "Akyatan Lagoon Adana",
+    "Karatas Deniz Feneri Adana"
+  ]
+}

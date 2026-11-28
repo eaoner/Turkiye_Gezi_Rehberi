@@ -1,0 +1,82 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "il_slug": "adana",
+  "il_qid": "Q40549",
+  "bolge": "Akdeniz",
+  "kapak_baslik": "Torosların Gölgesinde Bereketli Çukurova",
+  "kapak_alt_baslik": "Antik Kilikya kaleleri, Roma mirası köprüleri ve asırlık mutfak kültürüyle Akdeniz'in kadim kavşağı",
+  "kapak_gorsel_sorgulari": [
+    "Adana Taskopru",
+    "Varda Koprusu Karaisali",
+    "Anavarza Kalesi Kozan"
+  ],
+  "editoryal_giris": "Seyhan ve Ceyhan nehirlerinin hayat verdiği bereketli Çukurova düzlükleri, binlerce yıl boyunca Kilikya medeniyetlerinin can damarı olmuştur. Toros Dağları'nın heybetli silsilesiyle Akdeniz kıyıları arasında uzanan Adana; Roma döneminden kalan anıtsal taş köprüleri, sarp tepelere kurulu ortaçağ kaleleri ve köklü ticaret yollarıyla şekillenen zengin bir kültürel mirası barındırır.\n\nKentin simgesi olan Taşköprü'den Karaisalı'daki Varda Viyadüğü'ne, Anavarza Antik Kenti'nin sütunlu caddelerinden Belemedik ve Kapıkaya kanyonlarına uzanan coğrafya, hem arkeolojik hem de doğal rotaları bir araya getirir. Ocakbaşı geleneğinin ve yöreye özgü tescilli lezzetlerin odağındaki kent dokusu, tarih boyunca Akdeniz ile Anadolu arasındaki en işlek geçitlerden biri olma özelliğini korumaktadır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Toros Dağları ile Akdeniz arasında yer alan ilde tipik Akdeniz iklimi hakimdir; yazlar sıcak ve kurak, kışlar ılık ve yağışlı geçer.",
+    "en_iyi_mevsim": "İlkbahar (mart-mayıs) ve sonbahar (ekim-kasım) ayları açık hava gezileri için en elverişli dönemdir.",
+    "ulasim_mantigi": "İç hat ve uluslararası hava ulaşımı, demir yolu ve otoyol ağlarıyla Akdeniz ile İç Anadolu'yu birbirine bağlayan merkezi bir aktarma noktasıdır.",
+    "one_cikan_kimlik": [
+      "Kilikya Arkeolojisi",
+      "Kanyonlar ve Vadiler",
+      "Geleneksel Mutfak Kültürü",
+      "Demir Yolu Mirası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Seyhan Kıyısında Tarih ve Kent Merkezi",
+      "duraklar": [
+        "Taşköprü",
+        "Ulu Camii ve Külliyesi",
+        "Ramazanoğlu Konağı",
+        "Büyük Saat Kulesi"
+      ],
+      "aciklama": "Seyhan Nehri üzerindeki Roma dönemi Taşköprü ile başlayan gün, Ramazanoğulları döneminden kalan Ulu Camii ve sivil mimari örneği konakla devam edip kentin simgesi Büyük Saat Kulesi çevresinde tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Toros Geçitleri ve Mühendislik Mirası",
+      "duraklar": [
+        "Varda Köprüsü",
+        "Kapıkaya Kanyonu",
+        "Belemedik Tabiat Parkı"
+      ],
+      "aciklama": "Karaisalı yönüne uzanan güzergahta derin kanyon vadileri ve tarihi Hicaz demir yolu hattının anıtsal köprüsü Varda incelenir; ardından Pozantı'daki Belemedik Vadisi'nde doğa yürüyüşü yapılır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kilikya Kaleleri ve Antik Metropol",
+      "duraklar": [
+        "Yılankale",
+        "Misis Köprüsü",
+        "Anavarza Antik Kenti ve Kalesi"
+      ],
+      "aciklama": "Ceyhan Ovası boyunca uzanan tarihi ticaret rotasında kayalık tepeye kurulu Yılankale, Lokman Hekim efsaneleriyle anılan Misis Köprüsü ve UNESCO Geçici Miras Listesi'ndeki Anavarza ören yeri gezilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Adana Kebabı",
+      "aciklama": "Erkek koyun eti, kuyruk yağı ve pul biberin zırhla kıyılarak demir şişlerde köz ateşinde pişirilmesiyle hazırlanan coğrafi işaretli ana yemek."
+    },
+    {
+      "ad": "Şalgam Suyu",
+      "aciklama": "Mor havuç, çelem turbu ve mayalanmış bulgur ununun su ve tuzla fermantasyonu sonucu elde edilen geleneksel içecek."
+    },
+    {
+      "ad": "Analı Kızlı",
+      "aciklama": "Kıymalı içli köfteler ve minik bulgur köftelerinin nohutlu, etli ve salçalı ekşi sos içerisinde pişirildiği çorba."
+    },
+    {
+      "ad": "Yüksük Çorbası",
+      "aciklama": "El açması minik mantıların nohut, nane ve et suyu eşliğinde kaynatılmasıyla sunulan geleneksel sıcak başlangıç."
+    },
+    {
+      "ad": "Bici Bici",
+      "aciklama": "Pişirilip soğutulmuş nişasta peltesi üzerine rendelenmiş buz, pudra şekeri ve gül suyu ilave edilerek tüketilen serinletici tatlı."
+    }
+  ],
+  "editoryal_not": "Yaz aylarında ova kesiminde sıcaklıklar yüksek seyrettiğinden yaylalar ve kanyon rotaları serinlemek için tercih edilebilir; antik kent ziyaretleri sabahın erken saatlerine planlanmalıdır."
+}

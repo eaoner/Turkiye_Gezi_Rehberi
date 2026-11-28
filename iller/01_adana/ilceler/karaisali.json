@@ -1,0 +1,64 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Karaisalı",
+  "ilce_slug": "karaisali",
+  "ilce_qid": "Q533294",
+  "spot": "Toros Dağları'nın eteklerinde yükselen anıtsal viyadüğü, derin kanyon yarıntıları ve zengin Akdeniz bitki örtüsüyle öne çıkan dağlık ilçe.",
+  "genel_bakis": "Karaisalı, Adana'nın kuzeybatısında, Çukurova düzlüklerinin Toros Dağları'nın engebeli yamaçlarıyla buluştuğu geçiş kuşağında yer alır. Tarih boyunca Kilikya bölgesini İç Anadolu yaylalarına bağlayan stratejik dağ geçitlerine ev sahipliği yapan coğrafya, Roma ve Bizans çağlarından Osmanlı dönemine uzanan köklü bir yerleşim geçmişine sahiptir. Çakıt Çayı'nın dağ kütlelerini derinlemesine yarmasıyla oluşan kanyon morfolojisi ve ormanlık vadiler, ilçenin doğal omurgasını meydana getirir.\n\nYirminci yüzyılın başlarında inşa edilen ve mühendislik tarihi açısından dikkat çeken demir yolu viyadükleri, Karaisalı'nın kültürel mirasında belirgin bir yere sahiptir. Çınar ağaçlarıyla çevrili su kaynakları, derin vadiler boyunca uzanan yürüyüş parkurları ve dağ yamaçlarına kurulu kırsal yerleşimler, ilçenin sakin ve doğayla iç içe karakterini pekiştirir. Tarımsal üretim ve yaylacılık gelenekleri yöre kültürünün canlı kalmasını sağlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Varda Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İstanbul-Bağdat demir yolu hattı kapsamında 1912 yılında kâgir kemerli taş mimariyle inşa edilen 99 metre yüksekliğinde ve 172 metre uzunluğundaki anıtsal viyadük.",
+      "gorsel_arama_terimi": "Varda Köprüsü",
+      "wikidata_qid": "Q2535787"
+    },
+    {
+      "ad": "Kapıkaya Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çakıt Deresi'nin dik kireçtaşı kayalıkları aşındırmasıyla meydana gelen, zakkum ve çınar ağaçları arasında uzanan ahşap yürüyüş parkuruna sahip doğal vadi.",
+      "gorsel_arama_terimi": "Kapıkaya Kanyonu",
+      "wikidata_qid": "Q17508003"
+    },
+    {
+      "ad": "Yerköprü Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çakıt Çayı'nın doğal kireçtaşı oluşumlarının altından akarak oluşturduğu karstik tünel yapısı ve çevresindeki zengin flora örtüsüyle bilinen dinlenme alanı.",
+      "gorsel_arama_terimi": "Karaisalı Yerköprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızıldağ Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Toros Dağları'nın yüksek rakımlı kesimlerinde sedir ve ardıç ağaçlarıyla çevrili, asırlık yaylacılık kültürünün ve geleneksel ahşap mimarinin sürdüğü yayla yerleşimi.",
+      "gorsel_arama_terimi": "Kızıldağ Yaylası Adana",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen ince yufka ekmeğinin içerisine çökelek, peynir veya kavrulmuş soğan harcı konularak rulo şeklinde sarılan geleneksel hamur işi."
+    },
+    {
+      "ad": "Karakovan Balı",
+      "aciklama": "Karaisalı'nın yüksek rakımlı Toros yamaçlarındaki kır çiçekleri ve sedir ağaçlarının florasından üretilen katkısız bal türü."
+    },
+    {
+      "ad": "Közlenmiş Toros Biberi",
+      "aciklama": "Yörenin mineral bakımından zengin topraklarında yetişen etli kırmızı biberlerin közlenerek zeytinyağıyla sunulduğu yöresel tat."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, Toros Dağları'nda yürüyüş yapmak ve kanyon parkurlarını rahatça gezmek için en elverişli iklim şartlarını sunar.",
+    "ulasim_notu": "Adana il merkezine yaklaşık elli kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla veya tarihi demir yolu hattını izleyen tren seferleriyle varılabilir.",
+    "kulturel_ipucu": "Dağ köylerinde dokunan geleneksel el kilimleri ve ahşap oymacılığı ürünleri yerel zanaat kültürünün günümüze ulaşan örnekleridir."
+  },
+  "gorsel_arama_terimleri": [
+    "Varda Köprüsü",
+    "Kapıkaya Kanyonu",
+    "Karaisalı Varda Viaduct",
+    "Kızıldağ Yaylası"
+  ]
+}

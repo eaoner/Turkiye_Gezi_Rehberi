@@ -1,0 +1,52 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Aladağ",
+  "ilce_slug": "aladag",
+  "ilce_qid": "Q911286",
+  "spot": "Toros Dağları'nın eteklerinde kanyonlar, çağlayanlar ve zengin orman dokusuyla şekillenen dağlık bir coğrafya.",
+  "genel_bakis": "Adana'nın kuzeyinde Toros Dağları silsilesi üzerinde yer alan Aladağ, sarp kayalık vadileri, debisi yüksek akarsuları ve zengin çam ormanlarıyla Akdeniz Bölgesi'nin dağlık karakterini yansıtır. Akdeniz iklimi ile karasal iklim arasında geçiş özelliği gösteren ilçe, coğrafi yapısı nedeniyle yaylacılık ve doğa yürüyüşü kültürünün canlı kaldığı yerleşimlerdendir.\n\nİlçe toprakları boyunca uzanan Seyhan Nehri'nin kollarından Çakıt Çayı ve Göksu vadileri, bölgenin jeolojik çeşitliliğini gözler önüne serer. Küp Şelaleleri ve çevresindeki kanyon hatları, dağ ekosistemi içerisindeki özgün fauna ve floraya ev sahipliği yapar. Aladağ, gür orman varlığı ve yüksek irtifalı vadileriyle sakin bir dağ rotası niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Küp Şelaleleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Küp Köyü civarında sıralı biçimde dizilen ve derin bir kanyon tabanında birbirini izleyen göletler ile çağlayanlardan oluşan vadi basamağı.",
+      "gorsel_arama_terimi": "Küp Şelalesi Adana",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aladağlar Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toros Dağları'nın en yüksek zirvelerini, buzul göllerini ve derin boğazlarını içine alan, dağcılık ve ekoturizm açısından kritik koruma sahası.",
+      "gorsel_arama_terimi": "Aladağlar National Park",
+      "wikidata_qid": "Q2829959"
+    },
+    {
+      "ad": "Meydan Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda, sedir ve ardıç ağaçlarıyla çevrili düzlük alanlarıyla öne çıkan geleneksel yayla yerleşimi.",
+      "gorsel_arama_terimi": "Aladağ Meydan Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sac üzerinde pişirilen taze yufka ekmeğinin içerisine yöresel çökelek veya lor peyniri ile soğanlı harç sarılarak hazırlanan dürüm."
+    },
+    {
+      "ad": "Közlenmiş Dağ Alabalığı",
+      "aciklama": "Torosların soğuk kaynak sularında yetiştirilen, odun ateşinde veya közde sade biçimde pişirilen dere balığı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, yüksek irtifada ılıman hava koşulları ve şelalelerin güçlü debisi için en uygun zamandır.",
+    "ulasim_notu": "Adana il merkezinden Kozan veya İmamoğlu karayolu güzergâhı üzerinden kuzeye doğru virajlı dağ yolları takip edilerek ulaşılır.",
+    "kulturel_ipucu": "Dağ köylerinde yaylacılık ve ahşap el sanatları geleneği sürdürülmekte olup, yöresel pazarlarda doğal yayla balı yaygındır."
+  },
+  "gorsel_arama_terimleri": [
+    "Küp Şelalesi Adana",
+    "Aladağlar National Park",
+    "Aladağ Adana"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Sarıçam",
+  "ilce_slug": "saricam",
+  "ilce_qid": "Q1430729",
+  "spot": "Seyhan Baraj Gölü'nün doğu kıyısında çam ormanları, üniversite yerleşkesi ve göl manzaralı seyir rotalarıyla öne çıkan dinamik bir coğrafya.",
+  "genel_bakis": "Adana'nın merkez ilçelerinden Sarıçam, adını bölgeyi çevreleyen gür çam ormanlarından alır. Seyhan Baraj Gölü'nün doğu kıyısında konumlanan ilçe, Çukurova Üniversitesi yerleşkesi, geniş rekreasyon sahaları ve yeni kentsel gelişim alanlarıyla dikkat çeker. Yüzey şekilleri bakımından kuzeye doğru hafif engebeli ormanlık tepelere uzanan ilçe coğrafyası, hem doğa aktiviteleri hem de kentsel yaşam için geniş bir nefes alma alanı sağlar.\n\nTarih boyunca Çukurova'nın tarımsal ve geçiş güzergâhı üzerinde yer alan bölge, günümüzde baraj gölü kıyısındaki doğal yürüyüş hatları, spor tesisleri ve orman koruluklarıyla öne çıkar. Çukurova Üniversitesi Ali Nihat Gökyiğit Botanik Bahçesi gibi bilimsel ve doğal merkezler, bölgenin biyolojik çeşitliliğini yansıtan zengin bir miras sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çukurova Üniversitesi Ali Nihat Gökyiğit Botanik Bahçesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Seyhan Baraj Gölü kıyısında geniş bir alana yayılan botanik bahçesi; Çukurova ve Akdeniz florasına ait yüzlerce odunsu ve otsu bitki türünü barındırır. Bilimsel araştırmaların yanı sıra doğa yürüyüşü ve açık hava eğitimleri için düzenlenmiş koruma alanıdır.",
+      "gorsel_arama_terimi": "Cukurova Universitesi Botanik Bahcesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarıçam Çamlığı ve Doğa Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeye adını veren kızılçam ormanlarının oluşturduğu yeşil kuşak, göl manzaralı dinlenme alanları ve doğal yürüyüş patikaları içerir. Şehir merkezine yakın konumuyla temiz hava ve açık alan aktiviteleri için önemli bir duraktır.",
+      "gorsel_arama_terimi": "Saricam ormani Adana",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Seyhan Baraj Gölü Doğu Yakası Seyir Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Baraj gölünün Sarıçam kıyısında uzanan kıyı şeridi, gün batımı manzarası ve su sporları parkurlarının izlenebildiği geniş seyir noktaları sunar. Göl kıyısı boyunca uzanan patikalar yürüyüş ve fotoğraf meraklıları için uygundur.",
+      "gorsel_arama_terimi": "Seyhan Baraj Golu Adana",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Adana Kebabı",
+      "aciklama": "Zırhla kıyılan kuzu eti ve kuyruk yağının pul biber ve tuzla yoğrulup meşe kömürü ateşinde pişirildiği, lavaş ve közlenmiş sebzelerle sunulan tescilli lezzet."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen ince mayasız yufka ekmeğinin içine çökelek, peynir veya soğanlı iç harç konularak sıcak sarılan geleneksel Çukurova kahvaltı klasiği."
+    },
+    {
+      "ad": "Bici Bici",
+      "aciklama": "Nişasta muhallebisinin rendelenmiş buz, pudra şekeri ve gül suyu şerbetiyle harmanlandığı, sıcak havalarda ferahlatıcı hafif bir tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları göl kenarı aktiviteleri ve doğa yürüyüşleri için ılık hava şartlarıyla en elverişli dönemdir.",
+    "ulasim_notu": "Adana şehir merkezinden düzenli belediye otobüsleri ve minibüslerle botanik bahçesine ve ilçe merkezine kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Üniversite yerleşkesinin botanik bahçesi ve göl kıyısı rotalarında açık hava etkinliklerine katılabilir, bölge florası hakkında bilgi edinebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Seyhan Baraj Golu",
+    "Cukurova Universitesi",
+    "Adana Saricam"
+  ]
+}

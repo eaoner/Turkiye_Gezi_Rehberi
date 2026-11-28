@@ -1,0 +1,56 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Çukurova",
+  "ilce_slug": "cukurova",
+  "ilce_qid": "Q272948",
+  "spot": "Seyhan Baraj Gölü kıyısında uzanan Çukurova, geniş rekreasyon alanları, göl manzaralı seyir koridorları ve çağdaş kentsel planlamasıyla Adana'nın modern yüzünü temsil eder.",
+  "genel_bakis": "Adana'nın kuzeyinde yer alan Çukurova ilçesi, Seyhan Baraj Gölü'nün batı ve kuzey kıyıları boyunca uzanır. Tarihsel olarak kentin modern dönem gelişim aksını oluşturan ilçe, geniş bulvarları, düzenli yerleşim dokusu ve suyla bütünleşen açık hava alanlarıyla öne çıkar. İlçenin kıyı şeridi, kentin su sporları merkezi olarak işlev görürken Çoban Dede Tepesi ve Doğal Park gibi noktalar topoğrafik açıdan ferah seyir imkanları sağlar.\n\nAkdeniz ikliminin belirgin özelliklerini taşıyan ilçe, yıl boyu açık alan etkinliklerine olanak tanır. Göl havzası çevresinde korunan yeşil doku, kentsel peyzaj ile Akdeniz maki formasyonunun kesişiminde yer alır. İlçede yer alan açık hava dinlenme mekanları, Adana'nın köklü mutfak kültürü ve sosyal yaşam ritmiyle modern kentsel yaşamı buluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Seyhan Baraj Gölü Kıyısı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çukurova ilçesinin doğu sınırını çizen Seyhan Baraj Gölü kıyısı, geniş yürüyüş hatları ve su sporları parkurlarıyla dikkat çeker. Durgun su yüzeyi çevresindeki rekreasyon koridoru, göl ekosistemini gözlemleme imkanı sunar.",
+      "gorsel_arama_terimi": "Seyhan Baraj Golu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çoban Dede Türbesi ve Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Seyhan Baraj Gölü'ne hakim yüksek bir tepe üzerinde yer alan türbe ve çevresindeki seyir terasları, ilçenin ve göl havzasının panoramik manzarasını sunan önemli bir coğrafi noktadır.",
+      "gorsel_arama_terimi": "Coban Dede Adana",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çukurova Doğal Park",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinde geniş bir araziye yayılan park, amfi tiyatrosu, yürüyüş yolları ve botanik düzenlemeleriyle kentsel doku içerisinde nefes alan bir açık hava kompleksidir.",
+      "gorsel_arama_terimi": "Cukurova Dogal Park Adana",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Adana Kebabı",
+      "aciklama": "Zırhla kıyılan kuzu eti ve kuyruk yağının pul biber ve tuz ile yoğrulup meşe kömürü ateşinde pişirildiği, kentin tescilli en bilinen lezzetidir."
+    },
+    {
+      "ad": "Bici Bici",
+      "aciklama": "Nişasta muhallebisinin küp şeklinde doğranıp üzerine rendelenmiş buz, pudra şekeri ve gül suyu şerbeti eklenerek sunulduğu geleneksel tatlıdır."
+    },
+    {
+      "ad": "Şalgam Suyu",
+      "aciklama": "Siyah havuç, şalgam turbu ve maya ile fermente edilerek hazırlanan, Adana sofralarının vazgeçilmez ekşi ve tuzlu geleneksel içeceğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki yüksek sıcaklıklar ve nem nedeniyle ziyaret için en uygun dönem sonbahar ve ilkbahar aylarıdır.",
+    "ulasim_notu": "Adana şehir merkezinden ilçe merkezine ve göl kıyısındaki gezi hatlarına belediye otobüsleri ve dolmuş hatlarıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Akşam saatlerinde göl kıyısındaki yürüyüş yollarında vakit geçirmek yerel halkın en yaygın açık hava alışkanlıklarındandır."
+  },
+  "gorsel_arama_terimleri": [
+    "Seyhan Baraj Golu",
+    "Coban Dede Adana",
+    "Cukurova Adana"
+  ]
+}

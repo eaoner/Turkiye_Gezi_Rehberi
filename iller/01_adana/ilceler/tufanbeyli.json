@@ -1,0 +1,52 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Tufanbeyli",
+  "ilce_slug": "tufanbeyli",
+  "ilce_qid": "Q49109651",
+  "spot": "Toroslar'ın yüksek platosunda Hitit ve Roma mirasını barındıran Tufanbeyli, Şar Antik Kenti kalıntıları ve serin yaylalarıyla öne çıkar.",
+  "genel_bakis": "Adana'nın en kuzey ucunda, Toros Dağları'nın engebeli yükseltileri arasında konumlanan Tufanbeyli, Akdeniz ikliminden ziyade karasal dağ ikliminin hüküm sürdüğü yüksek bir plato karakteri taşır. Tarih boyunca Kilikya ile İç Anadolu arasındaki dağ geçitlerini kontrol eden ilçe, zengin orman dokusu, derin vadileri ve serin su kaynaklarıyla çevrilidir. Tarım ve hayvancılığın temel geçim kaynağı olduğu bu dağ yerleşimi, doğallığını koruyan kırsal dokusuyla sakin bir gezi güzergahı sunar.\n\nİlçenin tarihsel omurgasını antik çağda Comana Chryse (Altın Komana) adıyla anılan ve ana tanrıça tapınımıyla ünlenen Şar Antik Kenti oluşturur. Hitit döneminden itibaren kutsal bir merkez kabul edilen bölge, Roma ve Bizans dönemlerinde anıtsal mabetler, kaya mezarları ve amfitiyatro kalıntılarıyla donatılmıştır. Günümüzde modern köy dokusuyla iç içe geçen antik kalıntılar, tarih ve doğa meraklıları için açık hava müzesi niteliğinde bir keşif imkanı sağlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şar Antik Kenti (Comana Chryse)",
+      "kategori": "Antik Kent",
+      "aciklama": "Antik dönemde Kapadokya Krallığı'nın önemli dini merkezlerinden biri olan kentte Roma dönemine ait anıtsal mabet, tiyatro kalıntıları ve kaya mezarları yer alır.",
+      "gorsel_arama_terimi": "Şar Antik Kenti Tufanbeyli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırık Kilise (Roma Senatörü Mezarı)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şar köyü sınırlarında yükselen ve kesme taş mimarisiyle dikkat çeken yapı, Roma dönemine tarihlenen anıtsal bir mezar anıtı niteliğindedir.",
+      "gorsel_arama_terimi": "Kırık Kilise Tufanbeyli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kürebeli Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek rakımı, geniş çayırları ve çevresini saran çam ormanlarıyla doğa yürüyüşü ve yayla gezileri için uygun bir dağlık alandır.",
+      "gorsel_arama_terimi": "Kürebeli Yaylası Tufanbeyli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tufanbeyli Fasulyesi",
+      "aciklama": "Yüksek rakım ve kireçli dağ sularında yetiştirilen, ince kabuklu yapısı ve çabuk pişmesiyle bilinen yöresel kuru fasulye."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen taze yufka ekmeğinin içine çökelek, tereyağı ve kavrulmuş soğan harcı konularak sarılan geleneksel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık coğrafyada kış şartları sert geçtiğinden ziyaret için en elverişli zaman haziran ile eylül ayları arasındaki yaz dönemidir.",
+    "ulasim_notu": "Adana merkezden Kozan ve Saimbeyli güzergahını izleyen dağ yolu üzerinden veya Kayseri yönünden kara yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Şar köyündeki antik kalıntılar yerleşim yerleriyle iç içe bulunduğundan çevreye ve tarihi taş dokuya duyarlı davranılmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Şar Antik Kenti",
+    "Kırık Kilise Tufanbeyli",
+    "Tufanbeyli kanyonu"
+  ]
+}

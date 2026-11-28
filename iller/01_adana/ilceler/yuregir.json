@@ -1,0 +1,63 @@
+{
+  "plaka": "01",
+  "il_adi": "Adana",
+  "ilce_adi": "Yüreğir",
+  "ilce_slug": "yuregir",
+  "ilce_qid": "Q765123",
+  "spot": "Seyhan ve Ceyhan nehirlerinin bereketli deltası üzerinde yükselen Yüreğir, köklü Misis Antik Kenti ve canlı kentsel yaşamıyla öne çıkar.",
+  "genel_bakis": "Yüreğir, Adana kent merkezinin doğu yakasında, Seyhan Nehri'nin suladığı geniş ve verimli Çukurova toprakları üzerinde konumlanır. Tarih boyunca İpek Yolu ve antik ticaret rotalarının kilit kavşak noktalarından biri olan bölge, Hititler, Asurlar, Romalılar ve Ramazanoğulları gibi köklü medeniyetlerin izlerini taşır. İlçe sınırlarında yer alan Misis Antik Kenti ve Lokman Hekim efsanesine konu olan tarihi köprü, yerleşimin binlerce yıllık geçmişini bugüne ulaştırır.\n\nGünümüzde geleneksel tarım havzası niteliğini modern şehir yaşamıyla harmanlayan ilçe, zengin narenciye bahçeleri, nehir kıyısındaki yürüyüş parkurları ve kültürel miras alanlarıyla Adana'nın dinamik merkezlerinden biridir. Kültür turlarının yanı sıra Çukurova'nın zengin mutfak mirasını deneyimlemek isteyenler için de önemli bir geçiş güzergahıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Misis Antik Kenti ve Mozaik Müzesi",
+      "kategori": "Antik Kent",
+      "aciklama": "Geç Roma ve Bizans dönemlerine tarihlenen Misis Antik Kenti, özellikle taban mozaikleriyle tanınır. Nuh'un Gemisi'ne binen hayvanların betimlendiği görkemli mozaik panolar müze alanında sergilenmektedir.",
+      "gorsel_arama_terimi": "Misis Mozaik Müzesi",
+      "wikidata_qid": "Q6018318"
+    },
+    {
+      "ad": "Tarihi Misis Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ceyhan Nehri üzerinde Roma İmparatoru II. Constantius döneminde inşa edilen ve Selçuklu ile Osmanlı devirlerinde onarılan taş köprü, Lokman Hekim ölümsüzlük iksiri efsanesiyle anılır.",
+      "gorsel_arama_terimi": "Misis Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Taşköprü (Doğu Yakası)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Seyhan Nehri üzerinde Roma döneminde Hadrianus tarafından yaptırılan ve kentin iki yakasını bağlayan anıtsal taş köprü, dünyanın araç trafiğine açık kalmış en eski köprülerindendir.",
+      "gorsel_arama_terimi": "Adana Taşköprü Seyhan",
+      "wikidata_qid": "Q167812"
+    },
+    {
+      "ad": "Yüreğir Kültür Parkı ve Seyhan Kıyısı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Seyhan Nehri boyunca uzanan yeşil alanlar, yürüyüş yolları ve dinlenme mekanlarıyla ilçe sakinlerine ve ziyaretçilere nehir manzaralı geniş bir rekreasyon ortamı sağlar.",
+      "gorsel_arama_terimi": "Yüreğir Kültür Parkı Seyhan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Adana Kebabı",
+      "aciklama": "Erkek koyun eti, kuyruk yağı, pul biber ve tuz ile hazırlanan, zırhla çekilip geniş demir şişlerde meşe kömüründe pişirilen coğrafi işaretli geleneksel lezzet."
+    },
+    {
+      "ad": "Yüksük Çorbası",
+      "aciklama": "Küçük mantı hamurları, nohut ve kemik suyu ile pişirilen, nane ve salçalı sosla tatlandırılan doyurucu yöresel çorba."
+    },
+    {
+      "ad": "Bici Bici",
+      "aciklama": "Nişasta peltesi, rendelenmiş buz, pudra şekeri ve gül suyu aromalı şerbetin bir araya gelmesiyle hazırlanan geleneksel Çukurova tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sıcak yaz aylarının geride kaldığı sonbahar ve erken ilkbahar ayları kültür gezileri için en elverişli dönemdir.",
+    "ulasim_notu": "Adana şehir merkezinden belediye otobüsleri ve dolmuş hatlarıyla ilçeye ve tarihi Misis bölgesine kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Misis ziyaretinde mozaik detaylarını incelemek ve Ceyhan Nehri kıyısındaki tarihi köprü çevresini sabah ışığında görmek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Misis Mozaik Müzesi",
+    "Misis Köprüsü Adana",
+    "Adana Taşköprü Seyhan"
+  ]
+}

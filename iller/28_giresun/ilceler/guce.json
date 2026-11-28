@@ -1,0 +1,64 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Güce",
+  "ilce_slug": "guce",
+  "ilce_qid": "Q117528288",
+  "spot": "Harşit Vadisi sırtlarında yükselen Güce, I. Dünya Savaşı siperlerini barındıran Şaban Kalesi, sisli yaylaları ve asırlık kestane ormanlarıyla Karadeniz'in yalın coğrafyasını sunar.",
+  "genel_bakis": "Giresun'un sahil şeridinden yaklaşık on beş kilometre içeride, Doğu Karadeniz Dağları'nın dik yamaçlarına kurulu olan Güce, derin vadiler ve gür orman dokusuyla çevrilidir. İlçe toprakları, Karadeniz kıyı iklimi ile iç kesimlerin dağlık yapısı arasında geçiş kuşağında yer alır. Fındık bahçeleri, kayın ve kestane meşcereleriyle kaplı dik vadiler, Gelevera ve Karaovacık derelerinin oluşturduğu kanyon tabanlarına doğru alçalır. Coğrafi yapının engebeli oluşu, yerleşimlerin vadi yamaçlarına dağınık düzende serpilmesini sağlamış ve geleneksel köy mimarisinin izlerini günümüze taşımıştır.\n\nİlçenin yakın tarihindeki en mühim safha, I. Dünya Savaşı yıllarında Harşit Savunması hattına ev sahipliği yapmış olmasıdır. 1916 ve 1917 yıllarında Rus ilerleyişini durdurmak amacıyla tahkim edilen Şaban Kalesi ve çevresindeki tepeler, askeri siperler ve lojistik kalıntılarla stratejik bir mevzi işlevi görmüştür. Günümüzde Güce, yüksek kesimlerindeki Ağaçbaşı ve Karaovacık gibi geleneksel yaylaları, ahşap serenderleri, otantik taş değirmenleri ve zengin orman örtüsüyle Karadeniz'in korunmuş kırsal mirasını temsil eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şaban Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "I. Dünya Savaşı sırasında Harşit Savunması'nın en kilit gözetleme ve direniş noktalarından biri olan alanda, askerî fırın, su sarnıcı, taş tahkimat duvarları ve siper kalıntıları yer alır.",
+      "gorsel_arama_terimi": "Şaban Kalesi Güce Harşit savunması",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağaçbaşı Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Güce'nin yüksek kuşağında yer alan yayla, ladin ve köknar ormanlarıyla çevrili düzlükleri, geleneksel yayla obaları ve yaz aylarındaki canlı hayvancılık kültürüyle öne çıkar.",
+      "gorsel_arama_terimi": "Ağaçbaşı Yaylası Güce Giresun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karaovacık Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş çayırları ve dereleriyle bilinen yayla alanı, çevresindeki yürüyüş patikaları ve özgün taş-ahşap yayla konutlarıyla Karadeniz yayla pastoral dokusunu yansıtır.",
+      "gorsel_arama_terimi": "Karaovacık Yaylası Giresun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Boynuyoğun Köyü Tarihi Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Doğu Karadeniz ahşap geçme mimarisini taşıyan evleri, tahıl saklama yapıları olan serenderleri ve asırlık patikalarıyla bölgenin kırsal mirasını sergiler.",
+      "gorsel_arama_terimi": "Boynuyoğun Köyü ahşap serender Güce",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Taflan Kavurması",
+      "aciklama": "Tuzlanarak muhafaza edilen karayemiş meyvelerinin çekirdekleri çıkarıldıktan sonra bol soğan ve tereyağında kavrulmasıyla hazırlanan yöresel bir lezzettir."
+    },
+    {
+      "ad": "Fasulye Diblesi",
+      "aciklama": "Taze yeşil fasulye, pirinç ve soğanın kısık ateşte birlikte demlendirilerek pişirilmesiyle yapılan geleneksel Karadeniz tencere yemeğidir."
+    },
+    {
+      "ad": "Isırgan Yemeği",
+      "aciklama": "Taze ısırgan yapraklarının haşlanıp püre haline getirilmesi, mısır unu, sarımsak ve tereyağı ile tatlandırılarak pişirilmesiyle elde edilir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla yollarının ulaşıma tamamen elverişli olduğu, orman örtüsünün canlılığını koruduğu haziran ve eylül ayları arasındaki dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Giresun-Trabzon sahil yolundaki Espiye veya Tirebolu sapağından güneye ayrılan asfalt bağlantı yolu takip edilerek ilçe merkezine ulaşılır; yayla kesimlerine geçişte stabilize yol koşulları bulunur.",
+    "kulturel_ipucu": "Dağlık arazide ve nemli iklimde tahılları nem ve kemirgenlerden korumak için inşa edilen dört veya altı direk üzerindeki ahşap serenderlerin mimari detayları incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Şaban Kalesi Güce Giresun",
+    "Ağaçbaşı Yaylası Giresun",
+    "Karaovacık Yaylası Güce",
+    "Gelevera Vadisi Giresun"
+  ]
+}

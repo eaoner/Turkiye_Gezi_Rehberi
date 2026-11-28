@@ -1,0 +1,64 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Bulancak",
+  "ilce_slug": "bulancak",
+  "ilce_qid": "Q117481270",
+  "spot": "Karadeniz kıyısındaki tarihi iskele geleneği, bereketli fındık bahçeleri ve Paşakonağı Yaylası ile Bulancak, sahil şeridinden dağ eteklerine uzanan zengin bir doğa ve kültür mirası sunar.",
+  "genel_bakis": "Giresun il merkezinin batısında yer alan Bulancak, Karadeniz sahil şeridi boyunca uzanan kıyı bandı ile güneydeki Canik Dağları uzantılarını içine alan engebeli bir topoğrafyaya sahiptir. Tarih boyunca antik çağlardan itibaren kıyı denizciliğinin ve ticari sevkiyatın yapıldığı ilçe, Osmanlı döneminde özellikle fındık, tahıl ve kereste taşımacılığının Karadeniz vapurlarına aktarıldığı kilit bir iskele kasabası olarak öne çıkmıştır. İlçenin simgesi haline gelen tarihi Bulancak İskelesi, bölgenin deniz ticareti ve kıyı kültürü ile kurduğu asırlık bağı belgeleyen en önemli anıtsal simgelerden biridir.\n\nİç kesimlere doğru yükselen vadiler boyunca gür orman dokusu, akarsular ve zengin mera alanlarıyla kaplı yaylalar uzanır. Paşakonağı Yaylası, şelaleleri, çam ormanları ve endemik Karadeniz florası ile ilçenin yayla turizmi potansiyelini simgelerken; köylerde yer alan ahşap camiler ve taş mimari örnekleri yörenin kırsal mimari geleneğini günümüze taşır. Doğu Karadeniz sahil yolu güzergahında yer alan Bulancak, kıyı yerleşiminin dinamizmi ile yayla yaşamının huzurlu atmosferini bir arada barındıran özgün bir Karadeniz rotasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Bulancak İskelesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Türkiye'nin en uzun kıyı iskelelerinden biri olarak inşa edilen yapı, ilçenin deniz ticareti tarihindeki stratejik rolünü simgeler. Karadeniz kıyısına uzanan geniş yürüyüş yolu ile sahil dokusunun merkezinde yer alır.",
+      "gorsel_arama_terimi": "Bulancak İskelesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Paşakonağı Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yaklaşık 1450 metre rakımda yer alan yayla, sarıçam ve ladin ormanları, zengin su kaynakları ve rengarenk dağ gülleriyle çevrilidir. Çavuşlu Şelalesi ve yürüyüş rotalarıyla doğa keşifleri için elverişli bir zemin sunar.",
+      "gorsel_arama_terimi": "Bulancak Paşakonağı Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarayburnu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cumhuriyet dönemi geleneksel Türk-İslam taş mimarisini yansıtan yapı, Selçuklu ve Osmanlı mimari öğelerinden esinlenilerek inşa edilmiştir. İnce taş işçiliği ve anıtsal kubbe yapısıyla Karadeniz kıyı silüetinde belirginleşir.",
+      "gorsel_arama_terimi": "Sarayburnu Camii Bulancak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ahurlu Köyü Tarihi Ahşap Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel çantı tekniğiyle çivi kullanılmadan ahşap kütüklerin birbirine geçirilmesi yöntemiyle inşa edilen yapı, Doğu Karadeniz kırsal ahşap mimarisinin ve zengin kök boyalı tavan süslemelerinin nadide örneklerindendir.",
+      "gorsel_arama_terimi": "Ahurlu Köyü Camii Bulancak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Giresun Kalite Fındık",
+      "aciklama": "Bulancak fındık bahçelerinde geleneksel yöntemlerle yetiştirilen, yüksek yağ oranı ve belirgin aromasıyla coğrafi işaret tesciline sahip fındık çeşitleridir."
+    },
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış taze karalahana yapraklarının pirinç, soğan ve halis köy tereyağı ile harmanlanarak suyunu çekene kadar demlendirilmesiyle pişirilen geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Isırgan Otu Yemeği",
+      "aciklama": "Taze toplanan ısırgan otlarının haşlandıktan sonra mısır unu, tereyağı ve sarımsak ile çırpılarak pürüzsüz bir kıvama getirilmesiyle hazırlanan yöresel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, hem kıyı aktiviteleri hem de yayla rotaları için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "İlçe, Karadeniz Sahil Yolu (D010) üzerinde olup Ordu-Giresun Havalimanı'na ve Giresun il merkezine düzenli minibüs ve otobüs hatlarıyla bağlıdır.",
+    "kulturel_ipucu": "Ağustos ayındaki fındık hasadı dönemi ile yayla şenliklerinde yöre halkının imece geleneklerine ve doğa koruma kurallarına saygı gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bulancak İskelesi",
+    "Sarayburnu Camii Bulancak",
+    "Bulancak Paşakonağı Yaylası",
+    "Bulancak Giresun sahili"
+  ]
+}

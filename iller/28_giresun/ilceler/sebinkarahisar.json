@@ -1,0 +1,63 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Şebinkarahisar",
+  "ilce_slug": "sebinkarahisar",
+  "ilce_qid": "Q1860390",
+  "spot": "Doğu Karadeniz Dağları'nın ardında sarp kayalıkların üzerine kurulu ilçe; görkemli kalesi, kaya manastırı ve köklü sivil mimarisiyle İç Anadolu ile Karadeniz arasındaki tarihi kavşağı temsil eder.",
+  "genel_bakis": "Giresun'un güney kesiminde yer alan Şebinkarahisar, Karadeniz kıyı kuşağının nemli ikliminden iç kesimlerin karasal bozkır iklimine geçiş yaptığı eşikte kuruludur. Kıyı şeridini ardındaki topraklara bağlayan stratejik ticaret yollarını denetleyen ilçe, tarih boyunca Roma, Bizans, Mengücekliler, Selçuklu ve Osmanlı dönemlerinde önemli bir idari ve askeri merkez vasfı taşımıştır. İlçenin merkezinde sarp bir bazalt tepeye kurulan kale, çevresindeki tarihi sokak dokusu ve anıtsal taş binalar kentin geçmişteki gücünü yansıtır.\n\nİlçe coğrafyasının dağlık ve vadilerle yarılan yapısı, kayalara oyulmuş manastır yapılarına ve asırlık taş camilere ev sahipliği yapar. Karadeniz sahilinden Eğribel Geçidi aşılarak ulaşılan ilçe, verimli vadilerinde yetişen kara dutu ve cevizleriyle tarımsal bir kimliğe de sahiptir. Geçmişten kalan ahşap karkaslı konaklar, tarihi çeşmeler ve heybetli kale surları, bölgenin mimari sürekliliğini günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şebinkarahisar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim sarp kayalık bir tepe üzerinde yükselen kale, Roma ve Mengücekli dönemlerinden izler barındırır. Heybetli sur duvarları, iç kale kalıntıları ve sarnıçlarıyla savunma mimarisinin önemli örneklerindendir.",
+      "gorsel_arama_terimi": "Şebinkarahisar Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Meryem Ana Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kayadibi Köyü sınırlarında sarp bir kayalığın içine oyularak inşa edilen manastır kompleksi; şapel, keşiş odaları ve yemekhaneden oluşur. Vadiye bakan konumu ve taş işçiliğiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Şebinkarahisar Meryem Ana Manastırı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Fatih Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fatih Sultan Mehmet'in Otlukbeli Seferi dönüşünde yapılmasını emrettiği rivayet edilen tarihi ibadethane, kesme taş duvarları ve klasik Osmanlı dönemi ahşap çatı işçiliğiyle ilçenin ana anıtsal yapılarındandır.",
+      "gorsel_arama_terimi": "Şebinkarahisar Fatih Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Behramşah Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mengücekli dönemine tarihlenen ve Muzafferüddin Muhammed Behram Şah adına yaptırılan yapı, ilçedeki en eski Türk-İslam eserlerindendir. Yalın taş mimarisi ve tonozlu planıyla öne çıkar.",
+      "gorsel_arama_terimi": "Şebinkarahisar Behramşah Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şebinkarahisar Kara Dutu ve Pestili",
+      "aciklama": "İlçeye özgü coğrafi işaret tescilli kara dutlardan geleneksel yöntemlerle kaynatılarak yapılan pekmez ve dut pestili, yoğun aromasıyla bilinir."
+    },
+    {
+      "ad": "Şebinkarahisar Cevizi",
+      "aciklama": "İnce kabuklu yapısı ve yüksek yağ oranıyla tanınan yöre cevizi, sofralık tüketimin yanı sıra tatlı ve hamur işlerinde yaygın şekilde kullanılır."
+    },
+    {
+      "ad": "Fırın Kurusu",
+      "aciklama": "Taş fırınlarda kurutularak uzun süre dayanması sağlanan sert ve gevrek yapılı geleneksel bir yöresel ekmek çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, yüksek rakımlı dağ yollarında ve sarp kale yamaçlarında rahat gezi imkanı sunar.",
+    "ulasim_notu": "Giresun kıyısından iç kesimlere doğru Eğribel Tüneli güzergahı üzerinden kara yolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi çarşı bölgesindeki taş dükkanlar ile eski mahallelerdeki geleneksel ahşap konaklar yürüyerek keşfedilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Şebinkarahisar Kalesi",
+    "Şebinkarahisar Meryem Ana Manastırı",
+    "Şebinkarahisar genel görünüm"
+  ]
+}

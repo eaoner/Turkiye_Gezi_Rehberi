@@ -1,0 +1,56 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Piraziz",
+  "ilce_slug": "piraziz",
+  "ilce_qid": "Q117598950",
+  "spot": "Giresun'un batı kapısı Piraziz, Karadeniz kıyısındaki yemyeşil fındık bahçeleri, ahşap mimari mirası ve köklü yerel kültürüyle sakin bir sahil ilçesidir.",
+  "genel_bakis": "Giresun il merkezinin batısında, Ordu sınırında konumlanan Piraziz, Doğu Karadeniz sahil şeridinde yer alan köklü bir yerleşim merkezidir. İlçe, kuzeyinde Karadeniz'in serin sularına açılırken güneye doğru yükselen engebeli vadiler ve gür fındık bahçeleriyle çevrilidir. Tarih boyunca bölgedeki önemli beylik yerleşimlerinden biri olan Piraziz, adını yörede yaşamış Şeyh İdris-i Pir Aziz'den almıştır. Karadeniz sahil yolu üzerindeki elverişli konumu ve sahil kasabası niteliği, ilçeye hem huzurlu bir yaşam tarzı hem de zengin bir kırsal peyzaj kazandırmaktadır.\n\nİlçenin mimari dokusu ve kırsal alanları, geleneksel Karadeniz ahşap yapı sanatının izlerini taşır. Karadeniz kıyısı boyunca uzanan kumsalları, vadiler boyunca serpiştirilmiş köyleri ve yaylalara bağlanan doğal yürüyüş hatları, ilçenin coğrafi kimliğini şekillendirir. Fındık tarımı ve kıyı balıkçılığının hayatın merkezinde yer aldığı Piraziz, özgün lezzetleri, samimi kıyı dokusu ve anıtsal kültürel mirasıyla Doğu Karadeniz rotalarının dinlendirici durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şeyh İdris Camii ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçeye adını veren Şeyh İdris adına inşa edilen yapı kompleksi, bölgenin Türk-İslam yerleşim tarihine ışık tutan en önemli inanç ve kültür merkezidir. Ahşap işçiliği ve sade taş mimarisiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Piraziz Seyh Idris Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eğrice Sahili",
+      "kategori": "Doğal Alan",
+      "aciklama": "Piraziz kıyısında Karadeniz'in temiz dalgalarıyla buluşan sahil şeridi, yürüyüş parkurları ve doğal kumsallarıyla ilçe sakinlerinin ve doğaseverlerin açık havada vakit geçirdiği başlıca kıyı alanıdır.",
+      "gorsel_arama_terimi": "Egrice Sahili Piraziz Giresun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gökçeali Köyü Ahşap Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karadeniz'in geleneksel çandı tekniği ve ahşap oymacılığıyla şekillenen tarihi köy camisi, bölgenin yerel mimarlık hafızasını ve ahşap işleme sanatını günümüze taşıyan özgün bir anıtsal örnektir.",
+      "gorsel_arama_terimi": "Gokceali Koyu Camii Piraziz",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Piraziz Köftesi",
+      "aciklama": "Yörenin kaliteli etleriyle hazırlanan, kendine has baharat dengesi ve pişirme tekniğiyle öne çıkan tescilli lezzet."
+    },
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış taze karalahanaların pirinç ve soğanla harmanlanıp tereyağında demlendirilmesiyle pişirilen geleneksel tencere yemeği."
+    },
+    {
+      "ad": "Taflan Kavurması",
+      "aciklama": "Tuzlanarak saklanan taflan meyvelerinin çekirdekleri çıkarıldıktan sonra bol soğan ve mısırözü ya da tereyağında kavrulmasıyla hazırlanan özgün bir Karadeniz tadı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, yeşilin en canlı tonlarını görmek ve kıyı şeridinde keyifli yürüyüşler yapmak için en uygun dönemdir.",
+    "ulasim_notu": "İlçe, Karadeniz Sahil Yolu üzerinde yer alır; Giresun il merkezine ve Ordu-Giresun Havalimanı'na düzenli minibüs ve karayolu seferleriyle çok kısa sürede ulaşılabilir.",
+    "kulturel_ipucu": "Ağustos ayındaki fındık hasadı dönemi, kırsal yaşamın geleneksel imece kültürünü ve canlılığını yakından gözlemlemek için benzersiz bir fırsattır."
+  },
+  "gorsel_arama_terimleri": [
+    "Piraziz Giresun",
+    "Piraziz sahili",
+    "Seyh Idris Camii Piraziz"
+  ]
+}

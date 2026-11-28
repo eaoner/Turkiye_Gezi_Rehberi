@@ -1,0 +1,85 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "il_slug": "giresun",
+  "il_qid": "Q482779",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Mavinin Yeşille Buluştuğu Ada ve Yaylalar Kenti",
+  "kapak_alt_baslik": "Karadeniz'in yaşanabilir adasından dumanlı zirvelerine, fındık bahçelerinden tarihi hisarlarına uzanan rotalar.",
+  "kapak_gorsel_sorgulari": [
+    "Giresun Castle",
+    "Giresun Island",
+    "Kuzalan Waterfall",
+    "Kümbet Plateau"
+  ],
+  "editoryal_giris": "Doğu Karadeniz kıyılarında denize uzanan bir yarımada üzerine kurulan Giresun, mitolojik çağlardan bu yana denizcilerin ve kervanların uğrak noktası olmuştur. Karadeniz'in antik çağlardan izler taşıyan iki adasından birine ev sahipliği yapan kent, dik yamaçlara tırmanan fındık bahçeleri, derin vadileri ve asırlık kalesiyle kıyı şeridinin en köklü yerleşimlerindendir. Zeytinlik Mahallesi'nin koruma altındaki sivil mimari örnekleri, geçmişin ticaret kültürünü ve çok katmanlı kentsel dokusunu bugüne taşır.\n\nKıyıdan güneye doğru yükseldikçe nemli sahil iklimi yerini sisli ormanlara, gürül gürül akan derelere ve geniş yayla düzlüklerine bırakır. Kümbet, Bektaş ve Kulakkaya yaylaları; ahşap mimarisi, zengin florası ve serin havasıyla dağ kültürünün canlı kalmasını sağlar. Kireç taşı oluşumlarının meydana getirdiği turkuaz göletler, dik kanyonlar ve çağlayanlar ise coğrafyanın sunduğu jeolojik çeşitliliği sergiler. Giresun, kıyı kalesinden dağ eteklerine uzanan dengeli yapısıyla doğa ve tarihin iç içe geçtiği bir rota vadeder.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Kuzeyde Karadeniz kıyıları ile güneyde Giresun Dağları arasında yer alır. Kıyı kesiminde bol yağışlı ve ılıman Karadeniz iklimi, iç ve yüksek kesimlerde ise sert kara iklimi özellikleri görülür.",
+    "en_iyi_mevsim": "Kıyı şeridi ve doğa yürüyüşleri için mayıs-ekim dönemi, yaylaların canlı doğasını gözlemlemek için ise haziran ve eylül ayları arası uygundur.",
+    "ulasim_mantigi": "Ordu-Giresun Havalimanı ve Karadeniz Sahil Yolu ana erişim aksıdır. Yayla ve iç ilçe rotaları için Dereli üzerinden güneye uzanan karayolları kullanılır.",
+    "one_cikan_kimlik": [
+      "Karadeniz adası ve kıyı kalesi",
+      "Geniş fındık tarımı havzası",
+      "Kümbet ve Kulakkaya yaylaları",
+      "Zeytinlik Mahallesi taş konakları"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kıyı Mirası ve Tarihi Mahalleler",
+      "duraklar": [
+        "Giresun Kalesi",
+        "Zeytinlik Mahallesi",
+        "Giresun Müzesi",
+        "Giresun Adası"
+      ],
+      "aciklama": "Günün ilk saatlerinde yarımadaya hâkim Giresun Kalesi'nden sahil şeridi seyredilir. Ardından taş konaklarıyla ünlü Zeytinlik Mahallesi ve Gogora Kilisesi yapısında hizmet veren Giresun Müzesi gezilir. Gün, limandan hareket eden teknelerle mitolojik anlatılara konu olan Giresun Adası çevresinde tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Dereli Vadisi ve Doğal Oluşumlar",
+      "duraklar": [
+        "Kuzalan Tabiat Parkı",
+        "Mavi Göl",
+        "Göksu Travertenleri",
+        "Kulakkaya Yaylası"
+      ],
+      "aciklama": "İç kesimlere doğru uzanan vadide Kuzalan Şelalesi ve kalsiyum karbonat birikintileriyle turkuaz renge bürünen Mavi Göl incelenir. Yakın konumdaki Göksu Travertenleri'nin mineral basamakları görüldükten sonra orman içi yollarla geleneksel dokusunu koruyan Kulakkaya Yaylası'na geçilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Doğu Kıyısı ve Hisarlar",
+      "duraklar": [
+        "Tirebolu Kalesi",
+        "Espiye",
+        "Eynesil",
+        "Görele"
+      ],
+      "aciklama": "Kıyı boyunca doğuya ilerlenerek denize hâkim kayalık üzerine kurulu Tirebolu Kalesi ziyaret edilir. Sahil hattında yerel ahşap yapıların ve çay bahçelerinin bulunduğu ilçeler geçilerek yörenin geleneksel müzik ve el sanatları kültürü yerinde incelenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış karalahana, pirinç ve soğanın tereyağında kısık ateşte demlendirilerek pişirilmesiyle hazırlanan temel yöresel lezzettir."
+    },
+    {
+      "ad": "Taflan Kavurması",
+      "aciklama": "Yaz aylarında toplanıp tuzlanan karayemiş meyvelerinin çekirdekleri çıkarılarak bol soğanla kavrulmasıyla elde edilen özgün bir mezedir."
+    },
+    {
+      "ad": "Isırgan Yemeği",
+      "aciklama": "Taze ısırgan otlarının mısır unu, sarımsak ve tereyağı eşliğinde püre kıvamına getirilmesiyle yapılan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Fındıklı Burma Tatlısı",
+      "aciklama": "İnce açılmış hamurun içine yörenin kaliteli fındıklarının bolca serpilip burularak fırınlanması ve şerbetlenmesiyle hazırlanır."
+    },
+    {
+      "ad": "Hamsi Böreği",
+      "aciklama": "Kılçıkları temizlenmiş taze hamsilerin pilav harcıyla birlikte kat kat tepsiye dizilip fırında pişirilmesiyle yapılan bir kış yemeğidir."
+    }
+  ],
+  "editoryal_not": "Giresun'un güneyindeki yayla yollarında mevsimsel sis ve ani hava değişimleri görülebilir. Doğal alanları ziyaret ederken zemin yapısına uygun yürüyüş ayakkabıları seçilmesi ve kıyı şeridinde tekne hareketlerinin hava durumuna göre planlanması tavsiye edilir."
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Yağlıdere",
+  "ilce_slug": "yaglidere",
+  "ilce_qid": "Q117468421",
+  "spot": "Doğu Karadeniz Dağları'nın dik yamaçlarında yer alan Yağlıdere, derin vadisi, yaylaları ve taş köprüleriyle doğa rotası sunar.",
+  "genel_bakis": "Giresun Dağları'nın kuzey yamaçlarından doğup Karadeniz'e ulaşan Yağlıdere Vadisi üzerinde kurulu olan ilçe, sarp coğrafyası ve yoğun orman örtüsüyle tipik bir Doğu Karadeniz yerleşimidir. İlçe merkezinden güneye doğru yükselen vadi tabanı, gür debili dereleri, şelaleleri ve taş kemer köprüleriyle biçimlenir. Yörede fındık tarımı ve hayvancılık temel geçim kaynaklarını oluştururken, geleneksel yaylacılık kültürü yüzyıllardır canlılığını korumaktadır.\n\nİlçenin güney kesiminde yer alan Bada, Gölyanı ve Çakrak gibi yüksek rakımlı yaylalar, bozulmamış ahşap mimarisi ve göletleriyle dikkat çeker. Çakrak bölgesindeki tarihi kemer köprüler ve manastır kalıntıları, vadinin geçmişte sahil ile iç kesimler arasındaki önemli bir geçit güzergâhı olduğunu belgeler. Yağlıdere, doğa yürüyüşü ve fotoğrafçılık için zengin peyzaj çeşitliliği barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gölyanı Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yeşilpınar Köyü sınırlarında bulunan yayla, ortasındaki küçük doğal gölet ve çevresini saran geleneksel ahşap yayla evleriyle bilinir. Tabiat parkı statüsündeki alan zengin ladin ve köknar ormanlarıyla çevrilidir.",
+      "gorsel_arama_terimi": "Gölyanı Yaylası Yağlıdere",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çakrak Kemer Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yağlıdere Deresi üzerindeki tarihi taş işçiliğini yansıtan tek gözlü kemer köprü, geleneksel Karadeniz taş köprü mimarisinin sağlam örneklerinden biridir.",
+      "gorsel_arama_terimi": "Çakrak Köprüsü Yağlıdere",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çakrak Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çakrak Köyü mevkisinde yer alan ve kesme taştan inşa edilmiş olan tarihi mabet, vadideki eski yerleşim dokusunu ve taş işçiliğini gözler önüne serer.",
+      "gorsel_arama_terimi": "Çakrak Kilisesi Yağlıdere",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırkharman Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kırkharman bölgesinde yer alan yapı, 19. yüzyıl taş mimarisini yansıtan duvarları ve kemerli pencereleriyle günümüze ulaşan kalıntılardan biridir.",
+      "gorsel_arama_terimi": "Kırkharman Kilisesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yağlıdere Fındığı",
+      "aciklama": "İlçenin engebe yamaçlarında yetiştirilen yüksek yağ oranına ve dolgun iç yapısına sahip kaliteli tombul fındık."
+    },
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış taze karalahana yapraklarının pirinç ve tereyağı ile harmanlanarak kısık ateşte pişirildiği geleneksel lezzet."
+    },
+    {
+      "ad": "Isırgan Yemeği",
+      "aciklama": "Taze ısırgan otunun haşlanıp mısır unu, sarımsak ve tereyağı ile kaynatılmasıyla hazırlanan yöresel çorba kıvamında yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem yayla yollarının açık olduğu ve gür yeşil dokunun izlenebildiği en uygun zamandır.",
+    "ulasim_notu": "Giresun il merkezinden Espiye yönüne giden sahil yolundan güneye ayrılarak ilçe merkezine asfalt yolla 45 kilometrede ulaşılır.",
+    "kulturel_ipucu": "Yaz aylarında düzenlenen geleneksel yayla şenliklerinde otantik kemençe ezgileri ve yayla göçü gelenekleri sürdürülür."
+  },
+  "gorsel_arama_terimleri": [
+    "Gölyanı Yaylası Yağlıdere",
+    "Çakrak Köprüsü Yağlıdere",
+    "Yağlıdere Giresun"
+  ]
+}

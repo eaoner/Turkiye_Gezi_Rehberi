@@ -1,0 +1,56 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Görele",
+  "ilce_slug": "gorele",
+  "ilce_qid": "Q117530223",
+  "spot": "Doğu Karadeniz kıyısında kemençe geleneği, zengin fındık bahçeleri ve Sis Dağı eteklerine uzanan kültürel mirasıyla öne çıkan sahil ilçesi.",
+  "genel_bakis": "Görele, Karadeniz sahil şeridinde Çanakçı Deresi vadisi ile kıyı dağlarının kesiştiği noktada yer alır. İlçe, Doğu Karadeniz halk müziğinin temel simgesi olan kemençe kültürünün ve icra geleneğinin tarihsel merkezlerinden biridir. Kıyı boyu uzanan yerleşim dokusu, iç kesimlere doğru yükselen dik yamaçlardaki fındık bahçeleri ve gür orman örtüsüyle bütünleşir.\n\nYöre yerleşimi, antik dönemlerden günümüze deniz ticareti ve kıyı taşımacılığı açısından korunaklı koylarıyla önem taşımıştır. İlçenin güneyinde yükselen Aladağ ve Sis Dağı silsilesi, yaylacılık kültürünün canlı kaldığı geniş otlaklar ve yayla yerleşimleri sunar. Görele, özgün ahşap mimari kalıntıları, taş kemer köprüleri ve sahil karakteriyle bölge coğrafyasının belirgin niteliklerini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sis Dağı Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Görele sınırlarının güneyinde, yaklaşık 2180 metre rakımda yer alan yayla, sis bulutlarının oluşturduğu coğrafi manzarası ve geleneksel yaylacılık kültürüyle tanınır. Karadeniz orman kuşağının bittiği dağ çayırları kuşağında geniş bir alan kaplar.",
+      "gorsel_arama_terimi": "Sis Dağı Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Görele Kemençe Anıtı ve Parkı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçenin simgesi olan kemençe kültürünü yaşatmak amacıyla sahil şeridinde konumlandırılan alan, bölgedeki müzik ve el sanatı mirasını yansıtır. İlçenin usta kemençe yapımcıları ve icracılarına adanmış anıtsal bir duraktır.",
+      "gorsel_arama_terimi": "Görele kemençe",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çanakçı Vadisi ve Taş Kemer Köprüler",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Görele iç kesimlerine uzanan vadi boyunca sıralanan geleneksel taş kemer köprüler, Osmanlı dönemi kırsal ulaşım mimarisinin sağlam taş işçiliğini günümüze taşır.",
+      "gorsel_arama_terimi": "Görele tarihi köprü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Görele Pidesi",
+      "aciklama": "İnce açılmış mayalı hamurun yöreye özgü peynir veya kıymayla doldurulup taş fırında pişirilmesiyle hazırlanan tescilli lezzet."
+    },
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış karalahananın pirinç, soğan ve tereyağı ile harmanlanarak kısık ateşte demlendirilmesiyle yapılan geleneksel Karadeniz yemeği."
+    },
+    {
+      "ad": "Taflan Kavurması",
+      "aciklama": "Tuzlanarak saklanan karayemiş meyvelerinin çekirdekleri çıkarıldıktan sonra bol soğan ve tereyağında sotelenmesiyle hazırlanan özgün bir tat."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı kesimi ve yayla yolları için en elverişli dönem, sis ve yağışın görece dengelendiği haziran ile eylül ayları arasıdır.",
+    "ulasim_notu": "İlçe merkezi Karadeniz Sahil Yolu (D010) üzerinde olup Giresun merkezine yaklaşık 60 kilometre mesafededir; yaylalara iç vadi yollarından geçilir.",
+    "kulturel_ipucu": "Bölgede kemençe yapımı hâlâ geleneksel atölyelerde sürdürülmektedir; dut ve ardıç ağacından üretilen el yapımı enstrümanlar yöre kimliğinin ayrılmaz parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sis Dağı Yaylası",
+    "Görele kemençe",
+    "Görele Giresun sahil"
+  ]
+}

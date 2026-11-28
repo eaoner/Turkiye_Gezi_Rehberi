@@ -1,0 +1,64 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Alucra",
+  "ilce_slug": "alucra",
+  "ilce_qid": "Q117468427",
+  "spot": "Kelkit Havzası ile Karadeniz Dağları arasında uzanan Alucra, zengin yaylaları, asırlık türbeleri ve köklü tarihi mirasıyla İç Karadeniz geçiş kuşağının özgün duraklarından biridir.",
+  "genel_bakis": "Giresun'un güneydoğusunda, Karadeniz Bölgesi ile İç Anadolu ve Doğu Anadolu geçiş kuşağında konumlanan Alucra, yüksek dağlar ve engebeli vadilerle çevrili zengin bir coğrafyaya sahiptir. İlçe arazisi, Karadeniz ardı dağ silsilesi ile Kelkit Havzası arasındaki iklimsel geçişi yansıtır; kıyı kuşağının nemli havası yerini burada bozkır etkilerinin ve karasal dinamiklerin belirginleştiği yayla iklimine bırakır. Tarih boyunca Doğu Karadeniz limanlarını İç Anadolu ve İpek Yolu güzergahlarına bağlayan stratejik kervan yollarının üzerinde yer alan bölge, Hititler, Roma, Bizans, Mengücekliler, Selçuklular ve Osmanlı dönemlerine uzanan çok katmanlı bir yerleşim geçmişini muhafaza eder.\n\nİlçenin kırsal dokusunda ahşap ve moloz taş işçiliğinin harmanlandığı sivil mimari örnekleri, tarihi değirmenler ve tepelere konumlanan gözetleme kulelerinin izleri göze çarpar. Seyyid Mahmud Çağırgan Veli gibi manevi şahsiyetlerin türbeleri, Kamışlı Kilisesi kalıntıları ve geniş otlaklara sahip yaylalar, Alucra'nın kültürel kimliğini ve doğa mirasını biçimlendirir. Geleneksel yaylacılık kültürünün halen canlı biçimde sürdüğü ilçe, doğa yürüyüşü rotaları ve dingin vadi manzaralarıyla bölge coğrafyasının özgün karakterini yansıtan sakin bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Seyyid Mahmud Çağırgan Veli Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Boyluca Köyü'nde yer alan türbe, 14. yüzyılda bölgeye yerleşen ve Horasan erenlerinden kabul edilen Seyyid Mahmud Çağırgan Veli'ye atfedilmiştir. Kesme taş mimarisi ve geleneksel hat sanatının izlerini taşıyan yapı, bölgenin İslamlaşma ve imar sürecine tanıklık eden önemli bir inanç merkezidir.",
+      "gorsel_arama_terimi": "Seyyid Mahmud Çağırgan Veli Türbesi Alucra",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kamışlı Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kamışlı Köyü sınırlarında bulunan 19. yüzyıl yapımı Rum Ortodoks kilisesi, kesme ve moloz taş örgülü duvarları ile tonoz örtü sistemiyle dikkat çeker. Yörenin çok kültürlü geçmişini belgeleyen yapı, Karadeniz ardı Hristiyan mimarisinin kırsal ölçekteki taş işçiliğini gözler önüne serer.",
+      "gorsel_arama_terimi": "Kamışlı Kilisesi Alucra",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çakrak Kilisesi ve Kemer Köprüleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tarihi kervan yolu üzerinde yer alan Çakrak mevkiindeki taş kemer köprüler ve kilise kalıntısı, vadileri birbirine bağlayan kadim ulaşım ağının izlerini taşır. Karadeniz taş kemer mimarisini yansıtan köprüler, akarsu yatağının iki yakasını asırlardır birleştirmeye devam eder.",
+      "gorsel_arama_terimi": "Çakrak Köprüsü Alucra",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tohumluk Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Alucra'nın yüksek rakımlı yaylalarından biri olan Tohumluk Yaylası, gür su kaynakları, alpin çayırları ve geniş mera alanlarıyla çevrilidir. Yaz aylarında geleneksel yaylacılık pratiklerinin ve hayvancılık kültürünün kesintisiz devam ettiği önemli bir doğal alandır.",
+      "gorsel_arama_terimi": "Alucra Tohumluk Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Alucra Oğlak Kebabı",
+      "aciklama": "İlçe yaylalarında doğal otlaklarda beslenen oğlakların etinden hazırlanan kebap, özel fırınlarda odun ateşinde ağır ağır pişirilerek kendine has kıvamına ulaştırılır."
+    },
+    {
+      "ad": "Ekmek Aşı",
+      "aciklama": "Kurutulmuş veya bayat köy ekmeklerinin tereyağı, soğan ve yöresel peynir karışımıyla kavrulup et suyuyla ıslatılmasıyla hazırlanan geleneksel bir kış yemeğidir."
+    },
+    {
+      "ad": "Fırın Eriştesi",
+      "aciklama": "Yaz sonunda köy unundan kesilip fırınlarda hafifçe kızartılarak kurutulan, ardından tereyağı ve yayla keş peyniriyle harmanlanan geleneksel makarna çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Haziran ve eylül ayları arasındaki dönem, yaylaların canlandığı ve yol koşullarının en elverişli olduğu ideal zaman dilimidir.",
+    "ulasim_notu": "Giresun il merkezinden Dereli ve Şebinkarahisar güzergahı üzerinden kara yolu ile ulaşım sağlanır; dağ geçitlerinde kış mevsiminde kar tedbiri alınmalıdır.",
+    "kulturel_ipucu": "Köy ve yayla ziyaretlerinde yöre halkının yüzyıllardır sürdürdüğü imece kültürü ve geleneksel konukseverlik adabına özen gösterilmesi tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Alucra Çakrak Köprüsü",
+    "Seyyid Mahmud Çağırgan Veli Türbesi Alucra",
+    "Kamışlı Kilisesi Alucra",
+    "Alucra yaylaları"
+  ]
+}

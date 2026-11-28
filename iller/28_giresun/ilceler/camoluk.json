@@ -1,0 +1,64 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Çamoluk",
+  "ilce_slug": "camoluk",
+  "ilce_qid": "Q117481193",
+  "spot": "Kelkit Vadisi'nin bereketli havzasında konumlanan Çamoluk; köklü taş mimarisi, zengin vadi tabanı, asırlık kök boyalı camisi ve coğrafi işaretli kuru fasulyesiyle Doğu Karadeniz'in iç kuşağındaki özgün duraklardandır.",
+  "genel_bakis": "Giresun il merkezinin güneydoğusunda, Karadeniz Dağları'nın güney yamaçlarında yer alan Çamoluk, Kelkit Çayı'nın şekillendirdiği derin ve korunaklı Mindaval Vadisi boyunca uzanır. Kıyı kesiminin bol yağışlı ve nemli iklimine karşılık, deniz etkisini kesen yüksek dağ silsilesi sebebiyle karasal iklim özelliklerinin ve step bitki örtüsünün ağır bastığı bir geçiş alanıdır. Bölge, tarih boyunca Karadeniz limanlarını İç ve Doğu Anadolu yaylalarına bağlayan doğal geçit güzergahlarından biri olmuş; Hitit, Roma, Doğu Roma, Danişmend, Selçuklu ve Osmanlı dönemleri boyunca stratejik bir vadi yerleşimi kimliğini korumuştur.\n\nİlçenin kırsal dokusunda ahşap hatıllı moloz taş işçiliğiyle biçimlenen geleneksel köy mimarisi, sarp kayalıklar üzerine kurulu gözetleme kaleleri ve Kelkit Çayı yatağındaki yeşil tarım arazileri öne çıkar. Tarihi Kaledere Kalesi'nin gizemli kaya tünelleri ve Sarpkaya Köyü'ndeki Bektaşbey Camii'nin göz alıcı kök boyalı kalem işleri, ilçenin zengin kültür mirasını görünür kılar. Tarımsal üretimin can damarı olan mikroklima vadisi, kendine has aromasıyla tanınan yöre fasulyesine ve yayla balına hayat verirken doğaseverlere de dingin yürüyüş güzergahları sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bektaşbey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sarpkaya Köyü'nde 19. yüzyıl başlarında inşa edilen cami, dış cephesindeki kaba yonu taş örgüsü ve içerisindeki ahşap işçiliğiyle dikkat çeker. Ahşap tavan göbeği, mihrap ve minberinde yer alan bitkisel kök boyalı renkli kalem işi süslemeleri, dönemin taşra ahşap sanatının nitelikli örneklerindendir.",
+      "gorsel_arama_terimi": "Bektaşbey Camii Çamoluk",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kaledere Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kaledere Köyü'ne hakim sarp kayalık tepe üzerinde yükselen kale, antik çağlardan itibaren Kelkit Vadisi'ni denetleyen savunma noktasıdır. Kalıntıları arasında yer alan ve su sarnıcına inen yaklaşık 50 basamaklı dik kaya merdiveni, antik dönem askeri mühendisliğinin izlerini taşır.",
+      "gorsel_arama_terimi": "Kaledere Kalesi Çamoluk",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kelkit Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeyi baştan başa kat eden Kelkit Çayı ve oluşturduğu vadi tabanı, bozkır coğrafyası içinde yeşil bir koridor oluşturur. Akarsu boyunca uzanan kavaklıklar, söğüt ağaçları ve taraçalı tarım alanları, doğa gözlemi ve dingin yürüyüşler için elverişli bir güzergah sunar.",
+      "gorsel_arama_terimi": "Kelkit Çayı Çamoluk",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yenice Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yenice Köyü sınırları içindeki Pınarbaşı Deresi üzerinde bulunan şelale, kayalık yamaçlardan vadi tabanına doğru dökülen doğal su kaynağıdır. Çevresindeki zengin flora ve serin vadi mikroklamasıyla yörenin önemli doğal dinlenme alanlarındandır.",
+      "gorsel_arama_terimi": "Yenice Şelalesi Çamoluk",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çamoluk Şeker Kuru Fasulyesi",
+      "aciklama": "Kelkit Vadisi'nin mikroklima alanında ve alüvyal topraklarında yetişen coğrafi işaretli fasulye; yuvarlak taneli yapısı, ince kabuğu ve pişerken kabuk atmayan kıvamıyla bilinir."
+    },
+    {
+      "ad": "Çamoluk Balı",
+      "aciklama": "İlçenin yüksek rakımlı yaylalarında ve zengin kekik meralarında üretilen, kendine has koyu kıvamı ve çiçek aromasıyla öne çıkan geleneksel yayla balıdır."
+    },
+    {
+      "ad": "Gendime Çorbası",
+      "aciklama": "Yarma buğday, nohut ve yoğurdun ağır ateşte pişirilip üzerine tereyağında kızdırılmış kuru nane gezdirilmesiyle hazırlanan besleyici bir yöre çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Vadi tabanında tarımsal hareketliliğin yoğunlaştığı, yaylaların canlandığı ve doğa yürüyüşü için ılık hava şartlarının sürdüğü mayıs ile ekim ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Giresun il merkezine Şebinkarahisar ve Alucra güzergahı üzerinden kara yolu ile ulaşılır; Erzincan-Sivas kara yolu bağlantısı üzerinden Kelkit Vadisi boyunca da erişim mümkündür.",
+    "kulturel_ipucu": "Tarihi Mindaval Vadisi geleneğini sürdüren köylerde taş değirmen kültürünü, geleneksel tarımsal hasat yöntemlerini ve yerel ahşap yapı ustalıklarını yakından gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Bektaşbey Camii Çamoluk",
+    "Kaledere Kalesi Çamoluk",
+    "Kelkit Çayı Çamoluk",
+    "Yenice Şelalesi Çamoluk"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Dereli",
+  "ilce_slug": "dereli",
+  "ilce_qid": "Q49102787",
+  "spot": "Doğu Karadeniz Dağları'nın eteklerinde uzanan Dereli, yemyeşil vadileri, berrak dereleri, travertenleri ve köklü yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Giresun'un güney kesiminde, Aksu Vadisi boyunca yer alan Dereli, Karadeniz kıyı şeridinden iç kesimlere ve yaylalara geçiş noktasında bulunur. Yüksek dağ silsileleri, gür ladin ve köknar ormanları ile derin vadilerin şekillendirdiği ilçe coğrafyası, zengin bir biyolojik çeşitliliğe ev sahipliği yapar. Tarihsel süreçte önemli bir kervan ve yaylacılık güzergâhı olan bölge, geleneksel yaşam biçimini ve ahşap yayla mimarisini günümüze kadar korumuştur.\n\nİlçe toprakları, Doğu Karadeniz'in en bilinen yaylalarından Kümbet ve Kulakkaya'nın yanı sıra soda gölleri, traverten oluşumları ve şelaleler gibi nadir jeolojik zenginlikleri barındırır. Serin dağ havası, trekking rotaları ve zengin flora yapısıyla doğa keşifleri için elverişli bir zemin sunan Dereli, doğayla baş başa vakit geçirmek ve geleneksel yayla ritüellerine tanıklık etmek isteyenler için bölgenin önemli merkezlerindendir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kuzalan Tabiat Parkı ve Mavi Göl",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kireç taşları arasından süzülen kaynak sularının oluşturduğu turkuaz renkli göletler, travertenler ve kademeli şelalelerden meydana gelen tabiat koruma alanıdır.",
+      "gorsel_arama_terimi": "Kuzalan Şelalesi Mavi Göl Dereli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göksu Travertenleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Mineralli maden sularının oluşturduğu basamaklı teraslar ve turkuaz renkli doğal havuzlardan oluşan jeolojik alandır.",
+      "gorsel_arama_terimi": "Göksu Travertenleri Dereli Giresun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kümbet Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş çayırları, ladin ormanları ve geleneksel yayla şenlikleriyle tanınan, deniz seviyesinden yaklaşık bin yedi yüz metre yükseklikteki yayla yerleşimidir.",
+      "gorsel_arama_terimi": "Kümbet Yaylası Dereli Giresun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kulakkaya Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanlarıyla çevrili ferah vadisi ve geleneksel yayla mimarisine sahip yerleşimiyle bilinen önemli mesire ve doğa yürüyüşü alanıdır.",
+      "gorsel_arama_terimi": "Kulakkaya Yaylası Giresun",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce doğranmış taze karalahana yapraklarının pirinç, soğan ve tereyağı ile kavrulmasıyla hazırlanan geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Taflan Kavurması",
+      "aciklama": "Yöreye özgü karayemiş meyvelerinin tuzlanarak saklanması, ardından tereyağında soğanla kavrulmasıyla sunulan lezzettir."
+    },
+    {
+      "ad": "Isırgan Otu Yemeği",
+      "aciklama": "Taze ısırgan yapraklarının mısır unu, sarımsak ve tereyağı eşliğinde pişirilerek püre kıvamına getirilmesiyle yapılan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve yayla ziyaretleri için mayıs ayı sonundan ekim ayı başına kadar olan dönem en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Giresun il merkezinden güneye doğru uzanan asfalt bağlantı yolu takip edilerek ilçeye ve yaylalara toplu taşıma veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yaz aylarında düzenlenen asırlık yayla şenliklerine katılmak, yöresel kemençe ezgilerini dinlemek ve mısır ekmeğini tatmak önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kuzalan Tabiat Parkı Giresun",
+    "Kümbet Yaylası Dereli",
+    "Mavi Göl Dereli Giresun"
+  ]
+}

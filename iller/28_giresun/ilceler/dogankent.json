@@ -1,0 +1,63 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Doğankent",
+  "ilce_slug": "dogankent",
+  "ilce_qid": "Q117528168",
+  "spot": "Doğu Karadeniz Dağları ile Harşit Vadisi'nin kesişiminde yer alan Doğankent, sarp coğrafyası, tarihi kale kalıntıları ve yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Giresun ilinin doğu kesiminde yer alan Doğankent, Karadeniz kıyısını iç bölgelere bağlayan kadim Harşit Vadisi güzergâhında kurulmuştur. Dik dağ yamaçları, gür orman örtüsü ve derin kanyon vadileriyle şekillenen ilçe arazisi, Doğu Karadeniz'in zorlu ve engebeli coğrafi karakterini yansıtır. Tarih boyunca sahilden iç kesimlere uzanan stratejik geçit yollarını denetleyen ilçe, bölgeye yerleşen Çepni Türklerinin kültürel izlerini taşımaktadır.\n\nİlçe ekonomisi ve günlük yaşamı büyük ölçüde fındık tarımı, hayvancılık ve ormancılık faaliyetlerine dayanır. Vadinin tabanında akan Harşit Çayı çevresinde sıralanan yerleşimler, yüksek kesimlerde yerini zengin su kaynaklarına sahip yaylalara bırakır. Bölge, el değmemiş dağ köyleri, geleneksel ahşap mimari kalıntıları, vadilere hâkim gözetleme noktaları ve doğa yürüyüşü rotalarıyla Karadeniz'in iç vadilerini keşfetmek isteyenler için özgün bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dandu Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Süttaşı Mahallesi sınırlarında, Harşit Vadisi'ne hâkim yüksek bir kaya kütlesi üzerinde yer alan savunma yapısıdır. Vadi boyunca uzanan tarihi kervan ve ticaret yolunun güvenliğini sağlamak amacıyla inşa edilen kaleden günümüze sur duvarı ve gözetleme kulesi kalıntıları ulaşmıştır.",
+      "gorsel_arama_terimi": "Dandu Kalesi Doğankent",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Harşit Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tirebolu kıyılarından Gümüşhane dağlarına uzanan ve Doğankent'in içerisinden geçen derin kanyon vadisidir. Harşit Çayı'nın şekillendirdiği dik kayalık yamaçlar, zengin vadi ormanları ve nehir ekosistemiyle bölgenin temel coğrafi omurgasını oluşturur.",
+      "gorsel_arama_terimi": "Harşit Vadisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çatalağaç Şelaleleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Doğankent'in güney yamaçlarında bulunan Çatalağaç Köyü sınırlarında, sık kestane ve kayın ormanları arasından basamaklar halinde dökülen doğal su kaynaklarıdır. Doğa yürüyüşü ve fotoğraf çalışmaları için elverişli bir rota sunar.",
+      "gorsel_arama_terimi": "Doğankent şelale Çatalağaç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağaçbaşı Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin yüksek dağ kuşağında konumlanan, geniş otlakları ve geleneksel yayla yerleşim dokusuyla tanınan yayladır. Yaz aylarında hayvan otlatma geleneğinin sürdüğü yayla, geniş vadi manzaraları ve dağ yürüyüşü patikaları barındırır.",
+      "gorsel_arama_terimi": "Ağaçbaşı Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce doğranmış taze karalahana yapraklarının pirinç veya bulgurla harmanlanıp tereyağında kavrulmuş soğanla demlendirilerek pişirildiği yöresel yemektir."
+    },
+    {
+      "ad": "Fasulye Turşusu Kavurması",
+      "aciklama": "Geleneksel yöntemle kurulan yeşil fasulye turşusunun tuzu alınıp bol kuru soğan ve tereyağında kavrulmasıyla hazırlanan sıcak lezzettir."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Taş değirmende öğütülen yerel sarı mısır ununun su ve tuzla yoğrularak fırın tepsisinde veya sacda pişirildiği, bölge sofralarının temel ekmeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve yayla ziyaretleri için mayıs sonundan ekim başına kadar olan dönem en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Giresun sahil yolundan Tirebolu üzerinden güneye ayrılan Harşit Vadisi kara yolu takip edilerek yaklaşık 35 kilometrede ulaşılır.",
+    "kulturel_ipucu": "Yüksek yaylalarda süregelen yüzyıllık yaylacılık göçü ve imece usulü fındık hasadı gelenekleri yerel yaşamın temelini oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Harşit Vadisi",
+    "Dandu Kalesi",
+    "Doğankent Harşit Çayı"
+  ]
+}

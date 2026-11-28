@@ -1,0 +1,56 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Tirebolu",
+  "ilce_slug": "tirebolu",
+  "ilce_qid": "Q49109527",
+  "spot": "Karadeniz kıyısındaki dik kayalıklar üzerine kurulu kalesi, tarihi ahşap konakları ve Harşit Vadisi manzarasıyla öne çıkan sahil ilçesi.",
+  "genel_bakis": "Tirebolu, Doğu Karadeniz sahil şeridinde Karadeniz ile Harşit Çayı'nın buluştuğu noktada konumlanan köklü bir yerleşim merkezidir. Antik çağlarda Tripolis adıyla bilinen ilçe, denizden yükselen doğal kaya kütleleri üzerine inşa edilmiş savunma yapılarıyla tarih boyunca stratejik bir liman işlevi görmüştür. Harşit Vadisi boyunca iç kesimlere uzanan ticaret hatlarının kapısı niteliğindeki sahil yerleşimi, topoğrafyaya uyum sağlayan geleneksel mimari dokusunu ve sokak dokusunu büyük ölçüde muhafaza etmiştir.\n\nİlçenin kıyı şeridinde uzanan tarihi mahalleleri, dar taş döşeli sokakları ve ahşap karkaslı Osmanlı dönemi konakları bölgenin denizcilik geçmişini yansıtır. Yüksek yamaçları kaplayan fındık bahçeleri ve çay tarımı, ilçenin coğrafi peyzajının ayrılmaz bir parçasıdır. Kıyı boyunca uzanan plaj alanları, Harşit Çayı'nın getirdiği alüvyonlarla şekillenen sahil şeridi ve asırlık kalesiyle Tirebolu, Karadeniz kültür havzasının karakteristik kıyı yerleşimlerinden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tirebolu Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Denize doğru uzanan doğal bir yarımada ve yüksek kayalık kütle üzerinde yer alan kale, kentin simgesel yapısıdır. Surları ve gözetleme noktalarıyla Karadeniz kıyı hattını panoramik açıyla kontrol eden yapı, köklü bir savunma geçmişine tanıklık eder.",
+      "gorsel_arama_terimi": "Tirebolu Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeniköy Tarihi Konakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Doğu Karadeniz sivil mimarisini yansıtan ahşap ve taş işçilikli tarihi evler, dar sokaklar boyunca sıralanır. Yamaç yerleşimine uyum sağlayan konaklar bölgenin geçmişteki kentsel yaşam kültürünü belgeler.",
+      "gorsel_arama_terimi": "Tirebolu Yeniköy tarihi evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Harşit Vadisi ve Çayı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gümüşhane dağlarından doğarak Tirebolu sahilinden denize dökülen akarsu havzası, derin kanyonları ve zengin bitki örtüsüyle iç kesimlere doğal bir geçit oluşturur. Vadi, tarihi İpek Yolu bağlantıları açısından da değer taşır.",
+      "gorsel_arama_terimi": "Harşit Vadisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış karalahanaların pirinç, soğan ve tereyağı ile kavrularak pişirildiği yöreye özgü geleneksel bir tencere yemeğidir."
+    },
+    {
+      "ad": "Taflan Kavurması",
+      "aciklama": "Karadeniz karayemişinin (taflan) çekirdekleri çıkarılarak tuzlanmış meyvelerinin bol soğan ve tereyağında kavrulmasıyla hazırlanan özgün bir tattır."
+    },
+    {
+      "ad": "Isırgan Yemeği",
+      "aciklama": "Taze ısırgan otlarının haşlanıp mısır unu, sarımsak ve tereyağı ile harmanlanarak püre kıvamında pişirilmesiyle yapılan yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, yağışların nispeten dengelendiği ve kıyı yürüyüşleri için en uygun hava koşullarının oluştuğu zamandır.",
+    "ulasim_notu": "İlçe, Karadeniz Sahil Yolu üzerinde yer aldığından Giresun ve Trabzon yönünden düzenli karayolu seferleriyle kolaylıkla ulaşılabilir durumdadır.",
+    "kulturel_ipucu": "İlçe çay üretim sahası sınırında yer aldığından geleneksel çay kültürü ve fındık hasat dönemi yaşam biçiminin merkezindedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tirebolu Kalesi",
+    "Tirebolu genel görünüm",
+    "Harşit Vadisi"
+  ]
+}

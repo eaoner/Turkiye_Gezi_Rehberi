@@ -1,0 +1,56 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Espiye",
+  "ilce_slug": "espiye",
+  "ilce_qid": "Q117528782",
+  "spot": "Doğu Karadeniz sahilinde yükselen Andoz Kalesi, yemyeşil vadi tabanları ve fındık bahçeleriyle çevrili Espiye, köklü madencilik ve denizcilik geçmişiyle öne çıkan bir sahil ilçesidir.",
+  "genel_bakis": "Espiye, Karadeniz kıyı şeridi ile iç kesimlerde yükselen engebeli dağ yamaçları arasında konumlanan, zengin flora ve derin vadilerle şekillenmiş bir yerleşimdir. Tarih boyunca bakır ve gümüş madenciliğiyle bölge ticaretinde stratejik bir nokta teşkil eden ilçe, Gelevera Deresi ve Yağlıdere vadilerinin oluşturduğu verimli havzada kuruludur. Dik yamaçları kaplayan fındık bahçeleri ve gür orman dokusu, ilçenin coğrafi karakterini ve geleneksel kırsal yaşam biçimini belirler.\n\nİlçenin geçmişi antik çağlara ve Ceneviz deniz ticaretine kadar uzanmaktadır. Yağlıdere ile Gelevera Dereleri arasında denize hâkim bir burun üzerinde yükselen Andoz Kalesi, bölgedeki deniz ve vadi trafiğini korumak amacıyla inşa edilmiş en belirgin anıtsal simgedir. Kıyı hattındaki balıkçılık kültürü ve iç kesimlerdeki yaylacılık gelenekleri, Espiye'nin özgün Doğu Karadeniz dokusunu canlı tutmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Andoz Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gelevera Deresi'nin denize döküldüğü noktaya hâkim, yüksek kayalık bir tepe üzerinde yer alan savunma yapısıdır. Antik çağlardan itibaren vadi ticaret yolunu ve kıyı şeridini gözetlemek üzere kullanılan kale, taş duvar işçiliği ve panoramik kıyı manzarasıyla ilçenin en önemli tarihi simgesidir.",
+      "gorsel_arama_terimi": "Espiye Andoz Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gelevera Deresi Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Espiye'nin iç kesimlerinden doğarak Karadeniz'e dökülen Gelevera Deresi boyunca uzanan vadi, zengin gür orman örtüsü, şelaleler ve dik kanyon geçitleriyle bezenmiştir. Doğa yürüyüşü ve vadi fotoğrafçılığı açısından ilçe coğrafyasının en karakteristik doğal güzergâhıdır.",
+      "gorsel_arama_terimi": "Gelevera Deresi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yedi Değirmenler Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gelevera Vadisi havzasında koruma altında bulunan tabiat alanı, dere yatağı üzerine kurulu tarihi su değirmenleri, karstik mağara oluşumları, şelaleler ve endemik bitki örtüsüyle dikkat çeker. Doğal miras ile geleneksel kırsal üretim yapılarını bir arada barındırır.",
+      "gorsel_arama_terimi": "Yedi Değirmenler Tabiat Parkı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce doğranmış taze karalahana yapraklarının pirinç, soğan ve tereyağı ile harmanlanarak kısık ateşte demlendirilmesiyle hazırlanan klasik Doğu Karadeniz yemeğidir."
+    },
+    {
+      "ad": "Taflan Kavurması",
+      "aciklama": "Tuzlanarak muhafaza edilen karayemiş (taflan) meyvesinin çekirdekleri çıkarıldıktan sonra bol kuru soğan ve mısırözü veya tereyağında hafifçe sotelenmesiyle yapılan özgün bir lezzettir."
+    },
+    {
+      "ad": "Fındıklı Burma Tatlısı",
+      "aciklama": "İlçenin en değerli tarımsal ürünü olan taze Giresun fındığının bolca kullanıldığı, ince açılmış yufkaların oklavada büzülmesi ve şerbetlenmesiyle hazırlanan geleneksel tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, vadi içi yürüyüşler ve yeşil doğanın gözlemlenmesi için en uygun dönemdir.",
+    "ulasim_notu": "İlçe, Karadeniz Sahil Yolu üzerinde yer almakta olup Giresun ve Trabzon yönünden düzenli karayolu seferleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Ağustos ayında fındık hasadı ve yaz boyu süren geleneksel yayla göçleri, ilçenin yerel kültürünü gözlemlemek için en önemli dönemlerdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Espiye Andoz Kalesi",
+    "Gelevera Deresi",
+    "Yedi Değirmenler Tabiat Parkı"
+  ]
+}

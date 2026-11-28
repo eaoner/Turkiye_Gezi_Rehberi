@@ -1,0 +1,63 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Keşap",
+  "ilce_slug": "kesap",
+  "ilce_qid": "Q49105439",
+  "spot": "Karadeniz kıyısından fındık bahçeleriyle kaplı yamaçlara uzanan Keşap, Şahin Kayası oluşumu, taş kemer köprüleri ve sahil dokusuyla öne çıkar.",
+  "genel_bakis": "Giresun il merkezinin doğusunda yer alan Keşap, Karadeniz kıyı şeridinden güneydeki engebeli dağ silsilelerine doğru kademeli olarak yükselen verimli vadileriyle tanınır. Doğu Karadeniz'in karakteristik kırsal dokusunu yansıtan ilçe coğrafyası; gür orman örtüsü, dik yamaçlara tutunan fındık bahçeleri ve dereler üzerine inşa edilmiş tarihi taş kemer köprülerle şekillenmiştir. Kıyı şeridi boyunca uzanan yerleşim dokusu, iç kesimlere doğru yerini sakin köy yollarına ve Karadeniz mimarisinin ahşap ile kesme taş işçiliğini barındıran sivil yapılara bırakır.\n\nİlçenin iç kesimlerinde yer alan Karabulduk vadisi ve Armutdüzü çevresi, jeolojik oluşumları ve arkeolojik kalıntılarıyla doğa yürüyüşü rotaları sunar. Doğal bitki örtüsüyle kayalık yüzeyin oluşturduğu siluetler, bölgenin peyzaj zenginliğini gözler önüne serer. Kıyı kesiminde deniz kültürü ve balıkçılık gelenekleri devam ederken, kırsal mahallelerde tarımsal üretim ve geleneksel mutfak alışkanlıkları canlılığını korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şahin Kayası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karabulduk ve Armutdüzü mevkisinde yer alan sarp kayalık kütle, üzerindeki bitki örtüsünün oluşturduğu doğal coğrafi siluetle bilinir. Doğal sit alanı statüsündeki alanda karstik mağara oluşumları da yer almaktadır.",
+      "gorsel_arama_terimi": "Keşap Şahin Kayası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Güneyköy Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Güneyköy sınırlarında bulunan tarihi cami, andezit kesme taş duvarları ve yöresel ahşap işçiliğiyle geç Osmanlı dönemi kırsal mimarisinin bölgedeki özgün örnekleri arasındadır.",
+      "gorsel_arama_terimi": "Keşap Güneyköy Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yivdincik Kemer Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dere yatağı üzerine kesme ve moloz taş malzeme kullanılarak tek gözlü inşa edilen tarihi taş köprü, bölgenin geleneksel ulaşım mirasını yansıtır.",
+      "gorsel_arama_terimi": "Keşap tarihi kemer köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Armutdüzü Sit Alanı ve Mağaraları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Doğal ve arkeolojik sit alanı olarak tescil edilen bölgede eski yerleşim izleri, kaya oyukları ve karstik mağara boşlukları yer alır.",
+      "gorsel_arama_terimi": "Keşap Armutdüzü mağaraları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keşap Simidi",
+      "aciklama": "Mayalanan hamurun kaynar dut pekmezi çözeltisinden geçirildikten sonra taş fırınlarda susamsız olarak pişirilmesiyle yapılan sert kabuklu yöresel lezzettir."
+    },
+    {
+      "ad": "Giresun Yağlı Fındığı",
+      "aciklama": "İlçenin verimli yamaçlarında yetiştirilen, ince kabuğu ve yüksek yağ oranıyla bilinen tescilli fındıktır."
+    },
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış taze karalahana yapraklarının pirinç ve soğanla birlikte kendi buharında demlendirilerek pişirildiği geleneksel Karadeniz yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve sahil gezileri için mayıs ile ekim ayları arasındaki dönem en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "Giresun il merkezine yaklaşık 15 kilometre mesafede olup Karadeniz sahil yolu üzerinden kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Ağustos ayında başlayan fındık hasadı dönemi, ilçenin sosyal hayatını ve kırsal hareketliliğini doğrudan belirler."
+  },
+  "gorsel_arama_terimleri": [
+    "Keşap sahili Giresun",
+    "Keşap Şahin Kayası",
+    "Giresun Keşap manzarası"
+  ]
+}

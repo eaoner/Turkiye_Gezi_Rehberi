@@ -1,0 +1,56 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Çanakçı",
+  "ilce_slug": "canakci",
+  "ilce_qid": "Q2008594",
+  "spot": "Doğu Karadeniz Dağları'nın vadilerinde şekillenen Çanakçı, ahşap oymacılığı, taş kemer köprüleri ve zengin yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Giresun il merkezinin doğusunda, Çanakçı Deresi vadisi boyunca uzanan ilçe, Doğu Karadeniz'in dik yamaçlı vadileri ile sisli yaylaları arasında konumlanır. Görele kıyısından iç kesimlere uzanan tarihi ticaret ve yaylacılık yolları üzerinde yer alan yerleşim, zengin bitki örtüsü ve orman varlığı sayesinde tarih boyunca ahşap işçiliği geleneğini canlı tutmuştur. Yörede özellikle şimşir ve kızılağaç ağaçlarından üretilen el yapımı mutfak gereçleri ve tarım aletleri, ilçenin somut olmayan kültürel mirasının en önemli parçasını oluşturur.\n\nİlçenin engebeli coğrafyası; derin vadi tabanlarından başlayarak yükselen fındık bahçeleri, gür kayın ormanları ve bin metrelerin üzerindeki yayla otlaklarıyla katmanlı bir peyzaj sunar. Kuşdili Vadisi olarak da anılan Çanakçı Vadisi havzası, ıslık diliyle haberleşme geleneğinin de komşu coğrafyayla paylaşıldığı bir kültürel sahayı kapsar. Doğa yürüyüşü, dere boyu keşifleri ve geleneksel köy mimarisini tanımak isteyenler için ilçe, Karadeniz kırsal dokusunu doğal haliyle yansıtan sakin bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çanakçı Deresi ve Tarihi Kemer Köprüler",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Vadi tabanı boyunca uzanan Çanakçı Deresi üzerinde yerel kesme taşlarla inşa edilmiş yuvarlak kemerli köprüler, Osmanlı ve erken Cumhuriyet dönemlerinin kırsal mühendislik anlayışını yansıtır.",
+      "gorsel_arama_terimi": "Çanakçı köprüsü Giresun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çanakçı Ormanları ve Kuşdili Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gürgen, kayın ve kızılağaç ormanlarıyla kaplı derin vadi yamaçları, dik topoğrafyası ve zengin yaban hayatıyla ekoturizm ve doğa yürüyüşü rotalarına zemin hazırlar.",
+      "gorsel_arama_terimi": "Çanakçı vadisi Giresun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sis Dağı Yayla Yolu ve Otlakları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin güney yamaçlarından Sis Dağı silsilesine bağlanan güzergâh, yaz aylarında geleneksel yaylacılık faaliyetlerinin sürdürüldüğü yayla obalarına ve geniş panorama noktalarına ulaşım sağlar.",
+      "gorsel_arama_terimi": "Sis Dağı Yaylası",
+      "wikidata_qid": "Q6043516"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış taze karalahana yapraklarının pirinç veya bulgurla harmanlanıp tereyağında ağır ateşte demlendirilmesiyle hazırlanan geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Fasulye Turşusu Kavurması",
+      "aciklama": "Taş fıçılarda kurulan taze fasulye turşusunun bol soğan ve mısırözü veya tereyağında sotelenmesiyle yapılan köklü bir kış lezzetidir."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Yöre taş değirmenlerinde öğütülen yerli mısır ununun sıcak su ve tuzla yoğrulup fırın tepsisinde veya pileki taşında pişirilmesiyle elde edilir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri, yayla rotaları ve dere boyu peyzajı için en elverişli zaman mayıs ile ekim ayları arasındaki dönemdir.",
+    "ulasim_notu": "Görele ilçe merkezinden ayrılan asfalt güzergâh üzerinden vadi boyunca güneye ilerlenerek ilçeye yaklaşık yirmi dakikada ulaşılır.",
+    "kulturel_ipucu": "İlçede yüzyıllardır yaşatılan ahşap kaşık ve oymacılık atölyelerindeki geleneksel el aletleri kullanımı yerinde incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sis Dağı Yaylası",
+    "Giresun vadileri",
+    "Karadeniz kemer köprü"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Giresun (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2912751",
+  "spot": "Karadeniz kıyısında yükselen tarihi kalesi, zengin fındık kültürü ve geleneksel Zeytinlik Mahallesi evleriyle öne çıkan kıyı kenti.",
+  "genel_bakis": "Giresun kent merkezi, Doğu Karadeniz Dağları'nın dik yamaçlarla denize kavuştuğu kıyı şeridinde, yarımada üzerine kurulu köklü bir yerleşimdir. Antik Çağ'dan itibaren Karadeniz ticaret yollarının duraklarından biri olan kent, sarp bir tepe üzerinde yükselen kalesi etrafında katmanlaşan zengin bir tarihe sahiptir. Karadeniz ikliminin getirdiği nemli hava ve bol yağış, kıyı gerisindeki yamaçları saran geniş fındık bahçeleriyle bütünleşerek yerleşimin temel iktisadi ve kültürel dokusunu şekillendirir.\n\nKentsel yerleşimde geleneksel sivil mimarinin en seçkin örneklerini barındıran Zeytinlik Mahallesi, taş temelli ve ahşap karkaslı konaklarıyla geçmişin yaşam kültürünü günümüze taşır. Doğu Karadeniz'in iki adasından biri olan Giresun Adası açıklarında uzandığı bu sahil kenti, Gogora Kilisesi gibi anıtsal miras yapıları ve yerel mutfak gelenekleriyle Karadeniz kültür havzasının karakteristik merkezlerindendir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Giresun Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kenti ikiye bölen volkanik bir tepe üzerinde yer alan kale, Pontus Krallığı döneminden kalma sur kalıntıları ve kenti kuşatan seyir noktalarıyla bilinir. Zirvesinde Millî Mücadele kahramanı Topal Osman Ağa'nın anıt mezarı yer alır.",
+      "gorsel_arama_terimi": "Giresun Kalesi",
+      "wikidata_qid": "Q6089772"
+    },
+    {
+      "ad": "Zeytinlik Mahallesi Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Ondokuzuncu yüzyılda fındık ticaretiyle zenginleşen tüccarlar tarafından inşa edilen koruma altındaki tarihi konaklar, özgün taş işçiliği ve geniş bahçe düzenleriyle geleneksel sivil mimariyi yansıtır.",
+      "gorsel_arama_terimi": "Giresun Zeytinlik Mahallesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Giresun Müzesi (Gogora Kilisesi)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Onsekizinci yüzyıldan kalma kubbeli tarihi bir Rum kilisesi olan Gogora yapısı, günümüzde arkeolojik ve etnografik eserlerin sergilendiği bir kent müzesi olarak işlev görür.",
+      "gorsel_arama_terimi": "Giresun Müzesi Gogora Kilisesi",
+      "wikidata_qid": "Q6030999"
+    },
+    {
+      "ad": "Giresun Adası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kıyıdan yaklaşık iki kilometre açıkta yer alan ada, antik çağda Aretias adıyla anılmış olup tapınak kalıntıları, savunma surları ve zengin su kuşu popülasyonuyla öne çıkar.",
+      "gorsel_arama_terimi": "Giresun Adası",
+      "wikidata_qid": "Q2345686"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış karalahana yapraklarının pirinç, soğan ve tereyağıyla harmanlanıp kısık ateşte demlendirilmesiyle hazırlanan temel Karadeniz yemeğidir."
+    },
+    {
+      "ad": "Taflan Kavurması",
+      "aciklama": "Tuzlanarak saklanan olgun karayemiş (taflan) meyvelerinin çekirdekleri çıkarıldıktan sonra kavrulmuş soğanla sotelenmesiyle yapılan özgün bir lezzettir."
+    },
+    {
+      "ad": "Isırgan Otu Yemeği",
+      "aciklama": "Taze ısırgan otunun haşlanıp püre haline getirilmesi, mısır unu ve tereyağlı sosla kıvam verilerek pişirilmesi esasına dayanır."
+    },
+    {
+      "ad": "Giresun Fındıklı Burma Tatlısı",
+      "aciklama": "İnce açılmış yufkanın yörenin coğrafi işaretli fındıklarıyla sarılıp büzülmesi ve fırınlandıktan sonra şerbetlenmesiyle sunulur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı, aşırı yağışların ve yüksek nemin azaldığı en uygun gezi dönemidir.",
+    "ulasim_notu": "Karadeniz Sahil Yolu üzerinden kolayca erişilen kent merkezine Ordu-Giresun Havalimanı aracılığıyla da karayolu aktarmasıyla ulaşılabilir.",
+    "kulturel_ipucu": "Fındık hasadı ve kurutma dönemi olan ağustos aylarında kırsal ve kentsel alanlarda geleneksel tarım hareketliliği yakından gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Giresun Kalesi",
+    "Giresun Zeytinlik Mahallesi",
+    "Giresun Müzesi",
+    "Giresun Adası"
+  ]
+}

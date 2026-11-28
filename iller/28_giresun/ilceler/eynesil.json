@@ -1,0 +1,56 @@
+{
+  "plaka": "28",
+  "il_adi": "Giresun",
+  "ilce_adi": "Eynesil",
+  "ilce_slug": "eynesil",
+  "ilce_qid": "Q117529046",
+  "spot": "Giresun'un doğu sınırında Karadeniz kıyı hattı boyunca uzanan Eynesil, fındık ve çay tarımıyla şekillenen kırsal dokusunu tarihi savunma yapılarıyla buluşturur.",
+  "genel_bakis": "Eynesil, Giresun ilinin en doğusunda yer alan ve Trabzon ile sınır oluşturan bir sahil ilçesidir. Karadeniz sahil şeridinde dar bir kıyı düzlüğü ile gerisindeki dik yamaçlara yayılan ilçe, Doğu Karadeniz'in tipik engebeli coğrafi özelliklerini yansıtır. Bölgenin nemli ve ılıman iklimi, verimli yamaçların fındık bahçeleri ve çay tarlalarıyla kaplanmasını sağlamıştır. Balıkçılık ve tarıma dayalı geleneksel yaşam biçimi, ilçenin günlük kültürünün temelini oluşturur.\n\nTarih boyunca kıyı boyunca uzanan ticaret ve savunma hatlarının bir parçası olan yerleşim, sahil üzerindeki stratejik kayalıklara inşa edilen tahkimatlarla korunmuştur. Eynesil kıyılarındaki tarihi kale kalıntıları, deniz ticaret rotalarının güvenliğini sağlamak amacıyla kullanılmış geçmiş dönem askeri mimarisinin izlerini taşır. Dik yamaçlara serpiştirilmiş geleneksel Karadeniz köy yerleşimleri, ahşap serenderler ve yeşil vadiler, ilçenin özgün peyzajını tamamlayan önemli unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Eynesil Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karadeniz kıyısındaki doğal bir kayalık burun üzerinde konumlanan kale, Roma ve Bizans dönemlerinde denizden gelebilecek tehditlere karşı gözetleme ve savunma amacıyla kullanılmıştır. Günümüze sur kalıntıları ulaşmıştır.",
+      "gorsel_arama_terimi": "Eynesil Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eynesil Sahil Şeridi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezi boyunca uzanan kıyı bandı, Karadeniz dalgalarının şekillendirdiği kumsal ve kayalık alanlarıyla yürüyüş ile deniz manzarasını izleme olanağı sunar.",
+      "gorsel_arama_terimi": "Eynesil sahili",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dizgine Deresi Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek kesimlerden doğup Eynesil kıyılarından Karadeniz'e dökülen dere yatağı boyunca uzanan vadi, fındık bahçeleri ve zengin orman örtüsü eşliğinde kırsal yürüyüş rotaları barındırır.",
+      "gorsel_arama_terimi": "Eynesil vadisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış karalahanaların pirinç, soğan ve tereyağı ile birlikte kısık ateşte demlendirilerek pişirildiği yöreye özgü klasik bir sebze yemeğidir."
+    },
+    {
+      "ad": "Taflan Kavurması",
+      "aciklama": "Tuzlanarak saklanan taflan meyvelerinin çekirdekleri çıkarıldıktan sonra bol soğan ve mısırözü veya tereyağında sotelenmesiyle hazırlanan geleneksel lezzettir."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Yerli mısır ununun sıcak su ve tuzla yoğrulup taş fırınlarda ya da tavada nar gibi kızartılmasıyla yapılan, yöre sofralarının temel ekmeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, kıyı ve vadi içi rotalarını açık havada gezmek ile fındık hasadı dönemini gözlemlemek için en uygun dönemdir.",
+    "ulasim_notu": "İlçe, Karadeniz Sahil Yolu (D010) güzergahında bulunur; Giresun il merkezine ve Trabzon'a düzenli çalışan sahil dolmuşları veya özel araçla doğrudan ulaşılır.",
+    "kulturel_ipucu": "Ağustos ayındaki fındık toplama döneminde kırsal alanlarda imece usulü çalışma ve geleneksel fındık kurutma yöntemleri yakından izlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Eynesil Kalesi",
+    "Eynesil sahil",
+    "Eynesil Giresun"
+  ]
+}

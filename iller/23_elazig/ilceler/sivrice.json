@@ -1,0 +1,56 @@
+{
+  "plaka": "23",
+  "il_adi": "Elazığ",
+  "ilce_adi": "Sivrice",
+  "ilce_slug": "sivrice",
+  "ilce_qid": "Q115978893",
+  "spot": "Hazar Gölü kıyısında yükselen Sivrice, tektonik göl manzarası, su altındaki batık şehir kalıntıları ve Hazarbaba Dağı yamaçlarıyla Doğu Anadolu'nun önemli doğa durakları arasındadır.",
+  "genel_bakis": "Sivrice, Doğu Anadolu Bölgesi'nin güneybatısında, Hazarbaba ve Mastar dağları arasındaki tektonik çöküntü alanında kuruludur. İlçenin merkezinde yer alan Hazar Gölü, berrak tatlı suyu, kıyı şeridi ve zengin sucul ekosistemiyle bölgenin en belirgin coğrafi unsurudur. Göl tabanında ve kıyısında tespit edilen Orta Çağ yerleşim izleri, yörenin tarih boyunca stratejik bir geçiş ve iskân sahası olduğunu kanıtlar.\n\nİlçe coğrafyası kış ve su sporlarının bir arada icra edilebildiği nadir yükselti profillerinden birini sunar. Hazarbaba Dağı kış aylarında kar örtüsüyle dağ sporlarına zemin hazırlarken, bahar ve yaz aylarında göl havzası doğa yürüyüşleri, kürek sporları ve kıyı gözlemleri için elverişli bir ortam oluşturur. Sivrice, hem su altı arkeolojisi meraklıları hem de doğal peyzaj takipçileri için sakin bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hazar Gölü Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tektonik kökenli Hazar Gölü kıyısında yer alan tabiat parkı, zengin bitki örtüsü, göl ekosistemi ve yürüyüş parkurlarıyla bölgenin önde gelen açık hava dinlenme sahalarındandır.",
+      "gorsel_arama_terimi": "Hazar Gölü",
+      "wikidata_qid": "Q1530939"
+    },
+    {
+      "ad": "Batık Şehir",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hazar Gölü suları altında yer alan ve su seviyesinin çekildiği dönemlerde sur ile kule kalıntıları görülebilen antik yerleşim, bölgenin Orta Çağ yerleşim dokusuna ışık tutar.",
+      "gorsel_arama_terimi": "Hazar Gölü Batık Şehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hazarbaba Dağı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Gölün güneyinde yaklaşık 2.347 metreye ulaşan zirvesiyle yükselen dağ, göl havzasını panoramik açıdan gören dik yamaçları, kış sporları alanları ve trekking rotaları barındırır.",
+      "gorsel_arama_terimi": "Hazarbaba Dağı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gömme",
+      "aciklama": "Közde veya fırında kalın hamur açılarak pişirilen, içi tereyağı ve yöresel çökelek ya da kavurmayla harmanlanan geleneksel bir börek türüdür."
+    },
+    {
+      "ad": "Sırın",
+      "aciklama": "İnce açılmış yufkaların rulo yapılarak kesilmesi, üzerine yoğurt, sarımsak ve kızdırılmış tereyağı dökülmesiyle hazırlanan köklü bir hamur yemeğidir."
+    },
+    {
+      "ad": "Orcık",
+      "aciklama": "Bölge bağlarından toplanan Öküzgözü üzümlerinin şırasına dizili cevizlerin batırılıp kurutulmasıyla üretilen geleneksel cevizli sucuktur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Göl manzarası ve açık hava etkinlikleri için mayıs-eylül dönemi; kar manzarası ve kış rotaları için aralık-şubat ayları tercih edilir.",
+    "ulasim_notu": "Elazığ il merkezine yaklaşık 30 kilometre mesafedeki ilçeye karayolu üzerinden güney yönünde ilerlenerek kısa sürede ulaşılır.",
+    "kulturel_ipucu": "Hazar Gölü'nün batık mirası hakkında yerel anlatıları dinlemek ve sonbaharda bağ bozumuyla yapılan orcık üretimini gözlemlemek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hazar Gölü",
+    "Hazarbaba Dağı",
+    "Sivrice Hazar Gölü"
+  ]
+}

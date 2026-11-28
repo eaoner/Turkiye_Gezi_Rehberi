@@ -1,0 +1,56 @@
+{
+  "plaka": "23",
+  "il_adi": "Elazığ",
+  "ilce_adi": "Keban",
+  "ilce_slug": "keban",
+  "ilce_qid": "Q115978913",
+  "spot": "Fırat Nehri'nin sarp boğazında yükselen Keban, anıtsal hidroelektrik barajı, Osmanlı dönemi külliyesi ve vadi boyunca uzanan doğal su kaynaklarıyla tanınır.",
+  "genel_bakis": "Keban, Doğu Anadolu Bölgesi'nin batısında, Fırat Nehri vadisinin derin ve kayalık boğazında kurulmuş köklü bir yerleşim merkezidir. İlçe tarih boyunca zengin maden yatakları, stratejik su geçişleri ve kervan yollarının kavşağında yer alarak önemli bir idari ve iktisadi merkez kimliği kazanmıştır. İlçenin günümüzdeki çehresi, Türkiye'nin en büyük mühendislik anıtlarından biri olan Keban Barajı ve Hidroelektrik Santrali'nin inşasıyla biçimlenmiştir. Devasa baraj gölü, bozkır coğrafyasında serin bir vaha yaratarak yerleşimin iklimini ve doğal peyzajını kökten dönüştürmüştür.\n\nİlçede sanayi mirası ve doğal kaynaklar, geçmişten kalan mimari dokuyla bütünleşir. Osmanlı döneminde maden ocaklarının yönetimi sırasında inşa edilen Yusuf Ziya Paşa Külliyesi, klasik dönemin taş işçiliğini ve zarafetini taşırken; Fırat Nehri yatağından doğan kaynak sularının oluşturduğu Çırçır Şelalesi ve çevresindeki akarsu vadileri yöreye özgü bir ekosistem sunar. Keban, hem dağlık boğazları hem de suyun dönüştürdüğü vadi florasıyla Doğu Anadolu'nun özgün coğrafi durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Keban Barajı ve Seyir Terasları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "1974 yılında tamamlanan ve Fırat Nehri üzerine kurulan Keban Barajı, devasa gövdesi ve su depolama alanıyla Türkiye'nin anıtsal mühendislik yapıları arasındadır. Baraj gövdesine bakan seyir terasları, vadiyi ve savakları panoramik açıdan izleme imkanı sunar.",
+      "gorsel_arama_terimi": "Keban Barajı",
+      "wikidata_qid": "Q850116"
+    },
+    {
+      "ad": "Yusuf Ziya Paşa Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "18. yüzyıl sonunda Osmanlı vezirlerinden Yusuf Ziya Paşa tarafından inşa ettirilen külliye; cami, medrese, kütüphane ve çeşme bölümlerinden oluşur. Kesme taş mimarisi, ahşap işçiliği ve dönemin taş süsleme sanatını yansıtır.",
+      "gorsel_arama_terimi": "Yusuf Ziya Paşa Camii Keban",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çırçır Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Keban Barajı göl aynasından beslenen ve karstik kayalıklardan dökülen doğal kaynak sularının oluşturduğu şelaledir. Fırat Nehri yatağındaki serin suları ve kireçtaşı kayalıklarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Çırçır Şelalesi Keban",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Fırat Alabalığı",
+      "aciklama": "Keban Barajı ve Fırat Nehri'nin soğuk, oksijen bakımından zengin sularında yetiştirilen, ızgara veya fırında pişirilen taze alabalık."
+    },
+    {
+      "ad": "Harput Köftesi",
+      "aciklama": "İnce bulgur, yağsız kıyma ve reyhan ile yorularak küçük toplar halinde hazırlanan ve salçalı et suyunda pişirilen geleneksel yöre yemeği."
+    },
+    {
+      "ad": "Orcık",
+      "aciklama": "Yöre bağlarının üzüm şırası ve un bulamacıyla kaynatılan harca ipe dizili cevizlerin batırılıp kurutulmasıyla hazırlanan cevizli sucuk."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; vadideki rüzgârın ve su debisinin açık havada yürüyüşe olanak sağladığı mayıs, haziran ve eylül dönemleri en uygun zamandır.",
+    "ulasim_notu": "Elazığ il merkezine yaklaşık 45 kilometre mesafede bulunan ilçeye D260 ve D280 karayolları üzerinden düzenli minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin madencilik geçmişini anlamak için çarşı dokusundaki taş işçiliği örneklerini ve külliye kitabelerini incelemek faydalı olacaktır."
+  },
+  "gorsel_arama_terimleri": [
+    "Keban Barajı",
+    "Yusuf Ziya Paşa Camii Keban",
+    "Çırçır Şelalesi Keban"
+  ]
+}

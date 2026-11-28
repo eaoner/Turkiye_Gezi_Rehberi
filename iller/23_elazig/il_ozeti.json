@@ -1,0 +1,91 @@
+{
+  "plaka": "23",
+  "il_adi": "Elazığ",
+  "il_slug": "elazig",
+  "il_qid": "Q483091",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Yukarı Fırat Havzasında Harput Mirası ve Göller Coğrafyası",
+  "kapak_alt_baslik": "Binlerce yıllık Harput Kalesi surlarından Hazar Gölü kıyılarına uzanan kadim kültür ve doğa rotası",
+  "kapak_gorsel_sorgulari": [
+    "Harput Kalesi",
+    "Harput Ulu Camii",
+    "Hazar Golu Sivrice",
+    "Palu Tarihi Koprusu"
+  ],
+  "editoryal_giris": "Yukarı Fırat Havzası'nın kadim yerleşim merkezlerinden biri olan Elazığ, binlerce yıllık köklü geçmişini kayalık bir tepe üzerinde yükselen Harput'un taş sokaklarında yaşatmaktadır. Urartulardan Artuklulara, Selçuklulardan Osmanlıya uzanan geniş bir tarihsel katmanın izlerini taşıyan Harput Kalesi ve eğik minaresiyle tanınan Harput Ulu Camii, kentin kültürel omurgasını belirler. Vadilere hâkim sarp kayalıklar üzerine inşa edilmiş tarihi yapılar, geçmişin savunma ve ibadet mimarisini günümüze taşır.\n\nFırat ve Murat nehirlerinin bereketli kollarının çevrelediği coğrafyada yer alan Hazar Gölü ve Keban Baraj Gölü kıyıları, bölgeye zengin bir doğal peyzaj kazandırır. Palu Kalesi eteklerindeki Urartu kitabeleri, asırlık köprüler ve derin Baskil kanyonları, doğa ile tarihin iç içe geçtiği çok katmanlı bir gezi deneyimi sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Doğu Anadolu Bölgesi'nin batısında yer alan il, Fırat Nehri havzasında kuruludur. Karasal iklim özellikleri görülmekle birlikte çevresindeki baraj gölleri ve Hazar Gölü sayesinde ılımanlaşan mikroklima alanlarına sahiptir.",
+    "en_iyi_mevsim": "İlkbahar sonu ve sonbahar ayları (mayıs-haziran ile eylül-ekim), tarihi Harput sokakları ve göl kıyılarındaki açık hava gezileri için en ideal dönemdir.",
+    "ulasim_mantigi": "İl merkezinde havaalanı, demir yolu ve karayolu bağlantıları mevcuttur. Harput, Keban, Sivrice ve Palu gibi ana noktalara merkezden düzenli karayolu ile ulaşım sağlanır.",
+    "one_cikan_kimlik": [
+      "Harput Kültürel Mirası",
+      "Hazar Gölü Ekosistemi",
+      "Palu Tarihi Doku ve Köprüleri",
+      "Yukarı Fırat Mutfak Geleneği"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Harput Tepesi ve Kültür Durakları",
+      "duraklar": [
+        "Harput Kalesi",
+        "Harput Ulu Camii",
+        "Meryem Ana Kilisesi",
+        "Arap Baba Türbesi",
+        "Buzluk Mağarası"
+      ],
+      "aciklama": "Günün ilk saatlerinde sarp kayalıklar üzerindeki Harput Kalesi ve eğik minaresiyle ünlü Harput Ulu Camii ziyaret edilir. Ardından Meryem Ana Kilisesi ve Arap Baba Türbesi incelenerek jeolojik bir oluşum olan Buzluk Mağarası ile Harput gezisi tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Hazar Gölü ve Baskil Kanyonları",
+      "duraklar": [
+        "Hazar Gölü Tabiat Parkı",
+        "Batık Şehir",
+        "Saklıkapı Kanyonu",
+        "Karaleylek Kanyonu"
+      ],
+      "aciklama": "Sivrice ilçesindeki Hazar Gölü kıyısında tektonik göl havzası ve göl suları altındaki Batık Şehir kalıntıları gözlemlenir. Öğleden sonra Baskil tarafına geçilerek dik kireçtaşı yamaçlarıyla dikkat çeken Saklıkapı ve Karaleylek kanyonları keşfedilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Palu Tarihi Mirası ve Keban Su Havzası",
+      "duraklar": [
+        "Palu Kalesi",
+        "Urartu Kitabesi",
+        "Palu Tarihi Köprüsü",
+        "Keban Yusuf Ziya Paşa Külliyesi",
+        "Çırçır Şelalesi"
+      ],
+      "aciklama": "Murat Nehri kıyısında yer alan Palu Kalesi, Urartu kaya kitabesi ve asırlık Palu Köprüsü ziyaret edilir. Rota daha sonra Keban ilçesine çevrilerek Osmanlı dönemi Yusuf Ziya Paşa Külliyesi ve Fırat sularıyla beslenen Çırçır Şelalesi ile sonlandırılır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Harput Köftesi",
+      "aciklama": "Yağsız kıyma, ince bulgur, fesleğen ve baharatların yoğrulup küçük yuvarlaklar halinde şekillendirilerek salçalı suda haşlanmasıyla hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "İçli Köfte",
+      "aciklama": "Bulgurlu dış harcın kıyma, soğan, ceviz ve tereyağlı iç harçla doldurularak haşlandığı veya kızartıldığı bölge klasiği."
+    },
+    {
+      "ad": "Sırın",
+      "aciklama": "Fırınlanan ince yufka rulolarının dilimlenip sarımsaklı süzme yoğurt ve kızdırılmış tereyağı ile buluşturulduğu yöresel hamur yemeği."
+    },
+    {
+      "ad": "Taş Ekmeği",
+      "aciklama": "Akışkan unlu harcın sıcak sac üzerinde incecik pişirilip aralarına dövülmüş ceviz konularak şerbetlenmesiyle sunulan kat kat geleneksel tatlı."
+    },
+    {
+      "ad": "Orcık",
+      "aciklama": "Yerli üzüm şırasının kaynatılarak un ve nişasta ile kıvam alması sonrası ceviz dizili iplerin batırılıp kurutulmasıyla yapılan cevizli sucuk."
+    },
+    {
+      "ad": "Ağın Leblebisi",
+      "aciklama": "Yörede yetişen nohutların meşe külü ve kumla özel ocaklarda kavrulmasıyla üretilen gevrek dokulu geleneksel leblebi."
+    }
+  ],
+  "editoryal_not": "Elazığ ve Harput çevresindeki tarihi durakları gezerken taş döşeli yokuşlar için yürüyüşe uygun tabanlı ayakkabılar tercih edilmelidir. Hazar Gölü ve Fırat kıyılarında mevsimsel rüzgârlar sebebiyle akşam saatleri için rüzgarlık bulundurulması önerilir."
+}

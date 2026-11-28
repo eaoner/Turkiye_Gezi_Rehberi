@@ -1,0 +1,63 @@
+{
+  "plaka": "23",
+  "il_adi": "Elazığ",
+  "ilce_adi": "Maden",
+  "ilce_slug": "maden",
+  "ilce_qid": "Q3032160",
+  "spot": "Dicle Nehri'nin kollarından biri boyunca uzanan derin bir boğazda kurulu Maden, binlerce yıllık bakır madenciliği mirası ve anıtsal Osmanlı yapılarıyla Doğu Anadolu'nun özgün endüstriyel yerleşimlerinden biridir.",
+  "genel_bakis": "Maden, Doğu Anadolu Bölgesi'nin güneybatısında, Güneydoğu Toroslar'ın sarp dağ sıraları arasında Dicle Vadisi boyunca kurulmuş köklü bir yerleşimdir. İlçe topraklarında bakır madenciliğinin geçmişi MÖ 2000'li yıllara kadar uzanır. Tarih boyunca Asur, Urartu, Roma, Bizans, Selçuklu ve Osmanlı hâkimiyetinde kalan yöre, zengin bakır yatakları nedeniyle her dönem stratejik bir maden kenti kimliğini korumuştur. Osmanlı döneminde Ergani Madeni adıyla bilinen ve madencilik faaliyetleriyle öne çıkan ilçe, dağ yamaçlarına kademeli olarak yaslanan özgün sokak dokusuyla dikkat çeker.\n\nİlçe merkezinin simgesi konumundaki 19. yüzyıl sonu Osmanlı eseri Hükümet Konağı ve Saat Kulesi, vadinin dik yamacında yer alarak bölgenin mimari silüetini belirler. Sarp kanyon tabanında akan Dicle Nehri, çevredeki dik kayalıklar ve eski maden galerileri ilçeye sanayi ve doğa tarihinin iç içe geçtiği farklı bir karakter kazandırır. Maden, hem madencilik mirasını yansıtan taş yapıları hem de Güneydoğu Toroslar'ın geçit veren engebeli coğrafyasıyla bölge tarihini anlamak için önemli bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Maden Hükümet Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1895 yılında Sultan II. Abdülhamid döneminde kesme taştan inşa edilen yapı, bodrum üzeri iki katlı planıyla dönemin taş işçiliğini ve kamu mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Maden Hükümet Konağı Elazığ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Maden Tarihi Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hükümet Konağı'nın hemen yanında 1898 yılında yaptırılan kare prizma gövdeli kesme taş kule, ahşap köşk kısmı ve çan mekanizmasıyla ilçenin ana simgesidir.",
+      "gorsel_arama_terimi": "Maden Saat Kulesi Elazığ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Cami-i Kebir",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde maden idaresi ve yerel cemaat için inşa edilen cami, kalın taş duvarları ve kırma çatılı sade yapısıyla ilçenin dini merkezlerinden biridir.",
+      "gorsel_arama_terimi": "Maden Cami-i Kebir Elazığ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dicle Vadisi ve Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezini boydan boya kat eden Dicle Nehri'nin oluşturduğu sarp yamaçlı derin vadi, jeolojik katmanları ve dağ silsilelerini gözler önüne serer.",
+      "gorsel_arama_terimi": "Maden Dicle Vadisi Elazığ",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Harput Köftesi",
+      "aciklama": "İnce bulgur, yağsız kıyma ve fesleğen ile yoğrularak hazırlanan köftelerin salçalı et suyu içinde pişirilmesiyle yapılan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Gömme",
+      "aciklama": "Kalın hamurun odun ateşinde pişirilip içinin oyulması, kavrulmuş kıymalı harç ve tereyağı eklenerek fırınlanmasıyla yapılan yöresel bir hamur işidir."
+    },
+    {
+      "ad": "Sırın",
+      "aciklama": "Fırınlanmış yufkaların rulo yapılıp kesilmesi, sarımsaklı süzme yoğurt ve kızdırılmış tereyağı dökülerek servis edilmesiyle hazırlanan bir tattır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ve sonbahar başı (eylül-ekim), vadi tabanındaki ılıman hava ve doğa yürüyüşleri için en uygun dönemdir.",
+    "ulasim_notu": "Elazığ il merkezine yaklaşık 75 kilometre mesafede yer alan ilçeye Elazığ-Diyarbakır karayolu ve Fırat Ekspresi demiryolu hattıyla ulaşılabilir.",
+    "kulturel_ipucu": "Dağ yamacına basamaklar halinde yayılan sokaklarda yürürken geleneksel Osmanlı kamu yapıları ile maden ocaklarının izleri bir arada görülebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Maden Saat Kulesi Elazığ",
+    "Maden Hükümet Konağı Elazığ",
+    "Maden Dicle Vadisi Elazığ"
+  ]
+}

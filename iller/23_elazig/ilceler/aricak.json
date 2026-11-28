@@ -1,0 +1,56 @@
+{
+  "plaka": "23",
+  "il_adi": "Elazığ",
+  "ilce_adi": "Arıcak",
+  "ilce_slug": "aricak",
+  "ilce_qid": "Q116006581",
+  "spot": "Gökdere Havzası ve Akdağlar silsilesinin eteklerinde kurulu Arıcak; derin kanyonları, yayla dokusu ve geleneksel dağ yerleşimleriyle öne çıkar.",
+  "genel_bakis": "Elazığ'ın güneydoğu ucunda, Bingöl ve Diyarbakır sınırlarının kesiştiği dağlık coğrafyada yer alan Arıcak, engebeli arazi yapısı ve zengin su kaynaklarıyla şekillenmiş bir vadide konumlanır. Tarihsel olarak Palu ve Genç çevresindeki yerleşim havzalarıyla etkileşim içinde gelişen ilçe, sarp kayalıkların çevrelediği vadiler boyunca uzanan köyleri ve yaylalarıyla geleneksel dağ yaşam kültürünü muhafaza etmektedir.\n\nİlçe topraklarını kateden dağ dereleri, meşe ormanlarıyla kaplı yamaçlar ve yüksek rakımlı platolar Arıcak'ın karakteristik tabiatını meydana getirir. Kış aylarında çetin kar örtüsünün hakim olduğu bölge, ilkbahar ve yaz aylarında coşan akarsuları, zengin florası ve yaylacılık faaliyetleriyle ekolojik rota arayışındaki ziyaretçilere özgün bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gökdere Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Arıcak ve Palu sınır hattı boyunca uzanan Gökdere Vadisi, berrak dağ suları, dik kaya duvarları ve meşe topluluklarıyla ilçenin en belirgin jeomorfolojik rotalarından biridir. Yürüyüş ve vadi boyu keşifler için elverişli doğal parkurlar barındırır.",
+      "gorsel_arama_terimi": "Gökdere Vadisi Elazığ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mirvan Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eskipolat (Mirvan) mevkisinde hakim tepe üzerine kurulu olan kale kalıntıları, antik ve orta çağ dönemlerinde vadi geçişlerini denetlemek amacıyla inşa edilmiş savunma burçlarının ve temel taşlarının izlerini taşımaktadır.",
+      "gorsel_arama_terimi": "Arıcak Mirvan Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akdağ Yaylaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Güneydoğu Toroslar uzantısındaki Akdağlar kütlesinin yüksek rakımlı eteklerinde yer alan yaylalar, gür su kaynakları, endemik dağ florası ve geleneksel yaylacılık kültürüyle ilçenin panoramik manzaralarını sunar.",
+      "gorsel_arama_terimi": "Akdağ Yaylası Elazığ",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Arıcak Yayla Balı",
+      "aciklama": "Akdağ yamaçlarındaki zengin çiçek ve kekik florasından geleneksel kovanlarda derlenen, yoğun kıvamlı ve berrak aromalı yayla balı."
+    },
+    {
+      "ad": "Gömme (Kömbe)",
+      "aciklama": "Közde veya fırında ağır ağır pişirilen, içi açılarak tereyağı ve ayranla harmanlanan geleneksel bir dağ hamur işi lezzeti."
+    },
+    {
+      "ad": "Kavurma",
+      "aciklama": "Yayla meralarında otlayan küçükbaş hayvanların etiyle kendi yağı içinde uzun süre pişirilerek hazırlanan geleneksel kışlık kavurma."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası; karların erimesiyle yayla rotalarının açıldığı ve akarsuların debisinin yükseldiği yaz dönemi.",
+    "ulasim_notu": "Elazığ merkezden Kovancılar ve Palu güzergahı takip edilerek asfalt dağ yolu üzerinden minibüs veya özel araçla ulaşılır.",
+    "kulturel_ipucu": "Dağ köylerinde yaylacılık ve arıcılık gelenekleri canlıdır; kırsal patikalarda yürürken rehber eşliğinde ilerlenmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Arıcak Elazığ dağları",
+    "Gökdere Vadisi",
+    "Akdağlar Elazığ"
+  ]
+}

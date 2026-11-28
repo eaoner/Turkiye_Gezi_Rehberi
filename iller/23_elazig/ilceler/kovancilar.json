@@ -1,0 +1,55 @@
+{
+  "plaka": "23",
+  "il_adi": "Elazığ",
+  "ilce_adi": "Kovancılar",
+  "ilce_slug": "kovancilar",
+  "ilce_qid": "Q116044805",
+  "spot": "Doğu Anadolu'nun önemli kavşak noktalarından birinde yer alan Kovancılar, verimli ovaları ve Murat Nehri havzasındaki köklü geçmişiyle öne çıkar.",
+  "genel_bakis": "Kovancılar, Elazığ il merkezinin doğusunda, Bingöl ve Muş karayolu güzergâhında konumlanan stratejik bir yerleşimdir. 1930'lu yıllarda Balkanlar'dan göç eden muhacirlerin iskânıyla modern planlı bir kasaba kimliği kazanan ilçe, günümüzde çevresindeki tarımsal havzanın merkezi durumundadır. Düzlük topoğrafyası ve geniş tarım arazileri, yerleşimin gelişiminde belirleyici bir rol oynamıştır.\n\nİlçe toprakları, Murat Nehri ve Keban Baraj Gölü'nün doğu uzantılarıyla çevrelenmiş olup zengin su kaynaklarına sahiptir. Karasal iklim özelliklerinin görüldüğü bölgede tahıl üretimi ve hayvancılık yaygındır. Tarih boyunca Palu ve Harput gibi kadim merkezlerin etki sahasında kalan Kovancılar, sakin kırsal dokusu ve doğal yürüyüş güzergâhlarıyla Elazığ'ın doğu havzasını keşfetmek isteyenler için önemli bir geçiş noktası oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kovancılar Saat Kulesi Meydanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinin odak noktasında yükselen saat kulesi, çevresindeki yaya alanları ve düzenli cadde planıyla Kovancılar'ın simgesel buluşma alanını oluşturur.",
+      "gorsel_arama_terimi": "Kovancılar Saat Kulesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Murat Nehri Kıyısı Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kovancılar sınırlarından geçen Murat Nehri vadisi boyunca uzanan kıyı şeridi, akarsu boyunca oluşan söğütlükleri ve doğal dinlenme alanlarıyla bilinir.",
+      "gorsel_arama_terimi": "Murat Nehri Kovancılar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ekinbağı Köyü Tarihi Çeşmesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kovancılar'ın eski köylerinden biri olan Ekinbağı'nda yer alan kesme taş işçilikli tarihi çeşme, geleneksel kırsal mimari dokunun özgün örneklerindendir.",
+      "gorsel_arama_terimi": "Ekinbağı Kovancılar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kovancılar Tava Ekmeği",
+      "aciklama": "Bölge buğdayından elde edilen unla hazırlanan ve sac ya da fırın tavalarında pişirilen geleneksel yöre ekmeğidir."
+    },
+    {
+      "ad": "Gömme (Kömbe)",
+      "aciklama": "Hamurun içine kavrulmuş kıyma veya un helvası konularak fırınlanan, üzeri tereyağı ile tatlandırılan doyurucu bir fırın yemeğidir."
+    },
+    {
+      "ad": "Sırın",
+      "aciklama": "Rulo yapılıp dilimlenen ince yufkaların üzerine sarımsaklı yoğurt ve kızdırılmış tereyağı dökülerek servis edilen klasik lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-haziran ayları ve eylül-ekim dönemi, vadi tabanındaki ılıman hava şartlarıyla gezi için en elverişli zamanlardır.",
+    "ulasim_notu": "Elazığ il merkezine 67 kilometre mesafededir. D300 karayolu üzerinden düzenli çalışan toplu taşıma araçlarıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Haftalık kurulan ilçe pazarında çevre köylerden getirilen doğal süt ürünleri ve taze bakliyatlar temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kovancılar Murat Nehri",
+    "Kovancılar Elazığ"
+  ]
+}

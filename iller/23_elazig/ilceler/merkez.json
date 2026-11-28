@@ -1,0 +1,75 @@
+{
+  "plaka": "23",
+  "il_adi": "Elazığ",
+  "ilce_adi": "Elazığ (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2963425",
+  "spot": "Tarihi Harput kenti mirası üzerinde yükselen Elazığ Merkez, bin yıllık kaleleri, eğik minareli ulu camisi ve köklü kültürel dokusuyla Yukarı Fırat havzasının önemli kavşak noktalarındandır.",
+  "genel_bakis": "Elazığ Merkez yerleşimi, köklerini hemen sırtındaki sarp kayalık tepeye kurulu kadim Harput kentinden alır. Urartulardan Artuklulara, Selçuklulardan Osmanlıya kadar uzanan kesintisiz iskân geçmişi, ovanın kuzeyine hâkim tepelerde zengin bir anıtsal miras bırakmıştır. On dokuzuncu yüzyılın son çeyreğinden itibaren ovaya doğru genişleyen şehir, hem Harput'un taş mimari geleneğini hem de modern kentsel yaşamı bünyesinde barındırır.\n\nİlçe coğrafyası, Harput Platosu ile geniş Elazığ Ovası arasındaki yükselti basamaklarında şekillenir. Karasal iklim koşullarının hâkim olduğu bölge, zengin mutfak kültürü, manevi durakları, kervan yollarının mirası olan han ve medreseleriyle bölge tarihinin derinliğini yansıtır. Harput Kalesi'nin surlarından izlenen panoramik ova manzarası ve asırlık camiler, ilçenin kimliğini oluşturan temel unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Harput Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Urartu döneminde inşa edilen ve harcında kullanılan süt nedeniyle 'Süt Kalesi' olarak da anılan yapı, Harput platosunun sarp kayalıkları üzerinde yükselir. Artuklu ve Osmanlı dönemlerinde kapsamlı onarımlar görmüş olup iç kale sarnıçları ve sur kalıntılarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Harput Castle Elazig",
+      "wikidata_qid": "Q6088210"
+    },
+    {
+      "ad": "Harput Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Artuklu hükümdarı Fahrettin Karaaslan tarafından 1156-1157 yıllarında yaptırılan anıtsal cami, tuğla işçilikli eğik minaresiyle tanınır. İtalya'daki Pisa Kulesi'nden daha yüksek bir eğim açısına sahip olduğu tescillenen minaresi ve revaklı avlusu mimari açıdan önemlidir.",
+      "gorsel_arama_terimi": "Harput Ulu Camii Elazig",
+      "wikidata_qid": "Q6092761"
+    },
+    {
+      "ad": "Meryem Ana Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Harput Kalesi'nin doğu yamacındaki dik kayalıklara yaslanan yapı, kökeni erken Hristiyanlık dönemine dayanan bölgenin en eski ibadethanelerindendir. Süryani Kadim cemaatinin önemli merkezlerinden biri olan kilise, kaya oyuğu mimarisiyle öne çıkar.",
+      "gorsel_arama_terimi": "Church of the Virgin Mary Harput",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarahatun Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Akkoyunlu Hükümdarı Uzun Hasan'ın annesi Sare Hatun tarafından on beşinci yüzyılda mescit olarak yaptırılan ve daha sonra yenilenen eser, zarif taş işçiliğine sahip minberi ve kubbe mimarisiyle Harput'un önemli simgelerindendir.",
+      "gorsel_arama_terimi": "Sarahatun Camii Harput",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Buzluk Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Harput'un kuzeydoğusunda yer alan mağara, jeomorfolojik yapısı ve hava sirkülasyonu sayesinde yaz aylarında doğal buz sarkıtları oluşturmasıyla bilinen ilginç bir karstik oluşumdur.",
+      "gorsel_arama_terimi": "Harput Buzluk Magarasi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Harput Köftesi",
+      "aciklama": "Yağsız kıyma, ince bulgur, fesleğen ve baharatların yoğrulmasıyla hazırlanan, salçalı ve naneli sıcak et suyunda pişirilen geleneksel bir yemektir."
+    },
+    {
+      "ad": "Gömme",
+      "aciklama": "Özel açılmış hamur katları arasına kavrulmuş kıyma konularak saç veya fırında ağır ağır pişirilen, üzerine eritilmiş tereyağı dökülerek servis edilen Harput usulü börek."
+    },
+    {
+      "ad": "Taş Ekmeği",
+      "aciklama": "Sıvı hamurun sac üzerinde incecik pişirilmesi, kat aralarına ceviz konularak şerbet dökülmesiyle hazırlanan özgün bir tatlı çeşididir."
+    },
+    {
+      "ad": "Orcık",
+      "aciklama": "Yörede yetişen üzümlerin şırasından hazırlanan kaynatılmış bulamaca dizili cevizlerin batırılıp güneşte kurutulmasıyla üretilen geleneksel cevizli sucuk."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-haziran ayları ile eylül-ekim dönemi, bölgenin tarihi yapılarını ve Harput sokaklarını yürüyerek gezmek için en elverişli iklim şartlarını sunar.",
+    "ulasim_notu": "Elazığ Havalimanı ve demiryolu bağlantısı il merkezindedir. Harput platosuna merkezden düzenli belediye otobüsleri ve minibüslerle kolayca çıkılabilmektedir.",
+    "kulturel_ipucu": "Harput Musikisi ve Kürsübaşı kültürü, UNESCO Somut Olmayan Kültürel Miras listesine aday gösterilmiş zengin bir meclis ve sohbet geleneğidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Harput Castle Elazig",
+    "Harput Ulu Camii",
+    "Harput Castle fortress Turkey",
+    "Harput historical view"
+  ]
+}

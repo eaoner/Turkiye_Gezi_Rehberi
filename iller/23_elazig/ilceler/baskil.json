@@ -1,0 +1,63 @@
+{
+  "plaka": "23",
+  "il_adi": "Elazığ",
+  "ilce_adi": "Baskil",
+  "ilce_slug": "baskil",
+  "ilce_qid": "Q810374",
+  "spot": "Fırat Nehri ve Karakaya Baraj Gölü kıyısında yükselen kanyonları, kayısı bahçeleri ve köklü tarihi mirasıyla Baskil, Doğu Anadolu'nun özgün coğrafyalarındandır.",
+  "genel_bakis": "Baskil, Elazığ il merkezinin batısında, Karakaya Baraj Gölü ve Fırat Nehri havzası boyunca uzanan dağlık ve engebeli arazide konumlanır. İlçe, Fırat Havzası'nın kadim uygarlıklarına ev sahipliği yapmış verimli vadileri, yüksek platoları ve son yıllarda jeoturizm açısından öne çıkan derin kanyon oluşumlarıyla dikkat çeker. Doğu Anadolu ile Güneydoğu Anadolu geçiş kuşağında yer alması, ilçede mikroklima özellikleri barındıran bereketli mikro havzaların oluşmasını sağlamıştır.\n\nİlçenin tarımsal kimliğinin temelini kayısı üretimi oluştururken, Fırat kıyısındaki sarp kireçtaşı yamaçlar doğa sporları ve tekne rotaları için benzersiz jeomorfolojik hatlar sunar. Tarihi kaleleri, manastır kalıntıları ve kanyon sistemleriyle Baskil, bölgenin sakin ve keşfe açık durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Saklıkapı Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karakaya Baraj Gölü havzası yakınlarında karstik erimeler ve tektonik hareketlerle şekillenmiş dar ve sarp kanyon, yüksek kaya duvarları ve doğal yürüyüş koridorlarıyla Doğu Anadolu'nun önemli jeolojik oluşumlarındandır.",
+      "gorsel_arama_terimi": "Saklıkapı Kanyonu Baskil",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karaleylek Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri kıyısında sarp kayalıkların baraj sularıyla buluştuğu noktada yer alan kanyon, göçmen kara leyleklerin doğal yuvalama sahalarından biri olup tekne turlarıyla ziyaret edilen etkileyici bir jeolojik boğazdır.",
+      "gorsel_arama_terimi": "Karaleylek Kanyonu Baskil",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karakaya Baraj Gölü Kıyısı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Fırat Nehri üzerinde kurulan barajın oluşturduğu geniş su havzası, ilçe boyunca uzanan kıyı şeridinde balıkçılık, tekne gezileri ve seyir noktaları sunan ferah bir açık hava koridorudur.",
+      "gorsel_arama_terimi": "Karakaya Baraj Gölü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Muşar Dağı ve Manastır Kalıntısı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe coğrafyasına hakim yüksek Muşar Dağı zirvesinde yer alan tarihi kalıntı ve gözetleme alanı, antik dönemlerden kalan taş mimari izleriyle geniş vadi manzarasını bir arada sunar.",
+      "gorsel_arama_terimi": "Baskil Muşar Dağı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Baskil Kayısısı",
+      "aciklama": "Fırat Vadisi'nin güneşli ikliminde yetişen, yüksek şeker oranı ve etli dokusuyla kurutmalık ve taze olarak tüketilen coğrafi işaretli kayısı çeşidi."
+    },
+    {
+      "ad": "Orcık",
+      "aciklama": "Yörede yetiştirilen üzümlerin şırası ve taze cevizlerin iplere dizilerek kaynatılan bulamaçla kurutulmasıyla hazırlanan geleneksel cevizli tatlı sucuk."
+    },
+    {
+      "ad": "Gömme",
+      "aciklama": "Geleneksel sac veya fırın ateşinde pişirilen kalın hamur tabanının ufalanıp tereyağı ve ayran veya yoğurt harcıyla harmanlandığı doyurucu hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kanyon yürüyüşleri ve göl kenarı gezileri için ilkbahar ve sonbahar ayları en elverişli iklim koşullarını sunar.",
+    "ulasim_notu": "Elazığ il merkezinden kara yolu veya demir yolu bağlantısıyla ilçeye ulaşılabilir; kanyon bölgelerine ulaşım için arazi araçları veya tekne rotaları tercih edilir.",
+    "kulturel_ipucu": "Yaz sonunda başlayan kayısı hasadı ve geleneksel kurutma sergileri, ilçenin kırsal yaşam kültürünü gözlemlemek için özgün manzaralar sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Saklıkapı Kanyonu",
+    "Karaleylek Kanyonu",
+    "Karakaya Baraj Gölü Baskil"
+  ]
+}

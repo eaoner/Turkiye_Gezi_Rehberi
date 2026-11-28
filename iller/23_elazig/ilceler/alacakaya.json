@@ -1,0 +1,56 @@
+{
+  "plaka": "23",
+  "il_adi": "Elazığ",
+  "ilce_adi": "Alacakaya",
+  "ilce_slug": "alacakaya",
+  "ilce_qid": "Q115978659",
+  "spot": "Guleman krom yatakları ve dünyaca ünlü vişne mermeri ocaklarıyla tanınan Alacakaya, dağlık vadileri ve geleneksel taş dokusuyla öne çıkar.",
+  "genel_bakis": "Elazığ il merkezinin güneydoğusunda, Toros Dağları silsilesinin engebeli arazileri üzerine kurulan Alacakaya, tarihsel süreçte Guleman adıyla anılmıştır. Bölge, zengin yer altı kaynakları, cumhuriyet döneminde sanayileşmeye katkı sunan krom rezervleri ve uluslararası mimaride kullanılan Elazığ vişne mermeri ocaklarıyla tanınır. Dağlık coğrafyası, derin vadi yarıkları ve meşe ormanlarıyla kaplı yamaçları, ilçeye kendine özgü sert bir doğa karakteri kazandırır.\n\nİlçenin geleneksel yerleşim dokusu, eğimli yamaçlara uyum sağlayan taş mimarisi ve vadiler boyunca sıralanan dağ köyleri etrafında şekillenmiştir. Yüksek rakımlı yaylalar, berrak su kaynakları ve kanyon yamaçları trekking meraklıları için sakin rotalar barındırır. Tarih boyunca madencilik ekseninde gelişen yerleşim, Palu ve Maden havzalarının kültürel mirasını ve Doğu Anadolu mutfak geleneklerini bünyesinde taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Guleman Krom Ocakları Tarihi Sahası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1930'lu yıllardan itibaren Türkiye'nin en verimli yer altı zenginlikleri arasında yer alan maden sahası, erken cumhuriyet döneminin sanayi mirasını yansıtan tünel girişleri ve ocak yapılarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Guleman Alacakaya Elazig",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alacakaya Vişne Mermeri Ocakları Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dünya genelinde Kâbe ve Beyaz Saray gibi anıtsal yapılarda tercih edilen koyu kırmızı damarlı vişne mermerinin çıkarıldığı sarp jeolojik katmanlar ve teraslar, ilçenin özgün jeolojik kimliğini simgeler.",
+      "gorsel_arama_terimi": "Elazig visne mermeri ocagi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alacakaya Kanyonu ve Dicle Vadisi Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dicle Nehri'nin yukarı kolları tarafından derin şekilde yarılan dik kireçtaşı yamaçlar, sarp vadi tabanları ve mevsimlik akarsular, doğa yürüyüşü ve fotoğrafçılık için elverişli manzaralar sunar.",
+      "gorsel_arama_terimi": "Alacakaya kanyonu Elazig",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Harput Köftesi",
+      "aciklama": "İnce bulgur, yağsız kıyma ve fesleğen harmanıyla yoğrulan minik köftelerin salçalı et suyunda pişirilmesiyle hazırlanan yöresel yemektir."
+    },
+    {
+      "ad": "Sırın",
+      "aciklama": "Fırınlanmış yufkaların rulo yapılarak kesilmesi, üzerine sarımsaklı yoğurt ve kızdırılmış tereyağı gezdirilmesiyle servis edilen geleneksel lezzettir."
+    },
+    {
+      "ad": "Gömme",
+      "aciklama": "Közde veya fırında pişirilen kalın hamurun içinin açılarak tereyağı ve ceviz harcıyla doldurulmasıyla hazırlanan köklü bir hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık iklimin sert kış aylarını geride bıraktığı ve vadilerin canlandığı mayıs ile ekim ayları arası ziyaret için en uygun dönemdir.",
+    "ulasim_notu": "Elazığ kent merkezine yaklaşık 85 kilometre mesafede yer alan ilçeye Maden ve Palu yol ayrımlarından virajlı dağ yolları takip edilerek karayoluyla ulaşılır.",
+    "kulturel_ipucu": "Dağ köylerinde sürdürülen taş ustalığı ve madencilik geleneği ilçe kimliğinin temelini oluşturur; kırsal kesimde geleneksel misafirperverlik canlıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Alacakaya Elazig",
+    "Guleman maden ocagi",
+    "Elazig visne mermeri"
+  ]
+}

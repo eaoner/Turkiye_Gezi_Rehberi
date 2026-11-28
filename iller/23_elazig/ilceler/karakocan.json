@@ -1,0 +1,56 @@
+{
+  "plaka": "23",
+  "il_adi": "Elazığ",
+  "ilce_adi": "Karakoçan",
+  "ilce_slug": "karakocan",
+  "ilce_qid": "Q1868543",
+  "spot": "Peri Çayı vadisi ile Golan Kaplıcaları arasında uzanan Karakoçan, zengin jeotermal kaynakları ve dağlık coğrafyasıyla öne çıkar.",
+  "genel_bakis": "Elazığ'ın doğusunda, Bingöl ve Tunceli sınırlarına komşu olan Karakoçan, Doğu Anadolu Bölgesi'nin engebeli dağ silsileleri ile akarsu vadilerinin kesiştiği bir havzada konumlanır. İlçe arazisi, meşe ormanlarıyla kaplı tepeler, geniş yaylalar ve Fırat Havzası'nın mühim kollarından biri olan Peri Çayı'nın şekillendirdiği derin kanyonlarla karakterizedir. Karasal iklimin hâkim olduğu bölgede kışlar sert ve kar yağışlı geçerken, ilkbaharla birlikte yeşeren yaylalar ve coşkun akan akarsular doğa gözlemi için elverişli bir zemin sunar.\n\nİlçenin tarihsel ve kültürel dokusu, bölgedeki kadim ticaret ve göç yollarının izlerini taşır. Yöredeki şifalı jeotermal sular, asırlardır yerel halkın ve çevre illerden gelen yolcuların sağlık ve dinlenme amacıyla başvurduğu doğal duraklar arasındadır. Geleneksel yaylacılık, hayvancılık ve arıcılık faaliyetlerinin yoğun olarak sürdürüldüğü Karakoçan, bereketli su kaynakları ve zengin yerel mutfak kültürüyle Doğu Anadolu'nun sakin duraklarından birini temsil eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Golan Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Peri Çayı kıyısında, Yoğunağaç mevkiinde yer alan jeotermal kaynaklar, yüksek mineral içeriği ve doğal debisiyle bölgenin en bilinen termal alanlarındandır. Akarsu vadisinin tabanında kaynayan sıcak sular, vadinin dik yamaçlarıyla etkileyici bir jeolojik peyzaj oluşturur.",
+      "gorsel_arama_terimi": "Golan Kaplicasi Karakocan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Peri Çayı Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Bingöl Dağları'ndan doğup Keban Baraj Gölü'ne dökülen Peri Çayı'nın Karakoçan sınırlarında açtığı vadi, sarp kanyon duvarları ve zengin nehir ekosistemiyle doğa yürüyüşü ve nehir kenarı rotaları için eşsiz parkurlar barındırır.",
+      "gorsel_arama_terimi": "Peri Cayi Elazig",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kalecik Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karakoçan çevresindeki tarım arazilerini sulamak amacıyla inşa edilmiş gölet, etrafındaki bozkır ve meşe korulukları arasında sakin bir dinlenme ve su kuşu gözlem noktasıdır.",
+      "gorsel_arama_terimi": "Kalecik Baraji Karakocan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gömme (Kömbe)",
+      "aciklama": "Közde veya fırında pişirilen kalın hamur katlarının içi açılarak tereyağı ve sarımsaklı süzme yoğurt ile harmanlanmasıyla hazırlanan geleneksel bir fırın yemeğidir."
+    },
+    {
+      "ad": "Sırın (Zerefet)",
+      "aciklama": "İnce açılıp rulo halinde kesilen yufkaların tepsiye dizilip üzerine sarımsaklı yoğurt ve kızdırılmış tereyağı dökülerek servis edildiği yöresel bir lezzettir."
+    },
+    {
+      "ad": "Yayık Ayranı ve Çökelek",
+      "aciklama": "Karakoçan yaylalarında otlayan koyun ve keçilerin sütünden ahşap yayıklarla elde edilen köpüklü ayran ve taze kaynatılmış yayla çökeleğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve vadi rotaları için mayıs-eylül ayları, kaplıca ziyaretleri için ise serin geçen sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "Elazığ kent merkezine yaklaşık 100 kilometre mesafede yer alan ilçeye Elazığ-Bingöl kara yolu üzerinden düzenli minibüs ve otobüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Yaz aylarında çevre yaylalarda geleneksel hayvancılık ve arıcılık üretimini gözlemleyebilir, saf yayla balı temin edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Golan Kaplicasi Karakocan",
+    "Peri Cayi",
+    "Karakocan Elazig"
+  ]
+}

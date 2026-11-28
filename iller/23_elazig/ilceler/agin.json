@@ -1,0 +1,64 @@
+{
+  "plaka": "23",
+  "il_adi": "Elazığ",
+  "ilce_adi": "Ağın",
+  "ilce_slug": "agin",
+  "ilce_qid": "Q49101030",
+  "spot": "Keban Baraj Gölü kıyısında badem ağaçları, geleneksel bağ kültürü ve tarihi taş konaklarıyla öne çıkan Ağın, dingin yerleşim dokusunu korumaktadır.",
+  "genel_bakis": "Ağın, Keban Baraj Gölü'nün kuzeybatı kıyısında, su havzası ile engebeli vadi tabanlarının buluştuğu noktada kurulmuş köklü bir yerleşim merkezidir. Fırat Nehri'nin suları altında kalan vadi yamaçları boyunca sıralanan ilçe, geçmişten bu yana bağcılık, badem yetiştiriciliği ve tahıl tarımına dayalı özgün bir kırsal yaşam geleneği geliştirmiştir. Taş ve kerpiç mimarinin harmanlandığı sivil konutlar, dar sokaklar ve meyve bahçeleri, yörenin karakteristik kentsel dokusunu oluşturur.\n\nİlçe genelinde tarih boyunca farklı medeniyetlerin izleri mağara yerleşimleri, nekropol alanları ve anıtsal taş yapılarla günümüze taşınmıştır. Karasal Doğu Anadolu iklimine sahip olan bölge, baraj gölünün oluşturduğu mikroklima etkisiyle çevresine kıyasla daha ılıman bir hava akımına ev sahipliği yapar. Ağın Karadut Kültür ve Sanat Şenliği gibi etkinlikler, yerel kültürün ve köklü tarımsal mirasın yaşatıldığı önemli buluşma noktalarıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ağın Kültür Evi ve Tarihi Konaklar",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Ağın sivil mimarisini yansıtan taş ve ahşap işçilikli konaklar, yöresel yaşam kültürünü ve tarihi ev düzenini sergileyen önemli sivil mimari örnekleridir.",
+      "gorsel_arama_terimi": "Ağın tarihi konakları Elazığ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hastek Kalesi ve Kaya Sığınakları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yenipayam köyü yakınlarında sarp kayalıklara oyulmuş çok katlı odalar, galeriler ve savunma amaçlı oyuklardan oluşan tarihi bir kaya yerleşimidir.",
+      "gorsel_arama_terimi": "Hastek Kalesi Ağın",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Keban Baraj Gölü Ağın Kıyıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri üzerinde kurulu Keban Barajı'nın oluşturduğu göl havzası, dingin kıyı şeridi ve su manzarasıyla bölgenin ana doğal odak noktasıdır.",
+      "gorsel_arama_terimi": "Keban Baraj Gölü Ağın",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağın Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe çevresindeki kalker kayaçlara oyulmuş mezar odaları, bölgedeki antik dönem ölü gömme geleneklerini belgeleyen arkeolojik kalıntılardır.",
+      "gorsel_arama_terimi": "Ağın kaya mezarları Elazığ",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ağın Leblebisi",
+      "aciklama": "Yörede yetişen nohutların kumda ve odun ateşinde geleneksel yöntemlerle kavrulmasıyla üretilen, coğrafi işaretli tescilli bir lezzettir."
+    },
+    {
+      "ad": "Ağın Bademi",
+      "aciklama": "İlçenin mikroklimasında yetişen, ince kabuğu ve zengin yağ oranıyla bilinen yöreye özgü badem çeşididir."
+    },
+    {
+      "ad": "Ağın Pestili ve Orcik",
+      "aciklama": "Geleneksel bağ bozumu sonrası üzüm şırasının kaynatılması ve cevizle birleştirilmesiyle hazırlanan kışlık tatlılardır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-haziran ayları ile bağ bozumu ve badem hasadının yapıldığı eylül-ekim dönemi ziyaret için en elverişli zamanlardır.",
+    "ulasim_notu": "Elazığ kent merkezine yaklaşık 85 kilometre mesafede yer alan ilçeye karayolu veya baraj gölü üzerindeki feribot hattı ile ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki geleneksel taş fırınlarda hazırlanan yöresel çörekler ve kumda kavrulan taze leblebiler yerel mutfağın temel simgeleridir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ağın Elazığ",
+    "Keban Baraj Gölü Ağın",
+    "Ağın tarihi evleri",
+    "Hastek Kalesi Elazığ"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "23",
+  "il_adi": "Elazığ",
+  "ilce_adi": "Palu",
+  "ilce_slug": "palu",
+  "ilce_qid": "Q2341599",
+  "spot": "Murat Nehri kıyısında yükselen sarp kayalık kalesi, Urartu çivi yazılı kitabesi ve Selçuklu mirası tarihi köprüsüyle kadim bir kültür havzası.",
+  "genel_bakis": "Murat Nehri'nin kıvrılarak oluşturduğu derin vadi tabanında kurulan Palu, Doğu Anadolu Bölgesi'nin en köklü yerleşim alanlarından biridir. Tarihi Urartu Krallığı'na kadar uzanan ilçe, sarp bir tepe üzerine inşa edilmiş kalesi ve eteklerindeki yerleşim kalıntılarıyla açık hava müzesi niteliğindedir. Stratejik konumu nedeniyle tarih boyunca Asur, Urartu, Roma, Bizans, Artuklu, Selçuklu ve Osmanlı medeniyetlerine ev sahipliği yapmış, bu zengin geçmişini günümüze ulaşan kitabeler ve anıtsal taş yapılarla korumuştur.\n\nİlçenin tarihsel dokusu, Murat Nehri üzerine kurulu kesme taş köprü ve kale eteklerindeki cami kalıntılarıyla bütünleşir. Dik kayalıklar arasına oyulmuş tüneller, kaya mezarları ve Urartu Kralı Menua'ya ait çivi yazılı kitabe, bölgenin arkeolojik önemini ortaya koyar. Geleneksel taş mimarisi, zengin mutfak kültürü ve nehir vadisinin sunduğu doğal hatlar, Palu'yu bölgenin önemli kültür ve tarih duraklarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Palu Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Murat Nehri'ne tepeden bakan yalçın kayalıklar üzerinde yer alan kale, Urartu döneminden itibaren savunma amacıyla kullanılmıştır. İçerisinde kaya mezarları, su sarnıçları, gizli geçitler ve basamaklı tüneller barındıran kompleks, ilçenin en baskın anıtsal simgesidir.",
+      "gorsel_arama_terimi": "Palu Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Palu Urartu Kitabesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Palu Kalesi'nin batı yamacındaki sarp kayalığa oyulmuş olan çivi yazılı kitabe, Urartu Kralı Menua dönemine aittir. Bölgedeki seferleri ve kazanılan zaferleri anlatan kitabe, bölgenin antik çağ yazılı kaynakları arasında büyük önem taşır.",
+      "gorsel_arama_terimi": "Palu Urartu Kitabesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Palu Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Murat Nehri üzerinde kurulu olan çok gözlü kesme taş köprü, Roma temelleri üzerine Selçuklu ve Artuklu dönemlerinde inşa edilip Osmanlı devrinde onarılmıştır. İpek Yolu güzergahının nehir geçişini sağlayan köprü, mimari heybetini korumaktadır.",
+      "gorsel_arama_terimi": "Palu Tarihi Köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Palu Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eski Palu yerleşim dokusu içinde yer alan ve Artuklu veya Selçuklu döneminde yapıldığı değerlendirilen cami, kesme taş ve moloz taş işçiliğiyle dikkat çeker. Yıkık minaresi ve kemerli kalıntılarıyla geçmişin kentsel hafızasını yansıtır.",
+      "gorsel_arama_terimi": "Palu Ulu Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Palu Tavası",
+      "aciklama": "Kuzu eti, sarımsak, biber ve domatesin özel baharatlarla harmanlanarak taş fırınlarda tepsi içinde ağır ateşte pişirildiği tescilli bir et yemeği."
+    },
+    {
+      "ad": "Orcık",
+      "aciklama": "Yöre bağlarından toplanan üzüm şırası ve ceviz içi kullanılarak geleneksel yöntemlerle iplere dizilerek kurutulan cevizli sucuk."
+    },
+    {
+      "ad": "Harput Köftesi",
+      "aciklama": "İnce bulgur, yağsız kıyma, fesleğen ve baharatların yoğrulmasıyla hazırlanan yuvarlak köftelerin salçalı sos içinde pişirilmesiyle yapılan çorba kıvamında lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbaharın ilk dönemi, vadi tabanındaki doğanın canlandığı ve kaleye yürüyüş için sıcaklıkların uygun olduğu en verimli zamanlardır.",
+    "ulasim_notu": "Elazığ il merkezinden kara yolu veya demir yolu güzergahı takip edilerek ulaşılır; ilçe merkezinden kaleye ve tarihi köprüye kısa süreli araç yolculuğuyla varılır.",
+    "kulturel_ipucu": "Eski Palu yerleşimindeki dik kayalık patikalarda ve tarihi kalıntılar arasında yürüyüş yaparken kaymayan zeminli ayakkabılar tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Palu Kalesi",
+    "Palu Tarihi Köprü",
+    "Palu Urartu Kitabesi"
+  ]
+}

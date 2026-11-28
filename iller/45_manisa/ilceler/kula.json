@@ -1,0 +1,60 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Kula",
+  "ilce_slug": "kula",
+  "ilce_qid": "Q4027542",
+  "spot": "Sönmüş volkan konileri, bazalt sütunları ve korunmuş Osmanlı dönemi ahşap konaklarıyla Ege Bölgesi'nin jeolojik ve mimari mirasını buluşturan açık hava müzesi.",
+  "genel_bakis": "Kula, Gediz Grabeni'nin doğu ucunda yer alan ve Türkiye'nin ilk tescilli UNESCO Küresel Jeoparkı sınırlarını barındıran özgün bir yerleşimdir. Antik Çağ coğrafyacısı Strabon tarafından yanık arazi anlamına gelen Katakekaumene olarak adlandırılan bölge, genç volkanik koniler, lav akıntıları ve sütun bazalt yapılarıyla jeolojik bir zenginlik sunar.\n\nİlçe merkezi ise karakteristik 18. ve 19. yüzyıl Osmanlı sivil mimarisini yansıtan ahşap karkaslı evleri, dar taş sokakları ve geleneksel el sanatlarıyla korunmuş bir kentsel dokuya sahiptir. Hem doğa tarihi hem de geleneksel mimari meraklıları için İç Ege'nin en dikkat çekici durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kula Divlit Yanardağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kula-Salihli UNESCO Küresel Jeoparkı bünyesinde yer alan genç bir cüruf konisidir. Çevresindeki lav akıntıları ve oluşturulan ahşap yürüyüş parkuru sayesinde volkanik krater yapısı yakından incelenebilir.",
+      "gorsel_arama_terimi": "Kula Divlit Volkanı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kula Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Tipik Osmanlı kentsel yerleşim planını koruyan, zemin katları taş, üst katları ahşap karkas ve cumbalı mimariyle inşa edilmiş tarihi konaklar sokak dokusunu meydana getirir.",
+      "gorsel_arama_terimi": "Kula Tarihi Evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kula Peribacaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gediz Nehri havzasında su ve rüzgar erozyonunun volkanik tüf katmanlarını aşındırmasıyla oluşan peribacaları, vadi boyunca uzanan ilginç jeomorfolojik formlar sunar.",
+      "gorsel_arama_terimi": "Kula Peribacaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tabduk Emre ve Yunus Emre Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Emre köyünde yer alan türbe, tasavvuf edebiyatının öncülerinden Yunus Emre ve mürşidi Tabduk Emre'ye atfedilen mezarları barındıran önemli bir kültürel inanç merkezidir.",
+      "gorsel_arama_terimi": "Emre Köyü Yunus Emre Türbesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kula Güveci",
+      "aciklama": "Toprak kaplarda odun ateşinde uzun süre pişirilen kuzu eti ve domates aromalı geleneksel et yemeğidir."
+    },
+    {
+      "ad": "Kula Şekerli Pidesi",
+      "aciklama": "Mayalı hamur üzerine tuzsuz taze peynir ve şeker eklenerek taş fırında pişirilen yöreye has tatlı pide çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Volkanik açık alan yürüyüşleri ve sokak gezileri için sıcaklığın ılıman seyrettiği nisan-mayıs ile eylül-ekim ayları idealdir.",
+    "ulasim_notu": "İzmir-Ankara (D300) karayolu üzerinde yer alan ilçeye şehirlerarası otobüsler veya Manisa ve Uşak merkezinden kalkan dolmuşlarla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki tarihi çarşıda sürdürülen geleneksel leblebicilik, bakırcılık ve dokumacılık zanaatlarını gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kula Divlit Volkanı",
+    "Kula Tarihi Evleri",
+    "Kula Peribacaları",
+    "Emre Köyü Yunus Emre Türbesi"
+  ]
+}

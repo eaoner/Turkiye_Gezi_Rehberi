@@ -1,0 +1,51 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Selendi",
+  "ilce_slug": "selendi",
+  "ilce_qid": "Q49108814",
+  "spot": "Gediz Havzası'nın engebeli coğrafyasında yükselen Selendi, volkanik vadileri, geleneksel cirit kültürü ve sarp kanyon oluşumlarıyla özgün bir kırsal mirasa sahiptir.",
+  "genel_bakis": "Manisa il merkezinin doğusunda, Uşak ve Kütahya sınırlarına komşu konumda yer alan Selendi, engebeli plato yüzeyleri ve derin yarılmış vadileriyle Ege Bölgesi'nin İç Batı Anadolu geçiş kuşağında bulunur. İlçe arazisi, Gediz Nehri'nin kollarından biri olan Selendi Çayı ve çevresindeki dik yamaçlı vadiler boyunca şekillenmiştir. Antik dönemde Lidya ve Frigya uygarlıklarının temas sahasında kalan yöre, tarihsel süreç boyunca önemli ticaret ve geçiş güzergâhlarının uzağında kalarak kırsal dokusunu ve geleneksel yaşam biçimini günümüze kadar taşımıştır.\n\nİlçenin sosyo-kültürel yapısında ata sporu cirit ve geleneksel el sanatları belirgin bir yer tutar. Yöredeki jeolojik kırık hatları ve rüzgâr aşındırmaları sonucunda meydana gelen aşınım sütunları ile kanyon vadileri, doğa yürüyüşü ve açık alan gözlemleri için elverişli doğal peyzaj alanları sunar. Tarım ve hayvancılığa dayalı sakin yaşam temposu, Selendi'yi bölgenin tipik kırsal kültürünü yansıtan duraklardan biri yapmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Selendi Kanyonu ve Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Selendi Çayı havzası boyunca uzanan sarp kayalık yamaçlar ve aşınım yüzeyleri, jeolojik kırık hatlarının oluşturduğu etkileyici vadi peyzajları barındırır. Vadi tabanı yürüyüş rotaları ve manzara gözlemi için uygundur.",
+      "gorsel_arama_terimi": "Selendi kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Güllüce Peribacaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Güllüce köyü çevresindeki tüf ve tortul tabakaların rüzgâr ile yağmur suları tarafından aşındırılmasıyla meydana gelen aşınım sütunları ve peri bacası oluşumları, ilçenin dikkat çekici doğal jeomorfolojik değerlerindendir.",
+      "gorsel_arama_terimi": "Güllüce peribacaları Selendi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Terziler Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Terziler Mahallesi sınırlarında dik kayalık yüzeylere oyulmuş antik dönem kaya mezarları ve nişler, bölgenin klasik ve Hellenistik çağlardaki yerleşim izlerine ışık tutan arkeolojik kalıntılardır.",
+      "gorsel_arama_terimi": "Terziler kaya mezarları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Selendi Cirit Çorbası",
+      "aciklama": "Geleneksel cirit müsabakaları ve özel köy buluşmalarında kazanlarda kaynatılan, dövme buğday ve et suyunun ağır ateşte pişirilmesiyle hazırlanan köklü bir tören aşıdır."
+    },
+    {
+      "ad": "Selendi Pidesi",
+      "aciklama": "İnce açılmış mayalı hamurun yerel otlar, kıyma veya yöre peynirleri ile doldurularak taş fırınlarda odun ateşinde gevrek kıvama gelene kadar pişirilmesiyle yapılan geleneksel bir fırın ürünüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, aşırı sıcakların azaldığı ve vadi tabanlarında rahatça doğa yürüyüşü yapılabildiği en elverişli zaman dilimidir.",
+    "ulasim_notu": "Manisa il merkezinden Salihli ve Kula güzergâhını takip eden D300 kara yolu üzerinden Selendi ayrımına ulaşılarak karayolu ile sağlanır.",
+    "kulturel_ipucu": "Yörede her yıl düzenlenen geleneksel atlı cirit müsabakaları ve kırsal şenlikler, bölgenin yaşayan atlı spor kültürünü yerinde tanıma imkânı sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Selendi kanyonu",
+    "Güllüce peribacaları Selendi"
+  ]
+}

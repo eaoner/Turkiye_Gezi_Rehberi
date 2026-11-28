@@ -1,0 +1,64 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Sarıgöl",
+  "ilce_slug": "sarigol",
+  "ilce_qid": "Q49278154",
+  "spot": "Gediz Havzası'nın güneydoğusunda uzanan Sarıgöl, uçsuz bucaksız örtü altı Sultaniye üzüm bağları ve kadim ticaret yolları üzerindeki sakin kırsal dokusuyla öne çıkar.",
+  "genel_bakis": "Manisa'nın güneydoğu ucunda, Ege Bölgesi'nin iç kesimlerine açılan geçiş kuşağında konumlanan Sarıgöl, bereketli Gediz Havzası tabanında yer alır. Antik çağlarda Sardes, Philadelphia ve Hierapolis gibi önemli merkezleri birbirine bağlayan kervan ve ticaret yolları üzerinde bir konaklama sahası işlevi görmüştür. Çevredeki köylerde rastlanan antik mimari parçalar, yazıtlı mezar taşları ve eski yerleşim izleri, bölgenin Lidya, Helenistik ve Roma dönemlerinden itibaren kesintisiz bir kırsal yerleşime ev sahipliği yaptığını göstermektedir.\n\nİlçenin belirleyici coğrafi ve kültürel çehresini, vadi tabanını bütünüyle kaplayan dünyaca ünlü Sultaniye üzüm bağları biçimlendirir. Üzüm salkımlarını korumak amacıyla geliştirilen geleneksel örtü altı bağcılık sistemi, hasat mevsiminde ovaya karakteristik beyaz bir görünüm kazandırır. Tarımsal üretimin şekillendirdiği kırsal yaşam, Afşar Barajı çevresindeki sulak alanlar ve yayla mesire yerleriyle birleşerek ilçenin sakin ve doğal dokusunu tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sarıgöl Sultaniye Üzüm Bağları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gediz Ovası boyunca uzanan ve koruyucu örtü sistemiyle donatılmış, çekirdeksiz Sultaniye üzümünün geleneksel tarım yöntemleriyle yetiştirildiği geniş tarımsal peyzaj alanıdır.",
+      "gorsel_arama_terimi": "Sarigol uzum baglari",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Afşar Baraj Gölü ve Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sarıgöl Ovası'nı sulayan baraj gölü, çevresindeki ağaçlık alanlar ve sakin sahil şeridiyle doğa yürüyüşü ve açık hava dinlenmesi için kullanılan doğal alandır.",
+      "gorsel_arama_terimi": "Afsar Baraji Manisa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Asar Yaylası Mesire Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezinin güneyindeki yüksek yamaçlarda çam ağaçlarıyla çevrili, temiz havası ve ova manzarası sunan doğal dinlenme ve yürüyüş rotasıdır.",
+      "gorsel_arama_terimi": "Sarigol Asar yaylasi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dindarlı Antik Yerleşim Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Dindarlı Köyü çevresinde bulunan ve Roma devrine tarihlenen yazıtlı mezar stelleri, antik sütun parçaları ile mimari taş blokların yer aldığı açık hava arkeolojik alanıdır.",
+      "gorsel_arama_terimi": "Sarigol Dindarli koyu kalintilari",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sarıgöl Sultaniye Üzümü",
+      "aciklama": "Bölgenin kireçli alüvyon topraklarında yetişen, ince kabuklu, yüksek şeker oranına sahip taze veya kurutulmuş çekirdeksiz beyaz üzümdür."
+    },
+    {
+      "ad": "Üzüm Pekmezi",
+      "aciklama": "Bağ bozumunda toplanan Sultaniye üzümlerinin şırasının geleneksel yöntemlerle kaynatılmasıyla üretilen doğal ve katkısız tatlıdır."
+    },
+    {
+      "ad": "Sarıgöl Pidesi",
+      "aciklama": "İnce açılmış mayalı hamur içerisine yöresel peynir veya kıyma harcı konularak odun ateşinde taş tabanlı fırınlarda pişirilen gevrek pidedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Bağ bozumu ve örtü altı bağ manzarasının en canlı izlendiği eylül ve ekim ayları ile ilkbahar dönemi ziyaret için en elverişli zamanlardır.",
+    "ulasim_notu": "Manisa il merkezine yaklaşık 135 kilometre mesafede bulunan ilçeye Alaşehir ve Salihli güzergahındaki kara yolu üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "Geleneksel bağ bozumu sürecinde bağ yollarını gezerek sofralık üzümlerin dalından toplanışını ve kurutma sergilerini gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Sarigol uzum baglari Manisa",
+    "Afsar Baraji Sarigol",
+    "Sarigol genel gorunum",
+    "Sarigol bag bozumu"
+  ]
+}

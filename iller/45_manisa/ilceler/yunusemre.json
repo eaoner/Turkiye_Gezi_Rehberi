@@ -1,0 +1,64 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Yunusemre",
+  "ilce_slug": "yunusemre",
+  "ilce_qid": "Q16968958",
+  "spot": "Spil Dağı eteklerinden Yunt Dağları'na uzanan Yunusemre, Aigai Antik Kenti ve Osmanlı klasik mimarisinin anıtsal örnekleriyle öne çıkar.",
+  "genel_bakis": "Manisa'nın batı ve kuzeybatı kesimini kapsayan Yunusemre, Spil Dağı'nın kuzey yamaçlarından Gediz Havzası'na ve Yunt Dağları'nın engebeli volkanik coğrafyasına kadar uzanır. 2012 yılında il merkezinin ikiye ayrılmasıyla kurulan ilçe, hem modern kentsel alanları hem de derin bir tarihi mirası bünyesinde barındırır. Antik Çağ'da Aiolis bölgesinin önemli dağ yerleşimlerinden biri olan Aigai kalıntıları ilçe sınırları içerisinde yer alırken, kent merkezinde Mimar Sinan ve saray mimarlarının izlerini taşıyan anıtsal külliyeler yükselir.\n\nİlçe coğrafyası, zeytinlikler ve verimli bağlarla çevrili kırsal dokusuyla Ege kültürünün özgün bir kesitini sunar. Osmanlı şehzadelerinin sancak beyliği yaptığı dönemin mimari zenginliği, Spil Dağı eteklerindeki mesire alanları ve Yunt Dağları köylerindeki geleneksel taş doku, bölgenin kültürel ve doğal çeşitliliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aigai Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Yunt Dağları üzerindeki Köseler Köyü yakınında kurulu olan Aigai, MÖ 8. yüzyıla kadar uzanan köklü bir Aiolis yerleşimidir. Güçlü sur duvarları, anıtsal agora binası, tiyatro ve bouleuterion kalıntılarıyla volkanik topoğrafya üzerinde yükselir.",
+      "gorsel_arama_terimi": "Aigai Manisa",
+      "wikidata_qid": "Q404455"
+    },
+    {
+      "ad": "Muradiye Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sultan III. Murad adına 16. yüzyılın son çeyreğinde Mimar Sinan'ın projesi doğrultusunda inşa edilen külliye; cami, medrese ve imaretten oluşur. İznik çinileri, mermer işçiliği ve klasik Osmanlı mimarisi oranlarıyla dönemin seçkin bir anıtıdır.",
+      "gorsel_arama_terimi": "Muradiye Mosque Manisa",
+      "wikidata_qid": "Q6937267"
+    },
+    {
+      "ad": "Süreyya Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Spil Dağı eteklerinde yer alan tabiat parkı, çam ormanları, zengin bitki örtüsü ve su kaynaklarıyla çevre halkının temiz hava ve doğa yürüyüşü için tercih ettiği korunmuş bir yeşil alandır.",
+      "gorsel_arama_terimi": "Sureyya Tabiat Parki Manisa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Manisa Osmanlı Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Şehzadeler şehri kimliğini yansıtan müze, Osmanlı dönemi günlük yaşamını, saray kültürünü ve Manisa'da sancak beyliği yapmış Osmanlı padişahlarının dönemlerini anlatan görsel ve etnografik ögelere ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Manisa Osmanli Muzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Manisa Kebabı",
+      "aciklama": "Özel olarak hazırlanan kıymanın şişlere geçirilip kömür ateşinde pişirilmesi, tereyağlı tırnak pide üzerinde sumak ve domates sosu eşliğinde servis edilmesiyle hazırlanan kente özgü geleneksel lezzet."
+    },
+    {
+      "ad": "Mesir Macunu",
+      "aciklama": "Kırk bir çeşit baharat ve şifalı otun karışımıyla hazırlanan, kökeni Osmanlı dönemine dayanan ve asırlardır geleneksel yöntemlerle üretilen tescilli tatlı karışım."
+    },
+    {
+      "ad": "Sinkonta",
+      "aciklama": "Bal kabağının un, soğan ve zeytinyağı ile harmanlanıp fırınlanmasıyla yapılan, üzerine sarımsaklı yoğurt gezdirilerek sunulan Ege mutfağına özgü hafif bir zeytinyağlı yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hem açık alandaki Aigai ören yerini rahatça gezmek hem de doğa yürüyüşleri yapmak için en elverişli dönemdir.",
+    "ulasim_notu": "İlçe merkezine şehir içi toplu taşıma hatlarıyla rahatça ulaşılabilir; Yunt Dağları'ndaki Aigai Antik Kenti'ne ise kırsal karayolu üzerinden özel araçla erişim sağlanır.",
+    "kulturel_ipucu": "Tarihi külliyeleri incelerken klasik dönem taş ve çini işçiliğinin ayrıntılarına dikkat edebilir, dağ köylerinde ise yöresel zeytincilik kültürünü gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Aigai Manisa",
+    "Muradiye Mosque Manisa",
+    "Sureyya Tabiat Parki Manisa",
+    "Manisa Muradiye Medresesi"
+  ]
+}

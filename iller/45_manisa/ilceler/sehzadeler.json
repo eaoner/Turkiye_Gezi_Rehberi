@@ -1,0 +1,64 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Şehzadeler",
+  "ilce_slug": "sehzadeler",
+  "ilce_qid": "Q16961654",
+  "spot": "Spil Dağı eteklerinde yükselen Şehzadeler, Saruhanlı Beyliği ve Osmanlı şehzadelik mirasını barındıran anıtsal camileri ve köklü kültürel dokusuyla öne çıkar.",
+  "genel_bakis": "Şehzadeler, Manisa'nın tarihî çekirdeğini oluşturan ve Osmanlı Devleti döneminde tahta çıkan birçok şehzadenin sancak beyliği yaptığı merkez yerleşimdir. Spil Dağı'nın kuzey eteklerinde konumlanan ilçe; Saruhanlılar devrinden kalan medreseler, Osmanlı klasik mimarisinin anıtsal camileri, hanlar ve hamamlarla şekillenen zengin bir kültürel mirasa sahiptir. Gediz Ovası'nın verimli topraklarıyla çevrelenen coğrafya, köklü geçmişini şehir dokusuna yansıtır.\n\nİlçe merkezinde yer alan Muradiye Camii ve Sultan Camii gibi başyapıtlar, taş ve çini işçiliğinin seçkin örneklerini sergiler. Spil Dağı eteklerine uzanan sokaklar, geleneksel Türk-İslam kentsel planlamasını ve asırlık Mesir Macunu geleneğinin doğduğu tarihî külliye atmosferini yaşatır. Doğal peyzaj ile mimari mirasın buluştuğu Şehzadeler, Ege Bölgesi'nin en önemli tarih ve kültür duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Muradiye Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mimar Sinan'ın projesini çizdiği ve III. Murad adına inşa edilen külliye; cami, medrese ve imaretten oluşur. Kesme taş mimarisi, mermer işçiliği ve İznik çinileriyle bezenmiş klasik Osmanlı döneminin önemli eserlerindendir.",
+      "gorsel_arama_terimi": "Muradiye Camii Manisa",
+      "wikidata_qid": "Q12810960"
+    },
+    {
+      "ad": "Sultan Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yavuz Sultan Selim'in eşi Hafsa Sultan tarafından yaptırılan külliye, cami, darüşşifa, medrese ve sıbyan mektebi yapılarını içerir. Her yıl düzenlenen geleneksel Mesir Macunu Festivali'nin simgesel merkezidir.",
+      "gorsel_arama_terimi": "Sultan Camii Manisa",
+      "wikidata_qid": "Q6073167"
+    },
+    {
+      "ad": "Manisa Ulu Camii ve Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Saruhanlı Beyi İshak Çelebi tarafından Spil Dağı eteğinde yaptırılan yapı topluluğu, beylikler dönemi mimarisinin en özgün örneklerindendir. Ahşap kündekari minberi ve bitişiğindeki medresesiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Manisa Ulu Camii",
+      "wikidata_qid": "Q6043977"
+    },
+    {
+      "ad": "Kurşunlu Han",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Saruhanlı Beyliği döneminde inşa edilen iki katlı kervansaray mimarisine sahip han, revaklı iç avlusu ve kesme taş örgüleriyle günümüze ulaşmış önemli bir ticaret ve zanaat yapısıdır.",
+      "gorsel_arama_terimi": "Kurşunlu Han Manisa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Manisa Kebabı",
+      "aciklama": "Kıyma etin şişlere geçirilerek kömür ateşinde pişirilmesi, tereyağlı pide üzerine sumak ve domates sosu eşliğinde servis edilmesiyle hazırlanan coğrafi işaretli yöresel yemektir."
+    },
+    {
+      "ad": "Mesir Macunu",
+      "aciklama": "Hafsa Sultan'ın sağlığına kavuşması amacıyla kırk bir çeşit şifalı baharat ve bitki özünün harmanlanmasıyla üretilen, asırlık geçmişe sahip geleneksel bir tatlıdır."
+    },
+    {
+      "ad": "Sinkonta",
+      "aciklama": "Balkabağının zeytinyağı, un ve soğanla fırınlanmasıyla yapılan, hafifliği ve özgün aromasıyla bilinen yöresel bir sebze yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman hava şartları sayesinde tarihi külliyeleri ve kentsel dokuyu yürüyerek gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İlçe merkezine demir yolu ve kara yoluyla kolayca ulaşılabilir; tarihi eserlerin büyük bölümü birbirine yürüme mesafesinde yer alır.",
+    "kulturel_ipucu": "Tarihi külliyelerin avlularını incelerken klasik Osmanlı ve beylikler devri taş ve ahşap işçiliği detaylarına dikkat edilmesi tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Muradiye Camii Manisa",
+    "Sultan Camii Manisa",
+    "Manisa Ulu Camii",
+    "Kurşunlu Han Manisa"
+  ]
+}

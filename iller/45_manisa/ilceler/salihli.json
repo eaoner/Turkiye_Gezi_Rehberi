@@ -1,0 +1,60 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Salihli",
+  "ilce_slug": "salihli",
+  "ilce_qid": "Q2187863",
+  "spot": "Lidya Krallığı'nın görkemli başkenti Sardes'e ev sahipliği yapan Salihli, köklü tarihi mirası, şifalı termal suları ve bereketli Gediz Ovası ile öne çıkar.",
+  "genel_bakis": "Gediz Ovası'nın verimli toprakları üzerinde ve Bozdağlar'ın kuzey eteklerinde kurulan Salihli, antik çağlardan bu yana Batı Anadolu'nun en önemli yerleşim merkezleri arasında bulunur. Tarihte ilk paranın basıldığı Lidya Krallığı'nın başkenti Sardes Antik Kenti'ne ev sahipliği yapan ilçe; anıtsal Artemis Tapınağı, restore edilen gymnasium kompleksi ve antik dönemin en büyük sinagoglarından biriyle evrensel ölçekte bir kültürel mirası barındırır. İlçe sınırlarında yer alan Bin Tepeler bölgesi ise Lidya krallarına ve soylularına ait devasa tümülüs mezarlarıyla Anadolu piramitleri olarak adlandırılan etkileyici bir silüet çizer.\n\nSalihli'nin coğrafi zenginliği, Kula-Salihli UNESCO Küresel Jeoparkı sınırlarına uzanan volkanik ve kanyon oluşumlarıyla tamamlanır. Kurşunlu Kaplıcaları ve çevresindeki vadiler, zengin bitki örtüsü ve jeotermal kaynaklarıyla ilçenin doğa turizmi potansiyelini güçlendirir. Tarımsal açıdan Sultaniye üzümünün en verimli yetiştiği sahalardan biri olan ilçe, kendine özgü pişirme tekniğiyle hazırlanan odun köftesi gibi tescilli lezzetleriyle de Batı Anadolu'nun zengin mutfak kültürünü yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sardes Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Lidya Krallığı'nın başkenti olan kent; anıtsal Artemis Tapınağı, mermer sütunlu gymnasium kompleksi ve korunmuş antik sinagogu ile Anadolu arkeolojisinin en seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Sardis gymnasium",
+      "wikidata_qid": "Q232615"
+    },
+    {
+      "ad": "Bin Tepeler Lidya Tümülüsleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Marmara Gölü'nün güneyinde yükselen ve Kral Alyattes'in mezarını da içeren yaklaşık doksan adet anıtsal yığma tepe mezar, Lidya soylularının nekropol alanını oluşturur.",
+      "gorsel_arama_terimi": "Bintepeler tumulus",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kurşunlu Kaplıcaları ve Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bozdağ eteklerindeki ağaçlık bir vadi içerisinde yer alan bölge, zengin mineralli jeotermal kaynakları, doğal yürüyüş patikaları ve yeşil doğasıyla dingin bir mola noktası sunar.",
+      "gorsel_arama_terimi": "Kursunlu Kaplicalari Salihli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kız Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gediz Nehri üzerinde yer alan Osmanlı dönemine ait çok gözlü tarihi taş köprü, bölgenin geleneksel taş işçiliğini ve tarihi kervan yollarının izlerini bugüne taşır.",
+      "gorsel_arama_terimi": "Kiz Koprusu Salihli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Salihli Odun Köftesi",
+      "aciklama": "Yalnızca dana ve kuzu eti ile asgari düzeyde tuz kullanılarak meşe odunu közünde şişte pişirilen, ilçeye özgü coğrafi işaret tescilli bir et yemeğidir."
+    },
+    {
+      "ad": "Sultaniye Üzümü",
+      "aciklama": "Gediz Ovası'nın güneşli ikliminde yetişen, hem taze hem de geleneksel yöntemlerle kurutularak tüketilen çekirdeksiz ve yüksek aromalı üzüm çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik alanları rahatça gezmek ve vadi yürüyüşleri yapmak için ılıman hava şartlarının hâkim olduğu ilkbahar ile sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "İlçe, İzmir-Ankara karayolu (D300) üzerinde bulunur. Manisa il merkezine kara yolu ve demir yolu seferleriyle düzenli biçimde bağlanmaktadır.",
+    "kulturel_ipucu": "Sardes Antik Kenti'nde gymnasium ve Artemis Tapınağı arasındaki mesafeyi yürürken antik Pactolus (Sart) Çayı yatağındaki altın arama izlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Sardis gymnasium",
+    "Sardis Temple of Artemis",
+    "Bintepeler tumulus",
+    "Kursunlu Kaplicalari Salihli"
+  ]
+}

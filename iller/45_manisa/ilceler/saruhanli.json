@@ -1,0 +1,51 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Saruhanlı",
+  "ilce_slug": "saruhanli",
+  "ilce_qid": "Q49108766",
+  "spot": "Gediz Ovası'nın bereketli topraklarında bağcılık ve zeytincilikle şekillenen, sakin kırsal dokusuyla öne çıkan ilçe.",
+  "genel_bakis": "Saruhanlı, Gediz Nehri'nin suladığı verimli havzada, Spil Dağı ve Yunt Dağları arasındaki tarımsal zenginliğin merkezinde yer alır. Saruhanoğulları Beyliği döneminden bu yana yerleşime sahne olan ilçe, köklü tarihi mirasını geniş bağ alanları, zeytinlikler ve mısır tarlalarıyla çevrili kırsal bir dokuyla harmanlar. Ege'nin Akdeniz iklimi kuşağında kurulu olan yerleşim, bölgenin tarımsal üretim gücünü yansıtır.\n\nİlçenin kırsal mahalleleri ve köyleri, geleneksel tarım kültürünün günümüzde de canlı kaldığı duraklardır. Özellikle Gediz Nehri kenarındaki taşkın ovaları, sulama göletleri ve asırlık çınar ağaçlarının gölgelediği meydanlar, doğa yürüyüşleri ve sakin kırsal rotalar için elverişli bir zemin sunar. Saruhanlı, tarımsal peyzajı ve Ege kırsal yaşamının dinginliğiyle dikkat çeker.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Saruhanlı Merkez Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde geleneksel taş işçiliği ve sade mimari çizgileriyle yerel cemaatin buluşma noktası olan yapı, ilçe tarihinin hafızasını taşır.",
+      "gorsel_arama_terimi": "Saruhanli Cami Manisa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gediz Nehri Kırsal Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Saruhanlı ovasını boydan boya kat eden nehir yatağı, kıyı şeridindeki söğüt ve kavak ağaçlarıyla zengin bir sulak alan ekosistemi meydana getirir.",
+      "gorsel_arama_terimi": "Gediz Nehri Manisa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gümülceli Asırlık Çınarları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gümülceli Mahallesi civarında köklü geçmişe tanıklık eden anıt çınar ağaçları, doğal gölgelikleri ve su kaynaklarıyla dinlenme imkanı tanır.",
+      "gorsel_arama_terimi": "Manisa Gumulceli cinar agaclari",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sultaniye Çekirdeksiz Üzümü",
+      "aciklama": "Saruhanlı bağlarında özenle yetiştirilen, ince kabuklu yapısı ve yüksek şeker oranıyla tanınan coğrafi işaretli üzüm türü."
+    },
+    {
+      "ad": "Zeytinyağlı Ege Otları",
+      "aciklama": "İlçe ovasında kendiliğinden yetişen şevketi bostan, radika ve ısırgan gibi otların yerel sızma zeytinyağıyla hafifçe pişirildiği geleneksel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Bağ bozumunun yapıldığı eylül ve ekim ayları ile doğanın uyandığı ilkbahar dönemi ziyaret için en uygun zamanlardır.",
+    "ulasim_notu": "Manisa-Akhisar kara yolu güzergahında yer alan ilçeye il merkezinden ve komşu ilçelerden düzenli toplu taşıma seferleriyle ulaşılır.",
+    "kulturel_ipucu": "Geleneksel bağcılık kültürünü ve kurutma sergilerini gözlemlemek için kırsal mahalle yollarında yürüyüşler planlanabilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Saruhanli Manisa",
+    "Gediz Nehri Saruhanli"
+  ]
+}

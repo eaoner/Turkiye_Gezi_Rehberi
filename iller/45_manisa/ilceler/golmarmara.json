@@ -1,0 +1,51 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Gölmarmara",
+  "ilce_slug": "golmarmara",
+  "ilce_qid": "Q49277526",
+  "spot": "Gediz Havzası'nın bereketli topraklarında Marmara Gölü kıyısında kurulan Gölmarmara, antik Lidya izleri ve geleneksel tarım kültürüyle öne çıkar.",
+  "genel_bakis": "Gölmarmara, Manisa'nın iç kesimlerinde, Gediz grabeninin kuzeyinde yer alan ve adını kıyısında yer aldığı Marmara Gölü'nden alan tarihi bir yerleşimdir. Antik çağlarda Lidya Krallığı'nın kalbi sayılan Sardes ile Bin Tepeler nekropol alanının yakın etki sahasında bulunan bölge, binlerce yıllık tarımsal üretim geleneğini günümüze taşır. Verimli alüvyon ovaları, bağcılık ve kavun yetiştiriciliği ile çevrili ilçe merkezi, sakin dokusunu korumaktadır.\n\nİlçe coğrafyasının en belirgin öğesi olan Marmara Gölü havzası, su kuşlarının konakladığı sulak alan niteliği ve kıyı peyzajıyla ekolojik açıdan değer taşır. Osmanlı döneminde kervan yollarının geçtiği bir menzil noktası işlevi gören ilçe, camileri ve kırsal mimari örnekleriyle dingin bir Ege atmosferi barındırır. Göl kıyısındaki sazlıklar ve çevresindeki tepeler, fotoğrafçılık ve doğa yürüyüşü için elverişli rotalar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Marmara Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gölmarmara ve Salihli arasında yer alan tektonik kökenli alüvyon set gölüdür. Kuş göç yolları üzerinde bulunan havza, tepeli pelikan ve balıkçıl türlerinin kuluçka ve beslenme sahasıdır.",
+      "gorsel_arama_terimi": "Marmara Golu Manisa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şahyar Köyü ve Çevresi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Göl kıyısına hâkim tepeler üzerine kurulu geleneksel köy yerleşimi, kırsal taş mimari dokusu ve göl manzaralı seyir noktalarıyla ilçe tarihini yansıtır.",
+      "gorsel_arama_terimi": "Golmarmara Sahyar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gölmarmara Halime Hatun Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde inşa edilen ve klasik dönem izlerini taşıyan yapı, kesme taş işçiliği ve sade iç mekân süslemeleriyle ilçenin anıtsal dini mirasındandır.",
+      "gorsel_arama_terimi": "Golmarmara Halime Hatun Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gölmarmara Kavunu",
+      "aciklama": "İlçenin verimli alüvyonlu topraklarında susuz yetiştirilen, kendine has tatlı aroması ve sert kabuk yapısıyla meşhur coğrafi işaretli kavun türü."
+    },
+    {
+      "ad": "Yayın Balığı Tava",
+      "aciklama": "Marmara Gölü tatlı su balıkçılığı geleneğine dayanan, mısır ununa bulanarak zeytinyağında kızartılan taze göl balığı yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları göl çevresindeki su seviyesi ve kuş hareketliliği açısından, sonbahar ayları ise kavun hasadı için en uygun dönemdir.",
+    "ulasim_notu": "Manisa merkezine ve Akhisar ile Salihli ilçelerine karayolu bağlantısıyla ulaşılır; göl çevresine yerel köy yollarıyla geçiş sağlanır.",
+    "kulturel_ipucu": "Yaz sonunda düzenlenen bağ ve bostan hasatlarında taze yerel tarım ürünleri köylü tezgâhlarında incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Marmara Golu Manisa",
+    "Golmarmara Halime Hatun Camii"
+  ]
+}

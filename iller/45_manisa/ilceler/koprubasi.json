@@ -1,0 +1,51 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Köprübaşı",
+  "ilce_slug": "koprubasi",
+  "ilce_qid": "Q2911603",
+  "spot": "Demirköprü Baraj Gölü kıyısında uzanan Köprübaşı, çilek bahçeleri, zeytinlikleri ve sakin göl havzası peyzajıyla öne çıkar.",
+  "genel_bakis": "Manisa'nın doğusunda yer alan Köprübaşı, Gediz Havzası ile İç Ege geçiş kuşağında konumlanan sakin bir yerleşimdir. İlçe topraklarının önemli bir kısmını çevreleyen Demirköprü Baraj Gölü, yörenin iklimini yumuşatırken tarımsal çeşitliliğe ve tatlı su balıkçılığına olanak tanır. Geniş çilek tarlaları, zeytinlikler ve meyve bahçeleri, ilçenin kırsal kimliğini ve üretim kültürünü belirleyen temel unsurlar arasındadır.\n\nEngebeli arazisi, plato düzlükleri ve su havzasıyla bütünleşen Köprübaşı, gürültüden uzak doğa yürüyüşleri ve göl kenarı dinlenme alanları sunar. Çevresindeki kırsal mahallelerde geleneksel tarım pratikleri sürdürülürken, baraj gölü çevresindeki sulak alanlar su kuşları ve göçmen türler için doğal bir yaşam koridoru oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Demirköprü Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gediz Nehri üzerinde kurulu olan baraj gölü, geniş su yüzeyi ve kıyı şeridi boyunca uzanan sazlık alanlarıyla su sporları, kıyı yürüyüşleri ve tatlı su balıkçılığı için uygun bir ortam sağlar.",
+      "gorsel_arama_terimi": "Demirköprü Barajı Manisa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Borlu Kırsalı ve Zeytinlikler",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Tarihi geçmişi eskiye uzanan Borlu yerleşimi ve çevresindeki asırlık zeytinlikler, geleneksel Ege köy mimarisi ve tarımsal yaşam biçimini yansıtan yürüyüş rotaları barındırır.",
+      "gorsel_arama_terimi": "Köprübaşı Manisa kırsal",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Köprübaşı Çilek Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin sembol tarım ürünü haline gelen çileğin yetiştirildiği vadi tabanları, ilkbahar ve yaz aylarında kırmızı meyveler ve yeşil örtüyle bezeli tarımsal peyzaj manzaraları sunar.",
+      "gorsel_arama_terimi": "Köprübaşı çilek tarlaları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Köprübaşı Çileği",
+      "aciklama": "İlçenin mikroklima özellikleri sayesinde yüksek aromaya ve belirgin kokuya sahip taze tüketilen coğrafi işaretli çilek çeşididir."
+    },
+    {
+      "ad": "Yayın ve Sazan Balığı",
+      "aciklama": "Demirköprü Baraj Gölü'nden avlanan tatlı su balıklarının mısır ununa bulanarak kızartılmasıyla hazırlanan yöresel bir göl lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Çilek hasadının yapıldığı ve doğanın canlandığı nisan-haziran ayları ile sonbahar serinliği bölgeyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Salihli ve Demirci yönünden bağlanan karayolu ile ulaşım sağlanır; göl kıyısındaki alanlar için özel araç kullanımı tavsiye edilir.",
+    "kulturel_ipucu": "Mayıs aylarında gerçekleşen çilek hasadı döneminde tarlalardaki geleneksel toplama faaliyetlerine tanıklık edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Demirköprü Barajı",
+    "Köprübaşı Manisa"
+  ]
+}

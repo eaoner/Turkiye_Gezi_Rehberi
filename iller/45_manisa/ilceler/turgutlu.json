@@ -1,0 +1,60 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Turgutlu",
+  "ilce_slug": "turgutlu",
+  "ilce_qid": "Q847308",
+  "spot": "Gediz Ovası'nın verimli topraklarında kurulan Turgutlu, köklü kentsel tarihi, bağcılık kültürü ve Çal Dağı eteklerindeki doğal güzellikleriyle öne çıkar.",
+  "genel_bakis": "Gediz Vadisi'nin güneyinde, bereketli alüvyon ovaları üzerinde konumlanan Turgutlu, tarih boyunca Batı Anadolu'nun en hareketli ticaret ve tarım merkezlerinden biri olmuştur. Osmanlı döneminde Kasaba adıyla anılan yerleşim, demiryolu ağının bölgeye ulaşmasıyla birlikte pamuk, tütün ve kuru üzüm ticaretinin önemli bir kavşağı haline gelmiştir. Çal Dağı eteklerinden ovaya uzanan coğrafyası, zengin tarımsal üretimi beslerken ilçenin mimari dokusuna da zanaat ve ticaret kültürünü yansıtmıştır.\n\nİlçenin kentsel dokusu, geleneksel bağ evleri, tarihi camileri ve cumhuriyet döneminin ilk sanayi yapılarıyla biçimlenmiştir. Çevresindeki mesire alanları, yaylaları ve ormanlık vadileri, doğa yürüyüşleri için ferah güzergahlar sunar. Günümüzde tarımsal gücünü koruyan Turgutlu, kültürel birikimi ve yerel değerleriyle Gediz Havzası'nın özgün durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Turgutlu Kent Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Restorasyonu tamamlanan tarihi üzüm ambarı yapısında hizmet veren müze, ilçenin arkeolojik, etnografik ve demiryolu geçmişine dair zengin belge ve objeleri sergiler.",
+      "gorsel_arama_terimi": "Turgutlu Kent Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacı Muharrem Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Osmanlı dönemine tarihlenen cami, kesme taş işçiliği, tavan ahşap süslemeleri ve dönemin yerel mimari karakterini yansıtan zarif hatlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Hacı Muharrem Camii Turgutlu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Irlamaz Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinden Gediz Nehri yönüne uzanan vadi, geniş yürüyüş yolları, amfi tiyatro ve yeşil dinlenme alanlarıyla kentin önemli açık hava rekreasyon sahasıdır.",
+      "gorsel_arama_terimi": "Irlamaz Vadisi Turgutlu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Urganlı Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Turgutlu'nun doğusunda yer alan jeotermal alan, antik dönemlerden bu yana kullanılan şifalı sıcak su kaynakları ve zengin mineral yapısıyla tanınır.",
+      "gorsel_arama_terimi": "Urganlı Kaplıcaları Manisa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sultaniye Kuru Üzümü",
+      "aciklama": "Gediz Ovası'nın güneşinde kurutulan çekirdeksiz Sultaniye üzümü, yüksek aroması ve doğal tatlılığıyla ilçenin en temel tarımsal simgesidir."
+    },
+    {
+      "ad": "Turgutlu Köftesi",
+      "aciklama": "Özel dinlendirilmiş dana ve kuzu kıymasının sade baharatlarla yoğrulup kömür ateşinde pişirilmesiyle hazırlanan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile bağ bozumu dönemine denk gelen eylül ve ekim ayları açık hava gezileri için en elverişli zamanlardır.",
+    "ulasim_notu": "İzmir-Ankara D300 karayolu ve Manisa bağlantı yolları üzerinden kara yoluyla ya da bölgesel tren seferleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Geleneksel bağ bozumu zamanlarında kurutma sergilerini ve asırlık zeytinlikleri çevreleyen kırsal yolları gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Turgutlu Kent Müzesi",
+    "Irlamaz Vadisi Turgutlu",
+    "Urganlı Kaplıcaları Manisa",
+    "Turgutlu Manisa"
+  ]
+}

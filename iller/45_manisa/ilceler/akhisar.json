@@ -1,0 +1,64 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Akhisar",
+  "ilce_slug": "akhisar",
+  "ilce_qid": "Q15963253",
+  "spot": "Antik Çağ'ın köklü ticaret merkezi Thyateira'nın mirasını taşıyan Akhisar, asırlık zeytin ağaçları ve zengin mutfak kültürüyle öne çıkıyor.",
+  "genel_bakis": "Gediz Havzası'nın verimli ovalarında konumlanan Akhisar, binlerce yıllık kesintisiz yerleşim geçmişiyle Ege'nin en kadim merkezleri arasında yer alır. Antik Çağ'da Lidya sınırları içerisinde Thyateira adıyla anılan kent, Erken Hristiyanlık döneminde İncil'in Vahiy bölümünde adı geçen yedi kiliseden birine ev sahipliği yapmıştır. Roma ve Bizans dönemlerinde dokumacılık ve mor boya ticaretiyle ün kazanan yerleşim, Osmanlı devrinde de Saruhan Sancağı'nın stratejik idari ve iktisadi odaklarından biri olmayı sürdürmüştür.\n\nGünümüzde ilçe, engin tarım arazilerini çevreleyen milyonlarca zeytin ağacıyla Türkiye'nin zeytin ve zeytinyağı başkenti kabul edilir. Tarihi sokak dokusunu koruyan geleneksel çarşıları, köklü zanaat kolları ve kendine has gastronomik kimliği ilçenin kültürel zenginliğini pekiştirir. Hem arkeolojik kalıntıları hem de kırsal peyzajı bünyesinde barındıran Akhisar, Batı Anadolu'nun tarihsel sürekliliğini yakından yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Thyateira Antik Kenti (Tepe Mezarlığı Ören Yeri)",
+      "kategori": "Antik Kent",
+      "aciklama": "Kent merkezinde yer alan ören yeri, İncil'de bahsi geçen Yedi Kilise'den biri olan Thyateira'nın kalıntılarını barındırır. Arkeolojik kazılarda açığa çıkarılan sütunlu cadde, bazilika ve Roma dönemi sivil yapı kalıntıları ilçenin köklü geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Thyateira Akhisar",
+      "wikidata_qid": "Q262573"
+    },
+    {
+      "ad": "Akhisar Arkeoloji ve Etnografya Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Eski idari binada hizmet veren müzede, Thyateira kazılarından çıkarılan heykeller, sikkeler, mezar stelleri ve yörenin zeytincilik ile tütüncülük geçmişini anlatan etnografik eserler sergilenir.",
+      "gorsel_arama_terimi": "Akhisar Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Paşa Camii ve Hamamı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "15. yüzyıl Osmanlı mimarisinin sade ve dengeli özelliklerini taşıyan külliye, kubbeli camisi, medresesi ve bitişiğindeki tarihi çifte hamamıyla ilçenin klasik dönem dokusunu yansıtır.",
+      "gorsel_arama_terimi": "Akhisar Paşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şeyh İsa Camii ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "15. yüzyılda yaşamış din ve ilim insanı Şeyh İsa adına inşa edilen yapı, Akhisar'ın manevi mirasının ve geleneksel Çağlak Festivali ananesinin doğduğu merkez konumundadır.",
+      "gorsel_arama_terimi": "Akhisar Şeyh İsa Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akhisar Köftesi",
+      "aciklama": "Yalnızca dana kıyması, tuz ve kuru soğan kullanılarak yoğurulan, ekmeksiz ve baharatsız hazırlanıp odun ateşinde pişirilen geleneksel coğrafi işaretli lezzet."
+    },
+    {
+      "ad": "Akhisar Zeytini ve Zeytinyağı",
+      "aciklama": "İlçenin verimli topraklarında yetişen uslu ve domat cinsi zeytinlerden elde edilen, düşük asit oranı ve rayihasıyla ünlü zeytin ve zeytinyağları."
+    },
+    {
+      "ad": "Katmer",
+      "aciklama": "İnce açılmış yufkanın içerisine peynir, maydanoz veya tahin eklenerek sac üzerinde pişirilen çıtır hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava arkeolojik alanlarını ve zeytin hasadı dönemindeki kırsal peyzajı keşfetmek için en uygun dönemdir.",
+    "ulasim_notu": "İzmir-İstanbul karayolu üzerinde bulunan ilçeye şehirlerarası otobüs hatları, İzmir Mavi Treni ve Manisa merkezden kalkan minibüslerle rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Mayıs aylarında asırlık bir gelenek olarak sürdürülen Şeyh İsa anma etkinlikleri ve geleneksel Çağlak kültürü ilçenin yerel dokusunu tanımak için elverişlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Thyateira",
+    "Thyateira Akhisar",
+    "Akhisar Paşa Camii",
+    "Akhisar Arkeoloji Müzesi"
+  ]
+}

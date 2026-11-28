@@ -1,0 +1,64 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Kırkağaç",
+  "ilce_slug": "kirkagac",
+  "ilce_qid": "Q49277723",
+  "spot": "Bakırçay Havzası'nın bereketli topraklarında yükselen Kırkağaç; asırlık anıt zeytin ağacı, tarihi saat kulesi ve coğrafi işaretli kavun kültürüyle öne çıkar.",
+  "genel_bakis": "Kırkağaç, Manisa il merkezinin kuzeyinde, Bakırçay Havzası boyunca uzanan verimli tarım arazilerinin merkezinde yer alır. Antik dönemlerden günümüze kesintisiz iskân gören ilçe, Yunt Dağları eteklerinde kurulu yerleşim dokusu ve geleneksel Ege mimarisine sahip taş yapılarıyla köklü bir geçmişi yansıtır. Tarih boyunca önemli bir ticaret ve ziraat kavşağı olan yerleşim, Osmanlı döneminde inşa edilen anıtsal saat kulesi ve camileriyle kentsel karakterini kazanmıştır.\n\nİlçenin tarımsal kimliğinin en belirgin simgesi, dayanıklılığı ve aromasıyla bilinen coğrafi işaretli Kırkağaç kavunudur. Hasat döneminde tarlalardan toplanarak özel askı odalarında kış aylarına kadar saklanan kavunlar, bölgenin asırlık ziraat birikimini temsil eder. Ayrıca Bakır Mahallesi sınırlarında yer alan bin yılı aşkın anıt zeytin ağacı, yörede zeytincilik kültürünün antik çağlara uzanan derin köklerini belgeler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kırkağaç Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde 1877 yılında inşa edilen saat kulesi, kesme taş mimarisi ve dört yöne bakan saat kadranlarıyla Kırkağaç'ın simgesel anıt yapılarındandır.",
+      "gorsel_arama_terimi": "Kırkağaç saat kulesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bakır Tarihi Anıt Zeytin Ağacı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bakır Mahallesi'nde bulunan ve yaşının bin yılı aştığı tescillenen anıt zeytin ağacı, Bakırçay Havzası'ndaki kadim zeytincilik mirasının yaşayan anıtıdır.",
+      "gorsel_arama_terimi": "Kırkağaç anıt zeytin ağacı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çiftehanlar Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde inşa edilen cami, klasik taş işçiliği ve sade iç mekân düzenlemesiyle ilçenin dini mimari dokusunu sergileyen önemli örnekler arasındadır.",
+      "gorsel_arama_terimi": "Kırkağaç Çiftehanlar Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yunt Dağları Etekleri Doğa Rotası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin güney kesimini çevreleyen dağ etekleri; zeytinlikler, çam ormanları ve Bakırçay Ovası'nı kuşbakışı gören seyir noktalarıyla yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Yunt Dağları Kırkağaç",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kırkağaç Kavunu",
+      "aciklama": "Kalın kabuğu, sert etli dokusu ve tatlı aromasıyla bilinen, geleneksel yöntemlerle askılarda kış boyunca saklanabilen coğrafi işaretli meyvedir."
+    },
+    {
+      "ad": "Kırkağaç Çiriş Yemeği",
+      "aciklama": "Bahar aylarında dağ eteklerinden toplanan yabani çiriş otunun zeytinyağı ve pirinç ile pişirilmesiyle hazırlanan geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Bakırçay Sızma Zeytinyağı",
+      "aciklama": "Yöredeki asırlık zeytinliklerden toplanan zeytinlerin soğuk sıkım yöntemiyle işlenmesiyle elde edilen düşük asitli natürel yağdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sonbahar ayları hem kavun hasadının askılara asılışını görmek hem de ılıman hava koşullarında tarihi yapıları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İlçe, İzmir-İstanbul kara yolu bağlantısına yakın konumda olup Manisa il merkezine düzenli minibüs ve otobüs seferleriyle bağlıdır.",
+    "kulturel_ipucu": "Geleneksel kavun depolarındaki askı düzenini ve asırlık zeytin ağacının gövde formunu yerinde incelemek yöre kültürünü yakından tanıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kırkağaç saat kulesi",
+    "Kırkağaç anıt zeytin ağacı",
+    "Kırkağaç genel görünüm",
+    "Bakırçay ovası zeytinlikler"
+  ]
+}

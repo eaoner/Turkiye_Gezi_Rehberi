@@ -1,0 +1,90 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "il_slug": "manisa",
+  "il_qid": "Q130553",
+  "bolge": "Ege",
+  "kapak_baslik": "Spil Dağı'nın Gölgesinde Şehzadeler ve Lidya Mirası",
+  "kapak_alt_baslik": "Sardes antik kentinden Kula volkanik tepelerine uzanan köklü bir tarih ve doğa mozaiği",
+  "kapak_gorsel_sorgulari": [
+    "Sardis Artemis Temple",
+    "Muradiye Mosque Manisa",
+    "Kula volcanic cone",
+    "Spil Mountain National Park"
+  ],
+  "editoryal_giris": "Gediz Havzası'nın bereketli toprakları üzerinde yükselen Manisa, antik çağlardan Osmanlı şehzadelik dönemine uzanan katmanlı bir geçmişi barındırır. Antik Lidya Krallığı'nın başkenti Sardes'te paranın ilk basıldığı gymnasium ve Artemis Tapınağı kalıntıları, tarihin dönüm noktalarına ışık tutar. Osmanlı döneminde tahta hazırlanan şehzadelerin kenti olarak anılan yerleşim, Mimar Sinan'ın tasarladığı Muradiye Külliyesi ve Sultan Camii gibi anıtsal klasik yapılarla kimliğini pekiştirmiştir.\n\nKentin doğusunda yer alan Kula ve Salihli jeopark sahası, genç bazalt konileri ve kanyon yarıklarıyla Anadolu'nun nadir volkanik peyzajlarından birini oluşturur. Ahşap karkaslı tarihi Kula evleri ve Spil Dağı Millî Parkı'nın flora zenginliği kentin coğrafi dokusunu tamamlar. Gediz Ovası'nın sultaniye üzüm bağları ve köklü mutfak kültürü, tarih boyunca şekillenen zengin kültürel sürekliliği günümüze taşır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Gediz Nehri havzasında yer alan il, batıda Akdeniz ikliminin etkisindeyken doğu kısımlarında karasal iklime geçiş gösterir. Spil Dağı ve Yunt Dağları arasında uzanan ova verimli tarım alanlarına sahiptir.",
+    "en_iyi_mevsim": "İlkbahar ve sonbahar ayları, açık hava arkeoloji alanları ile jeopark sahasını gezmek için en elverişli dönemdir.",
+    "ulasim_mantigi": "İzmir Adnan Menderes Havalimanı üzerinden kara yolu bağlantısıyla veya İzmir-Ankara demir yolu hattı kullanılarak ulaşım sağlanabilir.",
+    "one_cikan_kimlik": [
+      "Şehzadeler Kenti",
+      "Sardes ve Lidya Uygarlığı",
+      "Kula UNESCO Küresel Jeoparkı",
+      "Spil Dağı Millî Parkı",
+      "Gediz Ovası Tarım Havzası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Şehzade Mirası ve Spil Dağı Etekleri",
+      "duraklar": [
+        "Muradiye Camii",
+        "Sultan Camii ve Külliyesi",
+        "Manisa Ulu Camii",
+        "Ağlayan Kaya",
+        "Spil Dağı Millî Parkı"
+      ],
+      "aciklama": "Merkezde klasik Osmanlı mimarisinin örnekleri olan Muradiye ve Sultan külliyeleri ziyaret edilir. Ardından Spil Dağı eteklerindeki Ağlayan Kaya (Niobe) incelenerek millî park sahasındaki seyir noktalarına çıkılır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Antik Lidya ve Sardes Uygarlığı",
+      "duraklar": [
+        "Sardes Antik Kenti",
+        "Sardes Sinagogu",
+        "Artemis Tapınağı",
+        "Bin Tepeler Lidya Tümülüsleri"
+      ],
+      "aciklama": "Salihli sınırlarında yer alan Lidya Krallığı başkenti Sardes'te anıtsal gymnasium, antik sinagog ve Artemis Tapınağı gezilir. Gün, Marmara Gölü kıyısındaki Bin Tepeler Lidya kral mezarları tümülüs alanı ile tamamlanır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Volkanik Jeopark ve Geleneksel Mimari",
+      "duraklar": [
+        "Kula Divlit Yanardağı",
+        "Kuladokya Peribacaları",
+        "Kula Tarihi Evleri"
+      ],
+      "aciklama": "Kula-Salihli UNESCO Küresel Jeoparkı sınırlarında lav akıntıları, bazalt sütunları ve peri bacası oluşumları incelenir. Öğleden sonra Kula ilçe merkezindeki Osmanlı dönemi ahşap sivil mimarlık örnekleri ziyaret edilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Manisa Kebabı",
+      "aciklama": "Kıymadan hazırlanan köftelerin şişte pişirilip tırnak pide üzerine domates sosu ve eritilmiş tereyağı ile servis edildiği geleneksel et yemeği."
+    },
+    {
+      "ad": "Mesir Macunu",
+      "aciklama": "Hafsa Sultan için hazırlanan ve kırk bir çeşit baharat ile şifalı bitkiden oluşan geleneksel tatlı macun."
+    },
+    {
+      "ad": "Salihli Odun Köftesi",
+      "aciklama": "Kuzu eti kıyması ve az miktarda un ile yoğrularak meşe odunu ateşinde kısa sürede pişirilen yöresel köfte."
+    },
+    {
+      "ad": "Kula Güveci",
+      "aciklama": "Toprak güveçte dana veya kuzu etinin domates ve biberle uzun süre fırınlanmasıyla yapılan geleneksel yemek."
+    },
+    {
+      "ad": "Sinkonta",
+      "aciklama": "Balkabağının fırınlanması, karamelize soğan ve yoğurt sosuyla harmanlanmasıyla sunulan zeytinyağlı Ege yemeği."
+    },
+    {
+      "ad": "Akhisar Köftesi",
+      "aciklama": "Yalnızca dana kıyması, tuz ve soğan kullanılarak ızgarada pişirilen, tereyağlı sıcak pide üzerinde ikram edilen köfte."
+    }
+  ],
+  "editoryal_not": "Geniş bir coğrafyaya yayılan kentin tarihi ve jeolojik durakları arasındaki mesafeler dikkate alınmalı, merkez odaklı bir günün ardından Salihli ve Kula istikametine uzanan bir rota planlanmalıdır."
+}

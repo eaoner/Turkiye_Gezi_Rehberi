@@ -1,0 +1,55 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Ahmetli",
+  "ilce_slug": "ahmetli",
+  "ilce_qid": "Q49277132",
+  "spot": "Gediz Havzası'nın bereketli topraklarında bağcılık geleneği ve Lidya mirasını buluşturan sakin bir Ege durağı.",
+  "genel_bakis": "Ahmetli, Manisa'nın doğusunda verimli Gediz Ovası'nın kalbinde yer alır. Antik çağlardan itibaren Lidya Krallığı'nın etki sahasında bulunan ilçe, güneyinde yükselen Çal Dağı etekleri ile kuzeyinde uzanan alüvyal ova düzlüğü arasında konumlanır. Tarih boyunca Sart ile Smyrna arasındaki geçiş güzergâhında yer alması, ilçenin tarımsal ve kentsel gelişimine yön vermiştir.\n\nGünümüzde ilçe ekonomisi ve günlük yaşam büyük ölçüde bağcılık, zeytincilik ve meyve üretimi etrafında şekillenir. Akdeniz iklim kuşağında yer alan Ahmetli, geleneksel Ege kırsal dokusunu koruyan sakin mahalleleri, akarsu vadileri ve yakın çevresindeki arkeolojik tümülüs sahalarıyla sakin bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bin Tepeler Lidya Tümülüsleri (Ahmetli Kesimi)",
+      "kategori": "Antik Kent",
+      "aciklama": "Lidya Krallığı dönemine tarihlenen ve krallara ile soylulara ait anıtsal mezar tepelerinden oluşan Bin Tepeler nekropol alanının batı uzantısı, Ahmetli'nin Kendirlik ve Hacıköseli mahalleleri sınırlarına kadar uzanır. Bölge, antik çağın piramitleri olarak adlandırılan devasa konik toprak yığınlarıyla arkeolojik peyzaj oluşturur.",
+      "gorsel_arama_terimi": "Bintepeler Lidya Tumulusleri",
+      "wikidata_qid": "Q12808945"
+    },
+    {
+      "ad": "Çakıcı Mehmet Efe Taş Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gencer Çayı üzerinde yer alan ve kesme taş işçiliğiyle inşa edilen kemerli köprü, yerel mimari mirası yansıtır. Milli Mücadele yıllarında Ege efelerinin geçiş güzergâhı olarak kullanılan köprü, sağlam taş kemer dokusuyla günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Ahmetli Tarihi Tas Kopru",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kelebek Çayı Vadisi ve Baraj Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kelebek Deresi boyunca uzanan vadi, ilçe merkezinin güneyinde doğal yürüyüş ve kırsal seyir imkânı sunar. Çevresindeki makilikler, çam korulukları ve baraj göletinin su peyzajı, bölgenin tarımsal can damarı olan hidrolojik dokuyu gözler önüne serer.",
+      "gorsel_arama_terimi": "Ahmetli Kelebek Cayi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sultaniye Çekirdeksiz Üzümü",
+      "aciklama": "Gediz Ovası'nın yüksek şeker oranına sahip ince kabuklu tescilli üzümüdür; yaş ve kurutulmuş olarak tüketilir."
+    },
+    {
+      "ad": "Gediz Tarhana Çorbası",
+      "aciklama": "Kırmızı biber, domates, nohut ve yoğurt mayalanmasıyla hazırlanan, kuru nane ve zeytinyağı ile pişirilen geleneksel çorbadır."
+    },
+    {
+      "ad": "Zeytinyağlı Şevketi Bostan",
+      "aciklama": "Ege topraklarında yetişen yabani dikenli otun taze sürgünlerinden yapılan, zeytinyağı ve limon terbiyesiyle hazırlanan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile bağ bozumu zamanı olan eylül ve ekim dönemleri açık hava gezileri için en uygun zaman dilimidir.",
+    "ulasim_notu": "İzmir-Ankara D300 kara yolu üzerinde bulunan ilçeye Manisa ve İzmir merkezden kara yolu ve tren seferleriyle ulaşım mümkündür.",
+    "kulturel_ipucu": "Sonbahar aylarında bağ bozumu sonrasında ovada sergilenen üzüm kurutma alanları bölgenin zengin tarım kültürünü gözlemleme olanağı tanır."
+  },
+  "gorsel_arama_terimleri": [
+    "Bintepeler Lidya Tumulusleri",
+    "Gediz Ovasi baglar"
+  ]
+}

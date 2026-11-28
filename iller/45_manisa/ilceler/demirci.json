@@ -1,0 +1,52 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Demirci",
+  "ilce_slug": "demirci",
+  "ilce_qid": "Q2448237",
+  "spot": "Demirci Dağları'nın eteklerinde köklü halıcılık geleneği, çam ormanları ve yayla kültürüyle öne çıkan dağlık ilçe.",
+  "genel_bakis": "Demirci, Manisa'nın kuzeydoğusunda, İç Ege ile Batı Anadolu geçiş kuşağında konumlanan dağlık ve ormanlık bir ilçedir. İlçe, tarih boyunca el dokuması Gördes-Demirci tipi yün halıları ve geleneksel zanaatlarıyla tanınmıştır. Engebeli coğrafyası çam ormanları, yüksek yaylalar ve derin vadilerle çevrili olup zengin bir bitki örtüsüne ve serin dağ iklimine sahiptir.\n\nMilli Mücadele yıllarında Demirci Akıncıları'nın gösterdiği direnişle cumhuriyet tarihinde önemli bir yere sahip olan ilçe, günümüzde geleneksel el sanatlarını yaşatan atölyeleri, yayla turizmi potansiyeli ve şifalı termal kaynaklarıyla sakin bir keşif rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Demirci Sarıçayır Doğa Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Demirci Dağları eteklerinde yer alan, karaçam ormanları ve geniş çayırlarıyla bilinen rekreasyon ve kamp alanıdır. Yüksek rakımı sayesinde yaz aylarında serin havası ve yürüyüş parkurlarıyla doğa meraklılarını ağırlar.",
+      "gorsel_arama_terimi": "Demirci Manisa yayla",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hisar Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Demirci ilçe merkezine yakın konumda bulunan kaplıcalar, bölgenin tektonik yapısından beslenen şifalı jeotermal sularıyla bilinir. Tarih boyunca dinlenme ve tedavi amacıyla kullanılan geleneksel bir termal merkezdir.",
+      "gorsel_arama_terimi": "Demirci Hisar kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Demirci Evleri ve Çarşısı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel ahşap çatkılı taş mimarinin korunduğu sokak dokusu ile tarihi demircilik, semercilik ve halıcılık zanaatlarının sürdürüldüğü geleneksel çarşı yerleşimidir.",
+      "gorsel_arama_terimi": "Demirci Manisa sokakları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Demirci Keşkeği",
+      "aciklama": "Dövülmüş buğday ve kuzu etinin büyük kazanlarda uzun süre pişirilip tokmakla dövülmesiyle hazırlanan, üzerine tereyağlı sos gezdirilerek servis edilen geleneksel tören yemeğidir."
+    },
+    {
+      "ad": "Demirci Hünnapı",
+      "aciklama": "İlçenin mikroklima alanlarında yetiştirilen, iri taneleri ve yüksek besin değeriyle bilinen tescilli meyvedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları yayla gezileri ve doğa yürüyüşleri için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Manisa merkezden ve Salihli üzerinden kara yolu ile ulaşım sağlanır; dağlık virajlı yollarda dikkatli sürüş önerilir.",
+    "kulturel_ipucu": "İlçedeki dokuma tezgâhlarında sürdürülen geleneksel yün cami ve ev halıcılığı kültürünü yerinde inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Demirci Manisa",
+    "Demirci dağları Manisa",
+    "Demirci Manisa orman"
+  ]
+}

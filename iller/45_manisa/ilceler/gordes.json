@@ -1,0 +1,52 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Gördes",
+  "ilce_slug": "gordes",
+  "ilce_qid": "Q49277531",
+  "spot": "Geleneksel Türk düğümlü el dokuması Gördes halıları, zengin bor madeni yatakları ve çam ormanlarıyla çevrili vadileriyle tanınan tarihi bir Batı Anadolu ilçesi.",
+  "genel_bakis": "Gördes, Manisa il merkezinin kuzeydoğusunda, Yunt Dağları silsilesi ile İç Ege platolarının kesiştiği engebeli bir coğrafyada konumlanır. Antik Lidya ve Frigya sınır hatlarında kurulan yerleşim, tarih boyunca zanaat geleneğiyle öne çıkmış; özellikle çift düğüm tekniğiyle dünya dokuma literatürüne giren Gördes halılarıyla uluslararası bir üne kavuşmuştur. Milli Mücadele döneminde Demirci Akıncıları ve Gördesli Makbule Hanım önderliğinde sergilenen direniş, ilçenin milli hafızasında köklü bir yer tutar.\n\nİlçenin topografyası çam ormanları, meşe korulukları ve akarsu vadileriyle şekillenmiştir. Gördes Baraj Gölü su havzası ve çevresindeki yaylalar doğa yürüyüşleri için elverişli alanlar sunar. Günümüzde tarım, zeytincilik, hayvancılık ve zengin zeolit madenciliğiyle öne çıkan ilçe, sakin yaşam temposu ve geleneksel taş mimarisini koruyan kırsal mahalleleriyle özgün bir kültürel rota niteliği taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gördesli Makbule Hanım Heykeli ve Şehitlik Parkı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Milli Mücadele yıllarında genç yaşta cepheye koşarak Gördes ve Demirci dağlarında çete savaşlarına katılan kahraman Türk kadını Gördesli Makbule Hanım anısına ilçe meydanında inşa edilmiş anıt yapıdır.",
+      "gorsel_arama_terimi": "Gordes Makbule Hanim heykeli Manisa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gördes Baraj Gölü ve Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gördes Çayı üzerine kurulu baraj gölü, çam koruluklarıyla çevrili kıyı şeridi ve sucul ekosistemiyle ilçe coğrafyasının en önemli dinlenme ve su havzası alanlarından biridir.",
+      "gorsel_arama_terimi": "Gordes Baraj Golu Manisa",
+      "wikidata_qid": "Q6073177"
+    },
+    {
+      "ad": "Eski Gördes Tarihi Kalıntıları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Heyelan tehlikesi nedeniyle 1948 yılından sonra terk edilerek yeni yerine taşınan eski yerleşim bölgesindeki taş temel kalıntıları, çeşmeler ve tarihi mezar taşlarını barındıran açık hava dokusudur.",
+      "gorsel_arama_terimi": "Eski Gordes yerlesimi Manisa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gördes Güveci",
+      "aciklama": "Toprak kaplarda odun ateşinde ağır ağır pişirilen, yörenin dağ kekikleriyle beslenen kuzu eti, domates ve sarımsak harmanıyla hazırlanan geleneksel bir fırın yemeğidir."
+    },
+    {
+      "ad": "Gördes Çörek Ekmeği",
+      "aciklama": "Ekşi maya ve nohut mayası kullanılarak taş fırınlarda pişirilen, kabuğu gevrek, içi gözenekli ve uzun süre tazeliğini koruyan geleneksel köy ekmeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğanın canlandığı, vadilerin yeşillendiği ve yayla yollarının rahatça gezilebildiği ilkbahar ve sonbahar ayları en uygun ziyaret dönemidir.",
+    "ulasim_notu": "Manisa merkezine ve Akhisar ilçesine karayolu ile düzenli minibüs seferleri bulunur; Akhisar-Demirci güzergahı üzerinden kolaylıkla ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki dokuma atölyelerinde kök boyalı ipliklerle dokunan çift düğümlü geleneksel Gördes seccade ve halı desenlerini yakından inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Gordes Baraj Golu Manisa",
+    "Gordes halisi dokuma Manisa",
+    "Gordes ilcesi Manisa"
+  ]
+}

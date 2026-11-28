@@ -1,0 +1,52 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Soma",
+  "ilce_slug": "soma",
+  "ilce_qid": "Q16052713",
+  "spot": "Bakırçay Havzası'nın kuzeyinde yükselen Yırca ve Darkale sırtlarıyla çevrili Soma, köklü madencilik mirasını kadim dağ köyleri ve zengin çam ormanlarıyla harmanlar.",
+  "genel_bakis": "Manisa'nın kuzeybatısında, Kırkağaç ve Bergama sınırında konumlanan Soma, verimli Bakırçay Ovası'nın dağlık yükseltilerle buluştuğu stratejik bir coğrafyada yer alır. Antik dönemden bu yana yerleşim gören ilçe, tarihi süreç boyunca Mysia ile Lidya bölgeleri arasındaki geçiş yollarının üzerinde konumlanmıştır. Yakın dönemde madencilik sanayisi ve enerji üretimiyle öne çıksa da çevresini kuşatan vadiler, meşe ve çam ormanları ile zengin kırsal dokusunu muhafaza etmeyi başarmıştır.\n\nİlçenin geleneksel kimliği, dik yamaçlara basamaklar halinde inşa edilmiş özgün dağ köylerinde somutlaşır. Özellikle dar sokakları ve ahşap karkaslı taş mimarisiyle dikkat çeken kadim yerleşimler, Bakırçay vadisine tepeden bakan seyir noktaları sunar. Doğal fauna ve flora bakımından zengin Sevişler Baraj Gölü havzası ve çevredeki yaylalar, yörenin sanayi kimliğinin ardında barınan huzurlu coğrafi dokuyu oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Darkale (Tarhala) Köyü",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Sarp bir kaya yamacına kademeli olarak yaslanmış ahşap ve taş dokulu geleneksel evleri, daracık taş döşeli sokakları ve yüzlerce yıllık geçmişiyle yörenin en özgün kırsal mimari alanıdır.",
+      "gorsel_arama_terimi": "Darkale Soma Manisa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sevişler Baraj Gölü ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bakırçay'ın kolları üzerinde kurulu olan baraj gölü, etrafını saran çam korulukları ve durgun su manzarasıyla doğa yürüyüşleri ile açık hava dinlenmeleri için tercih edilir.",
+      "gorsel_arama_terimi": "Sevisler Baraji Soma",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Damgacı Camii ve Tarihi Çeşmeler",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Osmanlı dönemine tarihlenen taş işçiliği ve sade mimari çizgileriyle ilçe merkezinin erken yerleşim dönemine ışık tutan anıtsal dini yapılardandır.",
+      "gorsel_arama_terimi": "Soma Damgaci Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Soma Helvası",
+      "aciklama": "Geleneksel yöntemlerle susam ve tahinin kıvam almasıyla hazırlanan, lifli yapısı ve hafif tadıyla bilinen tescilli yöresel tatlıdır."
+    },
+    {
+      "ad": "Ege Otlu Börek ve Çalkama",
+      "aciklama": "Bakırçay Ovası eteklerinden toplanan ısırgan, arapsaçı ve yabani yeşilliklerin harmanlanmasıyla yapılan mısır unlu geleneksel tepsi böreğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve tarihi köy sokaklarını rahatça keşfetmek için ilkbahar ile sonbahar ayları idealdir.",
+    "ulasim_notu": "İzmir-İstanbul karayolu ve demiryolu güzergahında bulunan ilçeye Manisa ve Balıkesir üzerinden düzenli seferlerle ulaşılır.",
+    "kulturel_ipucu": "Darkale sokaklarındaki sivil mimariyi gezerken dik rampalar için uygun yürüyüş ayakkabıları seçilmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Darkale Soma Manisa",
+    "Sevisler Baraji Manisa",
+    "Soma Manisa"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "45",
+  "il_adi": "Manisa",
+  "ilce_adi": "Alaşehir",
+  "ilce_slug": "alasehir",
+  "ilce_qid": "Q15869633",
+  "spot": "Bozdağlar'ın kuzey yamaçlarında antik Philadelphia mirasını taşıyan Alaşehir, bereketli bağları ve kadim sur kalıntılarıyla dikkat çeker.",
+  "genel_bakis": "Gediz Havzası'nın güneydoğusunda Bozdağlar eteklerine kurulan Alaşehir, Helenistik dönemde Pergamon Kralı II. Eattalos Philadelphos tarafından Philadelphia adıyla kurulmuştur. İncil'de adı geçen Batı Anadolu'daki Yedi Kilise merkezinden biri olması sebebiyle Hristiyanlık tarihi açısından erken dönemlerden itibaren stratejik bir dini merkez niteliği kazanmıştır. Roma ve Bizans çağlarında güçlü surlarla korunan kent, doğu-batı kervan yollarının üzerinde konumlanarak ticaret merkezi işlevini sürdürmüştür.\n\nGünümüzde verimli alüvyon ovalarında yetiştirilen çekirdeksiz Sultaniye üzümü bağları ilçenin belirleyici coğrafi ve ekonomik karakterini oluşturur. Tarihi dokuyu çevreleyen sur izleri, tapınak ve kilise kalıntıları ile Osmanlı dönemi cami ve han mirası bir arada izlenebilmektedir. Zengin jeotermal kaynakları, tarımsal bereketi ve çok katmanlı arkeolojik geçmişiyle Alaşehir, Ege Bölgesi'nin dikkate değer kültürel durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Philadelphia St. Jean Kilisesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken Hristiyanlık döneminde İncil'de adı anılan Yedi Kilise'den biri adına 6. yüzyılda inşa edilen bazilikadan günümüze kalan anıtsal payeler ve kemer kalıntılarıdır.",
+      "gorsel_arama_terimi": "Philadelphia St Jean Church Alasehir",
+      "wikidata_qid": "Q16154101"
+    },
+    {
+      "ad": "Alaşehir Surları ve Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik kenti çevreleyen Helenistik, Roma ve Bizans devirlerine ait savunma sisteminden günümüze ulaşan kule ve sur duvarı kesitleridir.",
+      "gorsel_arama_terimi": "Alasehir city walls",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şeyh Sinan Camii ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde inşa edilen cami, klasik devir mimari özellikleri ve avlusundaki türbesiyle ilçenin önemli anıtsal ibadet yapılarındandır.",
+      "gorsel_arama_terimi": "Alasehir Seyh Sinan Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kurşunlu Kaplıcaları Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bozdağlar yamaçlarından kaynayan zengin mineralli jeotermal suları ve çevresindeki yeşil vadi peyzajıyla bilinen doğal alandır.",
+      "gorsel_arama_terimi": "Alasehir Kursunlu kaplicalari",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Alaşehir Ekmeği",
+      "aciklama": "Geleneksel ekşi maya kullanılarak taş fırınlarda odun ateşinde pişirilen, uzun süre tazeliğini koruyan yöresel somun ekmektir."
+    },
+    {
+      "ad": "Sultaniye Üzümü",
+      "aciklama": "Gediz Havzası'nın mikroklimal ikliminde yetişen, ince kabuklu ve çekirdeksiz dünyaca ünlü sofralık ve kurutmalık beyaz üzümdür."
+    },
+    {
+      "ad": "Alaşehir Kapaması",
+      "aciklama": "Taze kuzu eti ve yöre yeşilliklerinin bakır kaplarda kısık ateşte demlendirilerek pişirildiği geleneksel et yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Bağbozumu döneminin yaşandığı eylül-ekim ayları ile hava sıcaklıklarının ılıman olduğu ilkbahar ayları ziyaret için en elverişli zamanlardır.",
+    "ulasim_notu": "Manisa il merkezine 110 kilometre mesafede bulunan ilçeye İzmir-Uşak kara yolu ve bölgesel demir yolu hattı üzerinden rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "Antik sur kalıntıları ile St. Jean Kilisesi payeleri ilçe merkezine yürüme mesafesinde yer alır; çevre köylerdeki bağ alanları da coğrafyayı tanımak için incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Philadelphia St Jean Church Alasehir",
+    "Alasehir city walls",
+    "Alasehir Manisa"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Boğazkale",
+  "ilce_slug": "bogazkale",
+  "ilce_qid": "Q117322686",
+  "spot": "Hitit İmparatorluğu'nun başkenti Hattuşa'ya ev sahipliği yapan Boğazkale, anıtsal sur kapıları, açık hava tapınakları ve köklü arkeolojik mirasıyla Anadolu tarihinin en önemli merkezleri arasında yer alır.",
+  "genel_bakis": "Boğazkale, Çorum il merkezinin güneybatısında, Orta Karadeniz ile İç Anadolu geçiş kuşağında yer alan tarihi bir yerleşimdir. İlçe, Tunç Çağı'ndan itibaren kesintisiz yerleşim görmüş olup MÖ 2. binyılda Anadolu'nun en güçlü uygarlıklarından Hitit İmparatorluğu'na başkentlik yapmış Hattuşa kentine ev sahipliği yapar. Dağlık arazi yapısı ve derin vadilerle çevrili olan bölge, stratejik konumu sayesinde antik çağda savunma açısından korunaklı bir merkez haline gelmiştir.\n\nGünümüzde UNESCO Dünya Mirası Listesi'nde yer alan Hattuşa ören yeri, Yazılıkaya Açık Hava Tapınağı ve zengin buluntular barındıran Boğazkale Müzesi ile ilçe, açık hava müzesi niteliğindedir. İlçenin kırsal dokusunu çevreleyen meşe ormanları ve tarım arazileri, köklü tarihi katmanlarla bir arada varlığını sürdürür. Boğazkale, Anadolu'nun yazılı tarihine ışık tutan çivi yazılı tabletlerin ve anıtsal taş kabartmaların merkezidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hattuşa Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Hitit İmparatorluğu'nun başkenti olan ören yeri; Aslanlı Kapı, Yerkapı, Kral Kapısı ve Büyük Tapınak gibi anıtsal taş mimarisiyle dünya arkeolojisinin en kıymetli merkezlerindendir.",
+      "gorsel_arama_terimi": "Hattusa Lions Gate",
+      "wikidata_qid": "Q181025"
+    },
+    {
+      "ad": "Yazılıkaya Açık Hava Tapınağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hattuşa'nın kuzeydoğusunda yükselen sarp kayalıklara oyulmuş, Hitit panteonundaki tanrı ve tanrıçaları betimleyen anıtsal kabartmaların yer aldığı kutsal açık hava mabedidir.",
+      "gorsel_arama_terimi": "Yazilikaya relief",
+      "wikidata_qid": "Q653303"
+    },
+    {
+      "ad": "Boğazkale Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Hattuşa ve Yazılıkaya kazılarında gün ışığına çıkarılan çivi yazılı tabletler, pişmiş toprak kaplar, mühürler ve heykeltıraşlık eserlerinin kronolojik düzende sergilendiği müzedir.",
+      "gorsel_arama_terimi": "Bogazkale Museum",
+      "wikidata_qid": "Q4937746"
+    },
+    {
+      "ad": "Yerkapı ve Potern",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hattuşa sur sisteminin en güney ucunda yer alan yapay toprak set ve altından geçen yetmiş bir metre uzunluğundaki bindirme taş tünelden oluşan savunma mimarisidir.",
+      "gorsel_arama_terimi": "Yerkapi Hattusa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İskilip Dolması",
+      "aciklama": "Özel kazanlarda bez torbalar içine konan pirincin, et suyu buharında uzun saatler demlendirilerek pişirildiği geleneksel tören yemeğidir."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bahar aylarında doğadan toplanan taze madımak otunun ince kıyılarak pastırma veya bulgur eşliğinde pişirildiği yöresel bir yemektir."
+    },
+    {
+      "ad": "Düğün Çorbası",
+      "aciklama": "Haşlanmış kemikli et suyu, un, yoğurt ve yumurta terbiyesiyle hazırlanan, üzerine kızdırılmış tereyağı ve kırmızı biber gezdirilen doyurucu çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Geniş açık alan yürüyüşleri gerektiren ören yerlerini gezmek için ilkbahar ve sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "Çorum il merkezine yaklaşık 85 kilometre uzaklıkta bulunan ilçeye kara yolu ve düzenli ilçe servisleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Hattuşa ören yerinde arazi mesafeleri geniş olduğundan rahat yürüyüş ayakkabıları ve güneşten koruyucu şapka tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hattusa",
+    "Yazilikaya",
+    "Hattusa Lions Gate",
+    "Bogazkale Museum"
+  ]
+}

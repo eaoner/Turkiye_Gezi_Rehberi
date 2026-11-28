@@ -1,0 +1,64 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Alaca",
+  "ilce_slug": "alaca",
+  "ilce_qid": "Q49100520",
+  "spot": "Kalkolitik ve Tunç Çağı'nın izlerini taşıyan Alacahöyük'e ev sahipliği yapan Alaca, Anadolu uygarlık tarihinin en köklü merkezlerinden biridir.",
+  "genel_bakis": "Çorum'un güneyinde yer alan Alaca, geniş tarım arazileri ve binlerce yıllık arkeolojik birikimiyle İç Anadolu ile Karadeniz geçiş kuşağının önemli duraklarındandır. İlçe sınırları içerisindeki höyükler ve yerleşim katmanları, bölgenin prehistorik dönemlerden itibaren kesintisiz iskân gördüğünü kanıtlar. Hitit öncesi Hatti uygarlığının ve ardından gelen Hitit İmparatorluğu'nun en mühim dinsel ve idari merkezlerinden biri olan Alacahöyük, ilçenin kültürel kimliğinin omurgasını oluşturur.\n\nİlçenin kırsal dokusunda geleneksel tarım kültürü, zengin tahıl üretimi ve el sanatları geçmişi öne çıkar. Alacahöyük Arkeoloji Müzesi ve ören yerinde sergilenen anıtsal sfenksler, kabartmalı taşlar ve kral mezarları, Anadolu arkeolojisinin erken dönemlerine ışık tutar. Düzlük arazi yapısı ve İç Anadolu iklim özelliklerini taşıyan coğrafyası, ziyaretçilere tarih ve doğanın iç içe geçtiği sakin bir keşif imkânı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Alacahöyük Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Hatti ve Hitit dönemlerinin en önemli merkezlerinden olan ören yeri; anıtsal Sfenksli Kapı, ortostat kabartmaları ve Erken Tunç Çağı kral mezarları ile Anadolu arkeolojisinin başyapıtları arasındadır.",
+      "gorsel_arama_terimi": "Alacahöyük Sfenksli Kapı",
+      "wikidata_qid": "Q386860"
+    },
+    {
+      "ad": "Alacahöyük Arkeoloji Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Ören yerinden çıkarılan Hatti, Hitit, Frig ve Roma dönemlerine ait pişmiş toprak, taş ve bronz eserlerin sergilendiği müze, bölgenin katmanlı tarihini detaylı biçimde sunar.",
+      "gorsel_arama_terimi": "Alacahöyük Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hüseyin Gazi Türbesi ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Alaca ilçe merkezine hâkim bir tepede yer alan yapı, Selçuklu ve Osmanlı izlerini taşıyan mimarisiyle bölgenin manevi ve tarihi odak noktalarından biridir.",
+      "gorsel_arama_terimi": "Alaca Hüseyin Gazi Türbesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Koçhisar Baraj Gölü Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Alaca Çayı üzerinde kurulu baraj gölü, çevresindeki açık bozkır dokusu ve su aynasıyla ilçede dinlenme ve doğa gözlemi olanağı sağlayan geniş bir sulak alandır.",
+      "gorsel_arama_terimi": "Koçhisar Barajı Alaca",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Alaca Çorbası",
+      "aciklama": "Yeşil mercimek, yarma buğday ve nohut ile hazırlanan, tereyağı ve nane sosuyla zenginleştirilen doyurucu geleneksel çorba."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "İlkbahar aylarında Alaca bozkırlarından toplanan yabani madımak otunun pastırma veya kıyma, bulgur ve sarımsaklı yoğurt ile pişirilmesiyle yapılan yöresel lezzet."
+    },
+    {
+      "ad": "Hasıda Tatlısı",
+      "aciklama": "Pekmez, un ve tereyağının kısık ateşte ağır ağır kavrulmasıyla hazırlanan, üzerine ceviz içi serpilerek servis edilen köklü bir kış tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, açık hava ören yeri gezileri ve bozkır coğrafyasını rahatça keşfetmek için en uygun dönemdir.",
+    "ulasim_notu": "Çorum il merkezine yaklaşık 50 kilometre mesafede bulunan ilçeye D795 ve D190 karayolları üzerinden düzenli minibüs ve karayolu seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Alacahöyük ziyaretinde Hatti dönemi güneş kursu ve geyik motiflerinin sembolik anlamlarını anlatan bilgilendirme panolarını dikkatle incelemek deneyimi zenginleştirir."
+  },
+  "gorsel_arama_terimleri": [
+    "Alacahöyük Sfenksli Kapı",
+    "Alacahöyük kabartmalar",
+    "Alacahöyük Müzesi",
+    "Alaca Çorum"
+  ]
+}

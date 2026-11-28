@@ -1,0 +1,64 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Osmancık",
+  "ilce_slug": "osmancik",
+  "ilce_qid": "Q2628739",
+  "spot": "Kızılırmak kıyısında yükselen tarihi köprüsü ve sarp kaya üzerindeki kalesiyle bilinen Osmancık, köklü pirinç tarımı ve zengin anıt yapılarıyla öne çıkar.",
+  "genel_bakis": "Kızılırmak havzasının verimli düzlükleri üzerine kurulu olan Osmancık, Anadolu'yu Karadeniz ve doğu ticaret yollarına bağlayan stratejik bir coğrafi geçiş noktasında yer alır. İçinden geçen nehrin hayat verdiği bereketli topraklar, binlerce yıldır yerleşimin kesintisiz sürmesini sağlamıştır. Tarihi İpek Yolu güzergâhında bulunan ilçe, özellikle Osmanlı döneminde önemli bir menzil ve sancak merkezi hüviyeti kazanmıştır.\n\nİlçenin silüetini şekillendiren en belirgin öğeler, nehrin iki yakasını kavuşturan anıtsal taş köprü ile sarp bir kütle üzerine kurulu ortaçağ kalesidir. Çeltik üretimiyle Anadolu tarımında haklı bir şöhrete sahip olan ilçe; vadileri, kervan yollarından miras kalan türbe ve imaretleri ile zengin bir kültürel mirası günümüze ulaştırmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Koyunbaba Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "II. Bayezid döneminde, 1484-1489 yılları arasında Kızılırmak üzerine inşa edilen anıtsal taş köprü, 250 metre uzunluğa ve 19 sivri kemere sahiptir. Kesme sarı taş işçiliğiyle Osmanlı mühendisliğinin nehirlere kurulan en sağlam yapılarından biridir.",
+      "gorsel_arama_terimi": "Koyunbaba Köprüsü Osmancık",
+      "wikidata_qid": "Q6057077"
+    },
+    {
+      "ad": "Kandiber Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kızılırmak kenarında yükselen doğal bir kaya kütlesi üzerine kurulu kale, Roma ve Selçuklu dönemlerinden izler taşır. Zirvesinde su sarnıçları, kaya mezarları ve sur duvarları yer alır; ilçe merkezine hâkim panoramik bir seyir imkânı sunar.",
+      "gorsel_arama_terimi": "Kandiber Kalesi Osmancık",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Koyunbaba Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "15. yüzyıl mutasavvıflarından Koyunbaba adına II. Bayezid tarafından yaptırılan külliyenin günümüze ulaşan türbe kısmıdır. Klasik Osmanlı mimarisinin sade taş işçiliğini yansıtan sekizgen gövdeli ve kubbeli bir yapıdır.",
+      "gorsel_arama_terimi": "Koyunbaba Türbesi Osmancık",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İmaret Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Koca Mehmet Paşa tarafından 15. yüzyılda yaptırılan yapı, ters T planlı erken dönem Osmanlı cami mimarisinin bölgedeki yetkin örneklerindendir. Kesme taş ve tuğla örgülü duvarları ile ahşap işçiliği dikkat çeker.",
+      "gorsel_arama_terimi": "Osmancık İmaret Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Osmancık Pirinci",
+      "aciklama": "Kızılırmak sularıyla sulanan alüvyonlu çeltik tarlalarında yetiştirilen tescilli pirinç, dolgun taneleri ve pilavda diri kalma özelliğiyle tanınır."
+    },
+    {
+      "ad": "Sırık Kebabı",
+      "aciklama": "Bölgeye özgü kuzuların odun ateşi közünde uzun süre çevrilerek yavaşça pişirilmesiyle hazırlanan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Osmancık Güveci",
+      "aciklama": "Toprak kaplarda yerel sebzeler ve kuzu etiyle harmanlanarak taş fırınlarda demlendirilerek pişirilen yöresel ana yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; çeltik tarlalarının yeşerdiği ya da hasat dönemine girdiği ılık mevsim geçişleri idealdir.",
+    "ulasim_notu": "D-100 (E-80) karayolu üzerinde yer alan ilçeye şehirlerarası otobüs hatlarıyla doğrudan ve Çorum merkezden dolmuşlarla ulaşılabilir.",
+    "kulturel_ipucu": "Koyunbaba Köprüsü'nün mimari detaylarını ve kemer dizilimini incelemek için gün batımında nehir kıyısı boyunca yürüyüş yapılabilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Koyunbaba Köprüsü Osmancık",
+    "Kandiber Kalesi Osmancık",
+    "Koyunbaba Türbesi",
+    "Kızılırmak Osmancık"
+  ]
+}

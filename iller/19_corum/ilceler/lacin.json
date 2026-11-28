@@ -1,0 +1,52 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Laçin",
+  "ilce_slug": "lacin",
+  "ilce_qid": "Q117336400",
+  "spot": "Kırkdilim Geçidi'nin sarp kayalıkları ve ormanlık vadileri arasında yer alan Laçin, anıtsal kaya mezarı ve göletleriyle öne çıkar.",
+  "genel_bakis": "Çorum merkezine yaklaşık yirmi beş kilometre mesafede konumlanan Laçin, Karadeniz ardı dağlık kuşağın İç Anadolu bozkırına geçiş yaptığı engebeli bir topoğrafyada yer alır. Kuzey yönünde Osmancık ve Dodurga ilçeleriyle komşu olan yerleşim, tarihten bu yana sarp geçitleri ve stratejik konumuyla bölge ulaşımının kilit eşiklerinden biri sayılmıştır. Kırkdilim Kanyonu'nun dik yamaçları, orman örtüsü ve çam ağaçlarıyla kaplı tepeler, ilçenin coğrafi kimliğinin ana çatısını oluşturur.\n\nİlçe topraklarındaki yerleşim izleri Helenistik döneme kadar kesintisiz uzanmaktadır. Sarp kayalıklara oyulan anıtsal mezar yapıları ve gözetleme noktaları, bölgenin antik çağdaki savunma ve geçit denetimi işlevini somutlaştırır. Günümüzde tarım ve ormancılığın yanı sıra yeşil göleti, yürüyüş parkurları ve tarihi kalıntılarıyla çevre kentin sakin doğa rotalarından birini temsil eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kapılıkaya Anıtsal Kaya Mezarı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kırkdilim mevkiinde sarp bir kayalığın dik yamacına oyulmuş olan mezar, Helenistik döneme tarihlenir. Akarsu yatağından onlarca metre yükseklikteki anıtın kapı lentosunda İkezios yazıtı okunmaktadır.",
+      "gorsel_arama_terimi": "Kapılıkaya Kaya Mezarı Çorum",
+      "wikidata_qid": "Q6366659"
+    },
+    {
+      "ad": "Laçin Yeşilgöl",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda ormanlık alan içerisinde yer alan gölet, çevresindeki karaçam ve meşe topluluklarıyla sakin bir dinlenme ve yürüyüş alanı oluşturur.",
+      "gorsel_arama_terimi": "Laçin Yeşilgöl Çorum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırkdilim Geçidi ve Kanyonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Çorum ile Laçin arasında uzanan sarp kanyon, jeolojik kaya oluşumları ve kıvrımlı vadi yapısıyla bölgenin en karakteristik doğal geçiş koridorudur.",
+      "gorsel_arama_terimi": "Kırkdilim Kanyonu Çorum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bahar aylarında dağ eteklerinden toplanan taze madımak otunun bulgur ve pastırma ile pişirilmesiyle hazırlanan geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Düğün Çorbası",
+      "aciklama": "Haşlanmış et parçaları, un, yoğurt terbiyesi ve tereyağlı nane sosuyla harmanlanan yöresel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arası, kanyon yürüyüşleri ve ormanlık alan ziyaretleri için en uygun iklim koşullarını sunar.",
+    "ulasim_notu": "Çorum merkezden Osmancık yönüne giden kara yolu üzerinden Kırkdilim güzergahı takip edilerek yarım saatte ulaşılır.",
+    "kulturel_ipucu": "Kapılıkaya Kaya Mezarı sarp patikalardan oluştuğu için dayanıklı yürüyüş ayakkabısıyla tırmanılması tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kapılıkaya Kaya Mezarı Çorum",
+    "Laçin Yeşilgöl",
+    "Kırkdilim Geçidi Çorum"
+  ]
+}

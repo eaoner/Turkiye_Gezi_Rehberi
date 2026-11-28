@@ -1,0 +1,52 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Mecitözü",
+  "ilce_slug": "mecitozu",
+  "ilce_qid": "Q117336553",
+  "spot": "Bereketli ovaları, köklü tarihi mirası ve şifalı kaplıcalarıyla Mecitözü, İç Anadolu ile Karadeniz geçiş kuşağının dingin atmosferini yansıtır.",
+  "genel_bakis": "Mecitözü, Çorum ile Amasya arasında uzanan verimli ovada kurulmuş, tarım ve hayvancılıkla şekillenen köklü bir yerleşim merkezidir. Tunç Çağı'ndan itibaren Hitit, Roma, Bizans, Selçuklu ve Osmanlı dönemlerine tanıklık eden ilçe toprakları, Avkat Kalesi kalıntıları ve çevredeki höyüklerle zengin bir arkeolojik geçmişi barındırır. İlçe merkezindeki Osmanlı dönemine ait tarihi konak dokusu, Hacı Abdullah Camii gibi anıtsal yapılar ve asırlık zanaat mirası, bölgenin geleneksel karakterini günümüze taşır.\n\nCoğrafi olarak Karadeniz ardı dağ silsileleri ile İç Anadolu bozkırının kesişim noktasında yer alan Mecitözü, Beke Kaplıcası gibi termal kaynaklarıyla da öne çıkar. Düzlük tarım arazilerini çevreleyen tepeler ve yaylalar, doğa yürüyüşleri ile sakin kır hayatını deneyimlemek isteyenler için elverişli güzergahlar sunar. Çorum kültürünün ayrılmaz bir parçası olan geleneksel mutfak alışkanlıkları ve sakin ilçe yaşamı, Mecitözü'nü bölge turizminde özgün bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Beke Kaplıcası (Figani)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Figani Köyü yakınlarında yer alan kaplıca, antik dönemlerden beri kullanılan şifalı termal su kaynağı ile bilinir. Bölgedeki doğal mineralli sular dinlenme ve sağlık odaklı ziyaretler için tercih edilir.",
+      "gorsel_arama_terimi": "Beke kaplicasi Mecitozu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Avkat Kalesi (Eskiyol)",
+      "kategori": "Antik Kent",
+      "aciklama": "Geç Roma ve Bizans devirlerinde Euchaita adıyla anılan ve önemli bir piskoposluk merkezi olan yerleşimin kalıntıları, ilçenin Eskiyol Köyü sınırları içerisinde yer almaktadır.",
+      "gorsel_arama_terimi": "Avkat kalesi Eskiyol Mecitozu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacı Abdullah Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve Osmanlı mimarisinin geç dönem izlerini taşıyan cami, ahşap işçiliği ve sade taş işçiliği ile Mecitözü'nün simge ibadethaneleri arasındadır.",
+      "gorsel_arama_terimi": "Mecitozu Haci Abdullah Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "İlkbahar aylarında Mecitözü ovalarından ve yaylalarından toplanan taze madımak otunun pastırma veya kıyma eşliğinde bulgurla pişirilmesiyle hazırlanan yöresel bir lezzettir."
+    },
+    {
+      "ad": "Yanıç Böreği",
+      "aciklama": "Sac üzerinde ince açılmış yufka arasına çökelek veya kavrulmuş otlar konularak pişirilen geleneksel bir börek türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, ılıman hava şartları ve doğanın canlı renkleri eşliğinde ilçeyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Çorum-Amasya karayolu üzerinde bulunan ilçeye Çorum merkezden kalkan düzenli minibüs seferleriyle veya özel araçla yaklaşık 40 dakikada ulaşılabilir.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında çevre köylerden getirilen taze mevsim otları, yerel tarım ürünleri ve geleneksel kurutmalıklar incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mecitozu Corum",
+    "Beke kaplicasi Mecitozu",
+    "Eskiyol koyu Mecitozu"
+  ]
+}

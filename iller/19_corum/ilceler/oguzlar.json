@@ -1,0 +1,56 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Oğuzlar",
+  "ilce_slug": "oguzlar",
+  "ilce_qid": "Q117336391",
+  "spot": "Kızılırmak havzasında Obruk Baraj Gölü kıyısında yer alan Oğuzlar, engebeli topoğrafyası ve tescilli ceviz bahçeleriyle öne çıkan bir sahil ve tarım yerleşimidir.",
+  "genel_bakis": "Oğuzlar, Çorum il merkezinin kuzeybatısında, Kızılırmak vadisinde kurulan Obruk Barajı'nın oluşturduğu su havzası boyunca uzanan yamaçlarda konumlanır. Tarih boyunca engebeli vadiler ve ırmak kıyısı sayesinde korunaklı bir mikroklimate sahip olan yöre, tarımsal bereketi ve özellikle kabuk ince yapısı ile yüksek yağ oranıyla bilinen tescilli Oğuzlar ceviziyle tanınır. Dağlık arazisi ve vadi tabanındaki göl manzarası, ilçeye İç Anadolu ile Karadeniz geçiş kuşağının tipik topoğrafik hatlarını kazandırır.\n\nİlçede göl kıyısı boyunca uzanan koylar, su sporları, tekne gezileri ve olta balıkçılığı için elverişli doğal alanlar barındırır. Vadi yamaçlarında yer alan geleneksel köy yerleşimleri, meyve bahçeleri ve seyir noktaları, su ile bozkır dağlarının birleştiği dingin bir rota sunar. Hem kıyı peyzajı hem de zengin tarım kültürü, ilçenin sakin ve kendine özgü kimliğini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Obruk Baraj Gölü Kıyısı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak üzerinde kurulu Obruk Barajı'nın oluşturduğu geniş su havzası, kanyon benzeri dik yamaçlar ve durgun su manzaralarıyla doğa gezileri, tekne turları ve su kenarı dinlenme olanakları sunar.",
+      "gorsel_arama_terimi": "Obruk Barajı Çorum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Oğuzlar Ceviz Bahçeleri ve Seyir Yamaçları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezini çevreleyen yamaçlarda kurulu asırlık ceviz ağaçları ve teraslanmış bahçeler, göl manzarası eşliğinde kırsal yürüyüş rotaları ve geniş seyir açıları oluşturur.",
+      "gorsel_arama_terimi": "Oğuzlar Çorum ceviz bahçesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılırmak Vadi Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Baraj gölüne dökülen kolların oluşturduğu dar boğazlar ve kayalık vadi yamaçları, jeolojik yapısı ve zengin kuş popülasyonu ile doğa fotoğrafçılığı ve kano için elverişlidir.",
+      "gorsel_arama_terimi": "Kızılırmak Çorum kanyon",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Oğuzlar Cevizi",
+      "aciklama": "İnce kabuğu, açık rengi ve yüksek yağ oranıyla Türk Patent ve Marka Kurumu tarafından tescillenmiş coğrafi işaretli yöresel ceviz çeşididir."
+    },
+    {
+      "ad": "Yayın ve Sazan Balığı",
+      "aciklama": "Obruk Baraj Gölü'nün tatlı sularından mevsiminde tutulan ve ızgara ya da buğulama yöntemleriyle hazırlanan tatlı su balıklarıdır."
+    },
+    {
+      "ad": "Cevizli Tarhana Çorbası",
+      "aciklama": "Yörede kurutulan ev yapımı tarhananın ezilmiş yerel ceviz içi ile zenginleştirilerek pişirildiği besleyici kış çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Ceviz hasadının yapıldığı eylül-ekim ayları ile göl kıyısında su aktivitelerinin hareketlendiği mayıs-haziran dönemi idealdir.",
+    "ulasim_notu": "Çorum il merkezine yaklaşık 55 kilometre mesafede yer alır; İskilip yolu üzerinden ayrılan ilçe bağlantısı virajlı dağ yolları içerir.",
+    "kulturel_ipucu": "Sonbahar mevsiminde ceviz soyma ve kurutma dönemine denk gelindiğinde ilçe genelinde geleneksel imece kültürüne tanıklık edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Obruk Barajı",
+    "Obruk Baraj Gölü Çorum",
+    "Oğuzlar Çorum"
+  ]
+}

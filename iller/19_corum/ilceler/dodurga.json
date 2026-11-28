@@ -1,0 +1,56 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Dodurga",
+  "ilce_slug": "dodurga",
+  "ilce_qid": "Q49103076",
+  "spot": "Oğuz boylarının kadim mirasını taşıyan Dodurga, Kızılırmak havzasındaki verimli arazileri, Obruk Baraj Gölü kıyıları ve köklü inanç duraklarıyla öne çıkar.",
+  "genel_bakis": "Dodurga, Çorum il merkezinin kuzeyinde, Kızılırmak vadisinin bereketli toprakları üzerinde kurulmuş tarihi bir yerleşimdir. Adını Kaşgarlı Mahmud'un Divânü Lûgati't-Türk eserinde geçen yirmi dört Oğuz boyundan biri olan Dodurga (Toturga) boyundan alan ilçe, Orta Karadeniz ile İç Anadolu platoları arasındaki geçiş kuşağında konumlanır. Engebeli tepeler, tarım ovaları ve linyit madeni havzalarıyla şekillenen ilçe coğrafyası, yüzyıllardır süregelen kırsal üretim kültürünü muhafaza eder.\n\nİlçe toprakları boyunca uzanan Kızılırmak hattı ve yakın çevredeki Obruk Baraj Gölü, yörenin hidrolojik ve ekolojik dengesini oluşturur. Dodurga, hem geleneksel Türkmen yerleşim dokusunu yansıtan köyleri hem de Mehmet Dede Tekkesi gibi yüzyıllara dayanan inanç merkezleriyle zengin bir manevi mirasa sahiptir. Meyve bahçeleri, çeltik tarlaları ve kendine özgü tarımsal kimliğiyle ilçe, Çorum'un dingin ve özgün rotaları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Obruk Baraj Gölü Kıyısı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak üzerinde kurulu Obruk Barajı'nın oluşturduğu göl havzası, Dodurga sınırlarında geniş su yüzeyleri ve sakin kıyı şeritleri sunar. Doğa yürüyüşü ve fotoğrafçılık için elverişli manzaralar barındırır.",
+      "gorsel_arama_terimi": "Obruk Barajı Çorum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mehmet Dede Tekkesi ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mehmetdedetekkesi köyünde yer alan yapı, Horasan erenlerinden Mehmet Dede Sultan adına inşa edilmiş önemli bir inanç merkezidir. Geleneksel mimarisi ve asırlık çınar ağaçlarıyla çevrili avlusu manevi bir odak noktasıdır.",
+      "gorsel_arama_terimi": "Mehmet Dede Türbesi Dodurga",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılırmak Vadisi Dodurga Kesimi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin doğu sınırları boyunca akan Kızılırmak, akarsu yatağı etrafında verimli çeltik ve meyve tarımı yapılan düzlükler ile seyir tepeleri oluşturur. Nehir ekosistemini gözlemlemek mümkündür.",
+      "gorsel_arama_terimi": "Kızılırmak Çorum vadisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dodurga Ayvası",
+      "aciklama": "Kızılırmak mikroklimate kuşağında yetişen, aromatik kokusu ve sulu dokusuyla bilinen tescilli yerel meyvedir."
+    },
+    {
+      "ad": "Toyga Çorbası",
+      "aciklama": "Süzme yoğurt, buğday (yarma) ve nohut ile pişirilen, üzerine naneli kızdırılmış tereyağı gezdirilen geleneksel yayla çorbasıdır."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bahar aylarında doğadan toplanan taze madımak otunun pastırma veya kıyma, bulgur ve soğanla kavrulmasıyla hazırlanan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, nehir boyunun yeşillendiği ve bağ bozumunun başladığı en uygun dönemdir.",
+    "ulasim_notu": "Çorum il merkezine yaklaşık 42 kilometre mesafededir; il merkezinden hareket eden minibüslerle veya Osmancık güzergahı üzerinden karayoluyla ulaşılır.",
+    "kulturel_ipucu": "Hıdırellez ve anma günlerinde Mehmet Dede Tekkesi çevresinde yüzyıllardır sürdürülen kazan kaynatma ve lokma dağıtımı gelenekleri gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Obruk Barajı Çorum",
+    "Kızılırmak Dodurga",
+    "Mehmetdedetekkesi Dodurga"
+  ]
+}

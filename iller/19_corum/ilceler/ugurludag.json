@@ -1,0 +1,56 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Uğurludağ",
+  "ilce_slug": "ugurludag",
+  "ilce_qid": "Q117317341",
+  "spot": "Kızılırmak havzasının kıyısında yükselen Uğurludağ, Tunç Çağı'na uzanan Resuloğlu arkeolojik mirası, Obruk Baraj Gölü manzaraları ve dingin kırsal kültürüyle öne çıkar.",
+  "genel_bakis": "Çorum'un güneybatısında yer alan Uğurludağ, engebeli İç Anadolu-Karadeniz geçiş kuşağı topografyası ve Kızılırmak havzasına bakan yamaçlarıyla karakterize edilen sakin bir yerleşimdir. İlçe toprakları tarım ve hayvancılıkla şekillenen kırsal yaşam kültürünü korurken, kadim medeniyetlerin izlerini taşıyan köklü bir geçmişi barındırır. İlçe merkezinin çevresini kuşatan tepe ve yaylalar, bölgenin tipik step ve meşe orman dokusunu sergiler.\n\nİlçenin arkeolojik değerini ortaya koyan Resuloğlu Ören Yeri ve nekropol alanı, Eski Tunç Çağı Hatti dönemine tarihlenen buluntularıyla Anadolu kültür tarihinin önemli duraklarından biridir. Kuzeybatı sınırında uzanan Obruk Baraj Gölü havzası ise su ekosistemi, kıyı yürüyüş rotaları ve kuş gözlem olanaklarıyla Uğurludağ'ın doğal çehresini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Resuloğlu Höyük ve Mezarlık Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "MÖ 3. binyıl Erken Tunç Çağı'na tarihlenen nekropol ve yerleşim alanında taş sandık mezarlar ve zengin ölü hediyeleri açığa çıkarılmıştır. Hatti kültür evresine ışık tutan kazı buluntuları Çorum Müzesi'nde sergilenmektedir.",
+      "gorsel_arama_terimi": "Resuloglu Hoyuk Corum",
+      "wikidata_qid": "Q6098698"
+    },
+    {
+      "ad": "Obruk Baraj Gölü Kıyısı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak üzerinde kurulu baraj gölünün ilçe sınırlarına uzanan kıyı şeridi; tatlı su balıkçılığı, kıyı yürüyüşleri, kuş gözlemi ve sulak alan manzaraları için elverişli bir doğal koridor niteliğindedir.",
+      "gorsel_arama_terimi": "Obruk Baraj Golu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Uğurludağ Seyir Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezine ve çevredeki tarım arazileri ile vadi tabanlarına hakim yükselti noktası, Uğurludağ'ın dalgalı plato coğrafyasını ve kırsal mimari dokusunu panoramik olarak izleme olanağı sunar.",
+      "gorsel_arama_terimi": "Ugurludag Corum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Uğurludağ Keşkeği",
+      "aciklama": "Aşurelik buğday ve etin büyük kazanlarda dövülerek sakız kıvamına getirilmesiyle hazırlanan, üzerine tereyağı gezdirilen geleneksel kutlama yemeğidir."
+    },
+    {
+      "ad": "Ovmaç Çorbası",
+      "aciklama": "Elenmiş un ve yumurtanın ovalanarak küçük hamur taneleri haline getirilmesi, salçalı ve naneli et suyunda pişirilmesiyle yapılan yöresel çorbadır."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bahar aylarında doğadan toplanan taze madımak otunun pastırma veya kıyma, bulgur ve sarımsak ile kısık ateşte pişirilmesiyle yapılan yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem; hava şartlarının ılıman seyrettiği, kır ve baraj kıyısı gezilerinin konforla yapılabileceği en uygun zamandır.",
+    "ulasim_notu": "Çorum il merkezine yaklaşık 66 kilometre mesafede olup, Sungurlu veya İskilip güzergahı üzerinden asfalt karayolu bağlantısıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Köy odası geleneği ve imece kültürü ilçede canlılığını korur; el dokuması yün çoraplar ve yöresel kilim motifleri geleneksel el sanatlarını yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Resuloglu Hoyuk Corum",
+    "Obruk Baraj Golu",
+    "Ugurludag Corum"
+  ]
+}

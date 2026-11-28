@@ -1,0 +1,64 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Sungurlu",
+  "ilce_slug": "sungurlu",
+  "ilce_qid": "Q14421288",
+  "spot": "Tarihi Saat Kulesi, anıtsal Osmanlı yapıları ve bereketli Budaközü Vadisi ile Sungurlu, Çorum'un İç Anadolu kapısındaki köklü ticaret ve kültür merkezidir.",
+  "genel_bakis": "Çorum'un güneybatısında yer alan Sungurlu, İç Anadolu platosunu Karadeniz ardı vadilerine bağlayan stratejik bir coğrafi kavşakta konumlanır. Tarih boyunca önemli ticaret yollarının kesişim noktasında bulunan ilçe, Budaközü Çayı'nın şekillendirdiği verimli havzada köklü bir yerleşim kültürü geliştirmiştir. Osmanlı döneminden kalan anıtsal saat kulesi, camileri ve sivil mimari örnekleri, ilçenin idari ve ticari geçmişini yansıtan zengin bir miras sunar.\n\nİlçenin çevresini saran tarım arazileri, tahıl ambarı kimliğini pekiştirirken geleneksel bağcılık ve hayvancılık kültürü de yerel yaşama yön verir. Sungurlu leblebisi ve geleneksel fırıncılık ürünleriyle tanınan ilçe, hem tarihi kent merkezindeki anıt eserleri hem de çevresindeki kırsal doğal dokusuyla bölge coğrafyasının özgün karakterini yansıtan sakin bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sungurlu Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1891 yılında Kaymakam Edip Bey tarafından inşa ettirilen, kare prizma gövdeli ve kesme taş işçilikli kule, ilçe merkezinin simge anıtıdır.",
+      "gorsel_arama_terimi": "Sungurlu Saat Kulesi",
+      "wikidata_qid": "Q6073166"
+    },
+    {
+      "ad": "Ulu Cami",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "18. yüzyılda Sunguroğlu Mehmet Bey tarafından yaptırılan cami, ahşap tavan işçiliği ve dönemin klasik Osmanlı taş mimarisini yansıtan detaylarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Sungurlu Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eski Karakol Binası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Osmanlı döneminde inşa edilen ve kesme taş mimarisiyle dikkat çeken tarihi yapı, ilçenin idari miras dokusunun önemli örneklerindendir.",
+      "gorsel_arama_terimi": "Sungurlu Tarihi Karakol Binası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Budaközü Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin batısından geçerek verimli tarım topraklarını besleyen vadi, söğüt ağaçları ve dere yatağı boyunca uzanan huzurlu bir doğal dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Budaközü Vadisi Sungurlu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sungurlu Tandır Kebabı",
+      "aciklama": "Özel tuğla veya taş fırınlarda odun ateşinde uzun süre ağır ağır pişirilen, kemikli kuzu etinin yumuşacık kıvama getirildiği geleneksel lezzet."
+    },
+    {
+      "ad": "Sungurlu Çöreği",
+      "aciklama": "Taş fırınlarda nohut mayası veya özel mayalı hamurla pişirilen, gevrek kabuğu ve aromatik lezzetiyle öne çıkan yöresel çörek."
+    },
+    {
+      "ad": "Çorum Leblebisi",
+      "aciklama": "Özenle seçilen nohutların aşamalı olarak kavrulup dinlendirilmesiyle hazırlanan ve ilçede de köklü bir geleneğe sahip olan tescilli atıştırmalık."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbahar başı, bozkır ikliminin aşırı sıcak veya soğuklarından kaçınarak tarihi yapıları incelemek için en uygun zamandır.",
+    "ulasim_notu": "Ankara-Samsun (D200) karayolu üzerinde bulunan ilçeye başkentten ve çevre illerden düzenli şehirlerarası otobüs ve minibüslerle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki Saat Kulesi ve çevresindeki tarihi çarşı aksında yürüyüş yaparak geleneksel bakırcılık ve demircilik zanaatlarının izleri gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sungurlu Saat Kulesi",
+    "Sungurlu Ulu Camii",
+    "Sungurlu Çorum",
+    "Budaközü Çorum"
+  ]
+}

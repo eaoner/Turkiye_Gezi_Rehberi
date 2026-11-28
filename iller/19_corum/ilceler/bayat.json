@@ -1,0 +1,56 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Bayat",
+  "ilce_slug": "bayat",
+  "ilce_qid": "Q15966527",
+  "spot": "Köklü Oğuz boylarının mirasını yaşatan Bayat, zengin dokuma geleneği, derin kanyon vadileri ve yayla coğrafyasıyla İç Anadolu ile Karadeniz geçişinde yer alır.",
+  "genel_bakis": "Çorum il merkezinin batısında yer alan Bayat, adını 24 Oğuz boyundan biri olan Bayat boyundan alır. Engebeli Karadeniz ardı coğrafyasıyla İç Anadolu bozkırının kesişim noktasında kurulan ilçe, derin vadiler, yüksek yaylalar ve ormanlık alanlarla çevrilidir. Bölgedeki yerleşim izleri antik dönemlere kadar uzanmakla birlikte, Selçuklu ve Osmanlı dönemlerinde önemli bir Türkmen yerleşim ve kültür merkezi kimliği kazanmıştır.\n\nİlçenin en belirgin kültürel mirası, yüzyıllardır köylerde kök boyalı yün ipliklerle tezgâhlarda dokunan Bayat kilimleridir. Coğrafi yapısı doğa yürüyüşleri, yayla turizmi ve vadi keşifleri için elverişli güzergâhlar barındırır. Asırlık çam ormanlarıyla kaplı yaylaları ve vadi tabanları, hem tarihî göç yollarının izlerini hem de zengin biyolojik çeşitliliği bünyesinde barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bayat Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeyi baştan başa kat eden Bayat Çayı etrafında şekillenen vadi, yüksek kayalık yamaçları, dik kanyon kesitleri ve zengin bitki örtüsüyle yürüyüş güzergâhları sunar.",
+      "gorsel_arama_terimi": "Bayat Çorum vadi kanyon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuşçaçimeni Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin kuzeyindeki dağlık kesimde yer alan yayla, asırlık çam ormanları, geniş çayırları ve serin kaynak sularıyla geleneksel yaylacılık kültürünün sürdürüldüğü önemli bir alandır.",
+      "gorsel_arama_terimi": "Bayat Kuşçaçimeni Yaylası Çorum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bayat Kilim Dokuma Atölyeleri",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Geleneksel ahşap tezgâhlarda kök boyalı yün ipliklerle dokunan, özgün motifleriyle tanınan coğrafi işaretli Bayat kilimlerinin üretim sürecinin incelenebildiği kültürel duraktır.",
+      "gorsel_arama_terimi": "Bayat kilimi dokuma tezgahi Çorum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bayat Keşkeği",
+      "aciklama": "Dövülmüş buğday ile etin odun ateşinde uzun süre pişirilip tokmakla dövülerek hazırlandığı, üzerine eritilmiş tereyağı gezdirilen geleneksel kutlama yemeğidir."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bahar aylarında kırlardan toplanan taze madımak otunun pastırma, bulgur ve tereyağı ile harmanlanıp kısık ateşte pişirilmesiyle yapılan yöresel lezzettir."
+    },
+    {
+      "ad": "Yanıç Böreği",
+      "aciklama": "İnce açılmış yufkanın içerisine ıspanak, çökelek veya kavrulmuş soğan harcı konularak saç üzerinde pişirilen ve tereyağı ile yağlanan geleneksel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla ve vadi keşifleri için en elverişli zaman mayıs ile ekim ayları arasındaki dönemdir.",
+    "ulasim_notu": "Çorum il merkezine yaklaşık 83 kilometre mesafede bulunan ilçeye il merkezinden ve komşu İskilip ilçesinden karayolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin köylerinde dokunan kilimlerde kullanılan her geometrik motif, geçmişten günümüze aktarılan boy işaretlerini ve hikâyeleri temsil eder."
+  },
+  "gorsel_arama_terimleri": [
+    "Bayat Çorum genel gorunum",
+    "Bayat Kuşçaçimeni Yaylası",
+    "Bayat kilimi tezgahi"
+  ]
+}

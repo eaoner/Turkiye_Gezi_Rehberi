@@ -1,0 +1,64 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Çorum (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q25399088",
+  "spot": "Hitit mirasından Selçuklu ve Osmanlı izlerine uzanan köklü tarihi, asırlık Saat Kulesi ve simgeleşmiş leblebi geleneğiyle İç Anadolu ve Karadeniz geçişinin kadim kültür merkezi.",
+  "genel_bakis": "İç Anadolu ile Karadeniz bölgeleri arasındaki geçiş kuşağında konumlanan Çorum Merkez, binlerce yıllık yerleşim geçmişini günümüzün modern kent kimliğiyle harmanlar. Bölge, Hititlerin anayurdu olarak bilinen toprakların merkezinde yer alması dolayısıyla erken çağlardan itibaren stratejik bir toplanma noktası hüviyeti taşımıştır. Kentin tarihsel dokusunda Selçuklu devrinden kalma anıtsal ibadethaneler, Osmanlı döneminin sivil mimarlık mirası ve zanaat geleneği yan yana varlığını sürdürür. Tarihi çarşı çevresi, bakırcılık ve leblebicilik gibi geleneksel el sanatlarının üretim hafızasını canlı tutar.\n\nİlçe merkezindeki Çorum Müzesi, Alacahöyük ve Boğazkale gibi arkeolojik sahalardan çıkarılan paha biçilmez eserlerin sergilendiği temel kültür odağıdır. Kent meydanında yükselen ve Sultan II. Abdülhamid döneminde inşa edilen Saat Kulesi, şehrin silüetini ve buluşma kültürünü belirleyen ana anıttır. Merkez ilçe sınırları, aynı zamanda kentin hemen güneyindeki çam ormanlarıyla kaplı Çatak Tabiat Parkı gibi dinlenme sahalarını ve zengin yöresel mutfak kültürünü kapsar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çorum Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1894 yılında Yedi Sekiz Hasan Paşa'nın girişimleriyle inşa edilen sekizgen kaideli kesme taş kule, minare formundaki mimarisi ve çanıyla kentin ana buluşma meydanını taçlandırır.",
+      "gorsel_arama_terimi": "Çorum Saat Kulesi",
+      "wikidata_qid": "Q6078712"
+    },
+    {
+      "ad": "Çorum Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Eski idadi ve hastane binasında hizmet veren müze, Hitit çivi yazılı tabletlerinden Frig ve Roma devri buluntularına uzanan zengin arkeolojik koleksiyona ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Çorum Müzesi",
+      "wikidata_qid": "Q5118742"
+    },
+    {
+      "ad": "Çorum Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu Sultanı III. Alaeddin Keykubad devrinde inşa edildiği kabul edilen yapı, ahşap kündekari minberi ve geniş harim planıyla kentin en eski anıtsal ibadethanesidir.",
+      "gorsel_arama_terimi": "Çorum Ulu Camii",
+      "wikidata_qid": "Q31189478"
+    },
+    {
+      "ad": "Çatak Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Merkeze bağlı Çatak mevkiinde karaçam ve meşe ormanlarıyla çevrili tabiat alanı, yürüyüş güzergahları ve temiz dağ havasıyla öne çıkan bir rekreasyon sahasıdır.",
+      "gorsel_arama_terimi": "Çatak Tabiat Parkı Çorum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çorum Leblebisi",
+      "aciklama": "Özel tavalarda odun ateşinde aşamalı olarak kavrulan nohutlardan elde edilen, asırlık zanaat mirasına dayalı coğrafi işaretli kuruyemiş."
+    },
+    {
+      "ad": "Düğün Çorbası",
+      "aciklama": "Gerdan eti suyu, un, yoğurt ve yumurta terbiyesiyle hazırlanan, üzerine kızdırılmış tereyağı ve pul biber gezdirilen geleneksel davet çorbası."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "İlkbahar aylarında kırlardan toplanan taze madımak otunun pastırma veya kıyma, bulgur ve soğanla harmanlanıp pişirilmesiyle yapılan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, karasal iklimin ılımanlaştığı ve yürüyüş rotaları ile arkeolojik keşifler için en elverişli zaman dilimidir.",
+    "ulasim_notu": "İç Anadolu ve Karadeniz bağlantı yollarının kesişimindeki kente karayoluyla doğrudan ulaşılabilir; en yakın havalimanı Amasya Merzifon'dadır.",
+    "kulturel_ipucu": "Tarihi çarşı bölgesindeki geleneksel leblebicilerde taze kavurma aşamalarını gözlemlemek ve kent merkezini yürüyerek gezmek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çorum Saat Kulesi",
+    "Çorum Müzesi",
+    "Çorum Ulu Camii",
+    "Çatak Tabiat Parkı Çorum"
+  ]
+}

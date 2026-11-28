@@ -1,0 +1,56 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Kargı",
+  "ilce_slug": "kargi",
+  "ilce_qid": "Q117336541",
+  "spot": "Karadeniz ardı dağların çam ormanlarıyla buluştuğu Kargı, yaylaları, pirinç çeltikleri ve asırlık tulum peyniri geleneğiyle öne çıkar.",
+  "genel_bakis": "Çorum'un kuzey sınırında, Karadeniz Bölgesi geçiş kuşağında yer alan Kargı, engebeli coğrafyası ve zengin orman dokusuyla çevrelenmiştir. Kızılırmak havzasının verimli taban arazilerinde geleneksel çeltik tarımı sürdürülürken, yüksek kesimlerdeki yaylalar tipik Karadeniz bitki örtüsü ve serin iklim özelliklerini yansıtır. Tarih boyunca Anadolu ile Karadeniz arasındaki geçiş güzergâhında yerel bir durak vazifesi üstlenen ilçe, doğayla iç içe kırsal yaşam kültürünü korumayı başarmıştır.\n\nİlçenin orman varlığı ve yüksek rakımlı dağ köyleri, hayvancılık ve yaylacılık geleneğini besler. Başta dericilik ve tulum peyniri olmak üzere zanaat ve üretim kültürü bölgenin ayırt edici niteliklerindendir. Kargı Çayı etrafında şekillenen yerleşim dokusu, yemyeşil yayla yolları ve temiz orman havasıyla doğa yürüyüşü ve açık hava etkinlikleri için sakin bir dinlenme alanı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Abdullah Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kargı sınırlarında Köroğlu Dağları silsilesi üzerinde yer alan yayla, sarıçam ormanları, geniş çayırları ve zengin su kaynaklarıyla tanınır. Doğa yürüyüşü ve açık hava gözlemleri için uygun bir dinlenme rotasıdır.",
+      "gorsel_arama_terimi": "Abdullah Yaylası Kargı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kargı Çayı ve Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezinden geçerek Kızılırmak'a dökülen Kargı Çayı boyunca uzanan vadi, kıyı boyundaki çeltik tarlaları ve çınar ağaçlarıyla ilçe coğrafyasının tarımsal omurgasını ve geleneksel kırsal manzarasını oluşturur.",
+      "gorsel_arama_terimi": "Kargı Çayı Çorum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Maksutlu Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kargı orman kuşağı içerisinde yer alan yapay su bendi çevresi, sık çam ağaçları ve sakin yansımalarıyla doğa gezileri, fotoğraf çekimi ve yürüyüş rotaları açısından tercih edilen duraklardandır.",
+      "gorsel_arama_terimi": "Maksutlu Göleti Kargı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kargı Tulum Peyniri",
+      "aciklama": "Yüksek yaylalarda otlayan koyun ve keçi sütünden geleneksel yöntemlerle mayalanıp hayvan derisi tulumlarda aylarca olgunlaştırılan tescilli bir peynirdir."
+    },
+    {
+      "ad": "Kargı Sırık Kebabı",
+      "aciklama": "Bölgeye has yayla kuzularının bütün olarak sırığa geçirilmesi ve odun ateşinde ağır ağır çevrilerek pişirilmesiyle hazırlanan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Kargı Pirinci",
+      "aciklama": "Kızılırmak ve Kargı Çayı vadisindeki çeltik arazilerinde doğal kaynak sularıyla yetiştirilen, tane yapısı ve lezzetiyle bilinen yöresel pirinçtir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman yürüyüşleri ve yayla ziyaretleri için haziran ile eylül ayları arasındaki serin yaz ve erken sonbahar dönemi en elverişli zamandır.",
+    "ulasim_notu": "Çorum merkezine yaklaşık 105 kilometre uzaklıkta olup D100 karayolundan Kargı yön ayrımı izlenerek asfalt yolla kolayca ulaşılır.",
+    "kulturel_ipucu": "Sonbahar aylarında tulum peynirinin tulumdan çıkarılıp pazara indirildiği hasat günleri yöresel kültürün canlı anlarına sahne olur."
+  },
+  "gorsel_arama_terimleri": [
+    "Abdullah Yaylası Kargı",
+    "Kargı Çorum doğa",
+    "Kargı Çayı"
+  ]
+}

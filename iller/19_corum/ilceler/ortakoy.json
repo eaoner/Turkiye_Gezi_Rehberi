@@ -1,0 +1,56 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "Ortaköy",
+  "ilce_slug": "ortakoy",
+  "ilce_qid": "Q15961684",
+  "spot": "Hitit İmparatorluğu'nun önemli dini ve idari merkezlerinden Şapinuva'ya ev sahipliği yapan Ortaköy, görkemli İncesu Kanyonu ve Kybele kabartmasıyla zengin bir arkeolojik mirası barındırır.",
+  "genel_bakis": "Ortaköy, Çorum il merkezinin güneydoğusunda, İç Anadolu ile Karadeniz geçiş kuşağında yer alan köklü bir yerleşim merkezidir. İlçe toprakları, Geç Tunç Çağı'nda Hitit krallarının önemli bir idari, askeri ve dini merkezi olarak işlev gören Şapinuva Antik Kenti'ne ev sahipliği yapar. Kazılarda açığa çıkarılan anıtsal yapılar, fırtına tanrısı Teşup ile tanrıça Hepat adına düzenlenen ritüellerin ve devlet yazışmalarının yürütüldüğü binlerce çivi yazılı tableti gün yüzüne çıkarmıştır.\n\nTarihi mirasının yanı sıra ilçe, Çekerek Irmağı'nın aşındırmasıyla meydana gelen derin vadiler ve zengin doğal oluşumlarla çevrilidir. Kanyon tabanında yer alan akarsu boyu, doğa yürüyüşleri ve gözlem etkinlikleri için elverişli parkurlar sunarken, Helenistik döneme tarihlenen kaya kabartmaları bölgenin binlerce yıllık kutsiyetini gözler önüne serer. Tarım ve hayvancılığın temel geçim kaynağı olduğu ilçe, sakin yapısı ve arkeolojik derinliğiyle öne çıkar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şapinuva Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Hitit döneminin en stratejik idari ve askeri başkentlerinden biri olan Şapinuva, anıtsal A ve B yapıları, taş döşeli caddeleri ve fırtına tanrısına adanan ritüel alanlarıyla öne çıkan geniş bir arkeolojik sit alanıdır.",
+      "gorsel_arama_terimi": "Şapinuva",
+      "wikidata_qid": "Q653303"
+    },
+    {
+      "ad": "İncesu Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çekerek Irmağı boyunca uzanan yaklaşık 12 kilometrelik kanyon, yüksek sarp kayalıkları, zengin bitki örtüsü ve yürüyüş parkuruyla bölgenin en dikkat çekici doğal vadilerindendir.",
+      "gorsel_arama_terimi": "İncesu Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kybele Kaya Kabartması",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İncesu Kanyonu içerisindeki sarp kayalık yüzeye oyulmuş olan Helenistik dönem eseri kabartma, sol elinde aslan yavrusu tutan bereket tanrıçası Kybele'yi betimleyen anıtsal bir tasvirdir.",
+      "gorsel_arama_terimi": "İncesu Kybele kabartması",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bölge kırsalından bahar aylarında toplanan madımak otunun bulgur, pastırma veya kıyma ile tereyağında kısık ateşte pişirilmesiyle hazırlanan geleneksel bir yöre yemeğidir."
+    },
+    {
+      "ad": "Düğün Çorbası",
+      "aciklama": "İnce çekilmiş buğday ve et suyunun un ile yoğurt terbiyesiyle harmanlanıp üzerine tereyağlı nane ve kırmızı biber gezdirilerek servis edildiği köklü bir lezzettir."
+    },
+    {
+      "ad": "Çorum Su Böreği",
+      "aciklama": "Geleneksel usulde açılan ince hamur bezelerinin haşlandıktan sonra bol tereyağı ve yöreye özgü peynir katlarıyla tepside ağır ağır pişirilmesiyle hazırlanır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik alan gezileri ve vadi yürüyüşleri için hava sıcaklıklarının ılıman olduğu mayıs, haziran ve eylül ayları en uygun dönemlerdir.",
+    "ulasim_notu": "Çorum il merkezine yaklaşık 55 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ve düzenli ilçe servisleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Şapinuva kazı alanını incelerken ortaya çıkarılan çivi yazılı tablet arşivlerinin Hitit diplomasisi ve tıp tarihi açısından önemini göz önünde bulundurunuz."
+  },
+  "gorsel_arama_terimleri": [
+    "Şapinuva",
+    "İncesu Kanyonu",
+    "İncesu Kybele kabartması"
+  ]
+}

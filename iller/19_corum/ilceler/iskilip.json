@@ -1,0 +1,64 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "ilce_adi": "İskilip",
+  "ilce_slug": "iskilip",
+  "ilce_qid": "Q117336584",
+  "spot": "Sarp kayalıklara kurulu kalesi, kaya mezarları ve asırlık ahşap konaklarıyla İç Anadolu ile Karadeniz geçiş kuşağında köklü bir zanaat ve kültür merkezidir.",
+  "genel_bakis": "İskilip, Çorum'un kuzeybatısında, sarp kayalıkların çevrelediği vadi yamacında kurulmuş kadim bir yerleşimdir. Antik çağlardan bu yana stratejik konumu ve korunaklı topoğrafyası sayesinde kesintisiz iskân gören ilçe, Roma ve Bizans izlerinin ardından Selçuklu ve Osmanlı dönemlerinde önemli bir ilim ve ticaret merkezi hâline gelmiştir. Şehrin merkezinde yükselen heybetli kaya kütlesi üzerindeki kale ve bu kayalara oyulmuş anıtsal mezarlar, yerleşimin binlerce yıllık geçmişini doğrudan yansıtır.\n\nİlçenin kentsel dokusu; dar sokakları çevreleyen cumbalı geleneksel ahşap evleri, tarihi camileri, bedestenleri ve asırlık zanaat geleneğini yaşatan çarşılarıyla öne çıkar. Dericilik, sepetçilik ve ahşap oymacılığı gibi el sanatlarının geçmişten bugüne aktarıldığı İskilip, aynı zamanda geniş karaçam ormanları ve yaylalarıyla zengin bir doğal coğrafyaya sahiptir. Tarih boyunca birçok bilim insanı ve edibe ev sahipliği yapmış olan yerleşim, mimari ve kültürel mirasını korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İskilip Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yüz metreye yaklaşan dik bir kaya kütlesi üzerine inşa edilen kale, Roma döneminden Osmanlı'ya kadar savunma amacıyla kullanılmıştır. Sarp konumu ve sur kalıntılarıyla vadinin panoramik manzarasını sunar.",
+      "gorsel_arama_terimi": "İskilip Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İskilip Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kale kayalıklarının güney ve doğu yamaçlarına oyulmuş Roma dönemi kaya mezarlarıdır. Sütunlu girişleri, alınlık kabartmaları ve kaya içi mezar odalarıyla bölgedeki anıtsal kaya mimarisinin önemli örneklerindendir.",
+      "gorsel_arama_terimi": "İskilip Kaya Mezarları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şeyh Yavsi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı şeyhülislamlarından Ebussuud Efendi'nin babası Şeyh Yavsi adına 16. yüzyılda inşa edilen külliyenin ana yapısıdır. Taş ve ahşap işçiliğiyle dönemin klasik mimari özelliklerini sergiler.",
+      "gorsel_arama_terimi": "Şeyh Yavsi Camii İskilip",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi İskilip Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Kale eteklerine basamaklar hâlinde sıralanan, ahşap karkas ve kerpiç dolgulu geleneksel Osmanlı konut dokusudur. Geniş saçakları, cumbaları ve ahşap kafesli pencereleriyle özgün sokak silüetini oluşturur.",
+      "gorsel_arama_terimi": "İskilip Evleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İskilip Dolması",
+      "aciklama": "Büyük bakır kazanlarda, et suyu buharında özel bez torbalar içinde saatlerce demlenerek pişirilen geleneksel bir pirinç aşıdır."
+    },
+    {
+      "ad": "İskilip Turşusu",
+      "aciklama": "Yöreye özgü sert ve gevrek küçük boy salatalıkların doğal kaynak suları ve sarımsakla salamura edilmesiyle hazırlanan geleneksel turşudur."
+    },
+    {
+      "ad": "Sirkeli Cacık",
+      "aciklama": "İskilip dolmasının yanında servis edilen; doğal üzüm sirkesi, sarımsak ve süzme yoğurt ile hazırlanan ferahlatıcı geleneksel tamamlayıcıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi sokakları gezmek, kaleye çıkmak ve yaylaları keşfetmek için ilkbahar sonu ve sonbahar ayları en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Çorum il merkezine yaklaşık 55 kilometre mesafede olup D180 kara yolu üzerinden düzenli karayolu seferleriyle doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Geleneksel arastada sürdürülen sepet örücülüğü ve semercilik gibi kadim el sanatlarını gözlemlemek yerel üretim kültürünü yakından tanıma imkânı verir."
+  },
+  "gorsel_arama_terimleri": [
+    "İskilip Kalesi",
+    "İskilip Kaya Mezarları",
+    "İskilip Evleri",
+    "Şeyh Yavsi Camii"
+  ]
+}

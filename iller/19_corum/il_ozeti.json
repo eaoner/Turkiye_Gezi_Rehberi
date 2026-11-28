@@ -1,0 +1,82 @@
+{
+  "plaka": "19",
+  "il_adi": "Çorum",
+  "il_slug": "corum",
+  "il_qid": "Q272947",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Hititlerin Başkenti ve Anadolu Medeniyetlerinin Kalbi",
+  "kapak_alt_baslik": "Hattuşa kalıntılarından kanyonlara, anıtsal köprülerden zengin mutfak mirasına uzanan kadim İç Anadolu-Karadeniz geçiş coğrafyası.",
+  "kapak_gorsel_sorgulari": [
+    "Hattusa Lion Gate",
+    "Yazilikaya Hittite sanctuary",
+    "Koyunbaba Bridge Osmancik",
+    "Corum Clock Tower"
+  ],
+  "editoryal_giris": "Çorum, binlerce yıllık geçmişiyle Anadolu’nun en köklü yerleşim alanlarından birini oluşturur. UNESCO Dünya Mirası Listesi’nde yer alan Hitit başkenti Hattuşa, Yazılıkaya Açık Hava Tapınağı ve görkemli Alacahöyük yerleşimi, bölgeyi Tunç Çağı uygarlık tarihinin merkez üssü haline getirir. Tarihi ticaret yollarının kesişim noktasında bulunan kent, Karadeniz ardı dağlık coğrafyası ile İç Anadolu platosunun zengin topoğrafyasını birbirine bağlar.\n\nKızılırmak Havzası boyunca uzanan vadi tabanları, İncesu Kanyonu ve heybetli Osmancık Kandiber Kalesi gibi doğal ve anıtsal miras alanları kentin kültürel dokusunu derinleştirir. Selçuklu ve Osmanlı mimarisinin taş işçiliği, asırlık ahşap konaklar ve köklü gastronomi birikimi, kente yalnızca arkeolojik değil, yaşayan bir anıtsal kimlik kazandırır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Anadolu ile Karadeniz geçiş kuşağında yer alan ilde yazları sıcak ve kurak, kışları soğuk ve kar yağışlı karasal iklim özellikleri görülür.",
+    "en_iyi_mevsim": "Arkeolojik alanları ve vadileri rahatça keşfetmek için ilkbahar ayları (mayıs-haziran) ile sonbahar başı (eylül-ekim) en uygun zamandır.",
+    "ulasim_mantigi": "Karayolu omurgası üzerinde yer alan kente çevre illerden düzenli otobüs seferleri bulunur; en yakın havalimanları Amasya Merzifon ve Ankara Esenboğa'dır.",
+    "one_cikan_kimlik": [
+      "Hitit Uygarlığı Başkenti",
+      "UNESCO Dünya Mirası Hattuşa",
+      "Kızılırmak Havzası Kültür Rotası",
+      "Tarihi İpek Yolu Güzergahı"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Hitit İmparatorluğu'nun İzinde",
+      "duraklar": [
+        "Hattuşa Antik Kenti",
+        "Yazılıkaya Açık Hava Tapınağı",
+        "Boğazkale Müzesi"
+      ],
+      "aciklama": "Günün ilk bölümünde Aslanlı Kapı, Yerkapı ve Büyük Tapınak kalıntılarıyla Hattuşa ören yeri gezilir. Ardından kaya kabartmalarıyla ünlü Yazılıkaya Tapınağı ve bölge buluntularının sergilendiği Boğazkale Müzesi ziyaret edilerek Hitit dönemi tarihi mirası kapsamlı biçimde incelenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kuzey Hattı ve Kızılırmak Geçidi",
+      "duraklar": [
+        "Koyunbaba Köprüsü",
+        "Kandiber Kalesi",
+        "İskilip Kalesi ve Kaya Mezarları"
+      ],
+      "aciklama": "Kızılırmak üzerindeki tarihi Osmancık Koyunbaba Köprüsü ile başlayan gezi, nehre hakim Kandiber Kalesi ile devam eder. Günün ikinci yarısında İskilip'e geçilerek dik kayalıklara oyulmuş kaya mezarları ve asırlık kentin tarihi mimari dokusu keşfedilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Höyükler, Kanyonlar ve Kent Merkezi",
+      "duraklar": [
+        "Alacahöyük Tarihi Alanı",
+        "İncesu Kanyonu",
+        "Çorum Saat Kulesi"
+      ],
+      "aciklama": "Sfenksli Kapı ve kral mezarlarıyla ünlü Alacahöyük gezildikten sonra Ortaköy İncesu Kanyonu'nun dik kayalık parkurunda yürüyüş yapılır. Rota, kent merkezindeki tarihi Çorum Saat Kulesi ve çevresindeki geleneksel çarşı alanının gezilmesiyle tamamlanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "İskilip Dolması",
+      "aciklama": "Özel kapaklı bakır kazanlarda pirinç ve etin buhar yardımıyla uzun saatler boyunca ağır ağır demlenmesiyle pişirilen geleneksel bir tören yemeğidir."
+    },
+    {
+      "ad": "Çorum Leblebisi",
+      "aciklama": "Özel nohutların geleneksel yöntemlerle dinlendirilip fırınlanarak odun ateşindeki tavalarda kavrulmasıyla üretilen tescilli yöresel lezzettir."
+    },
+    {
+      "ad": "Madımak",
+      "aciklama": "İlkbahar aylarında dağ eteklerinden toplanan yabani madımak otunun pastırma, bulgur ve baharatlarla pişirilmesiyle hazırlanan bir tencere yemeğidir."
+    },
+    {
+      "ad": "Kargı Tulum Peyniri",
+      "aciklama": "Kargı yaylalarındaki sütlerin geleneksel mayalama ve deri tulumlarda dinlendirme yöntemiyle olgunlaştırılması sonucu elde edilen yağlı peynirdir."
+    },
+    {
+      "ad": "Düğün Çorbası",
+      "aciklama": "Et suyu, un ve yoğurt terbiyesiyle hazırlanan, tereyağlı kırmızı biber sosu eşliğinde servis edilen yöresel bir başlangıç çorbasıdır."
+    }
+  ],
+  "editoryal_not": "Açık hava ören yerlerinin geniş alana yayılması nedeniyle ziyaret sırasında rahat yürüyüş ayakkabısı tercih edilmeli; ilkbahar ve sonbahar geçişlerinde akşam saatlerindeki ani sıcaklık düşüşleri göz önünde bulundurulmalıdır."
+}

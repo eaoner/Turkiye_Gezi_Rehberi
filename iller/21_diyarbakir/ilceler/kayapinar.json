@@ -1,0 +1,56 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Kayapınar",
+  "ilce_slug": "kayapinar",
+  "ilce_qid": "Q15989058",
+  "spot": "Geniş caddeleri, modern kentsel yaşam alanları, parkları ve kültürel merkezleriyle Diyarbakır'ın çağdaş yüzünü temsil eden metropol ilçesi.",
+  "genel_bakis": "Kayapınar, Diyarbakır'ın batı yönündeki planlı kentsel gelişimini simgeleyen ve son yıllarda hızla büyüyen modern merkez ilçelerinden biridir. Karacadağ'ın bazaltik yayılım sahasının doğu eteklerine komşu konumuyla geniş düzlükler üzerinde yükselen yerleşim; ferah bulvarları, çağdaş mimarisi ve büyük yeşil alanlarıyla geleneksel tarihi merkezden farklı bir kentsel dinamizm sergiler.\n\nİlçe genelinde yer alan tematik şehir parkları, yürüyüş yolları, spor tesisleri ve kültür merkezleri hem bölge sakinleri hem de kenti ziyaret edenler için dinlenme ve sosyal yaşam alanları sunar. Ulaşım hatlarının kesişim noktasında bulunan ilçe, Diyarbakır Stadyumu ve modern rekreasyon koridorları gibi anıtsal donatılarıyla kentin güncel kültürel ve sportif etkinliklerine ev sahipliği yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tema Park",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş yürüyüş yolları, su ögeleri, oturma alanları ve zengin peyzajıyla ilçenin en uğrak açık hava ve rekreasyon alanlarından biridir.",
+      "gorsel_arama_terimi": "Diyarbakir Tema Park Kayapinar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Park Orman",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin batısında uzanan geniş ağaçlık dokusu, koşu parkurları ve dinlenme alanlarıyla kentsel yoğunluktan uzaklaşma imkanı sağlayan yeşil koridordur.",
+      "gorsel_arama_terimi": "Diyarbakir Park Orman Kayapinar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Diyarbakır Stadyumu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Modern mimari çizgileri ve otuz üç bin kişilik kapasitesiyle kentin önemli sportif ve sosyal etkinliklerine merkezlik eden anıtsal stadyum yapısıdır.",
+      "gorsel_arama_terimi": "Diyarbakir Stadyumu Kayapinar",
+      "wikidata_qid": "Q19611037"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Diyarbakır Ciğer Kebabı",
+      "aciklama": "Kuzu ciğerinin özel baharatlar ve kuyruk yağıyla marine edilerek közde şişte pişirildiği, lavaş ve taze yeşilliklerle sunulan tescilli lezzet."
+    },
+    {
+      "ad": "Burma Kadayıf",
+      "aciklama": "İnce tel kadayıfın bol ceviz veya Antep fıstığıyla sarılıp altın sarısı kızartılması ve şerbetle buluşturulmasıyla hazırlanan meşhur tatlı."
+    },
+    {
+      "ad": "Meftune",
+      "aciklama": "Kuzu eti ve mevsim sebzelerinin sumak ekşisiyle harmanlanarak kısık ateşte ağır ağır pişirildiği geleneksel sulu yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz sıcaklarının hafiflediği ve açık hava parklarının rahatça gezilebildiği ilkbahar ile sonbahar ayları idealdir.",
+    "ulasim_notu": "Diyarbakır şehir merkezinden belediye otobüsleri ve minibüs hatlarıyla geniş bulvarlar üzerinden kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Modern caddeler boyunca yapılan akşam yürüyüşleri, ilçenin yerel kent kültürünü ve günlük sosyal canlılığını gözlemlemek için uygundur."
+  },
+  "gorsel_arama_terimleri": [
+    "Diyarbakir Stadyumu Kayapinar",
+    "Diyarbakir Tema Park Kayapinar",
+    "Diyarbakir Park Orman Kayapinar"
+  ]
+}

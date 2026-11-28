@@ -1,0 +1,52 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Çınar",
+  "ilce_slug": "cinar",
+  "ilce_qid": "Q3423261",
+  "spot": "Diyarbakır Havzası ile Mardin eşiği arasında uzanan Çınar, görkemli Roma garnizonu Zerzevan Kalesi ve zengin tarımsal geçmişiyle öne çıkar.",
+  "genel_bakis": "Çınar, Diyarbakır'ın güneyinde, Karacadağ'ın bazaltik yaylaları ile Yukarı Mezopotamya düzlüklerinin kesiştiği stratejik bir coğrafyada konumlanır. Antik dönemlerden bu yana Diyarbakır ile Mardin arasındaki ana kervan ve askerî geçiş güzergâhı üzerinde yer alan ilçe, zengin bir kültürel birikimi barındırır. Tarih boyunca Roma İmparatorluğu'nun doğu sınır tahkimatlarına ev sahipliği yapmış olan bu topraklar, tarımsal verimliliği ve köklü yerleşim dokusuyla Güneydoğu Anadolu'nun kilit noktalarından biridir.\n\nİlçenin en tanınmış kültürel mirası, sınır boyu garnizonu niteliğindeki Zerzevan Kalesi ve bünyesinde barındırdığı Mithras Tapınağı'dır. Bölgedeki sarp kayalık sırtlar, antik su sarnıçları, yeraltı ibadethaneleri ve taş mimari unsurları, Çınar'ı arkeolojik açıdan bölgenin en dikkat çekici merkezlerinden biri hâline getirir. Volkanik Karacadağ eteklerinde geleneksel kırsal yaşam tarzı sürdürülürken, tarihî kalıntılar ilçenin kadim geçmişine tanıklık eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zerzevan Kalesi ve Mithras Tapınağı",
+      "kategori": "Antik Kent",
+      "aciklama": "Roma İmparatorluğu'nun doğudaki en uç sınır garnizonlarından biri olan kale, sarp bir tepe üzerinde yükselir. Alan içerisinde surlar, gözetleme kuleleri, konut kalıntıları, kaya mezarları ve yer altındaki Mithras Tapınağı yer alır.",
+      "gorsel_arama_terimi": "Zerzevan Castle",
+      "wikidata_qid": "Q6029815"
+    },
+    {
+      "ad": "Akarbaşı Höyüğü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe sınırları içerisinde yer alan höyük ve çevresindeki yüzey buluntuları, bölgedeki yerleşim izlerinin Tunç Çağı'na ve Demir Çağı'na kadar uzandığını gösteren arkeolojik bir duraktır.",
+      "gorsel_arama_terimi": "Çınar Diyarbakır tarihi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göksu Baraj Gölü Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe arazilerini sulayan Göksu Çayı üzerinde kurulu baraj gölü, bozkır coğrafyasında su kenarı peyzajı ve kuş gözlemi olanakları sunan ferah bir doğal alandır.",
+      "gorsel_arama_terimi": "Göksu Çayı Diyarbakır",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karacadağ Pirinci Pilavı",
+      "aciklama": "Bölgenin volkanik bazalt topraklarında kaynak sularıyla yetiştirilen, kendine has aroması ve yüksek besin değeriyle bilinen pirinçle pişirilen geleneksel pilav."
+    },
+    {
+      "ad": "Diyarbakır Meftunesi",
+      "aciklama": "Kuzu eti ve mevsim sebzelerinin sumak ekşisi ile harmanlanarak ağır ateşte pişirildiği yöreye özgü ekşili tencere yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ve sonbahar dönemi (eylül-ekim), sıcaklıkların ılıman olduğu en elverişli zamanlardır.",
+    "ulasim_notu": "Diyarbakır-Mardin kara yolu üzerinde bulunan ilçeye il merkezinden kalkan toplu taşıma araçları veya özel araçla kısa sürede ulaşılabilir.",
+    "kulturel_ipucu": "Zerzevan Kalesi gibi engebeli ve kayalık arazileri gezerken zemin koşullarına uygun yürüyüş ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Zerzevan Castle",
+    "Zerzevan Mithras Temple",
+    "Zerzevan Kalesi Diyarbakır"
+  ]
+}

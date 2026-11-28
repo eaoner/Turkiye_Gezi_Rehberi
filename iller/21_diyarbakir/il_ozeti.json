@@ -1,0 +1,86 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "il_slug": "diyarbakir",
+  "il_qid": "Q83081",
+  "bolge": "Güneydoğu Anadolu",
+  "kapak_baslik": "Bazalt Surların ve Dicle Havzasının Kadim Mirası",
+  "kapak_alt_baslik": "Dicle Nehri kıyısında binlerce yıllık surları, Hevsel Bahçeleri ve zengin kültürel dokusuyla Yukarı Mezopotamya'nın tarihsel merkezi.",
+  "kapak_gorsel_sorgulari": [
+    "Diyarbakir Fortress and Hevsel Gardens Cultural Landscape",
+    "Diyarbakir city walls basalt towers",
+    "Dicle Bridge Diyarbakir On Gozlu",
+    "Malabadi Bridge Silvan"
+  ],
+  "editoryal_giris": "Yukarı Mezopotamya'nın bereketli toprakları üzerinde yükselen Diyarbakır, Karacadağ'ın bazalt taşlarıyla yoğrulmuş binlerce yıllık kentsel dokusu ve Dicle Nehri'nin beslediği coğrafyasıyla bölgenin en köklü merkezlerinden biridir. Hurrilerden Asurlulara, Romalılardan Artuklulara ve Osmanlılara uzanan kesintisiz yerleşim geçmişi, kentin mimari katmanlarında açıkça okunur. UNESCO Dünya Mirası Listesi'nde yer alan Diyarbakır Surları ve Hevsel Bahçeleri, doğa ile insan emeğinin binyıllar süren uyumunu simgeler.\n\nKentin simgesi olan siyah bazalt yapılar, dar sokakları ve geniş avlulu sivil mimari örnekleriyle birleşerek kendine özgü bir şehir kimliği meydana getirir. Ulu Camii'nin anıtsal avlusundan Dicle üzerindeki On Gözlü Köprü'ye, Zerzevan Kalesi'nin gizemli Mithras Tapınağı'ndan Silvan'daki Malabadi Köprüsü'ne kadar uzanan miras hattı, Diyarbakır'ı Güneydoğu Anadolu'nun tarih, kültür ve zanaat odağı kılar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Güneydoğu Anadolu Platosu ile Karacadağ volkanik kütlesi arasında yer alır; karasal iklim hüküm sürer. Yaz ayları oldukça sıcak ve kurak, kış ayları ise soğuk ve yağışlı geçer.",
+    "en_iyi_mevsim": "Tarihi ve açık hava alanlarını gezmek için sıcaklıkların ılıman seyrettiği ilkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları idealdir.",
+    "ulasim_mantigi": "Havalimanı ve demiryolu bağlantısı mevcuttur. Kent içi tarihi Sur bölgesi yürüyerek keşfedilebilir; Zerzevan, Eğil ve Malabadi Köprüsü gibi çevre noktalara karayoluyla ulaşılır.",
+    "one_cikan_kimlik": [
+      "Bazalt Mimari ve Surlar",
+      "UNESCO Peyzaj Mirası",
+      "Dicle Vadisi Medeniyetleri",
+      "Mezopotamya Ticaret ve Han Kültürü"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Sur İçi ve Dünya Mirası Hattı",
+      "duraklar": [
+        "Diyarbakır Kalesi Surları",
+        "Diyarbakır Ulu Camii",
+        "Hasan Paşa Hanı",
+        "Dört Ayaklı Minare",
+        "Hevsel Bahçeleri"
+      ],
+      "aciklama": "Güne anıtsal bazalt sur burçlarını ve İçkale bölgesini inceleyerek başlayın. Anadolu'nun en eski mabetlerinden Diyarbakır Ulu Camii ve geleneksel ticaret yapılarından Hasan Paşa Hanı'nı gördükten sonra Dört Ayaklı Minare'ye geçin. Günü Hevsel Bahçeleri manzarasıyla tamamlayın."
+    },
+    {
+      "gun": 2,
+      "baslik": "Dicle Nehri Kıyısı ve Güneye Açılış",
+      "duraklar": [
+        "On Gözlü Köprü",
+        "Cahit Sıtkı Tarancı Müzesi",
+        "Sülüklü Han",
+        "Zerzevan Kalesi ve Mithras Tapınağı"
+      ],
+      "aciklama": "Sabah Dicle Nehri üzerindeki tarihi On Gözlü Köprü çevresinde mimari inceleme yapın. Şehir merkezindeki geleneksel konak mimarisini yansıtan müzeyi ve avlulu hanı gezdikten sonra güneye ilerleyerek Roma sınır garnizonu Zerzevan Kalesi ile yeraltı Mithras Tapınağı kalıntılarını keşfedin."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kuzey ve Doğu Havzası Kültür Rotası",
+      "duraklar": [
+        "Eğil Kalesi",
+        "Peygamber Kabirleri",
+        "Birkleyn Mağaraları",
+        "Malabadi Köprüsü"
+      ],
+      "aciklama": "Dicle Baraj Gölü kanyonlarına hâkim Eğil Kalesi ve kaya mezarları bölgesini ziyaret edin. Ardından Asur çivi yazılı kitabeleri barındıran Birkleyn Mağaraları'na uzanıp gezinizi Silvan sınırındaki Artuklu mühendislik anıtı Malabadi Köprüsü ile sonlandırın."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Kaburga Dolması",
+      "aciklama": "Kuzu kaburgasının iç pilav, badem ve yöresel baharatlarla doldurularak ağır ateşte uzun süre pişirilmesiyle hazırlanan köklü bir ziyafet yemeğidir."
+    },
+    {
+      "ad": "Diyarbakır Ciğer Kebabı",
+      "aciklama": "Kuzu ciğerinin kuyruk yağıyla terbiye edilip şişlere dizilerek meşe kömürü ateşinde pişirildiği, taze yeşilliklerle sunulan coğrafi işaretli lezzettir."
+    },
+    {
+      "ad": "Meftune",
+      "aciklama": "Kuzu eti ve sumak ekşisi suyunun patlıcan veya kabakla harmanlanıp ağır ateşte pişirildiği, kentin karakteristik ekşili tencere yemeğidir."
+    },
+    {
+      "ad": "Burma Kadayıf",
+      "aciklama": "İnce tel kadayıfın bol ceviz veya fıstıkla burularak tepsiye dizilmesi ve nar gibi kızartılarak şerbetlenmesiyle sunulan tescilli tatlıdır."
+    },
+    {
+      "ad": "Duvaklı Pilav",
+      "aciklama": "Bademli pirinç pilavının üzerine kıyma, maydanoz ve baharatlı harcın örtü şeklinde serilmesiyle servis edilen geleneksel bir yemektir."
+    }
+  ],
+  "editoryal_not": "Diyarbakır gezinizde bazalt taş mimarisinin detaylarını yakından görmek için Sur içi sokaklarını yürüyerek dolaşın; Hevsel Bahçeleri ve Dicle Vadisi'ni seyir noktalarından izlerken iklim şartlarına göre sabah veya ikindi saatlerini tercih edin."
+}

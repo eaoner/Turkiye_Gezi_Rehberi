@@ -1,0 +1,57 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Kocaköy",
+  "ilce_slug": "kocakoy",
+  "ilce_qid": "Q1023277",
+  "spot": "Tarihi Karaz yerleşimi, Artuklu mirası ulu camisi ve Ambar Çayı havzasındaki kadim nar bahçeleriyle Kocaköy, Diyarbakır'ın köklü kırsal hafızasını yansıtır.",
+  "genel_bakis": "Diyarbakır Havzası'nın kuzeydoğusunda yer alan Kocaköy, tarih boyunca bilinen adıyla Karaz, köklü geçmişiyle öne çıkan bir yerleşimdir. İlçe merkezi ve çevresindeki sarp kayalık yamaçlarda yer alan Karaz Mağaraları ile höyük yerleşimleri, Neolitik ve Kalkolitik çağlardan itibaren bölgede sürekli bir iskân olduğunu kanıtlar. Orta Çağ boyunca Artuklu ve Osmanlı hakimiyetinde stratejik önemini koruyan ilçe, Ambar Çayı'nın hayat verdiği bereketli vadi tabanları üzerinde yükselir.\n\nİlçenin topografyası plato düzlükleri ve kayalık vadilerden oluşur. Tarımsal üretim geleneğinde tescilli Karaz narı ve bağcılık özel bir yere sahiptir. Taş işçiliğini yansıtan Artuklu yadigârı ibadethaneleri, derin vadi boyları ve geleneksel köy mimarisi, Kocaköy'ü Güneydoğu Anadolu'nun sakin ve otantik duraklarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kocaköy Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kitabelerine göre 14. yüzyıl Artuklu dönemine tarihlenen yapı, ilçenin en eski anıtsal ibadethanesidir. Kesme taş sütunları, bindirme ahşap tavan kurgusu ve geleneksel taş avlusuyla dönemin Güneydoğu Anadolu taş mimari üslubunu yansıtır.",
+      "gorsel_arama_terimi": "Kocaköy Ulu Camii Diyarbakır",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karaz Mağaraları ve Antik Yerleşim Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezine bakan kalker kayalık yamaçlara oyulmuş doğal ve yapay mağara sistemleridir. Tarih öncesi devirlerden itibaren sığınma ve barınma alanı olarak kullanılan kaya oyukları ile çevresindeki höyük dokusu, bölgenin erken yerleşim izlerini belgeler.",
+      "gorsel_arama_terimi": "Karaz Mağaraları Kocaköy",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ambar Çayı Vadisi ve Karaz Nar Bahçeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dicle Nehri'nin önemli kollarından Ambar Çayı'nın açtığı verimli vadi tabanı, ilçenin mikroklima alanını oluşturur. Tescilli ince kabuklu Karaz narının yetiştirildiği asırlık bahçeler, vadi boyunca uzanan doğal yürüyüş güzergâhlarıyla birleşir.",
+      "gorsel_arama_terimi": "Ambar Çayı Vadisi Diyarbakır",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karaz Narı",
+      "aciklama": "İlçenin mikroklimaya sahip vadilerinde yetişen, iri taneli, tatlı-mayhoş aromalı ve ince kabuklu tescilli nar çeşididir."
+    },
+    {
+      "ad": "Nardan Aşı",
+      "aciklama": "Kocaköy narının suyu veya ekşisiyle tatlandırılan, minik bulgur köfteleri ve haşlanmış nohutla pişirilen geleneksel bir etli tencere yemeğidir."
+    },
+    {
+      "ad": "Kocaköy Bağ Bozumu Pekmezi",
+      "aciklama": "Yöredeki geleneksel bağlardan toplanan üzümlerin taş havuzlarda ezilip odun ateşinde uzun süre kaynatılmasıyla üretilen kıvamlı pekmezdir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile nar hasadının ve bağ bozumunun gerçekleştiği eylül-ekim dönemi ziyaret için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Diyarbakır kent merkezine yaklaşık 65 kilometre mesafede bulunan ilçeye, Diyarbakır-Bingöl karayolu üzerinden ayrılan asfalt bağlantı yolu ve düzenli ilçe dolmuşlarıyla ulaşılır.",
+    "kulturel_ipucu": "Sonbahar nar hasadında yerel üreticilerin geleneksel yöntemlerle nar pekmezi ve nar ekşisi hazırlıklarına tanıklık edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kocaköy Ulu Camii Diyarbakır",
+    "Karaz Mağaraları Kocaköy",
+    "Ambar Çayı Kocaköy Diyarbakır",
+    "Kocaköy Diyarbakır genel görünüm"
+  ]
+}

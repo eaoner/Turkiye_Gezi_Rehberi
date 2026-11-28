@@ -1,0 +1,59 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Hani",
+  "ilce_slug": "hani",
+  "ilce_qid": "Q49104025",
+  "spot": "Güneydoğu Toroslar'ın eteklerinde berrak kaynak suları, köklü medreseleri ve taş mimarisiyle öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Diyarbakır'ın kuzey kesiminde, sarp dağ sıralarının eteğinde konumlanan Hani, zengin su kaynakları ve bin yılı aşan yerleşim kültürüyle bölgenin özgün durakları arasında yer alır. Antik dönemlerden itibaren stratejik geçit yolları üzerinde kurulu olan ilçe; Artuklu, Akkoyunlu ve Osmanlı dönemlerinden günümüze taşınan anıtsal yapılarıyla zengin bir tarihi kimlik barındırır.\n\nİlçenin kentsel dokusu, geleneksel taş işçiliğinin inceliklerini yansıtan yapılar ve merkezden fışkıran karstik Aynkebir su kaynağı çevresinde biçimlenmiştir. Doğa tutkunları ve kültür araştırmacıları için vadileri, kanyon oluşumları ve asırlık türbeleriyle Güneydoğu Anadolu'nun karakteristik coğrafi ve manevi zenginliğini bir arada sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aynkebir Kaynağı ve Tarihi Havuz",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinde dağın altındaki doğal kayalıklardan kaynayan ve Aynkebir olarak adlandırılan berrak su kaynağı, taş kemerli kanallar ve asırlık havuzlarla çevrilidir. Yaz aylarında doğal serinliğiyle öne çıkan kaynak, ilçenin geleneksel buluşma noktasıdır.",
+      "gorsel_arama_terimi": "Hani Aynkebir havuz",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hani Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kitabeleri ve taş işçiliğiyle Selçuklu ve Artuklu mimari etkilerini taşıyan tarihi cami, kesme taş mimarisi ve avlulu yapısıyla ilçenin en eski ibadethanelerinden biridir.",
+      "gorsel_arama_terimi": "Hani Ulu Camii Diyarbakir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hatuniye Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Artuklu dönemine tarihlenen ve taş işçiliğiyle dikkat çeken medrese kalıntısı, dönemin eğitim ve bilim hayatının ilçedeki en somut tanıklarından biridir.",
+      "gorsel_arama_terimi": "Hani Hatuniye Medresesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pir Aziz Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim yüksek bir tepede konumlanan türbe, bölgenin önemli inanç merkezlerinden biridir. Çevresi geniş vadi ve dağ manzaralarına açılır.",
+      "gorsel_arama_terimi": "Hani Pir Aziz Türbesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hani Kavurması",
+      "aciklama": "Yüksek rakımlı dağ yaylalarında otlayan koyun etiyle geleneksel yöntemlerle bakır kazanlarda kendi yağıyla pişirilen tescilli et yemeği."
+    },
+    {
+      "ad": "Diyarbakır Çöreği",
+      "aciklama": "Mahlep, çörek otu ve yöresel baharatların harmanlanmasıyla taş fırınlarda hazırlanan geleneksel kuru lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ ikliminin yumuşadığı, akarsu debilerinin yükseldiği ilkbahar ve sonbahar ayları seyahat için en elverişli dönemdir.",
+    "ulasim_notu": "Diyarbakır kent merkezine yaklaşık 65 kilometre mesafede bulunan ilçeye il merkezinden karayolu ile düzenli ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki su kaynakları çevresinde sürdürülen asırlık dinlenme ve sohbet geleneği yerel yaşamın temel parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Hani Aynkebir havuz",
+    "Hani Ulu Camii Diyarbakir",
+    "Hani Hatuniye Medresesi"
+  ]
+}

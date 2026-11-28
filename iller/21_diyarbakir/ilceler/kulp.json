@@ -1,0 +1,63 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Kulp",
+  "ilce_slug": "kulp",
+  "ilce_qid": "Q10782096",
+  "spot": "Güneydoğu Toroslar'ın sarp yamaçlarında ipek böcekçiliği geleneği, kanyonları ve zengin yaylalarıyla öne çıkan dağlık ilçe.",
+  "genel_bakis": "Diyarbakır'ın kuzeydoğusunda, sarp dağ silsileleri ve derin vadi tabanları arasında konumlanan Kulp, engebeli topoğrafyasıyla kentin dağlık karakterini yansıtır. İlçe coğrafyasını şekillendiren Kulp Çayı ve kolları, yüksek rakımlı vadilerden süzülerek Dicle Havzası'na hayat veren akarsu ağını oluşturur. Antik çağlardan bu yana stratejik dağ geçitlerine ev sahipliği yapan bölge, Urartu, Roma, Sasani ve İslam medeniyetlerinin izlerini barındıran zengin bir yerleşim tarihine sahiptir.\n\nİlçenin iktisadi ve kültürel kimliğinde ipek böcekçiliği ve dut yetiştiriciliği ayrıcalıklı bir yere sahiptir. Türkiye'nin yaş ipek kozası üretiminde öncü merkezlerinden olan Kulp, geleneksel el sanatlarını ve kırsal üretim biçimlerini günümüzde de korur. Taş mimarili köy dokuları, yüksek rakımlı yaylaları ve çetin doğa koşulları, ilçeyi doğa yürüyüşleri ve somut olmayan kültürel mirası yerinde gözlemlemek isteyenler için özgün bir rota haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kulp Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Güneydoğu Toroslar'ın eteklerinden doğup ilçeyi baştan başa kateden akarsu, dik kanyon yamaçları ve kıyı bitki örtüsüyle yörenin ana ekolojik koridorunu meydana getirir.",
+      "gorsel_arama_terimi": "Kulp Çayı Diyarbakır",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kefrum Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sarp ve hâkim bir kaya kütlesi üzerinde yer alan savunma yapısı, vadiyi gözetleyen konumuyla bölgenin eski çağlardaki askeri mimarisini ve savunma stratejisini sergiler.",
+      "gorsel_arama_terimi": "Kulp Kefrum Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Taş Köprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kulp Çayı üzerinde kesme taştan inşa edilmiş olan tarihi köprü, bölgenin geleneksel kervan ve yayla ulaşım aksını birbirine bağlayan önemli bir anıtsal mirastır.",
+      "gorsel_arama_terimi": "Kulp Tarihi Taş Köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnkaya Mağarası ve Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kaya yüzeyine oyulmuş antik mezar odaları ve sığınma alanları, ilçenin çok katmanlı yerleşim tarihini ve vadi boyunca kurulan antik savunma hatlarını belgeler.",
+      "gorsel_arama_terimi": "Kulp İnkaya Kaya Mezarları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kulp İpek Kozası Helvası",
+      "aciklama": "İlçenin köklü ipek böcekçiliği kültüründen esinlenilerek yapılan, un ve dut şerbetinin geleneksel yöntemlerle yoğrulmasıyla hazırlanan tatlı."
+    },
+    {
+      "ad": "Kulp Yayla Balı",
+      "aciklama": "Yüksek rakımlı yaylalardaki endemik çiçek florasından elde edilen, katkısız ve yoğun aromalı karakovan süzme balı."
+    },
+    {
+      "ad": "Kulp Dut Pekmezi",
+      "aciklama": "Yörede yaygın olarak yetiştirilen beyaz dutların geleneksel kazanlarda kaynatılmasıyla üretilen doğal ve koyu kıvamlı pekmez."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık arazide kış koşullarının hafiflediği ve yaylaların yeşerdiği mayıs ile ekim ayları arası idealdir.",
+    "ulasim_notu": "Diyarbakır kent merkezinden Silvan veya Lice güzergâhı üzerinden asfalt dağ yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlkbahar sonu ile yaz başında dut hasadı ve ipek böceği koza toplama dönemine denk gelen kırsal üretim süreçlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kulp Çayı Diyarbakır",
+    "Kulp Diyarbakır doğa",
+    "Kulp tarihi köprü"
+  ]
+}

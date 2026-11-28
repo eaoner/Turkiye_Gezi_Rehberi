@@ -1,0 +1,56 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Bağlar",
+  "ilce_slug": "baglar",
+  "ilce_qid": "Q15989052",
+  "spot": "Karacadağ eteklerine uzanan verimli bazalt arazileri, köklü bağcılık kültürü ve hareketli kentsel dokusuyla Diyarbakır'ın önemli merkez ilçesi.",
+  "genel_bakis": "Bağlar, Diyarbakır kent merkezinin batısında yer alan, kentin modern büyüme aksında kritik role sahip yoğun nüfuslu bir metropol ilçesidir. Tarih boyunca Diyarbakır Kalesi surlarının dışında kalan bu alan, volkanik Karacadağ'ın bazaltik toprak örtüsüyle beslenen bereketli üzüm bağları, meyve bahçeleri ve köşkleriyle tanınmıştır. İlçe, adını yüzyıllar boyunca kente taze meyve ve üzüm sağlayan bu geniş bağlık alanlardan alır.\n\nGünümüzde hem gelişen ticaret aksları ve konut alanlarıyla çağdaş şehirciliğin merkezlerinden biri haline gelmiş hem de Karacadağ yönüne uzanan kırsal kesiminde özgün volkanik topoğrafyasını korumuştur. Çevresindeki geniş bazalt taşlık araziler, geleneksel tarım havzaları ve kentsel rekreasyon alanları, ilçenin sosyoekonomik profilini zenginleştiren temel unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Koşuyolu Parkı ve İnsan Hakları Anıtı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Bağlar ile Yenişehir sınırında yer alan park, kentin en köklü yeşil alanlarından biridir. İçerisinde yer alan anıt ve geniş yürüyüş hatlarıyla ilçe merkezindeki başlıca açık hava buluşma ve dinlenme noktasıdır.",
+      "gorsel_arama_terimi": "Diyarbakır Koşuyolu Parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karacadağ Bazalt Platosu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin batı ve güneybatı kesiminde uzanan sönmüş kalkan volkan Karacadağ'ın lav akıntılarıyla şekillenen plato alanı, karakteristik gözenekli bazalt taşları ve endemik Karacadağ pirincinin yetiştirildiği taşlık tarım arazileriyle bilinir.",
+      "gorsel_arama_terimi": "Karacadağ Diyarbakır",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Bağlar Mesire Havzası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Eski dönemlerde kentin ileri gelenlerinin yaz aylarını geçirdiği köşk ve bağ kültürünün izlerini taşıyan alan, günümüzde yeniden canlandırılan fidanlıklar ve açık hava dinlenme mekanlarıyla ilçe belleğinde önemli yer tutar.",
+      "gorsel_arama_terimi": "Diyarbakır Bağlar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karacadağ Pirinci Pilavı",
+      "aciklama": "Karacadağ'ın volkanik bazalt topraklarında eriyen kar sularıyla yetişen, kendine has sert dokusu, aroması ve tane tane ayrılan yapısıyla bilinen tescilli pirinçle hazırlanan geleneksel pilav."
+    },
+    {
+      "ad": "Diyarbakır Ciğer Kebabı",
+      "aciklama": "Taze kuzu ciğeri ve kuyruk yağının küçük kareler halinde şişlere dizilerek köz kömüründe kısa sürede pişirilmesiyle hazırlanan, sumaklı soğan ve lavaşla sunulan yöresel lezzet."
+    },
+    {
+      "ad": "Meftune",
+      "aciklama": "Kuşbaşı kuzu eti ve mevsim sebzelerinin sumak ekşisi ve dövülmüş sarımsakla harmanlanıp bakır tencerelerde ağır ateşte pişirilmesiyle yapılan geleneksel yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (Nisan-Mayıs) ile sonbahar dönemi (Eylül-Ekim), ılıman hava şartlarıyla gezi için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Diyarbakır Havalimanı ilçeye yakın konumdadır. Şehir merkezinden belediye otobüsleri ve minibüs hatlarıyla ilçenin her noktasına kolaylıkla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin batısındaki kırsal mahallelere uzanan rotalarda yerel halkın bazalt taşlarını temizleyerek oluşturduğu özgün taş duvarlı tarla sınırlarını ve mimariyi gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Karacadağ Diyarbakır",
+    "Diyarbakır Koşuyolu Parkı",
+    "Diyarbakır Bağlar"
+  ]
+}

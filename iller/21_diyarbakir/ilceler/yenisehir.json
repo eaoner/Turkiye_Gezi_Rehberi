@@ -1,0 +1,56 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Yenişehir",
+  "ilce_slug": "yenisehir",
+  "ilce_qid": "Q15989061",
+  "spot": "Diyarbakır'ın modern yüzünü temsil eden Yenişehir; geniş caddeleri, yeşil dinlenme alanları ve köklü demiryolu mirasıyla kentsel yaşamın kalbidir.",
+  "genel_bakis": "Diyarbakır'ın tarihi Sur surlarının dışına taşan ilk çağdaş kentsel genişleme alanı olan Yenişehir, yirminci yüzyılın ortalarından itibaren kentin idari, ticari ve kültürel merkezi olarak şekillenmiştir. Geniş bulvarları, çok katlı konut mimarisinin ilk örnekleri ve kamu binalarıyla dikkat çeken ilçe, geleneksel ile modern Diyarbakır arasındaki geçiş hattını teşkil eder. Ofis semti gibi hareketli merkezler, ilçenin dinamik şehir dokusunu oluşturur.\n\nİlçe sınırları boyunca uzanan Koşuyolu Parkı ve Anıt Park gibi geniş yeşil alanlar, kent sakinleri için önemli dinlenme merkezleridir. Tarihi Diyarbakır Garı ve cumhuriyet dönemi anıtsal kamu mimarisi, ilçenin geçmişten bugüne üstlendiği çağdaş kentsel hafızayı yaşatır. Doğu-batı ulaşım akslarının kesiştiği ilçe, modern sanat etkinlikleri ve canlı sokak yaşantısıyla öne çıkar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Diyarbakır Garı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1935 yılında hizmete giren istasyon binası, Erken Cumhuriyet dönemi mimari özelliklerini yansıtır. Şehrin demiryolu ile olan bağını kuran yapı, taş işçiliği ve simetrik planıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Diyarbakır Garı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Koşuyolu Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin en köklü ve geniş rekreasyon alanlarından biri olan park, yürüyüş yolları, spor sahaları ve asırlık ağaçlarıyla kentin yeşil akciğerleri arasında yer alır.",
+      "gorsel_arama_terimi": "Diyarbakır Koşuyolu Parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Anıt Park",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Valilik binasının önünde uzanan meydan ve park alanı, cumhuriyet törenlerine ev sahipliği yapan anıtı ve düzenli peyzajıyla kentin simgesel meydan dokusunu oluşturur.",
+      "gorsel_arama_terimi": "Diyarbakır Anıt Park",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Diyarbakır Ciğer Kebabı",
+      "aciklama": "Kuzu ciğerinin kuyruk yağı ile şişlere dizilip kömür ateşinde marine edilmeden közlenmesiyle yapılan tescilli lezzet."
+    },
+    {
+      "ad": "Kaburga Dolması",
+      "aciklama": "Koyun kaburgasının iç pilav, badem ve baharatlarla doldurularak ağır ateşte buharda pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Burma Kadayıf",
+      "aciklama": "İnce tel kadayıfın içine bol fıstık veya ceviz konularak burulup fırınlanması ve şerbetlenmesiyle sunulan tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hava koşullarının yürüyüşe ve park gezilerine son derece uygun olduğu dönemlerdir.",
+    "ulasim_notu": "İlçe genelinde halk otobüsleri ve minibüsler kesintisiz hizmet vermektedir; tren garı da ilçe merkezindedir.",
+    "kulturel_ipucu": "Ofis Sanat Sokağı çevresinde yürüyüş yaparak modern Diyarbakır edebiyat ve kültür hayatının izlerini sürebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Diyarbakır Garı",
+    "Diyarbakır Tren Garı",
+    "Diyarbakır Koşuyolu Parkı"
+  ]
+}

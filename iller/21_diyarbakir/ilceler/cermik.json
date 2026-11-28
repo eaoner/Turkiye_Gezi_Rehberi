@@ -1,0 +1,64 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Çermik",
+  "ilce_slug": "cermik",
+  "ilce_qid": "Q1911118",
+  "spot": "Sinek Çayı kıyısında binlerce yıllık kaplıca kültürü, Artuklu mirası Haburman Köprüsü ve kanyon coğrafyasıyla Güneydoğu'nun kadim şifa merkezi.",
+  "genel_bakis": "Diyarbakır'ın kuzeybatısında, Güneydoğu Torosları'nın eteklerinde konumlanan Çermik, köklü kaplıca geleneği ve zengin su kaynaklarıyla öne çıkan kadim bir yerleşimdir. Adını Ermenice sıcak su kaynağı anlamına gelen kelimeden alan ilçe, antik çağlardan bu yana şifalı jeotermal sularıyla bölgesel bir çekim noktası kimliği taşır. Dağlık arazi yapısı, derin vadileri ve arasından geçen akarsularıyla ilçe, Güneydoğu Anadolu ile Doğu Anadolu geçiş kuşağının sert ve anıtsal topoğrafyasını yansıtır.\n\nİlçe merkezinin tarihsel dokusunu Artuklu döneminden intikal eden taş köprüler, hanlar ve geleneksel hamam yapıları şekillendirir. Sinek Çayı ve çevresindeki Gelincik Dağı eteklerinde yükselen peri bacaları benzeri kaya oluşumları, Çermik'in doğal peyzajına özgün bir kimlik kazandırır. Kaplıca kültürünün gündelik yaşamla bütünleştiği ilçe, termal turizm potansiyelinin yanı sıra doğa yürüyüşleri ve vadi keşifleri için zengin duraklar barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Haburman Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sinek Çayı üzerinde 12. yüzyılın sonlarında Artuklu beylerinden Necmeddin Alpı'nın kızı Zübeyde Hatun tarafından inşa ettirilen köprü, kesme taş mimarisi ve sivri ana kemeriyle bölgenin anıtsal mühendislik eserleri arasında yer alır.",
+      "gorsel_arama_terimi": "Haburman Köprüsü Çermik",
+      "wikidata_qid": "Q28825883"
+    },
+    {
+      "ad": "Çermik Tarihi Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Roma döneminden beri kesintisiz kullanılan ve kükürt ile zengin mineralli yapısıyla bilinen Çermik kaplıcaları; Büyük Kaplıca ve Küçük Kaplıca gibi tarihi taş tonozlu kubbeli hamam yapılarıyla termal mirası yaşatır.",
+      "gorsel_arama_terimi": "Çermik Kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sinek Çayı Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toroslar'dan doğup Fırat havzasına akan Sinek Çayı'nın açtığı derin kanyon hattı, sarp kalker kayalıkları, soğuk su pınarları ve nehir boyu doğal yürüyüş güzergahlarıyla ilçenin öne çıkan doğal vadisidir.",
+      "gorsel_arama_terimi": "Sinek Çayı Çermik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gelincik Dağı Taşları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine hakim yamaçlarda rüzgar ve su erozyonu neticesinde oluşan, halk arasında efsanelere konu edilmiş dik sütun formundaki peri bacaları benzeri monolitik kaya bloklarıdır.",
+      "gorsel_arama_terimi": "Gelincik Dağı Çermik",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çermik Tavası",
+      "aciklama": "Kuzu eti, patlıcan, domates, biber ve sarımsağın fırınlarda bakır tepsilerde ağır ateşte pişirilmesiyle hazırlanan yöresel bir fırın yemeğidir."
+    },
+    {
+      "ad": "Meftune",
+      "aciklama": "Et ve sebzelerin sumak ekşisiyle harmanlanıp güveçte kısık ateşte pişirilmesiyle yapılan, Diyarbakır mutfak kültürünün belirleyici ekşili ana yemeğidir."
+    },
+    {
+      "ad": "Çermik Biberi",
+      "aciklama": "İlçenin mikroklima iklimine sahip dere yataklarında yetişen, ince kabuklu, aromatik ve kendine has aromaya sahip yöresel tescilli biber türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kaplıca ziyareti ve vadi yürüyüşleri için hava sıcaklıklarının ılıman seyrettiği ilkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları en elverişli dönemdir.",
+    "ulasim_notu": "Diyarbakır il merkezine yaklaşık 90 kilometre mesafede bulunan ilçeye Ergani güzergahı üzerinden düzenli karayolu seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Yüzyıllardır devam eden kaplıca kültüründe geleneksel taş kurna ve kubbeli mimarinin ritüellerine dair yöre halkının anlattığı termal şifa hikayeleri dinlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Haburman Köprüsü",
+    "Çermik Kaplıcaları",
+    "Sinek Çayı",
+    "Gelincik Dağı Çermik"
+  ]
+}

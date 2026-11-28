@@ -1,0 +1,59 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Ergani",
+  "ilce_slug": "ergani",
+  "ilce_qid": "Q49103329",
+  "spot": "Güneydoğu Toroslar'ın eteklerinde Neolitik çağın ilk yerleşik köy izlerini ve Zülkif Dağı'nın köklü tarihsel birikimini taşıyan kadim ilçe.",
+  "genel_bakis": "Diyarbakır Havzası'nın kuzeybatısında yer alan Ergani, insanlık tarihinin en kritik eşiklerinden biri sayılan tarım ve yerleşik hayata geçiş evresine ev sahipliği yapar. Bereketli Hilal'in kuzey ucunda konumlanan ilçe, zengin bakır yataklarının sunduğu hammadde avantajıyla tarih boyunca önemli bir yerleşim ve ticaret merkezi kimliği kazanmıştır.\n\nİlçenin silüetini belirleyen Zülkif Dağı eteklerindeki anıtsal yapılar, farklı inançların ve medeniyetlerin bıraktığı kültürel izleri bir arada sunar. Tarih öncesi çağlardan Cumhuriyet dönemine kadar kesintisiz yerleşim gören Ergani, bereketli bağları, köklü zanaat kültürü ve arkeolojik zenginliğiyle bölgenin önde gelen kültür durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çayönü Tepesi",
+      "kategori": "Antik Kent",
+      "aciklama": "Sesverenpınar Köyü sınırlarında bulunan höyük, Neolitik Dönem mimari evrelerini, tarımsal üretimi ve madenciliğin ilk adımlarını belgeleyen arkeolojik kazı alanıdır.",
+      "gorsel_arama_terimi": "Çayönü",
+      "wikidata_qid": "Q1149867"
+    },
+    {
+      "ad": "Hilar Mağaraları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çayönü Höyüğü'nün yakınındaki kireçtaşı kayalıklara oyulmuş Roma dönemi kaya mezarları, kabartmaları ve antik taş ocaklarını barındıran doğal sit alanıdır.",
+      "gorsel_arama_terimi": "Hilar Mağaraları Ergani",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zülkif Dağı ve Makamı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ergani Ovası'na hakim sarp zirvede yer alan, halk arasında Makam Dağı olarak anılan ve ananevi türbe yapısını barındıran tarihi inanç merkezidir.",
+      "gorsel_arama_terimi": "Makam Dağı Ergani",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Meryem Ana Kilisesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Zülkif Dağı yamaçlarında yer alan ve ilçenin çok kültürlü geçmişine tanıklık eden tarihi manastır ve ibadethane kalıntılarıdır.",
+      "gorsel_arama_terimi": "Meryem Ana Kilisesi Ergani",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ergani Boğazkere Üzümü ve Pestili",
+      "aciklama": "İlçenin kalkerli topraklarında yetişen koyu renkli, dolgun gövdeli Boğazkere üzümlerinden geleneksel usullerle hazırlanan pekmez, bastık ve pestil çeşitleri."
+    },
+    {
+      "ad": "Ergani Tava",
+      "aciklama": "Kuzu eti, patlıcan, biber ve sarımsağın tepside harmanlanarak taş fırınlarda odun ateşinde ağır ağır pişirilmesiyle yapılan yöresel et yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik açık alanları ve yüksek rakımlı tepeleri rahat gezmek için ilkbahar ile sonbahar ayları idealdir.",
+    "ulasim_notu": "Diyarbakır-Elazığ kara yolu üzerinde yer alan ilçeye il merkezinden sık aralıklarla kalkan toplu taşıma araçlarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Hilar kayalıkları ve Çayönü açık hava ören yerinde yürüyüş yaparken kayalık zemin ve patikalara uygun yürüyüş ayakkabısı tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çayönü",
+    "Hilar Mağaraları Ergani",
+    "Makam Dağı Ergani"
+  ]
+}

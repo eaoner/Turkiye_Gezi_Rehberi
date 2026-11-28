@@ -1,0 +1,59 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Eğil",
+  "ilce_slug": "egil",
+  "ilce_qid": "Q1023322",
+  "spot": "Dicle Baraj Gölü kıyısında yükselen görkemli kalesi, kaya mezarları ve peygamber kabirleriyle öne çıkan kadim yerleşim.",
+  "genel_bakis": "Diyarbakır'ın kuzeyinde, Dicle Nehri'nin derin kanyon vadileri boyunca uzanan Eğil, antik çağlardan itibaren stratejik konumu ve kutsal kabul edilen mekanlarıyla bölgenin en köklü merkezlerinden biridir. Asur, Urartu, Roma, Bizans ve İslam medeniyetlerinin izlerini taşıyan ilçe, sarp kireçtaşı kayalıklar üzerine kurulu savunma yapıları ve su sarnıçlarıyla açık hava müzesi niteliğindedir.\n\nDicle Baraj Gölü'nün faaliyete geçmesiyle su altında kalan vadiler, ilçeye hem zengin bir sulak alan ekosistemi hem de kanyon manzaraları kazandırmıştır. Tarihsel anlatılarda peygamberlerin kabirlerine ev sahipliği yaptığı kabul edilen ilçe, inanç turizmi potansiyelinin yanı sıra kaya mezarları, Asur kabartması ve göl çevresindeki tekne rotalarıyla kendine has bir kültürel peyzaj sergiler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Eğil Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dicle Nehri vadisine hâkim sarp kaya kütlesi üzerine inşa edilen ve Asur dönemine kadar uzanan kale; kaya tünelleri, sarnıçlar ve savunma surlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Egil Kalesi Diyarbakir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kral Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dicle Baraj Gölü sularına dik inen kalker kayalıklara oyulmuş, Helenistik ve Roma dönemlerine tarihlenen anıtsal oda mezarlardır.",
+      "gorsel_arama_terimi": "Egil Kaya Mezarlari",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dicle Baraj Gölü ve Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dicle Nehri üzerinde kurulan baraj gölü, sarp kanyon duvarları ve tarihi kale eteklerinde tekne turlarına olanak tanıyan sakin sularıyla öne çıkar.",
+      "gorsel_arama_terimi": "Dicle Baraji Egil",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Peygamber Türbeleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Baraj sularının yükselmesi öncesinde ilçe merkezindeki tepeye nakledilen ve bölge inanç kültürü açısından büyük önem taşıyan türbeler alanıdır.",
+      "gorsel_arama_terimi": "Egil Peygamberler Turbesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Eğil Pestili ve Bastık",
+      "aciklama": "İlçe bağlarında yetiştirilen üzümlerden elde edilen şıranın odun ateşinde kaynatılması ve nişastayla kurutulmasıyla hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Dicle Şabut Balığı",
+      "aciklama": "Dicle Nehri ve baraj havzasında yaşayan, yöre halkı tarafından ızgarada veya buğulama usulüyle pişirilen tatlı su balığı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Karasal iklimin yumuşak seyrettiği, su seviyesinin ve doğanın en elverişli olduğu ilkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) aylarıdır.",
+    "ulasim_notu": "Diyarbakır il merkezine yaklaşık 50 kilometre uzaklıkta bulunan ilçeye Diyarbakır Otogarı'ndan kalkan minibüslerle yaklaşık 45 dakikada ulaşılabilir.",
+    "kulturel_ipucu": "Baraj gölünde düzenlenen tekne turları sırasında kıyı şeridindeki antik kaya mezarlarını ve tünel girişlerini su seviyesinden inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Egil Kalesi Diyarbakir",
+    "Egil Baraj Golu",
+    "Egil Kaya Mezarlari"
+  ]
+}

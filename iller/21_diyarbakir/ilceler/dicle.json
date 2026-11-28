@@ -1,0 +1,52 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Dicle",
+  "ilce_slug": "dicle",
+  "ilce_qid": "Q2934131",
+  "spot": "Güneydoğu Toroslar'ın eteklerinde, Kralkızı Baraj Gölü ve Dicle Nehri vadileriyle çevrili dağlık coğrafyasıyla öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Diyarbakır'ın kuzey kesiminde, Güneydoğu Toros Dağları'nın engebeli yamaçlarında yer alan Dicle, tarih boyunca Piran adıyla anılmış köklü bir yerleşim merkezidir. İlçe toprakları, Maden Çayı ve Dibni Çayı'nın birleştiği zengin su havzaları ile derin vadiler boyunca şekillenir. Antik çağlardan itibaren farklı medeniyetlerin geçiş güzergâhında bulunan bölge, sarp dağ sıraları ve kanyon görünümlü vadileriyle kendine özgü bir coğrafi kimlik taşır.\n\nİlçenin su rejimini ve peyzajını derinden etkileyen Kralkızı Barajı, tarımsal sulama ve enerji üretiminin yanı sıra çevresindeki kireçtaşı yamaçlarla birlikte görsel bir zenginlik sunar. Yüksek rakımlı yaylaları, geleneksel bağcılık kültürü ve dağ köylerindeki taş mimari dokusu, Dicle'nin kültürel ve coğrafi dokusunu tamamlayan temel unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kralkızı Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Maden Çayı ve Dicle Nehri kollarının birleştiği havzada kurulan baraj gölü, derin kanyon yamaçları ve kıyı şeridindeki kireçtaşı oluşumlarıyla dikkat çeken geniş bir su alanıdır.",
+      "gorsel_arama_terimi": "Kralkizi Dam Reservoir",
+      "wikidata_qid": "Q3322199"
+    },
+    {
+      "ad": "Dicle Vadisi ve Dibni Çayı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin doğu sınırlarını çizen Dibni Çayı boyunca uzanan vadi, sarp kaya duvarları, doğal dere yatakları ve su kenarı bitki örtüsüyle zengin bir ekosistem barındırır.",
+      "gorsel_arama_terimi": "Dibni Stream Diyarbakir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dicle Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim dik kayalık bir tepe üzerinde konumlanan kalıntı sur duvarları ve kaya oyukları, bölgenin geçmişteki savunma ve gözetleme işlevini yansıtır.",
+      "gorsel_arama_terimi": "Dicle Castle Ruins Diyarbakir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dicle Boğazkere Üzümü ve Pestili",
+      "aciklama": "İlçenin dağlık bağlarında yetiştirilen kalın kabuklu Boğazkere üzümlerinden geleneksel kazanlarda kaynatılarak hazırlanan katkısız bağ bozumu pestili ve pekmezi."
+    },
+    {
+      "ad": "Gömme (Kömbe)",
+      "aciklama": "Köz ateşi altında veya taş fırınlarda odun külüyle pişirilen, hamur arasına kurutulmuş otlar veya kavurma eklenerek hazırlanan geleneksel bir börek türü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık arazide kışların sert ve karlı geçmesi sebebiyle ziyaret için en uygun dönem mayıs-haziran ile eylül-ekim aylarıdır.",
+    "ulasim_notu": "Diyarbakır il merkezine yaklaşık 90 kilometre mesafede yer alan ilçeye kuzey karayolu hattı üzerinden düzenli dolmuş ve minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Sonbahar aylarında kırsal mahallelerde kurulan geleneksel bağ bozumu kazanlarında şıra ve bastık yapım süreçleri gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kralkizi Dam Diyarbakir",
+    "Kralkizi Baraji Dicle",
+    "Dicle Diyarbakir landscape"
+  ]
+}

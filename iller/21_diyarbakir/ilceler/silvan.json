@@ -1,0 +1,64 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Silvan",
+  "ilce_slug": "silvan",
+  "ilce_qid": "Q2273905",
+  "spot": "Tarihi Meyyâfârikîn mirasını taşıyan Silvan, anıtsal Malabadi Köprüsü ve bin yıllık surlarıyla Yukarı Mezopotamya'nın kilit kültür merkezlerindendir.",
+  "genel_bakis": "Diyarbakır Havzası'nın doğusunda yer alan Silvan, antik çağlardan bu yana stratejik konumu ve köklü yerleşim dokusuyla öne çıkar. Tarihte Meyyâfârikîn adıyla anılan ve Artuklu Beyliği'ne başkentlik yapan ilçe; Helenistik, Roma, Bizans, Mervani ve Selçuklu medeniyetlerinin izlerini taşır. Yontma taş işçiliğinin en yetkin örneklerini barındıran kentsel katmanları, bölgenin mimari hafızasını canlı tutar.\n\nİlçe coğrafyası, Batman Çayı kıyılarından sarp dağ eteklerine uzanan zengin vadilerle çevrilidir. UNESCO Dünya Mirası Geçici Listesi'nde bulunan anıtsal Malabadi Köprüsü, heybetli Silvan Kalesi sur kalıntıları ve kadim kaya yerleşimleri, tarih boyunca doğu-batı kervan yollarının merkezinde bulunmuş bu yerleşimin kültürel gücünü belgeler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Malabadi Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "12. yüzyılda Artuklular döneminde Batman Çayı üzerine inşa edilen anıtsal köprü, sivri kemer açıklığı ve taş kabartmalarıyla döneminin mühendislik şaheseridir.",
+      "gorsel_arama_terimi": "Malabadi Bridge",
+      "wikidata_qid": "Q1886580"
+    },
+    {
+      "ad": "Silvan Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Artuklu mimarisinin mihrap önü kubbeli anıtsal cami plan tipini başlatan yapı, ince taş süslemeleri ve geniş kemer açıklığıyla bilinir.",
+      "gorsel_arama_terimi": "Silvan Ulu Camii",
+      "wikidata_qid": "Q41183377"
+    },
+    {
+      "ad": "Silvan Kalesi ve Burçları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Roma ve Bizans devirlerinde inşa edilip Mervani ve Artuklu dönemlerinde güçlendirilen surlar, yarım daire ve kare burçlarıyla kenti kuşatır.",
+      "gorsel_arama_terimi": "Silvan Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hasuni Mağaraları",
+      "kategori": "Antik Kent",
+      "aciklama": "Kalker kayalıklara oyulmuş yüzlerce oda, su kanalları, kaya kilisesi ve sarnıçlardan oluşan çok katlı antik yerleşim kompleksidir.",
+      "gorsel_arama_terimi": "Hasuni Mağaraları",
+      "wikidata_qid": "Q6018302"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Silvan Gerdan Tatlısı",
+      "aciklama": "İnce açılmış yufkanın ceviz veya fıstık harcıyla sarılıp kızartılması ve şerbetle buluşturulmasıyla hazırlanan geleneksel tatlıdır."
+    },
+    {
+      "ad": "Kavurmalı Hıtap",
+      "aciklama": "İnce mayasız hamur içerisine kavrulmuş et, soğan ve yöresel baharatların eklenip sac üzerinde pişirilmesiyle yapılan börektir."
+    },
+    {
+      "ad": "Meftune",
+      "aciklama": "Kuzu eti ve mevsim sebzelerinin sumak ekşisi ile ağır ateşte pişirilmesiyle hazırlanan köklü bir tencere yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ve sonbahar dönemi (eylül-ekim), ılıman hava şartlarıyla tarihi alanları ve vadileri gezmek için elverişlidir.",
+    "ulasim_notu": "Diyarbakır kent merkezine yaklaşık 80 kilometre mesafede olan ilçeye Diyarbakır-Batman kara yolu üzerinden düzenli minibüs seferleriyle ulaşılır.",
+    "kulturel_ipucu": "Malabadi Köprüsü üzerinde yer alan nöbetçi odaları ve kervan barınaklarının taş işçiliklerini incelemek mimari geziye derinlik katar."
+  },
+  "gorsel_arama_terimleri": [
+    "Malabadi Köprüsü",
+    "Silvan Ulu Camii",
+    "Hasuni Mağaraları",
+    "Silvan Kalesi"
+  ]
+}

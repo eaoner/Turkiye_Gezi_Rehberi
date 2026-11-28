@@ -1,0 +1,51 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Çüngüş",
+  "ilce_slug": "cungus",
+  "ilce_qid": "Q49110506",
+  "spot": "Güneydoğu Toroslar'ın sarp yamaçlarında Fırat havzası ve derin kanyonlarla çevrili Çüngüş, taş köprüleri ve asırlık mirasıyla köklü bir dağ yerleşimidir.",
+  "genel_bakis": "Diyarbakır'ın kuzeybatı ucunda, Elazığ ve Adıyaman sınırına komşu olan Çüngüş, Güneydoğu Toroslar'ın dik yamaçları arasına kurulmuş dağlık bir ilçedir. Fırat Nehri havzası boyunca uzanan derin vadiler ve kanyonlar, yerleşimin coğrafi karakterini belirler. Karakaya Baraj Gölü kıyısındaki sarp topoğrafya, tarih boyunca ilçenin stratejik bir geçit ve korunaklı bir yaşam alanı olmasını sağlamıştır.\n\nİlçe toprakları, antik çağlardan itibaren farklı medeniyetlerin geçiş güzergahında yer almıştır. Osmanlı döneminde madencilik ve zanaat geleneğiyle bilinen Çüngüş, günümüzde geleneksel mimari izleri taşıyan taş evleri, akarsu yatakları üzerine kurulu tarihi köprüleri ve yüksek rakımlı yaylalarıyla kültürel ve coğrafi özgünlüğünü korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ali Bey Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine bağlı dere yatağı üzerinde kesme taştan inşa edilen tek gözlü tarihi köprü, Osmanlı dönemi taş işçiliğinin sağlam yapısını yansıtır.",
+      "gorsel_arama_terimi": "Ali Bey Köprüsü Çüngüş",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çüngüş Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri ve Karakaya Barajı havzasına açılan vadi boyunca uzanan dik kayalık kanyon, jeolojik yapısı ve akarsu yatağıyla doğa yürüyüşü rotası sunar.",
+      "gorsel_arama_terimi": "Çüngüş Kanyonu Diyarbakır",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karakaya Baraj Gölü Kıyısı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Fırat Nehri üzerinde kurulu baraj gölünün ilçe sınırlarında oluşturduğu vadi ve koylar, dağ silsilesi boyunca geniş su manzaraları barındırır.",
+      "gorsel_arama_terimi": "Karakaya Baraj Gölü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çüngüş Tavası",
+      "aciklama": "Kuzu eti, patlıcan, domates ve yöresel biberlerin taş fırında ağır ateşte pişirilmesiyle hazırlanan geleneksel tepsi yemeği."
+    },
+    {
+      "ad": "Peynirli Helva",
+      "aciklama": "Tuzsuz taze peynirin un ve tereyağı ile kavrularak şerbetle tatlandırılmasıyla yapılan yöresel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık arazi yapısı ve sert kış koşulları sebebiyle ilkbahar sonu ve sonbahar ayları seyahat için en elverişli dönemdir.",
+    "ulasim_notu": "Diyarbakır merkezden Çermik güzergahı üzerinden kara yolu ile ulaşılır. Dağ yolları virajlı olduğundan dikkatli sürüş gerektirir.",
+    "kulturel_ipucu": "İlçede geleneksel bağcılık ve pekmez üretimi yaygındır; kırsal mahallelerde taş mimari doku belirgindir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karakaya Baraj Gölü",
+    "Ali Bey Köprüsü Çüngüş"
+  ]
+}

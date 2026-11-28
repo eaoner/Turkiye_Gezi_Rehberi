@@ -1,0 +1,52 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Hazro",
+  "ilce_slug": "hazro",
+  "ilce_qid": "Q2526854",
+  "spot": "Güneydoğu Torosları'nın eteklerinde verimli vadileri, köklü su değirmenleri ve tarihi yapılarıyla öne çıkan kadim bir yerleşim.",
+  "genel_bakis": "Diyarbakır havzasının kuzeydoğusunda, Uzun Dağ eteklerindeki engebeli arazide konumlanan Hazro, köklü geçmişi ve zengin su kaynaklarıyla dikkat çeker. Antik çağlardan itibaren çeşitli medeniyetlerin geçiş güzergahında yer alan ilçe, çevresini saran verimli bağları, meyve bahçeleri ve kireç taşı kayalıklarıyla bölgenin kendine has topoğrafyasını yansıtır. Vadi yamaçlarına kurulu taş mimari örnekleri, geçmiş dönemlerin yaşam kültürünü günümüze taşır.\n\nİlçe genelinde yer alan tarihi camiler, türbeler ve kayalara oyulmuş eski yerleşim izleri, kültürel dokunun temel taşlarını oluşturur. Çevredeki akarsular boyunca uzanan kanyonlar ve doğal su kaynakları, hem tarımsal üretimi besler hem de dingin bir tabiat manzarası sunar. Hazro, geleneksel bağcılık faaliyetleri ve yerel üretim pratikleriyle Diyarbakır'ın kültürel mirasını koruyan önemli merkezleri arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hazro Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan yapı, kesme ve moloz taş işçiliğiyle inşa edilmiş olup yörenin geleneksel mimari özelliklerini sergiler.",
+      "gorsel_arama_terimi": "Hazro Ulu Camii Diyarbakır",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tercil Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yüksek bir kaya kütlesi üzerine kurulan kale, bölgedeki stratejik geçit noktasını denetlemek amacıyla Orta Çağ döneminde kullanılmıştır.",
+      "gorsel_arama_terimi": "Tercil Kalesi Hazro",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mihrani Vadisi ve Su Değirmenleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gür su kaynaklarının aktığı vadi boyunca kurulu tarihi değirmen kalıntıları ve çınar ağaçları zengin bir tabiat alanı meydana getirir.",
+      "gorsel_arama_terimi": "Mihrani Vadisi Hazro",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hazro Üzümü ve Pestili",
+      "aciklama": "İlçenin bereketli bağlarında yetiştirilen üzümlerden geleneksel yöntemlerle kaynatılarak hazırlanan doğal tatlı ve pestil çeşitleridir."
+    },
+    {
+      "ad": "Diyarbakır Kaburga Dolması",
+      "aciklama": "Kuzu kaburgasının pirinç, badem ve baharat karışımıyla doldurulup uzun süre kısık ateşte pişirilmesiyle yapılan et yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbaharın ılıman dönemi, bölgedeki vadileri ve açık alanları incelemek için en uygun zamandır.",
+    "ulasim_notu": "Diyarbakır il merkezine yaklaşık yetmiş kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla düzenli olarak ulaşım sağlanır.",
+    "kulturel_ipucu": "Geleneksel bağ bozumu zamanında yapılan pekmez ve pestil kaynatma faaliyetleri ilçenin önemli bir imece geleneğidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hazro Ulu Camii Diyarbakır",
+    "Tercil Kalesi Hazro",
+    "Mihrani Vadisi Hazro"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Lice",
+  "ilce_slug": "lice",
+  "ilce_qid": "Q1942525",
+  "spot": "Güneydoğu Toroslar'ın eteklerinde Asur krallarının kitabeleriyle yankılanan Birkleyn Mağaraları ve zengin dağ coğrafyası.",
+  "genel_bakis": "Diyarbakır'ın kuzeyinde Güneydoğu Toros Dağları'nın güney yamaçlarında konumlanan Lice, sarp dağlık arazisi, derin kanyonları ve Dicle Nehri'nin ana kollarından birine kaynaklık eden vadileriyle kadim bir coğrafi geçittir. Bölge, tarih boyunca Mezopotamya ovalarını Doğu Anadolu yaylalarına bağlayan stratejik güzergâh üzerinde yer almıştır. Antik çağlardan itibaren kayalara kazınan kitabeler ve yerleşim izleri, ilçenin geçmişteki askeri ve ticari önemini açıkça belgelemektedir.\n\nİlçenin en dikkat çekici doğal ve tarihi mirasını oluşturan Birkleyn Mağaraları, Asur Krallığı dönemine ait çivi yazılı kabartmalar ve yazıtlarla dünya arkeoloji literatüründe özel bir yere sahiptir. Çevresini kuşatan meşe ormanları, yüksek platolar ve berrak kaynak suları, bölgenin karasal iklim koşullarında özgün bir vadi ekosistemi sunmaktadır. Lice, köklü dokuma geleneği, kendine has taş mimari kalıntıları ve yerel kültürüyle Diyarbakır'ın kuzey kesimindeki en karakteristik duraklardan biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Birkleyn Mağaraları",
+      "kategori": "Antik Kent",
+      "aciklama": "Dicle'nin kollarından birinin yer altına girip çıktığı doğal tünelde yer alır. Asur kralları I. Tiglat-Pileser ve III. Salmanassar'ın fetihlerini anlatan çivi yazılı kitabeler ve kaya kabartmaları içerir.",
+      "gorsel_arama_terimi": "Birkleyn Caves Lice Diyarbakir",
+      "wikidata_qid": "Q6027599"
+    },
+    {
+      "ad": "Antak Harabeleri ve Antak Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Lice sınırlarında yüksek kayalık bir tepe üzerinde yer alan savunma kalesi ve antik yerleşim izleridir. Çevre vadileri kontrol altında tutan stratejik konumu ve taş sur kalıntılarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Antak Kalesi Lice Diyarbakir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dakyanus Antik Kenti Harabeleri",
+      "kategori": "Antik Kent",
+      "aciklama": "Fis Ovası yakınlarında bulunan ve halk arasında Dakyanus olarak anılan antik yerleşim kalıntılarıdır. Yüzeydeki temel izleri, seramik parçaları ve su kanalı kalıntıları geçmişin izlerini yansıtır.",
+      "gorsel_arama_terimi": "Dakyanus Harabeleri Lice Diyarbakir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Lice Helvası",
+      "aciklama": "Yörede geleneksel usullerle un, ceviz ve tereyağı kullanılarak kavrulan, kıvamı ve aromasıyla öne çıkan geleneksel bir tatlıdır."
+    },
+    {
+      "ad": "Diyarbakır Kaburga Dolması",
+      "aciklama": "Kuzu kaburgasının iç pilav, badem ve baharat karışımıyla doldurulup kısık ateşte saatlerce buharda pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Meftune",
+      "aciklama": "Kuzu eti ve patlıcanın sumak suyu ile ağır ateşte pişirildiği, ekşili lezzetiyle bilinen köklü bir ana yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ve sonbahar başı, debinin yüksek olduğu ve doğanın canlandığı en elverişli zaman dilimidir.",
+    "ulasim_notu": "Diyarbakır il merkezine yaklaşık 90 kilometre mesafededir; il merkezinden Lice yönüne giden kara yolu ve minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Birkleyn Mağaraları ve kaya yazıtları sarp kayalık alanda yer aldığından arazi şartlarına uygun ayakkabı ve aydınlatma ekipmanı bulundurulmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Birkleyn Caves Diyarbakir",
+    "Birkleyn Magaralari Lice",
+    "Lice Diyarbakir manzara"
+  ]
+}

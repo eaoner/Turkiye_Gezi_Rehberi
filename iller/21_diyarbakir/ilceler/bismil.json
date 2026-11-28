@@ -1,0 +1,57 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Bismil",
+  "ilce_slug": "bismil",
+  "ilce_qid": "Q1958994",
+  "spot": "Dicle Nehri'nin bereketli havzasında yer alan Bismil, binlerce yıllık höyükleri, kadim tarım kültürü ve zengin nehir ekosistemiyle öne çıkar.",
+  "genel_bakis": "Diyarbakır Havzası'nın güneydoğusunda, Dicle Nehri boyunca uzanan Bismil, Yukarı Mezopotamya'nın en verimli tarım topraklarına ev sahipliği yapar. Nehir taşkın ovaları ve alüvyal araziler üzerinde kurulan ilçe, paleolitik çağlardan itibaren kesintisiz iskân görmüş önemli bir yerleşim merkezidir. Bölgedeki arkeolojik araştırmalar, insanlığın yerleşik hayata ve üretime geçtiği ilk dönemlerin izlerini nehir boyunca sıralanan höyüklerde ortaya koymaktadır.\n\nGeniş pamuk ve tahıl tarlalarıyla çevrili olan ilçe, Dicle'nin oluşturduğu vadi tabanında kendine has bir flora ve fauna barındırır. Tarih boyunca farklı medeniyetlerin geçiş güzergâhında yer alması, Bismil'in kültürel dokusunu ve yerel geleneklerini şekillendirmiştir. Tarımsal üretim gücü ve nehir ekolojisi, ilçenin karakteristik kimliğini belirleyen temel unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Körtik Tepe",
+      "kategori": "Antik Kent",
+      "aciklama": "Dicle ile Batman Çayı'nın birleştiği alana yakın konumlanan Körtik Tepe, Akeramik Neolitik döneme tarihlenen ve yerleşik avcı-toplayıcı toplulukların gelişmiş taş işçiliğini gösteren uluslararası öneme sahip bir höyüktür.",
+      "gorsel_arama_terimi": "Körtik Tepe",
+      "wikidata_qid": "Q1795551"
+    },
+    {
+      "ad": "Üçtepe Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Antik Çağ'da Tuşhan adıyla bilinen ve Asur İmparatorluğu'nun eyalet merkezlerinden biri olan höyük, bölgenin Geç Tunç ve Demir Çağı kronolojisini aydınlatan önemli mimari katmanlar barındırır.",
+      "gorsel_arama_terimi": "Üçtepe Höyüğü Diyarbakır",
+      "wikidata_qid": "Q12812739"
+    },
+    {
+      "ad": "Dicle Nehri Kıyı Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bismil ilçe merkezinin hemen yanından kıvrılarak akan Dicle Nehri, taşkın düzlükleri, söğüt korulukları ve göçmen kuşların mola verdiği sulak alanlarıyla doğal bir yaşam koridoru sunar.",
+      "gorsel_arama_terimi": "Dicle Nehri Bismil",
+      "wikidata_qid": "Q128929"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Diyarbakır Karpuzu",
+      "aciklama": "Dicle Nehri'nin çakıllı kum ocaklarında güvercin gübresi kullanılarak yetiştirilen, iri gövdeli ve tatlı sulu tescilli karpuz."
+    },
+    {
+      "ad": "Kaburga Dolması",
+      "aciklama": "Kuzu kaburgasının pirinç, badem, maydanoz ve çeşitli baharatlardan hazırlanan iç harçla doldurularak ağır ateşte pişirildiği geleneksel et yemeği."
+    },
+    {
+      "ad": "Meftune",
+      "aciklama": "Kuşbaşı kuzu eti ve mevsim sebzelerinin sumak ekşisiyle ağır ağır kaynatılarak hazırlandığı yöresel tencere yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, nehir kıyısındaki doğal yürüyüşler ve açık hava arkeolojik keşifleri için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "Diyarbakır ile Batman kara yolu güzergâhında yer alan ilçeye il merkezinden sık kalkan minibüsler ve demir yolu hattı ile kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Nehir boyundaki zengin tarım hafızasını kavramak için hasat zamanlarında yöredeki kırsal üretim süreçlerini gözlemlemek tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Körtik Tepe",
+    "Üçtepe Höyüğü",
+    "Dicle Nehri Bismil",
+    "Diyarbakır Bismil"
+  ]
+}

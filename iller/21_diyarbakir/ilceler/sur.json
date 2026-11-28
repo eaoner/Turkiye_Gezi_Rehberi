@@ -1,0 +1,75 @@
+{
+  "plaka": "21",
+  "il_adi": "Diyarbakır",
+  "ilce_adi": "Sur",
+  "ilce_slug": "sur",
+  "ilce_qid": "Q664716",
+  "spot": "Binlerce yıllık bazalt surların gölgesinde kadim medeniyetlerin izlerini taşıyan açık hava müzesi niteliğindeki tarihi merkez.",
+  "genel_bakis": "Diyarbakır'ın tarihi çekirdeğini oluşturan Sur, Dicle Nehri kıyısında yükselen bazalt platosu üzerinde binlerce yıllık kesintisiz bir yerleşim dokusunu barındırır. Roma, Bizans, Artuklu, Eyyubi, Akkoyunlu ve Osmanlı dönemlerinin mimari izlerini bir arada yaşatan ilçe, siyah bazalt taşından inşa edilmiş anıtsal kapıları, burçları ve dar sokaklarıyla Mezopotamya'nın en köklü kültür merkezlerindendir.\n\nİlçenin doğu yamacında uzanan verimli Hevsel Bahçeleri ile kenti çevreleyen görkemli Diyarbakır Surları, UNESCO Dünya Mirası Listesi'nde tescilli ortak bir peyzaj alanı oluşturur. İslam dünyasının önemli ibadethanelerinden Ulu Camii, dört sütun üzerine kurulu özgün mimarisiyle Dört Ayaklı Minare ve geleneksel avlulu konaklar, Sur'un zengin kentsel kimliğini meydana getiren başlıca unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Diyarbakır Kalesi ve Surları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dicle Vadisi'ne hakim bazalt plato üzerinde uzanan, burçları ve kabartmalı kitabeleriyle ayakta kalan dünyanın en uzun tarihi sur sistemlerinden biridir.",
+      "gorsel_arama_terimi": "Diyarbakır Kalesi surları",
+      "wikidata_qid": "Q908197"
+    },
+    {
+      "ad": "Diyarbakır Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Anadolu'nun en eski camilerinden biri kabul edilen yapı; devşirme mermer sütunlu geniş avlusu, ahşap işlemeli tavanları ve güneş saatiyle öne çıkar.",
+      "gorsel_arama_terimi": "Diyarbakır Ulu Camii",
+      "wikidata_qid": "Q614838"
+    },
+    {
+      "ad": "Hevsel Bahçeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dicle Nehri ile kale surları arasında binlerce yıldır kentin tarımsal ve biyolojik hafızasını yaşatan, göçmen kuşların mola verdiği nehir kıyısı vaha alanıdır.",
+      "gorsel_arama_terimi": "Hevsel Bahçeleri",
+      "wikidata_qid": "Q20473950"
+    },
+    {
+      "ad": "Dört Ayaklı Minare ve Şeyh Mutahhar Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Akkoyunlu döneminde dört yekpare bazalt sütun üzerine inşa edilen minare, İslam mezheplerini simgeleyen benzersiz mimari tasarımıyla ilçenin simgelerindendir.",
+      "gorsel_arama_terimi": "Dört Ayaklı Minare",
+      "wikidata_qid": "Q6073100"
+    },
+    {
+      "ad": "Hasan Paşa Hanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde inşa edilen iki katlı, revaklı avluya sahip han, iki renkli kesme taş işçiliği ve dönemin kentsel ticaret kültürünü yansıtan atmosferiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Hasan Paşa Hanı",
+      "wikidata_qid": "Q6043142"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kaburga Dolması",
+      "aciklama": "Kuzu kaburgasının bademli, baharatlı ve dereotlu pirinç harcıyla doldurulup uzun süre kısık ateşte pişirilmesiyle hazırlanan geleneksel ziyafet yemeğidir."
+    },
+    {
+      "ad": "Ciğer Kebabı",
+      "aciklama": "Kuzu karaciğerinin kuyruk yağıyla terbiye edilip özel şişlerde köz ateşinde pişirilmesiyle hazırlanan, lavaş ve sumaklı soğanla sunulan tescilli lezzettir."
+    },
+    {
+      "ad": "Diyarbakır Burma Kadayıfı",
+      "aciklama": "İnce tel kadayıfın bol ceviz veya Antep fıstığı ile sarılarak tepside nar gibi kızartılması ve şerbetle buluşturulmasıyla yapılan tescilli tatlıdır."
+    },
+    {
+      "ad": "Meftune",
+      "aciklama": "Kuzu eti ve mevsim sebzelerinin sumak ekşisi ile ağır ateşte pişirildiği, damakta belirgin ekşimsi tat bırakan köklü bir yöre yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki yoğun sıcaklardan kaçınmak adına ilkbahar ve sonbahar ayları tarihi sokakları ve açık alanları keşfetmek için en elverişli dönemdir.",
+    "ulasim_notu": "İlçe Diyarbakır şehir merkezinde yer aldığından şehiriçi toplu taşıma hatları, taksi veya yaya rotalarıyla tarihi ana kapılardan kolayca erişilebilir.",
+    "kulturel_ipucu": "Tarihi sokaklar ve taş döşeli han avluları en verimli şekilde yürüyerek gezilir; bazalt zemin için yürüyüşe uygun rahat ayakkabılar tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Diyarbakır Surları ve Hevsel Bahçeleri",
+    "Diyarbakır Ulu Camii avlusu",
+    "Dört Ayaklı Minare Diyarbakır",
+    "Hasan Paşa Hanı Diyarbakır"
+  ]
+}

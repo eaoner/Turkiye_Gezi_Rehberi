@@ -1,0 +1,56 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Felahiye",
+  "ilce_slug": "felahiye",
+  "ilce_qid": "Q2674038",
+  "spot": "Kızılırmak kavisinin kuzeyinde uzanan Felahiye, Roma dönemine tarihlenen anıt mezarı, antik çeşmesi ve bozkır vadileriyle sakin bir kültürel rota sunar.",
+  "genel_bakis": "Kayseri'nin kuzeyinde yer alan Felahiye, antik çağlardan bu yana yerleşim görmüş köklü bir İç Anadolu ilçesidir. Tarih boyunca farklı medeniyetlerin geçiş güzergâhında bulunan bölge, Osmanlı tahrir defterlerinde Rumdiğin adıyla anılmıştır. İlçe arazisi, Kızılırmak yayının oluşturduğu hafif engebeli plato yüzeyleri ve volkanik tüf katmanlarıyla çevrilidir. Karasal iklimin belirgin izlerini taşıyan bozkır coğrafyası, yerel tarım ve hayvancılık kültürüyle şekillenen geleneksel kırsal mimari dokusunu günümüze kadar korumuştur.\n\nİlçenin tarihi mirası incelendiğinde Roma ve Doğu Roma dönemlerine ait kalıntılar öne çıkar. Kırsal mahallelerde bulunan anıt mezarlar, kesme taş mimariyle inşa edilmiş tarihi çeşmeler ve höyük yerleşimleri bölgenin arkeolojik önemini belgeler. Felahiye, hem çevresindeki gölet alanlarının dinginliği hem de Kızılırmak Havzası'na uzanan vadileriyle doğa gözlemi ve kültür gezileri için özgün bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kepiç Roma Mezar Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kepiç Mahallesi sınırlarında bulunan yapı, Roma dönemine ait kesme taş işçiliğini yansıtan bir anıt mezardır. Bölgenin antik çağdaki yerleşim sürekliliğini kanıtlayan önemli arkeolojik kalıntılar arasında yer alır.",
+      "gorsel_arama_terimi": "Felahiye Roma Mezar Anıtı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sıtmapınar Roma Çeşmesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Boğazlıyan güzergâhında yer alan ve antik dönem su mimarisini temsil eden tarihi kesme taş çeşme, asırlardır kesintisiz akan su kaynağı ve mimari bloklarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Felahiye Sitmapinar Cesmesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Darılı Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe kırsalında tarımsal sulama amacıyla oluşturulan gölet ve çevresi, bozkır ekosisteminde kuş gözlemi, doğa yürüyüşü ve açık havada mola vermek için elverişli bir dinlenme alanı oluşturur.",
+      "gorsel_arama_terimi": "Felahiye Darili Goleti",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kayseri Mantısı",
+      "aciklama": "Çok küçük bohçalar halinde el açması hamur ve kıymalı iç harçla kapatılan, haşlandıktan sonra yoğurt ve sumaklı tereyağı sosuyla sunulan geleneksel lezzet."
+    },
+    {
+      "ad": "Şebit Yağlama",
+      "aciklama": "Mayalı ince yufka ekmeklerinin kat kat dizilerek aralarına salçalı, soğanlı ve baharatlı kıyma harcının serilmesiyle hazırlanan yöresel hamur işi."
+    },
+    {
+      "ad": "Gilaburu",
+      "aciklama": "Sonbaharda toplanıp salamura suyunda bekletilen, sıkılarak meyve suyu halinde tüketilen ekşimsi aromalı yöresel şifa kaynağı meyve."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları bozkır ikliminin yumuşak geçtiği ve saha gezileri için en rahat dönemlerdir.",
+    "ulasim_notu": "Kayseri il merkezinden kuzey yönüne ayrılan karayolu üzerinden minibüs veya özel araçla ulaşım sağlanabilir.",
+    "kulturel_ipucu": "İlçe köylerindeki tarihi taş çeşmeleri incelerken antik devşirme taş işçiliği ayrıntılarına dikkat edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Felahiye Roma Mezari",
+    "Felahiye Sitmapinar Cesmesi",
+    "Darili Goleti Felahiye"
+  ]
+}

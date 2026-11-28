@@ -1,0 +1,89 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "il_slug": "kayseri",
+  "il_qid": "Q483472",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Erciyes'in Gölgesinde Ticaret ve Selçuklu Mirası",
+  "kapak_alt_baslik": "Binlerce yıllık ticaret kolonilerinden Selçuklu anıtlarına, görkemli volkanik doruklardan zengin mutfak kültürüne uzanan kadim merkez.",
+  "kapak_gorsel_sorgulari": [
+    "Kayseri Castle",
+    "Erciyes Mountain Kayseri",
+    "Gevher Nesibe Medresesi",
+    "Hunat Hatun Complex"
+  ],
+  "editoryal_giris": "Erciyes Dağı'nın eteklerinde yükselen Kayseri, Anadolu'nun en köklü yerleşim ve ticaret merkezlerinden biridir. Kültepe Kaniş-Karum ören yerinde bulunan çivi yazılı tabletler, kentin dört bin yılı aşan ticari ve idari hafızasını gözler önüne serer. Roma, Bizans ve özellikle Anadolu Selçuklu dönemlerinde stratejik bir kavşak noktası olan şehir; anıtsal kümbetleri, kervansarayları, medreseleri ve heybetli şehir kalesiyle zengin bir mimari dokuya sahiptir. Kara bazalt taşının zarafetle işlendiği tarihi mahalleler, kentin bin yıllık geçmişini günümüze taşır.\n\nKayseri'nin kültürel derinliği, doğal miras alanlarıyla birleşerek kente belirgin bir kimlik kazandırır. Sultan Sazlığı'nın sulak alan ekosistemi, Kapuzbaşı Takım Şelaleleri'nin debisi ve Koramaz Vadisi'nin kaya oyma mirası, doğanın bu topraklara sunduğu zenginliği simgeler. Asırlık kurutma yöntemleriyle hazırlanan pastırma ve sucuk geleneği, incelikli hamur işleri ve yerel lezzetler ise kentin köklü kültürel sürekliliğini yansıtan en somut unsurlar arasındadır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Orta Anadolu platosunda, Erciyes Dağı eteklerinde kuruludur. Kışları soğuk ve kar yağışlı, yazları sıcak ve kurak geçen karasal iklim hüküm sürer.",
+    "en_iyi_mevsim": "Tarihi ve kültürel alanlar için mayıs-haziran ile eylül-ekim; kış sporları için aralık-mart ayları uygundur.",
+    "ulasim_mantigi": "Havalimanı, demiryolu ve karayolu ağlarıyla doğrudan ulaşılabilir; kent içi ve çevre ilçelere ulaşım tramvay ve karayolu hatlarıyla sağlanır.",
+    "one_cikan_kimlik": [
+      "Kültepe Kaniş-Karum ticaret mirası",
+      "Anadolu Selçuklu mimarisi ve külliyeleri",
+      "Erciyes Dağı kış sporları ve doğası",
+      "Geleneksel et ve hamur mutfağı"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Kent Merkezi ve Selçuklu Mirası",
+      "duraklar": [
+        "Kayseri Kalesi",
+        "Hunat Hatun Külliyesi",
+        "Gevher Nesibe Tıp Tarihi Müzesi",
+        "Döner Kümbet",
+        "Milli Mücadele Müzesi"
+      ],
+      "aciklama": "Güne bazalt taşından inşa edilen tarihi surların çevrelediği kale meydanında başlayıp Selçuklu döneminin anıtsal külliyelerini ve tıp mirasını temsil eden Çifte Medrese'yi inceleyin. Tarihi sokaklardaki Selçuklu kümbetlerini ve taş yapıları adım adım keşfedin."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kültepe ve Koramaz Vadisi Kültür Hattı",
+      "duraklar": [
+        "Kültepe Kaniş-Karum Ören Yeri",
+        "Ağırnas Yeraltı Şehri",
+        "Mimar Sinan Evi",
+        "Talas Tarihi Mahalleleri"
+      ],
+      "aciklama": "Anadolu'da yazılı tarihin başladığı ticaret kolonisi Kültepe'yi gördükten sonra UNESCO Geçici Miras Listesi'ndeki Koramaz Vadisi eteklerine geçin. Ağırnas'taki kaya oyma sivil mimariyi ve Talas'ın taş konaklarını ziyaret edin."
+    },
+    {
+      "gun": 3,
+      "baslik": "Doğa Alanları ve Vadi Mirası",
+      "duraklar": [
+        "Erciyes Dağı",
+        "Sultansazlığı Millî Parkı",
+        "Soğanlı Vadisi"
+      ],
+      "aciklama": "Volkanik dağ platosundan başlayarak Sultansazlığı'nın sulak alan biyolojik çeşitliliğini gözlemleyin, ardından kaya kiliseleri ve vadi yerleşimleriyle öne çıkan Soğanlı Vadisi'nde gezinizi tamamlayın."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Kayseri Mantısı",
+      "aciklama": "İnce açılmış hamur karelerine kıymalı harç konularak bohça biçiminde kapatılan, sarımsaklı yoğurt ve salçalı sosla servis edilen geleneksel hamur aşı."
+    },
+    {
+      "ad": "Kayseri Pastırması",
+      "aciklama": "Sığır etinin tuzlanıp kurutulmasının ardından çemen otu, sarımsak ve baharat karışımıyla kaplanarak olgunlaştırılan köklü şarküteri ürünü."
+    },
+    {
+      "ad": "Yağlama (Şebit)",
+      "aciklama": "İnce açılıp sac üzerinde pişirilen yufkaların kat kat dizilerek aralarına kıymalı, domatesli ve baharatlı harç serilmesiyle hazırlanan sıcak yemek."
+    },
+    {
+      "ad": "Develi Cıvıklısı",
+      "aciklama": "Bıçak arası kıyılmış dana ve koyun etinin domates ve biberle harmanlanarak taş fırında uzun pide hamuru üzerinde pişirildiği yöresel lezzet."
+    },
+    {
+      "ad": "Nevzine Tatlısı",
+      "aciklama": "Tahin, un ve cevizle hazırlanan fırınlanmış hamurun üzerine sıcak pekmez şerbeti dökülerek servis edilen geleneksel tatlı."
+    },
+    {
+      "ad": "Gilaburu Şerbeti",
+      "aciklama": "Bölgede yetişen gilaburu meyvelerinin salamura edildikten sonra ezilip su ve tatlandırıcı ile dengelenmesiyle yapılan mayhoş içecek."
+    }
+  ],
+  "editoryal_not": "Kayseri'yi gezerken şehir merkezindeki Selçuklu eserleri yürüme mesafesindedir; ancak Soğanlı Vadisi, Sultansazlığı ve Kapuzbaşı gibi doğa durakları için planlamanın bölgesel mesafeler gözetilerek yapılması önerilir."
+}

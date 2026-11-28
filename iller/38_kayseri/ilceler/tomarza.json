@@ -1,0 +1,51 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Tomarza",
+  "ilce_slug": "tomarza",
+  "ilce_qid": "Q49109541",
+  "spot": "Erciyes Dağı'nın güneydoğu eteklerinde volkanik tüf taş işçiliği geleneği, kaya mezarları ve zengin yayla kültürüyle öne çıkan yerleşim.",
+  "genel_bakis": "Erciyes Dağı'nın güneydoğu platolarında yer alan Tomarza, İç Anadolu'yu Doğu Akdeniz ve Çukurova havzalarına bağlayan tarihi geçit yolları üzerinde kuruludur. İlçe arazisi volkanik tüf ve bazaltik oluşumlarla şekillenmiş olup tarım, hayvancılık ve köklü taş işçiliği geleneğiyle tanınır. Bölgede çıkarılan ve mimaride yaygın biçimde kullanılan açık renkli Tomarza taşı, ilçenin geleneksel konut dokusuna, anıtsal yapılarına ve köprülerine belirgin bir kimlik kazandırmıştır.\n\nİlçe sınırları boyunca uzanan vadi yamaçlarında Roma ve Bizans dönemlerine tarihlenen kaya mezarları, erken Hristiyanlık devri kalıntıları ve yer altı yerleşimleri yer alır. Toroslar'ın kuzey uzantısı olan Tahtalı Dağları'na doğru yükselen yaylalar, yaz aylarında geleneksel yaylacılık faaliyetlerine ev sahipliği yapar. Zamantı Irmağı'nın beslediği su kaynakları ve yüksek rakımlı bozkır vadileri, doğa yürüyüşü ve kültür rotaları için elverişli bir coğrafi zemin sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tomarza Taş Evleri ve Tarihi Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yöreye özgü volkanik tüf taşından inşa edilmiş geleneksel Tomarza konutları, özgün taş işçiliği, kemerli giriş kapıları ve geniş iç avlularıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Tomarza tarihi evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şirvan Vadisi Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Vadi yamaçlarındaki dik tüf kayalıklarına oyulmuş Roma ve Geç Antik Çağ mezar odaları, nişli düzenlemeleri ve tonozlu mimarisiyle geçmiş yerleşim izlerini yansıtır.",
+      "gorsel_arama_terimi": "Tomarza kaya mezarlari",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zamantı Irmağı Tomarza Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güney kesiminde volkanik plato tabanını yaran Zamantı Irmağı boyunca uzanan kanyon vadisi, jeolojik katmanları ve bitki örtüsüyle doğal bir seyir rotası oluşturur.",
+      "gorsel_arama_terimi": "Zamanti Irmagi vadisi Tomarza",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tomarza Kabak Çekirdeği",
+      "aciklama": "İlçe topraklarında yoğun olarak yetiştirilen ve geleneksel yöntemlerle kurutulan dolgun yapılı, tescilli çekirdek çeşididir."
+    },
+    {
+      "ad": "Tomarza Arabaşı",
+      "aciklama": "Kış aylarında tavuk veya av eti suyuyla pişirilen acılı ve sıcak çorbanın, soğuk hamur lokmalarıyla çiğnenmeden tüketildiği yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım nedeniyle ilkbahar sonu ve sonbahar başı arasındaki dönem açık hava gezileri için en elverişli zamandır.",
+    "ulasim_notu": "Kayseri şehir merkezine yaklaşık 55 kilometre mesafede olup il merkezinden kalkan toplu taşıma araçları veya D300 kara yolu üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe taş ocaklarında süregelen kesme taş işçiliği geleneğini ve köy mimarisindeki taş oyma detaylarını yerinde incelemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Tomarza tarihi evler",
+    "Zamanti Irmagi vadisi Tomarza"
+  ]
+}

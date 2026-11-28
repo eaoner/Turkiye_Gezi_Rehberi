@@ -1,0 +1,64 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Melikgazi",
+  "ilce_slug": "melikgazi",
+  "ilce_qid": "Q2670975",
+  "spot": "Erciyes Dağı'nın eteklerinde yükselen Selçuklu anıtları, tarihi çarşıları ve ticaret mirasıyla Kayseri'nin köklü kent merkezi.",
+  "genel_bakis": "Melikgazi, Kayseri kent merkezinin kalbinde yer alan, tarih boyunca İpek Yolu üzerindeki stratejik konumuyla öne çıkmış kadim bir yerleşimdir. İlçe toprakları, Roma ve Bizans dönemlerinden kalan savunma hatlarının üzerine inşa edilen anıtsal Selçuklu eserleriyle şekillenmiştir. Siyah bazalt taşından inşa edilen surlar, camiler, medreseler ve türbeler, ilçenin mimari omurgasını oluştururken Anadolu Türk sanatının özgün taş işçiliğini bugüne taşır.\n\nİlçe genelinde Selçuklu hükümdarlarının ve beylerinin yaptırdığı medreseler ile kümbetler geniş yer tutar. Gevher Nesibe Darüşşifası ve Hunat Hatun Külliyesi gibi anıt yapılar, kentin yüzyıllar boyunca süregelen tıp, eğitim ve ticaret geleneğini gözler önüne serer. Modern yerleşim alanlarıyla bütünleşen bu tarihi çekirdek, geçmiş ile bugünü bir arada yaşatan güçlü bir kültürel mirasa ev sahipliği yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hunat Hatun Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "I. Alaeddin Keykubad'ın eşi Mahperi Hunat Hatun tarafından 1238 yılında yaptırılan külliye; cami, medrese, hamam ve türbeden oluşur. Selçuklu taş süsleme sanatının seçkin örneklerini barındıran yapı günümüzde kültür merkezi olarak hizmet verir.",
+      "gorsel_arama_terimi": "Hunat Hatun Külliyesi",
+      "wikidata_qid": "Q6078351"
+    },
+    {
+      "ad": "Gevher Nesibe Darüşşifası ve Medresesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "13. yüzyıl başında inşa edilen Çifte Medrese, dünyanın en eski tıp eğitimi ve tedavi merkezlerinden biridir. Selçuklu mimarisinin yalın taş işçiliğini yansıtan yapı, bünyesindeki Selçuklu Uygarlığı Müzesi ile dönemin şifa geleneklerini aktarır.",
+      "gorsel_arama_terimi": "Gevher Nesibe Medresesi",
+      "wikidata_qid": "Q12809706"
+    },
+    {
+      "ad": "Döner Kümbet",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şah Cihan Hatun adına 13. yüzyıl sonlarında inşa edilen silindirik gövdeli anıt mezardır. Dış yüzeyindeki hayat ağacı, çift başlı kartal ve aslan kabartmalarıyla Selçuklu taş heykel ve kabartma sanatının zenginliğini yansıtır.",
+      "gorsel_arama_terimi": "Döner Kümbet Kayseri",
+      "wikidata_qid": "Q12809289"
+    },
+    {
+      "ad": "Kayseri Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma dönemine uzanan temelleri üzerine Selçuklu sultanları I. İzzeddin Keykavus ve I. Alaeddin Keykubad zamanında genişletilen iç kale, siyah kesme taş surları ve burçlarıyla kentin simgesel savunma yapısıdır.",
+      "gorsel_arama_terimi": "Kayseri Kalesi",
+      "wikidata_qid": "Q6024977"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kayseri Mantısı",
+      "aciklama": "İnce açılmış hamurun kıymayla doldurulup küçük bohçalar halinde bükülmesiyle hazırlanan, yoğurt ve tereyağlı salçalı sosla sunulan geleneksel yemek."
+    },
+    {
+      "ad": "Yağlama (Şebit)",
+      "aciklama": "İnce açılan mayalı lavaş katlarının arasına kıymalı, domatesli ve baharatlı harcın üst üste dizilmesiyle hazırlanan kat kat yöresel lezzet."
+    },
+    {
+      "ad": "Nevzine Tatlısı",
+      "aciklama": "Un, tahin ve cevizle hazırlanan fırınlanmış hamurun üzerine üzüm pekmezi şerbeti dökülerek yapılan yoğun kıvamlı geleneksel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, karasal iklimin ılımanlaştığı ve açık hava yürüyüşlerinin rahat yapıldığı en uygun zamandır.",
+    "ulasim_notu": "Kayseri şehir merkezinde yer alan ilçeye tramvay, belediye otobüsleri ve yaya yolları ile kentin dört bir yanından kolayca ulaşılır.",
+    "kulturel_ipucu": "Selçuklu eserleri ve kapalı çarşı çevresi yürüyerek keşfedilmeye uygundur; tarihi yapılardaki taş işçiliği detayları dikkatle incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hunat Hatun Külliyesi",
+    "Gevher Nesibe Medresesi",
+    "Döner Kümbet Kayseri",
+    "Kayseri Kalesi"
+  ]
+}

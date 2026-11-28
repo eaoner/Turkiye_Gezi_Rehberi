@@ -1,0 +1,52 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "İncesu",
+  "ilce_slug": "incesu",
+  "ilce_qid": "Q14530299",
+  "spot": "Erciyes Dağı'nın eteklerinde, tarihi kervan yollarının kesişiminde yer alan İncesu, görkemli külliyesi ve köklü bağcılık geleneğiyle öne çıkar.",
+  "genel_bakis": "Erciyes Dağı'nın batı yamaçlarında konumlanan İncesu, Antik Çağ'dan itibaren Kapadokya ile Orta Anadolu yaylalarını birbirine bağlayan stratejik geçitlerden birini oluşturur. Tarih boyunca kervan yollarının güvenliğini sağlayan bir menzil noktası işlevi gören yerleşim, özellikle Osmanlı döneminde inşa edilen anıtsal yapılarla belirgin bir kent kimliği kazanmıştır. Bölgenin volkanik tüf yapısıyla şekillenen taş mimarisi, hem sivil konutlarda hem de kamusal külliye yapılarında kendini gösterir.\n\nİlçenin verimli volkanik toprakları, yüzyıllardır süregelen bağcılık kültürünün temelini oluşturur. İncesu üzümü ve pekmezi yerel tarımsal kimliğin ayrılmaz birer parçasıdır. Tarihi çarşı çevresinde yoğunlaşan geleneksel doku, Erciyes manzarasıyla birleşerek İç Anadolu'nun karakteristik menzil kasabası atmosferini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Merzifonlu Kara Mustafa Paşa Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "17. yüzyılda Sadrazam Merzifonlu Kara Mustafa Paşa tarafından inşa ettirilen külliye; cami, medrese, kervansaray, arasta ve sıbyan mektebinden oluşan anıtsal bir menzil yapısıdır.",
+      "gorsel_arama_terimi": "Kara Mustafa Pasa Complex Incesu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İncesu Kervansarayı ve Arastası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Külliyenin ana omurgasını oluşturan kapalı kervansaray ve dükkanların sıralandığı arasta, kesme taş mimarisi ve tonozlu tavan örtüsüyle menzil ticaretinin izlerini taşır.",
+      "gorsel_arama_terimi": "Incesu Kervansaray",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gereyme Vadisi ve Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Erciyes'in eteklerinde tüf kayalara oyulmuş kiliseler, mezar odaları ve yerleşim kalıntılarını barındıran vadi, bölgenin erken dönem Hristiyanlık mirasını yansıtır.",
+      "gorsel_arama_terimi": "Gereyme Vadisi Kayseri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İncesu Üzümü ve Pekmezi",
+      "aciklama": "Erciyes yamaçlarındaki volkanik topraklarda yetişen aromatik üzümlerden geleneksel kazanlarda kaynatılarak üretilen koyu kıvamlı doğal pekmez."
+    },
+    {
+      "ad": "Kayseri Yağlaması",
+      "aciklama": "İnce açılmış şebit ekmeklerinin arasına kıymalı, domatesli ve baharatlı harcın kat kat serilmesiyle hazırlanan yöresel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-haziran ayları ile bağ bozumu zamanı olan eylül ve ekim ayları yürüyüş ve mimari gezi için en elverişli dönemdir.",
+    "ulasim_notu": "Kayseri şehir merkezine yaklaşık otuz kilometre mesafede bulunan ilçeye Kayseri-Niğde karayolu üzerinden düzenli minibüs seferleriyle ulaşılır.",
+    "kulturel_ipucu": "Tarihi külliye çevresinde yer alan taş dükkanlarda yerel bağcılık geleneğini ve pekmez üretim kültürünü gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kara Mustafa Pasa Complex Incesu",
+    "Incesu Kervansaray",
+    "Gereyme Incesu"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Yeşilhisar",
+  "ilce_slug": "yesilhisar",
+  "ilce_qid": "Q14523630",
+  "spot": "Kapadokya'nın güney kapısında kayalara oyulmuş kiliseleri, Soğanlı Vadisi ve Sultansazlığı sulak alanıyla öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Kayseri'nin güneybatısında yer alan Yeşilhisar, tarih boyunca Kapadokya bölgesinin önemli yerleşim ve ibadet merkezlerinden biri olmuştur. Roma ve Bizans dönemlerinde aktif bir manastır yaşamına sahne olan Soğanlı Vadisi, tüf kayalara oyulmuş kiliseleri, güvercinlikleri ve freskleriyle ilçenin kültürel omurgasını meydana getirir. Erken Hristiyanlık dönemine ait bu kaya yerleşimleri, yüzyıllar boyunca özgün dokusunu korumuştur.\n\nİlçe coğrafyası yalnızca kültürel mirasıyla değil, zengin ekosistemiyle de dikkat çeker. Türkiye'nin en mühim sulak alanlarından biri olan Sultansazlığı'nın batı kesimlerine ev sahipliği yapan Yeşilhisar, zengin biyoçeşitliliği ve tatlı-tuzlu su ekosistemiyle göçmen kuşların mola noktasıdır. Volkanik plato düzlükleri ile Toroslar'a doğru yükselen engebeli arazi yapısı, yörede hem geleneksel el sanatlarının hem de meyvecilik kültürünün gelişmesini sağlamıştır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Soğanlı Vadisi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tüf kayalara oyulmuş onlarca kilise, manastır hücresi ve barınağın yer aldığı tarihi vadi; Kubbeli Kilise, Karabaş Kilisesi ve Yılanlı Kilise gibi fresklerle bezeli yapılarıyla Kapadokya'nın güneydeki açık hava yerleşimidir.",
+      "gorsel_arama_terimi": "Soğanlı Vadisi Yeşilhisar",
+      "wikidata_qid": "Q3623091"
+    },
+    {
+      "ad": "Kubbeli Kilise",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Soğanlı Vadisi'nde tüf kaya kütlesinin dış cephesi kubbe formunda yontularak inşa edilmiş, mimari tekniği ve iç mekandaki İncil sahnelerini betimleyen freskleriyle öne çıkan 10. yüzyıl kaya kilisesidir.",
+      "gorsel_arama_terimi": "Kubbeli Kilise Soğanlı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sultansazlığı Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yeşilhisar sınırlarına uzanan sazlık alanlar; tatlı ve tuzlu su göllerini bir arada barındıran yapısı, yüzlerce kuş türünün kuluçka ve göç durağı olmasıyla uluslararası Ramsar Sözleşmesi kapsamında korunan sulak alandır.",
+      "gorsel_arama_terimi": "Sultansazlığı Millî Parkı Kayseri",
+      "wikidata_qid": "Q1799793"
+    },
+    {
+      "ad": "Erdemli Vadisi Kaya Kiliseleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erdemli Köyü boyunca uzanan kanyon içerisindeki kaya duvarlarına oyulmuş Bizans dönemi şapelleri, manastır kompleksleri, fresk kalıntıları ve antik sarnıçları barındıran arkeolojik vadidir.",
+      "gorsel_arama_terimi": "Erdemli Vadisi Yeşilhisar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yeşilhisar Kayısısı",
+      "aciklama": "İlçenin mikroklima özellikleri gösteren vadi tabanlarında yetiştirilen, aroması ve yüksek şeker oranıyla taze ve kurutulmuş olarak tüketilen yöreye özgü kayısı türü."
+    },
+    {
+      "ad": "Kayseri Yağlaması",
+      "aciklama": "İnce açılmış şebit ekmeklerinin arasına kıymalı, domatesli ve biberli harç kat kat serilerek hazırlanan yöresel hamur işi yemeği."
+    },
+    {
+      "ad": "Nevzine Tatlısı",
+      "aciklama": "Un, tahin ve ceviz harcının fırınlanıp üzerine üzüm pekmezi şerbeti dökülmesiyle hazırlanan köklü Kayseri tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; vadilerde yürüyüş yapmak ve Sultansazlığı'nda kuş hareketliliğini gözlemlemek için en elverişli iklim şartlarını sunar.",
+    "ulasim_notu": "Kayseri il merkezinden güney yönündeki Niğde karayolu (D805) takip edilerek yaklaşık 65 kilometrelik asfalt yolla ilçe merkezine ve vadilere ulaşılır.",
+    "kulturel_ipucu": "Soğanlı Vadisi'nde yerel halkın el emeğiyle hazırladığı geleneksel kumaşlı bez bebeklerin üretim ve süsleme inceliklerini yerinde inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Soğanlı Vadisi Yeşilhisar",
+    "Kubbeli Kilise Soğanlı",
+    "Sultansazlığı Millî Parkı",
+    "Erdemli Vadisi Yeşilhisar"
+  ]
+}

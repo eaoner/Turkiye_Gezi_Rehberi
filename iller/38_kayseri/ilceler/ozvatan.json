@@ -1,0 +1,56 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Özvatan",
+  "ilce_slug": "ozvatan",
+  "ilce_qid": "Q2671072",
+  "spot": "Kızılırmak havzasının dik yamaçlarında yükselen Özvatan, Hitit ve Roma izlerini taşıyan kalesi, tarihi çan kulesi ve zengin yayla florasıyla şekillenen coğrafi işaretli balıyla tanınır.",
+  "genel_bakis": "Kayseri il merkezinin kuzeydoğusunda konumlanan Özvatan, Kızılırmak Vadisi'nin engebeli ve kayalık coğrafyasında kurulmuş kadim bir yerleşimdir. Tarih boyunca Hitit, Roma, Bizans ve Osmanlı medeniyetlerine ev sahipliği yapan ilçe, derin vadilerle çevrili korunaklı yapısıyla geçmişin izlerini muhafaza eder. Yüksek rakımlı plato alanları ve ırmak boyundaki yamaçlar, ilçenin kırsal mimarisini ve geleneksel taş işçiliğini biçimlendirmiştir.\n\nİlçenin doğal yapısı, zengin bitki örtüsü ve akarsu kaynaklarıyla dikkat çeker. Özellikle kekik ve geven türleriyle kaplı geniş yaylalar, yöredeki geleneksel arıcılık faaliyetlerinin temelini oluşturur. Tarihi kale kalıntıları, taş mimari örnekleri ve vadi tabanındaki mesire alanları, ziyaretçilere İç Anadolu'nun sakin ve özgün dağ eteği dokusunu sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zırha Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kızılırmak vadisine hakim sarp kayalıklar üzerine inşa edilmiş tarihi savunma yapısıdır. Temelleri Hitit dönemine kadar uzanan ve Roma çağında da kullanılan kale, doğal kaya bloklarına oyulmuş bölümleri, sarnıçları ve gözetleme noktalarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Zırha Kalesi Özvatan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Çan Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cumhuriyet Mahallesi'nde yer alan ve 18. yüzyıl başlarına tarihlenen Agios Nikolaos Kilisesi'nden günümüze ulaşabilen anıtsal kesme taş kuledir. Üzerinde uzun yıllardır barınan leylek yuvalarıyla ilçenin simgelerinden biri haline gelmiştir.",
+      "gorsel_arama_terimi": "Özvatan Çan Kulesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılırmak Vadisi ve Çağşak Kaynağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırları boyunca uzanan vadi tabanı, dik kanyon yamaçları ve gür su çıkışlarıyla doğal bir rota oluşturur. Çağşak mevkisindeki soğuk su kaynakları ve ırmak boyundaki dinlenme alanları yürüyüş imkanı sunar.",
+      "gorsel_arama_terimi": "Özvatan Kızılırmak Vadisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Özvatan Çiçek Balı",
+      "aciklama": "Yüksek rakımlı Özvatan yaylalarında yetişen kekik, geven ve zengin kır çiçeklerinin nektarından üretilen tescilli, kendine has aromaya sahip coğrafi işaretli bal."
+    },
+    {
+      "ad": "Kayseri Mantısı",
+      "aciklama": "İnce açılmış hamur bohçacıklarının içine kıymalı harç konularak haşlanan, sumaklı et suyu ve yoğurt sosuyla sunulan yöresel lezzet."
+    },
+    {
+      "ad": "Yağlama (Şebit)",
+      "aciklama": "Sacda pişirilen ince şebit yufkalarının arasına kıymalı ve domatesli sıcak harç sürülerek kat kat hazırlanan geleneksel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı; yayla florasının canlandığı mayıs ile eylül ayları arası açık hava gezileri için en elverişli dönemdir.",
+    "ulasim_notu": "Kayseri şehir merkezine yaklaşık 75 kilometre uzaklıktaki ilçeye, Felahiye karayolu üzerinden minibüs veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki tarihi çan kulesi çevresindeki taş yapılar ve yaylalardaki geleneksel arıcılık kültürü incelenmeye değerdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Zırha Kalesi Özvatan",
+    "Özvatan Çan Kulesi",
+    "Özvatan Kayseri Kızılırmak"
+  ]
+}

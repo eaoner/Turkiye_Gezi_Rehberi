@@ -1,0 +1,63 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Sarız",
+  "ilce_slug": "sariz",
+  "ilce_qid": "Q2364235",
+  "spot": "Binboğa Dağları eteğinde yüksek rakımlı yaylaları, Seyhan havzasına su taşıyan vadileri ve köklü dokuma geleneğiyle öne çıkan doğu ilçesi.",
+  "genel_bakis": "Kayseri'nin güneydoğu ucunda yer alan Sarız, İç Anadolu ile Doğu Anadolu ve Akdeniz coğrafyalarının kesişim noktasında kuruludur. Doğusunu kuşatan Binboğa ve batısında uzanan Tahtalı dağ sıraları arasında yüksek bir havzada konumlanan ilçe, Seyhan Nehri'nin önemli kollarından Sarız Çayı vadisi boyunca şekillenmiştir. Sert karasal iklimin hüküm sürdüğü bu yüksek coğrafyada dik yamaçlar, zengin kaynak suları ve geniş alpin çayırlar arazi örtüsünü belirler.\n\nİlçenin geleneksel yaşamında hayvancılık ve konar-göçer yaylacılık kültürü belirleyici bir rol oynamıştır. Doğal bitki örtüsüyle beslenen küçükbaş sürüleri ve dağ eteklerindeki temiz meralar, ilçeyi köklü bir dokuma ve et işleme kültürünün merkezi haline getirmiştir. Kök boyalı yün ipliklerle dokunan Sarız kilimleri, Anadolu'nun karakteristik geometrik motiflerini günümüze aktaran kıymetli bir kültürel mirastır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sarız Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Binboğa Dağları'nın eriyen kar sularıyla beslenen ve Seyhan Nehri'nin ana kollarından birini oluşturan akarsu havzası, söğüt ağaçlarıyla çevrili kıyıları ve berrak su yatağıyla doğa yürüyüşlerine imkan tanır.",
+      "gorsel_arama_terimi": "Sariz Cayi Kayseri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Subatan Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yüksek rakımlı plato düzlüğünde yer alan yayla, zengin alpin çayırları ve yer altına batan karstik su kaynaklarıyla bölgenin geleneksel yaylacılık rotasını temsil eder.",
+      "gorsel_arama_terimi": "Sariz Yaylalari Kayseri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Köyyeri Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezine yakın konumda yer alan ve geçmişi Erken Tunç Çağı'na kadar uzanan arkeolojik yerleşim alanı, antik dönem kervan yollarının dağ geçitlerindeki izlerini yansıtır.",
+      "gorsel_arama_terimi": "Koyyeri Hoyugu Sariz",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çağşak Gözü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kaya çatlaklarından çıkan gür ve soğuk kaynak sularıyla bilinen göze, çevresindeki doğal peyzaj ve temiz su kaynaklarıyla vadi tabanındaki durak noktalarından biridir.",
+      "gorsel_arama_terimi": "Cagsak Sariz Kayseri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sarız Kuzu Tandırı",
+      "aciklama": "Binboğa yaylalarında dağ kekiğiyle otlayan koyun ve kuzuların etinden, geleneksel toprak tandırlarda ağır ateşte pişirilen kemikli kuzu eti."
+    },
+    {
+      "ad": "Kıskaçlı Sac Kavurması",
+      "aciklama": "Yöreye özgü taze etlerin sac üzerinde kendi kuyruk yağıyla ağır ağır kavrulup pide ekmeği üzerinde sunulduğu et yemeği."
+    },
+    {
+      "ad": "Yöresel İçli Kete",
+      "aciklama": "Taş fırınlarda un ve tereyağı kavurmasıyla hazırlanan iç harçla pişirilen, gevrek kabuklu geleneksel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sert ve kar yağışlı kış koşulları sebebiyle yaylaların ve vadilerin ziyareti için haziran ile eylül ayları arası uygundur.",
+    "ulasim_notu": "Kayseri il merkezine yaklaşık 130 kilometre uzaklıkta bulunan ilçeye Pınarbaşı güzergahı üzerinden kara yoluyla ulaşılır.",
+    "kulturel_ipucu": "İlçeye özgü kök boyalı ve geometrik desenli el dokuması Sarız kilimleri, geleneksel dokuma tezgâhlarında üretilen önemli bir zanaattır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sariz Cayi Kayseri",
+    "Binboga Daglari Sariz",
+    "Sariz Yaylalari Kayseri"
+  ]
+}

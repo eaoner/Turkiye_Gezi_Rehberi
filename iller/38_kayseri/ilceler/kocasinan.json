@@ -1,0 +1,64 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Kocasinan",
+  "ilce_slug": "kocasinan",
+  "ilce_qid": "Q2355838",
+  "spot": "Anadolu Selçuklu mimarisinin anıtsal şifahanesi Çifte Medrese ve köklü Kültepe Kaniş-Karum ticaret mirasıyla şekillenen tarih kenti.",
+  "genel_bakis": "Kocasinan, Kayseri kent merkezinin kuzey kesimini kapsayan, Anadolu Selçuklu devrinin anıtsal mimari eserleri ile kadim ticaret kolonisi Kültepe'nin arkeolojik mirasını bünyesinde barındıran zengin bir coğrafyadır. Mimar Sinan'ın doğduğu toprakların anısına adını alan ilçe, Mimar Sinan Parkı çevresinde kümelenen tarihi yapıları, Selçuklu taş işçiliğinin seçkin örneklerini ve geniş kentsel yeşil dokuyu bir arada sunar. Kentin köklü ticaret ve sağlık kültürünü yansıtan Gevher Nesibe Tıp Tarihi Müzesi ile Anadolu'nun ilk yazılı belgelerinin gün ışığına çıkarıldığı Kültepe Kaniş-Karum ören yeri, ilçenin tarihi derinliğini ortaya koyan en önemli odak noktalarıdır.\n\nİlçe sınırları boyunca uzanan geniş kentsel yaşam alanları, tarihi camiler, hamamlar ve eğitim yapılarıyla dengeli bir uyum sergiler. Anadolu ticaret yollarının kavşağında yer alan konumu sayesinde asırlar boyu canlılığını koruyan Kocasinan; yerel mimari dokusu, zengin mutfak kültürü ve kültür odaklı gezi güzergâhlarıyla Kayseri'nin tarihi ve idari omurgasını meydana getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gevher Nesibe Darüşşifası ve Medresesi (Çifte Medrese)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyıl başında Anadolu Selçuklu Hükümdarı I. Gıyaseddin Keyhüsrev tarafından kız kardeşi Gevher Nesibe Hatun adına yaptırılan, dünyanın ilk tıp fakültesi ve hastanesi niteliğindeki anıtsal çifte yapıdır.",
+      "gorsel_arama_terimi": "Gevher Nesibe Medresesi",
+      "wikidata_qid": "Q12809699"
+    },
+    {
+      "ad": "Kültepe Kaniş-Karum Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Anadolu'da yazılı tarihin başlangıç noktası kabul edilen, Asur Ticaret Kolonileri Çağı'na ait çivi yazılı tabletlerin ve antik yerleşim kalıntılarının bulunduğu uluslararası öneme sahip arkeolojik alandır.",
+      "gorsel_arama_terimi": "Kültepe",
+      "wikidata_qid": "Q385558"
+    },
+    {
+      "ad": "Hacı Kılıç Camii ve Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyıl ortalarında Selçuklu devlet adamı Hacı Kılıç tarafından inşa ettirilen, cami ve medreseyi tek bir mimari kütlede birleştiren anıtsal taç kapısıyla ünlü tarihi yapıdır.",
+      "gorsel_arama_terimi": "Hacı Kılıç Camii Kayseri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mimar Sinan Parkı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Çifte Medrese başta olmak üzere birçok tarihi yapıyı çevreleyen, geniş yürüyüş yolları, havuzları ve yeşil dokusuyla kent merkezinde önemli bir dinlenme alanı sunan kentsel parktır.",
+      "gorsel_arama_terimi": "Mimar Sinan Parkı Kayseri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kayseri Mantısı",
+      "aciklama": "İnce açılmış hamur karelerine kıymalı iç harç konularak bohça biçiminde kapatılan, sarımsaklı yoğurt ve salçalı sosla servis edilen geleneksel lezzet."
+    },
+    {
+      "ad": "Kayseri Pastırması",
+      "aciklama": "Sığır etinin tuzlanıp kurutulmasının ardından çemen ve sarımsak karışımıyla kaplanarak dinlendirilen köklü şarküteri ürünü."
+    },
+    {
+      "ad": "Yağlama (Şebit)",
+      "aciklama": "Sacda pişirilen ince yufkaların kat kat serilip aralarına kıymalı ve domatesli sıcak harç eklenmesiyle hazırlanan yöresel hamur aşı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-haziran) ve sonbahar (eylül-ekim) ayları, açık hava arkeoloji ve yürüyüş gezileri için ılıman hava şartları sağlar.",
+    "ulasim_notu": "Kayseri Havalimanı ve tren garı ilçe sınırlarına oldukça yakındır; kent merkezinden tramvay ve otobüs hatlarıyla her noktaya ulaşım mümkündür.",
+    "kulturel_ipucu": "Selçuklu taş işçiliğinin taç kapılardaki geometrik motiflerini yakından incelemek için sabah saatlerindeki doğal ışık açısı tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gevher Nesibe Medresesi",
+    "Kültepe Kaniş Karum",
+    "Hacı Kılıç Camii",
+    "Mimar Sinan Parkı Kayseri"
+  ]
+}

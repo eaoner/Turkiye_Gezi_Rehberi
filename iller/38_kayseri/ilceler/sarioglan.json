@@ -1,0 +1,55 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Sarıoğlan",
+  "ilce_slug": "sarioglan",
+  "ilce_qid": "Q49108756",
+  "spot": "Kızılırmak kıyısındaki tarihi Şahruh Köprüsü ve göçmen kuşların durağı Palas Tuzla Gölü ile Sarıoğlan, bozkırın dingin anıtlarını barındırır.",
+  "genel_bakis": "Sarıoğlan, Kayseri il merkezinin kuzeydoğusunda, Sivas il sınırına komşu verimli bir ovada yer alır. İlçe arazisi, Orta Anadolu bozkırının karakteristik coğrafi çizgilerini taşırken içerisinden geçen Kızılırmak sayesinde canlı bir su havzasına ev sahipliği yapar. Antik çağlardan bu yana yerleşime sahne olan bu topraklar, Selçuklu ve Dulkadiroğulları dönemlerinde önemli kervan ve geçiş güzergâhları arasında bulunmuştur.\n\nİlçenin en dikkat çekici doğal varlığı olan Palas Tuzla Gölü, çok sayıda göçmen kuş türünün uğrak noktası niteliğindedir. Tarihî düzlemde ise Karaözü mevkiinde Kızılırmak üzerine inşa edilen Şahruh Köprüsü, yörenin en görkemli mimari anıtı olarak ayakta durur. Sarıoğlan, bozkırın dinginliğini köklü taş işçiliği ve biyolojik zenginlikle buluşturan bir kültür rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şahruh Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karaözü Mahallesi sınırlarında, Kızılırmak üzerine Dulkadiroğulları Beyliği döneminde inşa edilen köprü, kesme taş mimarisi ve sekiz sivri kemerli gözüyle heybetli bir geçiş anıtıdır. Günümüze sağlam biçimde ulaşmıştır.",
+      "gorsel_arama_terimi": "Şahruh Köprüsü",
+      "wikidata_qid": "Q28221674"
+    },
+    {
+      "ad": "Palas Tuzla Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Palas Ovası tabanında yer alan tektonik kökenli tuzlu su gölü, zengin kuş popülasyonuna ev sahipliği yapan kapalı bir havzadır. Çevresindeki tuzcul bozkır ekosistemi ve sığ suları ile önemli bir sulak alan niteliğindedir.",
+      "gorsel_arama_terimi": "Palas Tuzla Gölü",
+      "wikidata_qid": "Q6090377"
+    },
+    {
+      "ad": "Karaözü Tarihi Doku",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Kızılırmak kıyısında konumlanan Karaözü yerleşimi, geleneksel taş mimarili evleri, asırlık kavak ağaçları ve nehir kıyısındaki doğal peyzajıyla kırsal İç Anadolu kimliğini yansıtan özgün bir dokuya sahiptir.",
+      "gorsel_arama_terimi": "Karaözü Sarıoğlan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kayseri Mantısı",
+      "aciklama": "İnce açılan hamurların içerisine kıymalı iç konularak küçük kareler halinde bükülen, sarımsaklı yoğurt ve sumaklı salça sosuyla servis edilen klasik hamur aşıdır."
+    },
+    {
+      "ad": "Kayseri Yağlaması",
+      "aciklama": "Tavada pişirilen ince sac şebitlerinin arasına baharatlı ve kıymalı harcın kat kat serilmesiyle hazırlanan, yoğurt eşliğinde sunulan yöresel lezzettir."
+    },
+    {
+      "ad": "Palas Tandır Ekmeği",
+      "aciklama": "Köy fırınlarında ve geleneksel toprak tandırlarda odun ateşiyle pişirilen, uzun süre tazeliğini koruyan mayalı bazlama ve somun ekmeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Göl çevresindeki kuş hareketliliğini gözlemlemek ve nehir kıyısını gezmek için ilkbahar ile sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "Kayseri şehir merkezine yaklaşık 60 kilometre mesafede bulunan ilçeye D260 karayolu veya doğu yönlü ilçe minibüsleri ile ulaşılır.",
+    "kulturel_ipucu": "Şahruh Köprüsü üzerinde yürüyüş yaparak Kızılırmak akıntısını ve Dulkadiroğulları dönemi taş işçiliği detaylarını inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Şahruh Köprüsü",
+    "Palas Tuzla Gölü"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Hacılar",
+  "ilce_slug": "hacilar",
+  "ilce_qid": "Q785077",
+  "spot": "Erciyes Dağı'nın eteklerine kurulan Hacılar, zengin bağ kültürü, volkanik coğrafyası ve dağcılık rotalarıyla öne çıkar.",
+  "genel_bakis": "Hacılar, sönmüş bir stratovolkan olan Erciyes Dağı'nın kuzey eteklerinde, kadim volkanik tüf ve bazalt toprakların üzerinde kuruludur. Tarih boyunca Kayseri kent merkezinin yazlık bağ ve dinlenme bölgesi işlevini üstlenen ilçe, kendine has bağ evleri mimarisi ve bereketli meyve bahçeleriyle biçimlenmiştir. Volkanik topoğrafyanın getirdiği yüksek rakım ve engebeli arazi yapısı, yerleşimin mikroklimatik özelliklerini belirler.\n\nİlçe toprakları, Erciyes Dağı kış sporları alanının kuzeybatı yaklaşımını barındırır. Dağ eteklerindeki Lifos Tepesi ve çevresindeki yaylalar, doğa yürüyüşü, kaya tırmanışı ve dağ bisikleti gibi açık hava etkinlikleri için elverişli zemin sunar. Geleneksel yaşam biçiminin izleri, taş mimarili bağ konaklarında ve volkanik arazide sürdürülen bağcılık üretiminde günümüzde de takip edilebilir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Erciyes Dağı Hacılar Kapı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Erciyes Dağı'nın kuzeybatı yamacında yer alan bölge, yüksek irtifa doğa sporları, kayak pistleri ve teleferik hatlarıyla öne çıkan önemli bir merkezdir.",
+      "gorsel_arama_terimi": "Erciyes Mountain Hacilar Kapi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Lifos Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Erciyes kütlesinin kuzey yamacında yükselen volkanik tepe, Kayseri Ovası ve Hacılar yerleşimine hâkim geniş görüş açısıyla popüler bir doğa yürüyüşü rotasıdır.",
+      "gorsel_arama_terimi": "Erciyes Lifos Hill Kayseri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacılar Tarihi Bağ Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Bölgeye özgü kesme bazalt ve tüf taşlarıyla inşa edilen, meyve bahçeleri ve asmalarla çevrili geleneksel bağ mimarisi örnekleridir.",
+      "gorsel_arama_terimi": "Hacilar Kayseri traditional stone houses",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hacılar Çemeni",
+      "aciklama": "Çemen tohumu, sarımsak, kırmızı biber ve baharat harmanıyla hazırlanan, yöreye özgü kıvamlı ve aromatik geleneksel kahvaltılık ezme."
+    },
+    {
+      "ad": "Bağ Yaprağı Sarması",
+      "aciklama": "Hacılar bağlarında yetişen narin asma yapraklarının bulgur, kıyma ve baharatlı harçla sarılıp kısık ateşte pişirilmesiyle yapılan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yürüyüşleri ve açık hava etkinlikleri için haziran ile eylül arası; kış sporları için aralık ile mart arası uygundur.",
+    "ulasim_notu": "Kayseri kent merkezine yaklaşık on kilometre mesafededir; düzenli belediye halk otobüsleri ve minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin köklü bağcılık geleneğini yansıtan taş duvarlı bahçe sokaklarında sabah saatlerinde yürüyüş yapmak yöre dokusunu daha yakından tanımayı sağlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Erciyes Mountain Hacilar",
+    "Erciyes Lifos Hill",
+    "Hacilar Kayseri"
+  ]
+}

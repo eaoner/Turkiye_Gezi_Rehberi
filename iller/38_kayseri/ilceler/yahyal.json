@@ -1,0 +1,60 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Yahyal",
+  "ilce_slug": "yahyal",
+  "ilce_qid": "Q2205869",
+  "spot": "Aladağlar'ın sarp yamaçlarında yer alan Yahyalı, debisi yüksek şelaleleri, el dokuması köklü halıcılık geleneği ve zengin vadi ekosistemiyle öne çıkar.",
+  "genel_bakis": "Yahyalı, İç Anadolu Bölgesi'nin güney ucunda, Aladağlar Milli Parkı'nın heybetli kireçtaşı kütlelerine komşu dağlık bir topoğrafya üzerinde uzanır. Bölgenin geçmişi Antik Dönem'den Selçuklu ve Osmanlı çağlarına uzanan kadim bir yerleşim dokusunu yansıtır. Dağların karstik yapısı sayesinde ortaya çıkan güçlü su kaynakları ve kanyon vadileri, ilçenin doğal yapısını yüzyıllar boyunca şekillendirmiştir.\n\nİlçe genelinde korunan geleneksel yaşam kültürü, kök boyalı Yahyalı halıları ve el sanatlarıyla somutlaşır. Toroslar ile İç Anadolu bozkırı arasındaki geçiş coğrafyasında konumlanan Yahyalı, orman varlığı, takım şelaleleri ve yaylalarıyla dağcılık ile doğa yürüyüşü disiplinleri açısından bölgenin önemli merkezlerinden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kapuzbaşı Takım Şelaleleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aladağlar Milli Parkı sınırlarında yer alan Kapuzbaşı Şelaleleri, kaya çatlaklarından doğrudan yüksek debiyle fışkıran karstik kaynak sularıyla dünyanın nadir takım şelale örneklerindendir. Vadi boyunca dökülen sular zengin bir mikroklimal çevre oluşturur.",
+      "gorsel_arama_terimi": "Kapuzbaşı Şelalesi",
+      "wikidata_qid": "Q6073142"
+    },
+    {
+      "ad": "Derebağ Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Derebağ Mahallesi yakınlarında dik bir kaya duvarından dökülen şelale, çevresindeki gür bitki örtüsü ve kanyon yapısıyla ilçenin erişimi kolay doğal değerleri arasında bulunur.",
+      "gorsel_arama_terimi": "Derebağ Şelalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aladağlar Milli Parkı Yahyalı Bölümü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Derin kanyonları, Hacer Ormanı ve karstik zirveleri barındıran milli parkın Yahyalı kesimi, zengin flora çeşitliliği ve zorlu dağ yürüyüşü rotalarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Aladağlar Milli Parkı",
+      "wikidata_qid": "Q1757827"
+    },
+    {
+      "ad": "Yahyalı Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan tarihi cami, taş işçiliği ve sade mimari hatlarıyla yörenin geleneksel ibadet yapısı niteliğini taşır.",
+      "gorsel_arama_terimi": "Yahyalı Ulu Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yahyalı Elması",
+      "aciklama": "İlçenin mikroklimasında yetişen, kendine özgü aroması ve gevrek dokusuyla tanınan tescilli meyve ürünüdür."
+    },
+    {
+      "ad": "Gilaburu Şerbeti",
+      "aciklama": "Bölgede bolca yetişen gilaburu meyvesinin geleneksel yöntemlerle salamura edilip sıkılmasıyla hazırlanan ekşimsi içecektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, kar erimeleriyle şelale debilerinin en yüksek seviyeye ulaştığı ve dağ yollarının açık olduğu en verimli dönemdir.",
+    "ulasim_notu": "Kayseri il merkezinden karayolu ile ilçeye düzenli seferlerle ulaşılır; Aladağlar ve şelale kanyonları gibi dağlık alanlara geçişte arazi yapısına uygun araçlar tercih edilmelidir.",
+    "kulturel_ipucu": "İlçede kök boya ve geleneksel yün eğirme teknikleriyle dokunan Yahyalı halıları, geometrik desenleri ve dayanıklı dokusuyla önemli bir kültürel mirastır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kapuzbaşı Şelalesi",
+    "Derebağ Şelalesi",
+    "Aladağlar Milli Parkı",
+    "Yahyalı"
+  ]
+}

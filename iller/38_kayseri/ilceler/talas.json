@@ -1,0 +1,63 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Talas",
+  "ilce_slug": "talas",
+  "ilce_qid": "Q49109327",
+  "spot": "Erciyes Dağı'nın eteklerinde yükselen Talas, geleneksel taş konakları, dar sokakları ve çok katmanlı tarihi dokusuyla İç Anadolu sivil mimarisinin seçkin örneklerini barındırır.",
+  "genel_bakis": "Erciyes Dağı'nın kuzey eteklerinde konumlanan Talas, antik çağlardan itibaren yerleşim gören ve farklı medeniyetlerin izlerini harmanlayan köklü bir geçmişe sahiptir. Ali Dağı'nın yamacına kurulan ilçe, yüzyıllar boyunca Türk, Rum ve Ermeni topluluklarının bir arada yaşadığı kültürel mozaiği günümüze taşır. Geleneksel kesme taş işçiliğiyle biçimlenmiş konaklar, avlulu yapılar, kemerli geçitler ve dönemin mimari zarafetini yansıtan ibadethaneler kentin kimliğini belirler.\n\nGünümüzde hem iyi korunmuş Yukarı Talas tarihi kentsel dokusu hem de zengin kaya oyma yeraltı galerileriyle araştırmacıların ve gezginlerin odak noktasındadır. Ali Dağı seyir alanları bölgenin coğrafi yapısına panoramik bir bakış sunarken, sokak aralarındaki anıtsal taş yapılar ve sivil mimari örnekleri Kayseri'nin kültür mirasının önemli bir kesitini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yukarı Talas Tarihi Taş Evleri ve Sokakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Ali Dağı eteklerinde yer alan tarihi mahalleler, kesme volkanik taştan inşa edilmiş geleneksel konakları, avluları ve dar sokaklarıyla bölgenin karakteristik sivil mimarisini sergiler.",
+      "gorsel_arama_terimi": "Talas Kayseri tarihi evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ali Dağı Seyir Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Erciyes Dağı ile Kayseri ovası arasında yükselen sönmüş bir volkanik koni olan Ali Dağı, geniş panoramik manzarası ve doğa yürüyüşü rotalarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Ali Dagi Talas Kayseri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ali Saip Paşa Sokağı ve Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı dönemine tarihlenen anıtsal camisi ve restore edilen taş cepheli tarihi konaklarıyla ilçenin geçmişteki kentsel dokusunu yansıtan önemli bir koruma alanıdır.",
+      "gorsel_arama_terimi": "Ali Saip Pasa Camii Talas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Talas Yeraltı Şehri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yumuşak tüf kayaların oyulmasıyla oluşturulan, havalandırma bacaları, yaşam odaları ve sığınma alanlarıyla geçmiş dönemlerin savunma ve barınma kültürünü gösteren kaya yerleşimidir.",
+      "gorsel_arama_terimi": "Talas Yeralti Sehri Kayseri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kayseri Mantısı",
+      "aciklama": "İnce açılan hamurların kıymalı harçla çok küçük kareler halinde bohça gibi kapatılması ve yoğurtlu sos eşliğinde servis edilmesiyle hazırlanan geleneksel lezzettir."
+    },
+    {
+      "ad": "Kayseri Yağlaması",
+      "aciklama": "İnce pişmiş şebit ekmeklerinin arasına kıymalı ve salçalı harç sürülerek kat kat dizilmesiyle sunulan klasik bir hamur işidir."
+    },
+    {
+      "ad": "Nevzine Tatlısı",
+      "aciklama": "Tahin, ceviz ve unla yoğrulan hamurun fırınlanması ve üzerine koyu üzüm pekmezi şerbeti dökülmesiyle yapılan geleneksel bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi sokaklarda yürüyüş ve seyir alanları için ılıman hava şartlarının sürdüğü ilkbahar sonu ve sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "Kayseri il merkezinden hafif raylı sistem (tramvay) ve düzenli belediye otobüsleriyle kısa sürede ilçeye doğrudan ulaşılabilir.",
+    "kulturel_ipucu": "Yukarı Talas sokaklarında gezerken taş kemerlerdeki motifleri ve dönemin taş oyma kapı üstü kitabelerini dikkatle inceleyiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Talas Kayseri tarihi evler",
+    "Ali Dagi Talas Kayseri",
+    "Talas Yeralti Sehri Kayseri"
+  ]
+}

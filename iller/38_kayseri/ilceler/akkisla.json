@@ -1,0 +1,59 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Akkışla",
+  "ilce_slug": "akkisla",
+  "ilce_qid": "Q2670788",
+  "spot": "Hınzır Dağı'nın eteklerinde Geç Hitit mirası Kululu yazıtları, serin pınarları ve tescilli gilaburu meyvesiyle öne çıkan sakin İç Anadolu ilçesi.",
+  "genel_bakis": "Kayseri'nin kuzeydoğusunda, Sivas sınırına komşu olan Akkışla, Hınzır Dağı'nın kuzey yamaçlarına kurulu engebeli coğrafyasıyla İç Anadolu bozkırının yayla karakterini yansıtır. Antik çağlarda Tabal Krallığı'nın yerleşim alanları arasında bulunan ilçe, geçmişte Kuzugüdenli adıyla anılan köklü bir konargöçer ve hayvancılık kültürüne ev sahipliği yapmıştır. Karasal iklimin hüküm sürdüğü bölgede eriyen dağ karları Kesdoğan Çayı gibi akarsuları besleyerek vadiler boyunca yeşil dokunun korunmasını sağlar.\n\nİlçenin kültürel kimliği, Kululu mevkiinde bulunan Luvi hiyeroglifli yazıtlar, antik tümülüsler ve kaya mezarlarıyla derinleşir. Yüksek rakımlı yaylalar yaz aylarında geleneksel yaylacılık faaliyetlerine sahne olurken, sulak taban arazilerde yetiştirilen coğrafi işaretli Akkışla gilaburusu tarımsal üretimin omurgasını oluşturur. Doğal peyzajı ve sakin kırsal yaşamıyla Akkışla, tarih ve doğa gözlemcileri için özgün rotalar barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kululu Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Geç Hitit Tabal Krallığı dönemine tarihlenen önemli bir yerleşim merkezidir. Bölgede yürütülen arkeolojik çalışmalarda Luvi hiyeroglifli steller, kabartmalar ve yazıtlar gün yüzüne çıkarılmıştır.",
+      "gorsel_arama_terimi": "Kululu hiyeroglif Tabal",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hınzır Dağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Akkışla ile Pınarbaşı arasında uzanan heybetli dağ kütlesidir. Sarp kayalıkları, endemik bitki türleri ve zengin yayla ekosistemiyle doğa yürüyüşü ve dağcılık rotaları sunar.",
+      "gorsel_arama_terimi": "Hınzır Dağı Kayseri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kesdoğan Çayı ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hınzır Dağı'nın eteklerinden doğan soğuk su kaynaklarının oluşturduğu akarsu yatağıdır. Çevresindeki yeşil koruluklar, yürüyüş yolları ve su bendi dinlenme alanı niteliğindedir.",
+      "gorsel_arama_terimi": "Kesdoğan Çayı Akkışla",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kululu Kaletepe ve Tümülüs",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kululu düzlüğüne hakim koni biçimli tepede antik dönem sur kalıntıları ve zirvesinde Roma dönemine ait olduğu değerlendirilen bir tümülüs yer alır.",
+      "gorsel_arama_terimi": "Kululu Kaletepe Akkışla",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akkışla Gilaburusu",
+      "aciklama": "İlçenin iklim ve su özellikleriyle yetişen, sonbaharda toplanıp salamura suyunda olgunlaştırılan ve suyu sıkılarak tüketilen mayhoş aromalı tescilli meyvedir."
+    },
+    {
+      "ad": "Akkışla Yayla Balı",
+      "aciklama": "Hınzır Dağı ve çevresindeki yüksek rakımlı yaylalarda yetişen kekik ile yabani kır çiçeklerinden elde edilen aromatik süzme ve petek balıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım nedeniyle sert geçen kışların ardından yaylaların canlandığı ve doğanın renklendiği mayıs ile eylül ayları arasındaki dönem idealdir.",
+    "ulasim_notu": "Kayseri il merkezine yaklaşık 80 kilometre mesafede bulunan ilçeye Sivas-Kayseri karayolu üzerinden ayrılan güzergahla karayolu vasıtasıyla ulaşılır.",
+    "kulturel_ipucu": "Sonbahar aylarında gilaburu hasadına denk gelinirse geleneksel salamura bidonlarında saklama yöntemleri yerel üreticilerden gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hınzır Dağı Kayseri",
+    "Kululu kabartma Kayseri",
+    "Akkışla Kesdoğan Çayı"
+  ]
+}

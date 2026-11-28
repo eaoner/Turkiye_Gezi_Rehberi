@@ -1,0 +1,59 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Develi",
+  "ilce_slug": "develi",
+  "ilce_qid": "Q2414650",
+  "spot": "Erciyes Dağı'nın güney eteklerinde uzanan Develi, zengin Selçuklu mirası ve Sultansazlığı'na komşu bereketli ovalarıyla köklü bir geçmişi yansıtır.",
+  "genel_bakis": "Erciyes Dağı'nın güney yamacında konumlanan Develi, Kayseri'nin en köklü ve tarihi birikimi en güçlü yerleşimlerinden biridir. Antik çağlardan itibaren farklı medeniyetlere ev sahipliği yapan ilçe, bilhassa Anadolu Selçuklu devrinde önemli bir idari ve kültürel merkez haline gelmiştir. Eski adıyla Everek olarak bilinen kadim dokusu, taş işçiliğinin seçkin örneklerini barındıran mahalleleri ve yaylalarıyla İç Anadolu bozkırının karakteristik özelliklerini yansıtır.\n\nİlçe coğrafyası, volkanik Erciyes kütlesinin yarattığı bereketli topraklar ile güneybatıya doğru uzanan Sultansazlığı sulak alan sistemi arasında dengeli bir ekosistem sunar. Tarihi camileri, türbeleri, su yapıları ve canlı esnaf geleneğiyle Develi, geleneksel Anadolu hayat tarzını koruyan mimari ve kültürel zenginlikleriyle bölgenin önemli durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sivasi Hatun Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Anadolu Selçuklu döneminde 1281 yılında inşa edilen yapı, zengin taş işçiliği ve dönemin mimari zarafetini yansıtan taçkapısıyla ilçenin en kıymetli anıtsal eseridir.",
+      "gorsel_arama_terimi": "Develi Sivasi Hatun Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sultansazlığı Millî Parkı Develi Kesimi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Erciyes'in eteklerinde yer alan ve yüzlerce kuş türünün göç yolu üzerinde bulunan geniş sulak alan sistemi, sazlıkları ve seyir noktalarıyla zengin bir biyolojik çeşitlilik barındırır.",
+      "gorsel_arama_terimi": "Sultansazlığı Millî Parkı",
+      "wikidata_qid": "Q7636778"
+    },
+    {
+      "ad": "Zengibar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sarp kayalıklar üzerine kurulu antik dönem kökenli kale, stratejik konumuyla bölge savunmasında uzun süre rol oynamış olup ilçeye hakim manzaralar sunar.",
+      "gorsel_arama_terimi": "Zengibar Kalesi Develi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gereme Harabeleri",
+      "kategori": "Antik Kent",
+      "aciklama": "Erciyes Dağı güney yamacında yer alan antik yerleşim, Roma ve Erken Bizans dönemine ait kilise kalıntıları ve taş mimari izleriyle dikkat çeker.",
+      "gorsel_arama_terimi": "Gereme Harabeleri Develi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Develi Cıvıklısı",
+      "aciklama": "Bıçakla küçük kuşbaşı boyutunda doğranan dinlenmiş dana veya kuzu etinin domates ve biberle harmanlanarak taş fırında ince hamur üzerinde pişirilmesiyle yapılan tescilli lezzet."
+    },
+    {
+      "ad": "Gilaburu Şerbeti",
+      "aciklama": "Bölgede bolca yetişen gilaburu meyvelerinin salamura edildikten sonra ezilip su ve şekerle dengelenerek hazırlandığı geleneksel içecek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, Erciyes eteklerindeki yürüyüşler ve Sultansazlığı kuş gözlemi için en elverişli dönemdir.",
+    "ulasim_notu": "Kayseri şehir merkezine yaklaşık 45 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla düzenli ve rahat bir şekilde ulaşılabilir.",
+    "kulturel_ipucu": "İlçenin köklü fırın geleneğinde hazırlanan cıvıklının taze yeşillikler eşliğinde sıcak tüketilmesi yöre adetlerindendir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sultansazlığı Millî Parkı",
+    "Sivasi Hatun Camii",
+    "Erciyes Dağı Develi"
+  ]
+}

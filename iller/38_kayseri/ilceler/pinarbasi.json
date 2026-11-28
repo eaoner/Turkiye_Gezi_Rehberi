@@ -1,0 +1,64 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Pınarbaşı",
+  "ilce_slug": "pinarbasi",
+  "ilce_qid": "Q4027128",
+  "spot": "Uzunyayla Platosu'nun geniş bozkırları, Seyhan Nehri'nin doğduğu kaynak suları ve zengin Kafkas kültürel mirasıyla Pınarbaşı, Kayseri'nin doğusundaki köklü yerleşimlerdendir.",
+  "genel_bakis": "Kayseri il merkezinin doğusunda yer alan Pınarbaşı, yüksek rakımlı Uzunyayla Platosu ve Tahtalı Dağları'nın çevrelediği geniş coğrafyasıyla İç Anadolu ile Doğu Anadolu arasında doğal bir köprü konumundadır. İlçe toprakları, Akdeniz'e dökülen önemli akarsulardan biri olan Seyhan Nehri'nin ana kollarından Zamantı Irmağı'nın doğduğu kaynaklara ev sahipliği yapar. Tarihsel süreçte kervan yollarının kavşağında bulunan bölge; Hitit, Roma, Bizans ve Selçuklu izlerini barındırmasının yanı sıra 19. yüzyıldaki Kafkas göçleriyle oluşan zengin Çerkes kültürü ve at yetiştiriciliği geleneğiyle kimlik kazanmıştır.\n\nİlçenin sert karasal iklimi, geniş çayır ve meraların varlığıyla birleşerek yüzyıllar boyunca hayvancılık ve yaylacılık kültürünün şekillenmesinde belirleyici olmuştur. Melikgazi Türbesi ve Melikgazi Kalesi gibi Danişmendliler döneminden miras kalan anıtsal yapılar, ilçenin Türk-İslam tarihindeki stratejik önemini somutlaştırır. Geniş bozkır manzaraları, zengin akarsu kaynakları ve geleneksel dokusunu koruyan kırsal yerleşimleri ile Pınarbaşı, sakin coğrafyası ve kültürel çeşitliliğiyle öne çıkar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Melikgazi Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Pazarören yakınlarındaki Melikgazi köyünde yer alan türbe, Danişmendli Devleti'nin kurucularından Melik Emir Gazi adına inşa edilmiştir. Yığma taş mimarisi ve Selçuklu dönemi kümbet geleneğini yansıtan sekizgen gövdesiyle bölgenin en önemli anıtsal miraslarındandır.",
+      "gorsel_arama_terimi": "Melikgazi Türbesi Pınarbaşı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Melikgazi Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Melikgazi Türbesi'nin hemen üstündeki sarp kayalık tepeye kurulan kale, bölgedeki vadi geçişlerini ve tarihi kervan yollarını denetlemek amacıyla kullanılmıştır. Günümüze ulaşan sur kalıntıları geniş Uzunyayla manzarasını çevreler.",
+      "gorsel_arama_terimi": "Melikgazi Kalesi Kayseri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zamantı Irmağı Kaynakları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Seyhan Nehri'nin en uzun kollarından biri olan Zamantı Irmağı'nın doğduğu gözeler, yüksek debili soğuk su çıkışlarıyla tanınır. Çevresindeki sulak çayırlar ve sazlık alanlar bozkır ortasında vaha benzeri bir ekosistem sunar.",
+      "gorsel_arama_terimi": "Zamantı Irmağı Pınarbaşı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Uzunyayla Platosu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ortalama 1500 metrenin üzerindeki rakımıyla İç Anadolu'nun en yüksek düzlüklerinden olan plato, Kafkas göçmenlerinin kurduğu köyleri, geleneksel ahşap-taş mimarili yerleşimleri ve at yetiştiriciliği kültürüyle dikkat çeker.",
+      "gorsel_arama_terimi": "Uzunyayla Platosu Kayseri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çerkes Tavuğu",
+      "aciklama": "Haşlanmış tavuk eti, dövülmüş ceviz içi, sarımsak ve baharatlı kırmızı biber yağıyla harmanlanarak hazırlanan, Kafkas göçmen geleneğine dayalı soğuk meze."
+    },
+    {
+      "ad": "Velibah",
+      "aciklama": "İnce açılmış mayasız yufka hamurunun içerisine haşlanmış patates harcı konularak sac üzerinde pişirilen ve üzerine tereyağı sürülerek sunulan geleneksel hamur işi."
+    },
+    {
+      "ad": "Pınarbaşı Alabalığı",
+      "aciklama": "Zamantı Irmağı'nın soğuk ve oksijen bakımından zengin kaynak sularında yetişen, doğal lezzetiyle öne çıkan tatlı su balığı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve sert karasal iklim nedeniyle ziyaret için en uygun dönem mayıs başından eylül sonuna kadar olan yaz ve erken sonbahar aylarıdır.",
+    "ulasim_notu": "Kayseri il merkezine yaklaşık 90 kilometre mesafedeki ilçeye Kayseri-Malatya kara yolu üzerinden düzenli otobüs ve minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Uzunyayla köylerinde sürdürülen Çerkes adetleri, geleneksel atçılık mirası ve zengin sözlü halk kültürü bölgenin yerel kimliğinin ayrılmaz bir parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Melikgazi Türbesi Kayseri Pınarbaşı",
+    "Zamantı Irmağı Kayseri",
+    "Uzunyayla Platosu Kayseri",
+    "Pınarbaşı Kayseri manzara"
+  ]
+}

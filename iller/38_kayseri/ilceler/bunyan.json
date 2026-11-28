@@ -1,0 +1,60 @@
+{
+  "plaka": "38",
+  "il_adi": "Kayseri",
+  "ilce_adi": "Bünyan",
+  "ilce_slug": "bunyan",
+  "ilce_qid": "Q49101511",
+  "spot": "Tarihi kervan yollarının kesişim noktasında yükselen Selçuklu mirası kervansarayları, köklü halı dokuma geleneği ve gür su kaynaklarıyla İç Anadolu'nun kadim yerleşimlerinden biridir.",
+  "genel_bakis": "Bünyan, Kayseri kent merkezinin kuzeydoğusunda, Koramaz Dağı'nın eteklerinde kurulmuş kadim bir yerleşim merkezidir. Bölge, tarih boyunca İpek Yolu güzergâhında stratejik bir menzil teşkil etmiş ve Selçuklu döneminde inşa edilen anıtsal kervansaraylarla imar edilmiştir. İlçenin simgesi haline gelen Sultan Hanı ve Karatay Hanı, Anadolu Selçuklu taş mimarisinin ve ticaret güvenliği anlayışının en yetkin örnekleri arasında kabul edilir. İlçe merkezi ve köyleri, kireç taşı dokulu sarp kayalıkların altından kaynayan su kaynaklarıyla çevrilidir.\n\nİlçenin kültürel kimliğinde dünyaca tanınan geleneksel el dokuması Bünyan halıları merkezi bir konuma sahiptir. Yün ve ipek ipliklerle dokunan, kendine has motif ve boyama teknikleriyle şekillenen bu halılar, yörenin zanaat hafızasını kuşaklar boyu diri tutmuştur. Günümüzde Bünyan, hem Selçuklu anıt eserlerini incelemek isteyen tarih meraklıları hem de Pınarbaşı mesire alanı ve çevresindeki doğal vadileri keşfetmek isteyen gezginler için dingin bir İç Anadolu rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sultan Hanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "I. Alâeddin Keykubad döneminde 1230'lu yıllarda inşa edilen han, avlulu ve kapalı bölümleriyle Anadolu Selçuklu kervansaray mimarisinin anıtsal örneklerindendir. Mukarnaslı taçkapısı ve avlu ortasındaki köşk mescidi dikkat çeker.",
+      "gorsel_arama_terimi": "Sultan Han Bünyan Kayseri",
+      "wikidata_qid": "Q6073749"
+    },
+    {
+      "ad": "Karatay Hanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu veziri Celâleddin Karatay tarafından 13. yüzyılda yaptırılan kervansaray, zengin taş kabartmaları, hamamı, mescidi ve avlu düzenlemesiyle kervan yollarındaki kapsamlı menzil yapılarının başlıcalarındandır.",
+      "gorsel_arama_terimi": "Karatay Han Bünyan",
+      "wikidata_qid": "Q6073618"
+    },
+    {
+      "ad": "Bünyan Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu ve İlhanlı dönemlerinin izlerini taşıyan yapı, ahşap direkli cami mimarisinin yöredeki önemli temsilcilerindendir. Taş duvarları ve geleneksel mihrap düzeniyle ilçenin simgesel ibadethaneleri arasında yer alır.",
+      "gorsel_arama_terimi": "Bünyan Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pınarbaşı Mesire Alanı ve Bünyan Çayı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kayalık yamaçların altından gür debiyle yüzeye çıkan su kaynaklarının oluşturduğu dere yatağı, söğüt ve çınar ağaçlarıyla çevrili serin bir dinlenme ve yürüyüş alanıdır.",
+      "gorsel_arama_terimi": "Bünyan Pınarbaşı Kayseri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bünyan Gilaburu Şerbeti",
+      "aciklama": "Yörenin sulak vadilerinde yetişen gilaburu meyvelerinin salamura edildikten sonra sıkılmasıyla hazırlanan, hafif ekşi ve mayhoş lezzete sahip geleneksel içecek."
+    },
+    {
+      "ad": "Kayseri Yağlaması",
+      "aciklama": "İnce açılmış şebit ekmeklerinin arasına kıymalı, domatesli ve baharatlı harcın kat kat serilmesiyle hazırlanan, sarımsaklı yoğurt eşliğinde servis edilen yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; karasal iklimin yumuşadığı, açık hava kervansaray gezilerinin ve doğa yürüyüşlerinin en elverişli olduğu dönemdir.",
+    "ulasim_notu": "Kayseri kent merkezine yaklaşık 40 kilometre mesafede yer alır; D300 kara yolu üzerinden düzenli toplu taşıma araçları veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede geleneksel tezgâhlarda dokunan Bünyan halılarının motifleri ve kök boya kültürü hakkında yerel ustalardan bilgi edinilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sultan Han Bünyan",
+    "Karatay Han Bünyan Kayseri",
+    "Bünyan Ulu Camii",
+    "Bünyan Pınarbaşı"
+  ]
+}

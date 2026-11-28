@@ -1,0 +1,64 @@
+{
+  "plaka": "08",
+  "il_adi": "Artvin",
+  "ilce_adi": "Hopa",
+  "ilce_slug": "hopa",
+  "ilce_qid": "Q15960754",
+  "spot": "Karadeniz kıyısında limanı ve Cankurtaran Geçidi ile dağları denize bağlayan Hopa, zengin kıyı kültürü ve yemyeşil doğasıyla öne çıkar.",
+  "genel_bakis": "Hopa, Doğu Karadeniz sahil şeridinde deniz ile dik yamaçlı dağların buluştuğu noktada konumlanan köklü bir liman ve ticaret merkezidir. Tarih boyunca kıyı deniz yolu ile Kafkasya ve Doğu Anadolu iç bölgeleri arasında stratejik bir geçiş kapısı işlevi görmüş, Cankurtaran Geçidi üzerinden iç kesimlerle güçlü bir ulaşım ağı kurmuştur. Gür orman örtüsü, bol yağışlı mikrokliması ve dik vadilerden Karadeniz'e dökülen akarsular ilçenin doğal peyzajını biçimlendirmiştir.\n\nİlçenin sosyo-kültürel yapısı çok sesli kıyı geleneği, Laz ve Hemşin kültürel dokusu, balıkçılık ve çay tarımı etrafında şekillenmiştir. Kıyı şeridinde uzanan liman dokusu, asırlık ahşap konaklar, yüksek yaylalar ve sarp tepeler üzerine kurulu tarihi gözetleme yapıları Hopa'yı Doğu Karadeniz'in en dinamik kültürel ve coğrafi merkezlerinden biri kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hopa Limanı ve Sahil Kordonu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Doğu Karadeniz'in en stratejik açık deniz limanlarından biri olan Hopa Limanı ve çevresindeki yürüyüş kordonu, ilçenin denizcilik hafızasını ve ticari canlılığını yansıtır. Dalgalı deniz manzarası ve kıyı peyzajı yürüyüş rotası oluşturur.",
+      "gorsel_arama_terimi": "Hopa Port",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cankurtaran Geçidi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Hopa ile Borçka arasında yaklaşık 690 metre rakımda yer alan ve Karadeniz kıyı iklimi ile iç vadi iklimini ayıran tarihi geçittir. Sisli dağ manzaraları ve orman dokusu eşliğinde Karadeniz kıyısını iç kesimlere bağlayan önemli bir panoramik güzergâhtır.",
+      "gorsel_arama_terimi": "Cankurtaran Geçidi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hopa Kültür Evi ve Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçe merkezinde yer alan ve geleneksel Hopa yaşam kültürünü, denizcilik ve tarım aletlerini, yöresel giysileri ve etnografik belgeleri bir araya getiren sivil kültür merkezidir.",
+      "gorsel_arama_terimi": "Hopa Kültür Evi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ortahopa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyıl Osmanlı döneminde inşa edilen yapı, taş duvar örgüsü ve bölgeye özgü ahşap tavan işçiliğiyle dikkat çeker. Hopa'nın kentsel hafızasında önemli bir yere sahip anıtsal dini yapılardandır.",
+      "gorsel_arama_terimi": "Ortahopa Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hopa Hamsili Ekmeği",
+      "aciklama": "Taze hamsi, mısır unu, pazı, pırasa, taze soğan ve nane harmanlanarak sacda ya da fırında pişirilen geleneksel bir kıyı lezzetidir."
+    },
+    {
+      "ad": "Laz Böreği",
+      "aciklama": "İnce açılmış yufka katları arasına karabiberle dengelenmiş sütlü muhallebi konularak fırınlanan ve şerbet dökülerek servis edilen geleneksel tatlıdır."
+    },
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış karalahana yapraklarının pirinç, soğan ve tereyağı ile kendi buharında demlendirilerek pişirildiği hafif bir sebze yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları (haziran-eylül) doğa yürüyüşleri, sahil gezileri ve yayla geçişleri için en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "İlçeye Karadeniz Sahil Yolu (D010) üzerinden karayoluyla kolayca erişilebilir. Rize-Artvin Havalimanı en yakın hava ulaşım noktasıdır.",
+    "kulturel_ipucu": "Hopa'da Laz ve Hemşin kültür gelenekleri canlıdır; tulum ezgileri ve çay hasadı ritüelleri yerel yaşamın temel parçalarıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Hopa Port",
+    "Cankurtaran Geçidi",
+    "Ortahopa Camii",
+    "Hopa sahil"
+  ]
+}

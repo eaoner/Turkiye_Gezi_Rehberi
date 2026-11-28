@@ -1,0 +1,63 @@
+{
+  "plaka": "08",
+  "il_adi": "Artvin",
+  "ilce_adi": "Kemalpaşa",
+  "ilce_slug": "kemalpasa",
+  "ilce_qid": "Q116776935",
+  "spot": "Türkiye'nin Kafkasya'ya açılan sınır kıyısında yer alan Kemalpaşa, dik yamaçlı çay bahçeleri, tarihi taş köprüleri ve Karadeniz sahil şeridiyle özgün bir geçiş coğrafyası sunar.",
+  "genel_bakis": "Kemalpaşa, Doğu Karadeniz'in en doğu ucunda, deniz ile sarp dağ silsilelerinin birleştiği dar sahil koridorunda yer alır. Yıllarca Hopa'ya bağlı bir sahil beldesi olarak idari varlığını sürdürdükten sonra ilçe statüsü kazanan yerleşim, Türkiye ile Gürcistan arasındaki kara ticaretinin ve sınır ötesi yolcu hareketliliğinin en işlek kavşak noktalarından birini oluşturur. Sahil çizgisinden hemen sonra yükselen dik yamaçlar, zengin yağış rejimi ve nemli ılıman iklim sayesinde gür subtropikal ormanlar ve çay tarlalarıyla örtülmüştür.\n\nİlçenin kültürel kimliği çok dilli ve çok sesli Karadeniz geleneği, Laz kültürel mirası, geleneksel kıyı balıkçılığı ve tarımsal üretim ekseninde gelişmiştir. Kıyı bandında yer alan tarihi liman kalıntıları, asırlık taş kemer köprüler ve zengin kuş göç yolları, Kemalpaşa'yı hem Kafkasya geçiş kapısı hem de Doğu Karadeniz doğasının korunmuş bir durağı haline getirmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Makriali Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kemalpaşa ilçe merkezinde sahil kenarında yer alan ve 13. yüzyıl Orta Çağ dönemine tarihlenen tek nefli tarihi ibadethanedir. Yapının bitişiğindeki yüksek kule kalıntısının deniz feneri işleviyle kullanıldığı bilinmektedir.",
+      "gorsel_arama_terimi": "Makriali Church",
+      "wikidata_qid": "Q60789660"
+    },
+    {
+      "ad": "Köprücü Köyü Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kemalpaşa'nın iç kesimindeki vadi tabanında uzanan dere yatağı üzerinde inşa edilmiş tek gözlü tarihi taş kemer köprüdür. Yöresel moloz taş ve kesme taş işçiliğini bir arada sergileyen anıtsal bir geçit örneğidir.",
+      "gorsel_arama_terimi": "Köprücü Köyü Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarp Sınır Kapısı ve Sahil Kordonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Türkiye ile Gürcistan arasındaki uluslararası sınır hattında yer alan bölge, Karadeniz sahil peyzajı ve Kafkasya'ya bağlanan stratejik kara yolu koridoruyla belirgin bir jeopolitik geçiş alanıdır.",
+      "gorsel_arama_terimi": "Sarpi Border",
+      "wikidata_qid": "Q20476564"
+    },
+    {
+      "ad": "Kemalpaşa Sahili ve Çay Bahçeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karadeniz kıyısını takip eden çakıllı doğal plaj kuşağı ile kıyıdan itibaren basamaklar halinde yükselen yeşil çay tarlalarının oluşturduğu karakteristik Doğu Karadeniz kırsal peyzajıdır.",
+      "gorsel_arama_terimi": "Kemalpaşa Artvin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü kolot peynirinin tavada kısık ateşte eritilip uzayan kıvama getirilmesiyle hazırlanan geleneksel Karadeniz lezzetidir."
+    },
+    {
+      "ad": "Laz Böreği",
+      "aciklama": "İnce yufka katmanları arasına süt ve karabiberle harmanlanan koyu kıvamlı muhallebi serilerek fırınlanan, üzeri şerbetlenen özgün bir hamur tatlısıdır."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Bölgede bolca yetişen taze karalahana yapraklarının mısır yarması, pirinç ve soğanlı iç harçla sarılıp tencerede pişirilmesiyle yapılan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, yağışların ılıman seyrettiği ve sahil ile yayla yollarının rahatça gezilebildiği en uygun dönemdir.",
+    "ulasim_notu": "İlçe, Karadeniz Sahil Yolu (D010) üzerinde yer alır. Hopa'dan minibüslerle veya Rize-Artvin Havalimanı üzerinden kara yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Sınır kapısı çevresindeki yoğun ticari hareketliliğin yanı sıra dağ köylerinde çay hasadı ve Laz kültürü gelenekleri canlı şekilde sürdürülmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Makriali Church",
+    "Sarpi Border",
+    "Kemalpaşa Artvin"
+  ]
+}

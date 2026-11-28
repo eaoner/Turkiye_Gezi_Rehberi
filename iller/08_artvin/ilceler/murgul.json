@@ -1,0 +1,56 @@
+{
+  "plaka": "08",
+  "il_adi": "Artvin",
+  "ilce_adi": "Murgul",
+  "ilce_slug": "murgul",
+  "ilce_qid": "Q116788501",
+  "spot": "Dik yamaçlı vadileri, gür orman örtüsü ve derin madencilik geçmişiyle Murgul, Doğu Karadeniz'in sakin ve dağlık coğrafyasını yansıtır.",
+  "genel_bakis": "Murgul, Artvin'in iç kesimlerinde Çoruh Havzası ile Karadeniz dağ silsilesi arasında uzanan derin bir vadi tabanında kuruludur. İlçe tarihi, antik çağlardan itibaren işlenen zengin bakır yataklarıyla şekillenmiştir. Çevresini kuşatan sık ladin ve kayın ormanları, dik yamaçlardan dökülen dereler ve engebeli arazi yapısı, yerleşimin kendine has doğasını ve sakin atmosferini belirler.\n\nYüksek rakımlı yaylaları, ahşap mimarili köy evleri ve gürül gürül akan akarsuları barındıran coğrafya, doğa yürüyüşleri ve kültürel gözlemler için zengin bir rota sunar. Maden sanayisinin izleri vadide yer yer görülmekle birlikte, kırsal doku ve yayla kültürü geleneksel Karadeniz yaşam tarzını bütün canlılığıyla korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Delikli Kaya Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Başköy sınırlarında yer alan şelale, kayanın merkezinde suyun binlerce yıllık aşındırmasıyla oluşan dairesel delikten dökülür. Doğal kemer formundaki oyuktan akan berrak su, çevresindeki yoğun orman dokusuyla birlikte özgün bir peyzaj oluşturur.",
+      "gorsel_arama_terimi": "Murgul Delikli Kaya Şelalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Murgul Vadisi ve Maden Sahası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin temel kimliğini oluşturan bakır madenciliği geçmişini yansıtan vadi, dik yamaçlar boyunca uzanan panoramik yollarıyla sanayi tarihi ve sert dağ topoğrafyasını bir arada gözlemleme imkanı verir.",
+      "gorsel_arama_terimi": "Murgul vadisi Artvin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Damar Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek rakımda geniş çayırlıklar ve orman sınırıyla çevrili olan yayla, geleneksel ahşap yayla evleri ve temiz hava sahasıyla yöre halkının yaz göçü geleneğini sürdürdüğü önemli bir dinlenme noktasıdır.",
+      "gorsel_arama_terimi": "Murgul Damar yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü tel peynirin kısık ateşte eritilip kavrulmasıyla hazırlanan geleneksel Karadeniz lezzetidir."
+    },
+    {
+      "ad": "Hamsili Ekmek",
+      "aciklama": "Taze hamsi parçaları, mısır unu, pazı veya pırasa ve yeşilliklerin harmanlanarak fırınlanmasıyla yapılan doyurucu bir ekmektir."
+    },
+    {
+      "ad": "Silor",
+      "aciklama": "Rulo yapılıp dilimlenen ince yufkaların fırınlandıktan sonra sarımsaklı yoğurt ve tereyağlı sosla buluşturulmasıyla servis edilen yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık yolların açık ve yayla örtüsünün canlı olduğu haziran ile eylül ayları arasındaki dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Artvin merkezden veya Borçka üzerinden ayrılan virajlı ve asfalt dağ yolu takip edilerek ilçeye kara yolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Dik dağ yamaçlarına kurulu köylerde ahşap mimarili serenderler ve yaylacılık kültürü hakkında yerel halkın deneyimlerine kulak verilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Murgul Delikli Kaya Şelalesi",
+    "Murgul Artvin genel görünüm",
+    "Damar Murgul Artvin"
+  ]
+}

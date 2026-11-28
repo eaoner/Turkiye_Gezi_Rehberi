@@ -1,0 +1,64 @@
+{
+  "plaka": "08",
+  "il_adi": "Artvin",
+  "ilce_adi": "Ardanuç",
+  "ilce_slug": "ardanuc",
+  "ilce_qid": "Q2405579",
+  "spot": "Kür Devri kalıntıları, sarp kanyon duvarları ve tarihi Gevhernik Kalesi ile Ardanuç, Doğu Karadeniz'in derin vadi yerleşimlerinden biridir.",
+  "genel_bakis": "Ardanuç, Çoruh Nehri havzasının güneydoğusunda, derin vadiler ve engebeli dağ silsileleri arasına kurulmuş kadim bir yerleşim merkezidir. Bölge, tarih boyunca Bagratlı Krallığı ve Osmanlı idaresi altında önemli bir askeri ve ticari kavşak noktası olarak varlığını sürdürmüştür. Dik kayalık tepelere yaslanan tarihi yerleşim dokusu, savunma mimarisi ve geleneksel Karadeniz dağ yaşamının izlerini taşır.\n\nİlçenin coğrafi yapısı, sarp kanyon geçitleri ve yüksek rakımlı yaylalarla şekillenir. Başta Cehennem Deresi Kanyonu olmak üzere doğal aşınma süreçleriyle biçimlenen vadi tabanları, zengin bitki örtüsü ve yaban hayatı çeşitliliği barındırır. Ahşap mimarili köy evleri ve asırlık taş kalıntılar, Ardanuç vadileri boyunca doğa ile insan emeğinin bir araya geldiği dengeli bir yerleşim kültürü sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Cehennem Deresi Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dünyanın en derin ve dik vadi geçitlerinden biri olarak kabul edilen kanyon, yükselen sarp kayalıkları ve dar kanyon tabanı boyunca uzanan yürüyüş patikalarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Cehennem Deresi Kanyonu Ardanuç",
+      "wikidata_qid": "Q6016140"
+    },
+    {
+      "ad": "Gevhernik Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Adakale bölgesinde sarp bir kaya kütlesi üzerine inşa edilen ve Bagratlı dönemine uzanan köklü bir geçmişe sahip olan kale, ilçenin panoramik savunma noktasıdır.",
+      "gorsel_arama_terimi": "Gevhernik Kalesi Ardanuç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İskender Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde bölgeye kazandırılan en eski dini yapılardan biri olan cami, taş işçiliği ve hemen yanındaki tarihi türbe yapılarıyla kentsel belleği korur.",
+      "gorsel_arama_terimi": "İskender Paşa Camii Ardanuç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bulanık Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek dağ yamaçlarında geleneksel yaylacılık kültürünün sürdürüldüğü alan, geniş alpin çayırları ve dağ manzaraları sunar.",
+      "gorsel_arama_terimi": "Bulanık Yaylası Ardanuç",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ardanuç Cağ Kebabı",
+      "aciklama": "Özel terbiye edilmiş kuzu etinin yatık şişte odun ateşinde pişirilmesiyle hazırlanan yöreye özgü geleneksel et yemeği."
+    },
+    {
+      "ad": "Silor",
+      "aciklama": "Kurutulmuş yufka rulolarının sıcak su veya et suyuyla ıslatılıp sarımsaklı yoğurt ve tereyağı sosuyla sunulduğu yöresel hamur aşı."
+    },
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü yayla peynirinin tavada ağır ateşte eritilmesiyle hazırlanan sıcak kahvaltılık lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, yayla geçitlerinin açılması ve kanyon yürüyüşleri için en uygun zamandır.",
+    "ulasim_notu": "Artvin merkezden karayolu ile güneydoğu yönünde derin vadi boyu takip edilerek ilçe merkezine ulaşım sağlanır.",
+    "kulturel_ipucu": "Eski yerleşim bölgesi Adakale ve çevresindeki dik yamaç patikalarında yürürken kaymayan tabanlı arazi ayakkabısı tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Cehennem Deresi Kanyonu Ardanuç",
+    "Gevhernik Kalesi Ardanuç",
+    "Adakale Ardanuç",
+    "Ardanuç manzarası"
+  ]
+}

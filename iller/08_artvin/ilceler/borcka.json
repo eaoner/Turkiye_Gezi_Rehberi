@@ -1,0 +1,64 @@
+{
+  "plaka": "08",
+  "il_adi": "Artvin",
+  "ilce_adi": "Borçka",
+  "ilce_slug": "borcka",
+  "ilce_qid": "Q2589142",
+  "spot": "Çoruh Havzası ile Kaçkar silsilesinin kesiştiği vadilerde yükselen Borçka, heyelan set gölleri, zengin ılıman yağmur ormanları ve biyosfer rezerv alanıyla Doğu Karadeniz doğasını temsil eder.",
+  "genel_bakis": "Borçka, Artvin il merkezinin kuzeybatısında, Çoruh Nehri ile Çxala Deresi vadilerinin birleştiği engebeli bir topoğrafyada konumlanır. Tarih boyunca Kolhis ve Gürcü krallıklarından Osmanlı idaresine uzanan süreçte stratejik bir vadi geçiş noktası olan ilçe, sarp dağ yamaçları arasına serpiştirilmiş geleneksel kırsal yerleşimleriyle özgün bir kültürel ve coğrafi kimlik barındırır.\n\nİlçe toprakları, Karadeniz ardı dağ kuşağının bol yağış alan mikrokliması sayesinde Colchis flora sektörüne ait geniş yapraklı ve iğne yapraklı yaşlı ormanlarla kaplıdır. Heyelan seti neticesinde meydana gelen Borçka Karagöl ve Türkiye'nin ilk biyosfer rezervi olan Camili (Macahel) Havzası, ilçeyi zengin biyolojik çeşitlilik ve ekolojik yürüyüş rotaları açısından bölgenin önemli merkezlerinden biri yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Borçka Karagöl Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Klaskur Yaylası yakınlarındaki bir tepenin kaymasıyla Klaskur Deresi'nin önünün kapanması sonucu oluşan heyelan set gölüdür. Çevresini saran yaşlı kayın, ladin ve köknar ormanları eşliğinde ahşap yürüyüş patikaları sunar.",
+      "gorsel_arama_terimi": "Borçka Karagöl",
+      "wikidata_qid": "Q894087"
+    },
+    {
+      "ad": "Camili (Macahel) Biyosfer Rezerv Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "UNESCO İnsan ve Biyosfer Programı kapsamında tescillenen alan, el değmemiş ılıman kuşak yağmur ormanları ve saf Kafkas arı ırkı gen merkezi niteliğindeki vadileriyle uluslararası ölçekte ekolojik öneme sahiptir.",
+      "gorsel_arama_terimi": "Macahel Camili",
+      "wikidata_qid": "Q4828608"
+    },
+    {
+      "ad": "Maral Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Macahel Havzası içindeki Maral Deresi üzerinde bulunan tek kırımlı şelale, sarp kayalık duvardan yaklaşık altmış metre yükseklikten dökülerek zengin su buharı ve gür orman dokusu oluşturur.",
+      "gorsel_arama_terimi": "Maral Şelalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Muratlı Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ahşap karkas mimari ve zengin oyma işçiliğine sahip kırsal ibadet yapısıdır. Minber ve mahfil bölümlerindeki kök boyalı bitkisel motifler bölgenin geleneksel el sanatlarını yansıtır.",
+      "gorsel_arama_terimi": "Muratlı Camii Borçka",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, yayık tereyağı ve eriyebilen tel peynirinin tavada ağır ateşte kavrulup uzatılmasıyla hazırlanan geleneksel Karadeniz yemeğidir."
+    },
+    {
+      "ad": "Silor",
+      "aciklama": "Rulo yapılarak kesilen ve fırınlanan ince yufkaların sıcak suyla yumuşatılıp üzerine sarmısaklı yoğurt ve kızdırılmış tereyağı gezdirilmesiyle servis edilir."
+    },
+    {
+      "ad": "Macahel Kestane Balı",
+      "aciklama": "Biyosfer rezervi vadilerindeki kestane ve zengin orman florasından Kafkas arıları tarafından üretilen koyu renkli, yoğun aromalı yöresel bal türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve orman dokusunu gözlemlemek için haziran ile ekim ayları arası en uygun dönemdir; kışın yüksek vadilerde yoğun kar yağışı görülür.",
+    "ulasim_notu": "İlçe merkezine Artvin ve Hopa güzergâhından asfalt yollarla ulaşılır; Macahel ve Karagöl gibi yüksek rakımlı dağ rotalarında virajlı dağ yolları kullanılır.",
+    "kulturel_ipucu": "Biyosfer rezerv alanında doğanın korunması ve arıcılık faaliyetlerinin sürekliliği için patikaların dışına çıkılmamalı ve vadi tabiatına özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Borçka Karagöl",
+    "Macahel vadisi",
+    "Maral Şelalesi Artvin",
+    "Borçka köprüsü Çoruh"
+  ]
+}

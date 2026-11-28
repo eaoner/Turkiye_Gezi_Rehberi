@@ -1,0 +1,64 @@
+{
+  "plaka": "08",
+  "il_adi": "Artvin",
+  "ilce_adi": "Arhavi",
+  "ilce_slug": "arhavi",
+  "ilce_qid": "Q15960747",
+  "spot": "Karadeniz kıyısından Kaçkarlar'ın dik yamaçlarına uzanan Arhavi, taş kemer köprüleri, heybetli şelaleleri ve zengin Laz kültürüyle öne çıkar.",
+  "genel_bakis": "Arhavi, Doğu Karadeniz kıyı şeridinde Karadeniz ile iç kesimlerde yükselen dağlık coğrafya arasında konumlanan bir sahil ve vadi ilçesidir. Tarih boyunca kıyı ticareti ile dağlık yaylalar arasında geçiş güzergâhı oluşturan ilçe, gür orman örtüsü, derin vadileri ve Kapisre Deresi havzasıyla şekillenmiştir. Nemli ve ılıman Karadeniz ikliminin etkisiyle yıl boyu yeşil kalan vadiler, geleneksel ahşap ve taş mimarinin günümüze ulaşan özgün örneklerine ev sahipliği yapar.\n\nİlçenin kültürel kimliği, asırlardır süregelen Laz kültürü, çay ve fındık tarımı ile geleneksel el sanatları etrafında biçimlenmiştir. Kamilet Vadisi gibi biyolojik çeşitlilik açısından kritik ekosistemleri barındıran coğrafya, anıtsal taş köprüleri ve yüksekten dökülen şelaleleriyle doğa yürüyüşü ve fotoğraf meraklıları için Karadeniz'in en karakteristik duraklarından birini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çifte Köprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ortacalar Köyü yakınında, birbirine dik açıyla kesişen iki dere üzerinde 18. yüzyılda inşa edilen iki anıtsal taş kemer köprüdür. Osmanlı taş işçiliğinin bölgedeki en yetkin örneklerinden biri olan yapılar, moloz ve kesme taş kullanılarak tek gözlü ve yuvarlak kemerli biçimde tasarlanmıştır.",
+      "gorsel_arama_terimi": "Çifte Köprü Arhavi",
+      "wikidata_qid": "Q19610931"
+    },
+    {
+      "ad": "Mençuna Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kamilet Vadisi içerisinde yer alan ve yaklaşık 90 metre yükseklikten kademeli olarak dökülen heybetli bir tabiat harikasıdır. Sarp kayalıklar arasından vadi tabanındaki gölete dökülen şelaleye, orman içi yürüyüş patikası ve ahşap asma köprüler üzerinden ulaşılır.",
+      "gorsel_arama_terimi": "Mençuna Şelalesi",
+      "wikidata_qid": "Q20472483"
+    },
+    {
+      "ad": "Kamilet Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bozulmamış doğal yaşlı ormanları, endemik bitki türleri ve zengin yaban hayatıyla Doğu Karadeniz'in en değerli ekosistemlerinden biridir. Derin kanyon yapısı, berrak dere yatakları ve gür bitki örtüsü doğa yürüyüşü rotaları için zengin bir zemin sunar.",
+      "gorsel_arama_terimi": "Kamilet Vadisi Arhavi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dikyamaç Köyü ve Yaşam Tarzı Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Arhavi'nin geleneksel köy mimarisini, ahşap serenderlerini (nayla) ve bölgedeki kırsal yaşamın etnografik araç gereçlerini sergileyen sivil kültür merkezidir. Yöredeki geleneksel tarım, zanaat ve ev eşyalarını bir araya getirir.",
+      "gorsel_arama_terimi": "Dikyamaç Arhavi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Laz Böreği",
+      "aciklama": "İnce açılmış yufkaların arasına koyu kıvamlı sütlü muhallebi ve karabiber eklenerek fırınlanan, piştikten sonra üzerine şerbet gezdirilen özgün bir tatlıdır."
+    },
+    {
+      "ad": "Hamsili Ekmek",
+      "aciklama": "Mısır unu, taze hamsi, pazı veya pırasa, taze soğan ve mısır yağı harmanlanarak taş fırınlarda ya da tepside pişirilen geleneksel bir lezzettir."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Haşlanmış karalahana yapraklarının mısır yarması, pirinç ve yöresel baharatlarla hazırlanan iç harçla sarılıp tencerede ağır ateşte pişirilmesiyle yapılan temel yöre yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri, Kamilet Vadisi ve şelale ziyaretleri için yağışların azaldığı ve patikaların kuruduğu haziran, temmuz, ağustos ve eylül ayları en elverişli dönemdir.",
+    "ulasim_notu": "İlçe merkezine Karadeniz Sahil Yolu (D010) üzerinden kolayca erişilir. Çifte Köprü ve Mençuna Şelalesi gibi vadideki duraklara asfalt ve stabilize köy yolları üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "Bölgede yerel kültürün ve müzik geleneğinin simgesi olan tulum ezgilerini dinlemek, ahşap serender mimarisini incelemek ve taze demlenmiş yerel çayı tatmak tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çifte Köprü Arhavi",
+    "Mençuna Şelalesi",
+    "Kamilet Vadisi",
+    "Arhavi köprü"
+  ]
+}

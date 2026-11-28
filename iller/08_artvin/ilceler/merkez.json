@@ -1,0 +1,64 @@
+{
+  "plaka": "08",
+  "il_adi": "Artvin",
+  "ilce_adi": "Artvin (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q13430625",
+  "spot": "Çoruh Nehri vadisinin dik yamaçlarına basamaklar halinde kurulan Artvin Merkez, heybetli kalesi, ladin ormanları ve yayla kültürüyle Doğu Karadeniz'in sarp coğrafyasını simgeler.",
+  "genel_bakis": "Çoruh Nehri vadisinin dik yamaçlarına basamaklar halinde kurulan Artvin il merkezi, Doğu Karadeniz'in en dağlık ve kendine özgü topografyasına sahip yerleşimlerinden biridir. Vadiden yükselen dik sokakları, taraçalı yerleşim dokusu ve derin kanyon manzaraları, kentin coğrafi kimliğini şekillendirir. Tarih boyunca Bagratlı Krallığı, Selçuklular ve Osmanlı İmparatorluğu hâkimiyetinde kalan merkez ilçe, korunaklı konumu sayesinde stratejik bir geçiş noktası işlevi görmüştür.\n\nİlçe sınırları, anıtsal savunma yapılarından korunan vadilere uzanan zengin bir doğal ve kültürel çeşitlilik sunar. Çoruh Vadisi boyunca uzanan Hatila Vadisi Millî Parkı zengin bitki örtüsü ve kanyon jeolojisiyle öne çıkarken, kenti yüksekten izleyen Artvin Kalesi ve çevresindeki köylerde yer alan Orta Çağ kilise kalıntıları bölgenin çok katmanlı geçmişini günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Artvin Kalesi (Livane Kalesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çoruh Nehri kıyısındaki yalçın bir kaya kütlesi üzerine 10. yüzyılda inşa edilen Artvin Kalesi, kentin savunma omurgasını oluşturur. Kalıntıları günümüze ulaşan iç kalesi, gözetleme kuleleri ve surlarıyla vadiye hâkim bir konumdadır.",
+      "gorsel_arama_terimi": "Artvin Kalesi Livane",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hatila Vadisi Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "V tipi dar ve derin kanyon yapısıyla dikkat çeken millî park, zengin flora çeşitliliği, dik kaya yamaçları ve cam seyir terasıyla Doğu Karadeniz'in jeomorfolojik zenginliğini yansıtır.",
+      "gorsel_arama_terimi": "Hatila Vadisi Milli Parkı",
+      "wikidata_qid": "Q6073100"
+    },
+    {
+      "ad": "Dolishane Kilisesi (Hamamlı Kilisesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hamamlı köyü sınırlarında bulunan ve 10. yüzyıl Bagratlı dönemine tarihlenen manastır kilisesi, taş işçiliği, kabartma figürleri ve günümüze ulaşan kubbe mimarisiyle önemli bir Orta Çağ yapısıdır.",
+      "gorsel_arama_terimi": "Dolishane Kilisesi Hamamlı",
+      "wikidata_qid": "Q1235478"
+    },
+    {
+      "ad": "Kafkasör Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezine yakın mesafede, ladin ve köknar ormanlarıyla çevrili yayla alanı, asırlık yaylacılık geleneklerine ve boğa güreşleri kültürüne ev sahipliği yapan açık hava merkezidir.",
+      "gorsel_arama_terimi": "Kafkasör Yaylası Artvin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Artvin Kuymağı",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü tel peynirin bakır tavada ağır ateşte eritilmesiyle hazırlanan geleneksel Karadeniz kahvaltı yemeğidir."
+    },
+    {
+      "ad": "Silor",
+      "aciklama": "Fırınlanarak rulo yapılan yufkaların tepsiye dizilip sıcak su, sarımsaklı süzme yoğurt ve kızdırılmış tereyağı ile buluşturulmasıyla servis edilen hamur işidir."
+    },
+    {
+      "ad": "Hamsili Ekmek",
+      "aciklama": "Mısır unu, ayıklanmış hamsi, pırasa, pazı ve nane karışımının fırınlanmasıyla yapılan yöresel bir lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri, yayla gezileri ve kanyon ziyaretleri için en uygun dönem haziran ile ekim ayları arasıdır.",
+    "ulasim_notu": "Kente Rize-Artvin Havalimanı üzerinden kara yolu ile ulaşılabilir; vadi ve yayla yolları virajlı ve dik eğimlidir.",
+    "kulturel_ipucu": "Dağ köylerinde yaylacılık ve ahşap mimari kültürü korunmakta olup geleneksel imece pratikleri devam eder."
+  },
+  "gorsel_arama_terimleri": [
+    "Artvin Kalesi Livane",
+    "Hatila Vadisi Milli Parkı",
+    "Dolishane Kilisesi Artvin",
+    "Kafkasör Yaylası Artvin"
+  ]
+}

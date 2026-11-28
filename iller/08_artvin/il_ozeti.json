@@ -1,0 +1,88 @@
+{
+  "plaka": "08",
+  "il_adi": "Artvin",
+  "il_slug": "artvin",
+  "il_qid": "Q43745",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Vadilerin, Yaylaların ve Heybetli Zirvelerin Coğrafyası",
+  "kapak_alt_baslik": "Çoruh Nehri'nin derin kanyonlarından Kaçkar eteklerindeki bozulmamış yağmur ormanlarına uzanan kadim Kafkas mirası",
+  "kapak_gorsel_sorgulari": [
+    "Savsat Karagol",
+    "Borcka Karagol",
+    "Mençuna Şelalesi Arhavi",
+    "Ishan Kilisesi Yusufeli"
+  ],
+  "editoryal_giris": "Çoruh Nehri'nin derin kanyonlarla yardığı sarp dağ silsileleri üzerine kurulu Artvin, Doğu Karadeniz'in en dik ve coğrafi çeşitliliği en yüksek havzalarından birini temsil eder. Karadeniz kıyı şeridinden başlayıp 3.900 metreyi aşan Kaçkar Zirvesi'ne kadar uzanan bu dik eğimli topografya, ılıman yağmur ormanlarından alpin çayırlara ve buzul göllerine varan zengin bir ekosisteme ev sahipliği yapar. Türkiye'nin tek biyosfer rezerv alanı olan Macahel Vadisi ve koruma altındaki el değmemiş orman havzaları, kadim kestane ağaçları ve Kafkas arı ırkıyla Artvin coğrafyasını biyolojik çeşitlilik açısından dünya çapında kritik bir sığınağa dönüştürür.\n\nKafkas ve Anadolu kültürlerinin binlerce yıllık kesişim noktasında bulunan il, tarihi İpek Yolu ve Gürcü Bagratlı Krallığı döneminden kalan anıtsal taş kiliseleri, gözetleme kaleleri ve kanyon tabanlarını birleştiren kemer köprüleriyle derin bir mimari mirası barındırır. Yusufeli ve Şavşat vadilerine serpilmiş Orta Çağ taş yapıları ile ahşap kütük mimarisinin kusursuz örneklerini sergileyen geleneksel yayla yerleşimleri, insanın çetin doğayla kurduğu köklü uyumun kanıtıdır. Dik yamaçları, ormanlarla çevrili gölleri ve derin kanyonlarıyla Artvin, coğrafyanın hem mimariye hem de gündelik yaşama yön verdiği güçlü bir dağ kültürü sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Kıyı kesimlerinde nemli Karadeniz iklimi, iç kısımlarda ve Çoruh Vadisi boyunca karasal etkiler görülür. Sarp kanyonlar, buzul gölleri ve 3000 metreyi aşan Kaçkar Dağları topografyayı belirler.",
+    "en_iyi_mevsim": "Yayla, göl ve doğa rotaları için haziran başından ekim ortasına kadar uzanan yaz ve erken sonbahar dönemi en elverişli zamandır.",
+    "ulasim_mantigi": "Rize-Artvin Havalimanı veya Hopa üzerinden karayolu ile ulaşılır; dağlık vadiler ve yaylalar arası geçişlerde yüksek tabanlı arazi araçları gereklidir.",
+    "one_cikan_kimlik": [
+      "Biyosfer Rezerv Ormanları",
+      "Orta Çağ Gürcü Mimarisi",
+      "Karagöller ve Derin Kanyonlar",
+      "Çoruh Nehri Havzası",
+      "Geleneksel Yayla Mimarisi"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kıyıdan Yağmur Ormanlarına ve Karagöl Tabiatına Giriş",
+      "duraklar": [
+        "Çifte Köprü",
+        "Mençuna Şelalesi",
+        "Borçka Karagöl Tabiat Parkı"
+      ],
+      "aciklama": "Güne Arhavi'deki 18. yüzyıl yapımı taş kemerli Çifte Köprü ve Kamilet Vadisi yürüyüş parkuru üzerindeki Mençuna Şelalesi ile başlanır; ardından ladin ve kayın ormanlarıyla çevrili Borçka Karagöl çevresinde vadi ekosistemi incelenerek kıyıdan orman kuşağına geçiş tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Şavşat Yaylaları ve Bagratlı Krallığı Mirası",
+      "duraklar": [
+        "Şavşat Kalesi",
+        "Tibeti Kilisesi",
+        "Karagöl-Sahara Millî Parkı"
+      ],
+      "aciklama": "Şavşat Vadisi boyunca Orta Çağ Bagratlı dönemine ait Tibeti Kilisesi ve vadi tabanına hakim Şavşat Kalesi ziyaret edilir; ardından geleneksel ahşap mimarinin korunduğu Karagöl-Sahara Millî Parkı ve alpin göl çevresi gezilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Çoruh Vadisi, Kanyonlar ve Tarihi Taş Kiliseler",
+      "duraklar": [
+        "Hatila Vadisi Millî Parkı",
+        "Cehennem Deresi Kanyonu",
+        "İşhan Kilisesi",
+        "Barhal Kilisesi"
+      ],
+      "aciklama": "Artvin merkezden sarp Hatila Vadisi ve Türkiye'nin en dar kanyonlarından Ardanuç Cehennem Deresi Kanyonu görülür; ardından Yusufeli güzergahındaki 9. ve 10. yüzyıl anıtsal taş mimari şaheserleri İşhan ve Barhal kiliseleri incelenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Kuymak / Mıhlama",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü lifli tel peynirin bakır tavada kısık ateşte ağır ağır eritilmesiyle hazırlanan temel kahvaltı lezzeti."
+    },
+    {
+      "ad": "Silor",
+      "aciklama": "İnce açılmış yufkaların rulo yapılıp kesilerek fırınlanması, ardından sıcak sarımsaklı yoğurt ve kızdırılmış tereyağı dökülerek servis edilen geleneksel hamur işi."
+    },
+    {
+      "ad": "Hamsili Ekmek",
+      "aciklama": "Kılçıkları temizlenmiş taze hamsi, mısır unu, pazı, taze soğan ve nane harcının tavada pişirilmesiyle yapılan geleneksel kıyı lezzeti."
+    },
+    {
+      "ad": "Cağ Kebabı",
+      "aciklama": "Yusufeli ve çevresinde meşe odunu közünde yatık şişte döndürülerek pişirilen ve cağ adı verilen küçük şişlerle kesilerek servis edilen kuzu eti kebabı."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Bölge dağlarında yetişen taze karalahana yapraklarının pirinç, soğan, tereyağı ve baharatlı iç harçla sarılıp kısık ateşte pişirildiği kadim Karadeniz yemeği."
+    },
+    {
+      "ad": "Laz Böreği",
+      "aciklama": "İnce yufka katları arasına karabiber aromalı özel muhallebi konularak pişirilen ve üzerine ılık şerbet dökülen özgün Doğu Karadeniz tatlısı."
+    }
+  ],
+  "editoryal_not": "Artvin genelinde vadiler arası rakım ve iklim farkı çok yüksektir; özellikle Şavşat, Borçka ve Yusufeli geçişlerinde ani hava değişimleri ve virajlı dağ yolları dikkate alınmalı, bölgeye erken ilkbaharda değil karların eridiği yaz ve erken sonbahar aylarında gidilmelidir."
+}

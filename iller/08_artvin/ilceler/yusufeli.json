@@ -1,0 +1,64 @@
+{
+  "plaka": "08",
+  "il_adi": "Artvin",
+  "ilce_adi": "Yusufeli",
+  "ilce_slug": "yusufeli",
+  "ilce_qid": "Q49110308",
+  "spot": "Çoruh Vadisi ile Kaçkar Dağları arasında uzanan derin kanyonları, Orta Çağ taş kiliseleri ve kadim vadi kültürüyle öne çıkan dağlık ilçe.",
+  "genel_bakis": "Yusufeli, Doğu Karadeniz Dağları ile Çoruh Nehri havzasının kesişim noktasında, sarp topoğrafyası ve zengin kültürel geçmişiyle şekillenmiş köklü bir yerleşim alanıdır. Tarih boyunca Bagratlı Hanedanlığı döneminde inşa edilen manastır yapılarına, kanyon vadilerine ve geleneksel taş ile ahşap mimarisine ev sahipliği yapmıştır. Barhal Çayı ve Çoruh Vadisi boyunca sıralanan tarihi köprüler, kaleler ve anıtsal ibadethaneler bölgenin kadim yerleşim dokusunu yansıtır.\n\nİlçe coğrafyası, Kaçkar Dağları Milli Parkı'nın güney yamaçlarına açılan Barhal Vadisi ile doğa yürüyüşü ve dağcılık rotalarının başlangıç noktalarından birini oluşturur. Çoruh Nehri ve kollarının yardığı derin vadiler, hem mikroklimal zenginliği hem de geleneksel tarım ve yaylacılık kültürünü günümüze taşır. Taş kemer köprüler ve dik yamaçlara kurulan tarihi yerleşimler, vadinin sert doğa koşullarına uyum sağlayan özgün mimari mirası belgeler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İşhan Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İşhan köyünde yer alan yapı, 9. yüzyılda Gürcü Bagratlı Krallığı döneminde piskoposluk merkezi olarak inşa edilmiştir. Kubbe kasnağındaki taş kabartmaları, haç planlı mimarisi ve pencere çevrelerindeki zarif süslemeleriyle bölgenin en önemli Orta Çağ dini yapılarından biridir.",
+      "gorsel_arama_terimi": "Ishkhan church",
+      "wikidata_qid": "Q2344075"
+    },
+    {
+      "ad": "Barhal (Altıparmak) Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Altıparmak köyü sınırlarında, 10. yüzyıl sonlarında inşa edilmiş bazilikal planlı manastır kilisesidir. Düzgün kesme taş duvar işçiliği, üç nefli planı ve iyi korunmuş mimari strüktürüyle günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Parkhali",
+      "wikidata_qid": "Q1750274"
+    },
+    {
+      "ad": "Tekkale Manastırı (Dörtkilise)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tekkale köyü sınırlarında kayalık bir vadi yamacında yer alan 9. yüzyıl manastır kompleksidir. Ana kilise, trapeza, şapel ve gözetleme kulesi kalıntılarıyla Tao-Klarceti döneminin önemli manastır merkezlerindendir.",
+      "gorsel_arama_terimi": "Otkhta Eklesia",
+      "wikidata_qid": "Q2451369"
+    },
+    {
+      "ad": "Barhal Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kaçkar Dağları'nın güney eteklerine doğru uzanan vadi, sarp granit kayalıkları, yayla patikaları, berrak dağ dereleri ve geleneksel köy yerleşimleriyle zengin bir rota sunar.",
+      "gorsel_arama_terimi": "Barhal",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Cağ Kebabı",
+      "aciklama": "Yatık şişte odun ateşinde pişirilen, soğan, karabiber ve kaya tuzuyla terbiye edilmiş kuzu etinin ince dilimler halinde şişlere geçirilmesiyle hazırlanan geleneksel lezzettir."
+    },
+    {
+      "ad": "Yusufeli Dut Pestili ve Kömesi",
+      "aciklama": "Çoruh Vadisi'nin mikroklima ikliminde yetişen yerel dutların şırası, un ve cevizle kaynatılarak güneşte kurutulmasıyla üretilen geleneksel tatlıdır."
+    },
+    {
+      "ad": "Silor",
+      "aciklama": "Fırınlanmış kuru yufka rulolarının sıcak suyla ıslatılması, üzerine yoğurt, sarımsak ve tereyağında kızdırılmış sos dökülmesiyle sunulan yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Haziran ile Eylül ayları arası vadideki tarihi yapıları gezmek, yaylalara çıkmak ve doğa rotalarını yürümek için en elverişli dönemdir.",
+    "ulasim_notu": "İlçeye Artvin ve Erzurum güzergahları üzerinden kara yoluyla ulaşılır; derin vadilere ve dağ köylerine giden yollarda dikkatli sürüş gereklidir.",
+    "kulturel_ipucu": "Dağ köylerinde yaylacılık ve geleneksel ahşap mimari korunmaktadır; tarihi manastır kalıntıları gezilirken özgün taş işçiliğine zarar verilmemelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ishkhan church",
+    "Parkhali",
+    "Otkhta Eklesia",
+    "Barhal"
+  ]
+}

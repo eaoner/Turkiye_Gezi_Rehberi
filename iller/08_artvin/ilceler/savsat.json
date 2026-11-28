@@ -1,0 +1,64 @@
+{
+  "plaka": "08",
+  "il_adi": "Artvin",
+  "ilce_adi": "Şavşat",
+  "ilce_slug": "savsat",
+  "ilce_qid": "Q49110614",
+  "spot": "Karadeniz'in doğu ucunda göknar ormanları, buzul gölleri ve Orta Çağ mimari mirasıyla sakin kent unvanını taşıyan dağlık yayla coğrafyası.",
+  "genel_bakis": "Artvin'in doğu kesiminde yer alan Şavşat, Karadeniz Bölgesi ile Doğu Anadolu platosu arasındaki geçiş kuşağında konumlanan yüksek rakımlı bir dağ yerleşimidir. İlçe coğrafyası; Arsiyan Dağları, Sahara Yaylası ve Karagöl havzası gibi derin vadiler, sık iğne yapraklı ormanlar ve buzul gölleriyle biçimlenmiştir. Geleneksel ahşap mimarinin özgün örneklerini koruyan köy dokuları ve geleneksel yaylacılık kültürü, Şavşat'ın Cittaslow (sakin şehir) unvanını pekiştiren temel nitelikler arasında yer alır.\n\nTarih boyunca Gürcü Bagratlı Krallığı ve Osmanlı İmparatorluğu idaresinde kalan ilçe, Orta Çağ taş mimarisine ait kale ve manastır kalıntılarına ev sahipliği yapar. Karagöl-Sahara Millî Parkı ve çevresindeki bakir doğa alanları, doğa yürüyüşü rotaları ve ekoturizm olanakları sunarken; ahşap ambarlar, bağdaşma teknikli yapılar ve yöresel ahşap oyma işçiliği kırsal peyzajın ayrılmaz birer parçasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karagöl (Şavşat)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karagöl-Sahara Millî Parkı sınırlarında yer alan heyelan set gölü, ladin ve göknar ormanlarıyla çevrili sakin su yüzeyi ve yürüyüş patikalarıyla tanınır.",
+      "gorsel_arama_terimi": "Savsat Karagol",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şavşat Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Söğütlü Mahallesi sırtlarında yükselen ve Bagratlı dönemi Orta Çağ mimarisini yansıtan sur yapısı, vadiye hâkim konumuyla stratejik gözetleme noktasıdır.",
+      "gorsel_arama_terimi": "Savsat Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tibeti Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cevizli Köyü'nde 10. yüzyılda inşa edilen Orta Çağ Gürcü manastır kilisesi, kubbe kasnağı ve dış cephesindeki kabartma taş süslemeleriyle öne çıkar.",
+      "gorsel_arama_terimi": "Tibeti Kilisesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sahara Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş çayır alanları, geleneksel ahşap yayla evleri ve zengin orman dokusuyla millî parkın yüksek rakımlı yayla kuşağını oluşturur.",
+      "gorsel_arama_terimi": "Sahara Yaylasi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Silor",
+      "aciklama": "Fırınlanmış yufka rulolarının sıcak su veya et suyuyla ıslatılıp sarımsaklı yoğurt ve eritilmiş tereyağı ile sunulduğu geleneksel hamur işi."
+    },
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü tel peynirin bakır tavada ağır ateşte eritilerek hazırlandığı sıcak kıvamlı lezzet."
+    },
+    {
+      "ad": "Şavşat Ketesi",
+      "aciklama": "Tereyağlı mayalı hamurun arasına kavrulmuş un içi konularak taş fırınlarda nar gibi pişirilen yöresel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşü ve yayla gezileri için haziran ile ekim ayları arasındaki dönem en elverişli zaman dilimidir.",
+    "ulasim_notu": "Artvin merkezden Şavşat yönüne virajlı ve manzaralı dağ yolu üzerinden karayoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Cevizli ve Meydancık köylerindeki geleneksel ahşap mimariyi ve yerel ahşap ambarları yerinde inceleyin."
+  },
+  "gorsel_arama_terimleri": [
+    "Savsat Karagol",
+    "Savsat Kalesi",
+    "Tibeti Kilisesi",
+    "Sahara Yaylasi"
+  ]
+}

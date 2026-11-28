@@ -1,0 +1,64 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "ilce_adi": "Bayramiç",
+  "ilce_slug": "bayramic",
+  "ilce_qid": "Q2456447",
+  "spot": "Kazdağları'nın kuzey eteklerinde bereketli tarım havzası, pınarları, tarihi konakları ve antik Skepsis mirasıyla öne çıkan ilçe.",
+  "genel_bakis": "Bayramiç, Kaz Dağları'nın bol su kaynaklarıyla beslenen Karamenderes Vadisi üzerinde kurulmuş köklü bir yerleşimdir. Antik Çağ'da Troas bölgesinin önemli merkezlerinden Skepsis ve Kebrene gibi kentlere ev sahipliği yapmış olan coğrafya, yüzyıllar boyunca verimli toprakları ve serin dağ havasıyla ilgi çekmiştir. Osmanlı döneminden kalan ahşap ve taş mimarili sivil yapılar, ilçenin geleneksel dokusunu günümüze taşımaktadır.\n\nİlçe toprakları, Homeros'un İlyada destanında bin pınarlı İda olarak andığı Kazdağları'nın kuzey yamaçlarına uzanır. Ayazma Pınarı Tabiat Parkı gibi zengin tabiat varlıkları, meşe ve çam ormanlarıyla kaplı yürüyüş parkurları sunar. Tarımsal üretimde tescilli Bayramiç elması ve nektariniyle tanınan bölge, hem tarihsel derinliği hem de doğasıyla Marmara ile Ege'nin birleşim noktasındaki huzurlu yapısını korur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ayazma Pınarı Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kazdağları'nın eteklerinde yer alan tabiat parkı, gür orman dokusu, asırlık kestane ve çınar ağaçları ile karstik su kaynaklarıyla dikkat çeken önemli bir mesire yeridir.",
+      "gorsel_arama_terimi": "Ayazma Pınarı Tabiat Parkı Bayramiç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hadimoğlu Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "18. yüzyıl Osmanlı sivil mimarisini yansıtan ahşap süslemeli konak, dönemin taşra yaşantısını ve kalem işi tavan süslemelerini günümüze aktaran anıtsal bir yapıdır.",
+      "gorsel_arama_terimi": "Hadimoğlu Konağı Bayramiç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Skepsis Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Kurşunlu Köyü yakınlarındaki antik yerleşim, felsefe ve kütüphane tarihi açısından önem taşıyan savunma surları ile nekropol kalıntılarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Skepsis Antik Kenti Kurşunlu Bayramiç",
+      "wikidata_qid": "Q1229774"
+    },
+    {
+      "ad": "Kebrene Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Çaldağ eteklerinde konumlanan ve Troas bölgesinin eski kentlerinden olan Kebrene, akropol kalıntıları ve taş sur izleriyle bilinir.",
+      "gorsel_arama_terimi": "Kebrene Antik Kenti Bayramiç",
+      "wikidata_qid": "Q1567990"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bayramiç Beyazı",
+      "aciklama": "Kazdağları'nın mikroklimatik havasında yetişen, coğrafi işaret tescilli, ince kabuklu ve kendine özgü aromaya sahip endemik beyaz nektarin çeşididir."
+    },
+    {
+      "ad": "Bayramiç Helvası",
+      "aciklama": "Yörede geleneksel usullerle susamdan üretilen kaliteli tahin kullanılarak hazırlanan ve kıvamıyla tanınan bir tatlıdır."
+    },
+    {
+      "ad": "Bayramiç Elması",
+      "aciklama": "Kazdağları'nın oksijen zenginliği ve bol su kaynaklarıyla beslenen bahçelerde yetişen, sulu ve aromatik coğrafi işaretli elmadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, hem yayla ve pınar yürüyüşleri hem de meyve hasadı dönemi için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Çanakkale il merkezinden ve Ezine ilçesinden kara yolu bağlantısı ile düzenli olarak ulaşım sağlanabilmektedir.",
+    "kulturel_ipucu": "Yerel pazarlarda sergilenen taze dağ kekiği, zeytinyağı ve tescilli meyveler yöre kültürünü doğrudan yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Ayazma Pınarı Tabiat Parkı",
+    "Hadimoğlu Konağı Bayramiç",
+    "Skepsis Antik Kenti",
+    "Bayramiç Kazdağları"
+  ]
+}

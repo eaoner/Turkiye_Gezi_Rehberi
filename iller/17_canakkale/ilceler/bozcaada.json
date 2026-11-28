@@ -1,0 +1,63 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "ilce_adi": "Bozcaada",
+  "ilce_slug": "bozcaada",
+  "ilce_qid": "Q10259759",
+  "spot": "Ege Denizi'nin kuzeydoğusunda bağcılık kültürü, rüzgâr değirmenleri ve görkemli kalesiyle öne çıkan tarihi ada.",
+  "genel_bakis": "Bozcaada, Çanakkale Boğazı'nın hemen çıkışında yer alan ve antik çağlardan bu yana stratejik konumuyla önemini koruyan bir Ege adasıdır. Antik dönemde Tenedos adıyla anılan ilçe, verimli topraklarında gelişen asırlık bağcılık geleneği, kendine özgü kentsel yerleşimi ve deniz ticaret rotaları üzerindeki korunaklı limanıyla tanınır. Ada merkezindeki sokak dokusu, farklı kültürel katmanların mimari mirasını taş binalar ve avlulu yapılarla günümüze aktarır.\n\nİlçenin iç kesimlerinde uzanan geniş bağ alanları, engebeli tepe hatları ve güney kıyılarındaki kumsal koylar adanın doğal kimliğini şekillendirir. Yıl boyu etkili olan Ege rüzgârları, hem geleneksel tarım pratiklerini belirlemiş hem de adanın batı ucundaki simgesel deniz feneri ve rüzgâr türbinleriyle bütünleşen kıyı peyzajını oluşturmuştur. Tarih boyunca Venedik, Ceneviz ve Osmanlı dönemlerinde yenilenen istihkâmlar adanın savunma geçmişine tanıklık eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bozcaada Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Liman girişinde yükselen ve geçmişi Venedik, Ceneviz ile Osmanlı dönemlerine uzanan anıtsal savunma yapısıdır. Fatih Sultan Mehmed ve II. Mahmud dönemlerinde geniş çaplı onarımlar geçiren kale, iç ve dış surları, hendekleri ve burçlarıyla Boğaz girişinin askeri mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Bozcaada Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Polente Feneri ve Rüzgâr Gülleri",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Adanın en batı burnunda 1861 yılından bu yana deniz feneri olarak hizmet veren yapı ile ardında sıralanan rüzgâr türbinlerinin bulunduğu kıyı alanıdır. Açık denize bakan dik kayalıkları ve gün batımı seyir noktasıyla adanın simge coğrafyalarındandır.",
+      "gorsel_arama_terimi": "Polente Feneri Bozcaada",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ayazma Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Adanın güney kesiminde ulu çınar ağaçları ve doğal su kaynağının çevresinde konumlanan tarihi manastır alanıdır. 1734 yılında inşa edilen şapel ve her yıl düzenlenen geleneksel kültürel buluşmalarla ada hafızasında önemli bir yere sahiptir.",
+      "gorsel_arama_terimi": "Ayazma Manastırı Bozcaada",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bozcaada Tarihi Rum Mahallesi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Ada merkezinde ızgara planlı sokakları, kesme taş mimarisi, ferforje detaylı pencereleri ve Meryem Ana Kilisesi çan kulesiyle karakterize olan yerleşim dokusudur. 19. yüzyıl ada mimarisini koruyan yapılar kentsel sit alanı niteliğindedir.",
+      "gorsel_arama_terimi": "Bozcaada Rum Mahallesi sokak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bozcaada Domates Reçeli",
+      "aciklama": "Küçük boy ada domateslerinin kireçte bekletilip kabuklarının soyulması ve içlerine badem yerleştirilerek şerbette kaynatılmasıyla hazırlanan geleneksel tatlıdır."
+    },
+    {
+      "ad": "Çavuş Üzümü",
+      "aciklama": "İnce kabuğu, iri tanesi ve aromatik tadıyla adanın kumlu topraklarında asırlardır yetiştirilen coğrafi işaret tescilli beyaz üzüm çeşididir."
+    },
+    {
+      "ad": "Damla Sakızlı Kurabiye",
+      "aciklama": "Kavrulmuş badem unu, taze tereyağı ve doğal damla sakızının yoğrulup fırınlanmasıyla yapılan ada mutfağı klasiğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem bağ bozumunu izlemek ve ada sokaklarını yürüyerek gezmek için en uygun zamandır.",
+    "ulasim_notu": "Geyikli Yükyeri İskelesi'nden kalkan arabalı feribot seferleriyle adaya deniz yolu üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "Ada merkezindeki tarihi yerleşimde bisiklet veya yürüyüş tercih edilerek taş mimari ve ada kültürü yakından gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bozcaada Kalesi",
+    "Polente Feneri",
+    "Bozcaada sokakları"
+  ]
+}

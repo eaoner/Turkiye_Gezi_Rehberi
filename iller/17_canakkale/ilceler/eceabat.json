@@ -1,0 +1,60 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "ilce_adi": "Eceabat",
+  "ilce_slug": "eceabat",
+  "ilce_qid": "Q49103159",
+  "spot": "Gelibolu Yarımadası'nın tarihi savunma hattını, boğaz tahkimatlarını ve siper mirasını barındıran kıyı ilçesi.",
+  "genel_bakis": "Eceabat, Çanakkale Boğazı'nın batı kıyısında, Gelibolu Yarımadası Tarihi Alanı sınırları içinde stratejik bir konuma sahiptir. Antik çağda Madytos adıyla anılan yerleşim, boğazın daraldığı kilit noktada yer alması nedeniyle yüzyıllar boyunca askerî ve ticari deniz ulaşımının denetim merkezi olmuştur. Fatih Sultan Mehmet döneminde boğaz güvenliği için inşa edilen Kilitbahir Kalesi, ilçenin savunma mimarisindeki kilit rolünü simgeler.\n\nİlçe coğrafyası, 1915 Çanakkale Savaşları'nın cereyan ettiği Arıburnu, Conkbayırı ve Seddülbahir gibi tarihi muharebe alanlarıyla çevrilidir. Çam ormanları, engebeli sırtlar ve boğaza hakim tepelerle çevrili olan Eceabat; abidevi anıtları, şehitlikleri, siper kalıntıları ve tabyalarıyla açık hava müzesi niteliğinde bütüncül bir tarihi koruma alanı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kilitbahir Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1462 yılında Fatih Sultan Mehmet tarafından Çanakkale Boğazı'nın en dar noktasına inşa ettirilen yonca planlı kale, top döküm alanları ve iç kulesiyle Osmanlı askerî mimarisinin seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Kilitbahir Kalesi",
+      "wikidata_qid": "Q4828691"
+    },
+    {
+      "ad": "Çanakkale Şehitler Abidesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gelibolu Yarımadası'nın güney ucunda, Morto Koyu sırtlarında yükselen dört ayaklı anıtsal abide, Çanakkale Savaşları'nda hayatını kaybeden Türk askerlerinin anısına dikilmiştir.",
+      "gorsel_arama_terimi": "Çanakkale Şehitler Abidesi",
+      "wikidata_qid": "Q1747833"
+    },
+    {
+      "ad": "Conkbayırı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yarımadanın kilit savunma sırtlarından biri olan Conkbayırı, tarihi siper hatları, Mustafa Kemal Atatürk'ün gözetleme yeri ve savaşa yön veren taarruz anıtlarıyla açık hava güzergâhıdır.",
+      "gorsel_arama_terimi": "Conkbayırı Atatürk Anıtı",
+      "wikidata_qid": "Q2993498"
+    },
+    {
+      "ad": "Seddülbahir Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "17. yüzyılda Valide Turhan Sultan tarafından boğaz girişini korumak üzere yaptırılan ve kapsamlı restorasyonla koruma altına alınan tarihi taş savunma tahkimatıdır.",
+      "gorsel_arama_terimi": "Seddülbahir Kalesi",
+      "wikidata_qid": "Q7444700"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sardalya Buğulama",
+      "aciklama": "Çanakkale Boğazı'ndan çıkarılan taze sardalyaların asma yaprağında veya domates, soğan ve zeytinyağı ile tepside pişirilmesiyle hazırlanan geleneksel balık yemeğidir."
+    },
+    {
+      "ad": "Peynir Helvası",
+      "aciklama": "Tuzsuz taze koyun peyniri, un, irmik ve şeker karışımının ocakta ağır ağır kavrulup fırınlanmasıyla yapılan yöreye özgü tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi alanlar geniş yürüyüş hatları içerdiğinden serin ve açık havaların hakim olduğu ilkbahar ve sonbahar ayları ziyaret için en elverişli dönemdir.",
+    "ulasim_notu": "Çanakkale il merkezinden kalkan arabalı vapurlar ve feribotlar ile ilçe merkezine doğrudan deniz yoluyla geçiş sağlanır.",
+    "kulturel_ipucu": "Gelibolu Yarımadası Tarihi Alanı geniş bir açık hava koruma sahası olduğundan anıtlar ve siper hatları arasındaki mesafeler için araçlı planlama yapılması önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kilitbahir Kalesi",
+    "Çanakkale Şehitler Abidesi",
+    "Conkbayırı Atatürk Anıtı",
+    "Seddülbahir Kalesi"
+  ]
+}

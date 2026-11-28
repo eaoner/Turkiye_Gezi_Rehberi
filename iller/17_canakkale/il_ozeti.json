@@ -1,0 +1,85 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "il_slug": "canakkale",
+  "il_qid": "Q47813",
+  "bolge": "Marmara",
+  "kapak_baslik": "Boğazın İki Yakasında Tarih ve Mitoloji",
+  "kapak_alt_baslik": "Troya destanından Gelibolu siperlerine, Assos felsefesinden Ege adalarına uzanan kadim coğrafya",
+  "kapak_gorsel_sorgulari": [
+    "Troya Antik Kenti",
+    "Canakkale Sehitler Abidesi",
+    "Assos Athena Tapinagi",
+    "Kilitbahir Kalesi"
+  ],
+  "editoryal_giris": "Asya ile Avrupa kıtalarını birbirine bağlayan Çanakkale Boğazı'nın iki yakasında konumlanan şehir, bin yıllar boyunca Doğu ile Batı arasındaki askeri, ticari ve kültürel etkileşimlerin merkezinde yer almıştır. Homeros'un İlyada destanına konu olan Troya efsanesinden Çanakkale Savaşları'nın izlerini taşıyan Gelibolu Yarımadası Tarihi Alanı'na kadar uzanan bu topraklar, dünya tarihinin seyrini değiştiren dönüm noktalarına tanıklık etmiştir.\n\nAntik felsefenin beşiklerinden Assos, Kazdağları'nın temiz havası, Ezine'nin zengin meraları ve Ege'nin serin sularıyla çevrili Gökçeada ile Bozcaada, kentin coğrafi kimliğini tamamlar. Tarihi kentsel dokusu, rüzgârı, asırlık zeytinlikleri ve köklü denizcilik kültürüyle Çanakkale, her adımda derin bir kültürel miras sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Marmara ve Ege denizlerine kıyısı olan ilde Akdeniz ile Karadeniz iklimleri arasında geçiş özellikleri görülür. Yıl boyunca etkili olan boğaz rüzgârları ve engebeli arazi yapısı kentin doğal ortamını belirler.",
+    "en_iyi_mevsim": "Tarihi ve açık hava alanlarını gezmek için ilkbahar ve sonbahar ayları; kıyı ve ada rotaları için haziran ile eylül arası en elverişli dönemdir.",
+    "ulasim_mantigi": "1915 Çanakkale Köprüsü ve düzenli feribot seferleri ile iki yaka arasında kesintisiz ulaşım sağlanır. Adalara deniz yoluyla, ilçe merkezlerine ise karayoluyla erişilir.",
+    "one_cikan_kimlik": [
+      "Troya Dünya Mirası",
+      "Gelibolu Tarihi Alanı",
+      "Assos ve Aristo Mirası",
+      "Ada Kültürü ve Bağcılık"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Milli Mücadele ve Gelibolu Tarihi Alanı",
+      "duraklar": [
+        "Kilitbahir Kalesi",
+        "Çanakkale Şehitler Abidesi",
+        "Conkbayırı",
+        "57. Piyade Alayı Şehitliği"
+      ],
+      "aciklama": "Günün ilk saatlerinde Fatih Sultan Mehmed döneminde boğaz savunması için inşa edilen yonca planlı Kilitbahir Kalesi incelenir. Ardından Gelibolu Yarımadası Tarihi Alanı'na geçilerek Şehitler Abidesi, Conkbayırı siperleri ve anıtlar ziyaret edilip tarihi savunma hatlarının coğrafi konumu gözlemlenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Antik Çağ ve Troya Mirası",
+      "duraklar": [
+        "Troya Antik Kenti",
+        "Troya Müzesi",
+        "Çimenlik Kalesi",
+        "Aynalı Çarşı"
+      ],
+      "aciklama": "UNESCO Dünya Mirası listesindeki Troya Antik Kenti'nde dokuz ayrı yerleşim katmanı ve sur hatları gezilir. Kazılardan elde edilen buluntuların sergilendiği Troya Müzesi incelendikten sonra şehir merkezine geçilerek Fatih döneminden kalan Çimenlik Kalesi ve tarihi Aynalı Çarşı görülür."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kuzey Ege ve Felsefe Kenti Assos",
+      "duraklar": [
+        "Alexandria Troas",
+        "Behramkale Köyü",
+        "Assos Athena Tapınağı",
+        "Assos Antik Liman"
+      ],
+      "aciklama": "Güne Ezine yakınlarındaki liman kenti Alexandria Troas kalıntılarıyla başlanır. Behramkale köyü taş mimarisi arasından tepeye çıkılarak dor düzenindeki Athena Tapınağı ve Edremit Körfezi manzarası incelenir, ardından dik rampadan inilerek antik mendireğe sahip tarihi limanda rota tamamlanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Ezine Peyniri",
+      "aciklama": "Kazdağları ve Madra Dağları meralarında beslenen koyun, keçi ve inek sütlerinin harmanlanmasıyla üretilen coğrafi işaretli geleneksel peynir."
+    },
+    {
+      "ad": "Peynir Helvası",
+      "aciklama": "Tuzsuz taze koyun peyniri, un, şeker ve yumurta sarısının fırınlanması veya ocakta kavrulmasıyla hazırlanan kente özgü tatlı."
+    },
+    {
+      "ad": "Bayramiç Beyazı",
+      "aciklama": "Kazdağları eteklerinde doğal mikroklima altında yetişen, yoğun aromalı ve açık renkli coğrafi işaretli tescilli nektarin türü."
+    },
+    {
+      "ad": "Sardalya Buğulama",
+      "aciklama": "Çanakkale Boğazı ve Saros Körfezi'nden avlanan taze sardalyaların domates, soğan ve zeytinyağı eşliğinde pişirilmesiyle yapılan deniz ürünü yemeği."
+    },
+    {
+      "ad": "Melki Mantarı Yemeği",
+      "aciklama": "Kazdağları ve Çan çevresindeki çam ormanlarından sonbahar yağmurları sonrası toplanan çam kanlıcası mantarının soğan ve zeytinyağıyla kavrulması."
+    }
+  ],
+  "editoryal_not": "Boğaz ve ada hatlarında rüzgâr şartları gün içi planları etkileyebilir; feribot sefer takvimini önceden kontrol etmek ve açık hava kazı alanları için yürüyüşe uygun donanım seçmek tavsiye edilir."
+}

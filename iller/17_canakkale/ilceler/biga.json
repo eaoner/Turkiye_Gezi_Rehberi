@@ -1,0 +1,59 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "ilce_adi": "Biga",
+  "ilce_slug": "biga",
+  "ilce_qid": "Q15966457",
+  "spot": "Marmara kıyılarındaki antik liman mirası, verimli ovaları ve Granikos Muharebesi'ne tanıklık eden tarihiyle Biga, zengin bir kültürel kavşaktır.",
+  "genel_bakis": "Biga Yarımadası'nın kuzeydoğusunda konumlanan ilçe, Antik Çağ'dan bu yana kıyı ticaretinin ve stratejik kara yollarının merkezinde yer almıştır. Tarihte Büyük İskender ile Pers ordularının karşılaştığı Granikos (Biga Çayı) Muharebesi gibi dönüm noktalarına sahne olan bu topraklar, hem antik yerleşimleri hem de Osmanlı döneminden devraldığı imar mirasını bünyesinde barındırır.\n\nKuzeyinde Marmara Denizi kıyıları, güneyinde ise verimli tarım havzaları uzanan ilçe, Parion Antik Kenti gibi önemli arkeolojik merkezlere ev sahipliği yapar. Geleneksel kırsal mimarisi, zengin su kaynakları ve yerel üretim kültürüyle Biga, Güney Marmara'nın sakin ve köklü yerleşim dokusunu yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Parion Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Kemer köyü kıyısında kurulan Parion, Helenistik ve Roma dönemlerinde önemli bir liman ve koloni kentiydi. Tiyatrosu, odeionu, su kemerleri ve nekropol alanıyla dikkat çeken yerleşim, Marmara kıyısındaki görkemli geçmişi gözler önüne serer.",
+      "gorsel_arama_terimi": "Parion Antik Kenti tiyatro",
+      "wikidata_qid": "Q7137128"
+    },
+    {
+      "ad": "Nilüfer Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kalafat köyü yakınlarında yer alan göl, su yüzeyini kaplayan beyaz nilüfer çiçekleriyle tanınır. Meşe ve çam ormanlarıyla çevrili sulak alan, zengin kuş varlığı ve dingin tabiatıyla önemli bir doğa yürüyüşü rotasıdır.",
+      "gorsel_arama_terimi": "Biga Nilüfer Gölü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Halimbey Konağı Kent Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Geç Osmanlı dönemine ait sivil mimari örneği olan iki katlı ahşap konak, Biga'nın etnografik mirasını, kurtuluş mücadelesi yıllarını ve geleneksel ev yaşantısını sergileyen koleksiyonlara ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Biga Halimbey Konağı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şahmelek Koyu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Marmara Denizi'nin kıyısında, dik yamaçlar ve çam ormanları arasına gizlenen doğal koy, ince kumsalı ve dalgasız deniziyle Biga'nın kıyı peyzajını yansıtan sakin noktalardan biridir.",
+      "gorsel_arama_terimi": "Biga Şahmelek Koyu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Biga Köftesi",
+      "aciklama": "Yörenin zengin otlaklarında yetiştirilen hayvanların etiyle hazırlanan, katkısız ve sadece tuz-soğan dengesiyle yoğrulup meşe kömüründe pişirilen coğrafi işaret tescilli lezzet."
+    },
+    {
+      "ad": "Peynir Tatlısı",
+      "aciklama": "Tuzsuz taze koyun veya inek peynirinin irmik ve unla harmanlanıp fırınlanması ve ardından sıcak şerbetle buluşturulmasıyla yapılan hafif tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik alanlar ve doğa gezileri için ilkbahar ile sonbahar ayları; deniz ve kıyı rotaları için haziran ve eylül arası uygundur.",
+    "ulasim_notu": "Çanakkale ve Bursa yönünden D200 (E90) karayolu üzerinden kolayca ulaşılır. Kıyıdaki köylere ve ören yerlerine ilçe merkezinden minibüslerle gidilebilir.",
+    "kulturel_ipucu": "Haftalık kurulan çarşamba pazarında çevre köylerden getirilen taze süt ürünleri, zeytinler ve yöresel ev yapımı erişteler incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Parion Antik Kenti",
+    "Biga Nilüfer Gölü",
+    "Biga Halimbey Konağı"
+  ]
+}

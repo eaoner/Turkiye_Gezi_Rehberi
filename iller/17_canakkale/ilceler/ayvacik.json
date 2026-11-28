@@ -1,0 +1,64 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "ilce_adi": "Ayvacık",
+  "ilce_slug": "ayvacik",
+  "ilce_qid": "Q793377",
+  "spot": "Kaz Dağları'nın eteklerinden Ege Denizi'ne uzanan Ayvacık, Assos Antik Kenti ve köklü taş mimarisiyle Troas coğrafyasının güney kapısıdır.",
+  "genel_bakis": "Çanakkale'nin en güneyinde yer alan Ayvacık, Edremit Körfezi ile Ege Denizi'nin kesişim noktasında, volkanik andezit taşından yükselen zengin bir kültürel mirasa ev sahipliği yapar. Kaz Dağları'nın batı uzantılarını içine alan ilçe arazisi; asırlık zeytinlikleri, dik kayalıkları ve Behramkale gibi geleneksel taş köyleriyle biçimlenmiştir. Yüzyıllardır Yörük ve Türkmen kültürünün halı dokuma geleneğini sürdüren ilçe, aynı zamanda Troas bölgesinin stratejik liman merkezlerinden biridir.\n\nAntik çağda Assos kentinin kurulduğu sarp tepe ve Athena Tapınağı kalıntıları, ilçenin tarihi derinliğini simgeler. Bölgenin volkanik taş ocaklarından çıkarılan andezit taşı, hem antik yapılarda hem de geleneksel köy mimarisinde baskın malzeme olarak kullanılmıştır. Temiz Ege rüzgârları, kadim zeytincilik havzası ve kıyı şeridini kuşatan doğal koylar, Ayvacık'ı bölgesel kültürün ve kıyı coğrafyasının öne çıkan merkezlerinden biri kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Assos Antik Kenti ve Athena Tapınağı",
+      "kategori": "Antik Kent",
+      "aciklama": "Behramkale sırtlarında volkanik bir tepe üzerine kurulu olan antik kent, MÖ 6. yüzyıla tarihlenen Dor düzenindeki Athena Tapınağı, surları, agorası ve antik tiyatrosuyla Edremit Körfezi'ne hâkim bir konumdadır.",
+      "gorsel_arama_terimi": "Assos Athena Tapınağı",
+      "wikidata_qid": "Q212139"
+    },
+    {
+      "ad": "Behramkale Köprüsü ve Tarihi Taş Doku",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tuzla Çayı üzerinde 14. yüzyılda inşa edilen sivri kemerli Osmanlı köprüsü ve köy yerleşimindeki geleneksel andezit taş işçiliği, bölgenin erken dönem Osmanlı ve yerel mimarlık mirasını yansıtır.",
+      "gorsel_arama_terimi": "Behramkale Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Apollon Smintheion Kutsal Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "Gülpınar köyünde yer alan ve İlyada Destanı'nda bahsi geçen kutsal alan; farelerin efendisi kabul edilen Apollon Smintheus'a adanmış İon düzenindeki tapınağı ve kabartmalarıyla Troas bölgesinin önemli bir kült merkezidir.",
+      "gorsel_arama_terimi": "Apollon Smintheion Gülpınar",
+      "wikidata_qid": "Q618758"
+    },
+    {
+      "ad": "Babakale ve Babakale Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Asya kıtasının en batı ucundaki burunda yer alan 18. yüzyıl Osmanlı kalesi, deniz ticaret yolunu koruma amacıyla inşa edilmiş olup günümüzde geleneksel el yapımı bıçakçılık mirasıyla anılır.",
+      "gorsel_arama_terimi": "Babakale Kalesi",
+      "wikidata_qid": "Q797746"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ayvacık Zeytinyağı",
+      "aciklama": "Kaz Dağları ve Ege rüzgârlarıyla beslenen asırlık ağaçlardan elde edilen, düşük asit oranına ve meyvemsi aromaya sahip coğrafi nitelikli natürel sızma zeytinyağıdır."
+    },
+    {
+      "ad": "Kestaneli Kuzu Yahni",
+      "aciklama": "Kaz Dağları yamaçlarında kekik ile beslenen kuzu eti ve bölge ormanlarından toplanan kestanelerin güveçte ağır ateşte pişirilmesiyle hazırlanan geleneksel bir yöre yemeğidir."
+    },
+    {
+      "ad": "Yabani Ot Kavurması",
+      "aciklama": "Bölgenin zengin bitki örtüsünden toplanan radika, şevketibostan, ısırgan ve cibez gibi yabani otların yöre zeytinyağında sotelenmesiyle sunulan bir lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hem açık hava antik kalıntılarını yürüyerek keşfetmek hem de Kaz Dağları ile kıyı hattındaki ılıman iklimden yararlanmak için en elverişli dönemdir.",
+    "ulasim_notu": "İlçeye Çanakkale ve Balıkesir üzerinden kara yolu ile ulaşılır. Kıyı şeridi, Behramkale ve Babakale hattındaki köylere ilçe merkezinden düzenli kara yolu hatları mevcuttur.",
+    "kulturel_ipucu": "İlçede ve çevre köylerde yüzyıllardır sürdürülen geleneksel Yörük halı ve kilim dokumacılığı köklü bir zanaattır; geometrik motifler bölge kimliğinin ayrılmaz bir parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Assos Athena Tapınağı",
+    "Behramkale Çanakkale",
+    "Babakale Kalesi",
+    "Apollon Smintheion"
+  ]
+}

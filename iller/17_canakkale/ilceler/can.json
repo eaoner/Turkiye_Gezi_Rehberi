@@ -1,0 +1,52 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "ilce_adi": "Çan",
+  "ilce_slug": "can",
+  "ilce_qid": "Q49110410",
+  "spot": "Biga Yarımadası'nın iç kesimlerinde termal kaynakları, köklü seramik geleneği ve zengin orman dokusuyla öne çıkan kadim yerleşim.",
+  "genel_bakis": "Çan, Çanakkale ilinin iç kısımlarında, Kazdağları'nın kuzey eteklerine uzanan verimli vadi ve platolar üzerinde kuruludur. Antik çağlardan itibaren seramik kili ve linyit madenleri gibi yer altı kaynaklarıyla anılan ilçe, günümüzde modern seramik endüstrisinin önemli merkezlerinden biri haline gelmiştir. Çan Çayı çevresindeki zengin tarım arazileri ve tepeleri kaplayan meşe ile çam ormanları, ilçeye karakteristik bir Biga Yarımadası peyzajı kazandırır.\n\nİlçenin geçmişi köklü el sanatlarına, geleneksel pazar kültürüne ve şifalı yer altı su kaynaklarına dayanır. Yüzyıllardır kullanılan kaplıcaları, kırsal mahallelerde korunan geleneksel mimari ögeleri ve doğa yürüyüşü rotalarıyla Çan, sanayi kimliğinin ardında zengin bir kültürel ve doğal miras barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çan Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda yer alan kaplıcalar, kükürt ve sodyum bikarbonat içeren termal kaynaklarıyla antik dönemlerden bu yana şifa amaçlı kullanılmaktadır.",
+      "gorsel_arama_terimi": "Çan Kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bardakçılar Kaplıcası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çan ilçe merkezine yaklaşık 15 kilometre mesafede, ormanlık bir vadide yer alan kaynak suları, sakin doğası ve hidrotermal havuzlarıyla bilinir.",
+      "gorsel_arama_terimi": "Bardakçılar Kaplıcası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çan Kent Parkı ve Çan Çayı Çevresi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin içinden geçen akarsu hattı boyunca uzanan dinlenme alanları, geniş yeşil dokusu ve yürüyüş yollarıyla ilçe sakinlerinin buluşma noktasıdır.",
+      "gorsel_arama_terimi": "Çan Çayı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çan Melki Mantarı Yemeği",
+      "aciklama": "Kazdağları'nın nemli orman tabanından toplanan çam melkisinin közlenerek veya soğanla sotelenerek hazırlandığı yöresel bir lezzettir."
+    },
+    {
+      "ad": "Yöresel Keşkek",
+      "aciklama": "Geleneksel köy düğünlerinde ve bayramlarda dövülmüş buğday ile kuzu etinin büyük kazanlarda uzun süre kaynatılıp dövülmesiyle pişirilir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, hem kaplıca kullanımı hem de orman rotalarında doğa gezileri için en uygun dönemdir.",
+    "ulasim_notu": "Çanakkale merkezden ve Biga ilçesinden düzenli karayolu bağlantısı bulunmaktadır. İl merkezine uzaklığı yaklaşık 70 kilometredir.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında çevre köylerden getirilen taze dağ otları, yerel zeytin ürünleri ve süt ürünleri temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çan Çanakkale",
+    "Çan Kaplıcaları",
+    "Bardakçılar Kaplıcası"
+  ]
+}

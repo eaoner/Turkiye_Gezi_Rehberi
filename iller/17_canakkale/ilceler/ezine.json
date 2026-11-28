@@ -1,0 +1,59 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "ilce_adi": "Ezine",
+  "ilce_slug": "ezine",
+  "ilce_qid": "Q16698797",
+  "spot": "Troas bölgesinin kadim mirasını taşıyan Ezine, Alexandria Troas kalıntıları ve geleneksel peynircilik kültürüyle öne çıkan sakin bir Ege ilçesidir.",
+  "genel_bakis": "Çanakkale Boğazı'nın güneyinde, Kazdağları ile Ege Denizi arasında uzanan Ezine ovası, binlerce yıllık yerleşim tarihine tanıklık eden zengin bir coğrafyadadır. Tarih boyunca Troas bölgesinin önemli ticaret ve liman güzergahları üzerinde yer alan ilçe, Helenistik ve Roma dönemlerinin görkemli liman kenti Alexandria Troas'a ev sahipliği yapar. Osmanlı devrinde Karesi Beyliği ve ardından gelen imar hareketleriyle şekillenen yerleşim dokusu, cami ve köprü gibi anıtsal eserlerle tarihi kimliğini korumuştur.\n\nİlçenin verimli tarım havzası ve meraları, Kazdağları'ndan gelen poyraz rüzgarları ve zengin flora sayesinde hayvancılık için elverişli bir zemin sunar. Bu doğal yapı, yörenin simgesi haline gelen tescilli Ezine peynirinin üretim geleneğini besler. Dalyan kıyılarındaki pembe göl ve antik liman kalıntıları ile iç kesimlerdeki termal su kaynakları, bölgenin tarihsel ve coğrafi çeşitliliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Alexandria Troas Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Büyük İskender'in komutanlarından Antigonos Monophthalmos tarafından kurulan ve Roma İmparatorluğu devrinde serbest şehir statüsü kazanan liman kenti, hamam kompleksi ve antik liman mendireği kalıntılarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Alexandria Troas",
+      "wikidata_qid": "Q174780"
+    },
+    {
+      "ad": "Seferşah Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "14. yüzyılda inşa edilen ve Erken Osmanlı mimarisinin tek kubbeli yapı tipini yansıtan cami, moloz taş ve devşirme antik blokların birlikte kullanıldığı cephe örgüsüyle ilçenin en eski anıtlarındandır.",
+      "gorsel_arama_terimi": "Seferşah Camii Ezine",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kestanbol Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Antik çağlardan bu yana kullanılan sıcak su kaynaklarına sahip kaplıca alanı, çevresindeki antik granit sütun ocakları ve termal havuz kalıntılarıyla zengin bir jeolojik mirasa sahiptir.",
+      "gorsel_arama_terimi": "Kestanbol",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dalyan Kalpli Pembe Göl",
+      "kategori": "Doğal Alan",
+      "aciklama": "Alexandria Troas antik limanı yakınında yer alan lagün alanı, yüksek tuz oranı ve mevsimsel alg hareketliliği nedeniyle pembe tonlara bürünen doğal bir kıyı oluşumudur.",
+      "gorsel_arama_terimi": "Alexandria Troas Dalyan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ezine Peyniri",
+      "aciklama": "Kazdağları ve yöre meralarında beslenen koyun, keçi ve inek sütlerinin harmanlanmasıyla elde edilen, deniz tuzuyla salamura edilen coğrafi işaretli olgunlaştırılmış beyaz peynir."
+    },
+    {
+      "ad": "Peynir Helvası",
+      "aciklama": "Tuzsuz taze peynir, un veya irmik, şeker ve yumurta sarısının bakır kazanlarda kavrulmasıyla hazırlanan yöreye has fırınlanmış tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, açık hava arkeolojik alanlarını ve kıyı lagünlerini ılıman hava şartlarında gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Çanakkale il merkezinden güney yönündeki karayolu takip edilerek ilçeye ve köyler üzerinden antik liman kıyılarına ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede kurulan geleneksel pazar yerinde yöre üreticilerinin peynir çeşitleri ve zeytinyağları sergilenir."
+  },
+  "gorsel_arama_terimleri": [
+    "Alexandria Troas",
+    "Seferşah Camii Ezine",
+    "Kestanbol"
+  ]
+}

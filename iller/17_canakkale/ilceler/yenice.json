@@ -1,0 +1,56 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "ilce_adi": "Yenice",
+  "ilce_slug": "yenice",
+  "ilce_qid": "Q2498142",
+  "spot": "Kazdağları ve Agonya Ovası kesişiminde, asırlık ormanları, tarihi ahşap camisi ve verimli tarım topraklarıyla öne çıkan ilçe.",
+  "genel_bakis": "Kazdağları'nın kuzeydoğu eteklerinde, Agonya Ovası'nın verimli toprakları üzerinde yer alan Yenice; kayın, göknar, meşe ve karaçam ormanlarıyla kaplı zengin bir doğaya sahiptir. Antik çağlardan itibaren Marmara ile Ege havzaları arasında doğal bir geçiş güzergâhında bulunan ilçe, bozulmamış tabiatı ve geleneksel köy yerleşimleriyle öne çıkar. Yöredeki zengin orman dokusu ve akarsular, tarih boyunca yerleşimin temel iktisadi ve sosyal karakterini belirlemiştir.\n\nİlçe genelinde yer alan anıtsal ağaçlar ve tarihi yapılar, bölgenin geçmişine ışık tutar. 1335 yılında inşa edilen ahşap çatılı Issız Cuma Camii ve çevresindeki asırlık çınarlar, kültürel peyzajın en belirgin simgelerindendir. Kalkım havzası ve çevresindeki yaylalar doğa yürüyüşü ve açık hava rekreasyonu için elverişli güzergâhlar sunarken; tescilli kapya biberi ve dağ çileği yörenin tarımsal zenginliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Issız Cuma Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1335 yılında inşa edilen cami, çivisiz ahşap geçme tekniği, çevresindeki tarihi haziresi ve asırlık çınar ağaçlarıyla ilçenin en eski mimari anıtlarındandır.",
+      "gorsel_arama_terimi": "Issız Cuma Camii Yenice Çanakkale",
+      "wikidata_qid": "Q134735115"
+    },
+    {
+      "ad": "Yenice Göleti ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumdaki yapay gölet havzası; meşe, kayın ve çam ormanlarıyla çevrili yürüyüş parkurları ve dinlenme alanlarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Yenice Göleti Çanakkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kalkım Beldesi ve Agonya Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kazdağları'nın serin kuzey yamaçlarında uzanan vadi, zengin su kaynakları, meşe ormanları ve çilek tarlalarıyla geleneksel kırsal tarım dokusunu yaşatır.",
+      "gorsel_arama_terimi": "Kalkım Yenice Çanakkale",
+      "wikidata_qid": "Q10775645"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yenice Kapya Biberi",
+      "aciklama": "Agonya Ovası'nın alüvyonlu topraklarında yetiştirilen, etli dokusu, yoğun kırmızı rengi ve tatlı aromasıyla bilinen coğrafi işaret tescilli biberdir."
+    },
+    {
+      "ad": "Agonya Dağ Çileği",
+      "aciklama": "Kazdağları eteklerinde ve Kalkım çevresinde doğal olarak yetişen, küçük taneli ve yüksek aromalı dağ meyvesidir."
+    },
+    {
+      "ad": "Melki Mantarı Yemeği",
+      "aciklama": "İlçenin zengin orman dokusunda sonbahar yağmurları sonrası toplanan çam melkisi mantarının tereyağında sotelenmesiyle hazırlanan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hem ormanların renk değişimi ve doğa yürüyüşleri hem de kapya biberi hasadı için en uygun dönemdir.",
+    "ulasim_notu": "Çanakkale ve Balıkesir üzerinden kara yolu bağlantısıyla ulaşım sağlanmakta olup Çan ve Edremit güzergâhından düzenli yolcu taşımacılığı mevcuttur.",
+    "kulturel_ipucu": "İlçe pazarında sergilenen dağ kekiği, kestane, ceviz ve taze kapya biberi bölgenin köklü tarım kültürünü yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Issız Cuma Camii Yenice",
+    "Yenice Çanakkale orman",
+    "Kalkım Yenice Çanakkale"
+  ]
+}

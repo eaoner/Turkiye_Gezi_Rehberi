@@ -1,0 +1,63 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "ilce_adi": "Lapseki",
+  "ilce_slug": "lapseki",
+  "ilce_qid": "Q49106069",
+  "spot": "Çanakkale Boğazı'nın Marmara girişinde yer alan Lapseki, antik çağlardan bu yana stratejik geçiş konumu, bereketli meyve bahçeleri ve huzurlu sahil dokusuyla öne çıkar.",
+  "genel_bakis": "Çanakkale Boğazı'nın kuzeydoğu ucunda konumlanan Lapseki, antik dönemde Lampsakos adıyla bilinen ve Miletoslu kolonistlerce kurulan köklü bir yerleşim merkezidir. Tarih boyunca deniz ticaret yollarının ve boğaz geçişlerinin kritik bir kavşağı olan ilçe, günümüzde 1915 Çanakkale Köprüsü ile Asya ile Avrupa kıtalarını birbirine bağlayan simgesel bir konuma sahiptir. Marmara Denizi ile boğazın kesiştiği kıyı şeridi boyunca uzanan yerleşim, sakin sahil yürüyüş yolları ve balıkçı barınaklarıyla dingin bir coğrafi kimlik sunar.\n\nİlçenin iç kesimleri, Marmara ikliminin getirdiği yumuşak hava ve bereketli alüvyonlu topraklar sayesinde geniş tarım arazilerine ev sahipliği yapar. Türkiye çapında ün kazanan Lapseki şeftalisi ve kirazı, kırsal kalkınmanın ve yerel kültürün merkezinde yer alır. Erken Osmanlı devrinden kalan Süleyman Paşa Camii gibi tarihi hatıralar, antik Lampsakos sikkelerine konu olan zengin geçmiş ve sahil boyunca uzanan fenerler ilçenin kültürel kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Süleyman Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Orhan Gazi'nin oğlu Rumeli Fatihi Gazi Süleyman Paşa adına 14. yüzyılda inşa edilen yapı, Osmanlı'nın Rumeli'ye geçiş dönemindeki erken mimari izlerini taşır.",
+      "gorsel_arama_terimi": "Lapseki Süleyman Paşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çardak Arıburnu Şehitliği ve Tarihi Alanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çardak beldesinde bulunan anıt alan, Gelibolu Yarımadası ile karşılıklı konumlanan tarihi boğaz savunmasının ve deniz mücadelelerinin anısını yaşatır.",
+      "gorsel_arama_terimi": "Çardak Arıburnu Şehitliği Lapseki",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "1915 Çanakkale Köprüsü Seyir Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Dünyanın en uzun orta açıklıklı asma köprüsü unvanına sahip anıtsal mühendislik yapısını ve Çanakkale Boğazı'nın panoramik manzarasını izleme imkanı sunar.",
+      "gorsel_arama_terimi": "1915 Çanakkale Köprüsü Lapseki",
+      "wikidata_qid": "Q30687483"
+    },
+    {
+      "ad": "Dalyan Parkı ve Kordon Sahili",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Boğaz kıyısı boyunca uzanan yeşil dinlenme alanları, yürüyüş yolları ve deniz feneri çevresindeki açık kamusal alanlarıyla ilçenin ana sahil merkezidir.",
+      "gorsel_arama_terimi": "Lapseki kordon sahili",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Lapseki Şeftalisi",
+      "aciklama": "Mikroklima etkisi ve mineral zengini topraklarda yetişen, yoğun aroması, sulu yapısı ve iriliğiyle bilinen tescilli meyve."
+    },
+    {
+      "ad": "Lapseki Kirazı",
+      "aciklama": "Yaz başlarında hasat edilen, sert etli dokusu ve yüksek şeker oranıyla tanınan yöresel ziraat ürünü."
+    },
+    {
+      "ad": "Boğaz Sardalyası",
+      "aciklama": "Marmara ile Ege arasındaki akıntılı boğaz sularında avlanan, özellikle asma yaprağında pişirilen taze deniz balığı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Meyve bahçelerinin hasat dönemine denk gelen haziran ve eylül ayları arası, hem iklim hem de doğa yürüyüşleri için en uygun zamandır.",
+    "ulasim_notu": "Çanakkale merkezine yaklaşık 35 kilometre mesafede bulunan ilçeye D550 karayolu, 1915 Çanakkale Köprüsü veya feribot seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Her yıl yaz aylarında düzenlenen kiraz ve şeftali hasat etkinlikleri, ilçenin tarımsal üretim kültürünü yakından tanımak için önemli bir fırsattır."
+  },
+  "gorsel_arama_terimleri": [
+    "1915 Canakkale Bridge Lapseki",
+    "Lapseki Süleyman Paşa Camii",
+    "Lapseki sahili Çanakkale"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "ilce_adi": "Gökçeada",
+  "ilce_slug": "gokceada",
+  "ilce_qid": "Q1559296",
+  "spot": "Türkiye'nin en büyük adası olan Gökçeada, zengin su kaynakları, korunan geleneksel Rum köyleri ve organik tarım kültürüyle Ege Denizi'nde özgün bir ada yaşamı barındırır.",
+  "genel_bakis": "Ege Denizi'nin kuzeydoğusunda konumlanan Gökçeada, Türkiye'nin yüzölçümü bakımından en büyük adasıdır. Antik Çağ'da İmroz adıyla bilinen ada; volkanik tepeleri, zeytinlikleri, çam ormanları ve bol tatlı su kaynaklarıyla çevresindeki diğer Ege adalarından belirgin biçimde ayrılır. Adanın tarihi geçmişi Neolitik döneme kadar uzanmakta olup Roma, Bizans ve Osmanlı dönemlerinde kesintisiz iskân görmüştür. Günümüzde sakin şehir (Cittaslow) unvanına sahip olan yerleşim, doğal çevresini koruyan sürdürülebilir tarım uygulamalarıyla öne çıkar.\n\nİç kesimlerde tepelere kurulu Zeytinliköy, Dereköy, Tepeköy ve Bademli gibi tarihi köyler; kesme taş mimarisi, dar sokakları ve anıtsal çınar ağaçlarıyla adanın köklü kültürel mirasını yansıtır. Adanın güney kıyılarında yer alan Aydıncık Koyu ve Tuz Gölü lagünü biyolojik çeşitliliğe ev sahipliği yaparken, kuzey kıyısındaki Sualtı Millî Parkı zengin deniz ekosistemini koruma altında tutar. Yaban keçilerinin dolaştığı tepeleri ve rüzgâr alan geniş sahilleriyle ada, sakin bir coğrafi keşif deneyimi sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zeytinliköy Tarihi Rum Köyü",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Gökçeada'nın en eski yerleşimlerinden biri olan köy; geleneksel taş evleri, dar taş sokakları ve korunmuş mimari dokusuyla adanın kültürel mirasının merkezinde yer alır.",
+      "gorsel_arama_terimi": "Gokceada Zeytinlikoy",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dereköy",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geçmişte adanın en kalabalık yerleşimlerinden biri olan ve iki tepe arasına kurulan köy; çok sayıda taş evi, tarihi çamaşırhaneleri ve kiliseleriyle açık hava müzesi niteliğindedir.",
+      "gorsel_arama_terimi": "Gokceada Derekoy",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gökçeada Tuz Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aydıncık sahilinin hemen gerisinde yer alan lagün gölü, deniz suyu ile beslenen sığ yapısı ve barındırdığı mineral zengini çamuruyla çok sayıda göçmen su kuşuna ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Gokceada Tuz Golu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gökçeada Sualtı Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yıldızkoy ile Yelkenkaya arasında uzanan ve Türkiye'nin ilk sualtı millî parkı olan kıyı şeridi; zengin denizel fauna ve florası ile tüplü ve serbest dalış için koruma altındadır.",
+      "gorsel_arama_terimi": "Gokceada Yildizkoy",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gökçeada Oğlak Eti",
+      "aciklama": "Adanın kekik ve yabani otlarla kaplı dağlık alanlarında serbest otlayan oğlakların etiyle odun ateşinde pişirilen fırın yemeğidir."
+    },
+    {
+      "ad": "Cicirya",
+      "aciklama": "Mayalı yuvarlak hamur tabanı üzerine taze keçi peyniri, nane ve zeytinyağı karışımının eklenmesiyle fırınlanan geleneksel bir Rum pidesidir."
+    },
+    {
+      "ad": "Efibem Kurabiyesi",
+      "aciklama": "Bol badem unu ve tereyağı kullanılarak hazırlanan, pudra şekeriyle sunulan adaya özgü hafif gevrek bir kurabiyedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başları adanın doğal dokusunu ve taş köylerini sakin bir tempoda keşfetmek için en uygun dönemdir.",
+    "ulasim_notu": "Adaya ulaşım Çanakkale Kabatepe Limanı'ndan kalkan düzenli araba vapuru seferleriyle sağlanır; ada içinde araç kullanımı tavsiye edilir.",
+    "kulturel_ipucu": "Tarihi köylerdeki taş sokakların engebeli yapısı nedeniyle yürüyüşe uygun tabanlı ayakkabılar tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gokceada Zeytinlikoy",
+    "Gokceada Derekoy",
+    "Gokceada Tuz Golu"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "ilce_adi": "Çanakkale (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q1967623",
+  "spot": "Çanakkale Boğazı'nın kıyısında yükselen kadim kaleleri, binlerce yıllık Troya mirası ve canlı sahil kordonuyla Çanakkale Merkez, tarihin seyrini değiştiren bir coğrafyayı kucaklar.",
+  "genel_bakis": "Çanakkale Boğazı'nın daraldığı stratejik noktada kurulan Çanakkale Merkez, Asya ile Avrupa kıtaları arasındaki tarihi geçiş güzergâhının kalbinde yer alır. Fatih Sultan Mehmet döneminde boğaz savunması amacıyla inşa edilen Çimenlik Kalesi çevresinde şekillenen yerleşim, asırlar boyunca deniz ticaretinin ve askeri stratejinin kilit noktası olmuştur. Kent merkezindeki Saat Kulesi, Aynalı Çarşı ve kordon boyu, kentin zengin sivil mimarisini ve canlı liman kültürünü yansıtır.\n\nİlçe sınırları içerisinde yer alan ve UNESCO Dünya Mirası Listesi'nde bulunan Troya Antik Kenti ile ödüllü Troya Müzesi, Homeros'un İlyada Destanı'na konu olan binlerce yıllık katmanları gözler önüne serer. Çanakkale Boğazı'ndan esen serin rüzgârların şekillendirdiği sahil şeridi, feribot iskeleleri ve geniş meydanlar, tarihsel derinliği gündelik hayatın dingin akışıyla buluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çimenlik Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fatih Sultan Mehmet tarafından 1462 yılında Boğaz güvenliğini sağlamak amacıyla inşa ettirilen kale, bünyesindeki askeri deniz müzesi, tarihi toplar ve avlusundaki tabyalarla boğazın savunma tarihini belgeler.",
+      "gorsel_arama_terimi": "Çimenlik Kalesi Çanakkale",
+      "wikidata_qid": "Q5100067"
+    },
+    {
+      "ad": "Troya Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Tevfikiye köyü yakınlarında yer alan ve UNESCO Dünya Mirası Listesi'nde bulunan antik yerleşim, dokuz farklı arkeolojik katmanı ve binlerce yıllık savunma surlarıyla destanlara konu olan Troya efsanesinin somut izlerini sunar.",
+      "gorsel_arama_terimi": "Troy archaeological site Turkey",
+      "wikidata_qid": "Q22647"
+    },
+    {
+      "ad": "Troya Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Troya Antik Kenti girişinde yükselen çağdaş mimariye sahip müze, Troas bölgesinden çıkarılan heykeller, lahitler, altın takılar ve gündelik kullanım eşyalarını tematik bölümlerle sergiler.",
+      "gorsel_arama_terimi": "Museum of Troy Canakkale",
+      "wikidata_qid": "Q65219967"
+    },
+    {
+      "ad": "Aynalı Çarşı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1889 yılında inşa edilen ve türkülere konu olan tarihi kapalı çarşı, kemerli giriş kapısı, kırmızı tuğla tonozları ve geleneksel el sanatları dükkânlarıyla kentin ticaret geleneğini yaşatır.",
+      "gorsel_arama_terimi": "Aynalı Çarşı Çanakkale",
+      "wikidata_qid": "Q4831610"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Peynir Helvası",
+      "aciklama": "Tuzsuz taze koyun peyniri, irmik veya un, şeker ve yumurta sarısının fırınlanmasıyla ya da tencerede kavrulmasıyla hazırlanan yöreye özgü geleneksel tatlı."
+    },
+    {
+      "ad": "Sardalya Buğulama",
+      "aciklama": "Çanakkale Boğazı'ndan avlanan taze sardalyaların asma yaprağı, domates, zeytinyağı ve taze baharatlar eşliğinde ağır ateşte pişirilmesiyle yapılan deniz ürünü yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Boğaz esintilerinin ılıman seyrettiği ilkbahar ve sonbahar ayları açık hava yürüyüşleri ile antik alan gezileri için en verimli dönemdir.",
+    "ulasim_notu": "İlçe merkezine şehirlerarası otobüs hatları, kordon kıyısındaki feribot iskelesi ve Çanakkale Havalimanı üzerinden kara, deniz ve hava yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi kordon boyunda yürüyüş yaparken Truva filmi için hazırlanan ahşap at maketi ve kıyı boyunca yer alan deniz fenerleri görülebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Cimenlik Castle Canakkale",
+    "Troy ancient city ruins Turkey",
+    "Museum of Troy Tevfikiye Canakkale",
+    "Canakkale Clock Tower Kordon"
+  ]
+}

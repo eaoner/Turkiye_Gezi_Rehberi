@@ -1,0 +1,60 @@
+{
+  "plaka": "17",
+  "il_adi": "Çanakkale",
+  "ilce_adi": "Gelibolu",
+  "ilce_slug": "gelibolu",
+  "ilce_qid": "Q1966963",
+  "spot": "Çanakkale Boğazı ile Saros Körfezi arasında uzanan Gelibolu, denizcilik tarihi, Osmanlı anıtları ve kıyı kimliğiyle öne çıkan köklü bir yerleşimdir.",
+  "genel_bakis": "Gelibolu Yarımadası'nın kuzeydoğusunda, Marmara Denizi'nin Çanakkale Boğazı'na bağlandığı stratejik boğaz girişinde konumlanan ilçe, Antik Çağ'dan bu yana deniz ticaretinin ve askeri harekatların kilit noktalarından biri olmuştur. Kaptan-ı Deryaların idare merkezi ve Osmanlı donanmasının Akdeniz seferlerindeki ilk büyük tersanesi olan Gelibolu Tersanesi, ilçenin kimliğini asırlar boyunca şekillendirmiştir. İç limanı çevreleyen kadim kale burçları, dar sokakları ve tarihi dokusu, ilçeye denizle bütünleşen dingin bir sahil kenti hüviyeti kazandırır.\n\nİlçe merkezi; Piri Reis gibi dünya haritacılık tarihine geçmiş denizcilerin mirasını yaşatan kulesi, Hallâc-ı Mansûr makamı ve Namık Kemal'in anıt mezarıyla zengin bir kültürel derinliğe sahiptir. Boğazın girişindeki feneri, kıyı boyunca uzanan balıkçı barınakları ve Saros Körfezi'ne bakan sakin koyları, Gelibolu'yu bölge coğrafyasının en karakteristik duraklarından biri yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gelibolu Kalesi ve Piri Reis Müzesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bizans İmparatoru I. Justinianos döneminde inşa edilen ve Osmanlılar tarafından genişletilen kale, günümüzde Piri Reis anısına düzenlenen sergileme alanına ve boğaz manzarasına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Gelibolu Kalesi Piri Reis Müzesi",
+      "wikidata_qid": "Q116983020"
+    },
+    {
+      "ad": "Tarihi Su Minberi ve Gelibolu Mevlevihanesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "17. yüzyıl başında Ağazade Mehmed Dede tarafından kurulan yapı, geniş semahanesi ve plan şemasıyla dünyanın en büyük Mevlevihanelerinden biri olarak kabul edilir.",
+      "gorsel_arama_terimi": "Gelibolu Mevlevihanesi",
+      "wikidata_qid": "Q16954203"
+    },
+    {
+      "ad": "Gelibolu Feneri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1856 yılında Fransızlar tarafından inşa edilen ve Çanakkale Boğazı girişini aydınlatan tarihi deniz feneri, yüksek falezlerin üzerinde boğaz seyrine imkan tanır.",
+      "gorsel_arama_terimi": "Gelibolu Feneri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çimpe Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı Devleti'nin Rumeli yakasında 1354 yılında ele geçirdiği ilk askeri üs olan kale, Balkan fetihlerinin başlangıç noktası olarak tarihi bir öneme sahiptir.",
+      "gorsel_arama_terimi": "Çimpe Kalesi",
+      "wikidata_qid": "Q8077864"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gelibolu Peynir Helvası",
+      "aciklama": "Tuzsuz taze peynir, un, şeker ve tereyağının fırınlanmasıyla hazırlanan, hafif kıvamlı geleneksel tatlı."
+    },
+    {
+      "ad": "Sardalya Konservesi ve Tuzlama",
+      "aciklama": "Çanakkale Boğazı ve Saros Körfezi'nden avlanan yağlı sardalyaların tuzlanması veya asma yaprağında pişirilmesiyle yapılan deniz ürünü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, boğaz rüzgarlarının ılıman seyrettiği ve tarihi yapıların rahatça gezilebildiği en elverişli dönemdir.",
+    "ulasim_notu": "İlçe merkezine kara yoluyla Tekirdağ-Keşan güzergahından veya Lapseki-Gelibolu feribot hattı ile 1915 Çanakkale Köprüsü üzerinden ulaşılabilir.",
+    "kulturel_ipucu": "İç liman çevresindeki tarihi sokaklarda denizcilik geçmişinin izlerini sürebilir, Piri Reis mirasını anlatan kitabeleri inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Gelibolu Kalesi",
+    "Gelibolu Mevlevihanesi",
+    "Gelibolu Feneri",
+    "Gelibolu liman"
+  ]
+}

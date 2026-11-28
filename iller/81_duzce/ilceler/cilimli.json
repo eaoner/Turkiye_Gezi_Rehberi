@@ -1,0 +1,63 @@
+{
+  "plaka": "81",
+  "il_adi": "Düzce",
+  "ilce_adi": "Çilimli",
+  "ilce_slug": "cilimli",
+  "ilce_qid": "Q117374142",
+  "spot": "Düzce Ovası'nın kuzey eteklerinde uzanan geniş fındık bahçeleri, Osmanlı dönemi dini mirası ve kırsal ahşap mimarisiyle öne çıkan ilçe.",
+  "genel_bakis": "Çilimli, Düzce Ovası'nın verimli alüvyon toprakları ile kuzeydeki Kaplandede Dağı etekleri arasında kurulmuş bir yerleşimdir. İlçe coğrafyası, eğimli yamaçlar boyunca basamaklanan fındık plantasyonları, dere yatakları ve gür orman örtüsüyle şekillenir. Bölgedeki iskân izleri Osmanlı dönemine kadar uzanmakta olup kırsal yerleşim dokusu geleneksel Karadeniz kırsal mimarisinin çizgilerini barındırır.\n\nİlçenin manevi ve kültürel kimliği, 16. yüzyılda bölgeye yerleşen ilim insanlarının bıraktığı yapılar ve köylerdeki tarihi ibadethaneler çevresinde gelişmiştir. Akarsu vadileri boyunca uzanan patikalar, meşe ve gürgen ormanları ile zengin yerel tarım kültürü, Çilimli'yi Batı Karadeniz'in huzurlu kırsal odaklarından biri kılmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aliyyü'l-Müslahiddin Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yukarıkaraköy Köyü'nde yer alan türbe, 16. yüzyılda bölgede müderrislik yapmış olan İslam âlimi Aliyyü'l-Müslahiddin ve aile fertlerine aittir. Yörenin en eski ve saygın inanç merkezleri arasında bulunmaktadır.",
+      "gorsel_arama_terimi": "Aliyyül Muslihiddin Türbesi Çilimli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yenivakıf Köyü Tarihi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel ahşap bindirme mimarisi ve tavan işçiliğiyle dikkat çeken tarihi cami, bölgenin kırsal ahşap sanatını günümüze taşıyan önemli tescilli yapılarındandır.",
+      "gorsel_arama_terimi": "Yenivakıf Köyü Camii Çilimli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tepeköy Tarihi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çilimli'ye hâkim yamaçlarda yer alan Tepeköy sınırlarında bulunan cami, özgün taş kaidesi ve iç mekânındaki ahşap süslemeleriyle bölgenin kırsal ibadet mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Tepeköy Camii Çilimli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kaplandede Dağı Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin kuzey sınırında yükselen dağ silsilesi, geniş kayın ve kestane ormanları, zengin bitki örtüsü ve ova manzarasını sunan seyir noktalarıyla yürüyüş rotaları barındırır.",
+      "gorsel_arama_terimi": "Kaplandede Düzce",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çilimli Gözlemesi",
+      "aciklama": "İnce açılmış yufka içine ceviz ve fındık harcı yerleştirilerek kendine has sekiz biçiminde katlanıp sac üzerinde pişirilen coğrafi işaretli geleneksel börek."
+    },
+    {
+      "ad": "Çerkez Tavuğu",
+      "aciklama": "Haşlanmış tavuk etinin dövülmüş ceviz içi, sarımsak ve baharatlı ekmek harcıyla yoğrulup kırmızı biberli yağ ile servis edildiği yöresel meze."
+    },
+    {
+      "ad": "Haluj",
+      "aciklama": "İnce hamur içerisine patates veya baharatlı taze peynir doldurularak haşlanan ve üzerine tereyağı gezdirilerek sunulan geleneksel Kafkas hamur yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman yürüyüşleri ve yayla yolları için mayıs ayından ekim ayı sonuna kadar olan dönem uygundur.",
+    "ulasim_notu": "Düzce il merkezine 15 kilometre mesafede bulunan ilçeye şehir merkezinden kalkan minibüslerle kısa sürede ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede Kafkas ve Karadeniz göçmenlerinin bir arada yaşamasından kaynaklanan zengin bir mutfak ve el sanatları kültürü korunmaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Aliyyül Muslihiddin Türbesi Çilimli",
+    "Çilimli Düzce fındık",
+    "Kaplandede Düzce"
+  ]
+}

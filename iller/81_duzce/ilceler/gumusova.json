@@ -1,0 +1,62 @@
+{
+  "plaka": "81",
+  "il_adi": "Düzce",
+  "ilce_adi": "Gümüşova",
+  "ilce_slug": "gumusova",
+  "ilce_qid": "Q117421718",
+  "spot": "Melen Çayı havzasının batı ucunda konumlanan Gümüşova, fındık bahçeleriyle kaplı tepeleri, geleneksel köy yerleşimleri, yaylaları ve tescilli tarihi köprüleriyle sakin bir rota oluşturur.",
+  "genel_bakis": "Düzce Ovası'nın batı kapısı niteliğindeki Gümüşova, Karadeniz Bölgesi ile Marmara geçiş kuşağının kesişim noktasında, bereketli tarım arazileri ve ormanlık yükseltilerle çevrilidir. Tarihi kökenleri 1321 yılında Osmanlı uç beylerinden Konuralp Gazi tarafından fethedilmesine kadar uzanan ilçe, Osmanlı döneminde askeri birliklerin hayvan barınma ve konaklama merkezi işlevi görmesi dolayısıyla uzun yıllar Kışla adıyla anılmıştır. Günümüzde verimli fındık tarımı, elverişli coğrafyası ve Melen havzasıyla bütünleşen akarsu kolları ilçenin temel kırsal karakterini belirler.\n\nİlçe coğrafyası ova tabanından ormanlık yükseltilere ve yüksek yaylalara doğru kademeli olarak yükselir. Güneye doğru uzanan Pazarcık Yaylası ve dere yataklarının çevrelediği mesire sahaları doğa yürüyüşleri, çadır kampı ve kırsal peyzaj gözlemleri için uygun parkurlar sunar. Selamlar Köyü'nün tarihi tanıklıkları ve akarsu kolları üzerindeki tescilli cumhuriyet dönemi mühendislik mirası köprüler, Gümüşova'nın kültürel dokusunu zenginleştiren diğer önemli öğelerdir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pazarcık Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gümüşova'nın güney yamaçlarında yer alan yayla, zengin gürgen ve kayın ormanlarıyla çevrili geniş çayırları ve serin havasıyla doğa yürüyüşü ve kampçılık için elverişli bir zemin sunar.",
+      "gorsel_arama_terimi": "Pazarcik Yaylasi Duzce",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çaybükü Tarihi Kemer Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Melen havzası akarsu kolları üzerinde Çaybükü ile Adaköy arasında ulaşımı sağlayan tescilli kemer köprü, dönemin betonarme ve kemer mimarisini yansıtan önemli bir mühendislik mirasıdır.",
+      "gorsel_arama_terimi": "Caybuku tarihi koprusu Duzce",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dereköy Mesire Alanı ve Doğa Parkuru",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gümüşova ormanlarının ve dere yatağının kesişiminde yer alan alan, asırlık ağaçlar gölgesinde günübirlik dinlenme, açık hava sporları ve bisiklet rotaları sağlar.",
+      "gorsel_arama_terimi": "Derekoy mesire alani Gumusova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Selamlar Köyü Tarihi Çeşmesi ve Anı Parkı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Mustafa Kemal Atatürk'ün 1934 yılındaki yurt gezisi sırasında konakladığı tarihi göçmen köyünde yer alan çeşme ve anı alanı, yerel cumhuriyet hafızasını canlı tutar.",
+      "gorsel_arama_terimi": "Selamlar koyu Gumusova Duzce",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Melengücceği Tatlısı",
+      "aciklama": "İnce açılmış yufkaların ceviz ve fındık içiyle sarılıp manda kaymağı eşliğinde fırınlanması ve şerbetlenmesiyle hazırlanan geleneksel bir tatlıdır."
+    },
+    {
+      "ad": "Kaldırık Kavurması",
+      "aciklama": "Gümüşova bahçeleri ve fındıklık diplerinden ilkbaharda toplanan hodan (kaldırık) saplarının soğan ve mısır unuyla kavrulmasıyla yapılan yöresel bir yemektir."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Su değirmenlerinde taşla öğütülen yerli sarı mısır unundan hazırlanan ve taş fırınlarda nar gibi pişirilen geleneksel bir Karadeniz ekmeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Pazarcık Yaylası ve doğa parkurlarını ziyaret etmek, vadilerde yürüyüş yapmak ve fındık bahçelerinin yeşillendiği doğayı görmek için mayıs ile ekim ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Düzce il merkezine 22 kilometre, D100 karayoluna ise doğrudan komşu mesafede bulunan Gümüşova'ya il ve ilçe merkezlerinden hareket eden toplu taşıma araçlarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Selamlar Köyü'nde geleneksel hale gelen 18 Temmuz Atatürk'ü anma ve ayran ikramı buluşmalarına denk gelinerek yerel göçmen kültürü yakından gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gumusova Duzce findik bahceleri",
+    "Pazarcik Yaylasi Duzce orman"
+  ]
+}

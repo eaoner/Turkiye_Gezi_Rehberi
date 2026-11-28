@@ -1,0 +1,63 @@
+{
+  "plaka": "81",
+  "il_adi": "Düzce",
+  "ilce_adi": "Gölyaka",
+  "ilce_slug": "golyaka",
+  "ilce_qid": "Q117421723",
+  "spot": "Efteni Gölü sulak alanı, Güzeldere Şelalesi ve yüksek rakımlı yaylalarıyla zengin bir doğal koruma ve doğa yürüyüşü rotasıdır.",
+  "genel_bakis": "Düzce Ovası'nın güneybatı kesiminde, Elmacık Dağları'nın kuzey yamaçlarına yaslanan Gölyaka, zengin su kaynakları ve yoğun orman dokusuyla öne çıkar. Efteni Gölü sulak alanının kıyısında kurulan ilçe, göçmen kuşların mola noktası olan koruma sahaları ve vadilerden dökülen şelaleleriyle ekolojik çeşitlilik sunar. Orman içi dereler ve doğal su havzaları, bölgenin tarih boyunca tarım ve hayvancılık ekseninde gelişen kırsal yaşamını şekillendirmiştir.\n\nYüksek kesimlerde yer alan Pürenli, Balıklı ve Kardüz gibi geniş yaylalar, geleneksel ahşap mimarili yayla evleri ve köknar ormanlarıyla çevrilidir. Düzce'nin kültürel mozaiğini yansıtan ilçe mutfağında Kafkas ve Karadeniz göçmenlerinin zengin hamur işleri ile mısır ve süt ürünleri belirleyicidir. Gölyaka, zengin flora varlığı, dağ yürüyüşü parkurları ve korunan yaban hayatı sahalarıyla doğa odaklı geziler için özgün bir coğrafyadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Güzeldere Şelalesi Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bıçkı Deresi üzerinde yaklaşık 135 metre yükseklikten kademeli olarak dökülen şelale, gürgen ve kayın ormanlarıyla çevrili derin bir vadide yer alır.",
+      "gorsel_arama_terimi": "Güzeldere Şelalesi",
+      "wikidata_qid": "Q6018176"
+    },
+    {
+      "ad": "Efteni Gölü Yaban Hayatı Geliştirme Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Göçmen kuşların önemli duraklama ve kuluçka alanlarından biri olan tatlı su gölü ve sazlık havzası, zengin su kuşu çeşitliliğine ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Efteni Gölü",
+      "wikidata_qid": "Q6026938"
+    },
+    {
+      "ad": "Pürenli Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Elmacık Dağları'nın yüksek kesimlerinde yer alan yayla, ortasındaki küçük su göleti, köknar ve sarıçam ormanları ile geleneksel ahşap yayla evlerine sahiptir.",
+      "gorsel_arama_terimi": "Pürenli Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kardüz Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bölgenin en yüksek noktalarından birinde yer alan geniş plato, zengin dağ çayırları ve kış sporları potansiyeliyle bilinen orman içi bir yükseltidir.",
+      "gorsel_arama_terimi": "Kardüz Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Haluj",
+      "aciklama": "İnce açılan hamurun içine patates veya baharatlı Kafkas peyniri konularak haşlanan, üzerine eritilmiş tereyağı gezdirilerek servis edilen geleneksel hamur aşıdır."
+    },
+    {
+      "ad": "Kaldırık Dolması",
+      "aciklama": "Erken ilkbaharda orman altlarından toplanan hodan yapraklarının mısır unu, soğan ve sarımsaklı harçla sarılıp pişirilmesiyle yapılan yöresel yemektir."
+    },
+    {
+      "ad": "Çerkez Tavuğu",
+      "aciklama": "Didilmiş tavuk etinin ceviz içi, sarımsak ve baharatlı ekmek harcıyla yoğrulup kırmızı biberli yağla sunulduğu meze ve yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Güzeldere Şelalesi ve sulak alan gözlemi için mayıs-ekim ayları, yayla yürüyüşleri için ise yaz dönemi idealdir.",
+    "ulasim_notu": "Düzce kent merkezinden Gölyaka'ya karayolu ile yaklaşık yirmi dakikada, yaylalara ise stabilize dağ yollarıyla ulaşılır.",
+    "kulturel_ipucu": "Yayla ziyaretlerinde ahşap mimarili yayla evleri korunmalı, sulak alan çevresinde yaban hayatının sessizliği gözetilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Güzeldere Şelalesi",
+    "Efteni Gölü",
+    "Pürenli Yaylası"
+  ]
+}

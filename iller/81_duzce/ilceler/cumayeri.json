@@ -1,0 +1,55 @@
+{
+  "plaka": "81",
+  "il_adi": "Düzce",
+  "ilce_adi": "Cumayeri",
+  "ilce_slug": "cumayeri",
+  "ilce_qid": "Q117354752",
+  "spot": "Melen Çayı'nın coşkulu akıntısıyla şekillenen Cumayeri, Karadeniz ardı vadilerindeki su sporları rotaları, yemyeşil fındık bahçeleri ve tarihi değirmenleriyle öne çıkar.",
+  "genel_bakis": "Düzce Ovası'nın batı ucunda, Melen Çayı vadisi boyunca uzanan Cumayeri, zengin su kaynakları ve dağ eteklerine yayılan tarım alanlarıyla Karadeniz geçiş kuşağının karakteristik yapısını yansıtır. Bölgedeki Melen havzası, özellikle ilkbahar aylarında yükselen debisiyle Türkiye'nin önemli akarsu sporu merkezleri arasında yer alır. İlçe merkezini çevreleyen verimli fındık bahçeleri ve kızılağaç ormanları, vadi tabanından yukarı doğru uzanarak zengin bir kırsal peyzaj sunar.\n\nİlçe genelindeki yerleşim dokusu, asırlık ahşap ambarlar, su değirmenleri ve geleneksel köy mimarisi örnekleriyle dikkat çeker. Melen Kanyonu çevresinde uzanan patikalar yürüyüş ve doğa gözlemi için zengin olanaklar sağlarken, Harmankaya ve çevre köylerdeki kültürel miras izleri ilçenin geçmişten bugüne uzanan üretim kültürünü gözler önüne serer.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Melen Çayı ve Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin içinden geçen ve debisiyle rafting sporu için ideal bir zemin sunan Melen Çayı, sarp vadi yamaçları ve kıyı bitki örtüsüyle doğa sporcularının uğrak noktasıdır.",
+      "gorsel_arama_terimi": "Melen Cayi rafting Duzce",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Harmankaya Köyü Su Değirmeni",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Melen Havzası su kaynakları üzerinde inşa edilmiş tarihi ahşap su değirmeni, geleneksel un öğütme kültürünü ve kırsal zanaat mirasını günümüze taşır.",
+      "gorsel_arama_terimi": "Cumayeri su degirmeni",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Subaşı Köyü Doğa Rotası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Cumayeri sırtlarından vadiye bakan seyir noktalarına ve fındık bahçeleri arasına kurulu patikalara sahip kırsal yürüyüş rotasıdır.",
+      "gorsel_arama_terimi": "Cumayeri Subasi koyu manzarasi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Melengücceği Tatlısı",
+      "aciklama": "Geleneksel mandacılık kültürünün bir parçası olarak manda kaymağı ve ceviz dolgusuyla hazırlanan, şerbetle sunulan tarihi bir hamur tatlısıdır."
+    },
+    {
+      "ad": "Kaldırık Otu Kavurması",
+      "aciklama": "İlkbahar aylarında orman altı ve bahçe kenarlarından toplanan taze kaldırık otunun mısır unu ve soğan eşliğinde sotelenmesiyle hazırlanır."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Yörenin geleneksel su değirmenlerinde öğütülen mısır unu ile fırınlanan, kırsal sofraların vazgeçilmez temel ekmeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Melen Çayı'nda su sporları ve vadi yürüyüşleri için su debisinin yükseldiği nisan ve mayıs ayları ile doğanın yeşerdiği erken yaz dönemi en elverişli zamanlardır.",
+    "ulasim_notu": "Düzce il merkezine yaklaşık 25 kilometre mesafede bulunan ilçeye D100 karayolu ve bağlantı yolları üzerinden düzenli minibüs seferleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Fındık hasadı dönemi olan ağustos ve eylül aylarında kırsal mahallelerdeki imece usulü toplama ve kurutma geleneklerine tanıklık edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Melen Cayi Duzce",
+    "Cumayeri rafting Melen"
+  ]
+}

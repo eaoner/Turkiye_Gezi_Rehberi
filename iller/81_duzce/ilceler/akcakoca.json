@@ -1,0 +1,64 @@
+{
+  "plaka": "81",
+  "il_adi": "Düzce",
+  "ilce_adi": "Akçakoca",
+  "ilce_slug": "akcakoca",
+  "ilce_qid": "Q117354824",
+  "spot": "Batı Karadeniz'in kıyı hattında yükselen Ceneviz Kalesi, fındık bahçeleriyle çevrili vadileri ve özgün sivil mimarisiyle öne çıkan sahil ilçesi.",
+  "genel_bakis": "Akçakoca, Karadeniz kıyı şeridinde yer alan konumu ve fındık bahçeleriyle kaplı engebeli arazisiyle Düzce'nin denize açılan kapısıdır. Tarih boyunca deniz ticaret yollarının üzerinde konumlanmış olan ilçe, Antik Çağ'dan itibaren liman işlevi görmüş; Roma, Bizans ve Ceneviz dönemlerinde tahkim edilerek önemini korumuştur. İlçe merkezindeki özgün mahalle dokusunda geleneksel ahşap karkas Karadeniz mimarisinin örnekleri izlenebilir.\n\nİlçenin kıyı kuşağı boyunca uzanan falezler, doğal kumsallar ve dik yamaçlar, iç kesimlerde yerini zengin kayın ve kestane ormanlarına bırakır. Kırsal yerleşimlerde korunmuş çantı tekniğindeki ahşap camiler ve kanyon tabanlarından yükselen mağara oluşumları, Akçakoca'nın kültürel ve coğrafi çeşitliliğini tamamlayan temel unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Akçakoca Ceneviz Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Denize hâkim yüksek bir burun üzerinde yükselen kale, Ceneviz ticaret kolonisi döneminde inşa edilmiş ve kıyı savunmasında kullanılmıştır. Sur duvarları ve seyir terasıyla bölgenin en belirgin anıtsal savunma yapısıdır.",
+      "gorsel_arama_terimi": "Akçakoca Ceneviz Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Fakıllı Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fakıllı Köyü sınırlarında bulunan mağara, damlataş oluşumları, sarkıt ve dikitleriyle zengin jeolojik detaylar barındırır. Galeri hatları doğal aydınlatma ve yürüyüş parkuruyla ziyaret edilebilen bir karstik boşluktur.",
+      "gorsel_arama_terimi": "Fakıllı Mağarası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hemşin Köyü Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çantı tekniğiyle çivi kullanılmadan birbirine geçme kütüklerle inşa edilen tarihi ahşap cami, Osmanlı dönemi kırsal mimarisinin bölgedeki yetkin ahşap işçiliğini ve tavan süslemelerini günümüze taşır.",
+      "gorsel_arama_terimi": "Hemşin Köyü Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aktaş Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aktaş Köyü yakınlarındaki vadi tabanında yer alan şelale, kayın ve kestane ağaçları arasından dökülür. Vadi boyunca uzanan yürüyüş patikası zengin dere tabanı florasıyla çevrilidir.",
+      "gorsel_arama_terimi": "Aktaş Şelalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Melengücceği Tatlısı",
+      "aciklama": "İnce açılmış yufkaların manda kaymağı ve fındık içiyle buluşturularak şerbetlenmesiyle hazırlanan, bölgeye özgü tescilli bir geleneksel tatlı."
+    },
+    {
+      "ad": "Akçakoca Fındığı",
+      "aciklama": "Kıyı şeridinin ılıman mikroikliminde yetişen, yüksek yağ oranı ve dolgun iç yapısıyla tanınan yerel tarım ürünü."
+    },
+    {
+      "ad": "Kaldırık Otu Kavurması",
+      "aciklama": "İlkbahar aylarında nemli orman altlarından toplanan yerel hodan bitkisinin sap ve yapraklarının soğanla sotelenmesiyle yapılan yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı şeridi ve doğa yürüyüşleri için mayıs sonundan eylül sonuna kadar olan dönem elverişlidir.",
+    "ulasim_notu": "Düzce il merkezine yaklaşık 37 kilometre uzaklıktaki ilçeye D-655 kara yolu üzerinden düzenli minibüs ve otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Yörede fındık hasadı ağustos ve eylül aylarında gerçekleştirilir; bu dönemde kırsal yerleşimlerde yoğun bir imece ve kurutma mesaisi yaşanır."
+  },
+  "gorsel_arama_terimleri": [
+    "Akçakoca Ceneviz Kalesi",
+    "Fakıllı Mağarası",
+    "Hemşin Köyü Camii",
+    "Akçakoca sahil"
+  ]
+}

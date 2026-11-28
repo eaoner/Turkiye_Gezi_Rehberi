@@ -1,0 +1,68 @@
+{
+  "plaka": "81",
+  "il_adi": "Düzce",
+  "ilce_adi": "Düzce (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2313103",
+  "spot": "Batı Karadeniz'in bereketli ovasında yükselen Düzce Merkez, Prusias ad Hypium Antik Kenti'nin köklü mirasını gür ormanlar ve zengin su kaynaklarıyla buluşturur.",
+  "genel_bakis": "Düzce Merkez ilçesi, bereketli Düzce Ovası üzerine kurulu coğrafyası ve Antik Çağ'dan günümüze uzanan yerleşim katmanlarıyla Karadeniz ile İç Anadolu geçiş kuşağının önemli kavşaklarından biridir. Bölgenin en eski kentsel çekirdeğini oluşturan Konuralp mevkisi, Helenistik ve Roma dönemlerinde Prusias ad Hypium adıyla anılmış ve günümüze dek ayakta kalan anıtsal tiyatrosu, su kemerleri ve sur kalıntılarıyla bölgenin arkeolojik omurgasını şekillendirmiştir. Asena Vadisi ve çevresindeki akarsularla beslenen ova tabanı, tarih boyunca stratejik bir tarım ve ticaret havzası niteliği taşımıştır.\n\nİlçe toprakları düzlük yerleşim merkezinden güneye ve doğuya doğru uzanan zengin bitki örtüsü ve ormanlık yükseltilerle çevrilidir. Aydınpınar ve Samandere gibi doğal su çıkışları ile gür gürgen, kayın ve kestane toplulukları, yerleşimin çevresinde geniş doğal ekosistemler oluşturur. Kafkas ve Balkan göçlerinin şekillendirdiği çok katmanlı toplumsal yapı, ilçenin mutfak kültürüne ve zanaat geleneklerine doğrudan yansırken Konuralp çeltik tarlalarında asırlardır yetiştirilen yerel tohumlar ovanın kadim tarımsal kimliğini canlı tutar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Prusias ad Hypium Antik Tiyatrosu",
+      "kategori": "Antik Kent",
+      "aciklama": "Halk arasında Kırk Basamaklar olarak bilinen yapı, MÖ 3. yüzyıldan itibaren iskân edilen kentin Roma devri ihtişamını yansıtır. Yamaca yaslanan caveası ve sahne kalıntıları günümüze iyi korunarak ulaşmıştır.",
+      "gorsel_arama_terimi": "Prusias ad Hypium theatre",
+      "wikidata_qid": "Q7253163"
+    },
+    {
+      "ad": "Konuralp Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Bölgedeki kazılarda açığa çıkarılan Roma ve Bizans dönemi mermer heykellerini, lahitleri, sikkeleri ve etnografik buluntuları bir araya getiren müze, Konuralp yerleşiminin kalbinde yer alır.",
+      "gorsel_arama_terimi": "Konuralp Museum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aydınpınar Şelaleleri Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Düzce ilçe merkezine yakın mesafedeki vadide art arda dökülen şelalelerden oluşan alan, gürgen ve meşe ormanları arasındaki yürüyüş patikalarıyla zengin bir doğal mola noktasıdır.",
+      "gorsel_arama_terimi": "Aydınpınar Şelalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Samandere Şelalesi Tabiat Anıtı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Uğursuyu çayı üzerinde derin bir çavlan ve dev kazanı oluşturan şelale, heybetli kaya kanyonları ve anıt ağaçlarla çevrili koruma altındaki bir tabiat sahasıdır.",
+      "gorsel_arama_terimi": "Samandere Şelalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Konuralp Pirinci",
+      "aciklama": "Tarihi Roma dönemine dayanan ve Osmanlı saray mutfağında da tercih edilen, Konuralp ovasının akarsularıyla sulanan dolgun taneli tescilli pirinç çeşididir."
+    },
+    {
+      "ad": "Çerkez Tavuğu",
+      "aciklama": "Didiklenmiş tavuk eti, dövülmüş ceviz içi, sarımsak ve özel baharatlı tereyağı sosuyla hazırlanan soğuk meze ve ana yemek klasiğidir."
+    },
+    {
+      "ad": "Haluj",
+      "aciklama": "İnce açılmış mayasız hamurun içine patates veya Çerkez peyniri harcı konularak haşlanan ve üzerine tereyağlı pul biber gezdirilen geleneksel hamur aşıdır."
+    },
+    {
+      "ad": "Kaldırık Dolması",
+      "aciklama": "Bölge dağlarında doğal olarak yetişen hodan (kaldırık) yapraklarının mısır unu ve soğanlı harçla sarılıp tencerede pişirilmesiyle yapılan yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; vadilerdeki su debisinin yüksek, hava sıcaklığının yürüyüşe elverişli olduğu en dengeli dönemdir.",
+    "ulasim_notu": "D-100 ve Anadolu Otoyolu doğrudan ilçeden geçer; Konuralp antik kenti ve şelalelere merkezden asfalt bağlantı yollarıyla ulaşılır.",
+    "kulturel_ipucu": "Konuralp mevkisinde salı günleri kurulan üretici tezgâhlarında yerel pirinç ve taze dağ otları temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Prusias ad Hypium",
+    "Konuralp Müzesi",
+    "Aydınpınar Şelalesi",
+    "Samandere Şelalesi"
+  ]
+}

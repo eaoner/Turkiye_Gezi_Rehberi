@@ -1,0 +1,63 @@
+{
+  "plaka": "81",
+  "il_adi": "Düzce",
+  "ilce_adi": "Yığılca",
+  "ilce_slug": "yigilca",
+  "ilce_qid": "Q117421786",
+  "spot": "Zengin kestane ormanları, derin mağara oluşumları ve Melen Çayı havzasındaki kanyonlarıyla Batı Karadeniz'in bakir doğa coğrafyası.",
+  "genel_bakis": "Düzce'nin kuzeydoğusunda, Karadeniz ardı dağlık kütlelerin derin vadilerle yarıldığı engebeli bir topoğrafyada kurulan Yığılca, yüksek orman örtüsü ve biyolojik çeşitliliğiyle öne çıkar. Melen Çayı ve kollarının şekillendirdiği ilçe arazisi; orman gülü, kayın ve kestane ağaçlarının baskın olduğu florasıyla doğa araştırmacıları ve rotacılar için önemli bir geçiş koridorudur. Bölge aynı zamanda endemik ve tescilli Yığılca bal arısı ırkının anavatanı olarak arıcılık kültürünü yüzyıllardır canlı tutmaktadır.\n\nİlçe genelinde karstik yer şekillerinin oluşturduğu mağara sistemleri, debisi yüksek şelaleler ve dik yamaçlı kanyonlar görsel açıdan zengin bir manzara sunar. Hasanlar Baraj Gölü havzasıyla başlayan su zenginliği, Yedigöller Milli Parkı sınırına uzanan orman içi yayla yollarıyla birleşerek bölgeyi doğa sporları ve çevre gezileri açısından dikkat çekici kılmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sarıkaya Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Batı Karadeniz'in en geniş karstik mağara sistemlerinden biri olan Sarıkaya, yüzlerce metre boyunca uzanan galerilerinde anıtsal sarkıtlar, dikitler ve sütunlar barındırır. Yeraltı su akıntıları ve traverten oluşumlarıyla jeolojik açıdan koruma altındadır.",
+      "gorsel_arama_terimi": "Sarıkaya Mağarası Yığılca",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Saklıkent Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yağcılar köyü mevkiinde sarp kayalık yamaçlardan basamaklar halinde dökülen şelale, çevresindeki gür kayın ve gürgen ormanlarıyla bütünleşen yürüyüş patikalarına sahiptir.",
+      "gorsel_arama_terimi": "Saklıkent Şelalesi Yığılca",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hasanlar Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Melen Çayı üzerinde kurulu barajın geniş su aynası, dik orman yamaçlarının göle kavuştuğu kıyı şeridiyle ilçe girişinde dinlenme ve manzara seyir imkânı sunar.",
+      "gorsel_arama_terimi": "Hasanlar Barajı Düzce",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yoğunpelit Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yoğunpelit köyü civarındaki orman içi vadide yer alan şelale, kayalık eşikten serbest düşüşle dökülerek berrak bir doğal havuz meydana getirir; trekking parkurları için durak noktasıdır.",
+      "gorsel_arama_terimi": "Yoğunpelit Şelalesi Düzce",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yığılca Kestane Balı",
+      "aciklama": "Yöreye özgü tescilli arı ırkı tarafından geniş kestane ormanlarından toplanan nektarla üretilen, koyu kıvamlı ve hafif buruk aromalı şifalı bal."
+    },
+    {
+      "ad": "Mancar Kavurması",
+      "aciklama": "Yaban pancarı ve karalahana yapraklarının mısır unu, tereyağı ve soğanla birlikte kısık ateşte sotelenmesiyle hazırlanan yöresel sebze yemeği."
+    },
+    {
+      "ad": "Mısır Çorbası",
+      "aciklama": "Kurutulup taş değirmenlerde kırılan yerli dane mısırların barbunya fasulye ve kemik suyu eşliğinde ağır ateşte pişirildiği geleneksel Karadeniz çorbası."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arası orman dokusunu, baraj gölü manzarasını ve kanyon patikalarını keşfetmek için en uygun dönemdir.",
+    "ulasim_notu": "Düzce merkezden kuzeydoğu istikametine uzanan virajlı asfalt karayoluyla Hasanlar Barajı kıyısından geçilerek yaklaşık 40 dakikada ulaşılır.",
+    "kulturel_ipucu": "Tescilli arı ırkı popülasyonunu korumak amacıyla dışarıdan yabancı arı kolonisi sokulması yasak olan ilçede arıcılık geleneksel kovan teknikleriyle sürdürülür."
+  },
+  "gorsel_arama_terimleri": [
+    "Hasanlar Barajı Düzce",
+    "Sarıkaya Mağarası Yığılca",
+    "Saklıkent Şelalesi Yığılca"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "81",
+  "il_adi": "Düzce",
+  "ilce_adi": "Kaynaşlı",
+  "ilce_slug": "kaynasli",
+  "ilce_qid": "Q2116204",
+  "spot": "Bolu Dağı eteklerinde yer alan Kaynaşlı; Kurugöl Kanyonu, Topuk Yaylası ve orman içi göletleriyle öne çıkan bir geçiş noktasıdır.",
+  "genel_bakis": "Düzce Ovası'nın doğu ucunda, Bolu Dağı'nın batı yamaçlarına yaslanan Kaynaşlı, tarih boyunca Anadolu ile İstanbul arasındaki ana ulaşım koridorunun kilit duraklarından biri olmuştur. Asilhan Deresi çevresinde kurulan ilçe, zengin orman dokusu, derin vadileri ve dağ eteklerinden doğan su kaynaklarıyla çevrilidir. Coğrafi konumu sayesinde hem stratejik bir yol geçiş merkezi hem de yemyeşil plato ve yaylaların başlangıç kapısı niteliğindedir.\n\nİlçe sınırlarında yer alan Kurugöl Tabiat Parkı, Topuk Yaylası ve Göleti ile zengin bitki örtüsüne sahip kanyonlar, doğa sporları ve açık hava yürüyüşleri için uygun alanlar sunar. Kafkas, Karadeniz ve Balkan kökenli nüfusun bir arada yaşadığı Kaynaşlı'da kültürel çeşitlilik zengin bir mutfak geleneği yaratmıştır. Çerkez tavuğu, haluj ve fındık tarımı ilçe kimliğinde önemli yer tutar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kurugöl Kanyonu ve Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kayın, meşe ve gürgen ormanları arasında uzanan kanyon vadisi ve gölet, zengin yaban hayatı ve yürüyüş rotalarıyla korunan bir doğal alandır.",
+      "gorsel_arama_terimi": "Kurugöl Tabiat Parkı Düzce",
+      "wikidata_qid": "Q6026939"
+    },
+    {
+      "ad": "Topuk Yaylası ve Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bolu Dağı eteklerinde geniş köknar ve çam ormanlarıyla çevrili olan yayla, ortasındaki doğal gölet ve çevresindeki yürüyüş patikalarıyla bilinir.",
+      "gorsel_arama_terimi": "Topuk Yaylası Düzce",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bolu Dağı Geçidi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Batı Karadeniz ile İç Anadolu'yu birbirine bağlayan tarihi ve coğrafi dağ geçidi, zengin orman manzaraları sunan önemli bir ulaşım güzergâhıdır.",
+      "gorsel_arama_terimi": "Bolu Dağı",
+      "wikidata_qid": "Q6073820"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Haluj",
+      "aciklama": "İnce açılmış hamur içine patates veya Kafkas peyniri konularak suda haşlanan ve üzerine tereyağlı sos gezdirilerek sunulan geleneksel yemektir."
+    },
+    {
+      "ad": "Çerkez Tavuğu",
+      "aciklama": "Didiklenmiş tavuk etinin ceviz içi, sarımsak, bayat ekmek içi ve kırmızı biberli zeytinyağı ile harmanlanmasıyla hazırlanan mezedir."
+    },
+    {
+      "ad": "Melengücceği Tatlısı",
+      "aciklama": "İnce açılan yufkaların manda kaymağı ve cevizle katlanıp kızartılması ve ardından şerbetlenmesiyle yapılan yöresel tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman yürüyüşleri ve yayla gezileri için mayıs ile ekim ayları arasındaki dönem en elverişli zamandır.",
+    "ulasim_notu": "Düzce il merkezine 15 kilometre mesafede bulunan ilçeye Anadolu Otoyolu ve D-100 karayolu üzerinden kolayca ulaşılır.",
+    "kulturel_ipucu": "Topuk Yaylası ve gölet çevresindeki ormanlık alanlarda çevre temizliğine ve yaban hayatının korunmasına dikkat edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kurugöl Tabiat Parkı Düzce",
+    "Topuk Yaylası Düzce",
+    "Bolu Dağı"
+  ]
+}

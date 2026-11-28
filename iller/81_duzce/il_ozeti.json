@@ -1,0 +1,82 @@
+{
+  "plaka": "81",
+  "il_adi": "Düzce",
+  "il_slug": "duzce",
+  "il_qid": "Q432391",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Antik Mirasın ve Şelaleler Coğrafyasının Kavşağı",
+  "kapak_alt_baslik": "Prusias ad Hypium kalıntılarından Karadeniz kıyılarına ve gür ormanlarla çevrili yaylalara uzanan rota",
+  "kapak_gorsel_sorgulari": [
+    "Prusias ad Hypium",
+    "Guzeldere Selalesi",
+    "Samandere Selalesi",
+    "Akcakoca Ceneviz Kalesi"
+  ],
+  "editoryal_giris": "Batı Karadeniz'in bereketli ovaları ile Samanlı Dağları'nın kuzey yamaçları arasında konumlanan Düzce, antik çağlardan günümüze uzanan çok katmanlı bir kültürel kavşaktır. Bitinya Krallığı'nın önemli merkezlerinden Prusias ad Hypium'un mermer tiyatrosu ve anıtsal izleri, kentin zengin tarihsel derinliğini doğrudan gözler önüne serer. Orman deniziyle çevrili dağ silsileleri, gürleyen şelaleleri ve zengin sulak alanlarıyla doğa odaklı keşifler için benzersiz bir rota çeşitliliği sunar.\n\nİlin kuzeyinde Karadeniz kıyısındaki Akçakoca Ceneviz Kalesi ve fındık bahçeleriyle taçlanan sahil şeridi, güneyde ise Pürenli ve Kardüz gibi sisle kaplı yüksek yaylalarla dengelenir. Kafkas ve Balkan göçleriyle şekillenen zengin yerel mutfak kültürü, tarihi ahşap mimari dokusu ve Efteni Gölü gibi ekolojik duraklarıyla Düzce, her adımda dingin bir coğrafi keşif vaat eder.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Batı Karadeniz kıyısından Samanlı Dağları eteklerine uzanan ilde, kıyıda ılıman Karadeniz iklimi, iç kısımlarda ise geçiş iklimi hüküm sürer.",
+    "en_iyi_mevsim": "İlkbahar sonu ve sonbahar ayları; şelalelerin coştuğu, yaylaların renklendiği dönemlerdir.",
+    "ulasim_mantigi": "TEM Otoyolu ve D-100 karayolu üzerindeki merkezi konumu sayesinde kara yoluyla ulaşım oldukça kolaydır; il içi yayla ve kanyon yolları için şahsi araç önerilir.",
+    "one_cikan_kimlik": [
+      "Prusias ad Hypium Antik Kenti",
+      "Doğal Şelaleler ve Kanyonlar",
+      "Yaylalar ve Tabiat Parkları",
+      "Ceneviz Kalesi Kıyı Şeridi"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Antik Miras ve Doğanın Kalbi",
+      "duraklar": [
+        "Konuralp Müzesi",
+        "Prusias ad Hypium Antik Tiyatrosu",
+        "Aydınpınar Şelaleleri Tabiat Parkı"
+      ],
+      "aciklama": "Güne Konuralp bölgesinde yer alan Prusias ad Hypium antik tiyatrosu ve Konuralp Müzesi'ndeki Roma dönemi eserlerini inceleyerek başlayın. Öğleden sonra merkeze yakın mesafedeki Aydınpınar Şelaleleri'nin gürgen ve meşe ormanları arasındaki patikalarında yürüyüş yaparak doğayla buluşun."
+    },
+    {
+      "gun": 2,
+      "baslik": "Şelaleler ve Yayla Göletleri",
+      "duraklar": [
+        "Efteni Gölü Yaban Hayatı Geliştirme Sahası",
+        "Güzeldere Şelalesi Tabiat Parkı",
+        "Samandere Şelalesi Tabiat Anıtı"
+      ],
+      "aciklama": "Gölyaka havzasındaki Efteni Gölü seyir iskelesinde göçmen kuşları gözlemleyerek güne adım atın. Ardından basamaklı kayalardan dökülen Güzeldere Şelalesi Tabiat Parkı'na ve kaya çatlakları arasından akan Samandere Şelalesi Tabiat Anıtı'na geçerek kentin doğal su kaynaklarını keşfedin."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kuzey Kıyıları ve Tarihi Dokular",
+      "duraklar": [
+        "Akçakoca Ceneviz Kalesi",
+        "Hemşin Tarihi Ahşap Camii",
+        "Fakıllı Mağarası"
+      ],
+      "aciklama": "Karadeniz kıyısına yönelerek falezler üzerine kurulu Akçakoca Ceneviz Kalesi'ni ve mavi bayraklı sahilleri ziyaret edin. Dönüş güzergâhında çantı tekniğiyle çivi kullanılmadan inşa edilen tarihi ahşap Hemşin Camii'ni ve sarkıtlarıyla bilinen Fakıllı Mağarası'nı inceleyerek rotayı noktalayın."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Çerkez Tavuğu",
+      "aciklama": "Haşlanmış tavuk etinin ceviz içi, sarımsak ve baharatlı ekmek içi ezmesiyle harmanlandığı, bölgeye özgü geleneksel Kafkas lezzeti."
+    },
+    {
+      "ad": "Haluj",
+      "aciklama": "Patates veya baharatlı çökelek dolgusuyla hazırlanan, üzerine tereyağı gezdirilerek servis edilen meşhur hamur aşı."
+    },
+    {
+      "ad": "Melengücceği Tatlısı",
+      "aciklama": "Akçakoca ve çevresinde manda kaymağı, ceviz ve fındık içiyle açılan yufkaların şerbetle buluştuğu tarihi Osmanlı saray tatlısı."
+    },
+    {
+      "ad": "Kaldırık Dolması",
+      "aciklama": "Bölge ormanlarında kendiliğinden yetişen kaldırık (hodan) otu yapraklarının mısır unu ve soğanlı iç harçla sarılmasıyla yapılan yöresel yemek."
+    },
+    {
+      "ad": "Konuralp Pirinci",
+      "aciklama": "Osmanlı döneminde saray mutfağının baş tacı olan, kendine has aroması ve dolgun taneleriyle bilinen tarihi tescilli çeltik türü."
+    }
+  ],
+  "editoryal_not": "Düzce'nin derin kanyonları ve dik şelale patikalarını adımlarken kaymayan tabanlı doğa yürüyüşü ayakkabıları tercih edilmelidir. Yüksek rakımlı yaylalara çıkışlarda sis ve ani sıcaklık düşüşlerine karşı hazırlıklı olunması önerilir."
+}

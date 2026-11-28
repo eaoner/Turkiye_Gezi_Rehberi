@@ -1,0 +1,56 @@
+{
+  "plaka": "22",
+  "il_adi": "Edirne",
+  "ilce_adi": "Süloğlu",
+  "ilce_slug": "suloglu",
+  "ilce_qid": "Q117455303",
+  "spot": "Kuzeydoğu Trakya düzlüklerinde verimli tarım havzası ve gölet kıyısındaki dingin dinlenme alanlarıyla öne çıkan bir sınır ilçesi.",
+  "genel_bakis": "Süloğlu, Edirne il merkezinin kuzeydoğusunda, Istranca Dağları'nın batı eteklerindeki alçak tepelikler ile Trakya düzlüklerinin kesişim noktasında yer alır. Tarihsel süreç boyunca Balkanlar ile Marmara arasındaki geçiş güzergahında bulunan yerleşim, adını yöreden geçen Süloğlu Deresi'nden alır. Cumhuriyet döneminde bucak statüsüne kavuşan yerleşim, tarımsal üretimi ve stratejik konumu neticesinde gelişim göstererek ilçe kimliğini kazanmıştır.\n\nİlçenin coğrafi peyzajı, buğday, ayçiçeği ve kanola tarlalarıyla çevrili geniş tarım arazilerinden oluşur. Süloğlu Baraj Gölü ve çevresindeki mesire alanları, bölgedeki su varlığını ve doğal peyzajı zenginleştiren ana unsurdur. Sakin kırsal dokusunu muhafaza eden yerleşim, gölet çevresindeki yürüyüş hatları ve geleneksel Trakya köy kültürüyle sade bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Süloğlu Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Süloğlu Deresi üzerinde sulama ve taşkın koruma amacıyla kurulan baraj gölü, çevresindeki ağaçlık alanlar ve su peyzajıyla ilçenin başlıca dinlenme ve doğa yürüyüşü noktasıdır.",
+      "gorsel_arama_terimi": "Süloğlu Barajı Edirne",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Süloğlu Göleti Mesire Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Baraj gövdesi civarında oluşturulan yeşil alan, su kıyısında gölet manzarasını izlemek, yürüyüş yapmak ve açık havada vakit geçirmek için değerlendirilen doğal seyir güzergahıdır.",
+      "gorsel_arama_terimi": "Süloğlu Barajı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Domurcalı Tarihi Çeşmesi ve Köy Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Süloğlu'na bağlı Domurcalı Köyü'nde yer alan geleneksel taş çeşme ve çevresindeki kırsal mimari, Trakya göçmen kültürünün yalın yerleşim karakterini yansıtır.",
+      "gorsel_arama_terimi": "Süloğlu Domurcalı Edirne",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Trakya Peyniri",
+      "aciklama": "İlçe meralarında beslenen koyun ve inek sütlerinden geleneksel salamura yöntemiyle üretilen, sert ve tam yağlı yöresel beyaz peynir çeşidi."
+    },
+    {
+      "ad": "Kaçamak",
+      "aciklama": "Mısır ununun kaynar suda karıştırılarak pişirilmesi, ardından üzerine tereyağı ve ezilmiş beyaz peynir ilave edilmesiyle sunulan tipik Balkan hamur aşı."
+    },
+    {
+      "ad": "Kavurma",
+      "aciklama": "Yörede yetişen küçükbaş ve büyükbaş hayvan etlerinin kendi yağıyla ağır ateşte kavrulup dinlendirilmesiyle hazırlanan geleneksel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğanın yeşerdiği ve göl çevresinde açık hava yürüyüşlerinin keyifli olduğu mayıs ile haziran ayları en elverişli dönemdir.",
+    "ulasim_notu": "Edirne il merkezine yaklaşık otuz kilometre mesafedeki ilçeye karayolu üzerinden minibüs veya şahsi araçla yarım saatlik bir yolculukla ulaşılır.",
+    "kulturel_ipucu": "İlçe köylerinde düğün ve bayramlarda yaşatılan Balkan göçmeni imece adetleri ile ev ekmeği yapım geleneği canlılığını korur."
+  },
+  "gorsel_arama_terimleri": [
+    "Süloğlu Barajı Edirne",
+    "Süloğlu Edirne",
+    "Süloğlu Barajı"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "plaka": "22",
+  "il_adi": "Edirne",
+  "ilce_adi": "Keşan",
+  "ilce_slug": "kesan",
+  "ilce_qid": "Q117272513",
+  "spot": "Saros Körfezi'nin berrak kıyıları ve zengin tarım havzasıyla buluşan Keşan, Trakya ile Ege arasındaki geçiş koridorunun köklü ticaret merkezidir.",
+  "genel_bakis": "Keşan, Trakya Yarımadası'nın güneyinde, Gelibolu Yarımadası ve Ege Denizi'ne uzanan stratejik kara yollarının kesişim noktasında yer alır. Verimli tarım arazileri, tarih boyunca bölgenin canlı bir pazar ve ticaret merkezi olmasını sağlamıştır. Tarihi geçmişi Trak kabilelerine, Roma ve Doğu Roma dönemlerine uzanan ilçe, Osmanlı döneminde Rumeli fetihlerinin ve orduların toplanma üslerinden biri konumuna gelmiştir.\n\nİlçenin güney sınırı, kendi kendini temizleyebilen nadir su havzalarından biri olan Saros Körfezi ile çevrilidir. Erikli ve Yayla sahilleri yaz aylarında deniz turizmi için öne çıkarken, iç kesimler meşe ormanları ve tarım dokusuyla sakin kırsal manzaralar sergiler. Yöreye özgü satır et geleneği ise Keşan'ın somut gastronomi mirasının temel yapı taşını oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hersekzade Ahmet Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On altıncı yüzyılın başında Osmanlı Sadrazamı Hersekzade Ahmet Paşa tarafından inşa ettirilen külliyeden günümüze ulaşan ana ibadet yapısıdır. Klasik Osmanlı mimarisinin yalın taş işçiliğini ve kubbe yapısını yansıtır.",
+      "gorsel_arama_terimi": "Hersekzade Ahmet Pasa Camii Kesan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Erikli Sahili",
+      "kategori": "Doğal Alan",
+      "aciklama": "Saros Körfezi kıyısında yer alan geniş kumsalı ve berrak sığ deniziyle tanınan sahil şerididir. Su altı akıntıları sayesinde kendi kendini temizleyen körfez ekosisteminin önemli bir parçasını oluşturur.",
+      "gorsel_arama_terimi": "Erikli Saros Edirne",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gökçetepe Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanlarının Saros Körfezi'nin falezli kıyılarıyla buluştuğu koruma altındaki tabiat parkıdır. Zengin flora ve faunaya sahip patikalar yürüyüş ve kıyı gözlemi için doğal güzergahlar sunar.",
+      "gorsel_arama_terimi": "Gokcetepe Tabiat Parki Kesan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yayla Limanı ve Kıyıları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Geleneksel balıkçı barınağı ve Saros Körfezi manzarasına hakim kıyı şerididir. Gün batımı saatlerinde körfezin geniş panoramasını izlemek ve kıyı dokusunu tanımak için elverişli bir noktadır.",
+      "gorsel_arama_terimi": "Yayla Sahili Kesan Saros",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keşan Satır Et",
+      "aciklama": "Yöreye özgü meralarda beslenen süt kuzusu etlerinin satırla elde ince ince kıyılması ve hafif tuzlanarak ızgarada pişirilmesiyle hazırlanan coğrafi işaretli lezzettir."
+    },
+    {
+      "ad": "Peynir Helvası",
+      "aciklama": "Tuzsuz taze koyun veya inek peyniri, un, irmik ve şekerle kısık ateşte kavrularak hazırlanan Trakya mutfağının geleneksel tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Saros kıyıları ve deniz etkinlikleri için haziran ile eylül ayları; tarihi yapılar ve doğa yürüyüşleri için mayıs veya ekim ayları idealdir.",
+    "ulasim_notu": "İstanbul-Çanakkale ve Edirne-Gelibolu karayolları üzerinde bulunan ilçeye otobüs seferleriyle doğrudan erişim mümkündür.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında civar köylerden getirilen doğal süt ürünleri ve tarım mahsulleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kesan Edirne",
+    "Saros Korfezi Kesan",
+    "Gokcetepe Tabiat Parki"
+  ]
+}

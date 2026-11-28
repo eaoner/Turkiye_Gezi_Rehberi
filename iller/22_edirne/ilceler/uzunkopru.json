@@ -1,0 +1,64 @@
+{
+  "plaka": "22",
+  "il_adi": "Edirne",
+  "ilce_adi": "Uzunköprü",
+  "ilce_slug": "uzunkopru",
+  "ilce_qid": "Q14512178",
+  "spot": "Ergene Nehri kıyısında dünyanın günümüze ulaşan en uzun taş köprüsüyle taçlanan kadim bir Trakya durağı.",
+  "genel_bakis": "Edirne'nin güneyinde, verimli Ergene Havzası üzerinde yer alan Uzunköprü, adını Osmanlı padişahı II. Murad döneminde Mimar Muslihiddin tarafından inşa edilen anıtsal taş köprüden alır. Tarih boyunca Balkanlar ile payitaht Edirne ve İstanbul arasındaki ana askerî ve ticari güzergâhı güvenceye almak amacıyla bir menzil kenti olarak kurulan yerleşim, zengin kültürel birikimi ve bereketli tarım arazileriyle Trakya coğrafyasının en karakteristik ilçelerindendir.\n\nİlçenin kentsel dokusu, nehir vadisine yayılan tarihi köprü ekseninde şekillenmiştir. Osmanlı klasik dönem mimarisinin zarafetini taşıyan taş köprünün yanı sıra, tarihi Muradiye Camii, eski belediye binasında hizmet veren ilçe müzesi ve sivil mimari örnekleri kente köklü bir kimlik kazandırır. Düz ovalarında sürdürülen tarım kültürü ve Ergene kıyısındaki geleneksel yaşam tarzı, Uzunköprü'yü tarih ve kültür rotaları için değerli bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Uzunköprü (Tarihi Taş Köprü)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ergene Nehri üzerinde 1427-1443 yılları arasında II. Murad'ın emriyle inşa edilen yapı, 174 kemeri ve yaklaşık 1.392 metrelik uzunluğuyla dünyanın günümüze ulaşan en uzun taş köprüsüdür. UNESCO Dünya Mirası Geçici Listesi'nde yer alan anıt, kemer ayaklarındaki aslan, fil ve çiçek kabartmalarıyla Osmanlı mühendislik dehasını sergiler.",
+      "gorsel_arama_terimi": "Uzunköprü taş köprü Edirne",
+      "wikidata_qid": "Q14512178"
+    },
+    {
+      "ad": "Muradiye Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "II. Murad tarafından köprü inşaatı sırasında menzilin dini ve sosyal merkezi olarak yaptırılan cami, klasik erken Osmanlı mimarisini yansıtır. Kesme taş işçiliği, ahşap detayları ve haziresindeki asırlık mezar taşlarıyla ilçenin en eski ve saygın anıtsal yapıları arasında bulunur.",
+      "gorsel_arama_terimi": "Uzunköprü Muradiye Camii Edirne",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Uzunköprü Kent Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Erken Cumhuriyet dönemine ait tarihi belediye binasında kurulan müze, ilçenin arkeolojik geçmişini, Osmanlı menzil dönemini ve Trakya yöresel halk kültürünü anlatan zengin bir etnografik koleksiyona ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Uzunköprü Kent Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aziz İoannis Kilisesi (Tarihi Rumi Kilise)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyıl sonlarında kasabada yaşayan Hristiyan cemaat tarafından inşa edilen bazilikal planlı taş yapı, restore edilerek kültür merkezine dönüştürülmüştür. Ahşap tavan işlemeleri ve neoklasik taş işçiliğiyle ilçenin çok kültürlü geçmişinin önemli bir temsilcisidir.",
+      "gorsel_arama_terimi": "Uzunköprü Aziz İoannis Kilisesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Uzunköprü Köftesi",
+      "aciklama": "Trakya meralarında yetişen dana ve koyun etinden hazırlanan, hafif baharatlı, yumuşak kıvamlı ve közlenmiş biber ile servis edilen yöresel köfte türüdür."
+    },
+    {
+      "ad": "Peynir Helvası",
+      "aciklama": "Trakya'nın taze ve tuzsuz koyun peyniri, irmik, şeker ve un harmanlanarak fırınlanan geleneksel bir Trakya tatlısıdır."
+    },
+    {
+      "ad": "Uzunköprü Pirinci",
+      "aciklama": "Ergene taşkın ovasında yetişen, yüksek lezzet ve tane kalitesine sahip yerel çeltik ürünüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, nehir kıyısı yürüyüşleri ve mimari incelemeler için en ılıman iklim şartlarını sunar.",
+    "ulasim_notu": "Edirne il merkezine yaklaşık 65 kilometre mesafede yer alır; Edirne ve İstanbul yönünden karayolu bağlantılarıyla rahatça ulaşılır.",
+    "kulturel_ipucu": "Tarihi taş köprünün restorasyon sonrası mimari kabartmalarını gün ışığının eğik geldiği sabah saatlerinde incelemek detayları daha belirgin kılar."
+  },
+  "gorsel_arama_terimleri": [
+    "Uzunköprü taş köprü Edirne",
+    "Uzunköprü Muradiye Camii Edirne",
+    "Uzunköprü Kent Müzesi",
+    "Ergene Nehri Uzunköprü"
+  ]
+}

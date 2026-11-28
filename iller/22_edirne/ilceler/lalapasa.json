@@ -1,0 +1,52 @@
+{
+  "plaka": "22",
+  "il_adi": "Edirne",
+  "ilce_adi": "Lalapaşa",
+  "ilce_slug": "lalapasa",
+  "ilce_qid": "Q49106067",
+  "spot": "Istranca Dağları'nın batı eteklerinde yükselen Lalapaşa, Son Tunç ve Erken Demir Çağı'ndan kalan dolmenleri, menhirleri ve sakin meşe ormanlarıyla Trakya'nın en eski megalitik miras alanıdır.",
+  "genel_bakis": "Edirne'nin kuzeydoğusunda, Bulgaristan sınır hattı boyunca uzanan Lalapaşa, Istranca (Yıldız) Dağları'nın alçalan dalgalı tepeleri ve meşe ormanlarıyla çevrili bir sınır yerleşimidir. Bölge, tarih öncesi çağlardan bu yana Trak topluluklarının kutsal saydığı alanlara ve göç yollarına ev sahipliği yapmıştır. Osmanlı döneminde Edirne'nin fethi sürecinde önemli rol oynayan Lala Şahin Paşa'nın adını taşıyan ilçe, günümüzde zengin arkeolojik mirası ve bozulmamış kırsal yaşamıyla dikkat çeker.\n\nİlçenin en ayırt edici özelliği, Türkiye'de megalitik kültür kalıntılarının en yoğun görüldüğü coğrafya olmasıdır. Son Tunç Çağı ile Erken Demir Çağı arasına tarihlenen dolmenler (taş mezarlar), dikilitaşlar (menhirler) ve tümülüsler, Lalapaşa kırsalını açık hava arkeoloji sahasına dönüştürür. Çevre köylerdeki hayvancılık faaliyetleri, geleneksel tarım dokusu ve orman köyleri, bölgenin sakin ve otantik karakterini korumasını sağlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Lalapaşa Dolmenleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Son Tunç ve Erken Demir Çağı'na tarihlenen, büyük taş bloklarının dikey ve yatay yerleştirilmesiyle inşa edilmiş megalitik mezar anıtlarıdır. Arpalık, Büyünlü ve Vaysal köylerinde yoğunlaşan dolmenler, Trak topluluklarının ölü gömme geleneklerini yansıtır.",
+      "gorsel_arama_terimi": "Lalapaşa Dolmenleri Edirne",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırıkköy Menhirleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kırıkköy çevresinde yer alan, boyları iki metreyi aşan dikilitaş topluluğudur. Tarih öncesi dönemde ritüel, mezar alanı veya sınır belirleme amacıyla dikilen bu taşlar, Trakya'nın nadir ayakta kalan menhir örnekleri arasında bulunur.",
+      "gorsel_arama_terimi": "Kırıkköy Menhirleri Lalapaşa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Vaysal Kırsalı ve Meşe Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Istranca Dağları'nın eteklerinde, zengin meşe ağaçları ve dağ akarsularıyla kaplı doğal peyzaj alanıdır. Doğal bitki örtüsü ve yürüyüş rotalarıyla hem arkeolojik kalıntıların hem de yaban hayatının kesişim noktasını oluşturur.",
+      "gorsel_arama_terimi": "Lalapaşa Vaysal Ormanları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Istranca Meşe Balı",
+      "aciklama": "Lalapaşa'nın zengin meşe ve yabani çiçek örtüsünden elde edilen, yoğun kıvamlı ve koyu renkli doğal orman balıdır."
+    },
+    {
+      "ad": "Kaçamak",
+      "aciklama": "Mısır ununun kaynayan suda yoğrularak kıvam alması, ardından kızdırılmış tereyağı ve yöre peyniriyle sunulmasıyla hazırlanan geleneksel Balkan yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arazideki megalitik mezarları ve dağ köylerini incelemek için havanın ılıman olduğu ilkbahar ve sonbahar ayları tavsiye edilir.",
+    "ulasim_notu": "Edirne merkezine yaklaşık 24 kilometre mesafededir. Köylerdeki taş anıtlara ulaşım tarla yolları üzerinden sağlandığından şahsi araç kullanımı önerilir.",
+    "kulturel_ipucu": "Dolmenler halk arasında Kapaklıkaya veya Peri Kızı Evi adıyla anılır; arazide arama yaparken yöre sakinlerine bu isimlerle sormak kolaylık sağlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Lalapaşa Dolmenleri Edirne",
+    "Kırıkköy Menhirleri Lalapaşa",
+    "Lalapaşa Edirne"
+  ]
+}

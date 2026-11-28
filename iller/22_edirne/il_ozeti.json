@@ -1,0 +1,90 @@
+{
+  "plaka": "22",
+  "il_adi": "Edirne",
+  "il_slug": "edirne",
+  "il_qid": "Q83102",
+  "bolge": "Marmara",
+  "kapak_baslik": "Kubbeler ve Nehirler Kenti",
+  "kapak_alt_baslik": "Tunca ve Meriç sularının çevrelediği kadim payitaht, Selimiye silüeti ve taş köprülerin zarafeti",
+  "kapak_gorsel_sorgulari": [
+    "Edirne Selimiye Camii",
+    "Edirne Meriç Köprüsü"
+  ],
+  "editoryal_giris": "Meriç, Tunca ve Arda nehirlerinin bereketli deltalarla kucaklaştığı Trakya Ovası'nda yükselen Edirne, asırlar boyu Doğu ile Batı arasındaki büyük geçiş hattının kilit noktası olmuştur. Roma İmparatoru Hadrianus'un Hadrianopolis adıyla temellerini attığı yerleşim, fetihten sonra Osmanlı İmparatorluğu'nun Balkanlar'a uzanan yürüyüşünün ve Avrupa fütûhatının idari merkezine dönüşmüştür. Başkentlik unvanını İstanbul ile paylaşsa dahi saray ananesini, anıtsal mimari mirasını ve entelektüel ağırlığını her çağda canlı tutmayı başarmıştır.\n\nKentin göğe uzanan silüetini Mimar Sinan'ın ustalık eseri Selimiye Camii taçlandırırken, kıvrılarak akan ırmakları birbirine bağlayan taş kemerli köprüler Edirne'yi adeta bir açık hava mimarlık müzesine çevirir. II. Bayezid Külliyesi bünyesindeki su sesi ve musikiyle şifa dağıtan tarihi şifahane, erken dönem kubbe tecrübelerinin doruğu Üç Şerefeli Camii, nehir kıyısındaki asırlık çınarlar ve sınır boylarındaki zengin sulak alanlar; dinginliği, estetiği ve derin köklü Balkan kültürünü aynı ahenk içinde günümüze taşır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Trakya düzlüklerinde Meriç, Tunca ve Arda nehirlerinin birleştiği havzada konumlanan ilde, kışları soğuk ve yağışlı, yazları sıcak ve kurak geçen karasal Trakya iklimi egemendir; güneyde Saros Körfezi kıyılarında Akdeniz esintileri hissedilir.",
+    "en_iyi_mevsim": "Nehir boylarının yeşillendiği ve yürüyüş için hava şartlarının elverişli olduğu ilkbahar ile kentin ılık ve durgun geçtiği sonbahar ayları idealdir.",
+    "ulasim_mantigi": "İstanbul yönünden TEM otoyolu ve D100 karayolu bağlantılarıyla rahatça erişilir; şehir içi tarihi ada yürüyerek, güney ilçeler ve kıyılar ise karayoluyla gezilebilir.",
+    "one_cikan_kimlik": [
+      "Payitaht Mimarlık Mirası",
+      "Taş Kemerli Nehir Köprüleri",
+      "Kırkpınar Geleneği",
+      "Marmara ve Trakya Sulak Alanları"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Klasik Payitaht ve Nehir Kıyısı",
+      "duraklar": [
+        "Selimiye Camii ve Külliyesi",
+        "Eski Camii",
+        "Üç Şerefeli Camii",
+        "Büyük Sinagog",
+        "Meriç Köprüsü",
+        "Karaağaç Tarihi Tren Garı"
+      ],
+      "aciklama": "Güne Mimar Sinan'ın başyapıtı Selimiye Camii çevresindeki anıtsal dokuyu inceleyerek başlayın. Erken dönem Osmanlı mimarisinin özgün örnekleri olan Eski Camii ve Üç Şerefeli Camii'yi ziyaret ettikten sonra Kaleiçi mahallesinin dar sokaklarından geçip Büyük Sinagog'u görün. Öğleden sonra Tunca ve Meriç köprülerini aşarak Lozan Anıtı ve neoklasik Karaağaç Tren Garı'na uzanan tarihi güzergâhı keşfedin."
+    },
+    {
+      "gun": 2,
+      "baslik": "Şifahane Mirası ve Saray İçi",
+      "duraklar": [
+        "II. Bayezid Külliyesi Sağlık Müzesi",
+        "Saray İçi",
+        "Adalet Kasrı",
+        "Fatih Köprüsü",
+        "Kanuni Köprüsü"
+      ],
+      "aciklama": "İkinci gün sabahında, tıp tarihinin en mühim merkezlerinden biri olan ve dönemin ileri tedavi yöntemlerini sergileyen II. Bayezid Külliyesi Sağlık Müzesi'ni gezin. Ardından Tunca Nehri kollarının çevrelediği Saray İçi mevkiine geçerek Eski Saray kalıntılarını, Adalet Kasrı'nı ve tarihi taş köprüleri yerinde inceleyin."
+    },
+    {
+      "gun": 3,
+      "baslik": "Güney Akışı, Taş Köprüler ve Kıyı Deltaları",
+      "duraklar": [
+        "Uzunköprü",
+        "İpsala Koyuntepe",
+        "Gala Gölü Millî Parkı",
+        "Enez Kalesi"
+      ],
+      "aciklama": "Günün ilk durağında Ergene Nehri üzerinde uzanan dünyanın en uzun taş köprülerinden Uzunköprü'yü görün. Güneybatıya yönelerek Gala Gölü Millî Parkı'nın zengin kuş popülasyonuna ve sazlık habitatına tanıklık edin. Geziyi antik liman kenti kimliğiyle öne çıkan Enez Kalesi ve sahil şeridinde tamamlayın."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Edirne Tava Ciğeri",
+      "aciklama": "İnce yapraklar halinde doğranıp unlandıktan sonra kızgın yağda kısa sürede pişirilen ve kurutulmuş tava biberiyle sunulan tescilli lezzet."
+    },
+    {
+      "ad": "Badem Ezmesi",
+      "aciklama": "Yöreye has kaliteli bademlerin soyulup dövülmesi ve pancar şekeriyle yoğrulmasıyla hazırlanan geleneksel saray tatlısı."
+    },
+    {
+      "ad": "Kavala Kurabiyesi",
+      "aciklama": "Kavrulmuş un, tereyağı ve iri badem parçalarıyla hilal şeklinde fırınlanıp üzerine pudra şekeri serpilerek ikram edilen kıtır lezzet."
+    },
+    {
+      "ad": "Deva-i Misk Helvası",
+      "aciklama": "Baharatlar, bal ve yumurta akı içeren, Osmanlı hekimliğinden günümüze ulaşmış köklü bir helva çeşidi."
+    },
+    {
+      "ad": "Ciğer Sarma",
+      "aciklama": "Pirinç, kuzu ciğeri ve taze baharatların kuzu gömleğine bohçalanarak fırınlanmasıyla yapılan geleneksel fırın yemeği."
+    },
+    {
+      "ad": "Edirne Beyaz Peyniri",
+      "aciklama": "Trakya meralarında beslenen koyun ve keçilerin sütüyle şirden mayası kullanılarak üretilen tam yağlı salamura peynir."
+    }
+  ],
+  "editoryal_not": "Edirne Merkez'deki Selimiye ve külliye aksı yürüyerek gezilmeye çok uygundur; ancak Uzunköprü, Meriç kıyıları ve Saros Körfezi'ne uzanan güney ilçeler için kişisel araçla seyahat edilmesi önerilir."
+}

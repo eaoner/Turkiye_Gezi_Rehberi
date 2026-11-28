@@ -1,0 +1,56 @@
+{
+  "plaka": "22",
+  "il_adi": "Edirne",
+  "ilce_adi": "İpsala",
+  "ilce_slug": "ipsala",
+  "ilce_qid": "Q344021",
+  "spot": "Meriç Nehri'nin bereketli taşkın ovasında uzanan pirinç tarlaları, Roma döneminin Via Egnatia yolu ve zengin sulak alanlarıyla Trakya'nın batı kapısı.",
+  "genel_bakis": "İpsala, Edirne'nin güneybatısında, Türkiye ile Yunanistan sınırını çizen Meriç Nehri boyunca uzanan köklü bir Trakya ilçesidir. Antik dönemde Kypsela adıyla anılan yerleşim, Roma İmparatorluğu'nun Adriyatik kıyılarından İstanbul'a uzanan ünlü askerî ve ticari yolu Via Egnatia üzerinde kilit bir konaklama durağı işlevi görmüştür. Osmanlı fethinin ardından Balkan seferlerinin hareket üslerinden biri hâline gelen ilçe, tarihî yapıları ve anıtsal izleriyle sınır hattındaki kültürel kimliğini korumayı başarmıştır.\n\nİlçenin verimli tarım arazileri, Türkiye çeltik üretiminin en büyük bölümünü karşılayan geniş pirinç tarlalarıyla kaplıdır. Meriç Nehri havzası ve güney sınırındaki Gala Gölü Millî Parkı ekosistemi, göçmen su kuşlarına ve zengin bir sulak alan faunasına ev sahipliği yapar. Düz ovalara yayılan su kanalları, geleneksel ova kültürü ve hudut kapısı konumuyla İpsala, hem tarımsal hem de tarihsel bakımdan Edirne'nin en mühim merkezlerindendir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Alaca Mustafa Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "15. yüzyıl Osmanlı döneminde inşa edilen yapı, kesme taş ve tuğla işçiliğiyle dikkat çeker. Kubbe kasnağındaki mimari oranları ve klasik hatlarıyla ilçenin ayakta kalan en önemli Osmanlı anıtları arasındadır.",
+      "gorsel_arama_terimi": "Alaca Mustafa Paşa Camii İpsala",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gala Gölü Millî Parkı İpsala Sulak Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Meriç Deltası'nın kuzey lagün uzantısı olan ve İpsala ile Enez sınırında yer alan millî park, pelikan, balıkçıl ve flamingo gibi göçmen kuşların en kritik üreme ve beslenme sahasıdır.",
+      "gorsel_arama_terimi": "Gala Golu Milli Parki",
+      "wikidata_qid": "Q6578058"
+    },
+    {
+      "ad": "İpsala Su Kemerleri ve Antik Kypsela Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Antik Thrak ve Roma yerleşimi Kypsela'dan günümüze kalan su iletim hatları, taş temel izleri ve sur kalıntıları, Roma'nın Via Egnatia güzergâhındaki mühendislik mirasını belgeler.",
+      "gorsel_arama_terimi": "Kypsela Ipsala",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İpsala Pirinci",
+      "aciklama": "Meriç Nehri taşkın ovalarının mineralli alüvyon topraklarında yetiştirilen, iri taneli yapısı ve pişme kalitesiyle coğrafi işaret tesciline sahip ünlü çeltik pirinci."
+    },
+    {
+      "ad": "Pirinçli Hamur Çorbası",
+      "aciklama": "Yörenin meşhur pirinci ile taze açılmış hamur parçalarının et suyunda terbiyeli olarak kaynatılmasıyla hazırlanan geleneksel Trakya çorbası."
+    },
+    {
+      "ad": "Sınır Çeltik Pilavı",
+      "aciklama": "Yerel baldo veya osmancık pirincinin tereyağı ve kemik suyuyla tane tane pişirilmesiyle sunulan klasik ova lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Pirinç tarlalarının suyla kaplandığı mayıs ayları ile Gala Gölü çevresinde göçmen kuşların gözlemlenebildiği eylül ve ekim ayları en verimli dönemdir.",
+    "ulasim_notu": "Edirne il merkezine 120 kilometre mesafededir. D-110 kara yolu üzerinden Keşan bağlantılı toplu taşıma araçları veya özel taşıtlarla rahatlıkla varılabilir.",
+    "kulturel_ipucu": "Gala Gölü havzasındaki kuş gözlem kulelerinden faydalanmak için yanınızda dürbün bulundurmanız ve çeltik tarlaları boyunca uzanan rotalarda su koruma bentlerine dikkat etmeniz önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Alaca Mustafa Paşa Camii İpsala",
+    "Gala Golu Milli Parki",
+    "Ipsala Edirne"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "plaka": "22",
+  "il_adi": "Edirne",
+  "ilce_adi": "Edirne (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q1911990",
+  "spot": "Osmanlı İmparatorluğu'na yaklaşık bir asır başkentlik yapmış, Mimar Sinan'ın başyapıtı Selimiye Camii ve nehir köprüleriyle taçlanan anıtsal bir sınır kenti.",
+  "genel_bakis": "Tunca, Arda ve Meriç nehirlerinin birleştiği verimli Trakya Ovası'nda kurulan Edirne Merkez ilçesi, antik çağlardan Osmanlı'nın altın çağına uzanan görkemli bir kentsel mirasa ev sahipliği yapar. Bir dönem Osmanlı İmparatorluğu'nun başkenti olan kent, anıtsal camileri, tarihi taş köprüleri, kervansarayları ve medreseleriyle adeta açık hava müzesi niteliğindedir. Kent dokusu, geleneksel sivil mimarinin zarif ahşap konaklarıyla bezenmiş Karaağaç gibi mahallelerle zenginleşir.\n\nFarklı inanç ve kültürlerin yüzyıllar boyunca bir arada yaşadığı merkez yerleşiminde Selimiye Camii ve Külliyesi mimari silüeti belirlerken, tarihi çarşılar ve anıt köprüler kentin tarihsel sürekliliğini yansıtır. Nehir kenarındaki yürüyüş hatları, Balkan coğrafyasına açılan konumu ve zengin geleneksel yaşam kültürü, Edirne'yi bölgenin en önemli kültür ve tarih duraklarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Selimiye Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mimar Sinan'ın ustalık eseri olarak nitelendirdiği ve UNESCO Dünya Mirası Listesi'nde yer alan anıtsal külliye, sekizgen dayanaklı kubbe mimarisi, kalem işleri ve dönemin zarafetini yansıtan çinileriyle Osmanlı klasik mimarisinin zirve noktasıdır.",
+      "gorsel_arama_terimi": "Selimiye Mosque Edirne",
+      "wikidata_qid": "Q184534"
+    },
+    {
+      "ad": "Sultan II. Bayezid Külliyesi ve Sağlık Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Tunca Nehri kıyısında 15. yüzyılda inşa edilen darüşşifa, medrese ve camiden oluşan külliye, döneminde müzik, su sesi ve kokuyla ruhsal tedavi yöntemlerinin uygulandığı öncü bir tıp merkezi olarak bilinir.",
+      "gorsel_arama_terimi": "Complex of Sultan Bayezid II Edirne",
+      "wikidata_qid": "Q17505324"
+    },
+    {
+      "ad": "Üç Şerefeli Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "II. Murad döneminde inşa edilen yapı, Osmanlı cami mimarisinde çok kubbeli ulu cami planından tek büyük kubbeli merkezi plana geçişin öncüsü sayılır. Dört farklı minare tasarımı ve revaklı avlusuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Uc Serefeli Mosque Edirne",
+      "wikidata_qid": "Q245214"
+    },
+    {
+      "ad": "Meriç Köprüsü (Mecidiye Köprüsü)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Meriç Nehri üzerinde Sultan Abdülmecid döneminde inşa edilen 12 sivri kemerli taş köprü, mermer kitabe köşkü ve zarif taş işçiliğiyle kentin Karaağaç bölgesine açılan anıtsal simgesidir.",
+      "gorsel_arama_terimi": "Meric Bridge Edirne",
+      "wikidata_qid": "Q17505330"
+    },
+    {
+      "ad": "Edirne Büyük Sinagogu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Avrupa'nın en büyük sinagoglarından biri olan ve 20. yüzyılın başında inşa edilen yapı, zengin vitrayları, kemerli tavanı ve görkemli cephe mimarisiyle kentin çok kültürlü mirasını yansıtır.",
+      "gorsel_arama_terimi": "Grand Synagogue of Edirne",
+      "wikidata_qid": "Q16738411"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Edirne Tava Ciğeri",
+      "aciklama": "Zarı soyulup yaprak inceliğinde doğranan dana karaciğerinin kızgın ayçiçek yağında saniyeler içinde pişirilmesiyle hazırlanır; kurutulup kızartılmış yöreye özgü acı sivri biberle sunulur."
+    },
+    {
+      "ad": "Badem Ezmesi",
+      "aciklama": "Özenle seçilen yerli bademlerin kabukları soyulduktan sonra taş havanlarda dövülüp şerbetle yoğrulmasıyla üretilen geleneksel bir saray tatlısıdır."
+    },
+    {
+      "ad": "Deva-i Misk Helvası",
+      "aciklama": "Osmanlı döneminde şifa kaynağı olarak geliştirilen, çeşitli baharatlar, bal ve yumurta akı karışımıyla yoğrulan kokulu ve geleneksel bir helva çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, nehir kıyılarını gezmek ve anıtsal mimari eserleri yürüyerek keşfetmek için ılıman iklim koşulları sunar.",
+    "ulasim_notu": "İstanbul yönünden otoyol ve düzenli otobüs seferleriyle merkeze ulaşılabilir; ilçe merkezindeki anıtsal alanlar birbirine yürüme mesafesindedir.",
+    "kulturel_ipucu": "Tarihi çarşılar ve külliyeler çevresinde geleneksel mis sabunu ve aynalı süpürge zanaatının son temsilcileri gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Selimiye Mosque Edirne",
+    "Complex of Sultan Bayezid II Edirne",
+    "Meric Bridge Edirne",
+    "Grand Synagogue of Edirne"
+  ]
+}

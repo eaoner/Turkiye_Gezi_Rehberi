@@ -1,0 +1,52 @@
+{
+  "plaka": "22",
+  "il_adi": "Edirne",
+  "ilce_adi": "Meriç",
+  "ilce_slug": "meric",
+  "ilce_qid": "Q49106399",
+  "spot": "Meriç Nehri kıyısında verimli taşkın ovaları, çeltik tarlaları ve geleneksel Trakya kırsal yaşamıyla şekillenen sınır ilçesi.",
+  "genel_bakis": "Meriç, Edirne'nin güneybatısında Türkiye ile Yunanistan sınırını çizen Meriç Nehri boyunca uzanan sakin bir Trakya yerleşimidir. Tarih boyunca nehir taşkınlarıyla beslenen alüvyal toprakları sayesinde bölgenin en önemli tarımsal üretim merkezlerinden biri haline gelmiştir. İlçe arazisi boyunca uzanan geniş taşkın yatakları, söğüt korulukları ve sulak alan ekosistemleri yörenin karakteristik peyzajını oluşturur.\n\nİlçede kırsal yaşam, nehir kıyısındaki geleneksel tarım faaliyetleri ve çeltik üretimi çevresinde şekillenmiştir. Meriç ve Ergene nehirlerinin birleşme noktasına yakın konumu, su kuşları ve sulak alan faunası için doğal yaşam koridorları sunar. Sakin köy yolları, bereketli tarım arazileri ve nehir boyu uzanan kıyı şeritleri Meriç'in huzurlu coğrafi dokusunu tanımlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Meriç Nehri Taşkın Ovaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye ile Yunanistan sınır hattını çizen Meriç Nehri boyunca uzanan alüvyal düzlükler, söğüt korulukları ve geniş çeltik tarlalarıyla zengin bir taşkın ovası ekosistemi barındırır.",
+      "gorsel_arama_terimi": "Meric River",
+      "wikidata_qid": "Q1434213"
+    },
+    {
+      "ad": "Ergene ve Meriç Birleşim Sahası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Meriç ilçesi sınırları yakınlarında Trakya'nın iki önemli akarsuyunun buluştuğu nehir yatağı, kıyı bitki örtüsü ve su kuşlarının gözlemlenebileceği doğal bir kavşak noktasıdır.",
+      "gorsel_arama_terimi": "Ergene River",
+      "wikidata_qid": "Q2174313"
+    },
+    {
+      "ad": "Subaşı Çeltik Havzası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Meriç'in Subaşı beldesi ve çevresinde yer alan, tava yöntemiyle sulanan geniş pirinç tarlaları, ilkbahar ve yaz aylarında ayna gibi parlayan su yüzeyleriyle özgün bir tarımsal peyzaj sunar.",
+      "gorsel_arama_terimi": "Paddy field in Turkey",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Meriç Çeltik Pirinci",
+      "aciklama": "Meriç Nehri'nin getirdiği mineralce zengin alüvyonlu topraklarda ve tatlı sularla yetiştirilen, iri taneli ve parlak yapısıyla bilinen yöresel pirinçtir."
+    },
+    {
+      "ad": "Karasu Sazan Buğulama",
+      "aciklama": "Meriç ve nehir kollarından avlanan tatlı su balıklarının defne yaprağı, soğan ve tereyağı eşliğinde güveçte veya tepside pişirildiği geleneksel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Geniş çeltik arazilerinin suyla dolduğu ilkbahar sonu veya hasat mevsimi olan eylül ve ekim ayları ziyaret için en uygun dönemdir.",
+    "ulasim_notu": "Edirne merkezden ve Uzunköprü üzerinden kara yolu bağlantısı bulunan ilçeye düzenli otobüs ve minibüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Sınır hattındaki taşkın ovası seddeleri boyunca yürüyüş yaparken sınır kurallarına dikkat edilmesi ve yerel çiftçilerin çeltik hasat dönemine saygı gösterilmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Meric River",
+    "Ergene River",
+    "Paddy field in Turkey"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "22",
+  "il_adi": "Edirne",
+  "ilce_adi": "Havsa",
+  "ilce_slug": "havsa",
+  "ilce_qid": "Q117272483",
+  "spot": "Osmanlı menzil mimarisinin izlerini taşıyan Havsa, Mimar Sinan eseri Sokollu Külliyesi ve bereketli Trakya tarım arazileriyle Edirne ovasının kavşak noktasında yer alır.",
+  "genel_bakis": "Havsa, Edirne il merkezinin güneydoğusunda, Ergene Havzası'nın bereketli düzlükleri üzerinde konumlanan köklü bir Trakya yerleşimidir. Tarih boyunca İstanbul'u Balkanlar ve Avrupa'ya bağlayan ana kervan yolu olan Sol Kol güzergâhında stratejik bir konaklama noktası olarak öne çıkmıştır. İlçenin bugünkü yerleşim karakteri, Osmanlı döneminde sadrazam Sokollu Mehmed Paşa tarafından tesis edilen büyük menzil külliyesi etrafında şekillenmiştir.\n\nİlçe coğrafyası geniş tarım ovaları, akarsu yatakları ve ayçiçeği tarlalarıyla çevrilidir. Sakin kasaba yaşamı, geleneksel tarımsal üretimi ve asırlık çınar ağaçlarının gölgelediği meydan dokusuyla Havsa, hem Edirne tarihinin önemli bir menzil durağı hem de Trakya kırsal kültürünün canlı bir temsilcisidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sokollu Mehmed Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sadrazam Sokollu Mehmed Paşa tarafından oğlu Kasım Paşa adına 1576-1577 yıllarında Mimar Sinan'a inşa ettirilen külliyenin ibadete açık ana yapısıdır. Kesme taş mimarisi ve tek kubbeli tasarımıyla klasik Osmanlı mimarisinin zarafetini taşır.",
+      "gorsel_arama_terimi": "Sokollu Mehmed Paşa Camii Havsa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Havsa Dua Kubbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sokollu Mehmed Paşa Külliyesi'nin eski arasta bölümünde yer alan, dört ayak üzerine kemerlerle oturtulmuş tarihi kubbedir. Sefer ve ticaret yolculuğuna çıkan kervanların yola çıkmadan önce toplandığı ve dua ettiği simgesel bir menzil anıtıdır.",
+      "gorsel_arama_terimi": "Havsa Dua Kubbesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sokollu Çifte Hamamı Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mimar Sinan tarafından tasarlanan Sokollu Mehmed Paşa Külliyesi'nin bir parçası olan tarihi çifte hamamın günümüze ulaşan kubbe ve duvar kalıntılarıdır. Dönemin anıtsal menzil yapılarının boyutlarını gözler önüne serer.",
+      "gorsel_arama_terimi": "Sokollu Hamamı Havsa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Trakya Beyaz Peyniri",
+      "aciklama": "Yörenin bereketli otlaklarında otlayan koyun ve inek sütlerinden geleneksel mayalama yöntemleriyle hazırlanan olgunlaştırılmış sert peynirdir."
+    },
+    {
+      "ad": "Havsa Kaçamağı",
+      "aciklama": "Mısır ununun kaynar suda karıştırılarak pişirilmesi, üzerine pekmez veya kızdırılmış tereyağı dökülerek servis edilmesiyle hazırlanan geleneksel Balkan kökenli lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi menzil yapılarını gezmek ve rengârenk ayçiçeği tarlalarını fotoğraflamak için ilkbahar ile erken sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "Edirne merkezine yaklaşık 27 kilometre mesafededir. D-100 kara yolu üzerinden toplu taşıma veya hususi araçlarla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki külliye kalıntıları ve Dua Kubbesi çevresinde kısa bir yürüyüş yaparak menzil kasabası mimari planı yerinde incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sokollu Mehmed Paşa Camii Havsa",
+    "Havsa Dua Kubbesi",
+    "Havsa Edirne"
+  ]
+}

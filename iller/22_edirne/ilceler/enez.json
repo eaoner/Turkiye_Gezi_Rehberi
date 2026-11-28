@@ -1,0 +1,64 @@
+{
+  "plaka": "22",
+  "il_adi": "Edirne",
+  "ilce_adi": "Enez",
+  "ilce_slug": "enez",
+  "ilce_qid": "Q1912026",
+  "spot": "Meriç Nehri'nin Ege Denizi ile buluştuğu noktada, antik çağların Ainos kentinden günümüze uzanan zengin tarihi ve lagün ekosistemiyle öne çıkan sınır kıyısı.",
+  "genel_bakis": "Enez, antik dönemde Ainos adıyla bilinen ve Trakya'nın Ege Denizi kıyısındaki en köklü yerleşimlerinden biridir. Meriç Nehri'nin denize döküldüğü deltada konumlanan ilçe; tarih boyunca deniz ticareti rotalarının kavşak noktası olmuş, Doğu Roma ve Ceneviz dönemlerinde stratejik tahkimatlarla güçlendirilmiştir. Antik liman kalıntıları, kale surları ve su altı arkeolojik buluntuları kentin geçmişteki denizcilik mirasını gözler önüne serer.\n\nİlçe toprakları Saros Körfezi'nin berrak kıyıları ile Gala Gölü Millî Parkı'nın sulak alan ekosistemini kapsar. Lagün gölleri, göçmen kuş rotaları ve endemik bitki türleriyle zengin bir biyoçeşitlilik sunan bu coğrafya; tarih meraklıları, su altı gözlemcileri ve kuş gözlemcileri için Trakya'nın en karakteristik doğal ve kültürel durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Enez Kalesi ve Fatih Camii (Ayasofya)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik akropol tepe üzerine inşa edilen kale, Doğu Roma dönemine ait dış ve iç sur kalıntılarını barındırır. Kale içerisinde yer alan ve 12. yüzyıldan kalan Ayasofya Kilisesi, Fatih Sultan Mehmet döneminde camiye dönüştürülmüş anıtsal bir tuğla yapıdır.",
+      "gorsel_arama_terimi": "Enez Kalesi Fatih Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gala Gölü Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Meriç Deltası üzerinde yer alan Pamuklu ve Gala göllerini kapsayan millî park, tepeli pelikan ve flamingo gibi çok sayıda göçmen su kuşunun konaklama ve üreme alanıdır. Sulak alan ekosistemi zengin bir bitki örtüsü sunar.",
+      "gorsel_arama_terimi": "Gala Golu Milli Parki",
+      "wikidata_qid": "Q6578058"
+    },
+    {
+      "ad": "Ainos Antik Kenti Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "MÖ 7. yüzyıldan itibaren önemli bir koloni ve liman kenti olan Ainos'tan günümüze ulaşan nekropol alanları, mozaikli villalar, şapel kalıntıları ve antik liman mendireği su altı ve kıyı şeridinde izlenebilir.",
+      "gorsel_arama_terimi": "Ainos antik kenti Enez",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Has Yunus Bey Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fatih Sultan Mehmet'in Kaptan-ı Deryası Has Yunus Bey'e atfedilen türbe, 15. yüzyıl Osmanlı dönemi klasik tuğla ve kesme taş işçiliğini yansıtan Osmanlı denizcilik mirası yapılarındandır.",
+      "gorsel_arama_terimi": "Has Yunus Bey Turbesi Enez",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Meriç Lagün Yılan Balığı",
+      "aciklama": "Meriç Deltası ve lagün göllerinde doğal ortamda yetişen, geleneksel ızgara veya buğulama yöntemleriyle pişirilen yağlı ve lezzetli bir balık türü."
+    },
+    {
+      "ad": "Enez Yöresel Mavi Yengeç",
+      "aciklama": "Saros Körfezi lagün sularından çıkarılan, kabuklu deniz ürünleri kültürünün yerel temsilcisi olan taze deniz lezzeti."
+    },
+    {
+      "ad": "Satır Et",
+      "aciklama": "Bölge meralarında yetiştirilen kuzuların etinin zırhla kıyılarak meşe kömürü ateşinde pişirilmesiyle hazırlanan yöresel Trakya eti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-haziran ayları kuş göçü ve doğa gözlemi için, temmuz ve ağustos ayları Saros kıyılarında deniz etkinlikleri için uygundur.",
+    "ulasim_notu": "Edirne merkezden Keşan ve İpsala bağlantılı kara yoluyla ulaşılır. Keşan üzerinden kalkan ilçe minibüsleri ve özel araçla seyahat mümkündür.",
+    "kulturel_ipucu": "Meriç Deltası sulak alanlarında kuş gözlemi yaparken dürbün bulundurmak ve arkeolojik kazı bölgelerinde işaretli yürüyüş parkurlarına sadık kalmak önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Enez Kalesi Edirne",
+    "Gala Golu Milli Parki",
+    "Saros Korfezi Enez",
+    "Ainos Enez"
+  ]
+}

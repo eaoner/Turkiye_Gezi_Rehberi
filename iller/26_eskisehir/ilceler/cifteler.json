@@ -1,0 +1,51 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Çifteler",
+  "ilce_slug": "cifteler",
+  "ilce_qid": "Q2396990",
+  "spot": "Sakarya Nehri'nin doğduğu berrak su kaynakları ve verimli tarım havzasıyla öne çıkan Çifteler, İç Anadolu bozkırında hayat bulan kadim bir su merkezidir.",
+  "genel_bakis": "Eskişehir'in güneydoğusunda uzanan Çifteler, Anadolu'nun en önemli akarsularından Sakarya Nehri'nin doğuş noktası olan Sakaryabaşı kaynağına ev sahipliği yapar. Karstik kaynaklardan yüzeye çıkan berrak sular, ilçe merkezine hayat verirken geniş bir ekolojik koridor ve canlı bir tatlı su ekosistemi oluşturur. Bozkır ikliminin hâkim olduğu bölge, tarih boyunca Hitit, Frig, Roma ve Selçuklu medeniyetlerine ev sahipliği yapmış verimli tarım topraklarıyla tanınır.\n\nİlçe, su altı florası ve berrak kaynak göletleriyle doğa gözlemcileri ile tatlı su dalgıçlarının odağındadır. Geleneksel tarım ve hayvancılık kültürünün korunduğu yerleşimde, su kenarındaki rekreasyon alanları ile çevredeki höyük ve antik yerleşim izleri dingin bir keşif rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sakaryabaşı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sakarya Nehri'nin çıkış noktası olan karstik kaynak göletidir. Yıl boyu berraklığını koruyan kaynak suları, tatlı su dalışı ve doğa gözlemi için zengin bir zemin sunar.",
+      "gorsel_arama_terimi": "Sakaryabaşı Çifteler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eminekin Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Çifteler ovasında yer alan ve İlk Tunç Çağı'ndan Demir Çağı'na kadar uzanan katmanlarıyla bölgenin en eski yerleşim izlerini barındıran arkeolojik sit alanıdır.",
+      "gorsel_arama_terimi": "Eminekin Höyüğü Çifteler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çifteler Su Altı Dalış Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Sakaryabaşı kaynağının berrak derinliklerinde su altı canlılığı ve bitki örtüsünü inceleme imkânı sunan tatlı su dalış güzergâhıdır.",
+      "gorsel_arama_terimi": "Sakaryabaşı dalış Çifteler",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Su Böreği",
+      "aciklama": "İnce açılmış yufkaların haşlanıp yöresel tereyağı ve peynirle kat kat döşenmesiyle hazırlanan geleneksel tepsi böreğidir."
+    },
+    {
+      "ad": "Haşhaşlı Çörek",
+      "aciklama": "Eskişehir yöresine özgü ezilmiş haşhaş harcının mayalı hamura katlanarak fırınlanmasıyla yapılan aromatik çörek türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, su kaynaklarının berraklığını gözlemlemek ve açık hava gezileri için en elverişli zamandır.",
+    "ulasim_notu": "Eskişehir il merkezine yaklaşık 65 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla düzenli olarak ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe pazarında köylerden getirilen doğal süt ürünleri, kurutulmuş sebzeler ve yerel tahıllar geleneksel üretim kültürünü yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sakaryabaşı Çifteler",
+    "Sakarya Nehri kaynağı Eskişehir"
+  ]
+}

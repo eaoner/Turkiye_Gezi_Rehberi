@@ -1,0 +1,64 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Tepebaşı",
+  "ilce_slug": "tepebasi",
+  "ilce_qid": "Q3906371",
+  "spot": "Porsuk Çayı'nın kuzeyinde yükselen Tepebaşı; sanayi mirası yapıları, çağdaş sanat alanları ve geniş üniversite yerleşkeleriyle kentin dinamik kültürel yüzünü temsil eder.",
+  "genel_bakis": "Eskişehir'in merkezini oluşturan iki ana metropol ilçeden biri olan Tepebaşı, Porsuk Çayı hattının kuzey yakasında uzanır. Tarihsel süreçte demiryolu ağının kesişim noktası ve Cumhuriyet devrinin ilk ağır sanayi hamlelerinin merkezi olan bölge, günümüzde endüstriyel mirasın kültür alanlarına dönüştüğü çağdaş bir kent dokusuna sahiptir. Anadolu Üniversitesi Yunus Emre Kampüsü'nün varlığı ilçeye sürekli canlı kalan bir entelektüel hareketlilik ve genç bir nüfus profili kazandırmıştır.\n\nİlçe sınırlarında yer alan eski kiremit ve un fabrikaları günümüzde çağdaş sanat müzelerine, kültür merkezlerine ve gençlik alanlarına ev sahipliği yapar. Kent Park ve Sazova Bilim Kültür ve Sanat Parkı gibi geniş ölçekli tematik parklar kentin yeşil dokusunu genişletirken, ilçenin modern cadde aksları heykeller, sergi salonları ve sahne sanatları merkezleriyle çevrilidir. Tepebaşı, demiryolu sanayisinin köklü geçmişini modern kentsel yaşamla başarılı şekilde bütünleştiren bir kimlik taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "TÜRASAŞ Devrim Arabası Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "1961 yılında Eskişehir Demiryolu Fabrikaları'nda Türk mühendisler ve işçiler tarafından kısıtlı sürede imal edilen ilk yerli otomobil Devrim ve fabrikanın tarihi makineleri bu alanda sergilenir.",
+      "gorsel_arama_terimi": "Devrim Arabası Eskişehir",
+      "wikidata_qid": "Q903426"
+    },
+    {
+      "ad": "Sazova Bilim Kültür ve Sanat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş bir gölet etrafında kurulan parkta masal şatosu, korsan gemisi, bilim deney merkezi, sabancı uzay evi ve amfi tiyatro gibi çok sayıda tematik yapı bir arada yer alır.",
+      "gorsel_arama_terimi": "Sazova Parkı Eskişehir",
+      "wikidata_qid": "Q17094038"
+    },
+    {
+      "ad": "Haller Gençlik Merkezi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1930'lu yıllarda inşa edilen tarihi yaş meyve sebze halinin özgün tuğla ve ahşap mimarisi korunarak kültür, sanat ve sosyal etkinlik alanına dönüştürüldüğü simgesel yapıdır.",
+      "gorsel_arama_terimi": "Haller Gençlik Merkezi Eskişehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eskişehir Çağdaş Cam Sanatları Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Yerli ve yabancı cam sanatçılarının el emeği eserlerinin sergilendiği, cam işçiliği ve çağdaş heykel sanatının inceliklerini yansıtan kültürel bir duraktır.",
+      "gorsel_arama_terimi": "Çağdaş Cam Sanatları Müzesi Eskişehir",
+      "wikidata_qid": "Q5036728"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çibörek",
+      "aciklama": "Kırım Tatar mutfağının kente mirası olan, ince açılmış mayasız hamurun kıymalı ve soğanlı harçla doldurulup derin sıcak yağda çok kısa sürede kabartılarak pişirildiği börektir."
+    },
+    {
+      "ad": "Balaban Kebabı",
+      "aciklama": "Kare dilimlenmiş tırnak pidelerin üzerine et suyu, tereyağı, yoğurt ve özel domates sosu gezdirilip köfte ile ızgara et dilimlerinin eklenmesiyle hazırlanan yöresel yemektir."
+    },
+    {
+      "ad": "Met Helvası",
+      "aciklama": "Un, şeker, yağ ve limon tuzuyla yoğrulup lif lif hale getirilen, adını geleneksel met çubuğu oyunundan alan silindirik kesimli hafif bir helva türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, açık hava parkları ve açık sanat koridorlarını yürüyerek gezmek için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Yüksek Hızlı Tren garından ilçeye doğrudan erişim mümkündür; ilçe içindeki müzeler, parklar ve yerleşkeler arasında modern tramvay ağı hizmet verir.",
+    "kulturel_ipucu": "İlçe genelinde sergilenen açık hava heykelleri ve dönüştürülmüş sanayi binaları Eskişehir'in çağdaş sanat yaklaşımını somut olarak yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sazova Parkı Eskişehir",
+    "Devrim Arabası Eskişehir",
+    "Haller Gençlik Merkezi Eskişehir",
+    "Porsuk Çayı Tepebaşı"
+  ]
+}

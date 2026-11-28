@@ -1,0 +1,62 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Günyüzü",
+  "ilce_slug": "gunyuzu",
+  "ilce_qid": "Q1919824",
+  "spot": "Arayit Dağı'nın eteklerinde uzanan Günyüzü, Bizans hac merkezi Germia antik kalıntıları, geleneksel kilimleri ve dingin kırsal dokusuyla öne çıkar.",
+  "genel_bakis": "Eskişehir'in güneydoğu ucunda yer alan Günyüzü, İç Anadolu bozkırının Sakarya Nehri havzasıyla buluştuğu verimli düzlüklerde kuruludur. Doğuda Ankara, güneyde Konya ile komşu olan ilçe, tarih boyunca stratejik geçiş yollarının üzerinde yer almıştır. Antik Roma ve Bizans devirlerinde şifalı suları ve dini yapılarıyla öne çıkan yerleşim, Selçuklu ve Osmanlı dönemlerinde Türkmen boylarının yerleşimiyle özgün kırsal kültürünü kazanmıştır.\n\nİlçenin coğrafi yapısına görkemli siluetiyle Arayit Dağı yön verirken eteklerindeki bereketli ovalarda tarım ve bağcılık hayatın temelini oluşturur. Tarihi Germia kalıntıları, Selçuklu devrinden izler taşıyan Gecek Camii ve geleneksel kök boyalı kilim dokumacılığı ilçenin kültürel kimliğini yansıtır. Günyüzü, kalabalıktan uzak dinginliği, kaya oyuğu mağaraları ve bozkırın asırlık yaşam geleneğiyle sakin bir rota niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Germia Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Gümüşkonak Mahallesi sınırlarında yer alan Germia, Erken Bizans döneminde Başmelek Mikail'e adanmış kutsal yapıları ve termal kaynaklarıyla imparatorluk çapında önemli bir hac merkeziydi. Alanda anıtsal bazilika kalıntıları, zemin mozaikleri ve antik su kanallarının izleri görülebilmektedir.",
+      "gorsel_arama_terimi": "Germia antik kenti bazilika Gumuskonak",
+      "wikidata_qid": "Q1513790"
+    },
+    {
+      "ad": "Gecek Selçuklu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gecek Mahallesi'nde yer alan yapı, Selçuklu mimarisinin yalın taş işçiliğini ve klasik kubbeli mekan kurgusunu günümüze taşır. Bahçesindeki asırlık çeşmesi ve devşirme taş detaylarıyla bölgenin kırsal Selçuklu mirasını yansıtır.",
+      "gorsel_arama_terimi": "Gunyuzu Gecek Koyu tarihi cami",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Günyüzü Şadırvanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan tarihi şadırvan, Roma dönemine tarihlenen antik bir su kaynağının üzerine inşa edilmiş ve yüzyıllar boyunca yerleşimin su kültürünün odak noktası olmuştur. Orijinal taş fıskiyesi yapının köklü geçmişini simgeler.",
+      "gorsel_arama_terimi": "Gunyuzu tarihi sadirvan Eskişehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yelini Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Arayit Dağı eteklerinde kalker bloklar içinde gelişen mağara, sarkıt ve dikitleriyle zengin karstik oluşumlara sahiptir. Doğa yürüyüşü ve mağara araştırmaları için elverişli bir doğal doku sunar.",
+      "gorsel_arama_terimi": "Gunyuzu Yelini Magarasi Eskişehir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Günyüzü Kavunu",
+      "aciklama": "Arayit Dağı eteklerindeki killi ve kumlu topraklarda susuz veya az suyla yetiştirilen, kendine has aroması ve yoğun tatlılığıyla tanınan yöresel kavun çeşididir."
+    },
+    {
+      "ad": "Haşhaşlı Bükme",
+      "aciklama": "Mayalı yufkaların dövülmüş yerli haşhaş ezmesiyle katlanıp fırınlanmasıyla hazırlanan, gevrek yapılı geleneksel hamur işidir."
+    },
+    {
+      "ad": "Ovmaç Çorbası",
+      "aciklama": "Un ve suyun elle ovalanarak küçük hamur taneleri haline getirilmesi, tereyağlı salçalı et suyunda pişirilmesiyle yapılan doyurucu bir bozkır çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları bozkırın yeşerdiği dönem olup sonbahar ayları ise kavun hasadı ve açık hava gezileri için en elverişli zamandır.",
+    "ulasim_notu": "Eskişehir il merkezine yaklaşık 135 kilometre mesafede olan ilçeye Sivrihisar güzergahı üzerinden kara yolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Kayakent ve Kavacık gibi köylerde sürdürülen geleneksel kök boyalı el dokuma kilimleri, yörenin asırlık Türkmen motiflerini yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Germia bazilika kalintilari Gumuskonak",
+    "Arayit Dagi Gunyuzu Eskisehir"
+  ]
+}

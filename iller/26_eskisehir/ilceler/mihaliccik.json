@@ -1,0 +1,52 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Mihalıççık",
+  "ilce_slug": "mihaliccik",
+  "ilce_qid": "Q377962",
+  "spot": "Sündiken Dağları'nın çam ormanlarıyla çevrili eteklerinde yükselen Mihalıççık, Yunus Emre'nin hoşgörü mirası ve el değmemiş doğasıyla tanınır.",
+  "genel_bakis": "Eskişehir'in doğusunda, İç Anadolu ile Karadeniz geçiş kuşağında konumlanan Mihalıççık, Sündiken ve Sivrihisar dağ silsilelerinin çevrelediği yüksek bir coğrafyada yer alır. Derin vadileri, zengin sarıçam ve karaçam ormanları ile Sakarya Nehri'nin kollarının şekillendirdiği arazi yapısı, ilçeye karakteristik bir İç Ege ve Orta Anadolu yayla peyzajı kazandırır. Tarih boyunca Frig, Roma, Bizans ve Selçuklu hâkimiyetine giren bölge, Osmanlı döneminde önemli bir menzil ve sancak idari birimi olarak varlığını sürdürmüştür.\n\nİlçenin manevi ve kültürel kimliği, Anadolu tasavvuf düşüncesinin ve Türkçenin usta şairi Yunus Emre ile özdeşleşmiştir. İlçe sınırları içerisindeki Sarıköy'de (Yunus Emre Mahallesi) yer alan türbe ve külliye, asırlardır sürdürülen kültürel belleğin merkezidir. Doğal alanları, zengin yaban hayatı ve tarımsal üretimiyle öne çıkan ilçe, özellikle coğrafi işaret tescilli Mihalıççık kirazı ve geleneksel yayla kültürüyle İç Batı Anadolu'nun özgün kırsal durakları arasında bulunur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yunus Emre Külliyesi ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yunus Emre Mahallesi sınırlarında bulunan külliye; Yunus Emre'nin kabri, anıt mezarı, cami ve şairin yaşamına dair belgelerin sergilendiği müze yapısından meydana gelir. Selçuklu mimari izlerini taşıyan anıtsal alan, tasavvuf tarihinin en önemli duraklarındandır.",
+      "gorsel_arama_terimi": "Yunus Emre Türbesi Mihalıççık",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çatacık Ormanları ve Yaban Hayatı Koruma Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sündiken Dağları üzerinde yer alan Çatacık mevkii, yaşlı sarıçam ve karaçam topluluklarına ev sahipliği yapar. Türkiye'nin önemli geyik üretim istasyonlarından birini barındıran saha, zengin flora ve fauna çeşitliliğiyle öne çıkar.",
+      "gorsel_arama_terimi": "Çatacık Ormanları Eskişehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gürleyik Şelalesi ve Subaşı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gürleyik Deresi boyunca uzanan vadide yer alan karstik kaynaklar, berrak kalker havuzları ve doğal çağlayanlar oluşturur. Vadi tabanı, serin su akıntıları ve çınar ağaçlarıyla çevrili zengin bir kanyon ekosistemine sahiptir.",
+      "gorsel_arama_terimi": "Gürleyik Şelalesi Mihalıççık",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mihalıççık Kirazı",
+      "aciklama": "Yüksek rakım ve elverişli mikroklimal iklim şartlarında yetişen, iri taneli, sert dokulu ve coğrafi işaret tesciline sahip bir meyvedir."
+    },
+    {
+      "ad": "Mihalıççık Güveci",
+      "aciklama": "Yörede yetişen kuzu eti ve taze sebzelerin toprak kaplarda ağır ateşte pişirilmesiyle hazırlanan geleneksel bir fırın yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, orman alanlarını gezmek ve yayla havasını deneyimlemek için en uygun zamandır.",
+    "ulasim_notu": "Eskişehir il merkezine yaklaşık 90 kilometre mesafede yer alır; ilçeye karayolu bağlantısının yanı sıra Yunus Emre durağından demiryolu ile de ulaşılabilir.",
+    "kulturel_ipucu": "Her yıl mayıs ayının ilk haftasında Yunus Emre Mahallesi'nde düzenlenen kültürel anma etkinlikleri, bölgenin manevi atmosferini yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Yunus Emre Türbesi Mihalıççık",
+    "Gürleyik Şelalesi",
+    "Çatacık Ormanları"
+  ]
+}

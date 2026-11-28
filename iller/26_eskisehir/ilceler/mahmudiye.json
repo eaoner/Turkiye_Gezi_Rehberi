@@ -1,0 +1,51 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Mahmudiye",
+  "ilce_slug": "mahmudiye",
+  "ilce_qid": "Q2615120",
+  "spot": "Osmanlı döneminden günümüze uzanan köklü at yetiştiriciliği geleneğiyle tanınan Mahmudiye, geniş haraları ve geleneksel İç Anadolu kırsal dokusuyla öne çıkar.",
+  "genel_bakis": "Eskişehir'in güneydoğusunda Yukarı Sakarya Havzası'nda yer alan Mahmudiye, düz arazileri ve verimli meralarıyla köklü bir tarım ve hayvancılık merkezidir. Yerleşimin temelleri, 1815 yılında Sultan II. Mahmud döneminde ordunun binek hayvanı ihtiyacını karşılamak üzere Çiftlik-i Hümayun adıyla kurulan askeri haraya dayanır. Tarihsel süreç boyunca Kafkas ve Kırım göçmenlerinin de iskân edildiği ilçe, farklı göçmen kültürlerinin harmanlandığı zengin bir folklorik yapıya kavuşmuştur.\n\nİlçenin en belirleyici kimliği, iki asrı aşan safkan Arap atı yetiştiriciliği kültürüdür. Günümüzde Tarım İşletmeleri Genel Müdürlüğü bünyesinde faaliyet gösteren Anadolu Tarım İşletmesi ve Türkiye Jokey Kulübü tesisleri, Türk yarışçılık tarihine yön veren atların yetiştiği başlıca merkezlerdendir. Düz topoğrafyası, sakin ilçe yerleşimi ve geniş bozkır meraları, Mahmudiye'ye özgün bir Orta Anadolu kırsal kimliği kazandırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Anadolu Tarım İşletmesi Harası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Temelleri 1815 yılında Çiftlik-i Hümayun adıyla atılan tarihi işletme, geniş otlakları ve geleneksel tavlalarıyla Türkiye'nin en köklü safkan Arap atı ıslah ve yetiştirme merkezlerindendir.",
+      "gorsel_arama_terimi": "Mahmudiye Harası Eskişehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mahmudiye Göletli Park",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinde yer alan su göleti ve çevresindeki yeşil doku, yürüyüş yolları ve dinlenme alanlarıyla bölge sakinlerinin açık hava rekreasyon ihtiyacını karşılayan ferah bir mekandır.",
+      "gorsel_arama_terimi": "Mahmudiye Göletli Park",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Esseyyid Osman Afif Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin köklü manevi mirasını simgeleyen tarihi türbe, sade taş mimarisi ve geleneksel ziyaretgah kültürüyle yerel hafızada önemli bir yer tutar.",
+      "gorsel_arama_terimi": "Esseyyid Osman Afif Türbesi Mahmudiye",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kırım Göbete Böreği",
+      "aciklama": "Kırım Tatar göçmenlerinin mutfak mirası olan, kat kat açılmış çıtır hamur arasına kıymalı ve soğanlı pirinçli harç konularak fırınlanan geleneksel tepsi böreği."
+    },
+    {
+      "ad": "Çibörek",
+      "aciklama": "İnce açılan mayasız hamurun kıymalı, soğanlı ve karabiberli sulu harçla doldurularak kızgın derin yağda kabartılarak pişirildiği meşhur hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık alan gezileri ve haralardaki yetiştiricilik faaliyetlerini gözlemlemek için ilkbahar sonu ile sonbahar başı en elverişli dönemdir.",
+    "ulasim_notu": "Eskişehir kent merkezine yaklaşık elli kilometre mesafede bulunan ilçeye karayolu üzerinden düzenli otobüs ve dolmuş seferleriyle ulaşılır.",
+    "kulturel_ipucu": "Tarihi harayı ve at çiftliklerini gezerken görevlilerin yönlendirmelerine uyulması ve atları ürkütecek ani hareketlerden kaçınılması tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mahmudiye Harası Eskişehir",
+    "Mahmudiye Göletli Park"
+  ]
+}

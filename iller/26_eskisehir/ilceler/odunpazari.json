@@ -1,0 +1,63 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Odunpazarı",
+  "ilce_slug": "odunpazari",
+  "ilce_qid": "Q49107201",
+  "spot": "Geleneksel ahşap konakları, külliyesi ve köklü el sanatlarıyla Eskişehir'in tarihi merkezi Odunpazarı.",
+  "genel_bakis": "Eskişehir'in güney tepelerinde yer alan Odunpazarı, kentin en eski yerleşim çekirdeğini oluşturur. Osmanlı döneminden günümüze ulaşan sivil mimari mirası, dar sokaklara sıralanan cumbalı konakları ve kıvrımlı taş döşeli yollarıyla geleneksel Anadolu kentsel dokusunu canlı tutar. Bölgenin adı, geçmişte çevre ormanlardan ve köylerden getirilen odunların kentin bu meydanında satışa sunulmasından gelir.\n\nİlçede yer alan Kurşunlu Külliyesi, lületaşı ustalarının atölyeleri, cam işleme merkezleri ve müzeler, bölgeyi zengin bir kültür sahasına dönüştürür. Çarşılarında ve avlularında sürdürülen ahşap ve taş işçiliği zanaatları, tarihi meydanlar boyunca uzanan mimari dokuyla bütünleşerek geçmiş ile günümüz arasında kesintisiz bir bağ kurar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Odunpazarı Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Osmanlı sivil mimarisini yansıtan cumbalı, ahşap karkas ve kerpiç dolgulu tarihi konaklar, korunan sokak dokusuyla ilçenin ana karakterini oluşturur.",
+      "gorsel_arama_terimi": "Odunpazarı tarihi evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kurşunlu Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On altıncı yüzyılda vezir Çoban Mustafa Paşa tarafından yaptırılan külliye; cami, medrese, sıbyan mektebi, kervansaray ve imarethane birimlerinden oluşur.",
+      "gorsel_arama_terimi": "Kurşunlu Külliyesi Eskişehir",
+      "wikidata_qid": "Q6073860"
+    },
+    {
+      "ad": "Eskişehir Çağdaş Cam Sanatları Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Restore edilen tarihi Odunpazarı evlerinde yer alan müze, yerli ve yabancı cam sanatçılarının özgün eserlerine ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Çağdaş Cam Sanatları Müzesi Eskişehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şelale Park",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Odunpazarı tepesinde yer alan alan, kentin silüetini ve tarihi yerleşim alanlarını geniş bir açıdan izleme imkanı sunar.",
+      "gorsel_arama_terimi": "Odunpazarı Şelale Park Eskişehir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çibörek",
+      "aciklama": "Kıymalı ve baharatlı harçla doldurulan ince hamurun kızgın yağda kısa sürede pişirilmesiyle hazırlanan geleneksel börek."
+    },
+    {
+      "ad": "Balaban Kebabı",
+      "aciklama": "Kemik suyuyla ıslatılmış pide dilimleri üzerine köfte, ızgara et, domates sosu, yoğurt ve kızdırılmış tereyağı eklenerek sunulan yöresel kebap."
+    },
+    {
+      "ad": "Met Helvası",
+      "aciklama": "Un, şeker, yağ ve limon tuzuyla hazırlanan lifli dokusu ve yuvarlak silindir biçimiyle bilinen geleneksel helva."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları açık havada sokakları ve külliye avlularını yürüyerek gezmek için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Eskişehir şehir merkezinden tramvay veya toplu taşıma araçlarıyla Tarihi Odunpazarı bölgesine kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Bölgede sürdürülen lületaşı işlemeciliği ve sıcak cam üfleme atölyeleri geleneksel zanaatların yerinde gözlemlenmesi açısından önemlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Odunpazarı tarihi evleri",
+    "Kurşunlu Külliyesi Eskişehir",
+    "Eskişehir Odunpazarı sokakları"
+  ]
+}

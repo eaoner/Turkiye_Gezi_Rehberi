@@ -1,0 +1,59 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Seyitgazi",
+  "ilce_slug": "seyitgazi",
+  "ilce_qid": "Q1873555",
+  "spot": "Seyyid Battal Gazi Külliyesi ve Frig Vadisi kaya anıtlarıyla İç Anadolu'nun köklü inanç ve uygarlık kavşağı.",
+  "genel_bakis": "Eskişehir'in güneyinde yer alan Seyitgazi, tarih boyunca Frig, Roma, Bizans, Selçuklu ve Osmanlı medeniyetlerinin kesişim noktasında bulunmuş köklü bir yerleşimdir. İlçe toprakları, antik çağda Dağlık Frigya olarak adlandırılan ve tüf kayalara oyulmuş anıtsal dini alanların, mezar odalarının ve savunma kalelerinin yer aldığı geniş coğrafyayı kapsar.\n\nİlçenin merkez tepesinde yükselen Seyyid Battal Gazi Külliyesi, Selçuklu ve Osmanlı dönemlerinde inşa edilen cami, türbe, medrese, aşevi ve dergâh yapılarıyla önemli bir inanç merkezidir. Doğal kaya oluşumları, vadiler ve asırlık kültür mirası Seyitgazi'ye İç Anadolu bozkırında belirgin bir tarihsel kimlik kazandırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Seyyid Battal Gazi Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Üçler Tepesi üzerinde konumlanan külliye; cami, türbe, medrese, dergâh ve aşevi bölümlerinden oluşur. Selçuklu Sultanı I. Alâeddin Keykubad'ın annesi Ümmühan Hatun tarafından inşa ettirilen yapı topluluğu, Osmanlı döneminde ilave edilen bölümlerle genişletilmiştir.",
+      "gorsel_arama_terimi": "Seyyid Battal Gazi Külliyesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kümbet Vadisi ve Himmet Baba Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kümbet köyü sınırlarında yer alan sekizgen gövdeli ve pramidal külahlı türbe, Selçuklu mimarisinin yalın taş işçiliğini yansıtır. Bölgedeki antik kaya mezarları ve Frig yerleşim izleri yapının çevresinde izlenebilir.",
+      "gorsel_arama_terimi": "Himmet Baba Türbesi Seyitgazi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırkinler Kaya Yerleşimi",
+      "kategori": "Antik Kent",
+      "aciklama": "Yumuşak volkanik tüf kütlelerine oyulmuş çok katlı odalar, mezar odaları ve geçitlerden oluşan kaya kompleksi, Frig ve Bizans dönemlerinde sığınma ve yerleşim amacıyla kullanılmıştır.",
+      "gorsel_arama_terimi": "Kırkinler Seyitgazi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Doğanlı Kale",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Frig Vadisi kaya savunma yapılarından biri olan kale, sarp bir kaya bloğu üzerine oyulmuş gözetleme kuleleri, sarnıçlar ve basamaklı geçitlerle bölge coğrafyasına hâkim konumdadır.",
+      "gorsel_arama_terimi": "Doğanlı Kale Seyitgazi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Haşhaşlı Çörek",
+      "aciklama": "Seyitgazi ve çevresinde yetiştirilen haşhaş tohumlarının ezilmesiyle hazırlanan iç harcın mayalı hamur katları arasına sürülerek fırınlandığı geleneksel hamur işidir."
+    },
+    {
+      "ad": "Göbete",
+      "aciklama": "Kıymalı veya tavuklu iç harçla doldurulan, çıtır katmanlara sahip geleneksel fırın böreğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava yürüyüşleri ve vadi keşifleri için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "Eskişehir il merkezine yaklaşık 43 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla düzenli olarak ulaşılabilir.",
+    "kulturel_ipucu": "Üçler Tepesi'ndeki külliye avlusundan Seyitgazi Ovası'nın ve çevredeki tepe silüetlerinin geniş manzarası izlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Seyyid Battal Gazi Külliyesi",
+    "Seyitgazi Battal Gazi Türbesi",
+    "Frig Vadisi Doğanlı Kale"
+  ]
+}

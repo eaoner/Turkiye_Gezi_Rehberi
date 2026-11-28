@@ -1,0 +1,51 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Beylikova",
+  "ilce_slug": "beylikova",
+  "ilce_qid": "Q49101306",
+  "spot": "İç Anadolu bozkırının ortasında Porsuk Çayı havzasıyla bereketlenen Beylikova, köklü demiryolu mirası ve zengin tarım kültürüyle öne çıkıyor.",
+  "genel_bakis": "Eskişehir'in doğu kesiminde yer alan Beylikova, İç Batı Anadolu bozkır kuşağının verimli düzlüklerinde kurulmuştur. İlçe merkezinin güneyinden geçen Porsuk Çayı, yüzyıllar boyunca bölgenin hem tarımsal omurgasını oluşturmuş hem de yerleşim dokusunu şekillendirmiştir. 19. yüzyılın son çeyreğinde inşa edilen Berlin-Bağdat Demiryolu hattının ilçeden geçmesi, küçük bir kırsal yerleşimi önemli bir tarım ve lojistik merkezine dönüştürmüştür. Tarih boyunca Frig, Roma, Selçuklu ve Osmanlı dönemlerine tanıklık eden bu topraklar, günümüzde dingin kır yaşamının ve bozkır geleneğinin korunduğu yerleşimlerdendir.\n\nİlçenin karakteristik coğrafi yapısı; geniş tarım arazileri, meralar ve yer yer Porsuk yatağı boyunca uzanan söğütlük alanlardan meydana gelir. Büyükbaş hayvancılık ve süt üretiminde bölgenin önde gelen merkezlerinden biri olan Beylikova, doğa ve kır turizmi açısından sakin rotalar sunar. Tarihi istasyon yapısı, çevredeki höyük yerleşimleri ve baraj göletleri, İç Anadolu'nun sakin bozkır ritmini deneyimlemek isteyenler için yalın ve özgün keşif olanakları barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Beylikova Tren İstasyonu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1890'lı yıllarda Anadolu-Bağdat Demiryolu hattı kapsamında inşa edilen tarihi istasyon kompleksi, taş mimarisi ve lojmanlarıyla dönemin demiryolu mirasını yansıtır.",
+      "gorsel_arama_terimi": "Beylikova tren istasyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Porsuk Çayı Beylikova Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırları boyunca uzanan Porsuk Çayı ve kıyısındaki doğal söğüt korulukları, bölgenin kuş ve yaban hayatına ev sahipliği yapan kırsal dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Porsuk Cayi Beylikova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Beylikova Rezervuarı ve Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tarımsal sulama amacıyla oluşturulan ve çevresini saran bozkır tepeleriyle bütünleşen gölet, amatör olta balıkçılığı ve doğa yürüyüşleri için tercih edilen bir sulak alandır.",
+      "gorsel_arama_terimi": "Beylikova goleti",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Beylikova Süt Ürünleri ve Çömlek Peyniri",
+      "aciklama": "İlçedeki yoğun süt hayvancılığı geleneğiyle üretilen doğal tereyağı, kaymak ve toprak kaplarda olgunlaştırılan çömlek peyniri."
+    },
+    {
+      "ad": "Bozkır Haşhaşlı Çöreği",
+      "aciklama": "Eskişehir fırın kültürünün vazgeçilmezi olan, dövülmüş haşhaş ezmesiyle kat kat açılıp fırınlanan geleneksel mayalı hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları bozkır ikliminin yumuşak seyrettiği en elverişli zaman dilimidir.",
+    "ulasim_notu": "Eskişehir il merkezine yaklaşık 70 km mesafededir; karayolunun yanı sıra bölgesel tren seferleriyle de ilçeye ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki geleneksel halk pazarında taze süt ürünleri ve köy fırınlarında pişirilen haşhaşlı ekmekler bulunur."
+  },
+  "gorsel_arama_terimleri": [
+    "Beylikova tren istasyonu",
+    "Beylikova Eskişehir"
+  ]
+}

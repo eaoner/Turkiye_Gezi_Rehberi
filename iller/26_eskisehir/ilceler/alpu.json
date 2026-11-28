@@ -1,0 +1,52 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Alpu",
+  "ilce_slug": "alpu",
+  "ilce_qid": "Q49100557",
+  "spot": "Verimli Alpu Ovası'nın merkezinde yer alan ilçe, köklü lületaşı ocakları, höyükleri ve geleneksel İç Anadolu tarım kültürüyle öne çıkar.",
+  "genel_bakis": "Eskişehir'in doğusunda uzanan Alpu, geniş ve verimli ovaları, tarımsal üretimi ve zengin yeraltı kaynaklarıyla İç Anadolu'nun karakteristik yerleşimlerinden biridir. Tarih boyunca Hitit, Frig, Roma ve Bizans dönemlerine tanıklık eden bölge, Osmanlı devrinde de tarım ve ticaret yolları üzerinde önemli bir geçiş noktası olmuştur. Porsuk Çayı havzasının suladığı topraklar, tahıl ambarı kimliğini pekiştirirken ilçeyi çevreleyen tepeler köklü bir geçmişin izlerini taşır.\n\nAlpu denildiğinde akla ilk gelen değerlerden biri, Beyaz Altın olarak da anılan lületaşı yataklarıdır. İlçeye bağlı köylerde yüzyıllardır geleneksel yöntemlerle yeraltından çıkarılan lületaşı, bölgenin simgesi haline gelmiştir. Düz ayak coğrafyası, kırsal mimari örnekleri, höyükleri ve sakin köy hayatıyla ilçe, dingin bir Anadolu rotası arayanlar için özgün bir keşif durağıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Beyazaltın Lületaşı Ocakları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eski adıyla Sepetçi köyü sınırlarında yer alan saha, dünyaca ünlü Eskişehir lületaşının en önemli çıkarım merkezlerindendir. Yeraltı kuyularından geleneksel usullerle çıkarılan mineralin ocak sahası bölgenin jeolojik mirasını yansıtır.",
+      "gorsel_arama_terimi": "Beyazaltın lületaşı Eskişehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alpu Gar Binası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tarihi Anadolu-Bağdat Demiryolu hattının önemli duraklarından biri olan Alpu Tren İstasyonu, geç Osmanlı ve erken Cumhuriyet dönemi mimarisinin zarif çizgilerini taşır.",
+      "gorsel_arama_terimi": "Alpu Tren İstasyonu Eskişehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karahöyük Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Alpu Ovası'nın zengin geçmişine tanıklık eden höyük, Tunç Çağı ve Demir Çağı yerleşim katmanlarıyla bölgenin en eski yerleşim alanları arasında gösterilmektedir.",
+      "gorsel_arama_terimi": "Alpu Karahöyük Eskişehir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Haşhaşlı Çörek",
+      "aciklama": "Mayalı hamurun ezilmiş sarı haşhaş ve sıvı yağ karışımıyla kat kat açılmasıyla hazırlanan, fırında nar gibi kızartılan geleneksel hamur işidir."
+    },
+    {
+      "ad": "Göbete",
+      "aciklama": "İnce açılmış katmerli hamur arasına kıymalı, pirinçli veya soğanlı iç harç konularak tepside pişirilen geleneksel bir börek çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, ovanın serin ve yürüyüşe elverişli olduğu en uygun dönemdir.",
+    "ulasim_notu": "Eskişehir il merkezinden kalkan banliyö trenleri veya ilçe minibüsleri ile karayolundan yaklaşık 40 dakikada ulaşılabilir.",
+    "kulturel_ipucu": "Lületaşı madenciliğinin yapıldığı köylerde zanaatkarların ham taşı işleme tekniklerini gözlemlemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Beyazaltın lületaşı Alpu",
+    "Alpu Tren Garı Eskişehir",
+    "Alpu Ovası Eskişehir"
+  ]
+}

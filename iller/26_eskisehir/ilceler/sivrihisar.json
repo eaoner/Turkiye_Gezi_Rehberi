@@ -1,0 +1,64 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Sivrihisar",
+  "ilce_slug": "sivrihisar",
+  "ilce_qid": "Q1019915",
+  "spot": "Anadolu bozkırının kadim kavşağında yükselen Sivrihisar; ahşap direkli ulu mabedi, Frig kaya anıtları ve tarihi sokak dokusuyla yüzyılların kültürel birikimini barındırır.",
+  "genel_bakis": "Eskişehir'in güneydoğusunda, dik ve sarp kayalıkların eteğinde konumlanan Sivrihisar, tarih boyunca Frig, Roma, Bizans ve Selçuklu medeniyetlerine ev sahipliği yapmış stratejik bir yerleşim merkezidir. Kral Yolu üzerinde yer alması sebebiyle daima ticari ve askeri hareketliliğe sahne olan ilçe, ahşap işçiliğinin şaheseri sayılan anıtsal ibadethaneleri, taş konakları ve dar sokaklarıyla İç Anadolu'nun geleneksel sivil mimarisini günümüze taşır.\n\nİlçenin güneyinde yer alan antik miras alanları ve çevresindeki sulak sahalar, Sivrihisar'ı yalnızca mimari açıdan değil arkeolojik ve coğrafi bakımdan da zengin kılar. Ahşap tavanlı anıtsal camilerin taşıyıcı sütun düzeni ile kaya bloklarının harmanlandığı ilçe dokusu, bozkırın ortasında kendine has kültürel kimliğini ve zanaat geleneğini özenle muhafaza eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sivrihisar Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Anadolu'daki ahşap hipostil cami mimarisinin en yetkin örneklerindendir. Altmış yedi adet ardıç ve sarıçam sütun üzerine kurulan yapı, Selçuklu dönemi ahşap oymacılığı ve ceviz ağacından kündekari minberiyle öne çıkar.",
+      "gorsel_arama_terimi": "Sivrihisar Ulu Camii",
+      "wikidata_qid": "Q23924719"
+    },
+    {
+      "ad": "Pessinus Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Ballıhisar köyü sınırlarında kurulan kent, antik dönemde tanrıça Kibele'nin ana kült merkeziydi. Helenistik ve Roma dönemlerine ait tiyatro, meclis binası ve tapınak basamaklarının kalıntıları yerinde görülebilir.",
+      "gorsel_arama_terimi": "Pessinus Ballihisar",
+      "wikidata_qid": "Q850257"
+    },
+    {
+      "ad": "Sivrihisar Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçeye hakim sarp kayalıkların üzerine inşa edilen sekizgen prizma gövdeli kule, taş kaidesi ve seyir noktası niteliğindeki konumuyla kentsel siluetin belirleyici simgelerindendir.",
+      "gorsel_arama_terimi": "Sivrihisar Saat Kulesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Balıkdamı Sulak Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sakarya Nehri'nin kollarından beslenen saha, sazlık alanları ve zengin sucul ekosistemiyle göçmen kuşların Orta Anadolu'daki temel üreme ve konaklama duraklarından biridir.",
+      "gorsel_arama_terimi": "Balikdami Sivrihisar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sivrihisar Muska Baklavası",
+      "aciklama": "İncecik açılan yufkaların muska formunda katlanıp bol ceviz içi ve özel şerbetle buluşturulmasıyla hazırlanan tescilli geleneksel tatlıdır."
+    },
+    {
+      "ad": "Sivrihisar Dövme Sucuğu",
+      "aciklama": "Geleneksel usullerle hazırlanan etin özel baharat karışımıyla harmanlanıp bağırsaklara doldurulması ve dinlendirilmesiyle elde edilen aromatik sucuktur."
+    },
+    {
+      "ad": "Kelem Sarması",
+      "aciklama": "Yörede kelem adıyla bilinen lahana yapraklarının kıymalı ve bulgurlu iç harçla sarılıp ağır ateşte pişirildiği yöresel tencere yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbaharın ılıman günleri, karasal iklimin hüküm sürdüğü ilçeyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Ankara-Eskişehir karayolu güzergahında bulunan ilçeye il merkezinden ve komşu şehirlerden karayoluyla doğrudan ulaşım mümkündür.",
+    "kulturel_ipucu": "İlçenin geleneksel çarşısında asırlardır sürdürülen telkâri ve gümüş işlemeciliği zanaatkarlığı incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sivrihisar Ulu Camii",
+    "Pessinus Antik Kenti",
+    "Sivrihisar Saat Kulesi",
+    "Balikdami Sivrihisar"
+  ]
+}

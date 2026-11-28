@@ -1,0 +1,51 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Mihalgazi",
+  "ilce_slug": "mihalgazi",
+  "ilce_qid": "Q2397202",
+  "spot": "Sakarya Nehri vadisinde Akdeniz mikrokliması barındıran Mihalgazi, yemyeşil seraları, termal kaynakları ve narenciye bahçeleriyle öne çıkar.",
+  "genel_bakis": "Eskişehir il merkezinin kuzeyinde, Sakarya Nehri'nin açtığı derin vadide konumlanan Mihalgazi, İç Anadolu Bölgesi genelindeki karasal iklim şartlarından bütünüyle ayrılan korunaklı bir mikroklima havzasına sahiptir. Vadi tabanında hüküm süren ılıman hava koşulları sayesinde ilçe, zengin sebze ve meyve üretimiyle bölgenin önemli örtü altı tarım merkezlerinden biri haline gelmiştir. Eski adıyla Gümele olarak bilinen yerleşim, adını Osmanlı Devleti'nin kuruluş dönemindeki önemli kumandanlardan Gazi Mihal Bey'den almaktadır.\n\nİlçenin bereketli toprakları ve engebeli dağ yamaçları arasında uzanan kırsal doku, sakin ve doğayla baş başa kalmak isteyenler için elverişli güzergâhlar sunar. Sakarya Nehri boyunca uzanan yeşil şerit, çevreleyen kireçtaşı kayalıklar ve yer altından kaynayan zengin mineralli sıcak su kaynakları, Mihalgazi'nin karakteristik coğrafi kimliğini oluşturur. Geleneksel kırsal üretim biçimlerinin korunduğu vadide, her mevsim taze tarım ürünleri ve doğal dinlenme alanları ziyaretçileri karşılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sakarya Nehri Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin içinden akarak vadi tabanına hayat veren Sakarya Nehri, zengin bitki örtüsü ve kanyon benzeri dik yamaçlarıyla dikkat çeker. Kıyı boyunca yürüyüş ve doğa gözlemi yapmak mümkündür.",
+      "gorsel_arama_terimi": "Sakarya Nehri vadisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mihalgazi Termal Kaynakları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sakarya Vadisi fay hatları boyunca yeryüzüne ulaşan zengin mineralli sıcak sular, geleneksel banyo ve kaplıca kültürünün önemli bir parçasını oluşturur.",
+      "gorsel_arama_terimi": "Mihalgazi kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mihalgazi Seraları ve Bahçeleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Mikroklima iklimi sayesinde İç Anadolu ortasında narenciye, incir ve turfanda sebze yetiştirilen geniş sera ve meyve bahçeleri, ilçenin tarımsal peyzajını yansıtır.",
+      "gorsel_arama_terimi": "Mihalgazi seraları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gümele Güveci",
+      "aciklama": "Yörede yetiştirilen taze sebzeler ve etin toprak kaplarda kısık ateşte ağır ağır pişirilmesiyle hazırlanan geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Mihalgazi İnciri",
+      "aciklama": "Sakarya Vadisi'nin mikroklimatik şartlarında olgunlaşan, ince kabuklu ve yüksek şeker oranına sahip taze incirdir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları ılık havaları ve canlı vadi doğasını izlemek için en uygun dönemdir.",
+    "ulasim_notu": "Eskişehir il merkezinden kuzeye ayrılan asfalt vadi yolu üzerinden minibüs veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Haftalık kurulan ilçe pazarında doğrudan yerel üreticilerin tezgâh açtığı taze sebze ve meyveler temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sakarya Nehri",
+    "Mihalgazi Eskişehir"
+  ]
+}

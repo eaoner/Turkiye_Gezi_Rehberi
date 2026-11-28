@@ -1,0 +1,51 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "İnönü",
+  "ilce_slug": "inonu",
+  "ilce_qid": "Q49110548",
+  "spot": "Milli Mücadele'nin dönüm noktası muharebelerine sahne olan İnönü, sarp kayalıklara oyulmuş tarihi mağaraları ve Türk sivil havacılık mirasıyla öne çıkar.",
+  "genel_bakis": "Eskişehir'in batısında yer alan İnönü, dik kalker kayalıkların eteğinde kurulu köklü bir yerleşim merkezidir. İlçe, Frig ve Roma dönemlerinden bu yana yerleşim gören kayalıklara oyulmuş çok katlı mağaraları ve savunmaya elverişli topoğrafyasıyla bilinir. Kurtuluş Savaşı sırasında Batı Cephesi'nin en kritik savunma hatlarından birini oluşturan ilçe, I. ve II. İnönü Muharebeleri ile Türkiye Cumhuriyeti'nin kuruluş sürecinde simgeleşmiş tarihi bir coğrafyadır.\n\nİnönü, askeri ve arkeolojik mirasının yanı sıra doğal hava koridorları sayesinde Türkiye'nin önde gelen hava sporları merkezleri arasındadır. Türk Hava Kurumu'na bağlı eğitim tesisleri ve planör pistleri, ilçenin sarp yamaçlarında sivil havacılık geleneğini yaşatır. Geleneksel kırsal mimarisi, zengin su kaynakları ve Milli Mücadele döneminden kalan mevzi kalıntıları, ilçeye çok yönlü bir kültürel derinlik kazandırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İnönü Savaşları Karargah Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İnönü Muharebeleri sırasında Batı Cephesi Komutanı İsmet İnönü tarafından karargah binası olarak kullanılan tarihi yapı, askeri haritalar, dönem fotoğrafları, muharebe belgeleri ve subay eşyalarının sergilendiği bir hafıza mekanıdır.",
+      "gorsel_arama_terimi": "İnönü Savaşları Karargah Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnönü Mağaraları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin sırtını yasladığı dik kalker kayalıklara oyulmuş çok katlı mağara yerleşimleri, Roma ve Bizans dönemlerinde savunma, sığınak ve gözetleme amacıyla kullanılmış oyma galerilerden oluşur.",
+      "gorsel_arama_terimi": "İnönü Mağaraları Eskişehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Türk Hava Kurumu İnönü Havacılık Eğitim Merkezi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Bölgenin coğrafi ve meteorolojik hava akımları sayesinde planör, yamaç paraşütü ve yelkenkanat uçuşları için ulusal ölçekte önem taşıyan, havacılık kültürünün köklü merkezidir.",
+      "gorsel_arama_terimi": "Türk Hava Kurumu İnönü Havacılık Eğitim Merkezi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İnönü Manda Kaymağı",
+      "aciklama": "İlçenin sulak çayırlarında beslenen mandaların sütünden geleneksel yöntemlerle elde edilen yoğun kıvamlı kaymak."
+    },
+    {
+      "ad": "Haşhaşlı Çörek",
+      "aciklama": "Taş fırınlarda ezilmiş haşhaş ezmesi ve mayalı hamurla kat kat hazırlanan yöresel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri, tarihi mekan gezileri ve hava sporları etkinliklerini izlemek için en uygun zaman ilkbahar sonu ve sonbahar aylarıdır.",
+    "ulasim_notu": "Eskişehir il merkezine yaklaşık otuz beş kilometre mesafedeki ilçeye karayolu ve düzenli minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki dik merdivenlerle kaya mağaralarına çıkarken uygun tabanlı ayakkabı tercih edilmesi tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "İnönü Savaşları Karargah Müzesi",
+    "İnönü Mağaraları Eskişehir"
+  ]
+}

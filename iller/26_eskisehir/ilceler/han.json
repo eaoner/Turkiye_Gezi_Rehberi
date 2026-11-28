@@ -1,0 +1,52 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Han",
+  "ilce_slug": "han",
+  "ilce_qid": "Q49104009",
+  "spot": "Frig Vadisi'nin güney ucunda yer alan Han, kayalara oyulmuş yer altı yerleşimi, antik su kanalları ve Osmanlı kervansaray mirasıyla öne çıkar.",
+  "genel_bakis": "Eskişehir'in güneyinde, Afyonkarahisar sınırına komşu olan Han ilçesi, antik dönemden günümüze kesintisiz iskân görmüş stratejik bir boğaz yerleşimidir. Tarihi Frigya Dağlık Bölgesi sınırlarında kalan coğrafya, tüf kayalıkların kolay işlenebilir yapısı sayesinde Helenistik, Roma ve Bizans dönemlerinde geniş ölçekli kaya mimarisine sahne olmuştur. Kayalara oyulmuş tahıl ambarları, sarnıçlar ve yeraltı dehlizleri ilçenin savunma ve yerleşim tarihindeki belirleyici unsurlar arasındadır.\n\nOsmanlı devrinde kervan ve sefer güzergâhı üzerinde önemli bir menzil noktası haline gelen ilçe, adını burada inşa edilen menzil hanından almıştır. Günümüzde sakin bir kırsal doku sergileyen Han, çevresindeki kaya mezarları, anıtsal çeşmeler ve zengin arkeolojik kalıntılarla geçmişin izlerini canlı biçimde korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Han Yeraltı Şehri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki kayalık tepe altına oyulmuş çok katlı yerleşim alanıdır. Katlar arası geçiş tünelleri, mekanik kilit taşları, sarnıçlar, depo odaları ve havalandırma bacalarıyla bölgedeki savunma mimarisinin önemli örneklerindendir.",
+      "gorsel_arama_terimi": "Han Yeraltı Şehri Eskişehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hüsrev Paşa Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dördüncü Murad'ın veziriazamı Hüsrev Paşa tarafından 1630'lu yıllarda yaptırılan menzil külliyesidir. Külliye bünyesinde yer alan han, cami, hamam ve çeşme yapıları dönemin menzil mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Hüsrev Paşa Camii Han Eskişehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gökçeyayla Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe sınırları dahilindeki Gökçeyayla mevkisinde tüf kayalıklara oyulmuş Frig ve Roma dönemlerine ait anıtsal cepheli kaya mezarları ve nişlerden oluşur.",
+      "gorsel_arama_terimi": "Eskişehir Frig Vadisi kaya mezarları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Haşhaşlı Çörek",
+      "aciklama": "Mayalı hamurun ezilmiş yerel sarı haşhaş ve zeytinyağı karışımıyla kat kat açılıp fırınlanmasıyla hazırlanan yöresel hamur işidir."
+    },
+    {
+      "ad": "Göbete",
+      "aciklama": "İnce açılmış yufka katları arasına pirinç ve kıymalı harç konularak fırında pişirilen geleneksel börektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ile sonbahar ayları, açık hava arkeolojik alanlarını ve yayla iklimine sahip ilçeyi gezmek için uygundur.",
+    "ulasim_notu": "Eskişehir merkezinden Seyitgazi güzergâhı üzerinden yaklaşık 85 kilometrelik asfalt yolla ulaşılır; toplu taşıma araçları ilçe merkezine düzenli sefer yapar.",
+    "kulturel_ipucu": "Yer altı galerileri ve tüf kaya alanlarını gezerken engebeli zeminler için kaymaz tabanlı ayakkabı ve aydınlatma kaynağı bulundurulması tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Han Yeraltı Şehri Eskişehir",
+    "Hüsrev Paşa Külliyesi Han Eskişehir",
+    "Eskişehir Han Frig Vadisi"
+  ]
+}

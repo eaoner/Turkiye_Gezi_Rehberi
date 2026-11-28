@@ -1,0 +1,85 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "il_slug": "eskisehir",
+  "il_qid": "Q483053",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Frigya Kaya Anıtlarından Bozkırın Kültür Merkezine",
+  "kapak_alt_baslik": "Porsuk Çayı kıyısındaki tarihi yerleşimler, anıtsal ahşap camiler ve kaya anıtlarıyla İç Anadolu'nun kadim kavşağı",
+  "kapak_gorsel_sorgulari": [
+    "Sivrihisar Ulu Camii",
+    "Yazılıkaya Midas Monument",
+    "Odunpazarı houses Eskisehir",
+    "Kursunlu Mosque and Complex Eskisehir"
+  ],
+  "editoryal_giris": "İç Anadolu Bölgesi'nin batısında yer alan Eskişehir, Porsuk Çayı'nın suladığı verimli vadiler ile Frig Dağlık Bölgesi'nin kayalık platoları arasında köklü bir yerleşim tarihine sahiptir. Antik çağlarda Dorylaion adıyla bilinen kent, Roma ve Bizans devirlerinden itibaren önemli bir kavşak noktası işlevi üstlenmiş, Selçuklu ve Osmanlı dönemlerinde de stratejik konumunu korumuştur. Tarihi Odunpazarı semtindeki geleneksel sivil mimari örnekleri, Kurşunlu Külliyesi ve UNESCO Dünya Mirası Listesi'nde yer alan Sivrihisar Ulu Camii, ahşap işçiliği ile taş işçiliğinin bölgedeki en somut yapısal tanıkları arasındadır.\n\nİlin güney kesiminde uzanan Frig Vadisi, Yazılıkaya Midas Kenti başta olmak üzere açık hava tapınakları, sunaklar ve kaya mezarlarıyla Anadolu arkeolojisinde belirleyici bir yere sahiptir. Sakarya Nehri'nin ana kaynağını oluşturan Çifteler Sakaryabaşı ile kuzeydeki Çatacık Ormanları, bozkırın ortasında farklı mikroklimalar ve sulak alan ekosistemleri meydana getirir. Lületaşı işlemeciliği geleneği ve zengin mutfak kültürüyle Eskişehir, karasal iklimin belirlediği yaşam tarzının mimari ve sanatsal birikimle bütünleştiği çok katmanlı bir coğrafyayı temsil eder.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Anadolu ile Batı Karadeniz ve Ege geçiş kuşağında kurulu ilde karasal iklim hakimdir; yazlar sıcak ve kurak, kışlar soğuk ve kar yağışlıdır.",
+    "en_iyi_mevsim": "Tarihi merkezleri ve vadileri yürüyerek gezmek için en uygun dönem mayıs-haziran ve eylül-ekim aylarıdır.",
+    "ulasim_mantigi": "Yüksek hızlı tren hatları ve karayolu kavşakları sayesinde çevre metropollere doğrudan bağlıdır; ilçe merkezlerine düzenli karayolu seferleri mevcuttur.",
+    "one_cikan_kimlik": [
+      "Frig Kaya Anıtları",
+      "Ahşap Hipostil Mimari",
+      "Geleneksel Odunpazarı Evleri",
+      "Lületaşı İşlemeciliği"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Odunpazarı ve Tarihi Kent Dokusu",
+      "duraklar": [
+        "Odunpazarı Tarihi Evleri",
+        "Kurşunlu Külliyesi",
+        "Çağdaş Cam Sanatları Müzesi",
+        "TÜRASAŞ Devrim Arabası"
+      ],
+      "aciklama": "Günün ilk yarısında geleneksel konut dokusu, ahşap cumbalı yapılar ve lületaşı atölyeleri gezilir. Kurşunlu Külliyesi içerisindeki cami ve kervansaray bölümleri incelendikten sonra çağdaş cam eserleri koleksiyonu ve demiryolu mirasının simgelerinden Devrim otomobili ziyaret edilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Dağlık Frigya ve Seyitgazi",
+      "duraklar": [
+        "Seyyid Battal Gazi Külliyesi",
+        "Yazılıkaya Midas Kenti",
+        "Kümbet Vadisi",
+        "Han Yeraltı Şehri"
+      ],
+      "aciklama": "Güne Seyitgazi'deki anıtsal külliye ve türbe ziyaretiyle başlanır. Ardından Yazılıkaya platosuna geçilerek kaya cephesine işlenmiş Frig fasadı, sunak alanları ve kaya mezarları incelenir; gün Han ilçesindeki kaya yerleşimleriyle tamamlanır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Sivrihisar Ahşap Mirası ve Pessinus",
+      "duraklar": [
+        "Sivrihisar Ulu Camii",
+        "Pessinus Antik Kenti",
+        "Balıkdamı Sulak Alanı",
+        "Sakaryabaşı"
+      ],
+      "aciklama": "UNESCO Dünya Mirası Sivrihisar Ulu Camii'nin ahşap sütunları ve minberi görüldükten sonra Ballıhisar köyündeki Pessinus kalıntıları incelenir. Günün devamında Sakarya Nehri havzasındaki sulak alan ekosistemleri ve su kaynağı ziyaret edilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Çibörek",
+      "aciklama": "Kıyma, soğan ve karabiberli iç harcın ince açılmış mayasız hamura kapatılarak kızgın yağda kısa sürede pişirilmesiyle yapılan geleneksel Kırım Tatar böreği."
+    },
+    {
+      "ad": "Balaban Kebabı",
+      "aciklama": "Kare doğranmış pidelerin et suyuyla ıslatılmasının ardından üzerine köfte, ızgara et dilimleri, domates sosu, yoğurt ve eritilmiş tereyağı eklenerek sunulan tabak."
+    },
+    {
+      "ad": "Met Helvası",
+      "aciklama": "Un, şeker, yağ ve limon suyu kullanılarak lifli lifli çekilen, rulo şeklinde kesilerek servis edilen geleneksel tatlı."
+    },
+    {
+      "ad": "Haşhaşlı Çörek",
+      "aciklama": "Mayalı hamurun arasına ezilmiş sarı haşhaş ve sıvı yağ sürülüp burularak fırınlanmasıyla hazırlanan yöresel hamur işi."
+    },
+    {
+      "ad": "Sivrihisar Muska Baklavası",
+      "aciklama": "İnce açılan yufkaların muska şeklinde katlanıp ceviz içiyle doldurulması ve şerbetlenmesiyle hazırlanan coğrafi işaretli tatlı."
+    }
+  ],
+  "editoryal_not": "Kırsal kesimde ve Frig Vadisi parkurlarında toplu taşıma seferleri sınırlıdır; kaya anıtlarını detaylı gezmek için özel araç veya arazi yürüyüşü planlaması tavsiye edilir."
+}

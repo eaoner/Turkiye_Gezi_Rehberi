@@ -1,0 +1,51 @@
+{
+  "plaka": "26",
+  "il_adi": "Eskişehir",
+  "ilce_adi": "Sarıcakaya",
+  "ilce_slug": "saricakaya",
+  "ilce_qid": "Q3056019",
+  "spot": "Sakarya Nehri'nin derin vadisinde Akdeniz mikrokliması barındıran Sarıcakaya, zengin narenciye ve sebze bahçeleriyle İç Anadolu'nun yeşil cennetidir.",
+  "genel_bakis": "Eskişehir'in kuzeyinde yer alan Sarıcakaya, Sakarya Nehri vadisinde kurulmuş olup İç Anadolu bozkırının ortasında Akdeniz iklimi özellikleri sergileyen özgün bir coğrafyaya sahiptir. İlçe, etrafını saran dik dağ silsileleri sayesinde sert karasal rüzgârlardan korunur; bu korunaklı topoğrafya zeytin, incir ve çeşitli sebze türlerinin verimle yetiştirilmesine zemin hazırlar.\n\nSakarya Nehri'nin şekillendirdiği kanyonlar, vadi boyunca uzanan tarım arazileri ve jeotermal su kaynakları Sarıcakaya'nın doğal karakterini oluşturur. Tarih boyunca verimli vadi tabanının sağladığı tarımsal olanaklar sayesinde yerleşime sahne olan ilçe, sakin yaşam temposu, doğa yürüyüşü rotaları ve termal kaplıcalarıyla doğa ile baş başa bir vadi deneyimi sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sakarya Nehri Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sarıcakaya boyunca kıvrılarak ilerleyen Sakarya Nehri, dik yamaçlar arasında derin vadiler ve mikroklima koridoru oluşturur. Akarsu kenarındaki taşkın ovaları ve tarım arazileri yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Sakarya Nehri Sarıcakaya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarıcakaya Ilıcası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda yer alan ve vadi tektoniğinin bir parçası olan termal kaynak, mineralli doğal sıcak sularıyla bölgenin önemli kaplıca duraklarından biridir.",
+      "gorsel_arama_terimi": "Sarıcakaya Kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Laçin Kanyonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Sarıcakaya sınırlarında yer alan sarp kireçtaşı kayalıkları ve doğal kanyon oluşumu, doğa yürüyüşü ve fotoğraf meraklıları için panoramik vadi manzaraları vadeder.",
+      "gorsel_arama_terimi": "Sarıcakaya Laçin Kanyonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sarıcakaya İnciri ve Zeytini",
+      "aciklama": "Mikroklima iklimi sayesinde yetişen taze incir ve geleneksel yöntemlerle salamura edilen yerel zeytinler vadinin en karakteristik tarım ürünleridir."
+    },
+    {
+      "ad": "Kuşburnu Pekmezi",
+      "aciklama": "Vadi yamaçlarından toplanan yabani kuşburnu meyvelerinin odun ateşinde uzun süre kaynatılmasıyla hazırlanan koyu kıvamlı geleneksel pekmezdir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları vadide ılık hava ve doğa yürüyüşleri için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Eskişehir merkezinden kuzeye yönelen asfalt dağ yolu üzerinden minibüs ve şahsi araçlarla ulaşım sağlanır.",
+    "kulturel_ipucu": "Haftalık kurulan yerel üretici pazarında vadide yetiştirilen taze sera ürünleri ve ev yapımı reçeller incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sarıcakaya Sakarya Nehri",
+    "Sarıcakaya vadi manzarası"
+  ]
+}

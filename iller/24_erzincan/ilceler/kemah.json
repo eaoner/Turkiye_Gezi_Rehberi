@@ -1,0 +1,63 @@
+{
+  "plaka": "24",
+  "il_adi": "Erzincan",
+  "ilce_adi": "Kemah",
+  "ilce_slug": "kemah",
+  "ilce_qid": "Q2544838",
+  "spot": "Fırat Nehri'nin kollarından Karasu Vadisi boyunca uzanan Kemah, sarp kayalıklar üzerindeki bin yıllık kalesi ve Mengücekli mirasıyla köklü bir geçmişi yansıtır.",
+  "genel_bakis": "Karasu Nehri kenarında dik kayalık yamaçlara kurulan Kemah, Doğu Anadolu Bölgesi'nin en eski savunma ve yerleşim merkezlerinden biridir. Tunç Çağı'ndan Urartulara, Roma ve Bizans'tan Mengüceklilere uzanan çok katmanlı tarihi boyunca stratejik bir geçit noktası işlevi görmüştür. Yüksek bir kaya kütlesi üzerine inşa edilen tarihi kalesi ve kanyon yamaçlarına yayılan yerleşim dokusu, ilçeye kendine özgü sarp bir coğrafi kimlik kazandırır.\n\nMengücekoğulları Beyliği'ne başkentlik yapmış olan ilçe, türbeleri ve anıtsal kümbetleriyle Orta Çağ İslam mimarisinin bölgedeki önemli temsilcileri arasındadır. Çetin dağ yamaçları, nehir vadisi ve asırlık tuzlalarıyla harmanlanan Kemah, sakin kırsal yaşamı ve taş işçiliğini yansıtan sivil mirasıyla keşfe değer bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kemah Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Doğal ve dik bir kaya kütlesi üzerinde yer alan kale, antik dönemlerden Mengüceklilere ve Osmanlılara uzanan sur kalıntıları, su sarnıçları ve gizli kaya dehlizleriyle ilçenin ana simgesidir.",
+      "gorsel_arama_terimi": "Kemah Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sultan Melik Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mengücek hanedanına ait sekizgen planlı anıtsal mezar anıtı, tuğla ve kesme taş işçiliğiyle Selçuklu dönemi mezar mimarisinin bölgedeki özgün örneklerindendir.",
+      "gorsel_arama_terimi": "Sultan Melik Türbesi Kemah",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kemah Soğuk Sular Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karasu Vadisi boyunca kayaların arasından çıkan gür kaynak sularının çevrelediği vadi tabanı, serin su kaynakları ve dik kanyon manzarası eşliğinde doğal bir dinlenme alanı oluşturur.",
+      "gorsel_arama_terimi": "Kemah Soğuk Sular",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Kemah Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Sarp yamaçlara basamaklar halinde konumlanan geleneksel ahşap karkaslı ve kerpiç dolgulu konaklar, Karasu Vadisi iklimine uyumlu yerel mimari dokuyu yansıtır.",
+      "gorsel_arama_terimi": "Kemah evleri Erzincan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kemah Tuzu",
+      "aciklama": "İlçedeki doğal kaynak sularının geleneksel tuzlalarda buharlaştırılmasıyla elde edilen katkısız, ince yapılı kaynak tuzu."
+    },
+    {
+      "ad": "Erzincan Tulum Peyniri",
+      "aciklama": "Yüksek rakımlı Munzur yaylalarında otlayan koyunların sütünden mayalanıp keçi derisi veya bidonlarda dinlendirilen aromatik peynir."
+    },
+    {
+      "ad": "Kete",
+      "aciklama": "Mayalı hamurun tereyağıyla katmerlendirilip içerisine un ve tuz kavurması eklenerek taş fırınlarda pişirilen yöresel çörek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; vadideki sert kış şartlarının yerini ılıman havaya bıraktığı mayıs ile ekim arası dönem geziler için en uygundur.",
+    "ulasim_notu": "Erzincan il merkezine yaklaşık elli kilometre uzaklıktadır. Karayolunun yanı sıra tarihi Divriği-Erzincan demiryolu hattı üzerindeki tren seferleriyle de ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin asırlık tuzlaları ve kalesi gezilirken engebeli kaya patikalarına uygun zemin tutuşu yüksek ayakkabılar tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kemah Kalesi",
+    "Sultan Melik Türbesi",
+    "Kemah Erzincan"
+  ]
+}

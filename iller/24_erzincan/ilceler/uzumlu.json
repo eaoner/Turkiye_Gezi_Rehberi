@@ -1,0 +1,56 @@
+{
+  "plaka": "24",
+  "il_adi": "Erzincan",
+  "ilce_adi": "Üzümlü",
+  "ilce_slug": "uzumlu",
+  "ilce_qid": "Q2570311",
+  "spot": "Urartu krallığının kuzeybatıdaki en güçlü karakollarından Altıntepe'ye ve tescilli siyah Cimin üzümünün yetiştiği kadim bağlara ev sahipliği yapan tarihî ilçe.",
+  "genel_bakis": "Erzincan Ovası'nın doğu ucunda, Keşiş Dağları'nın eteklerine kurulan Üzümlü, tarih boyunca Doğu Anadolu'yu Karadeniz ve Kafkasya geçişlerine bağlayan stratejik bir noktada yer almıştır. Eski adı Cimin olan yerleşim, adını yöreye özgü kalın kabuklu, tatlı ve konik yapılı siyah üzümünden alır. Dağ eteklerinden süzülen kaynak suları, alüvyonlu toprak yapısı ve korunaklı vadi mikro sentimenti, bölgede binlerce yıldır devam eden bağcılık ve bahçecilik geleneğini beslemektedir.\n\nİlçenin tarihî kimliğinde en belirleyici unsur, Demir Çağı'nda Urartu uygarlığı tarafından kurulan ve günümüze dek ayakta kalan Altıntepe Kalesi'dir. Yüksek bir tepe üzerine inşa edilen tapınak, saray, kabul salonu ve anıt mezarlar, Doğu Anadolu arkeolojisinin en önemli buluntu alanları arasında kabul edilir. Geleneksel taş ve ahşap dokulu sokakları, bağ evleri ve dağ eteklerindeki yayla güzergâhlarıyla Üzümlü, hem arkeolojik hem de kültürel mirası bir arada barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Altıntepe Kalesi ve Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Erzincan-Erzurum kara yolu üzerinde, ovaya hâkim konik bir tepede kurulan Urartu garnizon kentidir. MÖ 8. yüzyıla tarihlenen kabul salonu (Apadana), tapınak kalıntıları, saray yapıları, kanalizasyon sistemi ve taştan yeraltı oda mezarları Doğu Anadolu Demir Çağı mimarisinin en nitelikli örneklerini sergiler.",
+      "gorsel_arama_terimi": "Altintepe Urartu",
+      "wikidata_qid": "Q433435"
+    },
+    {
+      "ad": "Cimin Bağları ve Kırsal Peyzaj",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Keşiş Dağları'nın güney yamaçlarına yayılan ve tescilli Cimin üzümünün yetiştirildiği geleneksel bağ alanlarıdır. Alüvyonlu taşlık arazide kurulan teraslı bahçeler, taş su arkları ve asırlık bağcılık teknikleri, yörenin agro-kültürel mirasını gözler önüne serer.",
+      "gorsel_arama_terimi": "Uzumlu Erzincan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hıdır İlyas Tepesi ve Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim noktada yer alan ve çevre vadilerin gözetlenmesini sağlayan eski savunma ve gözetleme mevkiidir. Yamaçlarındaki temel kalıntıları ve taş sur izleri bölgedeki savunma hattının önemli bir parçasıdır.",
+      "gorsel_arama_terimi": "Uzumlu Erzincan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Cimin Üzümü",
+      "aciklama": "Coğrafi işaret tesciline sahip, siyah renkli, kalın kabuklu ve puslu taneleriyle bilinen sofralık üzüm türüdür. Düşük şeker dengesi ve mayhoş tadıyla öne çıkar."
+    },
+    {
+      "ad": "Erzincan Ketsi",
+      "aciklama": "Un, tereyağı ve tuz ile yorulan hamurun kat kat açılarak arasına kavrulmuş un veya ceviz içi konularak sacda pişirildiği geleneksel hamur işidir."
+    },
+    {
+      "ad": "Kesme Çorba",
+      "aciklama": "Elde kesilen küçük erişte hamurları, yeşil mercimek ve kemik suyu ile pişirilen, üzerine naneli kızdırılmış tereyağı gezdirilen yöresel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ile sonbahar ortası arasındaki dönem bağların canlılığı ve ören yeri incelemeleri için en uygun zamandır.",
+    "ulasim_notu": "Erzincan il merkezine yaklaşık 20 kilometre uzaklıktadır. D100 kara yolu üzerinden toplu taşıma araçları ve hususi araçlarla kısa sürede ulaşılabilir.",
+    "kulturel_ipucu": "Eylül ve ekim aylarındaki bağ bozumunda geleneksel üzüm hasadı ve pekmez kaynatma süreçlerini kırsal mahallelerde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Altintepe Urartu",
+    "Uzumlu Erzincan",
+    "Erzincan Altintepe"
+  ]
+}

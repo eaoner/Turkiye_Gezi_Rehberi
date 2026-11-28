@@ -1,0 +1,56 @@
+{
+  "plaka": "24",
+  "il_adi": "Erzincan",
+  "ilce_adi": "Çayırlı",
+  "ilce_slug": "cayirli",
+  "ilce_qid": "Q117075012",
+  "spot": "Doğu Anadolu Platosu'nun kuzeyinde, Otlukbeli ve Keşiş Dağları arasındaki Çayırlı Ovası'nda yer alan ilçe; göletleri, yaylaları ve geleneksel kırsal mimarisiyle öne çıkar.",
+  "genel_bakis": "Erzincan il merkezinin kuzeydoğusunda konumlanan Çayırlı, tarihte Mans ve çevresi olarak bilinen kadim bir yerleşim alanıdır. Karasu Nehri'nin kollarından beslenen verimli alüvyon tabanlı ovası, bölgede tarım ve hayvancılığın binlerce yıldır aralıksız sürmesini sağlamıştır. Çevresini kuşatan yüksek dağlar ilçede sert kara ikliminin hüküm sürmesine yol açarken, bahar aylarında eriyen kar suları vadiler boyunca uzanan sulak alanları besler.\n\nİlçe coğrafyası, zengin bitki örtüsüne sahip yüksek yaylaları ve tarımsal sulama amacıyla oluşturulan su havzalarıyla karakterizedir. Geleneksel köy dokusunu koruyan yerleşim birimlerinde taş ve ahşap hatıllı mimari örneklerine rastlanır. Sakin yaşam temposu, bozulmamış bozkır peyzajı ve geniş mera alanları ilçeyi Doğu Anadolu'nun karakteristik kırsal kültürünü yansıtan özgün bir merkez kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çayırlı Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede kurulan baraj gölü, çevresindeki tarım arazilerinin sulanmasını sağlarken sulak alan ekosistemiyle göçmen kuşlara dinlenme alanı oluşturur.",
+      "gorsel_arama_terimi": "Çayırlı Barajı Erzincan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Turnaçayırı Baraj Gölü Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Turnaçayırı Deresi üzerinde yükselen baraj göleti havzası, çevresini saran step peyzajı ve doğa yürüyüşü rotalarıyla ilçenin önemli açık alan düzenlemeleri arasında bulunur.",
+      "gorsel_arama_terimi": "Turnaçayırı Barajı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cennetpınar Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Keşiş Dağları eteklerine doğru uzanan yüksek rakımlı yayla, yaz aylarında geleneksel yaylacılık faaliyetlerinin sürdürüldüğü geniş çayırlık alanlara ve soğuk su kaynaklarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Cennetpınar Köyü Erzincan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çayırlı Ketesi",
+      "aciklama": "İnce açılmış mayalı hamurun arasına kavrulmuş unlu iç harç konularak taş fırınlarda nar gibi pişirilen yöresel çörek çeşidi."
+    },
+    {
+      "ad": "Sırın (Babuko)",
+      "aciklama": "Sert fırınlanmış hamur parçalarının üzerine sarımsaklı süzme yoğurt ve kızdırılmış yayık tereyağı dökülerek servis edilen geleneksel hamur yemeği."
+    },
+    {
+      "ad": "Kesme Çorbası",
+      "aciklama": "Elde kesilen erişte hamurlarının yeşil mercimek ve kemik suyuyla kaynatılıp üzerine kurutulmuş nane ve tereyağı gezdirilmesiyle hazırlanan doyurucu çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım nedeniyle sert kışların yaşandığı ilçeyi ziyaret etmek için en uygun dönem, yaylaların yeşerdiği ve havanın ılımanlaştığı haziran-eylül ayları arasıdır.",
+    "ulasim_notu": "Erzincan il merkezine yaklaşık 114 kilometre uzaklıkta yer alan ilçeye, Erzincan-Tercan kara yolundan ayrılan güzergâh üzerinden düzenli kara yolu seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye bağlı köylerde yayla dönüşü dönemlerinde sürdürülen imece kültürü ve geleneksel peynir yapım aşamaları yerel yaşam tarzının en canlı unsurlarındandır."
+  },
+  "gorsel_arama_terimleri": [
+    "Turnaçayırı Barajı",
+    "Çayırlı Barajı Erzincan",
+    "Çayırlı Erzincan"
+  ]
+}

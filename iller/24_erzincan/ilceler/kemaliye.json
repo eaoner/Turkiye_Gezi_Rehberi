@@ -1,0 +1,60 @@
+{
+  "plaka": "24",
+  "il_adi": "Erzincan",
+  "ilce_adi": "Kemaliye",
+  "ilce_slug": "kemaliye",
+  "ilce_qid": "Q117462025",
+  "spot": "Fırat Nehri kanyonunun sarp yamaçlarında kadim ahşap mimarisi, taş işçiliği ve zengin su kaynaklarıyla şekillenen Kemaliye, Doğu Anadolu'nun özgün kentsel miras merkezlerindendir.",
+  "genel_bakis": "Eski adıyla Eğin olarak bilinen Kemaliye, Karasu Nehri'nin derin yardığı vadi tabanından dik dağ yamaçlarına doğru kademeli olarak yükselen özgün bir yerleşim düzenine sahiptir. Doğu Anadolu ile İç Anadolu geçiş kuşağında yer alan ilçe, sarp kayalık coğrafyaya uyum sağlayan geleneksel mimari dokusu ve UNESCO Dünya Mirası Geçici Listesi'nde yer alan kentsel sit alanıyla öne çıkar. Yöredeki çok katlı ahşap karkas evler, taş temeller üzerine oturtulan yapım teknikleri, kapı tokmakları ve ahşap süslemeleriyle bölgenin sivil mimarlık birikimini günümüze taşır.\n\nİlçe coğrafyası, Fırat Nehri'nin ana kollarından Karasu Vadisi boyunca uzanan heybetli Karanlık Kanyon ve çevresindeki sarp kayalıklarla çevrilidir. Tarihsel süreçte önemli ticaret yollarının çetin coğrafi geçitlerinden biri olan bölge, zorlu tabiat koşullarına karşı insan emeğiyle kayalara oyulan tünelleri, zengin su kaynakları ve kendine has vadi mikroflorasıyla dikkat çeker. Kentsel dokuyu tamamlayan dutluklar, değirmenler ve su arkları, Kemaliye'nin yüzyıllar boyunca doğayla kurduğu dengeli yaşam kültürünün somut örnekleridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kemaliye Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Sarp kayalık yamaçlara kademeli olarak inşa edilen geleneksel evler, ahşap karkas sistemi, taş alt katları ve özgün dövme demir kapı tokmaklarıyla Doğu Anadolu sivil mimarisinin en korunmuş örneklerindendir.",
+      "gorsel_arama_terimi": "Kemaliye tarihi evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karanlık Kanyon",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karasu Nehri'nin kireçtaşı kütleleri derince yarmasıyla oluşan kanyon, yüzlerce metreye ulaşan dik kaya duvarları ve sarp geçitleriyle dünyanın sayılı derin nehir vadileri arasında gösterilir.",
+      "gorsel_arama_terimi": "Karanlık Kanyon Kemaliye",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Taş Yolu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kemaliye'yi İç Anadolu'ya bağlamak amacıyla Karanlık Kanyon'un dik kayalıkları boyunca insan gücüyle ve el aletleriyle oyulan tünellerden ve galerilerden oluşan tarihi bir mühendislik güzergâhıdır.",
+      "gorsel_arama_terimi": "Kemaliye Taş Yolu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mani Yolu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Gurbet temalı halk edebiyatı manilerinin ahşap levhalarla kayalara ve patikalara işlendiği rota, ilçenin köklü sözlü kültür geleneğini vadi manzarası eşliğinde yansıtır.",
+      "gorsel_arama_terimi": "Kemaliye Mani Yolu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Lök Tatlısı",
+      "aciklama": "Dut kurusu ile ceviz içinin geleneksel taş dibeklerde saatlerce dövülmesiyle elde edilen, ilave şeker ve katkı maddesi içermeyen yöreye özgü kadim bir enerji tatlısıdır."
+    },
+    {
+      "ad": "Kemaliye Dutu ve Pestili",
+      "aciklama": "Mikroklima etkisiyle vadi tabanında yetişen kaliteli beyaz dutlardan kaynatılarak hazırlanan yoğun kıvamlı pekmez, pestil ve dut kurusu çeşitleridir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kanyon tabiatının, vadi florasının ve nehir debisinin en elverişli olduğu mayıs ile ekim ayları arasındaki dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Erzincan il merkezinden veya Malatya yönünden vadi boyunca ilerleyen virajlı kara yolu güzergâhı üzerinden bölgeye ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi sokaklarda yürürken konak kapılarındaki kadın ve erkek misafirler için ayrı sesler çıkaran çift dilli dövme demir tokmaklara dikkat edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kemaliye tarihi evleri",
+    "Karanlık Kanyon Kemaliye",
+    "Kemaliye Taş Yolu",
+    "Kemaliye genel görünüm"
+  ]
+}

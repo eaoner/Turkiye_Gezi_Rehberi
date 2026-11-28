@@ -1,0 +1,56 @@
+{
+  "plaka": "24",
+  "il_adi": "Erzincan",
+  "ilce_adi": "Otlukbeli",
+  "ilce_slug": "otlukbeli",
+  "ilce_qid": "Q49107401",
+  "spot": "Karasal iklimin hâkim olduğu dağlık coğrafyada yer alan Otlukbeli, dünyada ender rastlanan traverten set gölü ve 1473 yılındaki tarihi meydan savaşı mirasıyla öne çıkar.",
+  "genel_bakis": "Erzincan'ın kuzeydoğusunda, Karadeniz Bölgesi ile Doğu Anadolu Bölgesi geçiş kuşağında konumlanan Otlukbeli, engebeli plato ve dağlık arazilerin çevrelediği tarihi bir yerleşimdir. İlçe toprakları, 11 Ağustos 1473 tarihinde Osmanlı Padişahı Fatih Sultan Mehmed ile Akkoyunlu Hükümdarı Uzun Hasan arasında gerçekleşen ve bölgenin siyasi kaderini belirleyen Otlukbeli Meydan Muharebesi'ne sahne olmuştur. Günümüzde ilçe, zengin tarihi geçmişinin izlerini anıt yapılarıyla yaşatırken, yüksek rakımlı yayla coğrafyası ve kendine has jeolojik dokusuyla sakin bir kırsal yaşam ritmi sunar.\n\nİlçenin en özgün doğal değerini maden sularının oluşturduğu kireç ve demir içerikli traverten setleri ardında beliren Otlukbeli Gölü teşkil eder. Tabiat anıtı statüsündeki bu hidrojeolojik oluşum, kızıl renkli tortulları ve maden kaynaklarıyla Türkiye coğrafyasında ayrıcalıklı bir konuma sahiptir. Karasal iklimin sert kışları ve serin yazlarıyla şekillenen ilçe yaşamında hayvancılık, arıcılık ve yayla kültürü temel uğraşlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Otlukbeli Gölü Tabiat Anıtı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Maden sularının bünyesindeki kalsiyum ve demir tuzlarının çökelmesiyle oluşan traverten seddinin vadi önünü kapatması sonucu meydana gelmiş jeolojik sit alanıdır. Kırmızı ve kiremit tonlarındaki traverten oluşumları ve kaynak suları ile nadir bir karstik sulak alan niteliği taşır.",
+      "gorsel_arama_terimi": "Otlukbeli Gölü",
+      "wikidata_qid": "Q6026945"
+    },
+    {
+      "ad": "Otlukbeli Savaşı Şehitler Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1473 yılında Fatih Sultan Mehmed komutasındaki Osmanlı ordusu ile Uzun Hasan idaresindeki Akkoyunlu ordusu arasında cereyan eden tarihi savaşı ve şehitleri anmak amacıyla inşa edilmiş anıtsal alandır.",
+      "gorsel_arama_terimi": "Otlukbeli Savaşı Şehitler Anıtı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Otlukbeli Yaylaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçeyi kuşatan yüksek dağ platoları üzerinde uzanan yaylalar; geleneksel yaylacılık kültürü, zengin kır çiçeği florası ve berrak kaynak sularıyla doğa yürüyüşleri için uygun rotalar barındırır.",
+      "gorsel_arama_terimi": "Otlukbeli yaylaları Erzincan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Erzincan Tulum Peyniri",
+      "aciklama": "Yüksek yaylalarda otlayan koyunların sütünden elde edilen, deri tulumlarda aylarca olgunlaştırılan geleneksel tulum peyniridir."
+    },
+    {
+      "ad": "Babuko",
+      "aciklama": "Sert hamurun fırınlanıp içinin oyulması, ardından ufalanan ekmek parçalarının üzerine eritilmiş tereyağı ve sarımsaklı ayran dökülmesiyle hazırlanan yöresel yemektir."
+    },
+    {
+      "ad": "Kesme Çorba",
+      "aciklama": "Elde açılıp ince kesilen hamurların yeşil mercimek ve nane aromalı tereyağlı sos eşliğinde kaynatılmasıyla pişirilen doyurucu çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve karasal iklim şartları nedeniyle ilçe ve göl çevresi gezileri için en elverişli dönem haziran ile eylül ayları arasıdır.",
+    "ulasim_notu": "Erzincan il merkezine yaklaşık 140 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla Çayırlı güzergâhı üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede her yıl Otlukbeli Meydan Muharebesi anısına anma programları düzenlenir; bölge yayla balı ve geleneksel hayvancılık ürünleriyle bilinir."
+  },
+  "gorsel_arama_terimleri": [
+    "Otlukbeli Gölü",
+    "Otlukbeli traverten set gölü Erzincan",
+    "Otlukbeli Savaşı Şehitler Anıtı"
+  ]
+}

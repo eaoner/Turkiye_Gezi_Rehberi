@@ -1,0 +1,63 @@
+{
+  "plaka": "24",
+  "il_adi": "Erzincan",
+  "ilce_adi": "Tercan",
+  "ilce_slug": "tercan",
+  "ilce_qid": "Q116986444",
+  "spot": "Saltuklu mimarisinin anıtsal mirası Mama Hatun Külliyesi ve Fırat havzasının bereketli ovalarıyla öne çıkan Tercan, Doğu Anadolu'nun köklü duraklarındandır.",
+  "genel_bakis": "Tercan, Erzincan ile Erzurum arasındaki tarihi geçiş güzergâhında, Karasu Nehri ve Tuzla Çayı vadilerinin şekillendirdiği yüksek rakımlı bir ovada konumlanır. Tarih boyunca İpek Yolu'nun kuzey kolu üzerinde kilit bir konaklama noktası işlevi gören ilçe, özellikle 12. yüzyılın sonlarında Saltuklu Beyliği döneminde inşa edilen anıtsal yapılarla özgün bir kimlik kazanmıştır. Yüksek platolar, tarım arazileri ve nehir boyu uzanan düzlükler, Tercan'ın coğrafi karakterini belirleyen temel unsurlardır.\n\nİlçenin mimari ve kültürel simgesi, kadın hükümdar Mama Hatun adına yaptırılan türbe, kervansaray ve hamamdan oluşan külliyedir. Taş işçiliğindeki incelik ve Anadolu Türk mimarisinde benzeri az görülen dairesel çevre duvarlı türbe planı, ilçeyi bölgenin en dikkat çekici kültür odaklarından biri yapar. Tercan Baraj Gölü çevresindeki dinlenme alanları ve köklü hayvancılık geleneğiyle yoğrulan mutfak kültürü, ziyaretçilere zengin bir gezi deneyimi sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mama Hatun Türbesi ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "12. yüzyılın sonunda Saltuklu Hükümdarı Mama Hatun adına inşa edilen yapı kompleksi; dairesel çevre duvarı, nişleri ve kesme taş işçiliğiyle Anadolu Türk sanatının en özgün türbe örneklerinden biridir.",
+      "gorsel_arama_terimi": "Mama Hatun Türbesi Tercan",
+      "wikidata_qid": "Q6097950"
+    },
+    {
+      "ad": "Mama Hatun Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Külliyenin parçası olan ve İpek Yolu kervanlarının güvenliği için kesme taştan inşa edilen kervansaray, revaklı avlusu ve sağlam tonozlu mekanlarıyla Saltuklu dönemi ticaret mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Mama Hatun Kervansarayı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tercan Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tuzla Çayı üzerinde sulama ve enerji amacıyla kurulan baraj gölü, çevresindeki geniş su aynası, balıkçılık potansiyeli ve bozkır coğrafyasına getirdiği serinlik ile ilçenin önemli açık hava alanıdır.",
+      "gorsel_arama_terimi": "Tercan Barajı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kötür Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tuzla Çayı üzerinde yer alan ve Selçuklu devri köprü mimarisinin özelliklerini taşıyan tarihi kesme taş köprü, bölgenin kadim ulaşım ağının sağlam kalmış tanıklarındandır.",
+      "gorsel_arama_terimi": "Kötür Köprüsü Tercan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tercan Ketesi",
+      "aciklama": "Un, tereyağı ve tuz ile hazırlanan iç harcın mayalı hamur katları arasına yerleştirilip fırınlanmasıyla yapılan geleneksel hamur işidir."
+    },
+    {
+      "ad": "Babuko",
+      "aciklama": "Sert fırın ekmeğinin içi oyularak hazırlanan ve üzerine sarımsaklı süzme yoğurt ile kızdırılmış tereyağı dökülerek servis edilen yöresel lezzettir."
+    },
+    {
+      "ad": "Kesme Çorbası",
+      "aciklama": "El açması minik erişte hamurları ve yeşil mercimeğin nane ve tereyağlı sosla harmanlandığı doyurucu çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğu Anadolu karasal ikliminin etkili olduğu ilçe için açık hava gezileri ve tarihi külliye ziyareti açısından en verimli aylar mayıs ile ekim arasıdır.",
+    "ulasim_notu": "Erzincan ve Erzurum illeri arasında uzanan D100 kara yolu üzerinde bulunan ilçeye kara yolu ve demir yolu seferleriyle düzenli olarak ulaşım sağlanır.",
+    "kulturel_ipucu": "Mama Hatun Türbesi'nin dairesel çevre duvarlarındaki lahit nişleri ve taş kabartma detayları sabah ile ikindi saatlerindeki yan ışıkta daha belirgin incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mama Hatun Türbesi Tercan",
+    "Mama Hatun Kervansarayı",
+    "Tercan Barajı"
+  ]
+}

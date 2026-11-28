@@ -1,0 +1,56 @@
+{
+  "plaka": "24",
+  "il_adi": "Erzincan",
+  "ilce_adi": "Refahiye",
+  "ilce_slug": "refahiye",
+  "ilce_qid": "Q117468564",
+  "spot": "Dumanlı Dağları'nın sarıçam ormanlarıyla çevrili yaylaları, Dumanlı Tabiat Parkı ve köklü kervan yolları mirasıyla Doğu Anadolu'nun yeşil köşesi.",
+  "genel_bakis": "Erzincan'ın batısında yer alan Refahiye, Karadeniz Bölgesi ile Doğu Anadolu Bölgesi arasındaki geçiş kuşağında konumlanır. Yüksek rakımlı plato üzerine kurulu olan ilçe, Dumanlı Dağları boyunca uzanan geniş sarıçam ormanları ve zengin su kaynaklarıyla çevrelenmiştir. İpek Yolu güzergâhında yer alması nedeniyle tarih boyunca önemli bir konaklama ve geçit noktası işlevi görmüş; Roma, Bizans, Selçuklu ve Osmanlı dönemlerinin izlerini coğrafyasına taşımıştır.\n\nİlçenin doğal omurgasını oluşturan Dumanlı Dağları, yürüyüş parkurları ve yayla yerleşimleriyle öne çıkar. Köroğlu Tepesi, Köroğlu Kalesi kalıntıları ve Gölet mesire sahası çevresi, bölgenin hem tarihi hem de rekreasyonel dinamizmini yansıtır. Geleneksel yaylacılık kültürünün sürdürüldüğü Refahiye, kış aylarında sert karasal iklim şartlarına sahipken yaz aylarında serin havası ve bal üretimiyle bilinir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dumanlı Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dumanlı Dağları eteklerinde yer alan tabiat parkı, geniş sarıçam ormanları, zengin yaban hayatı ve temiz hava koridoruyla ilçenin en önemli doğal koruma alanıdır. Doğa yürüyüşü ve fotoğrafçılık için uygundur.",
+      "gorsel_arama_terimi": "Dumanlı Tabiat Parkı Refahiye",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Köroğlu Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Köroğlu Deresi vadisine hâkim bir kaya kütlesi üzerine inşa edilen tarihi savunma yapısıdır. Roma ve Bizans izleri taşıyan kale kalıntıları, çevredeki eski kervan yolunu denetlemek amacıyla kullanılmıştır.",
+      "gorsel_arama_terimi": "Refahiye Köroğlu Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Refahiye Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede çam ormanlarıyla çevrili olan gölet, dingin su aynası ve çevresindeki yürüyüş hatlarıyla doğa içinde dinlenme imkânı sunar.",
+      "gorsel_arama_terimi": "Refahiye Göleti",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Refahiye Balı",
+      "aciklama": "Dumanlı Yaylaları'ndaki kekik, geven ve sarıçam florasından elde edilen yüksek aromalı doğal süzme ve petek bal."
+    },
+    {
+      "ad": "Babuko",
+      "aciklama": "Fırında pişirilen sert hamurun içi oyularak tereyağı, sarımsaklı ayran veya süzme yoğurt dökülerek servis edilen geleneksel hamur yemeği."
+    },
+    {
+      "ad": "Erzincan Ketesi",
+      "aciklama": "İçerisine un kavurması konularak taş fırınlarda nar gibi kızartılan, tereyağlı geleneksel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman yürüyüşleri ve yayla havası için haziran ile eylül ayları arası en uygun dönemdir.",
+    "ulasim_notu": "D200 (E80) karayolu üzerinde bulunur; Erzincan il merkezine yaklaşık 70 kilometre mesafededir.",
+    "kulturel_ipucu": "Yayla köylerinde sürdürülen arıcılık geleneğini ve ahşap kütük mimarili yayla evlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Dumanlı Tabiat Parkı Refahiye",
+    "Refahiye sarıçam ormanları",
+    "Refahiye Dumanlı Dağları"
+  ]
+}

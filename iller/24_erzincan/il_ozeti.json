@@ -1,0 +1,84 @@
+{
+  "plaka": "24",
+  "il_adi": "Erzincan",
+  "il_slug": "erzincan",
+  "il_qid": "Q483173",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Kanyonların ve Taş Mimarinin Kesiştiği Vadi",
+  "kapak_alt_baslik": "Fırat'ın izinde yükselen sarp kayalıklar, Urartu kaleleri ve Selçuklu mirası",
+  "kapak_gorsel_sorgulari": [
+    "Karanlık Kanyon Kemaliye",
+    "Mama Hatun Kümbeti Tercan",
+    "Girlevik Şelalesi",
+    "Kemaliye taş evler"
+  ],
+  "editoryal_giris": "Fırat Nehri'nin ana kollarından Karasu'nun bereketli vadisinde konumlanan Erzincan, Doğu Anadolu'nun sarp dağ silsileleri ile derin kanyonlarının arasında özgün bir coğrafi kimlik barındırır. Tarih boyunca Hitit, Urartu, Roma, Mengücekli ve Osmanlı medeniyetlerinin geçiş güzergâhında yer alan kent, Altıntepe'deki köklü savunma yapılarından Tercan'daki Mama Hatun Külliyesi'nin ince taş işçiliğine uzanan zengin bir anıtsal mirasa sahiptir. Munzur ve Keşiş Dağları ile çevrili bu geniş havza, hem kadim ticaret yollarının kilit noktasını oluşturmuş hem de mimari ve kültürel geleneklerin nesiller boyu korunmasını sağlamıştır.\n\nİlin güneybatısında Fırat'ın derin bir yarık açarak şekillendirdiği Kemaliye, özgün sivil ahşap-taş mimarisi ve sarp kayalıklara oyulan Taş Yolu ile bölgenin kentsel dokusunu taçlandırır. Doğusundaki yüksek debili Girlevik Şelalesi ve jeolojik açıdan nadir traverten set gölü niteliğindeki Otlukbeli Gölü, kentin doğa mirasının başlıca unsurlarıdır. Geleneksel yöntemlerle keçi derisinde olgunlaştırılan coğrafi işaretli tulum peyniri, bakır işleme sanatı ve özgün vadi kültürü, Erzincan'ı Doğu Anadolu'nun en karakteristik duraklarından biri kılar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Karasu Havzası ve yüksek dağ sıraları arasında yer alan ilde sert karasal iklim egemendir. Kışlar yoğun kar yağışlı ve soğuk, yazlar kurak ve sıcaktır.",
+    "en_iyi_mevsim": "Mayıs ve ekim ayları arası; kanyon geçişleri, nehir aktiviteleri ve kültür rotaları için en elverişli dönemdir.",
+    "ulasim_mantigi": "Erzincan Yıldırım Akbulut Havalimanı, Doğu Ekspresi demiryolu hattı ve D100 karayolu kentin ana omurgasını kurar; Kemaliye ve çevre vadiler karayoluyla bağlanır.",
+    "one_cikan_kimlik": [
+      "Karanlık Kanyon ve Taş Yolu",
+      "Urartu ve Mengücekli Tarihi Mirası",
+      "Geleneksel Kemaliye Taş-Ahşap Mimarisi",
+      "Coğrafi İşaretli Tulum Peyniri ve Bakırcılık"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Merkez Havzası, Urartu Mirası ve Çağlayan",
+      "duraklar": [
+        "Altıntepe Urartu Kalesi",
+        "Erzincan Müzesi",
+        "Ekşisu Mesire Alanı",
+        "Girlevik Şelalesi"
+      ],
+      "aciklama": "Günün ilk durağında Üzümlü sınırlarında yükselen Altıntepe Kalesi ziyaret edilerek Urartu mimari kalıntıları incelenir. Ardından il merkezindeki arkeolojik eserleri barındıran müze ve doğal maden suyu kaynaklarıyla bilinen Ekşisu gezilir. Öğleden sonra Çağlayan beldesindeki kireçtaşı basamaklarından dökülen Girlevik Şelalesi çevresinde doğa yürüyüşüyle gün tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Karasu Boyunca Kemah ve Tercan Tarihi",
+      "duraklar": [
+        "Kemah Kalesi",
+        "Sultan Melik Türbesi",
+        "Tercan Mama Hatun Türbesi ve Kervansarayı"
+      ],
+      "aciklama": "Sabah saatlerinde sarp kayalıklar üzerine kurulu tarihi Kemah Kalesi ve Mengücekli dönemine ait Sultan Melik Türbesi incelenir. Öğleden sonra doğuya yönelerek Tercan ilçesinde Selçuklu taş mimarisinin ve kadın banilik geleneğinin en yetkin örneklerinden olan dairesel planlı Mama Hatun Türbesi ile kervansarayı ziyaret edilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Fırat Kanyonları ve Eğin Taş Mimarisi",
+      "duraklar": [
+        "Kemaliye Tarihi Evleri",
+        "Mani Yolu",
+        "Karanlık Kanyon",
+        "Taş Yolu"
+      ],
+      "aciklama": "Günün odak noktası, UNESCO Geçici Miras Listesi'nde yer alan Kemaliye'dir. Özgün kapı tokmakları ve ahşap işçiliğiyle bezeli tarihi Eğin evleri ile Mani Yolu adımlanır. Günün devamında Karasu Nehri'nin sarp kayalıkları yardığı Karanlık Kanyon ve insan emeğiyle kayalara oyulmuş tarihi Taş Yolu güzergâhı incelenerek gezi noktalanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Erzincan Tulum Peyniri",
+      "aciklama": "Yüksek rakımlı Munzur yaylalarında otlayan koyunların sütünden üretilen, kemik suyu kıvamında mayalanıp temiz keçi derisine basılarak mağaralarda olgunlaştırılan coğrafi işaretli peynir."
+    },
+    {
+      "ad": "Kemaliye Lök Tatlısı",
+      "aciklama": "Kuru dut ile ceviz içinin geleneksel taş dibeklerde saatlerce dövülmesiyle yapılan, ilave şeker içermeyen kadim bir Eğin lezzeti."
+    },
+    {
+      "ad": "Babuko",
+      "aciklama": "Sert hamurun fırında pişirilip içinin oyulması, ardından ufalanan ekmek parçalarının üzerine sarmısaklı ayran ve kızgın tereyağı dökülmesiyle hazırlanan yöresel hamur yemeği."
+    },
+    {
+      "ad": "Kesme Çorba",
+      "aciklama": "İnce kesilmiş ev yapımı eriştelerin yeşil mercimek, kurutulmuş nane ve tereyağlı sosla harmanlanmasıyla pişirilen geleneksel çorba."
+    },
+    {
+      "ad": "Cimin Üzümü",
+      "aciklama": "Üzümlü ilçesine özgü, ince kabuklu, hafif mayhoş ve çekirdekli siyah sofra üzümü."
+    }
+  ],
+  "editoryal_not": "Karanlık Kanyon ve Taş Yolu güzergâhı tek şeritli dağ tünellerinden oluştuğu için kış koşullarında ve aşırı yağışlarda dikkatli olunmalı; Kemah ile Kemaliye hatlarındaki tarihi sivil mimariyi fotoğraflamak için sabah ve ikindi ışığı tercih edilmelidir."
+}

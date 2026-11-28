@@ -1,0 +1,68 @@
+{
+  "plaka": "24",
+  "il_adi": "Erzincan",
+  "ilce_adi": "Erzincan (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q4881497",
+  "spot": "Fırat Nehri'nin suladığı geniş ovada yükselen Erzincan Merkez, görkemli Munzur ve Keşiş Dağları arasında köklü bir geçmişe ev sahipliği yapar.",
+  "genel_bakis": "Erzincan Merkez, Doğu Anadolu Bölgesi'nin bereketli ovalarından birinde, Fırat Nehri'nin ana kollarından Karasu Havzası'nda kuruludur. Kuzeyinde Keşiş Dağları, güneyinde ise Munzur sıradağları ile çevrili olan ilçe, tarih boyunca İpek Yolu güzergâhında stratejik bir kavşak noktası oluşturmuştur. Bölge, Urartulardan Mengüceklilere, Selçuklulardan Osmanlılara kadar pek çok medeniyetin izlerini taşır. Şehir, 1939 ve 1992 depremlerinin ardından ızgara planlı ve geniş caddeli modern bir kentsel yerleşim olarak yeniden inşa edilmiştir.\n\nGünümüzde Erzincan Merkez, etrafını saran doğal zenginlikleri, anıtsal kültürel mirası ve zengin gastronomi kültürüyle öne çıkar. İlçenin güneydoğusunda basamaklar halinde dökülen Girlevik Şelalesi, Ergan Dağı kış sporları merkezi, mineral su kaynaklarıyla bilinen Ekşisu sazlığı ve zengin koleksiyona sahip Erzincan Müzesi kentin başlıca çekim alanlarıdır. Bakır işlemeciliği geleneği ve Munzur yaylalarından süzülen tulum peyniri üretimi ilçe kimliğinin ayrılmaz bir parçasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Girlevik Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Munzur Dağları eteklerindeki kalker basamaklarından süzülen doğal su kaynağı, yaklaşık kırk metre yükseklikten üç kademe halinde dökülür. Kış aylarında donarak sarkıtlar oluşturan şelale, çevresindeki gür bitki örtüsüyle bölgenin önemli bir doğa dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Girlevik Şelalesi Erzincan",
+      "wikidata_qid": "Q6073167"
+    },
+    {
+      "ad": "Ergan Dağı Doğa ve Kayak Merkezi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Munzur Dağları'nın kuzey yamacında kurulan tesis, üç bin metreyi aşan zirve parkurlarıyla kış sporları ve dağ doğası meraklıları için uzun iniş rotaları sunar. Yaz aylarında ise yayla yürüyüşleri ve vadi manzaraları için elverişli bir güzergâhtır.",
+      "gorsel_arama_terimi": "Ergan Dağı Erzincan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ekşisu Mesire Alanı ve Sazlığı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Erzincan Ovası'nın doğusunda yer alan doğal kaynak, yer altından çıkan doğal mineralli maden suyu pınarları, göletleri ve zengin kuş türlerini barındıran sazlık ekosistemiyle geniş bir açık dinlenme alanı oluşturur.",
+      "gorsel_arama_terimi": "Ekşisu Erzincan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Erzincan Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Bölgedeki arkeolojik kazılardan, özellikle Altıntepe Urartu yerleşiminden çıkarılan tunç eserler, çivi yazılı mühürler, sikkeler ve geleneksel etnografik giyim ile el sanatları ürünlerinin sergilendiği kapsamlı bir kültür merkezidir.",
+      "gorsel_arama_terimi": "Erzincan Müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Erzincan Tulum Peyniri",
+      "aciklama": "Yüksek rakımlı Munzur yaylalarında otlayan koyunların sütünden elde edilen ve deri tulumlarda olgunlaştırılan tescilli bir peynirdir."
+    },
+    {
+      "ad": "Babuko",
+      "aciklama": "Sert hamurun fırınlanıp içinin oyulması, ardından ufalanan parçaların sarımsaklı ayran ve kızgın tereyağı ile harmanlanmasıyla hazırlanan geleneksel hamur aşıdır."
+    },
+    {
+      "ad": "Erzincan Ketesi",
+      "aciklama": "Un, tereyağı ve tuz karışımı kavrulmuş unlu iç harç ile kat kat açılan mayalı hamurun fırında pişirilmesiyle yapılan yöresel hamur işidir."
+    },
+    {
+      "ad": "Kesme Çorba",
+      "aciklama": "El açması minik erişte hamurları, yeşil mercimek ve kemik suyuyla pişirilip üzerine kurutulmuş nane ve kızdırılmış tereyağı gezdirilen doyurucu bir çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa gezileri ve yayla turları için mayıs-eylül ayları; kış sporları için ise aralık-mart dönemi uygundur.",
+    "ulasim_notu": "İlçe merkezine kara yolu, demir yolu ve hava yolu ile doğrudan ulaşım sağlanır; çevre doğal alanlara minibüs seferleri mevcuttur.",
+    "kulturel_ipucu": "Tarihi Bakırcılar Çarşısı'nda çekiç darbeleriyle şekillendirilen geleneksel bakır işleme sanatını gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Girlevik Şelalesi Erzincan",
+    "Ergan Dağı Erzincan",
+    "Ekşisu Erzincan",
+    "Erzincan Bakırcılar Çarşısı"
+  ]
+}

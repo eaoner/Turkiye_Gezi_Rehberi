@@ -1,0 +1,64 @@
+{
+  "plaka": "24",
+  "il_adi": "Erzincan",
+  "ilce_adi": "İliç",
+  "ilce_slug": "ilic",
+  "ilce_qid": "Q117462023",
+  "spot": "Fırat Nehri vadisinde sarp kayalıklar, tarihi demiryolu köprüleri ve yaylalarıyla Doğu Anadolu'nun dağlık coğrafyasını yansıtan ilçe.",
+  "genel_bakis": "Erzincan'ın güneybatısında yer alan İliç, Karasu (Fırat) Nehri'nin derin kanyonlar oluşturarak aktığı engebeli ve dağlık bir topoğrafyada kuruludur. Tarih boyunca Doğu Anadolu'yu İç Anadolu ve Akdeniz havzalarına bağlayan doğal geçitler üzerinde yer alan bölge, antik çağlardan itibaren yerleşime sahne olmuştur. İlçe merkezinin ve köylerinin yerleşimi, vadi tabanları ile yüksek plato düzlükleri arasında kademelenir.\n\nİlçenin kimliğinde Fırat Nehri kıyısındaki dik yamaçlar, vadi boyunca uzanan tarihi demiryolu hattı ve zengin yayla kültürü belirleyici rol oynar. Karasal iklimin hâkim olduğu İliç'te geleneksel taş ve ahşap dokulu köy evleri, bağcılık ve hayvancılık faaliyetleri yerel yaşamın temel taşlarını oluşturur. Dağlık yamaçlar, vadi manzaraları ve berrak su kaynakları, bölgenin sakin coğrafi yapısını öne çıkarır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karasu Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri'nin ana kollarından Karasu'nun dik ve yüksek kayalık kütleleri yararak oluşturduğu derin vadi, sarp yamaçları ve su akışının şekillendirdiği jeomorfolojik yapısıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Karasu Nehri kanyonu Erzincan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bağıştaş Tarihi Demiryolu Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karasu Nehri üzerinde yirminci yüzyılın ilk yarısında inşa edilen kemerli taş demiryolu köprüsü, çetin arazi şartlarında inşa edilmiş mühendislik anıtlarından biri olarak vadide yükselir.",
+      "gorsel_arama_terimi": "Bağıştaş demiryolu köprüsü İliç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuruçay Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eski Kuruçay yerleşimi yakınlarındaki hâkim kayalık tepe üzerinde bulunan savunma tahkimatı kalıntıları, Fırat vadisindeki geçit ve yolların kontrolünü sağlayan stratejik gözetleme geçmişini yansıtır.",
+      "gorsel_arama_terimi": "Kuruçay Kalesi Erzincan İliç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Munzur Dağları İliç Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güney yükseltilerinde uzanan yüksek rakımlı yaylalar, gür su kaynakları, alpin bitki örtüsü ve geleneksel yaylacılık kültürüyle bölgenin yüksek dağ ekosistemini barındırır.",
+      "gorsel_arama_terimi": "Erzincan İliç yaylaları dağ manzarası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Erzincan Tulum Peyniri",
+      "aciklama": "Munzur ve çevre dağların yüksek yaylalarında otlayan koyunların sütünden geleneksel yöntemlerle mayalanıp deri tulumlarda olgunlaştırılan yöresel peynir."
+    },
+    {
+      "ad": "Kete",
+      "aciklama": "Mayalı hamurun tereyağı ile katlanarak açılması ve içerisine un ile tereyağı kavurması konularak fırınlanmasıyla hazırlanan geleneksel hamur işi."
+    },
+    {
+      "ad": "Babuko",
+      "aciklama": "Fırında pişirilen sert kıvamlı hamurun içi oyularak hazırlanan, üzerine sarımsaklı ayran ve eritilmiş tereyağı dökülerek servis edilen geleneksel yöre yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı; kanyon geçişleri ve yayla gezileri için Mayıs ile Eylül ayları arası en elverişli dönemdir.",
+    "ulasim_notu": "Erzincan il merkezine kara yolu ve demir yolu ile bağlıdır. Tarihi Doğu Ekspresi hattı ilçe merkezindeki istasyondan geçmektedir.",
+    "kulturel_ipucu": "Yüksek rakımlı köylerde ve yaylalarda geleneksel hayvancılık ile süt ürünleri üretimi kültürel belleğin merkezinde yer alır."
+  },
+  "gorsel_arama_terimleri": [
+    "Karasu Nehri Erzincan",
+    "Bağıştaş demiryolu köprüsü",
+    "Erzincan dağ kanyon",
+    "İliç kanyon vadi"
+  ]
+}

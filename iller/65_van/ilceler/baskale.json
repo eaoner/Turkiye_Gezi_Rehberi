@@ -1,0 +1,63 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "Başkale",
+  "ilce_slug": "baskale",
+  "ilce_qid": "Q812759",
+  "spot": "Yüksek rakımlı plato coğrafyasında peribacaları, kükürtlü traverten terasları ve köklü kale kalıntılarıyla öne çıkan sınır ilçesi.",
+  "genel_bakis": "Van il merkezinin güneydoğusunda, Türkiye-İran sınırı boyunca uzanan Başkale, ortalama iki bin metreyi aşan rakımıyla Doğu Anadolu Bölgesi'nin en yüksek yerleşim alanlarından biridir. İspiriz Dağı ve Yiğit Dağı gibi sarp kütlelerin çevrelediği ilçe arazisi, Karasu ve Zap havzalarının beslediği geniş vadilerle bölünür. Urartu krallığından başlayarak Medler, Persler, Selevkoslar ve ardından Osmanlı idaresine sahne olan coğrafya, tarih boyunca stratejik bir kervan güzergâhı niteliği taşımıştır.\n\nİlçenin jeolojik yapısı, volkanik tüf katmanlarının rüzgâr ve akarsu erozyonuyla aşınması sonucu ortaya çıkan peribacaları ile zengin bir tabiat mirası sunar. Dereiçi mevkisindeki kalsiyum karbonat çökeltileriyle oluşan akarsu boyu travertenleri ve vadi yamaçlarına kurulu tarihi tahkimatlar, Başkale'yi yüksek yayla topoğrafyasının jeomorfolojik ve tarihi zenginliğini yansıtan özgün bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Vanadokya (Yavuzlar Peribacaları)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yavuzlar Köyü çevresinde volkanik kayaçların rüzgâr ve su aşındırmasıyla oluşan peribacaları ile kayalara oyulmuş tarihi sığınak ve tünel kalıntıları yer alır.",
+      "gorsel_arama_terimi": "Vanadokya Başkale Yavuzlar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Başkale Travertenleri (Akçalı)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dereiçi ve Akçalı köyleri yakınında kükürtlü termal su kaynaklarının yüzeye çıkıp tortulaşması sonucu oluşan basamaklı beyaz kalker teraslarıdır.",
+      "gorsel_arama_terimi": "Başkale Travertenleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "St. Bartholomeus Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Albayrak Köyü sırtlarında yer alan ve 13. ile 14. yüzyıllara tarihlenen kubbeli bazilikal planlı anıtsal taş manastır yapısının kalıntılarıdır.",
+      "gorsel_arama_terimi": "Saint Bartholomew Monastery Baskale",
+      "wikidata_qid": "Q2380389"
+    },
+    {
+      "ad": "Soradir Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yolmaçayır bölgesinde vadiye hâkim sarp kayalık tepe üzerinde yükselen, Orta Çağ ve Urartu izleri taşıyan savunma surlarıdır.",
+      "gorsel_arama_terimi": "Soradir Kalesi Başkale",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kavrulmuş kuzu eti, nohut, dövme buğday, heliz otu ve kurut ayranının bir araya gelmesiyle ağır ateşte pişirilen tescilli yöresel yemek."
+    },
+    {
+      "ad": "Van Otlu Peyniri",
+      "aciklama": "Yüksek yaylalardan toplanan sirmo ve heliz gibi dağ otlarıyla koyun sütünün mayalanıp salamurada dinlendirilmesiyle üretilen peynir."
+    },
+    {
+      "ad": "Murtuğa",
+      "aciklama": "Kızgın tereyağında kavrulan unun üzerine yumurta eklenerek hazırlanan geleneksel kahvaltı aşı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım sebebiyle kışların sert geçtiği ilçede tabiat gezileri ve incelemeler için en elverişli zaman haziran ile eylül ayları arasıdır.",
+    "ulasim_notu": "Van il merkezine yaklaşık 110 kilometre uzaklıkta bulunan ilçeye Van-Hakkâri karayolu üzerinden karayoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Bölgedeki vadilerde yer alan kanyon ve volkanik arazi yürüyüşlerinde yerel kılavuzlardan ve patika bilgilerinden yararlanılması tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Vanadokya Başkale Yavuzlar",
+    "Başkale Travertenleri",
+    "Saint Bartholomew Monastery Baskale"
+  ]
+}

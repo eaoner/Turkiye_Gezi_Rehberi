@@ -1,0 +1,56 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "Çatak",
+  "ilce_slug": "catak",
+  "ilce_qid": "Q272667",
+  "spot": "Derin kanyonları, gürül gürül akan çayı, balı ve ceviz ağaçlarıyla Van'ın güneyinde dağlar arasına gizlenen vadi ilçesi.",
+  "genel_bakis": "Van havzasının güneybatısında yer alan Çatak, Güneydoğu Toroslar'ın uzantısı olan sarp ve engebeli dağların çevrelediği derin bir vadi tabanında kuruludur. Botan Çayı'nın kollarından biri olan Çatak Çayı boyunca uzanan ilçe, kar sularıyla beslenen coşkun akarsuları ve dar kanyonlarıyla tanınır. Karasal iklimin hüküm sürdüğü bu coğrafyada vadi mikrokliması sayesinde yamaçlarda ceviz ağaçları ve meyve bahçeleri yetişir.\n\nİlçenin tarihsel geçmişi antik dönemlere kadar uzanır; stratejik vadi geçitlerini kontrol eden eski kale kalıntıları ve yerel mimari izleri bunu doğrular. Doğal akarsu debisinin yüksekliği su sporları ve doğa yürüyüşleri için uygun alanlar sunarken, vadi boyunca kurulu geleneksel değirmenler ile asma köprüler yörenin kırsal kimliğini belirler. Yüksek dağ yamaçları zengin kır çiçekleriyle kaplı olduğundan karakovan arıcılığı da ilçenin kadim gelenekleri arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çatak Çayı ve Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin içinden geçen ve derin bir vadi yarıntısı oluşturan Çatak Çayı, yüksek debisiyle rafting ve akarsu sporları açısından öne çıkar. Kanyon yamaçları sarp kayalıklar ve ceviz ağaçlarıyla çevrilidir.",
+      "gorsel_arama_terimi": "Çatak Çayı Van",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kanispi Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yaklaşık beş kilometre mesafede kayalık yamaçtan çıkan kaynak sularıyla beslenen çağlayan, köpüklü beyaz akışı sebebiyle adını beyaz su tabirinden alır. İlkbahar ve erken yaz döneminde debisi en yüksek seviyeye ulaşır.",
+      "gorsel_arama_terimi": "Kanispi Şelalesi Van",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacıbeg Deresi ve Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yüksek dağ silsileleri arasından süzülen kaynak sularının oluşturduğu vadi, bakir bitki örtüsü ve dik kanyon duvarlarıyla doğa yürüyüşü rotaları barındırır. Vadi boyunca geleneksel ahşap asma köprüler görülür.",
+      "gorsel_arama_terimi": "Çatak Van vadisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çatak Karakovan Balı",
+      "aciklama": "İlçenin yüksek dağ yaylalarındaki geven, kekik ve yüzlerce endemik çiçek nektarından üretilen, koyu kıvamlı ve yoğun aromalı karakovan süzme balı."
+    },
+    {
+      "ad": "Çatak Cevizi",
+      "aciklama": "Vadi tabanındaki mikroklima kuşağında yetişen, ince kabuklu, yüksek yağ oranına ve zengin aromaya sahip yerel ceviz."
+    },
+    {
+      "ad": "Çatak Alabalığı",
+      "aciklama": "Çatak Çayı'nın soğuk ve oksijen bakımından zengin kar sularında yetişen, taze otlar ve tereyağı eşliğinde pişirilen akarsu alabalığı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Akarsu debisinin zirve yaptığı ve şelalelerin en güçlü aktığı mayıs ile eylül ayları arasındaki dönem ziyaret için en elverişli zamandır.",
+    "ulasim_notu": "Van kent merkezinden Gevaş yol ayrımı takip edilerek virajlı ve manzaralı dağ geçitleri üzerinden karayoluyla yaklaşık bir saatte ulaşılır.",
+    "kulturel_ipucu": "İlçe merkezindeki ceviz oymacılığı atölyelerini incelemek ve yerel arıcılardan saf karakovan petek balı temin etmek kırsal üretimi doğrudan gözlemlemeyi sağlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Çatak Çayı Van",
+    "Kanispi Şelalesi Van",
+    "Çatak Van kanyon"
+  ]
+}

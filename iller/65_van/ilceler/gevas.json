@@ -1,0 +1,64 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "Gevaş",
+  "ilce_slug": "gevas",
+  "ilce_qid": "Q1004597",
+  "spot": "Van Gölü'nün güney kıyısında yükselen Artos Dağı eteklerinde, Akdamar Adası ve Selçuklu mirası Halime Hatun Kümbeti ile öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Van Gölü havzasının güney kıyısında konumlanan Gevaş, heybetli Artos Dağı'nın eteklerinden berrak göl sularına uzanan stratejik ve tarihi bir coğrafyada yer alır. Antik çağlardan bu yana Vaspurakan Krallığı, Selçuklular ve Osmanlılar gibi farklı medeniyetlere ev sahipliği yapan ilçe, zengin taş işçiliği ve anıtsal mezar mimarisiyle Doğu Anadolu'nun önemli kültür durakları arasındadır. Kıyı boyunca uzanan koylar ve vadiler, geleneksel bağ ve bahçe kültürünü yaşatır.\n\nİlçenin en belirgin kültürel simgesi, göl üzerinde yer alan Akdamar Adası ve üzerindeki taş kabartmalarıyla bilinen Kutsal Haç Kilisesi'dir. İlçe merkezinde ise Ahlat geleneğini yansıtan Selçuklu mezar taşları ve Halime Hatun Kümbeti, bölgenin Orta Çağ Türk-İslam mimarisindeki yerini somutlaştırır. Yüksek rakımlı yaylalar, ceviz ağaçlarıyla bezeli kırsal doku ve göl ekosistemi, Gevaş'ın kimliğini belirleyen ana unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Akdamar Adası ve Kutsal Haç Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Van Gölü'nün ikinci büyük adasında 10. yüzyılda Kral I. Gagik tarafından inşa ettirilen kilise, dış cephelerindeki İncil ve Tevrat sahneleri, bitki ve hayvan figürlü taş kabartmalarıyla Orta Çağ taş işçiliğinin seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Akdamar Kilisesi",
+      "wikidata_qid": "Q423984"
+    },
+    {
+      "ad": "Halime Hatun Kümbeti ve Tarihi Selçuklu Mezarlığı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "14. yüzyılda Melik İzzettin tarafından kızı Halime Hatun adına yaptırılan kümbet, onikigen gövdesi, piramidal külahı ve geometrik taş süslemeleriyle Ahlat taş işçiliği ekolünün zarafetini günümüze taşır.",
+      "gorsel_arama_terimi": "Halime Hatun Kümbeti",
+      "wikidata_qid": "Q23989392"
+    },
+    {
+      "ad": "Artos Dağı ve Seyir Noktaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "3.500 metreyi aşan zirvesiyle Van Gölü kıyısında yükselen dağ, zengin kelebek türleri, endemik bitki örtüsü ve Van Gölü havzasını kuşbakışı izleme imkânı sunan yamaçlarıyla önemli bir doğa alanıdır.",
+      "gorsel_arama_terimi": "Artos Dağı",
+      "wikidata_qid": "Q6073176"
+    },
+    {
+      "ad": "İnköy Koyu ve Deveboynu Yarımadası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Gevaş kıyılarından gölün batısına doğru uzanan yarımada ve İnköy kıyıları, dik falezlerle birleşen sodalı koyları ve el değmemiş doğal kıyı şeridiyle göl havzasının özgün rotalarındandır.",
+      "gorsel_arama_terimi": "Van Gölü Deveboynu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gevaş Fasulyesi",
+      "aciklama": "İlçenin mikroklima özelliğine sahip sulak arazilerinde yetiştirilen, ince kabuklu, çabuk pişen ve kendine has aromasıyla bilinen geleneksel kuru fasulye çeşidi."
+    },
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kavrulmuş kuzu eti, nohut, mercimek, akpancar otu ve kurut ayranının dövülmüş buğdayla uzun süre kaynatılarak hazırlandığı, üzeri tereyağlı geleneksel Van yemeği."
+    },
+    {
+      "ad": "İnci Kefali",
+      "aciklama": "Van Gölü'nün sodalı sularında yaşayan tek balık türünün tandırda veya buğulama yöntemiyle pişirilmesiyle sunulan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Akdamar Adası'nda badem ağaçlarının çiçeklendiği nisan-mayıs ayları ile açık hava gezileri için haziran ve eylül ayları en uygun dönemdir.",
+    "ulasim_notu": "Van merkezden D300 kara yolu izlenerek yaklaşık 40 dakikada ulaşılır; Akdamar İskelesi'nden adaya düzenli tekne seferleri yapılır.",
+    "kulturel_ipucu": "Halime Hatun Kümbeti etrafındaki tarihi mezar taşlarının üzerindeki Selçuklu kufi kitabeleri ve taş bezemeleri sabah ışığında daha net incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Akdamar Kilisesi",
+    "Halime Hatun Kümbeti",
+    "Artos Dağı",
+    "Akdamar Adası Van Gölü"
+  ]
+}

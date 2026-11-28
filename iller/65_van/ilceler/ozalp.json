@@ -1,0 +1,55 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "Özalp",
+  "ilce_slug": "ozalp",
+  "ilce_qid": "Q307726",
+  "spot": "Van'ın doğusunda yüksek yaylaları, zengin sulak alanları ve köklü Karaz kültürü izleriyle harmanlanan dingin sınır ilçesi.",
+  "genel_bakis": "Van il merkezinin doğusunda yer alan Özalp, geniş volkanik platoları ve dağlık topoğrafyasıyla Doğu Anadolu'nun karakteristik doğa yapısını gözler önüne serer. Tarihi İlk Tunç Çağı'na kadar uzanan ilçe toprakları, Karaz kültürü ve Urartu Krallığı başta olmak üzere farklı uygarlıkların yaşam izlerini günümüze taşımıştır. Bölgenin stratejik konumu ve zengin su kaynakları, geçmişten bu yana yerleşimlerin devamlılığını sağlamıştır.\n\nİlçe arazisinde yer alan Akgöl gibi sulak alanlar ve Memedik Vadisi çevresi, hem biyolojik çeşitliliğe hem de geleneksel yaylacılık faaliyetlerine ev sahipliği yapar. Karasal iklimin hâkim olduğu Özalp'te yerel halk, tarım ve hayvancılık ekseninde şekillenen zengin bir kültürel mirası yaşatmaya devam etmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Akgöl",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırları içerisinde geniş bir havzayı kaplayan Akgöl, özellikle göç mevsimlerinde çeşitli su kuşlarına ev sahipliği yapan önemli bir sulak alandır. Çevresindeki sazlıklar ve dağ manzarasıyla doğa gözlemciliği açısından ilgi çekici bir duraktır.",
+      "gorsel_arama_terimi": "Özalp Akgöl Van",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aşağımollahasan Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Özalp ilçe merkezine bağlı Aşağımollahasan köyü sınırlarında yer alan höyük, İlk Tunç Çağı Karaz kültürü ve Urartu dönemlerine ait çanak çömlek buluntularıyla bölgenin binlerce yıllık kadim yerleşim tarihini somut biçimde belgeler.",
+      "gorsel_arama_terimi": "Aşağımollahasan Höyüğü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarımehmet Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karasu Çayı üzerinde kurulu bulunan baraj gölü, sulama işlevinin yanı sıra çevresindeki bozkır manzarası ve kıyı şeridinde oluşan ekosistemle doğa yürüyüşü ve dinlenme için sakin bir rota oluşturur.",
+      "gorsel_arama_terimi": "Sarımehmet Barajı",
+      "wikidata_qid": "Q7423652"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Van Otlu Peyniri",
+      "aciklama": "Bölge yaylalarında yetişen sirmo, heliz ve mendo gibi yabani otların koyun sütüyle buluşturulup küplerde olgunlaştırılmasıyla hazırlanan köklü bir lezzettir."
+    },
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kavrulmuş et, dövme buğday, nohut, mercimek ve dağ pancarının kurut ile harmanlanıp tereyağlı sosla sunulduğu tescilli bir yemektir."
+    },
+    {
+      "ad": "Murtuğa",
+      "aciklama": "Tereyağında unun özenle kavrulmasının ardından yumurta eklenerek pişirilen, tercihe göre bal veya cevizle tüketilen geleneksel kahvaltılık."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sert kış koşulları sebebiyle ilçeyi ziyaret etmek için en uygun zaman dilimi haziran ile eylül ayları arasındaki yaz mevsimidir.",
+    "ulasim_notu": "Van il merkezinden kalkan ilçe minibüsleri veya D300 kara yolu üzerinden özel araçla yaklaşık bir saatlik yolculukla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye bağlı köylerde sürdürülen geleneksel yaylacılık kültürü ve el dokuması kilim motifleri yörenin zengin etnografik mirasını yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sarımehmet Barajı",
+    "Özalp Akgöl Van"
+  ]
+}

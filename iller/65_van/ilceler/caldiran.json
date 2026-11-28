@@ -1,0 +1,56 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "Çaldıran",
+  "ilce_slug": "caldiran",
+  "ilce_qid": "Q2036619",
+  "spot": "Tendürek Dağı eteklerindeki geniş lav düzlükleri, jeotermal kaynakları ve Osmanlı tarihine yön veren anıtsal ovasıyla Doğu Anadolu'nun yüksek yayla coğrafyası.",
+  "genel_bakis": "Van'ın kuzeydoğu sınırında, deniz seviyesinden iki bin metreyi aşan bir rakımda kurulan Çaldıran, sarp volkanik dağlar ile geniş alüvyal düzlüklerin kesiştiği sert bir plato coğrafyasına sahiptir. Tarih boyunca Anadolu ile Kafkaslar ve İran coğrafyası arasındaki stratejik geçiş koridorlarından birini oluşturan ilçe, 1514 yılında Yavuz Sultan Selim ile Safevi hükümdarı Şah İsmail arasında cereyan eden tarihi Çaldıran Meydan Muharebesi ile bilinir. Bölgedeki sönmüş ve yarı aktif volkanik yapılar, arazi boyunca bazalt lav akıntıları ve geniş taşlık alanlar meydana getirmiştir.\n\nİlçenin jeolojik yapısı Tendürek Dağı'nın etkisiyle şekillenmiştir. Çevredeki zengin termal su çıkışları ve kükürtlü kaynaklar, sert kış aylarında dahi buharlaşan sıcak su göletleri ve zengin bitki örtüsü sunar. Çaldıran Ovası, kış mevsiminde Türkiye'nin en düşük sıcaklıklarının ölçüldüğü dondurucu bir iklime sahipken, yaz aylarında serin havası ve geniş otlaklarıyla kadim yaylacılık geleneğini kesintisiz sürdürür.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çaldıran Ovası ve Tarihi Savaş Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "1514 yılında gerçekleşen Çaldıran Meydan Muharebesi'nin geçtiği geniş plato düzlüğüdür. Uçsuz bucaksız volkanik zemin ve uzaktaki Tendürek Dağı manzarası, bölgenin tarihi önemini hissettiren açık hava seyir rotası niteliğindedir.",
+      "gorsel_arama_terimi": "Çaldıran Ovası Van",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tendürek Dağı Lav Akıntıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tendürek Dağı'nın eteklerine yayılan bazaltik lav tabakaları, jeolojik açıdan dikkat çekici bir volkanik topoğrafya oluşturur. Kararmış kaya oluşumları ve krater uzantıları doğa yürüyüşü ve fotoğrafçılık için uygundur.",
+      "gorsel_arama_terimi": "Tendürek Dağı Van",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ayrancılar Jeotermal Kaynakları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çaldıran ilçe merkezine yakın konumdaki Ayrancılar bölgesinde yer alan doğal sıcak su çıkışlarıdır. Yer altından yüksek ısıyla çıkan kükürtlü sular, volkanik arazinin jeotermal zenginliğini gözler önüne serer.",
+      "gorsel_arama_terimi": "Çaldıran Ayrancılar kaplıcaları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çaldıran Yayla Kavurması",
+      "aciklama": "Tendürek eteklerindeki yüksek yaylalarda kekikle beslenen koyun ve kuzu etinin kendi iç yağında ağır ateşte pişirilmesiyle hazırlanan geleneksel et yemeğidir."
+    },
+    {
+      "ad": "Kurut Aşı",
+      "aciklama": "Güneşte kurutulmuş süzme yoğurt (kurut) parçalarının sıcak suda ezilip tereyağında kavrulmuş soğan ve erişte ile buluşturulduğu kış aşıdır."
+    },
+    {
+      "ad": "Keledoş",
+      "aciklama": "Bölgeye özgü akpancar otu, haşlanmış dövme buğday, nohut, kavrulmuş parça et ve kurut ile uzun süre pişirilip üzerine tereyağı gezdirilen yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Aşırı sert ve karlı kış koşulları sebebiyle ilçeyi ziyaret etmek için en elverişli dönem haziran ile eylül ayları arasındaki yaz mevsimidir.",
+    "ulasim_notu": "Van merkezden Muradiye üzerinden Çaldıran'a bağlanan D975 karayolu kullanılır. Kış aylarında Tendürek Geçidi'nde kar ve tipi sebebiyle tedbirli olunmalıdır.",
+    "kulturel_ipucu": "Bölgede asırlardır süregelen yaylacılık kültürü kapsamında yaz aylarında taze otlu peynir ve tereyağı yapım süreçleri gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tendürek Dağı Van",
+    "Çaldıran Ovası",
+    "Çaldıran Ayrancılar"
+  ]
+}

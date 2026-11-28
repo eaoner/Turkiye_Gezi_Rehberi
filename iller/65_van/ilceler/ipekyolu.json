@@ -1,0 +1,64 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "İpekyolu",
+  "ilce_slug": "ipekyolu",
+  "ilce_qid": "Q49110550",
+  "spot": "Urartu Krallığı'nın kadim başkenti Tuşpa'nın görkemiyle şekillenen İpekyolu, binlerce yıllık kaya yazıtlarını, Selçuklu mirasını ve zengin Van mutfağını kentin merkezinde buluşturur.",
+  "genel_bakis": "İpekyolu, Van ilinin idari, kültürel ve ticari merkezini oluşturan ana merkez ilçesidir. Doğu Anadolu Bölgesi'nin en köklü yerleşimlerinden biri olan bölge, milattan önce birinci binyılda Urartu Krallığı'na başkentlik yapmış Tuşpa Kalesi'nin eteklerinde kurulmuştur. Tarih boyunca İpek Yolu ticaret ağının kuzey ve güney kolları arasında kilit bir geçiş güzergâhı vazifesi görmüş, Urartu, Selçuklu ve Osmanlı dönemlerine ait izleri günümüze taşımıştır. Erek Dağı'nın batı eteklerinden Van Gölü havzasına uzanan verimli coğrafyası, kenti bölgenin kadim kültür merkezlerinden biri haline getirmiştir.\n\nİlçe sınırları içerisinde yükselen anıtsal yapılar, arkeolojik zenginliği ve somut kültürel mirası bir arada sunar. Urartu krallarına ait çivi yazılı kaya kitabeleri, kaya mezarları ve surlar ilçe merkezinin hemen kıyısında geçmişe ışık tutar. Mimar Sinan eseri Hüsrev Paşa Külliyesi ve zengin koleksiyonuyla Van Müzesi, yerleşimin farklı tarihsel evrelerini ayrıntılı biçimde belgeler. İpekyolu aynı zamanda Van kahvaltı kültürü, otlu peynir ve keledoş gibi tescilli yöresel tatların geleneksel yöntemlerle yaşatıldığı canlı bir gastronomi merkezidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Van Kalesi (Tuşpa)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Urartu Krallığı'nın başkenti Tuşpa'ya merkezlik eden kale, sarp kalker kayalığı üzerine kurulmuştur. I. Sarduri dönemine uzanan çivi yazılı Horhor yazıtları, krallara ait anıtsal kaya mezarları, açık hava kutsal alanları ve Osmanlı döneminde eklenen sur hatlarıyla binlerce yıllık idari ve askeri hafızayı temsil eder.",
+      "gorsel_arama_terimi": "Van Kalesi",
+      "wikidata_qid": "Q922888"
+    },
+    {
+      "ad": "Van Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Van Kalesi'nin kuzey eteğinde yer alan modern müze kompleksi; Neolitik çağdan itibaren bölgedeki yerleşimleri, özellikle de dünya üzerindeki en zengin Urartu bronz eserleri, kemerleri, takıları, çivi yazılı stelleri ve etnografik objeleri kronolojik sergileme düzeniyle ziyaretçilere sunar.",
+      "gorsel_arama_terimi": "Van Muzesi",
+      "wikidata_qid": "Q6078712"
+    },
+    {
+      "ad": "Hüsrev Paşa Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eski Van Şehri kalıntıları arasında yer alan külliye, 1567 yılında Van Beylerbeyi Koca Hüsrev Paşa tarafından Mimar Sinan'a inşa ettirilmiştir. Kesme taş mimarisi, türbesi, medrese kalıntıları ve klasik Osmanlı üslubunu yansıtan bezemeleriyle kentin en önemli Osmanlı anıtlarındandır.",
+      "gorsel_arama_terimi": "Husrev Pasa Camii Van",
+      "wikidata_qid": "Q31890333"
+    },
+    {
+      "ad": "Eski Van Şehri Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Van Kalesi'nin güney eteğindeki düzlükte uzanan tarihi yerleşim alanı; Selçuklu, Akkoyunlu ve Osmanlı dönemlerine ait Ulu Cami, Kızıl Cami, çifte hamamlar ve sivil mimari kalıntılarıyla terk edilmiş açık hava şehircilik dokusunu sergiler.",
+      "gorsel_arama_terimi": "Eski Van Sehri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Van Otlu Peyniri",
+      "aciklama": "Yüksek yaylalarda yetişen sirmo, heliz, mendi gibi yabani dağ otları ve koyun sütüyle hazırlanan, toprağa gömülerek dinlendirilen coğrafi işaretli geleneksel peynirdir."
+    },
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kuşbaşı kuzu eti, nohut, buğday, yeşil mercimek ve dağlardan toplanan akpancar otunun kurutulmuş yoğurt (çortan) ile ağır ateşte pişirilip tereyağlı sosla harmanlandığı köklü bir tencere yemeğidir."
+    },
+    {
+      "ad": "Murtuğa",
+      "aciklama": "Un, tereyağı ve yumurtanın tavada kokusu çıkana kadar kavrulmasıyla hazırlanan, Van kahvaltı geleneğinin en karakteristik sıcak öğelerinden biridir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Karasal iklim etkisindeki ilçede açık hava ve kale yürüyüşleri için hava sıcaklıklarının ılıman olduğu mayıs ile ekim ayları arasındaki dönem en uygun zamandır.",
+    "ulasim_notu": "İlçe merkezine Ferit Melen Havalimanı'ndan şehir içi toplu taşıma araçları ve minibüs hatlarıyla kısa sürede ulaşım sağlanabilmektedir.",
+    "kulturel_ipucu": "Van Kalesi ve Eski Şehir bölgesini gezerken Urartu kaya mezarlarındaki çivi yazılı yazıtların korunması adına kayalık alanlardaki yürüyüş patikalarından ayrılmamaya özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Van Kalesi",
+    "Van Muzesi",
+    "Husrev Pasa Camii Van",
+    "Eski Van Sehri"
+  ]
+}

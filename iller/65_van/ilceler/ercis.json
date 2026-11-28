@@ -1,0 +1,64 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "Erciş",
+  "ilce_slug": "ercis",
+  "ilce_qid": "Q1911586",
+  "spot": "Van Gölü'nün kuzey kıyısında Urartu mirası, Karakoyunlu kümbetleri ve inci kefalinin kutsal göç rotasıyla şekillenen kadim ova kenti.",
+  "genel_bakis": "Van Gölü havzasının kuzey ucunda, verimli bir ovanın merkezinde kurulan Erciş, köklü geçmişi MÖ 9. yüzyıl Urartu Krallığı'na kadar uzanan kadim bir yerleşimdir. Tarih boyunca Urartuların önemli tarım ve yönetim merkezlerinden biri olan ilçe; Karakoyunlular döneminde ise devletin kurucu hanedanına başkentlik yapmıştır. Eski kentin Van Gölü suları altında kalması sebebiyle 19. yüzyıl ortalarında şimdiki konumuna taşınan Erciş, zengin tarihi kalıntıları ve anıtsal kümbetleriyle bölgenin geçmişine tanıklık eder.\n\nİlçe coğrafyası, arkasında yükselen volkanik dağlar ile önünde uzanan geniş kıyı şeridi arasında zengin bir ekosistem barındırır. Her ilkbaharda tatlı sulara doğru göç eden inci kefallerinin Deli Çay üzerindeki zorlu mücadelesi, bölgenin en belirgin doğal döngüsünü oluşturur. Hem tarihsel mirası hem de göl kıyısındaki doğal sulak alanlarıyla Erciş, Doğu Anadolu'nun kültürel kimliğinde müstesna bir yere sahiptir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kadem Basan (Anonim) Kümbeti",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "14. ve 15. yüzyıl Karakoyunlu dönemine tarihlenen anıt mezar, sekizgen gövdesi, konik piramidal külahı ve kesme taş işçiliğiyle Erciş'in Orta Çağ mimarisini günümüze taşır.",
+      "gorsel_arama_terimi": "Erciş Kadem Basan Kümbeti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Deli Çay İnci Kefali Göç Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Van Gölü'nün sodalı suyunda yaşayan inci kefallerinin yumurtlamak amacıyla tatlı su akıntısına karşı yüzerek bentleri aştığı doğal üreme ve gözlem sahasıdır.",
+      "gorsel_arama_terimi": "Erciş Balık Bendi İnci Kefali",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zernaki Tepe Urartu Izgara Planlı Şehir Kalıntısı",
+      "kategori": "Antik Kent",
+      "aciklama": "Erciş Ovası'na hâkim bir tepe üzerinde yer alan, ızgara planlı cadde ve sokak dokusuyla Urartu şehir planlama tekniğinin nadir örneklerinden biri kabul edilen arkeolojik sit alanıdır.",
+      "gorsel_arama_terimi": "Zernaki Tepe Urartu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çelebibağı Tarihi Selçuklu Mezarlığı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Göl kıyısına yakın mevkide yer alan, üzerinde bitkisel motifler, koç başı kabartmaları ve geometrik süslemeler bulunan tarihi mezar taşlarının sergilendiği açık hava alanıdır.",
+      "gorsel_arama_terimi": "Erciş Çelebibağı mezarlığı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tandırda İnci Kefali",
+      "aciklama": "Van Gölü'nden avlanan inci kefallerinin kaya tuzu ile harmanlanarak geleneksel toprak tandırlarda nar gibi kızartılmasıyla hazırlanan yöresel balık yemeğidir."
+    },
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kuşbaşı et, haşlanmış dövme buğday, nohut, mercimek ve dağlardan toplanan kurutulmuş akpancar otunun kurut ile pişirilip tereyağlı dağ kekiğiyle servis edildiği tescilli lezzettir."
+    },
+    {
+      "ad": "Erciş Otlu Peyniri",
+      "aciklama": "Koyun sütü ile yaylalardan toplanan sirmo, heliz ve mendo gibi aromatik dağ otlarının birleşimiyle üretilip toprak altında küplerde dinlendirilen geleneksel peynirdir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs sonu ile haziran ortası arası inci kefali göçünü izlemek için, yaz ayları ise tarihi alanları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Van merkezine yaklaşık yüz kilometre mesafede olup D100 ve D280 karayolları üzerinden düzenli minibüs ve otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe kökenli halk hikâyesi Emrah ile Selvihan anlatısı ve zengin âşıklık geleneği yörenin sözlü halk edebiyatında derin izler taşır."
+  },
+  "gorsel_arama_terimleri": [
+    "Erciş Kadem Basan Kümbeti",
+    "Erciş Balık Bendi İnci Kefali",
+    "Zernaki Tepe Urartu",
+    "Van Gölü Erciş kıyıları"
+  ]
+}

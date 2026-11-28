@@ -1,0 +1,56 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "Muradiye",
+  "ilce_slug": "muradiye",
+  "ilce_qid": "Q1000878",
+  "spot": "Bendimahi Çayı vadisinde yükselen tarihi dokusu, görkemli şelalesi ve kadim kaleleriyle Muradiye, Van Gölü Havzası'nın kuzey kapısıdır.",
+  "genel_bakis": "Van Gölü havzasının kuzeydoğusunda konumlanan Muradiye, köklü tarihi ve zengin doğal varlıklarıyla öne çıkan önemli bir yerleşimdir. İlçe toprakları, Tendürek Dağı'nın volkanik uzantıları ile Van Gölü kıyı düzlükleri arasında uzanan verimli Bendimahi Vadisi boyunca şekillenmiştir. Urartulardan Selçuklulara ve Osmanlılara kadar uzanan farklı uygarlıkların izlerini taşıyan ilçe, kadim kervan yollarının kavşağında kurulmuş stratejik bir kale kenti geçmişine sahiptir.\n\nİlçenin en belirgin coğrafi simgesi olan Muradiye Şelalesi, Bendimahi Çayı'nın bazalt lav kayalıkları üzerinden döküldüğü kanyon vadide etkileyici bir hidrolojik peyzaj sunar. Kış aylarında donarak buz sütunlarına dönüşen sular, bahar ve yaz aylarında yüksek debisiyle vadiye hayat verir. Çevresindeki sulak alanlar, göçmen kuşların ve Van Gölü'ne özgü endemik türlerin önemli üreme ve beslenme sahalarındandır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Muradiye Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bendimahi Çayı üzerinde yer alan şelale, yaklaşık 18 metre yükseklikten bazalt kayalıklar üzerinden dökülür. İlkbaharda eriyen kar sularıyla güçlü bir akışa ulaşırken, kış aylarında tamamen donarak doğal buz travertenlerini andıran yapılar oluşturur.",
+      "gorsel_arama_terimi": "Muradiye Şelalesi",
+      "wikidata_qid": "Q2122606"
+    },
+    {
+      "ad": "Şeytan Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bendimahi Çayı'nın derin kanyonu üzerine 19. yüzyıl sonlarında inşa edilmiş tek gözlü tarihi taş kemer köprüdür. Altından coşkun akan kanyon suları ve çevresindeki dik kaya duvarları ile geleneksel taş işçiliğini bir arada sergiler.",
+      "gorsel_arama_terimi": "Muradiye Şeytan Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Muradiye Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim dik bir tepe üzerinde yükselen kale, bölgedeki Urartu yerleşim izlerinden başlayarak Orta Çağ ve Osmanlı dönemlerinde aktif olarak kullanılmıştır. Surlarından tüm Bendimahi Vadisi ve ilçe ovası izlenebilmektedir.",
+      "gorsel_arama_terimi": "Muradiye Kalesi Van",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kavrulmuş kuşbaşı et, yeşil mercimek, buğday ve nohut ile dağlardan toplanan akpancar otunun kurutulmuş yoğurt (çortan) ile ağır ateşte pişirildiği tescilli yöresel yemektir."
+    },
+    {
+      "ad": "Otlu Peynir",
+      "aciklama": "İlkbaharda yaylalardan toplanan sirmo, heliz ve mendo gibi yabani otların koyun sütüyle hazırlanan taze peynire eklenip toprak altında olgunlaştırılmasıyla üretilir."
+    },
+    {
+      "ad": "İnci Kefali Tandıra",
+      "aciklama": "Van Gölü havzasına özgü endemik inci kefalinin tuzlanıp geleneksel tandır fırınlarında ağır ağır pişirilmesiyle sunulan karakteristik bir göl lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem şelalenin debisi ve doğa yürüyüşleri için en uygun zamandır; kış aylarında ise donmuş şelale peyzajı gözlemlenebilir.",
+    "ulasim_notu": "Van kent merkezine yaklaşık 80 kilometre mesafede bulunan ilçeye D975 Van-Doğubayazıt karayolu üzerinden minibüs ve özel araçlarla düzenli olarak ulaşılabilir.",
+    "kulturel_ipucu": "Bölgede tescilli keledoş ve otlu peynir gibi yerel tatların yanı sıra Bendimahi Çayı boyunca uzanan tarihi köprü ve kale kalıntılarında taş mimari detayları dikkatle incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Muradiye Şelalesi",
+    "Muradiye Şeytan Köprüsü",
+    "Muradiye Kalesi Van"
+  ]
+}

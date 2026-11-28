@@ -1,0 +1,84 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "il_slug": "van",
+  "il_qid": "Q80550",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Urartu Başkentinden Sodalı Denizin Kıyılarına",
+  "kapak_alt_baslik": "Antik Tuşpa mirası, Akdamar Kutsal Haç Kilisesi ve volkanik dağların çevrelediği kapalı havza coğrafyası",
+  "kapak_gorsel_sorgulari": [
+    "Akdamar Church Lake Van",
+    "Van Castle Tuspa",
+    "Hosap Castle Van",
+    "Muradiye Waterfall Van"
+  ],
+  "editoryal_giris": "Van Gölü kapalı havzasının doğu kıyısında yükselen kadim Tuşpa, Demir Çağı'nda Urartu Krallığı'na başkentlik yaparak bölgenin siyasi ve kültürel kaderini şekillendirmiştir. Sarp kalker kayalıkları üzerine kurulan Van Kalesi, bin yıllar öncesinden kalan çivi yazılı kral yazıtları, anıtsal kaya mezarları ve sur duvarlarıyla kentin stratejik önemini sergiler. Yüksek irtifadaki volkanik dağ sıralarıyla kuşatılmış havza; sodalı suları, endemik inci kefali ve adalarıyla kendine özgü bir ekosistem barındırır.\n\nGevaş açıklarında yer alan Akdamar Adası'ndaki Kutsal Haç Kilisesi, kabartma taş işçiliğinde İncil ve Tevrat sahneleri ile saray yaşamını harmanlayan özgün mimarisiyle Orta Çağ sanat mirasını günümüze taşır. Güneye uzanan vadilerde kartal yuvasını andıran sarp kayalıklara kurulu Hoşap Kalesi ve Ayanis gibi Urartu tapınak kalıntıları, Doğu Anadolu coğrafyasının zorlu tabiat şartlarında köklü bir kentsel ve askeri kültürün nasıl inşa edildiğini somut biçimde belgeler.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Doğu Anadolu Platosu'nda 1.700 metreyi aşan rakımda, kapalı havza gölü ve volkanik dağlarla çevrili karasal iklim yapısı hâkimdir.",
+    "en_iyi_mevsim": "İlkbahar sonu ve yaz ayları (mayıs - eylül) göl çevresi ve kültür gezileri için uygundur.",
+    "ulasim_mantigi": "İl merkezinde Ferit Melen Havalimanı bulunur; ilçe merkezleri ve tarihi alanlara bölünmüş kara yollarıyla ulaşılır.",
+    "one_cikan_kimlik": [
+      "Urartu Uygarlığı",
+      "Van Gölü Havzası",
+      "Akdamar Mimarisi",
+      "Kaya Kaleleri",
+      "Geleneksel Mutfak Mirası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tuşpa Mirası ve Şehir Merkezi",
+      "duraklar": [
+        "Van Kalesi",
+        "Eski Van Şehri ve Hüsrev Paşa Camii",
+        "Van Müzesi"
+      ],
+      "aciklama": "Günün ilk saatlerinde Urartu Krallığı'nın yönetim merkezi olan Van Kalesi ve sur kalıntıları gezilir. Kalenin güney eteğinde uzanan Tarihi Van Şehri kalıntıları ile Osmanlı dönemi eseri Hüsrev Paşa Camii incelendikten sonra, zengin Urartu ve bölge arkeolojisi koleksiyonuna ev sahipliği yapan Van Müzesi ziyaret edilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Akdamar Adası ve Tarihi Kaleler",
+      "duraklar": [
+        "Halime Hatun Kümbeti",
+        "Akdamar Adası ve Kutsal Haç Kilisesi",
+        "Çavuştepe Kalesi",
+        "Hoşap Kalesi"
+      ],
+      "aciklama": "Gevaş kıyısından tekneyle Akdamar Adası'na geçilerek kabartmalarıyla tanınan Kutsal Haç Kilisesi ziyaret edilir. Dönüşte Selçuklu mimarisinin örneği Halime Hatun Kümbeti görülür. Ardından Gürpınar rotasına yönelinerek Urartu saray yapısı Çavuştepe ve sarp kayalık üzerindeki görkemli Hoşap Kalesi incelenir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kuzey Kıyıları ve Doğa Rotaları",
+      "duraklar": [
+        "Ayanis Kalesi",
+        "Muradiye Şelalesi",
+        "Erçek Gölü Kuş Alanı"
+      ],
+      "aciklama": "Gölün kuzeydoğu hattında yer alan ve Urartu tapınak kalıntılarıyla öne çıkan Ayanis Kalesi keşfedilir. Ardından Bendimahi Çayı üzerindeki Muradiye Şelalesi'nin doğal kanyon oluşumu izlenir. Tur, göçmen kuşların ve flamingoların konaklama alanı olan Erçek Gölü havzasıyla tamamlanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Otlu Peynir",
+      "aciklama": "İlkbaharda yüksek yaylalardan toplanan sirmo, heliz ve dağ kekiği gibi yabani otların koyun sütü peyniriyle harmanlanıp toprağa basılmasıyla olgunlaştırılır."
+    },
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kavrulmuş et, haşlanmış buğday, yeşil mercimek, akpancar otu ve nohutun kurut adı verilen süzme yoğurt kurusu ile tereyağında ağır ateşte pişirildiği geleneksel yemek."
+    },
+    {
+      "ad": "Murtuğa",
+      "aciklama": "Kavrulmuş un, tereyağı ve yumurtanın ağır ateşte pişirilmesiyle hazırlanan, bölge kahvaltı geleneğinin en eski sıcak hamur lezzetlerinden biri."
+    },
+    {
+      "ad": "Kavut",
+      "aciklama": "Kavrulup öğütülmüş buğday ununun tereyağı ve bal veya pekmezle buluşturulmasıyla yapılan köklü bir tahıl ezmesi."
+    },
+    {
+      "ad": "İnci Kefali",
+      "aciklama": "Yalnızca Van Gölü'nün sodalı sularında yaşayan, üreme döneminde tatlı sulara göç eden endemik balık türünün geleneksel tandır veya tava usulüyle pişirilmesi."
+    }
+  ],
+  "editoryal_not": "Van Kalesi ve sarp Hoşap Kalesi gibi dik basamaklı tarihi ören yerlerinde rahat zemin tutan yürüyüş ayakkabıları tercih edilmelidir. Akdamar Adası tekne seferleri ile göl kıyısındaki kuş gözlem alanlarında günün rüzgâr durumu dikkate alınmalıdır."
+}

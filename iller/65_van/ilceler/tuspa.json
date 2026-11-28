@@ -1,0 +1,64 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "Tuşpa",
+  "ilce_slug": "tuspa",
+  "ilce_qid": "Q49109678",
+  "spot": "Urartu Krallığı'nın başkenti Tuşpa'nın mirasını taşıyan ilçe, görkemli kalesi, Van Gölü kıyıları ve binlerce yıllık taş işçiliğiyle kadim bir kültür merkezidir.",
+  "genel_bakis": "Tuşpa, Doğu Anadolu Bölgesi'nde Van Gölü'nün doğu kıyısında konumlanan ve kentin en köklü yerleşim izlerini barındıran merkez ilçelerinden biridir. MÖ 9. yüzyılda Urartu Krallığı'na başkentlik yapmış olan bölge, dik bir kalker kütlesi üzerine kurulu heybetli kalesi, çivi yazılı anıtları ve çok katmanlı arkeolojik birikimiyle öne çıkar. Urartulardan Selçuklulara ve Osmanlılara uzanan zengin geçmiş, ovaya hâkim tepeler ve göl havzası boyunca uzanan anıtsal yapılarda somutlaşır.\n\nİlçe coğrafyası, sodalı göl sularının şekillendirdiği kıyı şeridi ile verimli tarım düzlüklerinin buluştuğu geniş bir alana yayılır. Eski Van Şehri kalıntıları, tarihi camileri ve göl kıyısındaki sazlık ekosistemi, Tuşpa'yı hem tarih meraklıları hem de doğa gözlemcileri için önemli bir durak haline getirir. Bölgenin yüksek rakımlı yayla iklimi, asırlık taş mimarisi ve zengin gastronomi geleneği ilçenin kültürel kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Van Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "MÖ 9. yüzyılda Urartu Kralı I. Sarduri tarafından sarp bir kaya kütlesi üzerine inşa edilen kale, Urartu başkenti Tuşpa'nın kalbidir. Çivi yazılı kral yazıtları, anıtsal kaya mezarları ve sur kalıntıları günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Van Kalesi Urartu",
+      "wikidata_qid": "Q1747833"
+    },
+    {
+      "ad": "Eski Van Şehri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Van Kalesi'nin güney eteklerinde uzanan tarihi yerleşim alanı; Selçuklu ve Osmanlı dönemlerine ait Ulu Cami, Kızıl Minareli Cami, Hüsrev Paşa Külliyesi ve medrese kalıntılarıyla açık hava müzesi niteliğindedir.",
+      "gorsel_arama_terimi": "Eski Van Şehri kalıntıları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Van Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Kale eteklerinde modern mimarisiyle hizmet veren müzede, zengin Urartu bronz ve taş eserleri koleksiyonunun yanı sıra Neolitik Çağ'dan Osmanlı'ya uzanan arkeolojik ve etnografik buluntular sergilenir.",
+      "gorsel_arama_terimi": "Van Müzesi",
+      "wikidata_qid": "Q16957813"
+    },
+    {
+      "ad": "Ayanis Kalesi",
+      "kategori": "Antik Kent",
+      "aciklama": "Van Gölü'nün doğu kıyısında sarp bir tepeye kurulan kale, Urartu Kralı II. Rusa dönemine aittir. Alabaster taş işlemeli tapınak duvarları ve gelişmiş sur mimarisiyle Geç Urartu döneminin en önemli merkezlerindendir.",
+      "gorsel_arama_terimi": "Ayanis Kalesi",
+      "wikidata_qid": "Q792825"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kuşbaşı et, buğday, mercimek, nohut, kurut ve yöre dağlarından toplanan akpancar otu ile pişirilip üzerine tereyağlı sos gezdirilen geleneksel tescilli yemek."
+    },
+    {
+      "ad": "Van Otlu Peyniri",
+      "aciklama": "Koyun sütü ve sirmo, heliz gibi yerel dağ otlarının harmanlanmasıyla hazırlanan, toprağa gömülerek olgunlaştırılan yöreye özgü peynir çeşidi."
+    },
+    {
+      "ad": "Murtuğa",
+      "aciklama": "Un ve tereyağının kısık ateşte kavrulup yumurta ile buluşturulmasıyla hazırlanan, kahvaltı sofralarının vazgeçilmez geleneksel lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı; mayıs ile ekim ayları arası ılıman hava şartlarıyla kültürel geziler için en elverişli dönemdir.",
+    "ulasim_notu": "İlçe merkezine Van Ferit Melen Havalimanı'ndan şehir içi servisler ve toplu taşıma hatlarıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Van Kalesi ve Eski Van Şehri gezisinde zemin engebeli ve kayalık olduğundan sağlam tabanlı yürüyüş ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Van Kalesi",
+    "Eski Van Sehri",
+    "Ayanis Kalesi",
+    "Van Kalesi Urartu"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "Saray",
+  "ilce_slug": "saray",
+  "ilce_qid": "Q49108732",
+  "spot": "Türkiye ile İran sınırında yüksek bir yayla düzlüğünde yer alan Saray, Urartu kaya anıtları ve açık hava kutsal alanlarıyla dikkat çeken bir sınır ilçesidir.",
+  "genel_bakis": "Van havzasının doğu sınırında, ortalama 2.100 metreyi aşan rakımıyla Türkiye'nin en yüksek yerleşim alanları arasında yer alan Saray, tarih boyunca Anadolu ile İran coğrafyası arasındaki önemli bir geçiş koridoru olmuştur. Dağlık arazi yapısı ve sert karasal iklimiyle şekillenen ilçe coğrafyası, Urartu krallığından itibaren stratejik savunma hatlarına ve sınır tahkimatlarına ev sahipliği yapmıştır. Osmanlı döneminde de sınır güvenliğinin sağlandığı önemli merkezlerden biri olan bölge, günümüzde Kapıköy Sınır Kapısı üzerinden uluslararası transit demir yolu ve kara yolu hattının işlediği jeopolitik bir konuma sahiptir.\n\nİlçe arazisi, volkanik plato karakteri ve geniş bozkır örtüsüyle Doğu Anadolu yayla topoğrafyasını yansıtır. Bölgedeki Yeşilalıç köyü sınırlarında yer alan Urartu kaya kapısı, açık hava tapınak alanı ve savunma kalesi kalıntıları, ilçenin bin yıllar öncesine uzanan kültürel derinliğini somut biçimde sergiler. Yüksek rakımlı mera varlığına bağlı olarak gelişen geleneksel hayvancılık kültürü, peynir ve et merkezli yerel mutfak alışkanlıklarının korunmasında temel etkendir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yeşilalıç Kaya Kapısı ve Açık Hava Tapınağı",
+      "kategori": "Antik Kent",
+      "aciklama": "Yeşilalıç (eski adıyla Pagan) köyü sınırlarında bulunan anıt, kayaya oyulmuş görkemli bir Urartu açık hava tapınağıdır. Üzerinde Urartuca çivi yazısı kitabeler ve nişler yer alan yaklaşık beş metrelik anıtsal kaya kapısı, dönemin dini ritüelleri ve tanrı Haldi adına sunulan adaklar açısından mühim bir kült merkezidir.",
+      "gorsel_arama_terimi": "Yeşilalıç Urartu kaya kapısı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeşilalıç Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yeşilalıç kutsal alanını ve doğu sınır hattındaki dağ geçidini denetlemek amacıyla sarp bir tepe üzerine inşa edilmiş Urartu garnizon kalesidir. Kalede ana kayaya oyulmuş su sarnıçları, sur temelleri ve çevredeki mağara duvarlarında erken dönem kaya resimlerine ait izler tespit edilmiştir.",
+      "gorsel_arama_terimi": "Yeşilalıç Kalesi kalıntıları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Saray Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim bir yükselti üzerinde konumlanan kale, Osmanlı devrinde doğu sınır güvenliğini ve kervan yollarını korumak amacıyla tahkim edilmiştir. Mazgal kalıntıları ve taş sur izleri günümüze ulaşan yapı, ilçenin idari ve askeri geçmişini yansıtır.",
+      "gorsel_arama_terimi": "Van Saray kalesi surları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Van Otlu Peyniri",
+      "aciklama": "Yüksek yaylalarda yetişen sirmo, heliz ve mendo gibi aromatik dağ otları ile koyun sütünün harmanlanmasıyla hazırlanan, toprak küplerde olgunlaştırılan geleneksel peynir."
+    },
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kuşbaşı kavurma eti, dövme buğday, nohut, yeşil mercimek ve akpancar otunun kurutulmuş yoğurt (çortan) ile ağır ateşte pişirilip üzerine tereyağlı sos gezdirilmesiyle yapılan yöresel tescilli yemek."
+    },
+    {
+      "ad": "Murtuğa",
+      "aciklama": "Unun tereyağında kavrularak pembeleştirilmesi ve yumurtayla buluşturulmasıyla hazırlanan, bölge kahvaltı kültürünün simge sıcak lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve kış koşulları sebebiyle en elverişli ziyaret dönemi haziran ile eylül ayları arasındaki yaz mevsimidir.",
+    "ulasim_notu": "Van il merkezine yaklaşık 75 kilometre mesafede bulunan ilçeye D300 kara yolu üzerinden toplu taşıma araçları veya şahsi araçla rahatlıkla ulaşılır.",
+    "kulturel_ipucu": "Yeşilalıç kaya kapısı ve açık hava tapınak kalıntılarını gezerken engebeli ve kayalık arazide güvenli yürüyüş için uygun tabanlı ayakkabı tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yeşilalıç Urartu kaya kapısı",
+    "Yeşilalıç Kalesi kalıntıları",
+    "Van Saray kalesi surları"
+  ]
+}

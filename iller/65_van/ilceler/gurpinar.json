@@ -1,0 +1,63 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "Gürpınar",
+  "ilce_slug": "gurpinar",
+  "ilce_qid": "Q2342146",
+  "spot": "Geniş yaylaları, Urartu döneminden kalan kadim su kanalları ve sarp kayalıklar üstüne kurulu anıtsal kaleleriyle Van'ın tarih hazinesidir.",
+  "genel_bakis": "Van'ın yüz ölçümü bakımından en geniş ilçesi olan Gürpınar, Doğu Anadolu Bölgesi'nin kadim tarihini ve görkemli dağ coğrafyasını bir arada sunar. Urartu Krallığı'nın önemli merkezlerine ev sahipliği yapmış olan ilçe, geniş yaylaları, stratejik vadileri ve binlerce yıllık su mühendisliği miraslarıyla tarih boyunca bölgenin can damarı olmuştur. Urartu mirası su yapıları ve bereketli meralar, ilçenin köklü kırsal kültürünün temelini oluşturur.\n\nGürpınar, dik kayalıklar üzerine kurulmuş sarp kaleleri, anıtsal savunma kompleksleri ve zengin taş işçiliğiyle dikkat çeker. Yüksek irtifaya sahip vadiler boyunca uzanan geleneksel yerleşimler, yarı kurak yayla iklimi ve hayvancılık ekseninde şekillenen otantik yaşam biçimiyle Anadolu'nun korunmuş tarihsel dokularından birini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hoşap Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Güzelsu Çayı kıyısındaki sarp bir kalker kayalığı üzerine inşa edilen kale, Mahmudi beylerinden Sarı Süleyman Bey tarafından 1643 yılında yaptırılmıştır. Dış surları, anıtsal giriş kapısı, selamlık köşkü ve zindanıyla bölgenin en sağlam savunma yapılarındandır.",
+      "gorsel_arama_terimi": "Hosap Castle Van",
+      "wikidata_qid": "Q1420248"
+    },
+    {
+      "ad": "Çavuştepe Kalesi",
+      "kategori": "Antik Kent",
+      "aciklama": "Urartu Kralı II. Sarduri tarafından milattan önce sekizinci yüzyılda kurulan antik yerleşim, Sardurihinili adıyla bilinir. Yukarı ve aşağı kale bölümlerinden oluşan alanda tapınaklar, saray kalıntıları, sarnıçlar ve çivi yazılı kitabeler yer alır.",
+      "gorsel_arama_terimi": "Cavustepe fortress Van",
+      "wikidata_qid": "Q272699"
+    },
+    {
+      "ad": "Şamran Kanalı (Menua Kanalı)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Urartu Kralı Menua tarafından yaptırılan yaklaşık üç bin yıllık su kanalı, Gürpınar havzasındaki tatlı su kaynaklarını Van Ovası'na taşır. Taş duvarlar ve destek ayaklarıyla inşa edilen kanal, antik dünyanın en önemli su mühendisliği başarılarındandır.",
+      "gorsel_arama_terimi": "Shamash canal Urartu Van",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zernek Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gürpınar ile Başkale yolu üzerinde yer alan baraj gölü, çevresindeki yüksek dağlar ve kıyısındaki dik yamaçlarla ilçenin önemli su varlıklarındandır. Göl çevresi, bölgedeki kuş türleri ve yayla manzaraları için doğal bir durak noktasıdır.",
+      "gorsel_arama_terimi": "Zernek Dam Van",
+      "wikidata_qid": "Q921621"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kuşbaşı kuzu eti, dövme buğday, nohut, yeşil mercimek ve çökelek kurusu olan kurut ile hazırlanan, üzerine tereyağlı dağ kekiği gezdirilen köklü bir tencere yemeğidir."
+    },
+    {
+      "ad": "Gürpınar Otlu Peyniri",
+      "aciklama": "Yüksek rakımlı Norduz yaylalarında otlayan koyunların sütünden yapılan, sirmo, heliz ve mendo gibi yabani yayla otlarıyla harmanlanıp toprak küplerde olgunlaştırılan peynirdir."
+    },
+    {
+      "ad": "Murtuğa",
+      "aciklama": "Tereyağında unun kavrulması ve içerisine yumurta eklenerek pişirilmesiyle hazırlanan, geleneksel kahvaltı sofralarının vazgeçilmez sıcak lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek yayla iklimi nedeniyle mayıs ve eylül ayları arasındaki dönem ziyaret için en uygun zamandır. Kış ayları yoğun kar yağışlı ve sert geçer.",
+    "ulasim_notu": "Van kent merkezinden Gürpınar ilçe merkezine Van-Hakkâri karayolu üzerinden minibüs ve özel araçlarla yaklaşık yarım saatte ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede yaygın olan koyun yetiştiriciliği ve yayla kültürü sayesinde geleneksel kilim dokumacılığı ve kurut yapımı asırlardır canlılığını korur."
+  },
+  "gorsel_arama_terimleri": [
+    "Hosap Castle",
+    "Cavustepe Van",
+    "Zernek Baraji Van"
+  ]
+}

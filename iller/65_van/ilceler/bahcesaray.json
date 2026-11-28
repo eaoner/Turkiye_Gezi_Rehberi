@@ -1,0 +1,64 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "Bahçesaray",
+  "ilce_slug": "bahcesaray",
+  "ilce_qid": "Q49101082",
+  "spot": "Yüksek dağ silsileleriyle çevrili derin vadisinde asırlık satranç geleneğini, Feqiyê Teyran mirasını ve zengin ceviz kültürünü yaşatan dağ ilçesi.",
+  "genel_bakis": "Güneydoğu Toroslar'ın sarp ve yüksek dağ kütleleri arasına gizlenmiş olan Bahçesaray, tarihi adıyla Müküs, coğrafi yalıtılmışlığı sayesinde özgün kültürel dokusunu ve geleneksel yaşam biçimini günümüze kadar korumuş istisnai bir yerleşimdir. Dicle Nehri'nin önemli kollarından biri olan Müküs Çayı'nın hayat verdiği derin vadi tabanında kurulan ilçe, ilkbahar ve yaz aylarında gürül gürül akan kaynak suları ve ceviz ağaçlarının yeşilliğiyle bütünleşir.\n\nKlasik Kürt edebiyatının ve tasavvuf şiirinin büyük ustası Feqiyê Teyran'ın doğup yaşadığı topraklar olan ilçe, geçmişten devraldığı derin manevi ve edebi birikimle öne çıkar. Yılın önemli bir bölümünü karlı dağ geçitlerinin ardında geçiren yöre halkının nesiller boyu sürdürdüğü satranç tutkusu, ilçeyi bölgedeki diğer yerleşimlerden ayıran en özgün kültürel simgelerden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Feqiyê Teyran Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "16. ve 17. yüzyıllarda yaşamış ünlü mutasavvıf ve divan şairi Feqiyê Teyran'ın mezarının bulunduğu türbe, ilçenin manevi ve edebi mirasının merkezidir. Müküs Çayı kenarında yer alan anıt yapı, doğayla iç içe huzurlu bir ziyaret noktasıdır.",
+      "gorsel_arama_terimi": "Feqiye Teyran Turbesi Bahcesaray",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Subaşı (Müküs Çayı Kaynağı)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karasu Dağı'nın eteklerindeki kalker kayalıkların altından yüksek debiyle yüzeye çıkan güçlü su kaynağı, Müküs Çayı'nın başlangıç noktasıdır. Çevresindeki ulu ceviz ağaçlarıyla birlikte ilçenin en ferah doğal dinlenme sahasını oluşturur.",
+      "gorsel_arama_terimi": "Mukus Cayi Bahcesaray",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Kırmızı Köprü (Pira Sor)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Müküs Çayı üzerinde yer alan, yöreye özgü kızıl tonlu kesme taşlarla inşa edilmiş tarihi kemer köprü, Osmanlı ve beylikler döneminde vadi içi ulaşımı sağlayan anıtsal bir mimari örnektir.",
+      "gorsel_arama_terimi": "Bahcesaray Kirmizi Kopru",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karabet Geçidi Seyir Noktası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Van ile Bahçesaray kara yolu üzerinde yaklaşık 2.985 metre rakımda bulunan geçit, Türkiye'nin en yüksek karayolu geçitlerinden biridir. Dağ silsilelerinin ve derin vadi jeolojisinin panoramik olarak izlenebildiği heybetli bir seyir rotasıdır.",
+      "gorsel_arama_terimi": "Karabet Gecidi Van",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bahçesaray Cevizi",
+      "aciklama": "İlçenin mikroklima özelliği taşıyan derin vadisinde yetişen, ince kabuklu, dolgun içli ve yüksek yağ oranına sahip coğrafi tescilli ceviz çeşidi."
+    },
+    {
+      "ad": "Karakovan Balı",
+      "aciklama": "Yüksek dağ yaylalarındaki zengin kekik ve kır çiçeklerinden beslenen Kafkas arı ırkı tarafından geleneksel sepet kovanlarda üretilen katkısız bal."
+    },
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kurutulmuş yoğurt (kurut), kemikli kavurma eti, nohut, buğday ve baharda dağlardan toplanan akpancar otuyla ağır ateşte pişirilen geleneksel tencere aşı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ geçitlerinin ulaşıma elverişli olduğu, yaylaların yeşerdiği ve ceviz bahçelerinin canlandığı haziran ile eylül ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Van il merkezinden Gevaş güzergâhı takip edilerek Karabet Geçidi üzerinden ulaşılır; kış şartlarında hava durumunun mutlaka takip edilmesi gerekir.",
+    "kulturel_ipucu": "İlçede kahvehanelerden evlere kadar her yaştan insanın ustalıkla oynadığı köklü satranç geleneğine ve Feqiyê Teyran anlatılarına tanıklık edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Bahcesaray Van",
+    "Mukus Cayi",
+    "Karabet Gecidi",
+    "Feqiye Teyran Turbesi"
+  ]
+}

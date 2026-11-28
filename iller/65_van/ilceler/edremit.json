@@ -1,0 +1,56 @@
+{
+  "plaka": "65",
+  "il_adi": "Van",
+  "ilce_adi": "Edremit",
+  "ilce_slug": "edremit",
+  "ilce_qid": "Q2647150",
+  "spot": "Van Gölü'nün güney kıyısında uzanan Edremit, Urartu döneminden kalan kadim sulama kanalı, meyve bahçeleri ve sahil şeridiyle kentin köklü yerleşimlerindendir.",
+  "genel_bakis": "Van il merkezinin güneybatısında, Van Gölü kıyısında konumlanan Edremit, göl havzasının mikroklima iklimine ve bereketli topraklarına ev sahipliği yapar. Urartu Kralı Menua tarafından yaklaşık 2800 yıl önce inşa edilen ve günümüzde Şamran Kanalı olarak anılan sulama sistemi, bölgenin tarımsal sürekliliğinde belirleyici bir rol oynamıştır. Yamaçlardan göle doğru uzanan elma, ceviz ve kayısı bahçeleri ilçenin karakteristik kırsal dokusunu oluşturur.\n\nİlçe, Van Gölü kıyı bandındaki yürüyüş parkurları, seyir noktaları ve tarihi su mimarisi kalıntılarıyla öne çıkar. Yüksek rakımlı Doğu Anadolu coğrafyasında gölün sunduğu ılıman hava sayesinde Edremit, tarih boyunca Tuşpa'nın güneyindeki en önemli sayfiye ve tarım sahası olarak varlığını sürdürmüştür.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Menua (Şamran) Sulama Kanalı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Urartu Kralı Menua tarafından inşa edilen yaklaşık üç bin yıllık su kanalı, taş payandaları ve çivi yazılı kitabeleriyle antik hidroloji mühendisliğinin korunmuş örneklerindendir.",
+      "gorsel_arama_terimi": "Samran Kanali Van",
+      "wikidata_qid": "Q12812948"
+    },
+    {
+      "ad": "Edremit Seyir Tepesi ve Kız Kalesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Van Gölü'nün güney kıyılarını, sahil şeridini ve karşı kıyıdaki Süphan Dağı silüetini geniş açıdan gören yüksek kayalık seyir noktasıdır.",
+      "gorsel_arama_terimi": "Edremit Van Kiz Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Edremit Sahil Kordonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Van Gölü kıyısı boyunca uzanan kıyı şeridi; sazlık alanları, su kuşlarının geçiş rotaları ve göl manzaralı dinlenme alanlarıyla ilçenin açık hava sahasıdır.",
+      "gorsel_arama_terimi": "Van Golu Edremit sahili",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Van Otlu Peyniri",
+      "aciklama": "Bahar aylarında dağlardan toplanan sirmo, heliz ve mendo gibi yabani otlarla koyun sütünden hazırlanan ve toprağa gömülerek olgunlaştırılan geleneksel peynir."
+    },
+    {
+      "ad": "Kavut",
+      "aciklama": "Kavrulmuş buğday ununun tereyağı ve bal veya pekmezle buluşturulmasıyla yapılan köklü bir kahvaltı lezzeti."
+    },
+    {
+      "ad": "Keledoş",
+      "aciklama": "Kuşbaşı et, haşlanmış bakliyat, akpancar otu ve kurut ayranının ağır ateşte pişirilip üzerine kızdırılmış tereyağı dökülerek sunulan yöresel yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, açık hava yürüyüşleri ve sahil rotaları için en elverişli iklim şartlarını sunar.",
+    "ulasim_notu": "Van kent merkezine yaklaşık 15 kilometre mesafede bulunan ilçeye İpekyolu kıyı güzergâhı üzerinden karayoluyla doğrudan ulaşılır.",
+    "kulturel_ipucu": "Urartu taş işçiliğinin izlerini taşıyan kanal kitabeleri çevresinde yürürken antik su yollarının kadim tarım arazilerine uzanan hatları incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Van Edremit Sahili",
+    "Samran Kanali",
+    "Van Golu Edremit"
+  ]
+}

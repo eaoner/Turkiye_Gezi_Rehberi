@@ -1,0 +1,56 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "ilce_adi": "Orta",
+  "ilce_slug": "orta",
+  "ilce_qid": "Q117050574",
+  "spot": "Orta, zengin kaya yerleşimleri, yaylaları ve köklü gelenekleriyle Çankırı'nın İç Anadolu ile Karadeniz geçişindeki tarihî durağıdır.",
+  "genel_bakis": "Orta ilçesi, Çankırı'nın batı kesiminde, İç Anadolu Bölgesi'nin kuzey sınırında yer alır. Engebeli bir plato yapısına sahip olan ilçe coğrafyası, yüksek tepeler, geniş meralar ve vadilerle çevrilidir. Antik çağlardan itibaren kesintisiz yerleşim gören bölge, Roma ve Bizans dönemlerinde önemli bir sığınak ve yerleşim alanı işlevi üstlenmiştir. Sakaeli köyündeki dik kaya yüzeylerine oyulmuş yerleşim birimleri ve kaya mezarları, Orta'nın erken dönem iskân tarihine dair en somut arkeolojik verileri sunar.\n\nİlçe genelinde geleneksel kırsal mimari dokusu ve yaylacılık kültürü canlılığını korur. Yaz aylarında serin havasıyla öne çıkan yaylalar, hayvancılık faaliyetlerinin yanı sıra doğa yürüyüşleri için elverişli güzergâhlar sunar. Orta, özgün taş ve ahşap yapıları, asırlık köy gelenekleri ve yöresel mutfağıyla Çankırı kırsalının sakin ve karakteristik atmosferini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sakaeli Kaya Mezarları ve Yerleşimi",
+      "kategori": "Antik Kent",
+      "aciklama": "Sakaeli köyü sınırlarında dik bir yamaç boyunca uzanan yerleşim; Roma ve Bizans dönemlerine tarihlenen kaya konutları, mezar odaları ve gizli geçitlerden oluşur. Devrez Çayı vadisine bakan kaya bloklarına oyulmuş odalar ve mağaralar, bölgenin savunma ve yerleşim geçmişini gözler önüne serer.",
+      "gorsel_arama_terimi": "Sakaeli Kaya Mezarları Çankırı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Höyük Tepesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim noktada konumlanan höyük, Tunç Çağı'ndan itibaren iskân izleri taşıyan stratejik bir yükseltidir. Çevredeki düzlükleri panoramik açıyla izleme olanağı sunan alan, bölgenin köklü arkeolojik katmanlarını temsil eder.",
+      "gorsel_arama_terimi": "Orta Çankırı Höyük",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kalfat Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin kuzey yamaçlarında yer alan yayla, zengin bitki örtüsü, serin su kaynakları ve geleneksel yayla evleriyle doğa tutkunları için önemli bir yürüyüş ve dinlenme rotasıdır.",
+      "gorsel_arama_terimi": "Kalfat Yaylası Çankırı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yaren Güveci",
+      "aciklama": "Kuzu eti, arpacık soğan, sarımsak ve mevsim sebzelerinin toprak güveç kaplarda kısık ateşte ağır ağır pişirilmesiyle hazırlanan geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Tutmaç Çorbası",
+      "aciklama": "Ev yapımı kesme erişte, yeşil mercimek ve nohut ile hazırlanan, nane ve tereyağlı yoğurt sosuyla terbiyelenen doyurucu bir yöre çorbasıdır."
+    },
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Tuzsuz taze peynir, tereyağı, un veya irmik karışımının hafif ateşte kavrulup şerbetle buluşturulmasıyla yapılan köklü bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası, yaylaların canlandığı ve açık hava gezilerinin rahat yapılabildiği en uygun dönemdir.",
+    "ulasim_notu": "Çankırı il merkezine yaklaşık 65 km, Ankara'ya ise Şabanözü güzergâhı üzerinden 110 km mesafededir; kara yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Sakaeli köyündeki dik kaya merdivenlerini ve mağara tünellerini incelerken kaygan zeminlere karşı dikkatli olunmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sakaeli Kaya Mezarları",
+    "Sakaeli kaya evleri Çankırı",
+    "Kalfat Yaylası Çankırı"
+  ]
+}

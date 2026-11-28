@@ -1,0 +1,75 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "ilce_adi": "Çankırı (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2739668",
+  "spot": "Kaya tuzu yatakları, Selçuklu mirası darüşşifası ve kadim yaren kültürüyle İç Anadolu ile Karadeniz geçiş kuşağında yükselen köklü yerleşim.",
+  "genel_bakis": "Çankırı Merkez ilçesi, Batı Karadeniz ile İç Anadolu platolarının kesiştiği vadide, Tatlıçay ve Acıçay havzasında kurulmuş kadim bir idari ve kültürel merkezdir. Tarih boyunca Hitit, Paflagonya, Roma, Bizans, Selçuklu ve Osmanlı medeniyetlerine ev sahipliği yapan kent, köklü geçmişinin izlerini günümüze taşır. Yerleşimin hemen yakınında yer alan devasa kaya tuzu rezervleri, kentin binlerce yıllık iktisadi omurgasını şekillendirmiştir.\n\nKentsel dokuda Selçuklu döneminden kalan Taş Mescit, Osmanlı eseri Büyük Cami ve geleneksel ahşap konaklar ön plana çıkar. Ahilik ahlakının yaşayan bir yansıması olan yaren meclisleri, Çankırı'nın somut olmayan kültürel mirasının en güçlü temsilcisidir. Merkez ilçe; tarihî sokakları, medreseleri ve kaya tuzu galerileriyle bölgenin kültürel kimliğini bütüncül bir şekilde yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çankırı Kaya Tuzu Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hititler döneminden itibaren işletildiği bilinen ve yerin yaklaşık yüz elli metre altında uzanan devasa kaya tuzu galerileri, kentin en karakteristik doğal oluşumudur.",
+      "gorsel_arama_terimi": "Çankırı Tuz Mağarası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Taş Mescit (Cemalettin Ferruh Darüşşifası)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu Atabeyi Cemalettin Ferruh tarafından 1235 yılında inşa ettirilen yapı, Anadolu Selçuklu tıbbının ve taş işçiliğinin en yetkin anıtsal örnekleri arasında yer alır.",
+      "gorsel_arama_terimi": "Çankırı Taş Mescit",
+      "wikidata_qid": "Q16954848"
+    },
+    {
+      "ad": "Çankırı Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kente hâkim yüksek bir tepede konumlanan kale; Roma, Bizans, Selçuklu ve Osmanlı dönemlerinde savunma amacıyla kullanılmış olup Çankırı Fatihi Karatekin Bey'in türbesine de ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Çankırı Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sultan Süleyman Camii (Büyük Cami)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kanuni Sultan Süleyman'ın emriyle Mimar Sinan ekolünde inşa edilen ve 1558 yılında tamamlanan cami, klasik Osmanlı mimarisinin görkemli bir temsilcisidir.",
+      "gorsel_arama_terimi": "Çankırı Büyük Cami",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Buğday Pazarı Medresesi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "On sekizinci yüzyılda inşa edilen ahşap revaklı medrese, geleneksel el sanatlarının ve yerel kültür unsurlarının sergilendiği bir zanaat mekânı olarak korunmaktadır.",
+      "gorsel_arama_terimi": "Buğday Pazarı Medresesi Çankırı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yaren Güveci",
+      "aciklama": "Kuzu eti, arpacık soğan, sarımsak ve yöresel baharatların toprak kapta ağır ateşte pişirilmesiyle hazırlanan köklü bir ziyafet yemeğidir."
+    },
+    {
+      "ad": "Çankırı Sarımsaklı Eti",
+      "aciklama": "Kuşbaşı doğranmış dana veya kuzu etinin bol sarımsak ve domates eşliğinde kendi suyunda kısık ateşte demlendirilmesiyle yapılır."
+    },
+    {
+      "ad": "Tutmaç Çorbası",
+      "aciklama": "Erişte, mercimek, nohut ve yoğurtlu terbiye ile kaynatılan, üzerine tereyağlı nane gezdirilen kadim bir Selçuklu aşıdır."
+    },
+    {
+      "ad": "Yumurta Tatlısı",
+      "aciklama": "Bol yumurtanın çırpılmasıyla fırınlanan hafif dokulu süngerimsi hamurun ılık şerbetle buluşturulmasıyla sunulan geleneksel bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; karasal iklimin ılıman seyrettiği, açık hava gezileri ve tarihi dokuyu adımlamak için en elverişli dönemdir.",
+    "ulasim_notu": "Ankara ve Kastamonu aksı üzerinden bölünmüş kara yoluyla veya demir yolu hattıyla ilçeye rahatça ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Ahilik geleneğine dayanan yaren sohbetleri ve müzik kültürü ilçenin sosyal yaşamının temel taşıdır; kaya tuzu işlemeciliği de önemli bir yerel zanaattır."
+  },
+  "gorsel_arama_terimleri": [
+    "Çankırı Taş Mescit",
+    "Çankırı Kalesi",
+    "Çankırı Tuz Mağarası",
+    "Çankırı Büyük Cami"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "ilce_adi": "Korgun",
+  "ilce_slug": "korgun",
+  "ilce_qid": "Q117289817",
+  "spot": "Çankırı ile Ilgaz Dağları arasındaki geçiş havzasında yer alan Korgun, köklü demiryolu mirası, sakin vadileri ve geleneksel köy kültürüyle öne çıkar.",
+  "genel_bakis": "Korgun, İç Anadolu Bölgesi'nin kuzeyinde, Çankırı il merkezine yaklaşık 20 kilometre uzaklıkta konumlanan sakin bir yerleşimdir. İlçe toprakları, Batı Karadeniz'in dağlık uzantıları ile İç Anadolu'nun dalgalı platoları arasındaki coğrafi geçiş kuşağında uzanır. Tarih boyunca Ilgaz Dağları'nı aşarak Karadeniz kıyılarına ulaşan kervan ve ticaret güzergâhlarının üzerinde yer alan bölge, Cumhuriyet döneminde inşa edilen demiryolu hattıyla birlikte stratejik bir lojistik ara durak işlevi kazanmıştır.\n\nİlçe genelinde hakim olan engebeli topoğrafya, orman örtüsüyle çevrili dağ yamaçları, yaylalar ve yerel akarsu vadileriyle şekillenir. Geleneksel tarım ve hayvancılık faaliyetlerinin sürdürüldüğü köylerde ahşap hatıllı mimari örnekler korunurken, ilçe merkezi demiryolu lojmanları ve tarihi istasyon binalarıyla tipik bir erken cumhuriyet istasyon kasabası kimliğini yansıtır. Doğal çevre yürüyüş rotaları ve kırsal kültür gözlemi için zengin olanaklar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Korgun Tren İstasyonu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Irmak-Zonguldak demiryolu hattı üzerinde yer alan istasyon, erken cumhuriyet döneminin tipik taş ve ahşap mimarisini yansıtır. Çevresindeki lojman binalarıyla birlikte korunan yapı, bölgenin ulaşım tarihindeki önemli bir dönüm noktasıdır.",
+      "gorsel_arama_terimi": "Korgun Tren İstasyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Korgun Vadisi ve Çayı Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinden geçen dere yatağı boyunca uzanan vadi tabanı, kavak ve söğüt ağaçlarıyla kaplı doğal dinlenme ve yürüyüş alanlarına ev sahipliği yapar. Sakin doğası ve akarsu peyzajıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Korgun Vadisi Çankırı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Korgun Yaylaları ve Tepeköy Yolu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Ilgaz Dağları'nın güney yamaçlarına doğru yükselen patika ve yayla yolları, çam ormanları arasından geçen manzaralı rotalar sunar. Bölgedeki tepe noktalarından ilçe vadisi panoramik olarak izlenebilir.",
+      "gorsel_arama_terimi": "Korgun yaylaları Çankırı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yaren Güveci",
+      "aciklama": "Toprak güveç kaplarda kuzu eti, arpacık soğan, sarımsak ve mevsim sebzelerinin ağır ateşte pişirilmesiyle hazırlanan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Tutmaç Çorbası",
+      "aciklama": "El açması küçük kare erişteler ve yeşil mercimeğin yoğurtlu nane sosuyla birleştiği, yöre sofralarının vazgeçilmez başlangıç çorbasıdır."
+    },
+    {
+      "ad": "Bükme",
+      "aciklama": "İnce açılmış yufkanın ıspanak, çökelek veya kavrulmuş kıymalı harçla doldurularak sac üzerinde ya da fırında pişirildiği geleneksel börek çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, ılıman hava koşulları ve zenginleşen doğa peyzajı eşliğinde çevreyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Çankırı il merkezine 20 kilometre mesafede bulunan Korgun'a karayolu ve düzenli çalışan bölgesel tren seferleri ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Yörede köklü Yaren kültürü gelenekleri yaşatılmakta olup köy odalarında kış aylarında düzenlenen sohbet toplantıları önemli bir sosyal mirastır."
+  },
+  "gorsel_arama_terimleri": [
+    "Korgun Tren İstasyonu",
+    "Korgun Çankırı",
+    "Korgun manzarası"
+  ]
+}

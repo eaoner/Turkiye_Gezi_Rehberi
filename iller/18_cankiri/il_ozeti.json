@@ -1,0 +1,88 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "il_slug": "cankiri",
+  "il_qid": "Q272662",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Kaya Tuzunun ve Yaren Kültürünün Kadim Yurdu",
+  "kapak_alt_baslik": "Hititlerden bugüne uzanan tuz galerileri, Selçuklu darüşşifası ve Ilgaz Dağı eteklerinde yaşayan zengin bir bozkır mirası.",
+  "kapak_gorsel_sorgulari": [
+    "Cankiri Tuz Magarasi",
+    "Cankiri Tas Mescit",
+    "Ilgaz Dagi Milli Parki",
+    "Cankiri Kalesi"
+  ],
+  "editoryal_giris": "İç Anadolu'nun kuzey eşiğinde, Ilgaz Dağları'nın güney yamaçlarına yaslanan Çankırı, binlerce yıllık kaya tuzu üretim geleneği ve köklü esnaf ahlakını simgeleyen yaren teşkilatıyla öne çıkan kadim bir Anadolu merkezidir. Hititler devrinden itibaren aralıksız işletilen devasa yer altı tuz mağaraları, kentin yer altındaki zenginliğini gözler önüne sererken; Selçuklu döneminden yadigâr Taş Mescit ve darüşşifa gibi yapılar Orta Çağ tıp tarihinin derin izlerini bugüne taşır.\n\nKuzeyindeki ulu göknar ormanlarıyla kaplı Ilgaz Dağı Millî Parkı'ndan güneydeki bereketli Kızılırmak Vadisi'ne uzanan coğrafi çeşitlilik, Çankırı'ya hem yayla dinginliğini hem de zengin bir mutfak geleneğini kazandırmıştır. Millî Mücadele devrinde cepheye mühimmat taşınan İstiklâl Yolu'nun kilit menzillerinden biri olan şehir; bozulmamış medreseleri, kaya mezarları ve asırlık yaren sohbetleriyle ziyaretçilerine derin bir tarih ve doğa deneyimi sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Anadolu ile Karadeniz geçiş kuşağında yer alır; kışları soğuk ve kar yağışlı, yazları kurak ve ılık karasal iklim ile yüksek kesimlerde dağ iklimi egemendir.",
+    "en_iyi_mevsim": "Tarihi ve kültürel geziler için mayıs-ekim ayları, Ilgaz'da doğa yürüyüşü ve kış etkinlikleri için ise aralık-mart arası uygundur.",
+    "ulasim_mantigi": "Ankara'ya kara yoluyla yaklaşık bir buçuk saatlik mesafededir; Karadeniz ve İç Anadolu bağlantı yolları ile demir yolu hattı üzerinden kolayca ulaşılır.",
+    "one_cikan_kimlik": [
+      "Kaya Tuzu Mirası",
+      "Yaren Kültürü",
+      "Ilgaz Dağı",
+      "Selçuklu Tıp Tarihi"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Şifa Mirası",
+      "duraklar": [
+        "Taş Mescit",
+        "Çankırı Kalesi",
+        "Büyük Camii",
+        "Buğday Pazarı Medresesi",
+        "Çivitçioğlu Medresesi"
+      ],
+      "aciklama": "Güne Selçuklu tıp tarihinin önemli anıtı Taş Mescit ile başlayıp kenti kuşbakışı gören Çankırı Kalesi'ne çıkın. Öğleden sonra Mimar Sinan eseri Büyük Camii ve çevresindeki restore edilmiş tarihi medreseleri yürüyerek keşfedin."
+    },
+    {
+      "gun": 2,
+      "baslik": "Yer Altı Zenginliği ve Bozkır Vadileri",
+      "duraklar": [
+        "Tuz Mağarası",
+        "Alpsarı Göleti",
+        "Sakaeli Kaya Mezarları"
+      ],
+      "aciklama": "Hititlerden bu yana işletilen devasa yer altı galerilerine sahip Tuz Mağarası'nı gezdikten sonra Alpsarı Göleti kıyısında dinlenin. Ardından Orta ilçesindeki sarp kayalıklara oyulmuş Sakaeli Kaya Mezarları'nı ziyaret edin."
+    },
+    {
+      "gun": 3,
+      "baslik": "Ilgaz Dağı ve İstiklâl Yolu",
+      "duraklar": [
+        "Ilgaz Dağı Millî Parkı",
+        "İstiklâl Yolu Tarihî Millî Parkı",
+        "Kırkpınar Yaylası"
+      ],
+      "aciklama": "Gününüzü Ilgaz Dağları'nın ulu çam ve göknar ormanları arasında geçirin. Millî Mücadele rotası İstiklâl Yolu patikalarını inceleyin ve temiz dağ havasıyla öne çıkan Kırkpınar Yaylası'nda doğa gözlemi yapın."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Yaren Güveci",
+      "aciklama": "Geleneksel yaren toplantılarında toprak kaplarda kuzu eti, arpacık soğan, sarımsak ve domates ile ağır ateşte demlendirilen özel bir fırın yemeği."
+    },
+    {
+      "ad": "Sarımsaklı Et",
+      "aciklama": "Kuşbaşı etin bol sarımsak, tereyağı ve baharatla kısık ateşte kendi suyunda pişirilmesiyle hazırlanan köklü bir yöre klasiği."
+    },
+    {
+      "ad": "Tutmaç Çorbası",
+      "aciklama": "El açması minik hamurlar, mercimek, nohut ve yoğurtlu terbiye ile pişirilip üzerine tereyağlı nane gezdirilen doyurucu çorba."
+    },
+    {
+      "ad": "Bükme",
+      "aciklama": "İnce açılmış yufka içerisine kavrulmuş kıyma veya patates harcı konularak saçta veya fırında gevrek şekilde pişirilen geleneksel börek."
+    },
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Taze yağlı peynir veya un, tereyağı ve sütün ocakta ağır ağır kavrulup şekerle tatlandırılmasıyla yapılan yöresel tatlı."
+    },
+    {
+      "ad": "Yumurta Tatlısı",
+      "aciklama": "Bol yumurta sarısının özenle çırpılıp fırınlanması ve hafif şerbetle buluşturulmasıyla yapılan süngerimsi tarihi saray tatlısı."
+    }
+  ],
+  "editoryal_not": "Kaya tuzu atölyelerinde işlenen doğal tuz lambaları ve yöresel süs eşyaları kentin somut hatıraları arasındadır. Şehri tam anlamıyla kavramak için kış aylarında düzenlenen geleneksel yaren ocaklarının edep ve musiki felsefesini yakından tanımak gerekir."
+}

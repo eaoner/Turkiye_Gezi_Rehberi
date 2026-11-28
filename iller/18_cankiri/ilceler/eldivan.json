@@ -1,0 +1,63 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "ilce_adi": "Eldivan",
+  "ilce_slug": "eldivan",
+  "ilce_qid": "Q117286288",
+  "spot": "Eldivan Dağı eteklerinde yükselen çam ormanları, bereketli kiraz bahçeleri ve köklü Selçuklu mirasıyla öne çıkan huzurlu İç Anadolu ilçesi.",
+  "genel_bakis": "Eldivan, Çankırı il merkezinin güneybatısında, Köroğlu Dağları silsilesinin doğu uzantısını oluşturan Eldivan Dağı eteklerinde konumlanır. İç Anadolu Bölgesi'nin karasal step iklimi ile Karadeniz ardı dağlık kuşağının geçiş zonunda yer alan ilçe, zengin çam ve meşe ormanları, yüksek rakımlı yaylaları ve serin vadileriyle çevresindeki bozkır coğrafyasından belirgin biçimde ayrışır. Eski Tunç Çağı ve Hitit dönemlerine kadar uzanan höyük yerleşimleri, bölgenin tarih öncesi çağlardan itibaren su kaynakları ve stratejik konumu sayesinde kesintisiz bir iskâna ev sahipliği yaptığını kanıtlar.\n\nMalazgirt Zaferi'nin ardından Anadolu'nun Türkleşme sürecinde önemli bir konaklama ve yerleşim odağı haline gelen Eldivan, Selçuklu devri mutasavvıflarının manevi mirasını günümüze taşır. İlçenin mikroklimal yapısı ve verimli alüvyal toprakları sayesinde gelişen geleneksel meyvecilik kültürü, özellikle meşhur Eldivan kirazı ve bağcılık faaliyetleriyle somutlaşır. Dört bir yanını saran orman içi yürüyüş güzergâhları, mesire vadileri ve sakin kırsal dokusuyla bölge, doğa ve kültür eksenli dingin bir rota niteliği taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hacı Murad-ı Veli Türbesi ve Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eldivan'a bağlı Seydiköy'de bulunan külliye, on ikinci yüzyılın sonu ile on üçüncü yüzyıl başında yaşamış Horasan erenlerinden Hacı Murad-ı Veli'ye atfedilir. Cami ve türbe bölümleri iç içe planlanmış olup yapıda geleneksel ahşap tavan işçiliği ve taş işçiliği dikkat çeker. Yörede kutsal kabul edilen göktaşı niteliğindeki yuda taşı da bu manevi merkezde muhafaza edilir.",
+      "gorsel_arama_terimi": "Hacı Murad-ı Veli Türbesi Çankırı Eldivan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bülbül Pınarı Mesire Yeri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eldivan Dağı yamaçlarında, ilçe merkezine yakın konumda yer alan mesire alanı; karaçam ve meşe ormanları ile berrak su kaynaklarının birleştiği geniş bir doğal dinlenme koridorudur. Vadi tabanından akan dere boyunca uzanan yürüyüş patikaları ve ahşap seyir köprüleri, bölgenin zengin flora çeşitliliğini yakından gözlemleme olanağı tanır.",
+      "gorsel_arama_terimi": "Bülbül Pınarı Mesire Alanı Eldivan Çankırı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eldivan Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezinin yaklaşık iki kilometre kuzeyinde, ova düzlüğünde yükselen arkeolojik tepe; yüzey araştırmalarına göre Erken Tunç Çağı, Hitit ve Roma dönemlerine ait seramik buluntuları ve tabakalanma katmanları barındırır. Bölgedeki kadim tarım ve yerleşim geçmişini belgeleyen önemli arkeolojik alanlardan biridir.",
+      "gorsel_arama_terimi": "Eldivan Höyüğü Çankırı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Saray Göleti ve Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eldivan Dağı eteklerindeki Saray Göleti, orman örtüsü ile çevrili dingin su yüzeyi sayesinde doğa yürüyüşü ve fotoğrafçılık için tercih edilen doğal rotalardandır. Sulak alan çevresindeki sazlıklar ve çam ormanı kuşağı, mevsimlik göçmen kuşların ve yöreye özgü yaban hayatının sığınağıdır.",
+      "gorsel_arama_terimi": "Saray Göleti Eldivan Çankırı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Eldivan Kirazı",
+      "aciklama": "İlçenin mikroklima iklimi ve zengin toprağında yetişen, iri taneli, dolgun etli ve yüksek aromaya sahip tescilli kiraz çeşididir."
+    },
+    {
+      "ad": "Yaren Güveci",
+      "aciklama": "Toprak güveç kaplarında kuzu eti, arpacık soğan, sarımsak ve yöresel baharatların odun ateşinde uzun süre pişirilmesiyle hazırlanan geleneksel et yemeğidir."
+    },
+    {
+      "ad": "Tutmaç Çorbası",
+      "aciklama": "Ev yapımı kesme erişte, haşlanmış yeşil mercimek ve nohut ile harmanlanan, nane ve sarımsaklı süzme yoğurt sosuyla servis edilen köklü Selçuklu çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası orman yürüyüşleri, gölet gezileri ve kiraz hasadı atmosferi için en elverişli dönemdir.",
+    "ulasim_notu": "Çankırı il merkezine yaklaşık 20 kilometre mesafededir; il merkezinden hareket eden minibüslerle veya asfalt karayolu üzerinden rahatlıkla ulaşılır.",
+    "kulturel_ipucu": "Seydiköy'deki türbe ziyaretlerinde geleneksel manevi saygı adabına ve hazire alanındaki tarihi taş işçiliği detaylarına dikkat edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Eldivan Çankırı ormanları",
+    "Bülbül Pınarı Eldivan",
+    "Hacı Murad-ı Veli Türbesi Eldivan"
+  ]
+}

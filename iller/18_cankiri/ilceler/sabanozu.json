@@ -1,0 +1,56 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "ilce_adi": "Şabanözü",
+  "ilce_slug": "sabanozu",
+  "ilce_qid": "Q49110602",
+  "spot": "İç Anadolu ile Karadeniz geçiş kuşağında uzanan Şabanözü, bereketli vadileri, köklü su yapıları ve yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Çankırı'nın güneybatısında yer alan Şabanözü, İç Anadolu bozkırının Karadeniz geçiş kuşağındaki dağlık ve ormanlık yükseltilerle buluştuğu verimli bir coğrafyada konumlanır. Antik çağlardan itibaren yerleşim gören ilçe, tarihi kervan yollarının üzerinde bulunması sayesinde ticari ve tarımsal kimliğini çağlar boyunca korumuştur. İlçe merkezinden geçen Şabanözü Çayı ve çevresindeki geniş tarım arazileri, yerel hayatın temelini oluşturur.\n\nİlçe arazisi, meşe ve çam ormanlarıyla kaplı yaylalardan verimli taban arazilerine doğru uzanır. Geleneksel Anadolu mimarisini yaşatan ahşap karkaslı köy evleri, köklü değirmenler ve tarihi köprüler yörenin kültürel mirasını oluşturur. Doğal güzellikleriyle öne çıkan gölet ve mesire alanları, ziyaretçilere dingin bir dinlenme alanı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bakırlı Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Şabanözü sınırları içinde yer alan baraj gölü, çevresindeki ağaçlık alanlar ve sakin su yüzeyi ile doğa yürüyüşleri ve dinlenme için elverişli bir ortam oluşturur.",
+      "gorsel_arama_terimi": "Sabanözu Bakirli Barajı Cankiri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şabanözü Tarihi Çarşı Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinden geçen akarsu üzerinde kesme taş işçiliğiyle inşa edilen köprü, yerel mimari geleneğin ve ulaşım mirasının anıtsal örneklerindendir.",
+      "gorsel_arama_terimi": "Sabanözu tarihi kopru Cankiri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sanı Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin yüksek kesimlerinde çam ormanlarıyla çevrelenen Sanı Yaylası, geleneksel yaylacılık geleneğini yansıtan açık meraları ve manzarasıyla öne çıkan bir rotadır.",
+      "gorsel_arama_terimi": "Sabanözu yayla Cankiri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yaren Güveci",
+      "aciklama": "Toprak kapta kuzu eti, arpacık soğan, sarımsak ve yöresel baharatlarla kısık ateşte ağır ağır pişirilen geleneksel fırın yemeğidir."
+    },
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Taze tuzsuz peynir mayası, un ve tereyağının tavada kavrulmasıyla hazırlanan, üzerine şerbet dökülerek sunulan asırlık tatlıdır."
+    },
+    {
+      "ad": "Bükme",
+      "aciklama": "İnce açılmış yufka içerisine kavrulmuş kıyma veya patates harcı konularak sac üzerinde pişirilen çıtır hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı, yaylaların canlandığı ve doğa gezileri için havanın en uygun olduğu dönemdir.",
+    "ulasim_notu": "Çankırı il merkezine yaklaşık 40 kilometre uzaklıkta olup karayolu bağlantısıyla rahatça ulaşılabilmektedir.",
+    "kulturel_ipucu": "Yörede süregelen Yaren kültürü ve imece usulü kış hazırlıkları, köklü dayanışma geleneğinin birer parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sabanözu Cankiri manzarasi",
+    "Sabanözu Bakirli baraj golu",
+    "Sabanözu yaylalari Cankiri"
+  ]
+}

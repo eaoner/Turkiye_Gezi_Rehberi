@@ -1,0 +1,56 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "ilce_adi": "Atkaracalar",
+  "ilce_slug": "atkaracalar",
+  "ilce_qid": "Q49100932",
+  "spot": "Çerkeş Çayı vadisinde kurulu Atkaracalar, tarihi köprüleri, türbeleri ve Dumanlı Yaylaları ile İç Anadolu'nun sakin duraklarından biridir.",
+  "genel_bakis": "Atkaracalar, Çankırı il merkezinin kuzeybatısında, E-80 (D-100) karayolu aksında konumlanan küçük ve sakin bir yerleşim merkezidir. İlçe, geniş tarım arazileri, yaylaları ve su kaynaklarıyla İç Anadolu ile Karadeniz geçiş kuşağının tipik topoğrafik özelliklerini taşır. Tarih boyunca kervan yollarının üzerinde yer alması, ilçede köprü ve türbe gibi mimari miras ögelerinin günümüze kadar ulaşmasını sağlamıştır.\n\nİlçenin doğal coğrafyası yaylacılık faaliyetleri ve doğa yürüyüşleri için uygun rotalar barındırır. Çerkeş Çayı havzasındaki verimli düzlükler ve güney kesimlerde yükselen Dumanlı Dağı etekleri, zengin bitki örtüsü ve serin pınarlarıyla öne çıkar. Yörede korunan geleneksel mutfak kültürü ve kırsal yaşam dokusu, bölgenin sakin atmosferini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Akbaş Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Akbaş Köyü yakınında, Çerkeş Çayı üzerinde kesme taş işçiliğiyle inşa edilmiş olan köprü, Osmanlı dönemi taş köprü mimarisinin bölgedeki sağlam örneklerinden biridir.",
+      "gorsel_arama_terimi": "Akbaş Köprüsü Çankırı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hamza Sultan Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan türbe, Horasan erenlerinden olduğuna inanılan Hamza Sultan'a atfedilen manevi ve tarihi bir ziyaret noktasıdır.",
+      "gorsel_arama_terimi": "Hamza Sultan Türbesi Atkaracalar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dumanlı Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Atkaracalar'ın güneyini çevreleyen dağ silsilesinde yer alan yaylalar, çam ormanları, geniş çayırları ve kaynak sularıyla doğa gezileri için uygundur.",
+      "gorsel_arama_terimi": "Dumanlı Dağı Çankırı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tutmaç Çorbası",
+      "aciklama": "Erişte, yeşil mercimek ve süzme yoğurt terbiye edilerek hazırlanan, üzerine tereyağında kavrulmuş nane eklenen geleneksel bir lezzettir."
+    },
+    {
+      "ad": "Yaren Güveci",
+      "aciklama": "Kuzu eti ve mevsim sebzelerinin toprak güveç kaplarında kısık ateşte pişirilmesiyle yapılan yöresel fırın yemeğidir."
+    },
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Tuzsuz taze peynir, un veya irmik, tereyağı ve şekerin hafif ateşte kavrulmasıyla hazırlanan köklü bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı arasındaki aylar, yayla yürüyüşleri ve ilçe gezileri için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "İlçe, D-100 (E-80) karayolu üzerinde yer aldığından Çankırı ve çevre illerden düzenli karayolu seferleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Yörede köklü Yaren kültürü gelenekleri, ahilik prensipleri ve misafirperverlik değerleri canlı tutulmaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Atkaracalar Çankırı",
+    "Akbaş Köprüsü Çankırı",
+    "Dumanlı Dağı Çankırı"
+  ]
+}

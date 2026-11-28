@@ -1,0 +1,63 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "ilce_adi": "Çerkeş",
+  "ilce_slug": "cerkes",
+  "ilce_qid": "Q117286370",
+  "spot": "Tarihi İpek Yolu güzergâhında yer alan Çerkeş; ahşap konakları, Osmanlı mirası camileri ve zengin yaylalarıyla öne çıkar.",
+  "genel_bakis": "Çerkeş, Çankırı il merkezinin kuzeybatısında, Batı Karadeniz ile İç Anadolu geçiş kuşağında konumlanan köklü bir yerleşim merkezidir. Tarih boyunca kervan yollarının kavşağında bulunması sebebiyle idari, ticari ve kültürel açıdan stratejik bir konuma sahip olmuştur. İlçenin kentsel dokusu, geleneksel sivil mimari örnekleri olan ahşap karkaslı konaklar, tarihi camiler ve meydan çeşmeleri ile şekillenmiştir.\n\nİlçenin güney ve batı kesimleri zengin çam ormanları, geniş vadiler ve yüksek rakımlı yaylalarla çevrilidir. Işık Dağı ve çevresindeki doğal alanlar doğa yürüyüşleri, kampçılık ve açık hava rekreasyonu için elverişli ortamlar sunar. Hem geçmişten miras kalan mimari anıtları hem de geniş otlaklara dayalı hayvancılık kültürü, ilçenin özgün karakterini meydana getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Murad-ı Râbi (Dördüncü Murad) Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı Padişahı IV. Murad'ın Bağdat Seferi sırasında 17. yüzyılda inşa ettirdiği anıtsal ibadethanedir. Kesme taş işçiliği ve sade iç mekân düzeniyle dikkat çeker.",
+      "gorsel_arama_terimi": "Çerkeş Murad-ı Rabi Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Çerkeş Konakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geç Osmanlı ve erken Cumhuriyet dönemine tarihlenen ahşap karkaslı, bağdadi sıvalı ve geniş saçaklı geleneksel sivil mimari yapılarıdır.",
+      "gorsel_arama_terimi": "Çerkeş konakları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aliözü Köyü Tarihi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bölgenin ahşap işçiliği geleneğini yansıtan, tavan süslemeleri ve sütun düzenlemeleriyle dönemin kırsal mimari karakterini koruyan tarihi yapıdır.",
+      "gorsel_arama_terimi": "Çerkeş Aliözü Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Işık Dağı ve Çerkeş Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güney sınırında yükselen, sarıçam ve göknar ormanlarıyla kaplı yüksek rakımlı dağlık alan ile temiz su kaynaklarına sahip yayla havzalarıdır.",
+      "gorsel_arama_terimi": "Işık Dağı Çerkeş",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çerkeş Kurabiyesi",
+      "aciklama": "Bölgede üretilen doğal tereyağı ve un ile hazırlanan, un kurabiyesi kıvamında geleneksel fırın lezzetidir."
+    },
+    {
+      "ad": "Pıhtı",
+      "aciklama": "Küçükbaş veya büyükbaş hayvan etinin kendi yağı ve kemik suyuyla uzun süre kaynatılıp soğutulmasıyla hazırlanan yöresel söğüş et yemeğidir."
+    },
+    {
+      "ad": "Çerkeş Baklavası",
+      "aciklama": "İnce açılmış yufkaların ceviz ve tereyağı ile kat kat döşenip şerbetlenmesiyle sunulan düğün ve bayram tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve tarihi dokuyu rahatça incelemek için mayıs ile ekim ayları arasındaki dönem en uygun zamandır.",
+    "ulasim_notu": "D100 (E-80) karayolu üzerinde bulunan ilçeye kara yolu ve demir yolu hattı üzerinden düzenli seferlerle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede hayvancılık kültürü ve süt ürünleri üretimi çok yaygın olup özellikle yerel pazarlarda geleneksel tereyağı ve peynirler bulunur."
+  },
+  "gorsel_arama_terimleri": [
+    "Çerkeş Murad-ı Rabi Camii",
+    "Çerkeş tarihi evleri",
+    "Işık Dağı Çerkeş"
+  ]
+}

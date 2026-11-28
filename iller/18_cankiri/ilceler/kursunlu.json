@@ -1,0 +1,55 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "ilce_adi": "Kurşunlu",
+  "ilce_slug": "kursunlu",
+  "ilce_qid": "Q117289869",
+  "spot": "Devrez Çayı vadisinde konumlanan Kurşunlu, köklü kaplıca geleneği, Osmanlı dönemi dini mirası ve zengin yayla dokusuyla öne çıkar.",
+  "genel_bakis": "Çankırı il merkezinin kuzeybatısında, Ilgaz Dağları silsilesinin batı eteklerinde yer alan Kurşunlu, tarih boyunca Orta Anadolu ile Karadeniz geçiş koridorunun kilit duraklarından biri olmuştur. Bölgenin can damarı olan Devrez Çayı'nın şekillendirdiği vadi tabanına yayılan ilçe, verimli tarım arazileri, gür çam ormanlarıyla kaplı yaylaları ve asırlardır şifa arayanları çeken zengin jeotermal kaynaklarıyla dikkat çeker.\n\nİlçenin tarihsel omurgasını Selçuklu ve Osmanlı devirlerinden kalan mimari miras oluşturur. Hacı Mustafa Bey Camii gibi anıtsal dini yapıların yanı sıra kentin çevresine dağılmış höyükler, vadinin binlerce yıllık yerleşim geçmişine işaret eder. Doğal mineralli termal suların merkezinde şekillenen kaplıca kültürü ve geleneksel yaylacılık pratikleri, Kurşunlu'nun sakin ve özgün yaşam tarzını günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hacı Mustafa Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan cami, 17. yüzyıl Osmanlı mimarisinin yalın taş işçiliğini ve ahşap tavan süslemelerini yansıtan önemli bir ibadethanedir.",
+      "gorsel_arama_terimi": "Kurşunlu Hacı Mustafa Bey Camii Çankırı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çavundur Termal Kaynakları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Devrez Vadisi tabanından çıkan ve yüksek mineral yoğunluğuna sahip doğal sıcak sularıyla tanınan bölge, Çankırı'nın başlıca jeotermal alanlarındandır.",
+      "gorsel_arama_terimi": "Çavundur Kaplıcaları Çankırı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dumanlı Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Sık sarıçam ve köknar ormanlarıyla çevrili olan yayla, temiz dağ havası, ahşap yayla evleri ve zengin florasıyla doğa yürüyüşü rotaları sunar.",
+      "gorsel_arama_terimi": "Dumanlı Yaylası Çankırı Kurşunlu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yaren Güveci",
+      "aciklama": "Kuzu eti, arpacık soğan, sarımsak ve mevsim sebzelerinin toprak kapta kısık ateşte ağır ağır pişirilmesiyle hazırlanan geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Tutmaç Çorbası",
+      "aciklama": "El açması minik hamur kareleri, yeşil mercimek ve nohut ile haşlanan, naneli ve sarımsaklı süzme yoğurt sosuyla zenginleştirilen doyurucu çorbadır."
+    },
+    {
+      "ad": "Yumurta Tatlısı",
+      "aciklama": "Çok sayıda yumurtanın kabartılarak un ile harmanlanması ve fırınlandıktan sonra ılık şerbetle buluşturulmasıyla yapılan hafif bir hamur tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası; ormanlık alanlar ve yaylalar için yaz ayları, termal kaynaklar için serin sonbahar ayları elverişlidir.",
+    "ulasim_notu": "D100 (E80) karayolu üzerinde bulunur. Çankırı merkeze yaklaşık kırk kilometre mesafede olup karayolu ile kesintisiz ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede kış aylarında yaşatılan köklü Yaren Meclisi adabı, yardımlaşma ve sohbet geleneğinin inceliklerini barındırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kurşunlu Çankırı cami",
+    "Çavundur Çankırı termal"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "ilce_adi": "Kızılırmak",
+  "ilce_slug": "kizilirmak",
+  "ilce_qid": "Q49105520",
+  "spot": "Kızılırmak Nehri'nin verimli havzasında yer alan ilçe, geniş çeltik tarlaları, nehir boyu ekosistemi ve köklü tarım kültürüyle öne çıkar.",
+  "genel_bakis": "Kızılırmak, Çankırı il merkezinin güneydoğusunda, Türkiye'nin en uzun nehri olan Kızılırmak'ın suladığı alüvyal vadide kurulmuş bir yerleşimdir. İlçe toprakları, nehrin getirdiği verimli alüvyonlar sayesinde bölgenin en önemli tarımsal üretim merkezlerinden birini oluşturur. Geniş tarım arazilerinde sürdürülen çeltik ve kavun üretimi, yörenin ekonomik yapısının ve kırsal peyzajının temel belirleyicisidir.\n\nİlçe çevresi, nehir yatağı boyunca uzanan sazlık alanlar, kavaklıklar ve sulak alan ekosistemleriyle çeşitli su kuşlarına ev sahipliği yapar. Düz ve açık ova coğrafyası, mevsimsel tarım döngüsü ve nehir kıyısındaki doğal yürüyüş güzergâhları, ziyaretçilere İç Anadolu'nun kendine has tarımsal ve coğrafi dokusunu yakından gözlemleme olanağı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kızılırmak Nehri Kıyısı ve Çeltik Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeye adını veren nehrin oluşturduğu menderesler, kıyı sazlıkları ve geniş pirinç tarlaları, yörenin karakteristik nehir vadisi ekosistemini gözler önüne serer.",
+      "gorsel_arama_terimi": "Kızılırmak Nehri Çankırı",
+      "wikidata_qid": "Q207844"
+    },
+    {
+      "ad": "Timsah Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "Kızılırmak vadisindeki eski yerleşim izlerini barındıran höyük alanı, bölgenin Tunç Çağı ve Demir Çağı boyunca devam eden iskân tarihine işaret eden arkeolojik bir noktadır.",
+      "gorsel_arama_terimi": "Kızılırmak Höyük Çankırı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karamık Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırları dahilinde tarımsal sulama amacıyla oluşturulan gölet çevresi, bozkır ortasında su kuşlarının konakladığı sakin bir dinlenme ve gözlem alanıdır.",
+      "gorsel_arama_terimi": "Kızılırmak Çankırı doğa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kızılırmak Pirinci ve Pilavı",
+      "aciklama": "Kızılırmak nehir yatağındaki alüvyonlu topraklarda yetiştirilen çeltikten elde edilen yöreye has pirinçle pişirilen geleneksel tereyağlı pilavdır."
+    },
+    {
+      "ad": "Kızılırmak Kavunu",
+      "aciklama": "İlçenin killi ve kumlu topraklarında yetişen, ince kabuğu ve yoğun tatlı aromasıyla bilinen yöreye özgü meşhur kavundur."
+    },
+    {
+      "ad": "Tutmaç Çorbası",
+      "aciklama": "Ev yapımı erişte, yeşil mercimek ve yoğurt terbiyesiyle hazırlanan, nane ve tereyağı sosuyla servis edilen köklü bir çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, nehir kıyısındaki tarımsal hareketliliği ve kavun hasadı dönemini izlemek için en uygun zamandır.",
+    "ulasim_notu": "Çankırı il merkezine yaklaşık 50 kilometre mesafede bulunan ilçeye karayolu üzerinden düzenli seferler ve araçlarla rahatça ulaşım sağlanır.",
+    "kulturel_ipucu": "Yörede köklü çeltik tarımı gelenekleri ve imece usulü hasat kültürü kırsal yaşamın merkezinde yer almaya devam eder."
+  },
+  "gorsel_arama_terimleri": [
+    "Kızılırmak Çankırı",
+    "Kızılırmak Nehri",
+    "Kızılırmak çeltik tarlaları"
+  ]
+}

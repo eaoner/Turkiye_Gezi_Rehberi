@@ -1,0 +1,56 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "ilce_adi": "Bayramören",
+  "ilce_slug": "bayramoren",
+  "ilce_qid": "Q117272495",
+  "spot": "Melan Çayı vadisinde yükselen tarihi ahşap köprüsü ve yamaç paraşütüne elverişli tepeleriyle Bayramören, sakin doğasını kadim mimari mirasıyla buluşturur.",
+  "genel_bakis": "Bayramören, Çankırı'nın kuzeybatısında, Karadeniz ardı dağlık kuşağın derin vadileri arasında konumlanan sakin bir ilçedir. İlçe coğrafyasına hayat veren Soğanlı Çayı (Melan Çayı), derin kanyonlar ve yeşil vadiler oluşturarak bölgenin karakteristik doğal peyzajını belirler. Yamaç paraşütü sporcuları için uygun hava akımlarına sahip yüksek tepeleri, doğa yürüyüşü rotaları ve orman dokusu, ilçeyi açık hava meraklıları için dikkat çekici bir coğrafya haline getirir.\n\nİlçenin mimari simgesi olan Tarihi Bayramören Ahşap Köprüsü, bölgedeki geleneksel marangozluk işçiliğinin ve suya meydan okuyan ahşap mühendisliğinin en nadide örneklerinden biridir. Kırsal mimaride kullanılan taş ve ahşap karkas evler, geçmiş yüzyılların yaşam kültürünü günümüze taşır. Sessiz sokakları, kanyon kıyısındaki yürüyüş parkurları ve el değmemiş tabiatıyla Bayramören, İç Anadolu ile Karadeniz geçiş kuşağının kendine has dinginliğini korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bayramören Tarihi Ahşap Köprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Melan Çayı üzerinde kesme taş ayaklar üzerine bütünüyle ahşap bindirme tekniğiyle ve kiremit çatılı olarak inşa edilmiş olan köprü, Osmanlı son dönem mimari ustalığını yansıtan nadir eserlerdendir.",
+      "gorsel_arama_terimi": "Bayramören Ahşap Köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Melan Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe boyunca kıvrılarak akan akarsu, dik vadi yamaçları, zengin bitki örtüsü ve dinlenme alanlarıyla doğa yürüyüşleri ve nehir boyu dinlenceleri için huzurlu bir ortam oluşturur.",
+      "gorsel_arama_terimi": "Melan Çayı Bayramören",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bayramören Yamaç Paraşütü Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Melan Vadisi'ne hakim yüksek kalkış noktası, elverişli termik hava akımları sayesinde ulusal ve uluslararası yamaç paraşütü uçuşlarına ev sahipliği yapan önemli bir kalkış alanıdır.",
+      "gorsel_arama_terimi": "Bayramören yamaç paraşütü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yaren Güveci",
+      "aciklama": "Kuzu eti, taze sebzeler ve yöreye özgü baharatların toprak kaplarda kısık ateşte ağır ağır pişirilmesiyle hazırlanan geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Tutmaç Çorbası",
+      "aciklama": "El açması minik hamurlar, yeşil mercimek ve nohut ile pişirilen, süzme yoğurt ve naneli tereyağı sosuyla lezzetlendirilen köklü bir çorbadır."
+    },
+    {
+      "ad": "Çankırı Bükmesi",
+      "aciklama": "İnce açılmış mayasız yufka içerisine soğanlı kıyma veya patatesli harç konularak sacda pişirilen çıtır bir hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı vadinin canlanan doğasını görmek ve açık hava aktiviteleri yapmak için en uygun dönemdir.",
+    "ulasim_notu": "Çankırı il merkezine yaklaşık 115 km mesafede olup Kurşunlu ve Atkaracalar üzerinden asfalt karayolu bağlantısıyla ulaşılır.",
+    "kulturel_ipucu": "Geleneksel ahşap bindirme mimariye sahip tarihi köprüyü yerel köylülerin anlatımları eşliğinde incelemek yapının önemini pekiştirir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bayramören Ahşap Köprü",
+    "Melan Çayı Bayramören",
+    "Bayramören yamaç paraşütü"
+  ]
+}

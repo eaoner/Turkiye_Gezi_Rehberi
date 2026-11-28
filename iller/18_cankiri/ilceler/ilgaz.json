@@ -1,0 +1,63 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "ilce_adi": "Ilgaz",
+  "ilce_slug": "ilgaz",
+  "ilce_qid": "Q117286390",
+  "spot": "Batı Karadeniz ile İç Anadolu'nun kesişiminde yükselen Ilgaz Dağları'nın eteklerinde kurulu ilçe, görkemli çam ormanları, millî park sahası ve tarihî İstiklâl Yolu mirasıyla öne çıkar.",
+  "genel_bakis": "Çankırı'nın kuzeyinde, heybetli Ilgaz Sıradağları'nın güney yamaçlarında yer alan Ilgaz, tarih boyunca İç Anadolu'yu Karadeniz kıyılarına bağlayan en kritik geçit noktalarından biri olmuştur. Tarihî süreçte ticaret kervanlarının ve askerî intikallerin ana güzergâhını oluşturan bölge, Millî Mücadele devrinde İnebolu'dan Ankara'ya cephane taşınan tarihî İstiklâl Yolu'nun da en zorlu dağ aşamasını barındırmıştır. Bu stratejik konumu, ilçeye hem zengin bir lojistik hafıza hem de derin bir kültürel birikim kazandırmıştır.\n\nİlçenin coğrafi çehresini şekillendiren Ilgaz Dağı Millî Parkı; karaçam, sarıçam ve göknar ormanlarıyla kaplı derin vadileri, alpin çayırları ve zengin yaban hayatıyla dikkat çeker. Kış mevsiminde dağ turizmi ve kış sporları için önemli bir merkez olan Ilgaz, yaz aylarında ise yüksek rakımlı yaylaları, serin pınarları ve yürüyüş rotalarıyla doğaseverleri cezbeder. Hem dağ ekosistemi hem de köklü kırsal mimarisiyle ilçe, doğa ve tarih kesişiminde özgün bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ilgaz Dağı Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Batı Karadeniz ile İç Anadolu geçiş kuşağında yer alan millî park, zengin göknar ve sarıçam ormanları, endemik bitki türleri ve kış sporları parkurlarıyla bölgenin en önemli doğa koruma alanıdır.",
+      "gorsel_arama_terimi": "Ilgaz Dagi Milli Parki",
+      "wikidata_qid": "Q6079948"
+    },
+    {
+      "ad": "İstiklâl Yolu Tarihî Millî Parkı Ilgaz Güzergâhı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kurtuluş Savaşı döneminde İnebolu Limanı'ndan cepheye mühimmat taşınan tarihî lojistik hattın Ilgaz Dağı geçişini kapsayan rota, anıtları ve korunan patikalarıyla Millî Mücadele hafızasını yaşatır.",
+      "gorsel_arama_terimi": "Istiklal Yolu Tarihi Milli Parki",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırkpınar Yaylası ve Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ilgaz Dağları yamaçlarında yaklaşık bin sekiz yüz metre rakımda bulunan yayla; çevresini saran çam ormanları, doğal göleti ve temiz su kaynaklarıyla huzurlu bir dinlenme ortamı sunar.",
+      "gorsel_arama_terimi": "Ilgaz Kirkpinar Yaylasi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ilgaz Derbent Şehitliği",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ilgaz Dağı geçidinde vatan savunması sırasında şehit düşen Mehmetçikler anısına inşa edilen anıt, tarihî dağ geçidinin stratejik ve manevi önemini simgeler.",
+      "gorsel_arama_terimi": "Ilgaz Derbent Sehitligi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yaren Güveci",
+      "aciklama": "Kuzu eti, sarımsak, arpacık soğan ve mevsim sebzelerinin toprak güveçte kısık ateşte uzun süre pişirilmesiyle hazırlanan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Tutmaç Çorbası",
+      "aciklama": "El açması minik hamurlar, yeşil mercimek ve nohut ile pişirilen, nane ve tereyağlı yoğurt terbiyesiyle lezzetlendirilen köklü bir Selçuklu mirası çorbadır."
+    },
+    {
+      "ad": "Kaya Tuzu Helvası",
+      "aciklama": "Bölgenin zengin kaya tuzu yataklarının mirasıyla dengelenen lezzet profiline sahip un helvası ve höşmerim varyasyonları Ilgaz sofralarında yer bulur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kış sporları ve kar manzaraları için aralık-mart arası; yayla yürüyüşleri, dağ havası ve doğa gözlemi için haziran-eylül ayları idealdir.",
+    "ulasim_notu": "Çankırı il merkezine yaklaşık 50 kilometre mesafede olup D765 karayolu ve Ilgaz 15 Temmuz İstiklâl Tüneli üzerinden kesintisiz kara yolu bağlantısına sahiptir.",
+    "kulturel_ipucu": "İlçede kış ve doğa sporları kültürü ile Yaren geleneğinin getirdiği misafirperverlik ve yardımlaşma adabı gündelik yaşamın belirleyici unsurlarıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Ilgaz Dagi Milli Parki",
+    "Ilgaz Dagi kar manzarasi",
+    "Ilgaz Dagi ormanlari"
+  ]
+}

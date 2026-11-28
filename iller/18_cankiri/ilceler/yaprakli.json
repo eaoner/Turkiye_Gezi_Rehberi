@@ -1,0 +1,51 @@
+{
+  "plaka": "18",
+  "il_adi": "Çankırı",
+  "ilce_adi": "Yapraklı",
+  "ilce_slug": "yaprakli",
+  "ilce_qid": "Q49110135",
+  "spot": "Yüksek rakımlı yaylaları, asırlık meşe ormanları ve köklü yağlı güreş geleneğiyle Yapraklı, İç Anadolu'nun dağlık dokusunu yansıtır.",
+  "genel_bakis": "Çankırı kent merkezinin kuzeydoğusunda konumlanan Yapraklı, engebeli coğrafyası ve geniş yaylalarıyla öne çıkan geleneksel bir İç Anadolu ilçesidir. Tarih boyunca hayvancılık ve yaylacılık kültürünün merkezi konumunda yer alan yerleşim, adını aldığı Yapraklı Dağları'nın eteklerine kurulmuştur. Bölgenin yüksek kesimleri, zengin çam ve meşe örtüsüyle çevrilidir.\n\nİlçenin kültürel kimliğinde yüzyıllardır kesintisiz sürdürülen yayla şenlikleri ve geleneksel güreş etkinlikleri belirleyici bir yere sahiptir. Doğal su kaynakları, serin yayla havası ve vadi tabanlarına dağılan kırsal mimari dokusu, Yapraklı'yı doğa yürüyüşleri ve yayla keşifleri açısından sakin bir rota haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yapraklı Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan yayla, çam ormanlarıyla çevrili geniş çayırları ve temiz su kaynaklarıyla bölgenin en bilinen doğa alanlarındandır.",
+      "gorsel_arama_terimi": "Yapraklı Yaylası Çankırı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Büyük Yayla",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yaz aylarında geleneksel yağlı güreşlere ve yayla şenliklerine ev sahipliği yapan alan, yüksek rakımı ve geniş düzlükleriyle dikkat çeker.",
+      "gorsel_arama_terimi": "Yapraklı Büyük Yayla",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yapraklı Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan tarihi ibadethane, ahşap tavan işçiliği ve sade taş işçiliğiyle yörenin geleneksel mimari özelliklerini sergiler.",
+      "gorsel_arama_terimi": "Yapraklı Ulu Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yapraklı Güveci",
+      "aciklama": "Yayla ortamında yetişen hayvanların etiyle toprak kaplarda ağır ateşte pişirilen geleneksel et yemeği."
+    },
+    {
+      "ad": "Yayla Höşmerimi",
+      "aciklama": "Taze yayla peyniri ve unun tereyağında kavrulmasıyla hazırlanan köklü bir tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla etkinlikleri ve serin doğa yürüyüşleri için haziran ile eylül ayları arasındaki dönem en verimli zamandır.",
+    "ulasim_notu": "Çankırı il merkezine yaklaşık 30 kilometre mesafededir; il merkezinden kalkan minibüslerle ya da şahsi araçla asfalt yoldan ulaşılır.",
+    "kulturel_ipucu": "Yüzyıllardır düzenlenen geleneksel yayla güreşleri, ilçenin en canlı sosyal ve kültürel etkinliğidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yapraklı Yaylası Çankırı",
+    "Yapraklı Büyük Yayla"
+  ]
+}

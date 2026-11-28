@@ -1,0 +1,52 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Dursunbey",
+  "ilce_slug": "dursunbey",
+  "ilce_qid": "Q1014114",
+  "spot": "Geniş karaçam ormanları, zengin yaylaları ve geleneksel ahşap mimarisiyle Balıkesir'in doğusunda yer alan dağlık coğrafya.",
+  "genel_bakis": "Balıkesir'in doğu kesiminde, İç Ege ile Marmara geçiş kuşağında konumlanan Dursunbey, engebeli dağ silsileleri ve gür çam ormanlarıyla çevrilidir. Tarih boyunca Hadrianeia adıyla anılan antik yerleşim sahası üzerine kurulu olan ilçe, Roma ve Bizans devirlerinin ardından Selçuklu ve Karesi Beyliği idaresine geçmiştir. Yüksek rakımı ve zengin orman varlığı, bölgenin ahşap işçiliği ve ormancılık kültürünün gelişmesinde belirleyici olmuştur.\n\nİlçenin kırsal dokusunda geleneksel dağ yerleşimlerinin izleri korunurken, Alaçam Dağları eteklerindeki yaylalar zengin bir biyolojik çeşitliliğe ev sahipliği yapar. Suuçtu mevkisi ve berrak dere yatakları, serin dağ iklimiyle birleşerek doğa yürüyüşleri için elverişli güzergâhlar sunar. Dursunbey, ahşap oymacılığı ve yerel yayla yaşamının sakin ritmini yansıtan özgün bir karaktere sahiptir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Suçıktı Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda yer alan ve gür bir su kaynağının yeryüzüne ulaştığı doğal dinlenme sahasıdır. Asırlık çınar ağaçlarının gölgesinde uzanan akarsu yatağı ve yürüyüş yolları, serin bir mola noktası niteliğindedir.",
+      "gorsel_arama_terimi": "Dursunbey Suçıktı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alaçam Dağları ve Yaylaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Karaçam ve meşe ormanlarıyla kaplı yüksek rakımlı dağ silsilesidir. Doğa yürüyüşü, kampçılık ve rota takibi için elverişli patikalar barındıran bölge, zengin bitki örtüsü ve temiz dağ havasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Alaçam Dağları Balıkesir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hadrianeia Antik Kenti Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Roma İmparatoru Hadrianus döneminde kurulan antik yerleşimden günümüze ulaşan mimari parçalar, yazıtlar ve yapı kalıntılarıdır. Yöredeki arkeolojik geçmişin önemli izlerini taşır.",
+      "gorsel_arama_terimi": "Hadrianeia Balıkesir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dursunbey Su Böreği",
+      "aciklama": "El açması ince yufkaların haşlanarak yöresel tereyağı ve köy peyniriyle kat kat tepsiye dizilmesiyle fırınlanan geleneksel bir börektir."
+    },
+    {
+      "ad": "Çam Balı",
+      "aciklama": "Alaçam Dağları'nın karaçam ormanlarında üretilen, koyu kıvamlı ve reçineli aromasıyla bilinen doğal bir bal çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ ve yayla yürüyüşleri ile açık hava etkinlikleri için en elverişli dönem mayıs başından ekim sonuna kadar olan zaman aralığıdır.",
+    "ulasim_notu": "Balıkesir il merkezine kara yolu bağlantısıyla ulaşılabilir. Ayrıca Balıkesir-Kütahya demir yolu hattı üzerindeki tren seferleri alternatif oluşturur.",
+    "kulturel_ipucu": "İlçede köklü bir geçmişe sahip ahşap işçiliği, kaşık oymacılığı ve geleneksel kilim dokumacılığı örnekleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Dursunbey Suçıktı",
+    "Alaçam Dağları Balıkesir",
+    "Dursunbey genel görünüm"
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Edremit",
+  "ilce_slug": "edremit",
+  "ilce_qid": "Q49103171",
+  "spot": "Kazdağları'nın çam ormanlarıyla Edremit Körfezi'nin masmavi suları arasında uzanan ilçe, binlerce yıllık zeytin kültürü ve zengin mitolojik geçmişiyle dikkat çeker.",
+  "genel_bakis": "Edremit, Ege Denizi kıyısında Edremit Körfezi boyunca sıralanan sahil yerleşimleri ile arkasında yükselen Kazdağları kütlesinin kesişim noktasında kuruludur. Antik dönemde Troas ve Mysia bölgeleri arasındaki geçiş güzergâhında yer alan ilçe, zengin su kaynakları, geniş zeytinlikleri ve köklü yerleşim tarihiyle öne çıkar. Tarih boyunca birçok medeniyete yurtluk yapan bölge, hem kıyı turizmi hem de zengin biyolojik çeşitliliğe sahip dağ ekosistemiyle Marmara ve Ege'nin en karakteristik coğrafyalarından birini oluşturur.\n\nİlçenin iç kesimlerinde geleneksel taş mimarisi ve zeytincilik mirası canlılığını korurken, dağ yamaçlarında yer alan kanyonlar, akarsular ve şelaleler doğa yürüyüşü rotalarına zemin hazırlar. Altınoluk ve Akçay kıyı hatları deniz turizminin odak noktaları arasında yer alırken, dağ köyleri zengin kültürel gelenekleri ve ahşap işçiliği mirasıyla geçmişin izlerini günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kazdağı Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Antik adıyla İda Dağı olan Kazdağı, endemik bitki türleri, zengin göknar ormanları, derin kanyonları ve bol oksijenli yaylalarıyla koruma altındaki önemli bir doğa alanıdır.",
+      "gorsel_arama_terimi": "Kazdağı Millî Parkı",
+      "wikidata_qid": "Q6107384"
+    },
+    {
+      "ad": "Antandros Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Altınoluk sınırlarında Kazdağları yamaçlarına kurulan antik kent, yamaç evlerindeki taban mozaikleri, duvar resimleri ve nekropol alanı ile Troas bölgesinin önemli arkeolojik miraslarındandır.",
+      "gorsel_arama_terimi": "Antandros",
+      "wikidata_qid": "Q571439"
+    },
+    {
+      "ad": "Sütüven Şelalesi ve Hasanboğuldu Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Zeytinli Deresi üzerinde yer alan Sütüven Şelalesi ve çevresindeki Hasanboğuldu doğal kaya göleti, asırlık çınar ağaçları ve çağıldayan sularıyla Kazdağları'nın popüler doğal duraklarındandır.",
+      "gorsel_arama_terimi": "Sütüven Şelalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şahindere Kanyonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kazdağları'nın denizden gelen hava akımını dağa taşıyan derin kanyonu, dik yamaçları, sarp geçitleri ve zengin bitki örtüsüyle doğa yürüyüşü meraklılarına etkileyici manzaralar sunar.",
+      "gorsel_arama_terimi": "Şahindere Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tahtakuşlar Etnografya Galerisi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Türkiye'nin ilk köy etnografya galerisi niteliğindeki müze, bölgede yaşayan Türkmenlerin geleneksel giysilerini, halı ve kilim dokumalarını ile Kazdağları kültürünü sergiler.",
+      "gorsel_arama_terimi": "Tahtakuşlar Etnografya Galerisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Edremit Zeytinyağı",
+      "aciklama": "Coğrafi işaret tescilli Edremit zeytinyağı, bölgenin ikliminde yetişen Ayvalık tipi zeytinlerden elde edilen, düşük asit oranına ve meyvemsi aromaya sahip üstün kaliteli zeytinyağıdır."
+    },
+    {
+      "ad": "Kazdağı Şevketibostan Yemeği",
+      "aciklama": "Bölgenin dağ yamaçlarından toplanan şevketibostan otunun zeytinyağı ve kuzu etiyle ağır ateşte pişirilmesiyle hazırlanan geleneksel bir Ege yemeğidir."
+    },
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Taze tuzsuz peynir, irmik, şeker ve yumurta sarısının bakır kazanlarda kavrulmasıyla hazırlanan, Balıkesir yöresine özgü köklü bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve antik kent gezileri için nisan, mayıs, eylül ve ekim ayları; deniz ve kıyı odaklı seyahatler içinse yaz ayları en uygun dönemdir.",
+    "ulasim_notu": "İlçe merkezine kara yolu ile Çanakkale-İzmir güzergâhı üzerinden doğrudan ulaşılabilir. Ayrıca ilçe sınırları içindeki Balıkesir Koca Seyit Havalimanı hava yolu ulaşımı sağlar.",
+    "kulturel_ipucu": "Kazdağları köylerinde haftalık kurulan üretici pazarlarında dağlardan toplanan şifalı otlar, kekik, zeytinyağlı sabunlar ve yöresel zeytin çeşitleri temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kazdağı Millî Parkı",
+    "Antandros",
+    "Sütüven Şelalesi",
+    "Edremit Körfezi"
+  ]
+}

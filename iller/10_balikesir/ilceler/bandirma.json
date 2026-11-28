@@ -1,0 +1,64 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Bandırma",
+  "ilce_slug": "bandirma",
+  "ilce_qid": "Q1826014",
+  "spot": "Marmara Denizi kıyısında köklü liman mirasını antik Daskyleion kenti ve zengin kuş göç rotalarıyla birleştiren Bandırma, Güney Marmara'nın stratejik kültür ve lojistik merkezidir.",
+  "genel_bakis": "Bandırma, Marmara Denizi'nin güney kıyısında konumlanan stratejik limanı, demiryolu ve karayolu bağlantılarıyla Güney Marmara bölgesinin en hareketli kıyı merkezlerinden biridir. Tarih boyunca Mysia bölgesinin önemli bir liman yerleşimi olarak işlev gören ilçe, sınırları içerisindeki kadim Frig ve Pers satraplık merkezi Daskyleion ile derin bir arkeolojik mirasa ev sahipliği yapar. Sahil bandı, Cumhuriyet dönemi kamusal binaları ve liman silueti kentin çağdaş kimliğini şekillendirirken, Manyas Kuşgölü havzasına açılan sulak alanları ekolojik çeşitliliği güçlendirir.\n\nİlçenin kültürel zenginliği, antik dönem buluntularının sergilendiği Bandırma Arkeoloji Müzesi ve Bandırma Vapuru hatırasını yaşatan anıtsal simgelerle somutlaşır. Kıyı şeridi boyunca uzanan yürüyüş aksları, liman mendireği ve çevredeki zeytinliklerle kaplı kırsal doku, ilçenin sanayi ve ticaret kimliğinin ötesinde geniş bir keşif alanı sunar. Bandırma, hem antik çağ ticaret yollarını hem de modern deniz ulaşım ağlarını birbirine bağlayan köklü bir kavşak noktasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Daskyleion Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Manyas Gölü kıyısındaki Ergili Köyü yakınında yer alan antik kent, Anadolu'daki önemli Ahameniş (Pers) satraplık merkezlerindendir. Frig, Lidya ve Pers dönemlerine ait saray temelleri, mühür baskıları ve kaya kabartmalarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Daskyleion",
+      "wikidata_qid": "Q902181"
+    },
+    {
+      "ad": "Bandırma Arkeoloji Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Daskyleion ve Kyzikos antik kentlerindeki kazılarda gün ışığına çıkarılan Pers stel ve kabartmaları, mezar stelleri, pişmiş toprak figürinler ve antik sikkelerin sergilendiği kapsamlı bir bölge müzesidir.",
+      "gorsel_arama_terimi": "Bandırma Arkeoloji Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bandırma Kuşcenneti Milli Parkı Sınırı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırlarının güneyinde Manyas Gölü havzasına açılan sulak alanlar, göçmen kuşların üreme ve beslenme sahasıdır. Tepeli pelikan, balıkçıl ve karabatak kolonileri bölgenin ekolojik dengesini oluşturur.",
+      "gorsel_arama_terimi": "Kuşcenneti Milli Parkı",
+      "wikidata_qid": "Q1795454"
+    },
+    {
+      "ad": "Tarihi İskele ve Kordon Boyu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Marmara Denizi'ne uzanan mendireği, cumhuriyet dönemi liman yapıları ve kıyı boyunca uzanan anıt meydanlarıyla kentin denizle bütünleşen ana açık alan aksıdır.",
+      "gorsel_arama_terimi": "Bandırma Limanı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Tuzsuz taze koyun veya inek peyniri, irmik, şeker ve yumurta sarısıyla hafif ateşte pişirilen, Balıkesir yöresinin asırlık geleneksel tatlısıdır."
+    },
+    {
+      "ad": "Bandırma Çiğ Böreği",
+      "aciklama": "İnce açılmış mayasız yufka içerisine kıymalı ve soğanlı iç harç konularak kızgın yağda kabartılarak pişirilen yöresel hamur işidir."
+    },
+    {
+      "ad": "Zeytinyağlı Ege ve Marmara Otları",
+      "aciklama": "Kapıdağ ve Marmara havzasında toplanan şevketi bostan, radika ve börülce gibi yabani otların yöre zeytinyağı ile haşlanıp harmanlandığı hafif mezelerdir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hem antik kent kazı alanlarını rahat gezmek hem de göçmen kuşların hareketliliğini gözlemlemek için en elverişli dönemdir.",
+    "ulasim_notu": "İstanbul'dan düzenli feribot ve deniz otobüsü seferleriyle deniz yolu üzerinden veya Balıkesir-Bursa karayolu ve demiryolu hatlarıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Daskyleion buluntuları ile Kyzikos mermer işçiliğini yerinde kavramak için Bandırma Arkeoloji Müzesi ile açık hava ören yerlerini birlikte planlamak önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Daskyleion",
+    "Bandırma Arkeoloji Müzesi",
+    "Bandırma Limanı",
+    "Kuşcenneti Milli Parkı"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Altıeylül",
+  "ilce_slug": "altieylul",
+  "ilce_qid": "Q16028029",
+  "spot": "Balıkesir'in güney merkezini oluşturan Altıeylül, zengin tarım ovaları, köklü yörük kültürü ve geleneksel mimari mirasıyla öne çıkar.",
+  "genel_bakis": "Altıeylül, Balıkesir'in büyükşehir statüsü kazanmasıyla kentin merkez yerleşiminin güney kesiminde kurulmuş idari ve kültürel bir merkezdir. Verimli Balıkesir Ovası üzerinde yayılan ilçe, bereketli tarım arazileri, kırsal mahalleleri ve köklü yerleşim dokusuyla dikkat çeker. Yüzyıllar boyunca Yörük ve Türkmen boylarının yerleşimine sahne olan bölge, geleneksel tarımsal üretimle harmanlanan sakin bir yaşam temposuna sahiptir.\n\nİlçe coğrafyası, hem kentsel donatıları hem de çevreleyen kırsal peyzajı bünyesinde barındırır. Çam ormanlarıyla kaplı dinlenme sahaları, geleneksel taş ve ahşap dokuyu koruyan köy yerleşimleri ve tarihi su kaynakları, Altıeylül'ün karakterini şekillendirir. Geleneksel el sanatları ve zengin yerel mutfak kültürü, ilçenin kültürel kimliğini tamamlayan temel unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İkizcetepeler Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Altıeylül sınırlarında yer alan baraj gölü, çevresindeki ağaçlık alanlar ve su peyzajıyla doğa yürüyüşleri ile açık hava dinlenmesi için geniş bir alan sunar.",
+      "gorsel_arama_terimi": "İkizcetepeler Barajı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Değirmen Boğazı Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş çam ve çınar korulukları arasından geçen akarsuyuyla bilinen tabiat parkı, zengin bitki örtüsü ve yürüyüş patikalarıyla sakin bir dinlenme rotasıdır.",
+      "gorsel_arama_terimi": "Değirmen Boğazı Balıkesir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pamukçu Termal Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bölgenin köklü kaplıca geleneğini yansıtan jeotermal kaynak alanı, zengin mineralli sıcak suları ve doğal çevre dokusuyla öne çıkan geleneksel bir sağlık merkezidir.",
+      "gorsel_arama_terimi": "Pamukçu Balıkesir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Balıkesir Höşmerimi",
+      "aciklama": "Taze tuzsuz peynir, irmik, şeker ve yumurta sarısının bakır tencerelerde ağır ateşte pişirilmesiyle hazırlanan köklü bir tatlıdır."
+    },
+    {
+      "ad": "Balıkesir Tiridi",
+      "aciklama": "Kızarmış pide parçaları üzerine kemik suyu, didilmiş kuzu eti veya dana eti ve baharatlı tereyağı eklenerek sunulan yöresel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman hava şartlarıyla baraj çevresi ve kırsal alanları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Balıkesir merkezinde yer alan ilçeye şehir içi toplu taşıma hatları, demiryolu garı ve çevre yolları üzerinden rahatça ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye bağlı kırsal mahallelerde düğün ve şenliklerde sürdürülen geleneksel tülütabak gösterileri ve Yörük adetleri kültürel açıdan değerlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "İkizcetepeler Barajı",
+    "Değirmen Boğazı Balıkesir"
+  ]
+}

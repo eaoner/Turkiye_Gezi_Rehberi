@@ -1,0 +1,51 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Balya",
+  "ilce_slug": "balya",
+  "ilce_qid": "Q2598790",
+  "spot": "Maden mirası, taş mimarisi ve zengin orman dokusuyla Balıkesir'in dağ eteğindeki tarihi yerleşimi.",
+  "genel_bakis": "Balıkesir'in kuzeybatısında, Kaz Dağları ile Madra Dağı arasındaki engebeli havzada konumlanan Balya, köklü madencilik geçmişiyle öne çıkan bir yerleşimdir. Antik çağlardan itibaren kurşun ve gümüş yataklarıyla bilinen ilçe, bilhassa 19. yüzyılın sonlarında Fransız maden şirketinin faaliyetleriyle sanayi mirasının önemli merkezlerinden birine dönüşmüştür. Dönemden kalan taş yapılar, eski dökümhane kalıntıları ve idari yapılar kentin özgün kimliğini şekillendirir.\n\nİlçe arazisi meşe ve çam ormanlarıyla kaplı tepeler, derin vadiler ve Manyas Çayı'nı besleyen su kollarıyla çevrilidir. Dağ köylerinde geleneksel kırsal mimari ile hayvancılık kültürü korunurken; doğa yürüyüşleri, yayla dokusu ve sakin köy atmosferi keşif meraklılarına özgün rotalar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Fransız Maden Binaları ve Dökümhane Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyıl sonu ve 20. yüzyıl başında işletilen simli kurşun madeninden geriye kalan taş idari binalar, baca kalıntıları ve lojman mimarisi ilçenin sanayi tarihini yansıtır.",
+      "gorsel_arama_terimi": "Balya maden binaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şamlı Ormanları ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Balya ile komşu ilçeler arasında uzanan, çam ve meşe örtüsüyle kaplı yüksek platolar açık hava etkinlikleri ve doğa molaları için elverişli bir güzergahtır.",
+      "gorsel_arama_terimi": "Balya ormanları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Balya İlçe Merkezi Tarihi Taş Yapıları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Madencilik döneminde inşa edilen taş konutlar, dar sokak dokusu ve eski kamu binaları Osmanlı son döneminin kırsal sanayi mimarisini sergiler.",
+      "gorsel_arama_terimi": "Balya tarihi evleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Balya Tereyağlı Güveci",
+      "aciklama": "Yörenin kekikle beslenen küçükbaş hayvanlarının etiyle toprak kapta ağır ateşte pişirilen, yerel tereyağıyla lezzetlendirilen geleneksel fırın yemeği."
+    },
+    {
+      "ad": "Köy Höşmerimi",
+      "aciklama": "Taze koyun ya da inek peyniri, irmik ve şekerle kısık ateşte kavrularak hazırlanan yöreye özgü peynir tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ ikliminin ılımanlaştığı mayıs-haziran ile sonbahar renklerinin hakim olduğu eylül-ekim ayları gezi için en elverişli zamanlardır.",
+    "ulasim_notu": "Balıkesir il merkezine yaklaşık 50 kilometre mesafede yer alır; Balıkesir-Çanakkale kara yolu bağlantısı üzerinden şahsi araç veya ilçe minibüsleriyle ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki maden dönemi yapılarını incelerken bilgi sahibi yerel sakinlerle sohbet ederek bölgenin sanayi geçmişine dair anlatıları dinleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Balya tarihi evleri",
+    "Balya maden kalıntıları"
+  ]
+}

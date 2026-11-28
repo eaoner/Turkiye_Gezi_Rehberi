@@ -1,0 +1,51 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Bigadiç",
+  "ilce_slug": "bigadic",
+  "ilce_qid": "Q2248715",
+  "spot": "Balıkesir'in güneydoğusunda yükselen Bigadiç, şifalı termal suları, binlerce yıllık kalesi, zengin bor madeni yatakları ve fırınlarda pişen geleneksel güveciyle öne çıkar.",
+  "genel_bakis": "Bigadiç, Balıkesir il merkezinin güneydoğusunda, Simav Çayı vadisi boyunca uzanan verimli tarım toprakları ve zengin yer altı kaynaklarıyla şekillenmiş kadim bir yerleşimdir. Antik çağlardan bu yana iskân edilen ilçe, Roma ve Bizans devirlerinin ardından Selçuklu ve Karesi Beyliği dönemlerinde önemli bir menzil noktası haline gelmiştir. Bölgenin en belirgin karakteristiklerinden biri dünya rezervlerinin mühim bir kısmını barındıran zengin bor madenleri ve şifalı jeotermal kaynaklarıdır.\n\nİlçe merkezine hâkim yüksek bir tepede konumlanan tarihi Bigadiç Kalesi, çevredeki ovaya panoramik bir bakış sunarken, Hisarköy yöresi yüzyıllardır kullanılan kaplıca suları ve antik yerleşim izleriyle dikkat çeker. Doğal zenginliklerini koruyan ormanlık dağ yamaçları, yaylaları ve dingin kırsal dokusuyla Bigadiç, hem tarih meraklıları hem de kaplıca turizmi odaklı seyahatler için sakin ve özgün bir güzergâh niteliği taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bigadiç Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki kayalık tepe üzerinde yükselen kale, Bizans döneminden kalma sur kalıntıları ve savunma mimarisiyle ilçenin köklü geçmişine tanıklık eder.",
+      "gorsel_arama_terimi": "Bigadiç Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hisarköy Termal ve Kalıntıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Antik dönemden günümüze ulaşan sıcak su kaynakları, Roma hamam kalıntıları ve mineralli sularıyla bölgenin önde gelen jeotermal merkezlerindendir.",
+      "gorsel_arama_terimi": "Bigadiç Hisarköy",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bigadiç Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçe ve çevresinden çıkarılan arkeolojik eserler ile yöresel etnografik ögelerin sergilendiği müze, Bigadiç'in kültürel gelişimini belgeler.",
+      "gorsel_arama_terimi": "Bigadiç Müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bigadiç Güveci",
+      "aciklama": "Toprak güveç kaplarında taze oğlak veya kuzu eti, domates ve biber eşliğinde odun ateşinde ağır ağır pişirilen meşhur coğrafi lezzettir."
+    },
+    {
+      "ad": "Bigadiç Helvası",
+      "aciklama": "Geleneksel yöntemlerle susam ve tahin kullanılarak hazırlanan, yöreye özgü kıvamı ve tadıyla bilinen tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları ılık hava koşulları ve kaplıca ziyaretleri için en uygun dönemdir.",
+    "ulasim_notu": "Balıkesir il merkezine yaklaşık kırk kilometre mesafede yer alır; Balıkesir-Dursunbey karayolu üzerinden karayoluyla ulaşılır.",
+    "kulturel_ipucu": "Haftalık kurulan yerel pazarda taze dağ otları ve meşhur güveç yapımında kullanılan geleneksel toprak çömlekler temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bigadiç Kalesi",
+    "Bigadiç Hisarköy"
+  ]
+}

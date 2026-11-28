@@ -1,0 +1,56 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Havran",
+  "ilce_slug": "havran",
+  "ilce_qid": "Q3165044",
+  "spot": "Kazdağları ile Madra Dağı arasındaki verimli ovada yer alan Havran; köklü zeytincilik geleneği, korunmuş tarihi konakları ve milli mücadele hatıralarıyla öne çıkan bir Kuzey Ege ilçesidir.",
+  "genel_bakis": "Havran, Balıkesir'in batısında, Edremit Körfezi'nin iç kesimlerinde uzanan geniş ve bereketli Havran Ovası üzerine kuruludur. Antik çağlardan bu yana iskân gören ilçe coğrafyası, kuzeyindeki Kazdağları ile güneyindeki Madra Dağı'nın etekleriyle çevrelenir. Tarih boyunca zeytin ve narenciye üretimiyle bilinen ilçe, geleneksel sivil mimarisi ve zengin tarımsal kimliğiyle Edremit Körfezi kültür havzasının ayrılmaz bir parçasını teşkil eder.\n\nİlçenin kentsel dokusu, geç Osmanlı ve erken Cumhuriyet devirlerine ait taş ve bağdadi konaklar, kemerli taş köprüler ve asırlık zeytinliklerle karakterizedir. Aynı zamanda Çanakkale Kahramanı Seyit Onbaşı'nın memleketi olan ilçe, Kurtuluş Savaşı dönemindeki vatan savunmasının simgesel noktaları arasında yer alır. Havran Çayı vadisi ve çevresindeki doğal mağara oluşumları ise yörenin tabiat mirasını tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Seyit Onbaşı Anıtı ve Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Çanakkale Savaşları kahramanı Seyit Onbaşı'nın (Kocaseyit) anısını yaşatan anıt mezar ve etnografik müze alanıdır. Savaş dönemine ait materyaller ile kahramanın şahsi eşyaları ve köy yaşamı kesitleri sergilenir.",
+      "gorsel_arama_terimi": "Seyit Onbaşı Anıtı Kocaseyit Havran",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Havran Evleri ve Terzizade Konağı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geç Osmanlı dönemine tarihlenen geleneksel taş ve ahşap karkas yapılı konaklar, zarif cumbaları, tavan süslemeleri ve geniş iç avlularıyla Havran'ın tarihi sokak dokusunu meydana getirir.",
+      "gorsel_arama_terimi": "Havran tarihi evleri konakları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnboğazı Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Havran Çayı vadisi üzerinde bulunan karstik mağara, bölgedeki tarih öncesi yerleşim izlerine ev sahipliği yapar ve doğal kaya oluşumlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Havran İnboğazı Mağarası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Havran Höşmerimi",
+      "aciklama": "Taze koyun peyniri, irmik, şeker ve yumurta sarısıyla hazırlanan, altın sarısı rengi ve hafif kıvamıyla tanınan coğrafi işaretli geleneksel süt tatlısı."
+    },
+    {
+      "ad": "Havran Zeytini ve Zeytinyağı",
+      "aciklama": "Kazdağları'nın oksijen zenginliği ve ovaya özgü mikroklima ile yetişen Ayvalık tipi zeytinlerden elde edilen düşük asitli, meyvemsi aromaya sahip sızma zeytinyağı."
+    },
+    {
+      "ad": "Havran Leblebisi",
+      "aciklama": "Geleneksel bakır tavalarda odun ateşinde kavrularak üretilen, gevrek yapısı ve kendine has aromasıyla bilinen yöresel atıştırmalık."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile zeytin hasadının yapıldığı sonbahar dönemi, hem ılıman hava koşulları hem de kırsal üretimi gözlemlemek açısından en elverişli zamanlardır.",
+    "ulasim_notu": "Balıkesir-Edremit karayolu (D230) üzerinde konumlanan ilçeye Balıkesir il merkezinden ve Edremit Körfezi ilçelerinden düzenli otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında köylerden gelen taze otlar, yerel kırma zeytinler ve geleneksel mandıra ürünleri bir arada incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Havran Balıkesir",
+    "Havran tarihi konakları",
+    "Seyit Onbaşı Heykeli Havran"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "İvrindi",
+  "ilce_slug": "ivrindi",
+  "ilce_qid": "Q2598753",
+  "spot": "Madra Dağı eteklerinde yükselen İvrindi, zengin çam ormanları, geleneksel el sanatları ve meşhur süt ürünleriyle öne çıkan bir kırsal merkezdir.",
+  "genel_bakis": "Balıkesir'in batı kesiminde, Edremit Körfezi ile iç Ege havzası arasında doğal bir geçiş kuşağında konumlanan İvrindi, bereketli kırsal dokusu ve dağlık coğrafyasıyla bilinir. İlçe toprakları geniş meşe ve çam ormanlarıyla kaplı olup yerel halkın ana geçim kaynaklarını hayvancılık, ormancılık ve geleneksel tarım faaliyetleri oluşturur. Tarih boyunca Karesi Beyliği ve Osmanlı dönemlerinde önemli bir kırsal yerleşim olan bölge, geleneksel yaşam tarzını ve özgün köy mimarisini günümüze taşımaktadır.\n\nİlçe genelinde geleneksel kıl çadırı dokumacılığı, sepet örücülüğü ve zengin süt hayvancılığı mirası devam etmektedir. Madra Dağı'nın eteklerine yayılan yaylaları, göletleri ve mesire alanları, doğa yürüyüşü ve açık hava keşifleri için huzurlu bir ortam sunar. İvrindi, hem sakin kırsal yaşamı hem de yöresel pazar kültürüyle Balıkesir'in özgün durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Madra Dağı Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İvrindi'nin güneybatısında uzanan Madra Dağı, zengin çam ormanları, berrak su kaynakları ve geleneksel yaylacılık kültürüyle doğa yürüyüşleri için elverişli patikalar sunar.",
+      "gorsel_arama_terimi": "Madra Dağı Balıkesir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeşilköy Göleti ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumdaki Yeşilköy Göleti, çevresini saran ağaçlık alanlar ve sakin dinlenme noktalarıyla yöre halkının tercih ettiği doğal dinlenme alanlarındandır.",
+      "gorsel_arama_terimi": "İvrindi Yeşilköy Göleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Korucu Tarihi Köy Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel taş ve ahşap mimarili evleri, asırlık çınarları ve yöresel dokuma geleneğini yansıtan sokak dokusuyla kırsal yaşamın izlerini barındıran tarihi yerleşimdir.",
+      "gorsel_arama_terimi": "İvrindi Korucu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İvrindi Kelle Peyniri",
+      "aciklama": "Madra Dağı yaylalarında otlayan koyun ve keçilerin sütünden yapılan, gözenekli ve tuzlu yapısıyla bilinen geleneksel sert peynir çeşididir."
+    },
+    {
+      "ad": "İvrindi Güveci",
+      "aciklama": "Yörede yetişen kuzu eti ve mevsim sebzelerinin toprak kaplarda ağır ateşte uzun süre pişirilmesiyle hazırlanan geleneksel fırın yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri, yayla gezileri ve pazar kültürü için ilkbahar ve sonbahar ayları en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Balıkesir ile Edremit arasındaki kara yolu hattı üzerinden ilçeye düzenli minibüs ve otobüs seferleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Haftalık kurulan ilçe pazarında el dokuması yöresel ürünler ile taze yerel süt ürünleri ve peynirler temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Madra Dağı Balıkesir",
+    "İvrindi Balıkesir",
+    "İvrindi Korucu"
+  ]
+}

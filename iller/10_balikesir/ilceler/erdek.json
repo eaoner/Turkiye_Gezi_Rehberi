@@ -1,0 +1,64 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Erdek",
+  "ilce_slug": "erdek",
+  "ilce_qid": "Q109660219",
+  "spot": "Marmara Denizi'nin güney kıyısında Kapıdağ Yarımadası'nın yeşil yamaçlarıyla buluşan Erdek, köklü antik mirası ve sakin kıyı dokusuyla öne çıkar.",
+  "genel_bakis": "Erdek, Balıkesir'in kuzeyinde, Marmara Denizi'ne uzanan Kapıdağ Yarımadası'nın güneybatı kıyısında konumlanır. Antik Çağ'da Propontis kıyılarının önemli ticaret ve yerleşim merkezlerinden biri olan Kyzikos'a komşu olan ilçe, tarih boyunca denizcilik ve bağcılık faaliyetleriyle şekillenmiştir. Yarımadanın zeytinliklerle kaplı yamaçları, körfezin sakin suları ve adalar manzarası, bölgenin kendine özgü coğrafi kimliğini oluşturur.\n\nİlçe merkezi sahil şeridi boyunca uzanan yürüyüş yolları, çınar ağaçlarının gölgelediği meydanlar ve açık hava müzesiyle dingin bir kıyı karakteri sergiler. Kapıdağ Yarımadası'nın meşe ve kestane ormanları doğa yürüyüşleri için uygun rotalar sunarken, kıyı köyleri ve antik liman kalıntıları ziyaretçilere tarih ve doğanın iç içe geçtiği bir deneyim vadeder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kyzikos Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Erdek ile Bandırma kıstağında yer alan antik kent, Hadrianus Tapınağı kalıntıları, amfitiyatro izleri ve anıtsal mimari parçalarıyla bölgenin köklü tarihini yansıtır.",
+      "gorsel_arama_terimi": "Kyzikos",
+      "wikidata_qid": "Q636258"
+    },
+    {
+      "ad": "Erdek Açık Hava Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçe merkezinde yer alan alanda, Kyzikos Antik Kenti ve çevresindeki arkeolojik kazılardan çıkarılan lahitler, heykeller ve yazıtlar sergilenmektedir.",
+      "gorsel_arama_terimi": "Erdek Açık Hava Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kapıdağ Yarımadası ve Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kestane, gürgen ve meşe ormanlarıyla kaplı yarımada; yürüyüş patikaları, şelaleleri ve kıyı koylarıyla zengin bir bitki örtüsü sunar.",
+      "gorsel_arama_terimi": "Kapıdağ Yarımadası",
+      "wikidata_qid": "Q2168434"
+    },
+    {
+      "ad": "Seyitgazi Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Erdek ilçe merkezinin batı ucunda yükselen tepe, ilçe sahilini, Marmara Denizi'ni ve açıkta yer alan adaları kapsayan panoramik bir görüş açısı sağlar.",
+      "gorsel_arama_terimi": "Seyitgazi Tepesi Erdek",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kapıdağ Zeytini ve Zeytinyağı",
+      "aciklama": "Yarımadanın mikroklima alanında yetişen sofralık zeytinler ve geleneksel yöntemlerle sıkılan düşük asitli zeytinyağı."
+    },
+    {
+      "ad": "Marmara Balıkları ve Deniz Mahsulleri",
+      "aciklama": "Marmara Denizi'nin göç yolları üzerinde avlanan mevsimlik hamsi, sardalya ve lüfer gibi balık çeşitleri."
+    },
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Taze tuzsuz peynir, irmik ve şekerle hazırlanan, Balıkesir geneline yayılmış geleneksel sütlü tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-haziran ile eylül-ekim ayları, havanın ılıman olduğu ve Kapıdağ doğa yürüyüşlerinin rahatça yapılabileceği en elverişli zamanlardır.",
+    "ulasim_notu": "Bandırma feribot iskelesinden karayolu ile yaklaşık 20 kilometrelik bağlantı yolu üzerinden minibüs ve araçlarla rahatlıkla ulaşım sağlanır.",
+    "kulturel_ipucu": "Kapıdağ Yarımadası çevresindeki eski balıkçı ve zeytinci köylerini gezerek yöresel tarım ve denizcilik kültürünü yerinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Erdek sahil",
+    "Kyzikos",
+    "Kapıdağ Yarımadası",
+    "Erdek Açık Hava Müzesi"
+  ]
+}

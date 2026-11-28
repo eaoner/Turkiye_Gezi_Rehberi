@@ -1,0 +1,63 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Gönen",
+  "ilce_slug": "gonen",
+  "ilce_qid": "Q4989036",
+  "spot": "Marmara Bölgesi'nin güneyinde, binlerce yıllık kaplıca geleneği ve zengin tarımsal üretimiyle öne çıkan Gönen, şifalı suları ve el emeği iğne oyalarıyla köklü bir geçmişi temsil eder.",
+  "genel_bakis": "Gönen, Antik Çağ'daki adıyla Asepsus Vadisi'nde kurulmuş, Roma ve Bizans dönemlerinden bu yana kesintisiz olarak yararlanılan jeotermal su kaynaklarıyla bilinen köklü bir yerleşimdir. İlçe toprakları, Kazdağları'ndan doğup Marmara Denizi'ne dökülen Gönen Çayı'nın oluşturduğu verimli alüvyal ova üzerinde yer alır. Tarih boyunca şifa arayan kitlelerin uğrak noktası olan bölge, aynı zamanda verimli ovalarında yetiştirilen baldo pirinci ve geleneksel el sanatlarıyla da tanınır.\n\nİlçenin kentsel dokusu, yeşil alanlar ve kaplıca havzası çevresinde şekillenmiştir. Kadınların geleneksel yöntemlerle ipek ve pamuk ipliklerle işlediği Gönen iğne oyası, ilçenin somut olmayan kültürel mirasının en önemli parçasını oluşturur. Çevredeki doğal parklar, nehir kıyısı yürüyüş güzergahları ve antik köprü kalıntıları, ilçeye gelen ziyaretçilere dingin bir keşif imkanı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gönen Termal Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Antik Roma döneminden günümüze kadar kesintisiz kullanılan jeotermal su kaynakları, mineral zenginliğiyle bölgenin en önemli doğal odak noktasıdır.",
+      "gorsel_arama_terimi": "Gönen Balıkesir termal kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gönen Şehir Parkı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Gönen Çayı kıyısında yer alan, asırlık çınar ağaçları ve yeşil yürüyüş yollarıyla çevrili park, ilçe merkezinin başlıca dinlenme ve açık hava alanıdır.",
+      "gorsel_arama_terimi": "Gönen Balıkesir şehir parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Güvercinli Köprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gönen Çayı üzerinde Roma döneminde inşa edilmiş olan tarihi taş köprünün kalıntıları, antik dönem mimarisi ve bölgenin tarihi ulaşım ağını yansıtır.",
+      "gorsel_arama_terimi": "Güvercinli Köprü Gönen Balıkesir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Babayaka Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine bağlı tepe noktalarda yer alan ve antik çağ savunma hatlarından izler taşıyan taş sur kalıntılarıdır.",
+      "gorsel_arama_terimi": "Babayaka Gönen Balıkesir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gönen Pirinci (Baldo)",
+      "aciklama": "Gönen Ovası'nın alüvyal topraklarında yetiştirilen, iri taneli yapısı ve yüksek su tutma kapasitesiyle bilinen coğrafi işaretli pirinç çeşididir."
+    },
+    {
+      "ad": "Gönen Güveci",
+      "aciklama": "Yörede yetiştirilen kuzu eti ve mevsim sebzelerinin toprak kaplarda ağır ateşte pişirilmesiyle hazırlanan geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Taze tuzsuz peynir, irmik ve şekerin bakır kazanlarda kavrulmasıyla üretilen geleneksel Balıkesir tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kaplıca ziyareti ve ılık doğa yürüyüşleri için sonbahar ve ilkbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "Bandırma ve Balıkesir il merkezine düzenli karayolu bağlantısı bulunan ilçeye Bandırma feribot iskelesi üzerinden de erişim sağlanabilir.",
+    "kulturel_ipucu": "İlçenin simgesi haline gelen coğrafi işaretli el yapımı iğne oyalarını ilçe pazarında ve çarşıda inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Gönen Balıkesir termal",
+    "Gönen Çayı Balıkesir",
+    "Gönen parkı Balıkesir"
+  ]
+}

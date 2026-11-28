@@ -1,0 +1,63 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Karesi",
+  "ilce_slug": "karesi",
+  "ilce_qid": "Q49105295",
+  "spot": "Karesi Beyliği'nin tarihi mirasını yaşatan ilçe, anıtsal camileri, geleneksel sivil mimarisi ve canlı şehir dokusuyla Balıkesir'in köklü geçmişini bugüne taşır.",
+  "genel_bakis": "Karesi, Balıkesir il merkezinin kuzey bölümünü oluşturan ve adını bölgede hüküm sürmüş Karesi Beyliği'nden alan köklü bir yerleşimdir. Tarih boyunca önemli ticaret ve konaklama yollarının kesişim noktasında bulunan ilçe, Osmanlı döneminde de idari ve iktisadi canlılığını korumuştur. İlçe merkezinde yer alan anıtsal dini yapılar, çarşılar ve geleneksel mahalle dokusu, Karesi'nin kültürel kimliğinin temelini oluşturur.\n\nİlçe genelinde korunan tarihi yapılar arasında Zağnos Paşa Camii ve Külliyesi ile Saat Kulesi öne çıkar. Kırsal mahallelerinde tarım ve hayvancılık faaliyetleri devam ederken ilçe merkezi, müze niteliğindeki yapıları ve meydanlarıyla ziyaretçilere kentin çok katmanlı geçmişini inceleme olanağı sunar. Geleneksel zanaatların ve yöresel mutfak kültürünün de canlı kaldığı ilçe, Balıkesir tarihini anlamak için ana başlangıç noktasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zağnos Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fatih Sultan Mehmet'in vezirlerinden Zağnos Paşa tarafından 1461 yılında yaptırılan külliye, cami, türbe ve hamam birimlerinden oluşur. Kurtuluş Savaşı döneminde önemli tarihi hitaplara sahne olan mabet, Balıkesir'in simge yapılarındandır.",
+      "gorsel_arama_terimi": "Zağnos Paşa Camii Balıkesir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Balıkesir Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1827 yılında Giritli Mehmed Paşa tarafından yaptırılan ve deprem sonrası 1901'de bugünkü görünümüne kavuşan kule, kesme taş mimarisi ve dört yöne bakan saat kadranlarıyla kentin köklü siluetini temsil eder.",
+      "gorsel_arama_terimi": "Balıkesir Saat Kulesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuvâ-yi Milliye Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "1840 yılında belediye binası olarak inşa edilen ve milli mücadele yıllarında karargah olarak hizmet veren tarihi taş konak, bölgenin bağımsızlık mücadelesine dair belge, fotoğraf ve etnografik eserleri barındırır.",
+      "gorsel_arama_terimi": "Kuvayi Milliye Müzesi Balıkesir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Balıkesir Paşa Hamamı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Zağnos Paşa Külliyesi'nin ayrılmaz bir parçası olan tarihi çifte hamam, klasik Osmanlı hamam mimarisinin kubbe ve kemer düzenini yansıtan taş ve tuğla örgülü anıtsal bir yapıdır.",
+      "gorsel_arama_terimi": "Zağnos Paşa Hamamı Balıkesir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Taze yağsız koyun veya inek peyniri, irmik, şeker ve yumurta sarısının bakır tencerelerde ağır ateşte pişirilmesiyle hazırlanan köklü bir tatlıdır."
+    },
+    {
+      "ad": "Balıkesir Kaymaklısı",
+      "aciklama": "İnce açılmış yufkaların fırınlanıp arasına manda kaymağı konularak şerbetle buluşturulmasıyla yapılan hafif ve gevrek bir geleneksel tatlıdır."
+    },
+    {
+      "ad": "Balıkesir Tiridi",
+      "aciklama": "Tandır veya pide parçalarının kemik suyuyla ıslatılıp üzerine didilmiş dana eti, kimyon, yoğurt ve kızdırılmış tereyağı dökülerek servis edilen et yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman hava şartlarıyla tarihi sokakları ve açık alanları yürüyerek gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İlçe, kentin ana karayolu ve demiryolu ulaşım merkezidir; şehirlerarası otobüs terminali ve tren istasyonundan şehir içi dolmuşlarla kolayca ulaşılır.",
+    "kulturel_ipucu": "Zağnos Paşa Meydanı ve çevresindeki tarihi sokaklarda gezerken geleneksel helvacılar ve bakırcılar çarşısını adımlayarak zanaat geçmişine tanıklık edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Zağnos Paşa Camii Balıkesir",
+    "Balıkesir Saat Kulesi",
+    "Kuvayi Milliye Müzesi Balıkesir"
+  ]
+}

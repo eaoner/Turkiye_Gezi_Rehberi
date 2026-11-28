@@ -1,0 +1,56 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Gömeç",
+  "ilce_slug": "gomec",
+  "ilce_qid": "Q2598762",
+  "spot": "Edremit Körfezi kıyısında asırlık zeytin ağaçları, rüzgâr değirmenleri ve sahil şeridiyle öne çıkan sakin bir Ege ilçesi.",
+  "genel_bakis": "Gömeç, Balıkesir'in Ege Denizi kıyısında, Edremit Körfezi'nin güney ucunda yer alan sakin bir sahil ve tarım ilçesidir. Tarih boyunca zeytincilik kültürüyle şekillenen ilçe, Madra Dağları'nın batı eteklerinden denize doğru uzanan verimli bir ova üzerinde kuruludur. Kıyı şeridinde uzanan koyları ve balıkçı barınakları, ilçenin denizle kurduğu köklü bağı yansıtır.\n\nİlçenin kırsal mahalleleri taş mimarisi, geleneksel zeytinyağı değirmenleri ve dingin köy yaşamıyla dikkat çeker. Gömeç kıyılarında deniz esintisiyle serinleyen geniş zeytinlikler, bölgenin temel ekonomik ve kültürel omurgasını oluşturur. Ayvalık ile Burhaniye arasında uzanan konumu sayesinde ilçe, hem sakin bir dinlenme rotası hem de Kuzey Ege'nin zeytin mirasını keşfetmek için elverişli bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Atatürk Kayaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Madra Dağları yamacında yer alan ve gün batımında Mustafa Kemal Atatürk'ün silüetini andıran doğal kaya oluşumu, ilçenin en bilinen simgelerinden biridir.",
+      "gorsel_arama_terimi": "Gomec Ataturk Kayalari",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karaağaç Sahili",
+      "kategori": "Doğal Alan",
+      "aciklama": "Edremit Körfezi'ne bakan geniş kumsalı ve sığ deniziyle öne çıkan sahil şeridi, yürüyüş ve kıyı dinlenmesi için tercih edilen doğal bir alandır.",
+      "gorsel_arama_terimi": "Karaagac Gomec sahil",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gömeç Tarihi Yel Değirmeni",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine yakın tepede yer alan ve geçmişte bölgenin tahıl ile rüzgâr gücü kullanımını temsil eden taş yapılı tarihi yel değirmenidir.",
+      "gorsel_arama_terimi": "Gomec yel degirmeni",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gömeç Zeytinyağı",
+      "aciklama": "Kuzey Ege ve Ayvalık tipi zeytinlerden soğuk sıkım yöntemiyle elde edilen, düşük asit oranına ve yoğun meyvemsi aromaya sahip tescilli zeytinyağı."
+    },
+    {
+      "ad": "Zeytinyağlı Deniz Börülcesi",
+      "aciklama": "Körfez kıyılarındaki tuzlu bataklık alanlardan toplanan deniz börülcesinin haşlanıp sarımsak ve zeytinyağı ile harmanlanmasıyla sunulan geleneksel meze."
+    },
+    {
+      "ad": "Kırma Yeşil Zeytin",
+      "aciklama": "Sonbahar başında hasat edilen yerli zeytinlerin taşla kırılarak yalnızca kaya tuzu ve suyla tatlandırılmasıyla hazırlanan kahvaltılık lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları kır yürüyüşleri ve doğa gözlemi için, eylül ve ekim ayları ise zeytin hasadı dönemine tanıklık etmek için en uygun zamandır.",
+    "ulasim_notu": "Çanakkale-İzmir karayolu (D550) doğrudan ilçe merkezinden geçmektedir; Ayvalık ve Edremit yönünden düzenli toplu taşıma araçları çalışır.",
+    "kulturel_ipucu": "Sonbaharda başlayan zeytin hasadı sırasında geleneksel taş baskı zeytinyağı işliklerini ve köy pazarlarındaki yöresel ürünleri inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Gomec Ataturk Kayalari",
+    "Gomec Balikesir zeytinlikler",
+    "Karaagac Gomec"
+  ]
+}

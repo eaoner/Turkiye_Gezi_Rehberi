@@ -1,0 +1,52 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Savaştepe",
+  "ilce_slug": "savastepe",
+  "ilce_qid": "Q2384358",
+  "spot": "Balıkesir ile Manisa sınırında yükselen Savaştepe, geleneksel peynircilik mirası, meşe ormanları ve Cumhuriyet dönemi eğitim tarihiyle öne çıkan bir kırsal duraktır.",
+  "genel_bakis": "Balıkesir il merkezinin güneyinde, Madra Dağı etekleri ile Yunt Dağları arasındaki engebeli havzada konumlanan Savaştepe, tarihi kökleri Karesi Beyliği ve Osmanlı tahrir kayıtlarına kadar uzanan bir yerleşimdir. Milli Mücadele döneminde sergilediği direniş nedeniyle Cumhuriyet devrinde Savaştepe adını alan ilçe, tarım ve hayvancılığa dayalı sakin kırsal yapısını günümüze kadar korumuştur.\n\nİlçe toprakları meşe ve çam ormanlarıyla kaplı tepeler, verimli vadi tabanları ve yayla dokusuyla çevrilidir. Köy Enstitüleri döneminden kalan Savaştepe Köy Enstitüsü binaları cumhuriyetin eğitim mirasını yaşatırken; geleneksel yöntemlerle üretilen Savaştepe kelle peyniri yörenin kadim hayvancılık kültürünün en belirgin simgesi olarak varlığını sürdürür.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Savaştepe Köy Enstitüsü Yerleşkesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1940 yılında kurulan yerleşke, Cumhuriyet dönemi kırsal kalkınma ve mimari anlayışını yansıtan taş derslikleri, atölye binaları ve ağaçlıklı bahçesiyle ilçenin simge kültür mirasıdır.",
+      "gorsel_arama_terimi": "Savaştepe Köy Enstitüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çamurlu Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede çam ağaçları ve yeşil sırtlarla çevrili gölet havzası, doğa yürüyüşleri, olta balıkçılığı ve açık hava dinlenmesi için uygun bir ortam sunar.",
+      "gorsel_arama_terimi": "Savaştepe Çamurlu Göleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarıbeyler Kaya Mezarları ve Yerleşimi",
+      "kategori": "Antik Kent",
+      "aciklama": "Sarıbeyler Mahallesi civarında yer alan ve antik dönem kaya işçiliğini barındıran kaya mezarları ile yüzey buluntuları, yörenin erken çağlardaki iskân tarihine ışık tutar.",
+      "gorsel_arama_terimi": "Savaştepe Sarıbeyler",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Savaştepe Kelle Peyniri",
+      "aciklama": "Koyun ve keçi sütlerinin harmanlanmasıyla geleneksel usulde mayalanıp dinlendirilen, gözenekli yapısı ve tuz oranıyla bilinen tescilli sert peynirdir."
+    },
+    {
+      "ad": "Savaştepe Höşmerimi",
+      "aciklama": "Taze yağlı koyun peyniri, irmik, un ve şeker karışımının ağır ateşte kıvam alana dek kavrulmasıyla hazırlanan yöresel bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğanın canlandığı ve orman içi yürüyüşlerin elverişli olduğu nisan-haziran ile sonbahar renklerinin görüldüğü eylül-ekim aylarıdır.",
+    "ulasim_notu": "Balıkesir il merkezine yaklaşık 45 kilometre mesafede yer alan ilçeye Balıkesir-Soma karayolu üzerinden minibüs ve otobüs seferleriyle ulaşılır.",
+    "kulturel_ipucu": "Haftalık köy pazarında yerel üreticilerin sunduğu ev yapımı süt ürünleri, sepet peynirleri ve dağ kekiği yöre kültürünü yakından tanıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Savaştepe Köy Enstitüsü",
+    "Savaştepe Balıkesir",
+    "Savaştepe Çamurlu Göleti"
+  ]
+}

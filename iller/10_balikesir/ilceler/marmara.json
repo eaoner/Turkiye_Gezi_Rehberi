@@ -1,0 +1,64 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Marmara",
+  "ilce_slug": "marmara",
+  "ilce_qid": "Q957486",
+  "spot": "Marmara Denizi'nin güneybatısında yükselen ada ilçesi, binlerce yıllık antik mermer ocakları, çınar gölgeli kıyı köyleri ve zeytinliklerle çevrili koylarıyla köklü bir denizcilik mirası sunar.",
+  "genel_bakis": "Marmara Denizi'nin en büyük adası olan Marmara Adası ile çevresindeki Avşa, Paşalimanı ve Ekinlik adalarından oluşan ilçe, antik çağlardan bu yana Akdeniz havzasının en önemli beyaz mermer üretim merkezlerinden biridir. Adını Yunanca mermer anlamına gelen marmaros sözcüğünden alan coğrafya, Roma ve Bizans dönemlerinde sarayların, tapınakların ve anıtların inşasında kullanılan nitelikli taşlarıyla tarihe geçmiştir. Karasal topoğrafyası sarp tepeler, zeytinlikler ve kızılçam koruluklarıyla biçimlenen ada, sakin balıkçı limanları ve taş mimarisiyle Marmara'nın kendine has ada kültürünü yaşatır.\n\nİlçe genelinde yer alan Saraylar beldesindeki açık hava mermer müzesi, binlerce yıllık taş işçiliği ve taş ocakçılığı geleneğini doğrudan sahada belgeler. Adanın Çınarlı, Gündoğdu, Topağaç ve Asmalı gibi köyleri, geleneksel zeytincilik, bağcılık ve kıyı balıkçılığı pratiklerini günümüze taşır. Mavi ile yeşilin buluştuğu sakin koylar, berrak deniz ve tarih boyunca farklı medeniyetlerin iz bıraktığı kültürel doku, ilçeyi Marmara Bölgesi'nin özgün deniz rotalarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Saraylar Açık Hava Mermer Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Antik Roma ve Bizans dönemlerinden günümüze uzanan taş işçiliği mirasını yansıtan açık hava sergi alanı; lahitler, sütun başlıkları ve mermer bloklarla adanın binlerce yıllık ocakçılık geçmişini gözler önüne serer.",
+      "gorsel_arama_terimi": "Marmara Island Saraylar marble",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çınarlı Köyü",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Asırlık ulu çınarların gölgelediği meydanı, geleneksel balıkçı barınağı ve taş iskeleleriyle tanınan köy, adanın kıyı mimarisini ve sakin ada yaşamını yansıtan başlıca yerleşimlerdendir.",
+      "gorsel_arama_terimi": "Marmara Adasi Cinarli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Nato Tepe ve Seyir Noktası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Adanın yüksek sırtlarında konumlanan tepe, Marmara Denizi'nin açık sularını, çevre adaları ve güneydeki Kapıdağ Yarımadası kıyılarını panoramik bir açıyla izleme imkanı sunar.",
+      "gorsel_arama_terimi": "Marmara Adasi Radar Tepesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Manastır Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Zeytin ağaçları ve makiliklerle çevrili korunaklı yapısıyla dikkat çeken koy, sığ ve berrak deniziyle ada kıyılarının doğal peyzaj karakterini yansıtır.",
+      "gorsel_arama_terimi": "Marmara Adasi Manastir Koyu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Marmara Ada Zeytini ve Zeytinyağı",
+      "aciklama": "Adanın mikro klima özellikleri taşıyan yamaçlarında yetişen zeytinlerden elde edilen, düşük asit oranına ve yoğun aromaya sahip zeytinyağı ile salamura sofralık zeytinler."
+    },
+    {
+      "ad": "Ada Kekiği ve Adaçayı",
+      "aciklama": "Adanın mermer zeminli dağlık sırtlarında kendiliğinden yetişen, kurutularak tüketilen ve yöreye özgü keskin kokusuyla bilinen yabani ada kekiği ile yayla çayı."
+    },
+    {
+      "ad": "Marmara İncir Reçeli",
+      "aciklama": "Ada köylerindeki bahçelerde yetiştirilen taze incirlerin geleneksel yöntemlerle kaynatılmasıyla hazırlanan, koyu kıvamlı ve doğal tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası deniz ve doğa gezileri için en elverişli dönemdir; bahar aylarında ise adanın yürüyüş parkurları sakin bir seyir deneyimi sağlar.",
+    "ulasim_notu": "İlçeye Tekirdağ, Erdek ve İstanbul üzerinden kalkan düzenli arabalı vapur ve deniz otobüsü seferleriyle deniz yolu üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "Antik dönemden kalan taş ocaklarının izlerini taşıyan Saraylar beldesinde taş ustalarının çalışmalarını izlemek ve ada köylerinde taze deniz ürünleri ile zeytincilik kültürünü tanımak önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Marmara Island Balikesir",
+    "Saraylar Marmara Adasi",
+    "Marmara Adasi Cinarli koyu",
+    "Avsa Island Balikesir"
+  ]
+}

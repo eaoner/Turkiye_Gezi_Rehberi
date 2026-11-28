@@ -1,0 +1,51 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Manyas",
+  "ilce_slug": "manyas",
+  "ilce_qid": "Q2473795",
+  "spot": "Manyas Gölü kıyısındaki sulak alan ekosistemi, zengin kuş göç yolları ve köklü süt ürünleri geleneğiyle öne çıkan dingin bir Güney Marmara ilçesi.",
+  "genel_bakis": "Manyas, Balıkesir'in kuzeyinde, Manyas Gölü'nün güney ve batı kıyılarını çevreleyen verimli tarım havzasında yer alır. İlçe, antik çağlardan bu yana tarımsal zenginliği ve stratejik göl havzası konumuyla yerleşim görmüştür. Evliya Çelebi'nin Seyahatnâme'sinde de verimli toprakları ve göl bereketiyle anılan ilçe, günümüzde özellikle Manyas Çayı ve göl ekosisteminin biçimlendirdiği sulak alanlarıyla tanınır.\n\nİlçenin en belirgin kimliğini doğa gözlemi ve mandıracılık kültürü oluşturur. Kuş göç rotaları üzerinde bulunan göl çevresi ve kıyı sazlıkları, yüzlerce su kuşu türüne ev sahipliği yapar. Düz ovalarında sürdürülen geleneksel hayvancılık sayesinde elde edilen süt, Manyas kelle peyniri başta olmak üzere bölgeye özgü süt ürünleri üretimini ilçenin temel iktisadi ve kültürel öğelerinden biri kılmıştır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Manyas Kuş Gölü Kıyı Şeridi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Manyas Gölü'nün güney kıyıları boyunca uzanan sazlık alanlar ve taşkın ormanı kalıntıları, göç mevsiminde tepeli pelikan, karabatak ve balıkçıl türlerinin beslenme ve dinlenme sahasıdır.",
+      "gorsel_arama_terimi": "Manyas Golu",
+      "wikidata_qid": "Q272605"
+    },
+    {
+      "ad": "Kızık Köyü Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Manyas ilçe merkezine yakın mesafede yer alan kaplıca alanı, çevredeki jeotermal su çıkışları ve doğal dinlenme alanlarıyla bölgenin geleneksel şifalı su noktaları arasında bulunur.",
+      "gorsel_arama_terimi": "Manyas Kizik Kaplicalari",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Manyas Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Manyas Çayı üzerine kurulu baraj gölü çevresi, meşe ormanları ve vadi manzaralarıyla doğa yürüyüşü ve kıyı gözlemi için sakin rotalar sunar.",
+      "gorsel_arama_terimi": "Manyas Baraji",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Manyas Kelle Peyniri",
+      "aciklama": "Koyun ve inek sütünün karışımıyla geleneksel yöntemlerle mayalanıp gözenekli yapısıyla olgunlaştırılan, hafif tuzlu ve sert yapılı coğrafi işaretli peynir."
+    },
+    {
+      "ad": "Manyas Loru",
+      "aciklama": "Kelle peyniri yapımında ayrılan peynir altı suyundan üretilen, kahvaltılarda ve hamur işlerinde kullanılan az tuzlu, taze süt kokulu lor."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları; göçmen kuşların geçiş dönemleri ile göl çevresindeki doğal hareketliliği gözlemlemek için en uygun zamandır.",
+    "ulasim_notu": "Balıkesir il merkezine yaklaşık 70 km, Bandırma'ya ise 45 km mesafededir. Karayolu üzerinden düzenli ilçe dolmuşları ve özel araçla kolayca erişilebilir.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında köylerden getirilen taze kelle peyniri ve süt ürünlerinin tadımını yapabilir, göl kıyısında doğa gözlemi yaparken dürbün bulundurabilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Manyas Golu",
+    "Manyas Baraji"
+  ]
+}

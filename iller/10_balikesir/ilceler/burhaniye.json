@@ -1,0 +1,64 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Burhaniye",
+  "ilce_slug": "burhaniye",
+  "ilce_qid": "Q2329262",
+  "spot": "Edremit Körfezi'nin güney kıyısında uzanan Burhaniye, binlerce yıllık zeytin kültürü, köklü İskele Limanı ve Madra Dağı eteklerindeki antik mirasıyla öne çıkar.",
+  "genel_bakis": "Edremit Körfezi ile Madra Dağları arasında verimli bir ovaya kurulan Burhaniye, antik çağlardan bu yana kesintisiz yerleşime sahne olmuş önemli bir Kuzey Ege merkezidir. Adını Sultan II. Abdülhamid'in şehzadesi Burhanettin Efendi'den alan ilçe, geniş zeytinlikleri ve taş mimarili geleneksel dokusuyla bölgenin tarımsal ve kültürel kimliğini yansıtır.\n\nİlçenin sahil kesiminde yer alan Ören mevkisi, antik Adramytteion kentinin kalıntıları üzerine kurulu olup asırlık palamut meşeleriyle kaplıdır. İskele bölgesi balıkçılık geleneğini yaşatırken, iç kısımlarda yer alan kırsal mahalleler zeytinyağı üretimi ve geleneksel köy mimarisiyle Ege kırsal yaşamının sürekliliğini temsil eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Adramytteion Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Ören Mahallesi sınırlarında yer alan ve kökeni MÖ 6. yüzyıla kadar uzanan antik liman kentidir. Edremit Körfezi'ne adını veren yerleşimden günümüze ulaşan liman mendireği kalıntıları ve arkeolojik tabakalar kıyı hattında izlenebilir.",
+      "gorsel_arama_terimi": "Adramytteion Burhaniye Oren",
+      "wikidata_qid": "Q366367"
+    },
+    {
+      "ad": "Burhaniye Kuvâ-yi Milliye Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Milli Mücadele döneminde Kuzey Ege savunmasının örgütlenmesinde rol oynayan tarihi belediye binasında hizmet vermektedir. Müzede döneme ait tarihi belgeler, fotoğraflar ve yöresel etnografik eserler sergilenir.",
+      "gorsel_arama_terimi": "Burhaniye Kuvayi Milliye Muzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Burhaniye İskele Limanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel balıkçı teknelerine ev sahipliği yapan liman, sahil boyunca uzanan yürüyüş yolu ve taş dokusuyla ilçenin deniz kültürünü yansıtan en canlı noktalarındandır.",
+      "gorsel_arama_terimi": "Burhaniye Iskele Limani",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şahinler Köyü Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şahinler köyünde yer alan 19. yüzyıl yapısı cami, iç duvarlarını süsleyen geç Osmanlı dönemi kalemişi manzara ve bitki motifli freskleriyle bölgedeki kırsal dini mimarinin özgün örneklerindendir.",
+      "gorsel_arama_terimi": "Sahinler Koyu Camii Burhaniye",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Burhaniye Zeytinyağı",
+      "aciklama": "Madra Dağı yamaçlarında yetiştirilen Ayvalık tipi zeytinlerden soğuk sıkım yöntemiyle elde edilen, düşük asit oranına sahip tescilli zeytinyağıdır."
+    },
+    {
+      "ad": "Zeytinyağlı Şevketi Bostan",
+      "aciklama": "Doğadan toplanan şevketi bostan bitkisinin taze zeytinyağı, kuru soğan ve limon terbiyesiyle pişirildiği geleneksel bir Ege ot yemeğidir."
+    },
+    {
+      "ad": "Körfez Ahtapot Salatası",
+      "aciklama": "Edremit Körfezi'nden çıkarılan taze ahtapotların haşlanıp sızma zeytinyağı, sirke ve taze otlarla harmanlandığı yöresel bir deniz mahsulü lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları kırsal yürüyüşler ve arkeolojik alanlar için, sonbahar dönemi ise geleneksel zeytin hasadını deneyimlemek için en elverişli zamanlardır.",
+    "ulasim_notu": "İzmir-Çanakkale ana karayolu (D550) güzergahında bulunan ilçeye kara yoluyla ve yakın konumdaki Balıkesir Koca Seyit Havalimanı üzerinden rahatça ulaşılabilir.",
+    "kulturel_ipucu": "İlçe genelinde asırlık zeytin hasadı kültürü derin köklere sahiptir; sonbahar aylarında kırsal mahallelerde geleneksel yöntemlerle yapılan zeytinyağı sıkım süreçleri gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Burhaniye Oren sahil",
+    "Adramytteion Oren Burhaniye",
+    "Burhaniye Iskele Balikesir",
+    "Sahinler Camii Burhaniye"
+  ]
+}

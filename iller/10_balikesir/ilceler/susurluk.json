@@ -1,0 +1,51 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Susurluk",
+  "ilce_slug": "susurluk",
+  "ilce_qid": "Q49109198",
+  "spot": "Simav Çayı kıyısında verimli toprakları, köklü yol üstü mola geleneği, termal kaynakları ve meşhur lezzetleriyle öne çıkan Susurluk, Marmara ile Ege arasındaki stratejik geçiş noktasında yer alır.",
+  "genel_bakis": "Susurluk, Balıkesir'in kuzeydoğusunda, Simav Çayı'nın (antik adıyla Makestos) suladığı bereketli ovanın merkezinde konumlanır. Marmara Bölgesi'ni Ege'ye bağlayan ana kara yolu ve demir yolu akslarının kesişim noktasında bulunması, ilçeyi tarih boyunca önemli bir konaklama ve geçiş güzergâhı kılmıştır. Antik dönemlerden günümüze uzanan yerleşim izleri, bölgenin tarımsal zenginliği ve su kaynaklarıyla birleşerek ilçenin kimliğini şekillendirmiştir.\n\nİlçe coğrafyası, zengin tarım arazilerinin yanı sıra Çataldağ ormanlık alanı ve şifalı yer altı su kaynaklarına ev sahipliği yapar. Kepekler Kaplıcası gibi termal alanlar sağlık turizmi açısından değer taşırken, Simav Çayı çevresi doğa yürüyüşleri için ferah dinlenme noktaları sunar. Kendine has köpüklü ayranı ve özel ekmeğinde yapılan tostuyla Türkiye genelinde bir gastronomi simgesi haline gelen Susurluk, hem lezzet hem de kültür duraklarıyla ziyaretçilerini ağırlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Simav Çayı ve Tarihi Değirmen Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Antik çağda Makestos adıyla bilinen ve ilçeyi boydan boya kat eden Simav Çayı, zengin bitki örtüsü ve söğüt ağaçlarıyla çevrili kıyı bandıyla sakin bir doğa alanı oluşturur.",
+      "gorsel_arama_terimi": "Simav Cayi Susurluk Balikesir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kepekler Kaplıcası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ilıcaboğazı köyü yakınlarında yer alan ve zengin mineral yapısına sahip sıcak sularıyla bilinen kaplıca alanı, bölgenin önemli termal turizm merkezlerindendir.",
+      "gorsel_arama_terimi": "Kepekler Kaplicasi Susurluk",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çataldağ Ormanları ve Mesire Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Susurluk ile Mustafakemalpaşa sınırında yükselen Çataldağ mevkii, meşe ve çam ormanlarıyla kaplı yürüyüş parkurları ve zengin yaban hayatıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Cataldag Susurluk Balikesir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Susurluk Tostu",
+      "aciklama": "Özel mayalı köy ekmeği arasına yörenin yağlı kelle peyniri konularak çift taraflı döküm ızgarada dışına tereyağı sürülerek pişirilen coğrafi tescilli lezzet."
+    },
+    {
+      "ad": "Susurluk Ayranı",
+      "aciklama": "Bölgenin taze yoğurdundan hazırlanan ve özel kepçeli devirdaim sistemiyle yoğun köpük kazandırılarak soğuk sunulan geleneksel içecek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları ılık iklimi, yeşeren ova manzaraları ve termal kaynaklardan yararlanmak için en ideal dönemdir.",
+    "ulasim_notu": "İstanbul-İzmir ve Bursa-Balıkesir kara yolu üzerinde yer alan ilçeye düzenli otobüs seferleri ve demir yolu hattı ile kolayca ulaşılır.",
+    "kulturel_ipucu": "Yol boyu dizilen mola istasyonlarında dinlenirken fırından yeni çıkmış taze köy ekmeği ve mandıra peyniri çeşitlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Simav Cayi Susurluk",
+    "Susurluk Balikesir"
+  ]
+}

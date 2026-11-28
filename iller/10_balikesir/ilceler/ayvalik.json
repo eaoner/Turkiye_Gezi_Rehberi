@@ -1,0 +1,64 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Ayvalık",
+  "ilce_slug": "ayvalik",
+  "ilce_qid": "Q2438701",
+  "spot": "Ege kıyısında neoklasik taş mimarisi, zeytinlikleri ve adalarıyla öne çıkan tarihi bir liman kenti.",
+  "genel_bakis": "Kuzey Ege kıyılarında konumlanan Ayvalık, köklü denizcilik ve zeytincilik geçmişiyle harmanlanmış zengin bir mimari dokuya sahiptir. On dokuzuncu yüzyıldan günümüze ulaşan sarımsak taşından inşa edilmiş neoklasik evleri, dar sokakları ve anıtsal dini yapıları ilçenin ayırt edici kentsel kimliğini meydana getirir. Kıyı boyunca sıralanan irili ufaklı adalar deniz ekosistemini ve doğal peyzajı zenginleştirirken, koruma altındaki tabiat parkı sınırları kara ve deniz yaşamını güvenceye alır.\n\nTarih boyunca önemli bir ticaret ve zeytinyağı üretim merkezi olan yerleşim, kültürel mirasın izlerini sokak dokusunda ve taş yapılarında taşır. Alibey Adası başta olmak üzere kıyı yerleşimlerindeki tarihi doku, zeytin tarımı ve geleneksel Ege mutfağıyla birleşerek ilçeyi kültürel ve coğrafi açıdan bütüncül bir çekim merkezine dönüştürür. Çam ormanları ile zeytin ağaçlarının çevrelediği tepeler, Ege Denizi'ne uzanan panoramik seyir noktaları sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Taksiyarhis Anıt Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "On dokuzuncu yüzyıl neoklasik mimarisinin karakteristik örneklerinden olan yapı, sarımsak taşı işçiliği, kabartmaları ve iç mekan süslemeleriyle bölgenin kültürel geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Taksiyarhis Kilisesi Ayvalik",
+      "wikidata_qid": "Q25460598"
+    },
+    {
+      "ad": "Cunda (Alibey) Adası Tarihi Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Arnavut kaldırımlı sokakları çevreleyen neoklasik taş evler, tarihi manastır kalıntıları ve geleneksel mimari doku Ege adaları kültürünün önemli bir kesitini sergiler.",
+      "gorsel_arama_terimi": "Cunda Alibey Island",
+      "wikidata_qid": "Q737890"
+    },
+    {
+      "ad": "Şeytan Sofrası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Eski bir lav birikintisi üzerindeki kayalık tepe, Ayvalık adaları ile Ege Denizi'ni içine alan geniş panoramik bakış açısıyla öne çıkan doğal bir seyir terasıdır.",
+      "gorsel_arama_terimi": "Seytan Sofrasi Ayvalik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ayvalık Adaları Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çok sayıda ada ve adacığı içine alan tabiat parkı, zengin denizel biyoçeşitliliği, Akdeniz maki toplulukları ve koruma altındaki kızılçam ormanlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Ayvalik Adalari Tabiat Parki",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ayvalık Tostu",
+      "aciklama": "Özel üretim kalın dilimli nohut mayalı ekmek arasına peynir ve kasap sucuğu gibi yerel malzemeler eklenerek preslenen tescilli lezzet."
+    },
+    {
+      "ad": "Zeytinyağlı Ege Otları",
+      "aciklama": "Deniz börülcesi, radika ve şevketibostan gibi yabani otların haşlanıp yöresel zeytinyağı ve limon sosuyla harmanlanmasıyla hazırlanan geleneksel tabaklar."
+    },
+    {
+      "ad": "Höşmerim Tatlısı",
+      "aciklama": "Taze tuzsuz peynir, irmik, şeker ve yumurta sarısının kısık ateşte pişirilmesiyle yapılan yöreye özgü köklü bir tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları ılıman iklimi ve sakin atmosferiyle tarihi sokakları ve doğayı keşfetmek için oldukça elverişlidir.",
+    "ulasim_notu": "İlçeye kara yolu bağlantısıyla doğrudan veya Balıkesir Koca Seyit Havalimanı üzerinden kara yolu aktarmasıyla ulaşılabilir.",
+    "kulturel_ipucu": "Sarımsak taşından inşa edilmiş tarihi konutların ahşap kepenkleri ve kapı tokmakları geleneksel taş işçiliğinin inceliklerini yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Ayvalik Cunda",
+    "Taksiyarhis Ayvalik",
+    "Seytan Sofrasi",
+    "Ayvalik historical houses"
+  ]
+}

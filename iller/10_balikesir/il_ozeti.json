@@ -1,0 +1,87 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "il_slug": "balikesir",
+  "il_qid": "Q47117",
+  "bolge": "Marmara",
+  "kapak_baslik": "İki Denizin Kıyısında Antik Miras ve Doğa",
+  "kapak_alt_baslik": "Marmara ile Ege'nin buluştuğu topraklarda Kazdağları'nın oksijeni, zeytin ağaçları ve köklü tarih",
+  "kapak_gorsel_sorgulari": [
+    "Kazdağı Millî Parkı",
+    "Ayvalık Cunda Taksiyarhis",
+    "Kyzikos Antik Kenti",
+    "Zağnos Paşa Camii Balıkesir"
+  ],
+  "editoryal_giris": "Balıkesir, kuzeyde Marmara Denizi'nin dingin kıyıları ile batıda Ege Denizi'nin berrak sularını aynı coğrafyada buluşturan ender illerdendir. Antik çağlarda Misya olarak adlandırılan bu köklü yerleşim alanı; Edremit Körfezi boyunca uzanan asırlık zeytinlikleri, Kazdağları'nın zengin biyolojik çeşitliliği ve Kapıdağ Yarımadası'nın engebeli kıyı şeridiyle zengin bir coğrafi karaktere sahiptir. Daskyleion ve Kyzikos gibi antik merkezlerden Zağnos Paşa Camii gibi anıtsal Osmanlı yapılarına uzanan tarihsel birikim, kentin katmanlı kültürel dokusunu gözler önüne serer.\n\nİlin kıyı şeridinde yer alan Ayvalık, Cunda Adası ve Erdek gibi tarihi liman kasabaları; neoklasik taş mimarisi, manastır kalıntıları ve denizcilik geleneğiyle öne çıkar. İç kesimlerde ise Manyas Gölü Kuşcenneti Millî Parkı'nın sulak alan ekosistemi ve verimli tarım havzaları kentin kırsal dinamizmini canlı tutar. Hem denizel hem karasal ekosistemlerin bir arada deneyimlendiği Balıkesir, doğa gözlemcileri ve tarih meraklıları için bütüncül bir seyahat rotası sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Hem Marmara hem Ege Denizi'ne kıyısı olan ilde kıyı kesimlerinde Akdeniz iklimi, iç kısımlarda ise karasal etkiler görülür. Kazdağları ve Kapıdağ Yarımadası engebeli yapıyı belirler.",
+    "en_iyi_mevsim": "Doğa yürüyüşleri, antik alan gezileri ve kıyı şeridi keşifleri için en uygun dönem mayıs-haziran ile eylül-ekim aylarıdır.",
+    "ulasim_mantigi": "İç kesimler ile kıyı ilçeleri arasında geniş karayolu ağı bulunur; Marmara adalarına deniz otobüsü ve feribot seferleriyle, körfez hattına ise havayoluyla ulaşım sağlanır.",
+    "one_cikan_kimlik": [
+      "Kazdağları ve endemik doğa",
+      "Antik Misya ve liman kentleri",
+      "Zeytincilik ve kıyı mimarisi",
+      "Sulak alanlar ve adalar"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Manyas Kuşcenneti",
+      "duraklar": [
+        "Zağnos Paşa Camii",
+        "Kuşcenneti Millî Parkı",
+        "Daskyleion Antik Kenti"
+      ],
+      "aciklama": "Günün ilk bölümünde şehir merkezindeki Zağnos Paşa Külliyesi incelenir. Ardından kuzeye doğru ilerlenerek Manyas Gölü kıyısındaki Kuşcenneti Millî Parkı'nda göçmen kuşların yaşam alanı ve sulak alan ekolojisi gözlemlenir. Gün, Bandırma sınırlarında yer alan ve Pers satraplık merkezi olarak bilinen Daskyleion Antik Kenti kalıntılarının gezilmesiyle tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kapıdağ Yarımadası ve Antik Kyzikos",
+      "duraklar": [
+        "Kyzikos Antik Kenti",
+        "Hadrianus Tapınağı Kalıntıları",
+        "Erdek Sahil Şeridi"
+      ],
+      "aciklama": "Erdek kıstağında bulunan antik dönemin önemli liman kenti Kyzikos ve devasa Hadrianus Tapınağı mimari parçaları incelenir. Sonrasında Kapıdağ Yarımadası'nın granit yamaçları, meşe ormanları ve kıyı köyleri boyunca devam eden rota Erdek kıyılarında noktalanır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Körfez, Kazdağları ve Ayvalık Taş Dokusu",
+      "duraklar": [
+        "Hasanboğuldu ve Sütüven Şelalesi",
+        "Antandros Antik Kenti",
+        "Taksiyarhis Anıt Müzesi",
+        "Şeytan Sofrası"
+      ],
+      "aciklama": "Kazdağı Millî Parkı eteklerindeki Sütüven Şelalesi ve kanyon çevresindeki bitki örtüsü incelendikten sonra Altınoluk'taki Antandros mozaikleri ziyaret edilir. Öğleden sonra Ayvalık ve Cunda Adası'ndaki neoklasik taş yapılar ile Taksiyarhis Anıt Müzesi gezilip Şeytan Sofrası'ndan adalar manzarası izlenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Tuzsuz taze teltel peynir, irmik, un, sarı yumurta ve şekerin ağır ateşte pişirilmesiyle hazırlanan geleneksel bir tatlıdır."
+    },
+    {
+      "ad": "Balıkesir Kaymaklısı",
+      "aciklama": "İnce açılmış hamur katları arasına manda kaymağı yerleştirilerek şerbetle buluşturulan tescilli bir lezzettir."
+    },
+    {
+      "ad": "Susurluk Ayranı ve Tostu",
+      "aciklama": "Doğal mayalı yoğurdun özel yöntemle köpürtülmesiyle yapılan ayran ile yerel mihaliç peyniriyle hazırlanan ekmek üstü tostdur."
+    },
+    {
+      "ad": "Balıkesir Tiridi",
+      "aciklama": "Kızarmış pide parçalarının et suyuyla ıslatılıp üzerine didiklenmiş dana eti, sumaklı soğan ve baharat eklenerek sunulduğu yemektir."
+    },
+    {
+      "ad": "Bigadiç Güveci",
+      "aciklama": "Toprak güveç kaplarında taze kuzu eti ve sarımsağın odun fırınında saatlerce ağır ağır pişirilmesiyle yapılan yöresel yemektir."
+    },
+    {
+      "ad": "Zeytinyağlı Ege Otları",
+      "aciklama": "Edremit Körfezi zeytinyağı ile hazırlanan deniz börülcesi, hindiba, şevketibostan ve radika gibi taze kır otları haşlamasıdır."
+    }
+  ],
+  "editoryal_not": "Marmara adalarına ve Kapıdağ koylarına yapılacak geçişlerde mevsimsel vapur sefer saatleri önceden kontrol edilmelidir. Kazdağları ve milli park sahasında doğa yürüyüşü yaparken işaretli parkurların dışına çıkılmamalıdır."
+}

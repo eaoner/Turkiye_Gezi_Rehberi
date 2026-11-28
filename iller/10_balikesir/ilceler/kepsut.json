@@ -1,0 +1,53 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Kepsut",
+  "ilce_slug": "kepsut",
+  "ilce_qid": "Q2447988",
+  "spot": "Simav Çayı ve Değirmendere vadileriyle çevrili Kepsut, verimli ovaları, şeftali bahçeleri ve köklü Yörük kültürüyle öne çıkar.",
+  "genel_bakis": "Balıkesir'in doğusunda yer alan Kepsut, antik dönemden bu yana iç batı Anadolu ile Marmara havzası arasında doğal bir geçiş koridoru oluşturur. Tarihi kaynaklarda 'Cepsus' adıyla anılan yerleşim, bereketli Simav Çayı ve Değirmendere vadilerinin suladığı tarım arazileri, meşe ve çam ormanlarıyla kaplı dağlık yamaçlarıyla karakterize edilir. Yöre halkı arasında 'Vefalı Yurt' olarak da bilinen ilçe, tarımsal üretimi ve zengin kırsal mirasıyla sakin bir Anadolu coğrafyası sunar.\n\nİlçenin kırsal dokusunda geleneksel Yörük-Türkmen kültürü canlılığını korur. Yaylaları, mesire alanları, dere yatakları boyunca uzanan kanyon oluşumları ve köylerdeki taş mimari örnekleri doğa ile tarihin iç içe geçtiği bir peyzaj oluşturur. Yöresel tarım ürünleri, süt hayvancılığına dayalı mandıra geleneği ve yerel dokuma kültürü ilçenin ayırt edici zenginlikleri arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Değirmendere Kanyonu ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Simav Çayı'nın kollarından birinin oluşturduğu vadi boyunca uzanan Değirmendere, dik kayalık yamaçları, çınar ağaçları ve berrak su kaynaklarıyla doğal yürüyüş güzergahı oluşturur.",
+      "gorsel_arama_terimi": "Kepsut Değirmendere",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kepsut Tarihi Taş Köprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinden geçen akarsu üzerinde kesme taş işçiliğiyle inşa edilmiş olan tarihi köprü, Osmanlı dönemi ulaşım ağının Kepsut'taki somut mimari örneklerindendir.",
+      "gorsel_arama_terimi": "Kepsut tarihi köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bükdere Mağarası ve Kırsal Dokusu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kepsut'a bağlı Bükdere Mahallesi çevresinde bulunan doğal kalker mağarası ve çevresindeki Yörük yerleşim dokusu, karstik kayaçları ve geleneksel köy mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Kepsut Bükdere",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kepsut Şeftalisi",
+      "aciklama": "Simav Çayı vadisinin alüvyonlu topraklarında ve uygun mikroklimasında yetişen, aroması, iriliği ve sulu dokusuyla tanınan yöresel meyve."
+    },
+    {
+      "ad": "Kepsut Koyun Yoğurdu",
+      "aciklama": "İlçenin yayla ve köylerinde doğal otlaklarda beslenen koyunların sütünden geleneksel yöntemlerle mayalanan yoğun kıvamlı ve kaymaklı yoğurt."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Bahçelerin çiçek açtığı ilkbahar ayları ile meyve hasadının yapıldığı eylül ve ekim dönemi yöreyi gezmek için en uygun zamandır.",
+    "ulasim_notu": "Balıkesir il merkezine yaklaşık 30 kilometre mesafede bulunan Kepsut'a D230 karayolu üzerinden karayoluyla veya Dursunbey yönüne giden toplu taşıma seferleriyle ulaşılır.",
+    "kulturel_ipucu": "İlçe köylerinde sürdürülen Yörük dokuma geleneği, kilim motifleri ve ahşap kaşık oymacılığı yörenin el sanatları belleğini yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kepsut Simav Çayı",
+    "Kepsut Değirmendere",
+    "Kepsut vadisi",
+    "Kepsut doğası"
+  ]
+}

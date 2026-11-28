@@ -1,0 +1,63 @@
+{
+  "plaka": "10",
+  "il_adi": "Balıkesir",
+  "ilce_adi": "Sındırgı",
+  "ilce_slug": "sindirgi",
+  "ilce_qid": "Q2145356",
+  "spot": "Geleneksel Yağcıbedir halıları, zengin termal su kaynakları ve Çaygören Baraj Gölü çevresindeki çam ormanlarıyla öne çıkan Sındırgı, dağlık coğrafyasıyla sakin bir doğa rotası sunar.",
+  "genel_bakis": "Balıkesir'in güneydoğusunda, Simav Çayı havzası ile dağlık yükseltilerin buluştuğu noktada konumlanan Sındırgı, köklü Yörük kültürü ve geleneksel el sanatlarıyla şekillenmiş kadim bir yerleşimdir. Yüzyıllardır köylerde kök boyalı yün ipliklerle dokunan dünyaca ünlü Yağcıbedir halıları, ilçenin kültürel kimliğinin temel taşını oluşturur. Ormanlarla kaplı dağ silsileleri, temiz havası ve vadileri, yöreye dingin bir kır manzarası kazandırır.\n\nİlçe coğrafyası, zengin jeotermal kaynakları ve akarsu vadileri sayesinde hem doğa yürüyüşleri hem de kaplıca kültürü için önemli imkanlar barındırır. Çaygören Baraj Gölü ve çevresindeki çam ormanları su sporları ile açık hava rekreasyonuna zemin hazırlarken, Hisaralan bölgesindeki doğal sıcak su çıkışları yerel ekosisteme hayat verir. Sındırgı, zengin orman dokusu ve dingin kırsal yaşamıyla Marmara ile Ege geçiş kuşağının özgün duraklarındandır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çaygören Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Simav Çayı üzerinde kurulu baraj gölü, çevresini saran çam ormanları ve dingin su yüzeyiyle doğa yürüyüşü, olta balıkçılığı ve manzara seyri için elverişli bir açık hava alanıdır.",
+      "gorsel_arama_terimi": "Çaygören Barajı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hisaralan Kaplıca Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin doğusunda yer alan ve zengin mineralli jeotermal kaynaklarıyla bilinen saha, traverten oluşumları ve sıcak su kaynaklarıyla bölgenin köklü termal geleneğini yansıtır.",
+      "gorsel_arama_terimi": "Sındırgı Hisaralan kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yağcıbedir Halı Atölyeleri",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Asırlık Yörük motiflerinin ve doğal kök boyalı yün ipliklerin geleneksel tezgahlarda dokunduğu atölyeler, ilçenin tescilli el sanatı mirasını yakından tanıma fırsatı verir.",
+      "gorsel_arama_terimi": "Yağcıbedir halısı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kertil Çamlığı Mesire Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Sındırgı-Demirci yolu üzerindeki dağlık sırtta konumlanan çamlık saha, yüksek rakımı, temiz dağ havası ve geniş orman manzarasıyla yörenin başlıca mola noktalarındandır.",
+      "gorsel_arama_terimi": "Sındırgı Kertil",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sındırgı Güveci",
+      "aciklama": "Toprak çömleklerde kuzu eti, domates, sarımsak ve tereyağı ile taş fırında ağır ateşte pişirilen, etin kendi suyuyla yumuşadığı geleneksel fırın yemeğidir."
+    },
+    {
+      "ad": "Közlenmiş Yağcıbedir Biberi",
+      "aciklama": "İlçenin verimli topraklarında yetiştirilen etli kırmızı ve yeşil biberlerin meşe kömürü ateşinde közlenip zeytinyağı ve sarımsakla sunulduğu yöresel tat."
+    },
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Tuzsuz taze peynir, irmik, şeker ve yumurta sarısının bakır tencerelerde karıştırılarak pişirilmesiyle hazırlanan klasik Balıkesir tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; doğa yürüyüşleri, göl çevresi gezileri ve açık hava etkinlikleri için en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "Balıkesir il merkezine yaklaşık 60 kilometre uzaklıktaki ilçeye, merkezden kalkan düzenli minibüs seferleriyle veya D555 kara yolu üzerinden özel araçla ulaşılır.",
+    "kulturel_ipucu": "Dokuma atölyelerini gezerken Yağcıbedir halılarındaki nazar, hayat ağacı ve yıldız gibi simgelerin kültürel anlamları hakkında bilgi edinilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çaygören Barajı",
+    "Yağcıbedir halısı",
+    "Sındırgı Balıkesir"
+  ]
+}

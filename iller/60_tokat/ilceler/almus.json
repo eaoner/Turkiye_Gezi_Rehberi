@@ -1,0 +1,52 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "ilce_adi": "Almus",
+  "ilce_slug": "almus",
+  "ilce_qid": "Q49100552",
+  "spot": "Yeşilırmak havzasında yükselen baraj gölü, çam ormanlarıyla kaplı kıyı şeridi ve doğa yürüyüşü rotalarıyla Tokat'ın suyla buluştuğu dağlık coğrafyası.",
+  "genel_bakis": "Almus, Yeşilırmak'ın oluşturduğu derin vadi tabanında kurulan Almus Baraj Gölü etrafında şekillenmiş dağlık bir yerleşimdir. İlçe toprakları, Karadeniz ardı dağ silsilelerinin güney yamaçlarında yer alır ve çam, meşe ile kayın ormanlarıyla çevrilidir. Baraj gölünün su tutmasıyla birlikte oluşan kıvrımlı kıyılar, koylar ve adacıklar, yörenin iklimini çevre bozkır alanlara kıyasla daha ılıman hale getirmiştir.\n\nİlçenin geçmişi Yeşilırmak havzasındaki kadim yerleşim izleriyle iç içedir. Tufantepe ve çevresindeki arkeolojik buluntular bölgenin Tunç Çağı ve Demir Çağı'ndan itibaren iskân edildiğini göstermektedir. Günümüzde tatlı su balıkçılığı, yayla kültürü ve göl çevresindeki doğa aktiviteleriyle öne çıkan ilçe, doğa gözlemcileri ve açık hava meraklıları için sakin bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Almus Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yeşilırmak üzerine kurulu baraj gölü; çam ormanlarıyla çevrili fiyort benzeri koyları, adacıkları ve temiz su havzasıyla ilçenin merkezî doğa alanıdır. Kıyı boyunca yürüyüş ve olta balıkçılığı yapılır.",
+      "gorsel_arama_terimi": "Almus Baraj Gölü",
+      "wikidata_qid": "Q8080275"
+    },
+    {
+      "ad": "Tufantepe",
+      "kategori": "Antik Kent",
+      "aciklama": "Almus Baraj Gölü kıyısında yükselen yarımada üzerindeki tepe, yüzey araştırmalarında tespit edilen Erken Tunç Çağı ve Demir Çağı seramik kalıntılarıyla yörenin en eski yerleşim katmanlarına işaret eder.",
+      "gorsel_arama_terimi": "Almus Tufantepe Tokat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Almus Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dumanlı ve Mamu dağlarının yüksek eteklerinde uzanan yaylalar; zengin bitki örtüsü, serin su kaynakları ve geleneksel yaylacılık dokusuyla doğa yürüyüşü rotaları oluşturur.",
+      "gorsel_arama_terimi": "Almus yaylaları Tokat",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Almus Alabalığı",
+      "aciklama": "Almus Baraj Gölü'nün soğuk ve temiz sularındaki kafeslerde yetiştirilen, göl suyundan kaynaklanan hafif aromasıyla ızgara veya tavada pişirilen tatlı su balığı."
+    },
+    {
+      "ad": "Tokat Batı",
+      "aciklama": "İnce bulgur, yeşil mercimek, domates salçası, reyhan ve ceviz içiyle hazırlanan, soğuk suyla kıvam verilen ve asma yaprağıyla tüketilen ferahlatıcı yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası; su seviyesinin yüksek olduğu ilkbahar ve orman dokusunun renklendiği sonbahar ayları idealdir.",
+    "ulasim_notu": "Tokat il merkezine yaklaşık 34 kilometre mesafededir. İl merkezinden kalkan ilçe minibüsleri veya şahsi araçla asfalt yoldan ulaşım sağlanır.",
+    "kulturel_ipucu": "Baraj gölü kıyısındaki yürüyüş parkurlarında sabah saatlerinde esen vadi rüzgârı serinletici olduğundan rüzgarlık bulundurmak faydalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Almus Baraj Gölü",
+    "Almus Tokat doğa",
+    "Almus Barajı manzarası"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "ilce_adi": "Yeşilyurt",
+  "ilce_slug": "yesilyurt",
+  "ilce_qid": "Q1966845",
+  "spot": "Sivas-Samsun demiryolu hattının şekillendirdiği Yeşilyurt, kadim höyükleri, yayla rotaları ve bozkır dokusuyla Tokat'ın sakin güney kapısıdır.",
+  "genel_bakis": "Yeşilyurt, Tokat il merkezinin güneybatısında, Çamlıbel Dağları'nın etekleri ile verimli plato düzlüklerinin buluştuğu noktada konumlanır. Tarihsel kökeni Arabacımusullu adıyla bilinen ve konargöçer Türkmen aşiretlerinin yerleşimine dayanan ilçe, Cumhuriyet döneminde inşa edilen Sivas-Samsun demiryolu hattı sayesinde bölgesel bir istasyon ve ticaret odağı niteliği kazanmıştır. Karadeniz ardı karasal iklimin hüküm sürdüğü coğrafyada tarım, bağcılık ve hayvancılık temel yaşam döngüsünü oluşturur.\n\nİlçenin dört bir yanına dağılan arkeolojik höyükler, Tunç Çağı'ndan Roma ve Selçuklu dönemlerine kadar uzanan çok katmanlı bir iskân tarihine tanıklık eder. Kırsal köylerinde sürdürülen geleneksel dokuma kültürü, yayla yolları ve demiryolu mirası, Yeşilyurt'u İç Anadolu ile Karadeniz geçiş kuşağının yalın ve özgün keşif duraklarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Yeşilyurt Tren İstasyonu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1932 yılında hizmete giren Sivas-Samsun demiryolu hattının önemli duraklarından biri olan istasyon yerleşkesi, ilçenin kentsel gelişimine öncülük eden nostaljik mimari detayları barındırır.",
+      "gorsel_arama_terimi": "Yeşilyurt Tokat tren istasyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuşçu Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "Kuşçu Köyü sınırlarında bulunan ve birinci derece arkeolojik sit alanı statüsünde korunan höyük, prehistorik çağlardan Roma ve Danişmentli dönemlerine uzanan yerleşim katmanlarının izlerini sunar.",
+      "gorsel_arama_terimi": "Kuşçu Höyük Tokat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeşilyurt Seyir Tepesi ve Mesire Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezine hâkim yamaçlarda yer alan alan, Çamlıbel eteklerine ve geniş tarım düzlüklerine açılan panoramik manzarasıyla doğa yürüyüşleri için uygun dinlenme noktasıdır.",
+      "gorsel_arama_terimi": "Yeşilyurt Tokat mesire alanı manzara",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bat",
+      "aciklama": "Mercimek, ince bulgur, kuru soğan, reyhan ve ceviz içiyle hazırlanan, Tokat asma yaprağı eşliğinde soğuk tüketilen yöresel sulu yemek."
+    },
+    {
+      "ad": "Bakla Dolması",
+      "aciklama": "Kuru bakla ve bulgur harcının taze asma yapraklarına sarılarak ağır ateşte pişirildiği geleneksel Tokat lezzeti."
+    },
+    {
+      "ad": "Yöresel Çökelekli Katmer",
+      "aciklama": "İnce açılmış yufkaların içerisine yöresel çökelek ve taze otlar konularak sac üzerinde pişirilen börek çeşidi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, yüksek kesimlerdeki yaylaları gezmek ve ılık bozkır havasını solumak için en elverişli zamandır.",
+    "ulasim_notu": "Tokat il merkezine yaklaşık 56 kilometre mesafede yer alan ilçeye karayolu bağlantısının yanı sıra aktif demiryolu seferleriyle ulaşım mümkündür.",
+    "kulturel_ipucu": "Yörede uzun yıllardır sürdürülen el dokuması kilim motifleri ve halı geleneği, göçmen kültürlerinin izlerini taşıyan önemli etnografik değerlerdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yeşilyurt Tokat tren istasyonu",
+    "Kuşçu Höyük Tokat",
+    "Yeşilyurt Tokat genel görünüm"
+  ]
+}

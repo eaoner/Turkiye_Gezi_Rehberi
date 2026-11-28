@@ -1,0 +1,51 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "ilce_adi": "Zile",
+  "ilce_slug": "zile",
+  "ilce_qid": "Q3439134",
+  "spot": "Zile, höyük üzerindeki akropol kalesi, Roma dönemine uzanan tarihi mirası ve ahşap konaklarıyla Tokat'ın köklü kültür merkezlerindendir.",
+  "genel_bakis": "Zile, bereketli ovanın ortasında yükselen bir höyük çevresinde şekillenen binlerce yıllık yerleşim geçmişine sahiptir. Antik çağda Zela adıyla bilinen ve Pontus Krallığı ile Roma İmparatorluğu arasındaki mücadelelere sahne olan ilçe, Julius Caesar'ın Zela Savaşı sonrasında tarihe geçen meşhur sözünü söylediği yer olarak tanınır. Kentin merkezindeki tepe üzerine kurulu kale, geçmiş uygarlıkların savunma mimarisini yansıtırken eteklerinde uzanan tarihi sokaklar Osmanlı döneminin sivil mimari birikimini barındırır.\n\nİlçenin kentsel dokusu; ahşap karkaslı konaklar, geleneksel arasta çarşısı, camiler ve asırlık çeşmelerle zengin bir kültürel süreklilik sergiler. Verimli tarım havzası sayesinde bağcılık geleneğini yüzyıllardır koruyan yöre, zengin mutfak kültürü ve asırlık pekmez üretimiyle de Anadolu'nun özgün gastronomi durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zile Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Höyük üzerinde yer alan akropol tipi kale, antik dönem su sarnıçları, amfitiyatro kalıntıları ve saat kulesiyle ilçenin ana tarihi çekirdeğini oluşturur.",
+      "gorsel_arama_terimi": "Zile Kalesi",
+      "wikidata_qid": "Q12812739"
+    },
+    {
+      "ad": "Zile Evleri ve Tarihi Sokaklar",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel ahşap çatkılı, kerpiç dolgulu ve cumbalı konaklarıyla Osmanlı dönemi sivil mimarisini günümüze taşıyan kentsel sit alanıdır.",
+      "gorsel_arama_terimi": "Zile evleri Tokat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zile Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Beylikler ve Osmanlı dönemlerinin mimari izlerini taşıyan, kesme taş işçiliği ve ahşap tavan düzeniyle dikkat çeken anıtsal ibadethanedir.",
+      "gorsel_arama_terimi": "Zile Ulu Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Zile Pekmezi",
+      "aciklama": "Yöreye özgü beyaz üzüm şırasının yumurta akı ile çırpılarak açık renk ve katı kıvam kazandırılmasıyla üretilen coğrafi işaretli lezzettir."
+    },
+    {
+      "ad": "Zile Batı",
+      "aciklama": "İnce bulgur, yeşil mercimek, domates salçası ve ceviz içinin soğuk suyla harmanlanıp taze asma yaprağıyla tüketildiği geleneksel yöre yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bağ bozumu dönemi ve ılıman hava şartlarıyla yürüyüş için en uygun zaman dilimidir.",
+    "ulasim_notu": "Tokat il merkezine yaklaşık 67 kilometre mesafededir; kara yolu üzerinden düzenli seferlerle ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi çarşıdaki geleneksel bakırcı ve demirci atölyelerini gezebilir, kale surlarından ilçe panoramasını inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Zile Kalesi",
+    "Zile evleri Tokat"
+  ]
+}

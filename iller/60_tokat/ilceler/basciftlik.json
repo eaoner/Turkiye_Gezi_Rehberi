@@ -1,0 +1,57 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "ilce_adi": "Başçiftlik",
+  "ilce_slug": "basciftlik",
+  "ilce_qid": "Q2671099",
+  "spot": "Canik Dağları'nın yüksek platolarında kurulan Başçiftlik, zengin yayla kültürü, beyaz patatesi ve kış sporları potansiyeliyle öne çıkan bir dağ ilçesidir.",
+  "genel_bakis": "Tokat'ın kuzeydoğusunda, Karadeniz ardı dağ kuşağında yaklaşık 1400 metre rakımda yer alan Başçiftlik, sert karasal iklimi ve zengin yayla dokusuyla şekillenmiş bir coğrafyaya sahiptir. Niksar ve Reşadiye havzaları arasında yüksek bir plato üzerinde konumlanan ilçe, tarih boyunca hayvancılık ve yaylacılık geleneğini canlı tutmuştur. Canik Dağları'nın eteklerine yayılan çam ve gürgen ormanları, geniş otlak alanlarıyla birleşerek yörenin doğal karakterini belirler.\n\nİlçenin tarımsal kimliğinde tescilli Başçiftlik beyaz patatesi belirleyici bir rol oynar. Yüksek rakım ve kireçli toprak yapısı, tarımsal üretime özgün bir tat kazandırır. Kış aylarında yoğun kar yağışı alan dağ yamaçları, doğa yürüyüşü rotaları ve kış sporları alanlarıyla çevre il ve ilçelerden ziyaretçi çeker. Doğal göletleri, serin yayla pınarları ve sakin kırsal yaşamıyla Başçiftlik, sakin bir yayla rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Başçiftlik Kayak Merkezi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Canik Dağları yamaçlarında yer alan merkez, kış aylarında kar kalitesi ve doğal eğimiyle amatör ve profesyonel kayakçılara kış sporları ile doğa yürüyüşü imkanı sağlar.",
+      "gorsel_arama_terimi": "Basciftlik Kayak Merkezi Tokat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Başçiftlik Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin hemen üst kesimlerinde uzanan yayla, yaz aylarında serin havası, geniş çayırları ve geleneksel yaylacılık kültürüyle doğa gezileri için ideal bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Basciftlik Yaylasi Tokat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ortayayla ve Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanlarıyla çevrili yüksek rakımlı düzlükleri ve soğuk su kaynaklarıyla bilinen Ortayayla, kampçılık ve doğa fotoğrafçılığı için uygun bir rota oluşturur.",
+      "gorsel_arama_terimi": "Basciftlik Tokat yayla manzarasi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Başçiftlik Beyaz Patatesi",
+      "aciklama": "Yüksek rakım ve mineral zengini topraklarda yetişen, kendine has açık rengi, ince kabuğu ve lezzetiyle coğrafi işaret tescili bulunan yöresel patates çeşididir."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "İlkbahar aylarında yayla eteklerinden toplanan taze madımak otunun bulgur ve pastırma veya kurutulmuş et eşliğinde pişirilmesiyle hazırlanan geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Katmer ve Çökelekli",
+      "aciklama": "Kırsal alanda sac üzerinde tereyağı veya iç yağ ile kat kat açılarak pişirilen, yöresel çökelek peyniriyle hazırlanan yaygın hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla gezileri ve doğa yürüyüşleri için haziran ile eylül arası; kar sporları etkinlikleri için ise ocak ve şubat ayları tercih edilebilir.",
+    "ulasim_notu": "Tokat il merkezine yaklaşık 85 km, Niksar ilçe merkezine 30 km mesafededir. Niksar üzerinden virajlı dağ yoluyla ulaşım sağlanır; kışın zincir bulundurulmalıdır.",
+    "kulturel_ipucu": "Yaz aylarında düzenlenen yayla şenliklerinde geleneksel karakucak güreşleri ve yerel türkü dinletileri icra edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Basciftlik Tokat",
+    "Basciftlik Kayak Merkezi",
+    "Basciftlik Yaylasi Tokat",
+    "Tokat Basciftlik kış manzarası"
+  ]
+}

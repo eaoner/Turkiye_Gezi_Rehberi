@@ -1,0 +1,56 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "ilce_adi": "Pazar",
+  "ilce_slug": "pazar",
+  "ilce_qid": "Q49107661",
+  "spot": "Tokat'ın verimli ovasında yer alan Pazar, görkemli Ballıca Mağarası ve Selçuklu mirası Mahperi Hatun Kervansarayı ile öne çıkar.",
+  "genel_bakis": "Tokat il merkezinin batısında, Yeşilırmak havzasının verimli tarım toprakları üzerinde kurulan Pazar ilçesi, köklü tarihi ve benzersiz jeolojik oluşumlarıyla Orta Karadeniz'in dikkat çeken duraklarındandır. İlçe coğrafyası, zengin alüvyonlu Kazova düzlüğü ile güneyinde yükselen dağlık karstik kütlelerin kesişiminde yer alır. Antik dönemlerden itibaren yerleşim gören bu topraklar, özellikle Anadolu Selçuklu Devleti döneminde İpek Yolu güzergâhı üzerindeki stratejik konumu sayesinde önemli bir menzil noktası haline gelmiştir.\n\nİlçenin en bilinen simgesi, milyonlarca yıllık kireç taşı oluşumları ve nadir soğan sarkıtlarıyla dünya çapında jeolojik öneme sahip olan Ballıca Mağarası'dır. Bunun yanı sıra 13. yüzyıldan günümüze ulaşan Mahperi Hatun Kervansarayı, Selçuklu mimarisinin taş işçiliğini ve kervan ticaretinin zenginliğini somutlaştırır. Verimli bağları, meyve bahçeleri ve sakin kırsal dokusuyla Pazar, doğa ve tarih meraklıları için dengeli bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ballıca Mağarası Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karstik kireç taşları içinde milyonlarca yılda şekillenen mağara, dünya genelinde ender rastlanan soğan sarkıtları, devasa sütunları ve çok katlı galerileriyle uluslararası öneme sahip bir doğa mirasıdır.",
+      "gorsel_arama_terimi": "Ballıca Mağarası",
+      "wikidata_qid": "Q4851833"
+    },
+    {
+      "ad": "Mahperi Hatun Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1238 yılında Selçuklu Sultanı I. Alâeddin Keykubad'ın eşi Mahperi Hatun adına inşa edilen kervansaray, kesme taş mimarisi, anıtsal taçkapısı ve revaklı avlusuyla İpek Yolu menzil ticaretinin seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Mahperi Hatun Kervansarayı",
+      "wikidata_qid": "Q6018789"
+    },
+    {
+      "ad": "Kaz Gölü Yaban Hayatı Geliştirme Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Pazar ovası sınırlarında yer alan sulak alan ekosistemi; göçmen su kuşlarının dinlenme ve üreme alanı olup sazlık dokusu ve gözlem kuleleriyle bölgenin doğal biyoçeşitliliğini barındırır.",
+      "gorsel_arama_terimi": "Tokat Kaz Gölü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tokat Kebabı",
+      "aciklama": "Özel tasarlanmış fırınlarda taze kuzu eti, patlıcan, domates, biber, sarımsak ve patatesin şişlere dizilerek kendi yağıyla pişirildiği köklü bir ziyafet yemeğidir."
+    },
+    {
+      "ad": "Bat",
+      "aciklama": "Haşlanmış yeşil mercimek, düğü, domates salçası ve ceviz içinin soğuk suyla harmanlanıp taze asma yapraklarıyla birlikte tüketildiği geleneksel bir yöre aşıdır."
+    },
+    {
+      "ad": "Bakla Dolması",
+      "aciklama": "İç bakla ve bulgurla hazırlanan lezzetli harcın Tokat'ın meşhur salamura asma yapraklarına sarılarak ağır ateşte pişirildiği karakteristik bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, hem ova sıcaklıklarının ılıman seyrettiği hem de doğanın renklendiği en uygun ziyaret dönemidir.",
+    "ulasim_notu": "Tokat il merkezine yaklaşık 25 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla kolayca ulaşılabilmektedir.",
+    "kulturel_ipucu": "Kazova'nın meşhur bağ yaprakları ve yöresel tarımsal üretimi, ilçenin mutfak kültürünün temelini oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Ballıca Mağarası",
+    "Mahperi Hatun Kervansarayı",
+    "Tokat Kaz Gölü"
+  ]
+}

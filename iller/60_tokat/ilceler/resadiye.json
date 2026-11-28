@@ -1,0 +1,64 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "ilce_adi": "Reşadiye",
+  "ilce_slug": "resadiye",
+  "ilce_qid": "Q49108071",
+  "spot": "Kelkit Çayı vadisinde konumlanan Reşadiye; şifalı kaplıcaları, heybetli kanyonları ve el değmemiş gölleriyle doğa odaklı bir duraktır.",
+  "genel_bakis": "Reşadiye, Tokat ilinin doğusunda, Kelkit Vadisi boyunca uzanan dağlık ve ormanlık bir coğrafyada yer alır. İlçe merkezinden geçen Kelkit Çayı, bölgenin tarımsal ve kentsel gelişimine yön vermiştir. Tarih boyunca Doğu Karadeniz ile İç Anadolu arasındaki geçiş yollarının üzerinde bulunan yerleşim, adını Sultan Beşinci Mehmed Reşad'dan almıştır. Jeotermal kaynaklarıyla öne çıkan ilçe, zengin mineralli termal sularıyla köklü bir kaplıca kültürünü yaşatmaktadır.\n\nİlçenin kırsal kesimleri, Karadeniz iklimi ile karasal iklimin kesiştiği zengin bir biyolojik çeşitliliğe ev sahipliği yapar. Yüksek rakımlı platolar, derin kanyonlar ve berrak göller, doğa sporları ve kampçılık açısından elverişli alanlar sunar. Geleneksel yaylacılık faaliyetlerinin sürdüğü Reşadiye, Kelkit havzasına özgü yöresel lezzetleri ve sakin vadi manzaralarıyla keşfedilmeyi bekleyen bir rotadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zinav Gölü Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yolüstü kasabası yakınlarında yer alan göl, tatlı su florası ve çevresini saran gürgen, meşe ile çam ormanlarıyla korunmuş bir ekosistem sunar. Yürüyüş parkurları ve kuş gözlemi olanakları barındırır.",
+      "gorsel_arama_terimi": "Zinav Golu Tokat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zinav Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Zinav Deresi'nin kireçtaşı kayalıkları yarmasıyla oluşan derin kanyon, sarp kayalıkları ve ardışık küçük şelaleleriyle kanyon geçişi ve doğa yürüyüşü meraklıları için önemli bir güzergahtır.",
+      "gorsel_arama_terimi": "Zinav Kanyonu Resadiye",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Reşadiye Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kelkit Çayı kenarındaki jeotermal kaynaklardan beslenen kaplıcalar, yüksek mineral içeriği ve kükürtlü yapısıyla asırlardır termal sağlık geleneğinin merkezinde yer alır.",
+      "gorsel_arama_terimi": "Resadiye Kaplicalari Tokat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kurtgölü Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Reşadiye dağlarının yüksek kesimlerinde yer alan yayla, yaz aylarında serin havası, doğal su kaynakları ve geleneksel yayla yerleşimleriyle vadi manzarasını kuşbakışı izleme fırsatı tanır.",
+      "gorsel_arama_terimi": "Resadiye Yaylalari Tokat",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Reşadiye Keşkeği",
+      "aciklama": "Aşurelik buğday ile etin geniş kazanlarda uzun süre tahta tokmakla dövülerek pişirilmesi ve üzerine tereyağlı sos gezdirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Tokat Batı",
+      "aciklama": "Mercimek, düğü, domates salçası ve taze yeşilliklerin soğuk suyla ezilmesiyle hazırlanan, asma yaprağıyla tüketilen soğuk bir yemektir."
+    },
+    {
+      "ad": "Pehli Pilavı",
+      "aciklama": "Kuzu veya koyun etinin kemikli parçalar halinde haşlanıp kızartılması ve tereyağlı pilavın üzerinde servis edilmesiyle yapılan geleneksel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve yayla gezileri için mayıs ile ekim ayları arası en uygun dönemdir. Termal kaynaklar ise yıl boyunca ziyaret edilebilir.",
+    "ulasim_notu": "D100 karayolu üzerinde bulunan ilçeye Tokat il merkezinden ve komşu illerden düzenli karayolu seferleri mevcuttur. Yaylalara ulaşım için yüksek araçlar önerilir.",
+    "kulturel_ipucu": "Kelkit Vadisi ile Karadeniz kültürünün kesiştiği ilçede dokunan geleneksel el tezgahı kilimleri ve yayla şenlikleri köklü bir kültürel mirastır."
+  },
+  "gorsel_arama_terimleri": [
+    "Zinav Golu",
+    "Zinav Kanyonu",
+    "Resadiye Tokat",
+    "Kelkit Cayi Resadiye"
+  ]
+}

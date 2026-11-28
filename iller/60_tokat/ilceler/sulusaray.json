@@ -1,0 +1,52 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "ilce_adi": "Sulusaray",
+  "ilce_slug": "sulusaray",
+  "ilce_qid": "Q3958464",
+  "spot": "Antik Roma ve Bizans mirası Sebastopolis harabeleri ile şifalı kaplıca kaynaklarının kesiştiği tarihi bir İç Anadolu-Karadeniz geçiş durağı.",
+  "genel_bakis": "Tokat'ın güneybatısında yer alan Sulusaray, antik dönemde Pontus ve Kapadokya bölgeleri arasında stratejik bir kavşak noktası kuran Sebastopolis Antik Kenti'nin kalıntıları üzerinde yer almaktadır. Çekerek Irmağı vadisinde kurulu olan ilçe, köklü geçmişiyle Roma ve Bizans dönemlerinin anıtsal izlerini günümüz kırsal dokusuyla harmanlamaktadır. İlçe merkezinde sokak aralarına ve açık hava müzesi alanlarına dağılan sütunlar, lahitler ve kabartmalar, yerleşimin binlerce yıllık idari ve kentsel önemini açıkça yansıtır.\n\nİlçenin bir diğer öne çıkan zenginliği ise antik çağlardan bu yana kullanılan termal su kaynaklarıdır. Roma hamamı geleneğinden beslenen kaplıcalar, bölgenin mineral zengini yer altı sularını tarih boyunca sağlık ve şifa arayışlarının merkezine taşımıştır. Hem Sebastopolis'in arkeolojik zenginliği hem de zengin termal suları, Sulusaray'ı kültürel keşif ve dinlenceyi bir arada sunan dingin bir rota kılmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sebastopolis Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Roma İmparatoru Trajan döneminde zenginleşen ve 'büyük, ulu şehir' anlamına gelen Sebastopolis, sur kalıntıları, hamam ve mabet izleriyle ilçenin merkezinde açık hava müzesi niteliğinde sergilenmektedir.",
+      "gorsel_arama_terimi": "Sebastopolis Antik Kenti",
+      "wikidata_qid": "Q1750868"
+    },
+    {
+      "ad": "Sebastopolis Roma Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çekerek Irmağı üzerinde Roma döneminde kesme taştan inşa edilen kemerli köprü, antik çağın ticaret ve askeri intikal güzergahını birbirine bağlayan önemli bir anıtsal mühendislik örneğidir.",
+      "gorsel_arama_terimi": "Sulusaray Roma Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sulusaray Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Antik Roma döneminden itibaren şifa kaynağı olarak kullanılan termal sülfatlı ve klorürlü sıcak su kaynakları, Çekerek Vadisi tabanında doğal bir termal dinlence sahası oluşturur.",
+      "gorsel_arama_terimi": "Sulusaray Kaplıcaları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tokat Batı",
+      "aciklama": "İnce bulgur, yeşil mercimek, domates salçası ve ceviz içinin soğuk suyla ezilerek asma yaprağı eşliğinde tüketildiği Tokat yöresine özgü geleneksel sulu yemek."
+    },
+    {
+      "ad": "Bakla Dolması",
+      "aciklama": "Kuru bakla ve bulgur harcının taze asma yapraklarına sarılarak ağır ateşte pişirildiği, bölgenin köklü mutfak geleneğini yansıtan bir sarma çeşidi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, açık hava arkeolojik alanlarını gezmek ve kaplıca ikliminden yararlanmak için en uygun dönemdir.",
+    "ulasim_notu": "Tokat il merkezine yaklaşık 68 kilometre mesafede bulunan ilçeye, Tokat ve Artova güzergahından kara yoluyla ulaşım sağlanmaktadır.",
+    "kulturel_ipucu": "Antik kent kalıntılarının modern yerleşimle iç içe geçtiği ilçe merkezinde, açık havada sergilenen yazıt ve heykeller dikkatle incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sebastopolis Tokat",
+    "Sulusaray Roma Köprüsü",
+    "Sebastopolis Antik Kenti"
+  ]
+}

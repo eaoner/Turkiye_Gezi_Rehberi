@@ -1,0 +1,83 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "il_slug": "tokat",
+  "il_qid": "Q483195",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Yeşilırmak Boyunda Selçuklu ve Danişmend Mirası",
+  "kapak_alt_baslik": "Bin yıllık medreseleri, heybetli kalesi, doğa harikası mağarası ve zengin mutfak kültürüyle Orta Karadeniz kavşağı",
+  "kapak_gorsel_sorgulari": [
+    "Tokat Kalesi",
+    "Tokat Taşhan",
+    "Ballıca Mağarası",
+    "Niksar Kalesi"
+  ],
+  "editoryal_giris": "Yeşilırmak havzasının bereketli ovalarında kurulan Tokat, Danişmendliler, Selçuklular ve Osmanlılar döneminde Orta Anadolu ile Karadeniz arasındaki kilit ticaret ve kültür merkezlerinden biri olmuştur. Şehrin merkezinde sarp bir kaya kütlesi üzerine kurulu Tokat Kalesi'nin gölgesinde uzanan Sulusokak ve Halit Sokak, ahşap konakları, türbeleri ve Selçuklu devrinden kalma Gökmedrese gibi anıtsal yapılarıyla yaşayan bir açık hava müzesi niteliğindedir. Osmanlı dönemi ticaret hayatının kalbi sayılan Taşhan ise kentin zanaat ve gündelik yaşam ritmini günümüze taşır.\n\nİl sınırları boyunca uzanan Niksar, Zile ve Pazar gibi kadim ilçeler, her adımda tarihin derin katmanlarını gözler önüne serer. Niksar'daki Yağıbasan Medresesi Anadolu'nun ilk tıp eğitim yapılarından biri olarak öne çıkarken, Zile Kalesi Sezar'ın ünlü zaferine ev sahipliği yapmış tarihi mirasıyla dikkat çeker. Pazar ilçesindeki dünya çapında üne sahip soğan sarkıtlarıyla bilinen Ballıca Mağarası ve Almus Baraj Gölü çevresindeki zengin orman dokusu, Tokat'ın yalnızca köklü tarihini değil aynı zamanda dingin doğasını da tamamlar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Anadolu ile Karadeniz geçiş kuşağında yer alan ilde hem karasal hem ılıman Karadeniz iklim özellikleri görülür; Yeşilırmak Vadisi ve verimli ovalar temel coğrafyayı belirler.",
+    "en_iyi_mevsim": "Tarihi yapıları gezmek ve doğa keşifleri için en uygun dönem ilkbahar (mayıs-haziran) ile sonbahar (eylül-ekim) aylarıdır.",
+    "ulasim_mantigi": "Tokat Havalimanı doğrudan uçuş imkanı sunarken D100 ve D850 karayolları ile Amasya, Sivas ve Samsun üzerinden düzenli otobüs seferleriyle ulaşım sağlanır.",
+    "one_cikan_kimlik": [
+      "Danişmend ve Selçuklu Mimari Mirası",
+      "Geleneksel Yazmacılık ve Taşhan Zanaatları",
+      "Ballıca Mağarası ve Doğal Değerler",
+      "Zengin Gastronomi Kültürü"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Klasik Çarşılar",
+      "duraklar": [
+        "Tokat Kalesi",
+        "Gökmedrese",
+        "Taşhan",
+        "Latifoğlu Konağı"
+      ],
+      "aciklama": "Günün ilk saatlerinde sarp kayalıklar üzerindeki Tokat Kalesi çevresinden başlayıp Sulusokak boyunca Selçuklu mimarisinin simgelerinden Gökmedrese ve tarihi konakları inceleyebilir, ardından Taşhan arastasında geleneksel el sanatlarını gözlemleyebilirsiniz."
+    },
+    {
+      "gun": 2,
+      "baslik": "Doğa Harikaları ve Kervansaray Rotası",
+      "duraklar": [
+        "Ballıca Mağarası",
+        "Mahperi Hatun Kervansarayı",
+        "Kaz Gölü"
+      ],
+      "aciklama": "Pazar ilçesine hareket ederek milyonlarca yılda oluşmuş devasa damlataşları ve soğan sarkıtlarıyla Ballıca Mağarası Tabiat Parkı'nı ziyaret edebilir, Selçuklu eseri Mahperi Hatun Kervansarayı ile Kaz Gölü kıyısındaki sulak alan ekosistemini keşfedebilirsiniz."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kadim Başkentler: Niksar ve Zile",
+      "duraklar": [
+        "Niksar Kalesi",
+        "Yağıbasan Medresesi",
+        "Zile Kalesi"
+      ],
+      "aciklama": "Danişmendlilerin başkenti Niksar'da Anadolu'nun ilk kapalı avlulu medresesi olan Yağıbasan Medresesi ve Niksar Kalesi kalıntılarını gezdikten sonra tarihi Zile Kalesi ve çevresindeki sivil mimari dokusunu yerinde görebilirsiniz."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Tokat Kebabı",
+      "aciklama": "Kuzu eti, patlıcan, domates, sarımsak ve patatesin özel dik fırınlarda şişlere dizilerek kendi yağıyla pişirildiği köklü bir fırın yemeğidir."
+    },
+    {
+      "ad": "Bat",
+      "aciklama": "Haşlanmış yeşil mercimek, düğü, domates salçası, reyhan ve ceviz içiyle hazırlanan, Tokat bağ yaprağı eşliğinde soğuk tüketilen yöresel lezzettir."
+    },
+    {
+      "ad": "Bakla Dolması",
+      "aciklama": "Kuru bakla ve bulgurla hazırlanan harcın salamura asma yapraklarına sarılarak ağır ateşte kemikli et suyunda pişirilmesiyle yapılan geleneksel yemektir."
+    },
+    {
+      "ad": "Zile Pekmezi",
+      "aciklama": "Yöreye has beyaz üzüm şırasının yumurta akı ile çırpılarak açık renk ve katı kıvam kazandırılmasıyla üretilen coğrafi işaretli tatlıdır."
+    },
+    {
+      "ad": "Tokat Çemeni",
+      "aciklama": "Çemen tohumu, sarımsak, kırmızı biber ve baharatların harmanlanmasıyla hazırlanan kahvaltılık ve yemeklik keskin ezmedir."
+    }
+  ],
+  "editoryal_not": "Tokat seyahatinizde Danişmend ve Selçuklu döneminden kalan medrese ve hanları ayrıntılı incelemek için merkezde zaman ayırabilir, Pazar ve Niksar ilçelerindeki tabiat ile tarih duraklarını aynı güzergahta birleştirebilirsiniz."
+}

@@ -1,0 +1,55 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "ilce_adi": "Erbaa",
+  "ilce_slug": "erbaa",
+  "ilce_qid": "Q49103311",
+  "spot": "Kelkit Vadisi'nin bereketli topraklarında bağcılık geleneğini yaşatan Erbaa, antik kalıntıları ve zengin yaylalarıyla öne çıkar.",
+  "genel_bakis": "Kelkit Irmağı'nın suladığı alüvyonlu ovalar üzerinde kurulu olan Erbaa, Karadeniz Bölgesi'nin iç kesimlerinde tarih boyunca önemli bir geçiş güzergâhı olmuştur. Pontus Krallığı'ndan Roma, Selçuklu ve Osmanlı dönemlerine uzanan köklü yerleşim dokusu, ilçenin kültürel birikimini şekillendirmiştir. Canik Dağları'nın güney eteklerine yaslanan coğrafyası, zengin tarımsal üretimi ve özellikle tescilli bağ yaprağı yetiştiriciliğiyle bölge iktisadının başlıca merkezlerindendir.\n\nİlçe topraklarında yükselen antik kalıntılar ve dağlık yamaçlardaki orman varlığı, kültürel keşifler ile doğa gezilerini bir araya getirir. Boğazkesen Köprüsü ve Horoztepe gibi arkeolojik alanlar ilçenin kadim geçmişini aydınlatırken, yüksek rakımlı yaylalar yaz aylarında temiz havaya ve geleneksel yaylacılık yaşamına ev sahipliği yapar. Karadeniz ardı iklim kuşağının özelliklerini barındıran ilçe, dört mevsim farklı coğrafi manzaralar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Horoztepe Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Erbaa ilçe merkezinde bulunan ve Erken Tunç Çağı ile Hitit dönemlerine tarihlenen önemli bir arkeolojik yerleşim alanıdır. Kazılarda çıkarılan madeni buluntular ve törensel eserler, bölgenin madencilik tarihine ışık tutar.",
+      "gorsel_arama_terimi": "Horoztepe Erbaa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Boğazkesen Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kelkit ve Tozanlı çaylarının birleştiği stratejik boğazda yer alan tarihi taş kemer köprüdür. Roma ve Osmanlı dönemlerinde kervan ve askeri intikal yollarını güvenceye almak amacıyla inşa edilmiştir.",
+      "gorsel_arama_terimi": "Boğazkesen Köprüsü Erbaa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Erbaa Sakarat Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güneyinde, Canik Dağları silsilesi üzerinde yer alan yüksek rakımlı yayladır. Geniş çayırları, çam ve gürgen ormanları ile serin iklimi sayesinde doğa yürüyüşleri ve yaylacılık için elverişli bir coğrafyadır.",
+      "gorsel_arama_terimi": "Sakarat Yaylası Tokat",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Erbaa Narince Bağ Yaprağı",
+      "aciklama": "İlçedeki Narince cinsi üzüm bağlarından toplanan, ince damarlı ve kendine has aromasıyla tescillenen meşhur salamura asma yaprağıdır."
+    },
+    {
+      "ad": "Bat",
+      "aciklama": "Mercimek, düğü, domates salçası, ceviz ve taze baharatların soğuk suyla harmanlanmasıyla hazırlanan, Erbaa yaprağı eşliğinde tüketilen yöresel soğuk yemektir."
+    },
+    {
+      "ad": "Katmer",
+      "aciklama": "Geleneksel sac üzerinde mayalı veya mayasız hamurun tereyağı ve haşhaş ile kat kat açılarak pişirilmesiyle yapılan yöresel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem; yayla gezileri, doğa yürüyüşleri ve bağ bozumu zamanını deneyimlemek için en elverişli süreçtir.",
+    "ulasim_notu": "Tokat il merkezine yaklaşık 80 kilometre mesafedeki ilçeye D100 karayolu üzerinden karayolu vasıtalarıyla düzenli olarak ulaşım sağlanır.",
+    "kulturel_ipucu": "İlkbahar sonu ve yaz aylarında taze bağ yaprağı hasadı dönemine denk gelinirse geleneksel yaprak basımı ve salamura kültürüne tanıklık edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Boğazkesen Köprüsü Erbaa",
+    "Erbaa bağları Tokat"
+  ]
+}

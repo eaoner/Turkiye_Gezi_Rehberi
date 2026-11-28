@@ -1,0 +1,71 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "ilce_adi": "Niksar",
+  "ilce_slug": "niksar",
+  "ilce_qid": "Q5512183",
+  "spot": "Danişmendli Beyliği'nin başkenti Niksar, görkemli kalesi, Anadolu'nun ilk tıp medreselerinden Yağıbasan Medresesi ve zengin su mirasıyla öne çıkar.",
+  "genel_bakis": "Kelkit Vadisi'nin bereketli toprakları üzerinde yer alan Niksar, antik çağlardan itibaren Karadeniz sahilini İç Anadolu'ya bağlayan stratejik geçit noktasında kurulmuştur. Antik dönemde Cabira ve Neocaesarea adlarıyla anılan yerleşim, Roma ve Bizans devirlerinde idari bir üs işlevi görmüştür. Malazgirt Zaferi'nin ardından Danişmendli Beyliği'ne başkentlik yapan ilçe; kale surları, türbeleri, köprüleri ve taş medreseleriyle Orta Çağ Türk-İslam mimarisinin Anadolu'daki en erken temsilcilerini bünyesinde barındırır.\n\nÇanakçı Çayı'nın şekillendirdiği vadi boyunca yayılan tarihi mahalleler, geleneksel sivil mimari örnekleri ve asırlık çınar ağaçlarıyla çevrilidir. Danişmendliler ve Selçuklular döneminde önemli bir bilim ve tıp merkezi haline gelen Niksar, Anadolu'da kubbesi açık olarak inşa edilen ilk tıp yapılarından Yağıbasan Medresesi ile bilim tarihi açısından kritik bir duraktır. İlçe, hem tarih meraklıları hem de Kelkit Ovası'nın tarımsal mirasını keşfetmek isteyenler için kapsamlı bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Niksar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma döneminde temelleri atılan ve Danişmendli ile Selçuklu dönemlerinde genişletilen kale, Türkiye'nin ikinci büyük kale kompleksleri arasında yer alır. İç ve dış surları, burçları ve kentin panoramasına hakim konumuyla etkileyicidir.",
+      "gorsel_arama_terimi": "Niksar Kalesi",
+      "wikidata_qid": "Q23702146"
+    },
+    {
+      "ad": "Yağıbasan Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Danişmendli hükümdarı Nizameddin Yağıbasan tarafından 12. yüzyılda inşa ettirilen yapı, Anadolu'daki ilk kapalı avlulu ve kubbeli tıp medresesi olarak kabul edilir. Kubbesindeki açıklık ve taş mimarisi tıp tarihi açısından özel bir değer taşır.",
+      "gorsel_arama_terimi": "Niksar Yağıbasan Medresesi",
+      "wikidata_qid": "Q25460598"
+    },
+    {
+      "ad": "Niksar Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "12. yüzyıl Danişmendli devri eseri olan cami, sade taş işçiliği, çok sütunlu iç düzeni ve dönemin ahşap işçiliğini yansıtan detaylarıyla dikkat çeker. Niksar'ın ayakta kalan en köklü ibadethanelerindendir.",
+      "gorsel_arama_terimi": "Niksar Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Melik Gazi Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Danişmendli Devleti'nin kurucusu Melik Danişmend Gazi'ye atfedilen türbe, ilçenin manevi hafızasını oluşturan en önemli anıtlardandır. Çevresindeki tarihi mezarlıkla birlikte köklü bir geçmişi temsil eder.",
+      "gorsel_arama_terimi": "Niksar Melik Gazi Türbesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Leylekli Köprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çanakçı Çayı üzerinde yer alan tek gözlü tarihi taş kemer köprü, kilit taşı üzerinde yer alan leylek kabartmasıyla anılır. Roma dönemi kökenli olup Selçuklu ve Osmanlı dönemlerinde onarılarak günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Niksar Leylekli Köprü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Niksar Cevizi",
+      "aciklama": "İnce kabuğu, açık rengi ve yüksek yağ oranıyla coğrafi işaret tescili almış olan ceviz, yöre mutfağındaki tatlı ve hamur işlerinin ana bileşenidir."
+    },
+    {
+      "ad": "Niksar Çöreği",
+      "aciklama": "Yöreye özgü ceviz içiyle hazırlanan, taş fırınlarda odun ateşinde pişirilen gevrek dokulu geleneksel hamur işidir."
+    },
+    {
+      "ad": "Bat",
+      "aciklama": "Mercimek, düğü, domates salçası, ceviz ve taze baharatların soğuk suyla harmanlanmasıyla hazırlanan, taze asma yaprağıyla tüketilen yöresel soğuk yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, Kelkit Vadisi'nin ılıman iklimi eşliğinde açık hava tarihi alanlarını ve kale yamaçlarını gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Tokat il merkezine yaklaşık elli kilometre mesafededir. Tokat-Niksar karayolu üzerinden minibüs veya özel araçla ortalama kırk beş dakikada ulaşılabilir.",
+    "kulturel_ipucu": "Danişmendli mirasını simgeleyen türbe ve medreseler yürüyüş mesafesinde yer aldığından çarşı içi tarihi sokaklar yürünerek keşfedilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Niksar Kalesi",
+    "Niksar Yağıbasan Medresesi",
+    "Niksar Leylekli Köprü",
+    "Niksar tarihi evler"
+  ]
+}

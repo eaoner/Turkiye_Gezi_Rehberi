@@ -1,0 +1,56 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "ilce_adi": "Artova",
+  "ilce_slug": "artova",
+  "ilce_qid": "Q13430613",
+  "spot": "Çamlıbel Dağları eteğindeki yüksek platosu, Kalkolitik çağa uzanan höyükleri ve kayalara oyulmuş çok katlı yeraltı yerleşimiyle Tokat'ın kadim bozkır durağı.",
+  "genel_bakis": "Tokat il merkezinin güneybatısında, Çamlıbel Dağları'nın eteklerinde geniş bir plato düzlüğü üzerinde yer alan Artova, deniz seviyesinden yaklaşık 1.189 metre yükseklikte kuruludur. Karadeniz ile İç Anadolu arasındaki coğrafi ve iklimsel geçiş sahasında bulunan ilçe, serin yayla havası ve tarıma elverişli geniş arazileriyle bilinir. Tarih boyunca önemli kervan güzergahlarının geçiş noktasında yer alan bölgenin geçmişi, Kalkolitik Çağ ve Eski Tunç Çağı'na kadar uzanmaktadır. Evliya Çelebi'nin Seyahatname'sinde de bereketli toprakları ve mamur köyleriyle anılan Artova, köklü bir geçmişin sakin izlerini taşır.\n\nİlçe topraklarında yer alan arkeolojik sit alanları, özellikle Boyunpınar köyü sınırlarında tespit edilen çok katlı yeraltı kaya yerleşimi ve Frig ile Hitit izleri barındıran Kayapınar Höyüğü gibi anıtsal noktalar, bölgenin kadim çağlardaki yerleşim dokusunu belgeler. Geleneksel tarım ve hayvancılık kültürünün korunduğu Artova, yüksek rakımlı yaylaları, tipik bozkır bitki örtüsü ve zengin mutfağıyla Orta Anadolu ile Karadeniz kültürünün yalın bir sentezini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Boyunpınar Yeraltı Yerleşimi (Horun Mağarası)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Boyunpınar köyü yakınlarında yumuşak tüf kayaların oyulmasıyla meydana getirilen yerleşim; üç katlı yapısı, birbirine bağlanan dar galerileri, yaşam odaları ve erken dönem ibadet alanlarıyla bölgenin en özgün kaya mimarisi örneğidir.",
+      "gorsel_arama_terimi": "Boyunpınar Yeraltı Yerleşimi Tokat Artova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kayapınar Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Artova'nın kuzeyinde yer alan ve Kalkolitik, Eski Tunç, Hitit ile Frig dönemlerine ait tabakalar barındıran höyük, yapılan kurtarma kazılarında açığa çıkarılan seramik ve madeni buluntularıyla yörenin ilk çağlardaki yerleşim tarihine ışık tutar.",
+      "gorsel_arama_terimi": "Kayapınar Höyüğü Artova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Artova Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan tarihi cami, geleneksel ahşap tavan işçiliği ve dönemin yöresel taş mimarisini yansıtan yalın kurgusuyla ilçe merkezindeki Osmanlı dönemi dini mirasını temsil eder.",
+      "gorsel_arama_terimi": "Artova Ulu Camii Tokat",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bahar aylarında Artova'nın yüksek yayla ve meralarından taze toplanan madımak otunun bulgur, soğan ve yöresel tereyağı ile pişirilmesiyle hazırlanan geleneksel yemek."
+    },
+    {
+      "ad": "Yayla Çorbası ve Kesme Erişte",
+      "aciklama": "İlçenin yüksek meralarında üretilen yoğurt, nane ve buğday unuyla evlerde geleneksel yöntemlerle kesilerek kurutulan eriştelerin harmanlanmasıyla pişirilen yöresel çorba."
+    },
+    {
+      "ad": "Artova Katmeri",
+      "aciklama": "Bölgede yetişen buğdayın unundan yoğrulan hamurun ince açılarak tereyağı ile katlanıp saç üzerinde pişirilmesiyle hazırlanan katmer."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Karasal iklimin ve yüksek rakımın etkisiyle kışları sert geçen ilçeyi ziyaret etmek için en elverişli zaman mayıs ile ekim ayları arasındaki ılık dönemdir.",
+    "ulasim_notu": "Tokat il merkezinden güneybatı yönüne ayrılan karayolu ile yaklaşık 40 dakikada ulaşılabilir; ayrıca Sivas-Samsun demiryolu hattı ilçe merkezinden geçmektedir.",
+    "kulturel_ipucu": "Kaya yerleşimleri ve höyük alanlarını gezerken engebeli arazi yapısına uygun yürüyüş ayakkabıları tercih edilmeli, kırsal mimari doku özenle incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Boyunpınar Yeraltı Şehri Artova",
+    "Kayapınar Höyüğü Tokat",
+    "Artova Tokat genel görünüm"
+  ]
+}

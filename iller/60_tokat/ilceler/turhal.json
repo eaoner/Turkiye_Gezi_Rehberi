@@ -1,0 +1,56 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "ilce_adi": "Turhal",
+  "ilce_slug": "turhal",
+  "ilce_qid": "Q1999421",
+  "spot": "Yeşilırmak havzasında yükselen görkemli kalesi, köklü sanayi mirası ve bereketli ovalarıyla Tokat'ın tarih ve üretim kavşağı Turhal.",
+  "genel_bakis": "Turhal, Tokat il merkezinin kuzeybatısında, Yeşilırmak vadisi boyunca uzanan verimli bir ovada konumlanır. Antik çağlarda Talaura adıyla anılan ve Pontus Krallığı döneminde stratejik bir müstahkem mevki olan yerleşim, tarih boyunca Roma, Bizans, Danişmendli ve Osmanlı idaresinde önemli bir askeri ve ticari geçit noktası işlevi görmüştür. İlçe merkezinin ortasında sarp bir kaya kütlesi üzerine kurulu Turhal Kalesi, ovaya hâkim konumuyla kentin asırlar boyu süren savunma kimliğini gözler önüne serer.\n\nCumhuriyet döneminde 1934 yılında faaliyete geçen şeker fabrikası ile Anadolu'nun ilk planlı sanayi hamlelerinden birine sahne olan ilçe, modern tarım ve sanayi kültürünün gelişiminde belirleyici rol oynamıştır. Doğal su kaynakları, yaylaları ve çevresini saran meyve bahçeleriyle Turhal, tarihsel doku ile zengin kırsal yaşamı bir arada barındıran karakteristik bir Orta Karadeniz durağıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Turhal Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki dik bir tepe üzerinde yükselen kale, Pontus Krallığı dönemine uzanan köklü bir geçmişe sahiptir. İçerisinde yer alan gizli su tünelleri ve sarnıç kalıntılarıyla bilinen savunma yapısı, Yeşilırmak Vadisi ve ilçe coğrafyasına hâkim geniş bir görüş alanı sunar.",
+      "gorsel_arama_terimi": "Turhal Kalesi Tokat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuleli Köşk",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1930'lu yıllarda Turhal Şeker Fabrikası yerleşkesiyle bütünleşik olarak inşa edilen yapı, erken Cumhuriyet dönemi sanayi mimarisinin ve lojman kültürünün bölgedeki nadide örnekleri arasında yer alır.",
+      "gorsel_arama_terimi": "Turhal Kuleli Köşk",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mercimek Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Turhal Ovası'na hâkim yüksek bir noktada yer alan tepe, ilçe panoramasını bütünüyle seyretme olanağı tanırken rüzgâr yapısıyla bölgedeki yamaç paraşütü sporcuları için ideal bir havalanma noktası oluşturur.",
+      "gorsel_arama_terimi": "Turhal Mercimek Tepesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tokat Batı",
+      "aciklama": "İnce bulgur, yeşil mercimek, domates salçası ve yöreye özgü dağ kekiğiyle soğuk olarak hazırlanan, taze asma yapraklarıyla birlikte tüketilen geleneksel bir yemektir."
+    },
+    {
+      "ad": "Bakla Dolması",
+      "aciklama": "Kuru bakla ve bulgurla hazırlanan harcın Tokat'ın tescilli salamura bağ yapraklarına sarılarak ağır ateşte pişirildiği, üzerine kaburga eti eklenen özel bir lezzettir."
+    },
+    {
+      "ad": "Tokat Çöreği",
+      "aciklama": "Nohut mayası kullanılarak geleneksel taş fırınlarda odun ateşinde pişirilen, cevizli veya sade olarak hazırlanan tok kıvamlı ve dayanıklı bir çörektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bağ ve bahçelerin canlılığı ile vadi yürüyüşleri açısından en elverişli dönemdir.",
+    "ulasim_notu": "Tokat il merkezine yaklaşık 45 kilometre mesafede yer alan ilçeye karayolu ve demiryolu bağlantılarıyla rahatça ulaşılabilir.",
+    "kulturel_ipucu": "İlçenin bereketli bağlarında yetişen asma yaprakları ve geleneksel pekmez üretim süreçleri yerel tarım mirasının temelini oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Turhal Kalesi Tokat",
+    "Turhal Şeker Fabrikası",
+    "Mercimek Tepesi Turhal"
+  ]
+}

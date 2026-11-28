@@ -1,0 +1,75 @@
+{
+  "plaka": "60",
+  "il_adi": "Tokat",
+  "ilce_adi": "Tokat (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q25399091",
+  "spot": "Yeşilırmak havzasında Selçuklu ve Osmanlı mimarisini sarp bir kalenin gölgesinde buluşturan Tokat Merkez, hanları, medreseleri ve sivil ahşap konaklarıyla İç Anadolu ile Karadeniz arasındaki köklü geçiş coğrafyasını simgeler.",
+  "genel_bakis": "Tokat Merkez, Yeşilırmak'ın suladığı verimli vadide, sarp kayalıklar üzerine kurulu antik kalenin eteklerinde gelişmiştir. Hitit, Roma ve Bizans çağlarından itibaren stratejik geçiş yolunda yer alan yerleşim; Danişmendliler, Selçuklular ve Osmanlılar döneminde ticaret ve kültür aksı haline gelmiştir. Dik yamaçlara yaslanan geleneksel mahalle dokusu, Selçuklu taş işçiliğinin seçkin örnekleri ve anıtsal Osmanlı ticaret hanlarıyla Anadolu kentsel mirasının zengin katmanlarını barındırır.\n\nŞehrin tarihi çekirdeğini oluşturan Sulu Sokak ve Halit Sokak aksı; camiler, hamamlar, medreseler ve geleneksel Tokat konaklarının sıralandığı yaşayan bir açık hava müzesi niteliğindedir. Yeşilırmak kıyısındaki tarihi taş köprüden Taşhan'a uzanan yürüyüş güzergahları, geçmişin kervan trafiğini ve geleneksel el sanatlarını günümüze aktarır. Yüksek rakımlı yaylalarla çevrili coğrafya, Tokat'ın kendine özgü mutfak ve zanaat birikimini korumasını sağlamıştır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tokat Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şehre hakim dik ve kayalık bir tepe üzerinde yükselen kale, antik çağlardan itibaren savunma amacıyla kullanılmıştır. Doğal kaya blokları üzerine inşa edilen surları, burçları ve gizli su yolları ile kentin en belirgin simgesidir.",
+      "gorsel_arama_terimi": "Tokat Kalesi",
+      "wikidata_qid": "Q6081498"
+    },
+    {
+      "ad": "Taşhan",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde inşa edilen iki katlı ve açık avlulu kervansaray, kesme taş ve tuğla örgülü revaklarıyla kentin ticaret tarihini yansıtır. Avluyu çevreleyen mekanlar günümüzde geleneksel el sanatları ve yazma ustalarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Tokat Taşhan",
+      "wikidata_qid": "Q12812260"
+    },
+    {
+      "ad": "Gökmedrese",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyılda Selçuklu veziri Pervane Muineddin Süleyman tarafından yaptırılan iki katlı ve açık avlulu yapı; turkuaz, lacivert ve patlıcan moru çinileri ile anıtsal taş taç kapısıyla Selçuklu mimarisinin seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Tokat Gökmedrese",
+      "wikidata_qid": "Q6043141"
+    },
+    {
+      "ad": "Latifoğlu Konağı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Geleneksel Tokat sivil mimarisini yansıtan konak, alaturka kiremitli çatısı, ahşap karkas arası kerpiç dolgulu duvarları ve barok üsluptaki tavan süslemeleri ile müze ev olarak sergilenmektedir.",
+      "gorsel_arama_terimi": "Latifoğlu Konağı Tokat",
+      "wikidata_qid": "Q6038166"
+    },
+    {
+      "ad": "Sulu Sokak Tarihi Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Kentin en eski ticaret ve yerleşim merkezlerinden olan aks; Arasta, camiler, türbeler, çeşmeler ve Osmanlı sivil mimari örneklerinin bir arada görülebildiği anıtsal bir kentsel sit alanıdır.",
+      "gorsel_arama_terimi": "Tokat Sulu Sokak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tokat Kebabı",
+      "aciklama": "Özel fırınlarda şişlere sıralanan kuzu eti, patlıcan, domates, biber, sarımsak ve kuyruk yağının dikey eksende odun ateşinde pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Bat",
+      "aciklama": "Mercimek, düğü, domates salçası, ceviz ve taze baharatların soğuk kıvamda harmanlanmasıyla yapılan, asma yaprağıyla tüketilen yöresel bir yemektir."
+    },
+    {
+      "ad": "Tokat Çemeni",
+      "aciklama": "Çemen unu, sarımsak, kırmızı pul biber ve çeşitli baharatların kıvam almasıyla hazırlanan, kendine has keskin aromaya sahip geleneksel kahvaltılık ezmedir."
+    },
+    {
+      "ad": "Cevizli Çörek",
+      "aciklama": "Mayalı hamurun yöre cevizi ve özel baharatlarla harmanlanarak taş fırınlarda odun ateşinde pişirilmesiyle yapılan geleneksel fırın ürünüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-Haziran ve Eylül-Ekim dönemleri, kentsel yürüyüş ve tarihi dokuyu incelemek için ılıman hava şartları sunar.",
+    "ulasim_notu": "Tokat Havalimanı ve şehirlerarası otobüs hatlarıyla ulaşım sağlanır; merkezdeki tarihi yapılar yürüme mesafesindedir.",
+    "kulturel_ipucu": "Taşhan ve Sulu Sokak çevresinde ahşap baskı kalıplarıyla yapılan geleneksel Tokat yazmacılığı zanaatını yerinde inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Tokat Kalesi genel görünüm",
+    "Tokat Taşhan kervansarayı avlu",
+    "Tokat Gökmedrese taç kapı",
+    "Tokat Sulu Sokak tarihi evler"
+  ]
+}

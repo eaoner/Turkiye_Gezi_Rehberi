@@ -1,0 +1,56 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Akçakale",
+  "ilce_slug": "akcakale",
+  "ilce_qid": "Q13428855",
+  "spot": "Harran Ovası'nın güney ucunda yer alan Akçakale, verimli tarım toprakları, kadim ticaret yolları ve sınır kültürüyle harmanlanan tarihi dokusunu korur.",
+  "genel_bakis": "Akçakale, Güneydoğu Anadolu Bölgesi'nde Şanlıurfa'nın güney sınır hattında, Mezopotamya'nın geniş Harran Ovası üzerinde konumlanır. Tarih boyunca güney ticaret kervanlarının ve bereketli tarım havzalarının önemli bir geçiş kavşağı olan ilçe, geçmiş uygarlıkların izlerini taşıyan höyükleri ve mimari kalıntılarıyla dikkat çeker.\n\nKarasal iklimin belirleyici olduğu ilçe genelinde geniş tarım arazileri, pamuk üretimi ve zengin kırsal yaşam hakimdir. Geleneksel kerpiç mimarisi, sınır hattının kültürel hareketliliği ve yöresel mutfak mirası, Akçakale'yi Harran havzasının özgün bir durak noktası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Akçakale Höyüğü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine yakın konumda bulunan höyük, Tunç Çağı ve Demir Çağı'na tarihlenen katmanlarıyla kadim Mezopotamya yerleşimlerinin kesintisiz izlerini taşır.",
+      "gorsel_arama_terimi": "Akçakale Höyüğü Şanlıurfa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ceylanlı Çevresi ve Tarihi Kalıntılar",
+      "kategori": "Antik Kent",
+      "aciklama": "Kırsal Ceylanlı yerleşimi civarında yer alan taş mimari kalıntıları ve antik su kanalları, ovadaki erken dönem tarımsal yerleşim düzenini belgeler.",
+      "gorsel_arama_terimi": "Akçakale Ceylanlı tarihi kalıntılar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Harran Ovası Akçakale Tarım Havzası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Uçsuz bucaksız pamuk ve tahıl tarlalarıyla kaplı tarım arazileri, Mezopotamya coğrafyasının düzlüklerini ve geleneksel ova peyzajını gözler önüne serer.",
+      "gorsel_arama_terimi": "Harran Ovası Akçakale tarım arazileri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Urfa Kebabı",
+      "aciklama": "Zırhla kıyılan yerli kuzu eti ve sade yağın şişe geçirilerek köz ateşinde pişirilmesiyle hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Lebeni Çorbası",
+      "aciklama": "Süzme yoğurt, dövme buğday ve nohut ile pişirilen, nane ve tereyağlı sosla sunulan ferahlatıcı ova çorbası."
+    },
+    {
+      "ad": "Ağzı Açık",
+      "aciklama": "Baharatlı kıymalı harcın açılan yuvarlak hamurların üzerine yerleştirilip kızgın yağda nar gibi kızartılmasıyla yapılan börek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki şiddetli çöl sıcaklarından kaçınmak için ilkbahar (mart-mayıs) ve sonbahar (ekim-kasım) ayları idealdir.",
+    "ulasim_notu": "Şanlıurfa il merkezine yaklaşık 50 kilometre mesafede yer alır; D885 karayolu üzerinden minibüs ve özel araçla doğrudan ulaşılır.",
+    "kulturel_ipucu": "Bölgede sıcak saatlerde mırra ikramı ve konukseverlik geleneği yaygındır; kırsal alanlarda yerel kerpiç mimari örnekleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Akçakale Höyüğü Şanlıurfa",
+    "Harran Ovası tarım alanları",
+    "Akçakale kırsalı Şanlıurfa"
+  ]
+}

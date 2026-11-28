@@ -1,0 +1,56 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Ceylanpınar",
+  "ilce_slug": "ceylanpinar",
+  "ilce_qid": "Q917838",
+  "spot": "Suriye sınır hattında uzanan Ceylanpınar, adını aldığı zarif ceylanları, devasa tarım işletmesi ve Mezopotamya bozkırının kadim su kaynaklarıyla öne çıkar.",
+  "genel_bakis": "Güneydoğu Anadolu Bölgesi'nin güney ucunda, Suriye sınırında konumlanan Ceylanpınar, adını bölgede asırlardır serbestçe yaşayan nesli koruma altındaki ceylanlardan almaktadır. Geniş ve düz Mezopotamya ovalarının üzerinde kurulu olan ilçe, dünyanın en büyük tarım işletmelerinden biri olan Ceylanpınar Tarım İşletmesi arazilerine ev sahipliği yapar. Karasal iklimin hâkim olduğu ilçe toprakları, tarih boyunca Fırat ve Dicle havzalarının kesişim noktalarında verimli tarım ve hayvancılık faaliyetlerinin odağı olmuştur.\n\nİlçe coğrafyası, Ceylanpınar Tarım İşletmesi bünyesindeki ceylan ve halep keçisi yetiştirme alanları, antik dönem yerleşim izleri ve Habur Çayı'nın doğduğu karstik pınar kaynaklarıyla şekillenmiştir. Düz bozkır topoğrafyasında uzanan fıstık bahçeleri, buğday tarlaları ve geleneksel kerpiç mimarisi, ilçenin karakteristik kırsal dokusunu oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ceylanpınar Tarım İşletmesi ve Ceylan Üretim İstasyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Cumhuriyetin ilk yıllarında kurulan ve Türkiye'nin en büyük tarım arazilerinden biri olan işletme bünyesinde, koruma altındaki Anadolu ceylanlarının (Gazella subgutturosa) doğal ortamlarında üretimi ve korunması yürütülmektedir.",
+      "gorsel_arama_terimi": "Ceylanpınar ceylan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Rasülayn Su Kaynakları ve Habur Çayı Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri'nin önemli kollarından Habur Çayı'nı besleyen ve sınır hattı boyunca yüzeye çıkan karstik su gözleri, kurak Mezopotamya bozkırına hayat veren doğal su havzalarıdır.",
+      "gorsel_arama_terimi": "Habur Çayı Şanlıurfa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ceylanpınar Tarihi Höyük Yerleşimleri",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe sınırları genelinde ve sınır boyu ovalarında yer alan, Neolitik ve Tunç Çağı dönemlerine tarihlenen arkeolojik höyükler, bölgenin binlerce yıllık kadim tarım geçmişini yansıtır.",
+      "gorsel_arama_terimi": "Ceylanpınar höyük",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ceylanpınar Tava",
+      "aciklama": "Yörede yetiştirilen koyun eti, domates, sarımsak ve pul biberin fırın tepsisinde harmanlanıp taş fırında ağır ateşte pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Lebeni Çorbası",
+      "aciklama": "Dövme buğday ve nohut ile mayalanan yoğurdun harmanlanmasıyla soğuk servis edilen ferahlatıcı yöresel çorbadır."
+    },
+    {
+      "ad": "Söğürme",
+      "aciklama": "Közlenmiş patlıcanların tereyağı ve sarımsakla buluşturulup sade veya kıymalı olarak sunulduğu geleneksel yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz sıcaklarının çok yüksek seyretmesi nedeniyle ziyaret için en uygun dönem nisan-mayıs ve ekim-kasım aylarıdır.",
+    "ulasim_notu": "Şanlıurfa il merkezine yaklaşık 140 kilometre mesafede bulunan ilçeye Viranşehir üzerinden kara yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Sınır hattında yer alan ilçede tarımsal üretim döngüsü ve hasat mevsimi kırsal yaşam ritmini doğrudan belirler."
+  },
+  "gorsel_arama_terimleri": [
+    "Ceylanpınar ceylan",
+    "Ceylanpınar tarım işletmesi",
+    "Habur Çayı Şanlıurfa"
+  ]
+}

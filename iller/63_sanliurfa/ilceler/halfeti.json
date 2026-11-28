@@ -1,0 +1,63 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Halfeti",
+  "ilce_slug": "halfeti",
+  "ilce_qid": "Q49103996",
+  "spot": "Fırat Nehri kıyısında yükselen taş konakları, su altında kalan tarihi dokusu ve siyah gülüyle Halfeti, Güneydoğu Anadolu'nun simge yerleşimlerindendir.",
+  "genel_bakis": "Birecik Barajı'nın inşasıyla birlikte yerleşim alanının önemli bir bölümü Fırat Nehri'nin suları altında kalan Halfeti, bölgenin köklü geçmişini ve geleneksel taş mimarisini yansıtan özgün bir yerleşimdir. Nehir boyunca sıralanan kesme taş evler, dar sokaklar ve su yüzeyinde kalan mimari kalıntılar, ilçenin kendine has topoğrafyasıyla bütünleşir. Karagül adıyla bilinen ve yalnızca bölgenin mikroklimatik toprak yapısında yetişen endemik gül türü, yerleşimin kültürel kimliğinde belirleyici bir yere sahiptir.\n\nİlçe genelinde Fırat kıyısı boyunca uzanan kanyonlar, tarihi savunma kalıntıları ve sarp yamaçlara kurulu terk edilmiş köyler dikkat çeker. Ziyaretçiler su yolu üzerinden tarihi yapıları, kanyon vadilerini ve kaya yerleşimlerini izleme olanağı bulur. Sakin şehir unvanına sahip olan yerleşim, Fırat Havzası'nın doğal ve tarihi sürekliliğini bir arada sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Eski Halfeti Yerleşimi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Birecik Barajı göl aynası kıyısında yer alan tarihi taş evler, kemerli geçitler ve geleneksel Urfa mimarisini yansıtan konaklardan oluşan yerleşim dokusudur.",
+      "gorsel_arama_terimi": "Eski Halfeti taş evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Savaşan Köyü ve Batık Minare",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Baraj sularının yükselmesi sonucu göl altında kalan köyde, su seviyesinin üzerinde yükselen taş cami minaresi ve terk edilmiş taş konaklar bulunur.",
+      "gorsel_arama_terimi": "Halfeti Savaşan Köyü batık minare",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Halfeti Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyıl başında kesme taştan inşa edilen ve taban kısmı baraj suları altında kalan tarihi cami, Fırat Nehri kenarındaki konumuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Halfeti Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Fırat Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri'nin sarp kalker kayalıkları yararak oluşturduğu, tekne rotası boyunca sarp vadiler ve kaya mağaralarının eşlik ettiği derin kanyon hattıdır.",
+      "gorsel_arama_terimi": "Fırat kanyonu Halfeti",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şabut Balığı",
+      "aciklama": "Fırat Nehri'ne özgü endemik bir tatlı su balığı türü olup ızgara ve buğulama yöntemleriyle pişirilir."
+    },
+    {
+      "ad": "Patlıcan Kebabı",
+      "aciklama": "Bölgede yetişen yerel patlıcanlar ve zırhta çekilmiş kuzu kıymasının şişte közlenmesiyle hazırlanan geleneksel kebap çeşididir."
+    },
+    {
+      "ad": "Haşhaş Kebabı",
+      "aciklama": "Zırhla kıyılan kuzu etinin sarımsak ve taze baharatlarla yoğrularak kömür ateşinde pişirildiği yöresel et yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, nehir gezileri ve açık hava yürüyüşleri için hava sıcaklığının en uygun olduğu dönemdir.",
+    "ulasim_notu": "Şanlıurfa ve Gaziantep üzerinden kara yolu bağlantısı bulunan ilçede tarihi noktalara Fırat kıyısından kalkan teknelerle ulaşılır.",
+    "kulturel_ipucu": "Bölgeye özgü karagülün açma dönemi ilkbahar aylarıdır; taş sokaklarda yöreye has kesme taş işçiliği ayrıntıları incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Halfeti Savaşan Köyü batık minare",
+    "Eski Halfeti taş evleri",
+    "Fırat kanyonu Halfeti"
+  ]
+}

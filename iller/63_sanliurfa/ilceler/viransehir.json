@@ -1,0 +1,56 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Viranşehir",
+  "ilce_slug": "viransehir",
+  "ilce_qid": "Q2430648",
+  "spot": "İpek Yolu güzergahındaki köklü geçmişi, antik mimari kalıntıları ve verimli tarım topraklarıyla Yukarı Mezopotamya'nın önemli yerleşim merkezlerindendir.",
+  "genel_bakis": "Şanlıurfa il merkezinin doğusunda yer alan Viranşehir, kadim İpek Yolu üzerinde konumlanmış zengin bir kültürel mirasa sahiptir. Antik çağlarda Tella ve Constantina adlarıyla anılan yerleşim, Roma, Bizans, Emevi ve Osmanlı dönemlerinde önemli bir ticaret ve konaklama durağı işlevi görmüştür. Karacadağ'ın güney eteklerinden Harran Ovası'na doğru uzanan bereketli düzlükler, tarih boyunca ilçeyi stratejik bir tarım ve yerleşim havzası haline getirmiştir.\n\nİlçe genelinde yüzeye çıkan bazalt taş örgülü sur kalıntıları, antik kilise temelleri ve çevredeki höyükler, Viranşehir'in çok katmanlı geçmişini gözler önüne serer. Geleneksel Mezopotamya kültürünün günlük yaşama yansıdığı ilçe, zengin mutfak kültürü ve tarihi yol güzergahı niteliğiyle bölgenin özgün duraklarından birini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çemdin Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Viranşehir ilçe merkezine yakın konumda bulunan kale, yüksek bir tepe üzerine inşa edilmiş bazalt taş örgülü surlarıyla dikkat çeker. Bölgedeki askeri mimarinin ve tarihi savunma hatlarının önemli örneklerindendir.",
+      "gorsel_arama_terimi": "Çemdin Kalesi Viranşehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hadi Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe sınırları içindeki kayalık yükseltide yer alan kalıntı, Geç Antik ve Orta Çağ dönemlerinde askeri gözetleme ve savunma amacıyla kullanılan stratejik bir hisar niteliğindedir.",
+      "gorsel_arama_terimi": "Hadi Kalesi Viranşehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yolbilen Antik Yerleşimi",
+      "kategori": "Antik Kent",
+      "aciklama": "Viranşehir kırsalında bulunan antik yerleşim alanı, Roma ve Geç Antik dönemlere tarihlenen mimari taş bloklar, kaya mezarları ve sarnıç kalıntılarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Yolbilen Viranşehir kalıntıları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Söğürme",
+      "aciklama": "Közlenmiş patlıcanların zırhtan geçirilip sade yağ ve sarımsakla harmanlanmasıyla hazırlanan, et yemeklerinin yanında sunulan geleneksel bir lezzettir."
+    },
+    {
+      "ad": "Viranşehir Tavası",
+      "aciklama": "Kuzu eti, yerli biber, domates ve sarımsağın fırın tepsisinde ağır ateşte pişirilmesiyle yapılan yöreye özgü fırın yemeğidir."
+    },
+    {
+      "ad": "Lebeni",
+      "aciklama": "Haşlanmış buğday ve nohut ile süzme yoğurdun buluştuğu, nane ve zeytinyağı ile tatlandırılan ferahlatıcı yöresel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki yüksek sıcaklıklar göz önüne alındığında, ilçeyi ziyaret etmek için en uygun dönem ilkbahar ve sonbahar aylarıdır.",
+    "ulasim_notu": "Şanlıurfa il merkezine yaklaşık 90 kilometre mesafede bulunan ilçeye D400 karayolu üzerinden karayoluyla doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezinde haftalık kurulan pazarlarda yerel tarım ürünleri ve geleneksel dokuma örnekleri yakından incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çemdin Kalesi",
+    "Viranşehir Şanlıurfa",
+    "Viranşehir taş mimari"
+  ]
+}

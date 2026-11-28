@@ -1,0 +1,64 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Hilvan",
+  "ilce_slug": "hilvan",
+  "ilce_qid": "Q990319",
+  "spot": "Fırat Havzası'nın kadim Neolitik mirasını taşıyan Hilvan, geniş tarım bozkırları ve kıyıya uzanan vadileriyle dikkat çeker.",
+  "genel_bakis": "Hilvan, Güneydoğu Anadolu Bölgesi'nde Şanlıurfa ile Siverek arasındaki geçiş kuşağında yer alan köklü bir yerleşim merkezidir. Fırat Nehri havzasının bereketli toprakları üzerinde yükselen ilçe, tarih öncesi çağlardan itibaren kesintisiz iskâna sahne olmuştur. Çanak Çömleksiz Neolitik dönemin dünya çapındaki en mühim merkezlerinden Nevalı Çori yerleşimi, bölgenin insanlık tarihindeki belirleyici konumunu belgeler.\n\nGünümüzde Atatürk Baraj Gölü kıyılarıyla çevrelenen Hilvan; geleneksel taş mimarili köy dokuları, höyük kalıntıları ve geniş plato düzlükleriyle sakin bir Anadolu atmosferi sunar. Karasal iklimin hüküm sürdüğü bu geniş bozkır coğrafyasında tarım ve hayvancılık temel yaşam kültürünü şekillendirirken, yöre mutfağı da zengin lezzet geleneğini korumayı sürdürür.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Nevalı Çori Antik Yerleşimi Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Çanak Çömleksiz Neolitik döneme tarihlenen ve tapınak mimarisiyle uygarlık tarihine ışık tutan anıtsal yerleşim alanıdır. Günümüzde bir bölümü baraj suları altında kalsa da kıyı hattındaki arkeolojik coğrafya önemini korur.",
+      "gorsel_arama_terimi": "Nevali Cori Sanliurfa",
+      "wikidata_qid": "Q1151606"
+    },
+    {
+      "ad": "Uluyazı Köyü Tarihi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyılın son çeyreğinde kesme bazalt ve kalker taş işçiliğiyle inşa edilmiş olan ibadethane, bindirme ahşap tavan konstrüksiyonu ve yöresel taş işçiliğiyle dikkat çeken özgün bir Osmanlı dönemi kırsal mimari örneğidir.",
+      "gorsel_arama_terimi": "Uluyazi Camii Hilvan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnik Mağaraları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kırbaşı kırsalında kalker oluşumlu kayalıklarda yer alan doğal kaya sığınakları ve oyuklarıdır. Bölgenin jeolojik yapısını ve eski çağlarda barınma amacıyla kullanılan doğal oluşumları yansıtır.",
+      "gorsel_arama_terimi": "Inik Magaralari Hilvan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Atatürk Baraj Gölü Hilvan Kıyısı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Fırat Nehri'nin geniş su aynası ile Hilvan'ın kıraç düzlüklerinin buluştuğu kıyı şerididir. Geniş ufuk manzarası ve su kuşu hareketliliği sunan dingin bir doğal seyir hattıdır.",
+      "gorsel_arama_terimi": "Ataturk Baraji Golu Hilvan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hilvan Tavası",
+      "aciklama": "Kuzu eti, yerli biber, sarımsak ve domatesin taş fırında ağır ateşte pişirilmesiyle hazırlanan yöreye özgü geleneksel fırın yemeği."
+    },
+    {
+      "ad": "Söğürme",
+      "aciklama": "Közlenmiş patlıcanların tereyağı ve sarımsakla harmanlanıp pul biber eşliğinde sunulduğu köklü bir meze türü."
+    },
+    {
+      "ad": "Ağzı Açık",
+      "aciklama": "Özel açılmış hamur üzerine baharatlı kıymalı harcın konulup kenarları pile şeklinde kapatılarak kızartılmasıyla yapılan hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki şiddetli bozkır sıcaklarından kaçınmak adına ilkbahar ve sonbahar ayları seyahat için en elverişli dönemdir.",
+    "ulasim_notu": "Şanlıurfa-Diyarbakır D885 karayolu üzerinde bulunan ilçeye il merkezinden karayolu vasıtalarıyla ortalama 45 dakikada ulaşılabilir.",
+    "kulturel_ipucu": "İlçeye bağlı köylerde geleneksel taş işçiliğiyle yapılmış ambar ve ev mimarisini gözlemleyebilir, yerel üreticilerden karakovan balı temin edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Nevali Cori Sanliurfa",
+    "Ataturk Baraji Hilvan",
+    "Hilvan Sanliurfa",
+    "Uluyazi Koyu Hilvan"
+  ]
+}

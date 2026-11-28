@@ -1,0 +1,93 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "il_slug": "sanliurfa",
+  "il_qid": "Q388469",
+  "bolge": "Güneydoğu Anadolu",
+  "kapak_baslik": "Tarihin Sıfır Noktası ve Kadim İnançların Kavşağı",
+  "kapak_alt_baslik": "Göbeklitepe'den Harran Ovası'na uzanan Neolitik miras, kutsal havzalar ve Fırat kıyısında şekillenen çok katmanlı medeniyet",
+  "kapak_gorsel_sorgulari": [
+    "Göbeklitepe",
+    "Balıklıgöl Şanlıurfa",
+    "Harran Evleri",
+    "Halfeti Savaşan Köyü"
+  ],
+  "editoryal_giris": "Bereketli Hilal'in kuzey ucunda, Fırat Nehri'nin hayat verdiği kadim Mezopotamya topraklarında yükselen Şanlıurfa; insanlık tarihinin başlangıç eşiğini temsil eden Neolitik yerleşimleri, bin yıllık monoteist inanç havzalarını ve zengin mimari mirasını bir arada barındırır. Haliliye sınırlarındaki Göbeklitepe ve Karahantepe merkezli Taş Tepeler projesi, Neolitik Çağ'ın anıtsal mimarisini ve ritüel dünyasını aydınlatarak yerleşik hayatın bilinen sınırlarını kökten değiştirmiştir. Eyyübiye'de Halil-ür Rahman ile Aynzeliha göllerinin çevrelediği Balıklıgöl yerleşkesi, Rızvaniye ve Mevlid-i Halil camileri ile Urfa Kalesi eteklerinde dingin bir manevi ve kentsel merkez oluşturur.\n\nİlin güneyindeki Harran Ovası, Geç Tunç Çağı'ndan Emeviler dönemine kadar kesintisiz yerleşim gören kadim höyüğü, dünyanın ilk İslam üniversitesi kalıntıları ve konik kubbeli kerpiç mimarisiyle açık hava müzesi niteliğindedir. Batıda Fırat Vadisi boyunca uzanan Halfeti'nin kesme taş mimarili batık sokakları ve Birecik'in nehir boyu ekosistemi, kentin arkeolojik derinliğine zengin bir coğrafi peyzaj katar. Taş konakların çevrelediği hanlar, çarşılar ve mozaik müzeleriyle Şanlıurfa; geçmişi bugüne bağlayan benzersiz bir uygarlık atlasıdır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Güneydoğu Anadolu steplerinde, Karacadağ volkanik kütlesi ile Harran ve Suruç ovaları arasında yer alır. Karasal iklim hakimdir; yazlar kurak ve sıcak, kışlar ılık geçer.",
+    "en_iyi_mevsim": "İlkbahar (mart-mayıs) ve sonbahar (eylül-kasım) ayları ılıman hava koşullarıyla en verimli dönemdir.",
+    "ulasim_mantigi": "GAP Havalimanı doğrudan uçuşlar sunar. İl merkezi ile Halfeti, Birecik ve Harran gibi çevre merkezler arasında otoyol ve karayolu bağlantıları gelişmiştir.",
+    "one_cikan_kimlik": [
+      "Taş Tepeler ve Neolitik Arkeoloji",
+      "Peygamberler Şehri İnanç Kültürü",
+      "Geleneksel Kerpiç ve Kesme Taş Mimarisi",
+      "Mezopotamya Gastronomi Geleneği"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kadim Merkez ve İnanç Havzası",
+      "duraklar": [
+        "Balıklıgöl",
+        "Rızvaniye Camii",
+        "Urfa Kalesi",
+        "Şanlıurfa Arkeoloji Müzesi",
+        "Haleplibahçe Mozaik Müzesi",
+        "Gümrük Hanı"
+      ],
+      "aciklama": "Günün ilk saatlerinde Halil-ür Rahman ve Aynzeliha göllerini kapsayan Balıklıgöl havzası ile kale etekleri adımlanır. Ardından Türkiye'nin en kapsamlı koleksiyonlarından birini sunan Şanlıurfa Arkeoloji Müzesi ve Haleplibahçe Mozaik Müzesi gezilerek tarihi çarşılarda mimari doku incelenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Neolitik Eşik ve Harran Ovası",
+      "duraklar": [
+        "Göbeklitepe Arkeolojik Alanı",
+        "Harran Ören Yeri",
+        "Harran Konik Kubbeli Evleri",
+        "Harran Ulu Camii",
+        "Şuayb Şehri"
+      ],
+      "aciklama": "Sabah Neolitik dönemin anıtsal T biçimli dikilitaşlarını barındıran Göbeklitepe ziyaret edilir. Öğleden sonra güneye, Harran Ovası'na inilerek konik kubbeli mimari doku, antik üniversite kalıntıları ve Roma dönemi kaya mimarisini yansıtan Şuayb Şehri keşfedilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Fırat Kanyonları ve Doğa Mirası",
+      "duraklar": [
+        "Birecik Kelaynak Üretme İstasyonu",
+        "Birecik Kalesi",
+        "Eski Halfeti",
+        "Savaşan Köyü Batık Minare",
+        "Rumkale Çevresi"
+      ],
+      "aciklama": "Fırat Nehri havzasına doğru ilerleyerek Birecik'te endemik kelaynak popülasyonu ve tarihi kale görülür. Ardından Halfeti'ye geçilerek kanyon boyunca tekne hattıyla batık Savaşan Köyü ve nehir kıyısındaki sivil taş mimari örnekleri incelenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Urfa Kebabı",
+      "aciklama": "Zırhla çekilmiş koyun eti ve sade yağın şişte közlenmesiyle hazırlanan, bölgeye özgü tescilli kebap."
+    },
+    {
+      "ad": "Çiğ Köfte",
+      "aciklama": "İnce bulgur, yağsız kıyma, Şanlıurfa isotu ve özel baharatların taş leğende uzun süre yoğrulmasıyla yapılan geleneksel lezzet."
+    },
+    {
+      "ad": "Şıllık Tatlısı",
+      "aciklama": "İnce akıtma hamurları arasına bol ceviz içi serilerek sade yağ ve şerbetle sunulan hafif tatlı."
+    },
+    {
+      "ad": "Urfa Boranisi",
+      "aciklama": "Pazı sapı, nohut, küçük et köfteleri ve yoğurtlu sosun birleşiminden oluşan kadim kış yemeği."
+    },
+    {
+      "ad": "Ağzı Açık",
+      "aciklama": "Açılan yuvarlak hamurların üzerine baharatlı kıymalı harcın yerleştirilip kenarları kıvrılarak yağda kızartılmasıyla yapılan hamur işi."
+    },
+    {
+      "ad": "Bostana",
+      "aciklama": "Domates, salatalık ve taze otların çok ince kıyılıp nar ekşisi ve isotla tatlandırıldığı ferahlatıcı soğuk başlangıç."
+    }
+  ],
+  "editoryal_not": "Karasal iklim sebebiyle açık arkeolojik alanlar ile ova yerleşimlerini sabahın erken saatlerinde gezmek rahatlık sağlar. Tarihi sokakların ve arkeolojik sit alanlarının dokusunu korumak adına yürüyüşe uygun donanım tercih edilmelidir."
+}

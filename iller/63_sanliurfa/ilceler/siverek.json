@@ -1,0 +1,64 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Siverek",
+  "ilce_slug": "siverek",
+  "ilce_qid": "Q3379626",
+  "spot": "Sönmüş volkan Karacadağ'ın bazalt platosunda yükselen Siverek, görkemli kalesi, tarihi taş konakları ve Fırat kıyısındaki Takoran Vadisi ile kadim Mezopotamya mirasını yaşatıyor.",
+  "genel_bakis": "Güneydoğu Anadolu Bölgesi'nin geniş volkanik platosunda yer alan Siverek, sönmüş bir kalkan volkan olan Karacadağ'ın eteklerinde kurulmuştur. Bölgenin karakteristik siyah bazalt taşından inşa edilen tarihi dokusu, ilçeye kendine özgü bir mimari kimlik kazandırır. İpek Yolu güzergâhında yer alması dolayısıyla Asurlulardan Romalılara, Bizans'tan Osmanlılara kadar pek çok medeniyetin izini taşıyan yerleşim, Fırat Nehri havzası ile dağlık coğrafyanın kesişim noktasında stratejik bir konumda bulunmaktadır.\n\nİlçenin doğal ve kültürel zenginliği, şehir merkezindeki tarihi kale ve camilerden Fırat kıyısındaki Takoran Vadisi'ne kadar uzanır. Kanyonları, su altı mağaraları ve kaya mezarlarıyla dikkat çeken kıyı kesimleri zengin bir doğa rotası sunarken; kentin geleneksel sokaklarında taş evler ve hanlar göze çarpar. Karacadağ'ın verimli toprakları ve kendine has mikrokliması ise ilçenin köklü mutfak kültürünün temelini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Siverek Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki yüksek bir höyük üzerine kurulmuş olan kale, antik çağlardan beri savunma amacıyla kullanılmıştır. Asur ve Roma dönemlerinden izler barındıran yapı, kesme bazalt taşlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Siverek Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Takoran Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri üzerinde Atatürk Baraj Gölü sularının oluşturduğu vadi, dik kanyon yamaçları, şelaleleri, kaya mezarları ve zengin bitki örtüsüyle öne çıkan etkileyici bir doğal rotadır.",
+      "gorsel_arama_terimi": "Takoran Vadisi Siverek",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Siverek Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Orta Çağ İslam mimarisinin bölgedeki önemli temsilcilerinden olan cami, yöreye özgü siyah kesme bazalt taşından inşa edilmiştir. Geniş avlusu ve sade revaklarıyla ilçenin manevi merkezidir.",
+      "gorsel_arama_terimi": "Siverek Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karacadağ",
+      "kategori": "Doğal Alan",
+      "aciklama": "Şanlıurfa ile Diyarbakır sınırında yükselen sönmüş kalkan volkan, bazalt taşlı geniş platosu, yabani buğdayın genetik anavatanı olması ve endemik florasıyla tanınır.",
+      "gorsel_arama_terimi": "Karacadağ",
+      "wikidata_qid": "Q1267866"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Siverek Tavası",
+      "aciklama": "Zırhla kıyılmış kuzu eti, domates, sarımsak ve yöreye özgü biberlerin fırın tepsisinde taş fırında ağır ağır pişirilmesiyle hazırlanan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Karacadağ Pirinci",
+      "aciklama": "Karacadağ'ın volkanik bazalt topraklarında eriyen kar sularıyla yetiştirilen, kendine has aroması ve yüksek besin değeriyle bilinen yöresel tescilli pirinçtir."
+    },
+    {
+      "ad": "Kavurmalı Siverek Pidesi",
+      "aciklama": "Geleneksel yöntemlerle dinlendirilmiş et kavurmasının ince hamur üzerine yayılarak odun ateşinde pişirilmesiyle yapılan yöresel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, sıcaklıkların ılıman seyrettiği en elverişli zamanlardır.",
+    "ulasim_notu": "Şanlıurfa ile Diyarbakır arasındaki ana karayolu üzerinde bulunur. İki il merkezinden de karayoluyla düzenli toplu taşıma araçları çalışır.",
+    "kulturel_ipucu": "Bazalt taş mimarili eski sokak dokusunu yürüyerek keşfetmek ve Fırat kıyısındaki vadi hatlarında tekne gezintisi yapmak önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Siverek Kalesi",
+    "Takoran Vadisi",
+    "Siverek Ulu Camii",
+    "Karacadağ"
+  ]
+}

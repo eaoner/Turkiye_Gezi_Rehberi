@@ -1,0 +1,56 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Bozova",
+  "ilce_slug": "bozova",
+  "ilce_qid": "Q49101396",
+  "spot": "Fırat Nehri havzasında, Atatürk Baraj Gölü kıyısındaki yarımadaları, bereketli fıstık bahçeleri ve köklü höyükleriyle öne çıkan kadim Güneydoğu ilçesi.",
+  "genel_bakis": "Bozova, Şanlıurfa il merkezinin kuzeybatısında, Güneydoğu Anadolu Bölgesi'nin bereketli toprakları ile Fırat Havzası'nın kesişiminde yer alır. İlçenin kuzey sınırlarını boydan boya kuşatan Atatürk Baraj Gölü, bölgenin kara iklimini yumuşatan devasa bir su yüzeyi oluşturur. İlk Tunç Çağı'ndan bu yana kesintisiz iskân gören Titriş Höyük gibi önemli arkeolojik merkezlere ev sahipliği yapan ilçe coğrafyası, Mezopotamya ticaret yollarının Fırat geçiş noktalarından biri olarak tarih boyunca stratejik önemini korumuştur.\n\nİlçenin tarımsal kimliğini geniş fıstık bağları, zeytinlikler ve baraj gölü çevresindeki sulak alanlar belirler. Çatak kıyı şeridi, Fırat kıyısında yer alan çam koruları ve baraj göletinin oluşturduğu koylar, doğa gözlemi ve su sporları açısından ilçeye canlılık katar. Bozova, taş mimarili köy evleri, geleneksel bağ kültürü ve tarihi höyükleriyle Güneydoğu'nun sakin ve karakteristik duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çatak Tabiat Kıyısı ve Sosyal Tesisleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Atatürk Baraj Gölü kıyısında yer alan Çatak mevkii, göl manzaralı yarımadası, çam ormanları ve su sporları etkinlikleriyle Bozova'nın en bilinen mesire alanıdır.",
+      "gorsel_arama_terimi": "Bozova Çatak Atatürk Barajı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Titriş Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "İlk Tunç Çağı'na tarihlenen ve kentsel planlama özellikleriyle Anadolu arkeolojisinde kritik bir yer tutan höyük, dönemin ticaret yolları ve mezar kültürüne ışık tutar.",
+      "gorsel_arama_terimi": "Titris Hoyuk Bozova",
+      "wikidata_qid": "Q12812228"
+    },
+    {
+      "ad": "Atatürk Barajı Bozova Seyir Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Gövdesi Bozova ve Adıyaman sınırlarında yükselen Atatürk Barajı'nın heybetli yapısını ve göl havzasını panoramik olarak izleme olanağı sunan seyir noktasıdır.",
+      "gorsel_arama_terimi": "Ataturk Baraji Sanliurfa Bozova",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bozova Antep Fıstığı",
+      "aciklama": "İlçenin kireçli ve sıcak topraklarında yetişen, ince kabuğu ve yüksek yağ oranıyla öne çıkan coğrafi işaretli fıstık türüdür."
+    },
+    {
+      "ad": "Fırat Şabut Balığı Izgarası",
+      "aciklama": "Fırat Nehri ve Atatürk Baraj Gölü sularında yaşayan endemik şabut balığının köz ateşinde veya ızgarada sade pişirilmesiyle sunulan yerel balık yemeğidir."
+    },
+    {
+      "ad": "Borani",
+      "aciklama": "Pazı sapı, nohut, küçük köfteler ve kuzu etiyle pişirilen, yoğurtlu sarımsak sosu eşliğinde servis edilen geleneksel tencere aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ile sonbahar dönemi (eylül-ekim), su kenarı gezileri ve doğa yürüyüşleri için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Şanlıurfa il merkezine yaklaşık 38 kilometre mesafede bulunan ilçeye D875 karayolu üzerinden minibüs veya şahsi araçla rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Baraj gölü kıyısındaki Çatak bölgesinde Fırat balıkçılığı geleneklerini gözlemleyebilir, sonbahar aylarında fıstık hasadı hareketliliğine tanıklık edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Ataturk Dam",
+    "Bozova Catak",
+    "Titris Hoyuk"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Eyyübiye",
+  "ilce_slug": "eyyubiye",
+  "ilce_qid": "Q49103423",
+  "spot": "Balıklıgöl havzası, Urfa Kalesi ve tarihi hanlar bölgesini barındıran Eyyübiye, kentin kadim inanç ve ticaret mirasının kalbidir.",
+  "genel_bakis": "Eyyübiye, Şanlıurfa'nın tarihi kent çekirdeğini oluşturan ve binlerce yıllık kültürel katmanları bünyesinde barındıran merkez ilçesidir. İbrahim Peygamber'in ateşe atıldığı yer olarak rivayet edilen kutsal Balıklıgöl yerleşkesi, Halil-ür Rahman ve Aynzeliha gölleri ile Rızvaniye Camii bu alanda yer alır. Güneydeki sarp kayalık sırt üzerine kurulu Urfa Kalesi, iki anıtsal Korint sütunuyla ilçenin simgesel silüetini tamamlar.\n\nİlçenin dar sokakları, geleneksel Urfa taş mimarisinin inceliklerini yansıtan kabaltılar, avlulu konaklar ve asırlık ticaret merkezleriyle örülüdür. Gümrük Hanı, Sipahi Pazarı ve Kazaz Pazarı gibi tarihi çarşılar, geleneksel el sanatları ve baharat kültürüyle harmanlanan canlı dokusunu korur. Eyyübiye, inanç turizmiyle zengin kentsel belleği buluşturan bir açık hava müzesi niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Balıklıgöl (Halil-ür Rahman ve Aynzeliha)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Rivayete göre İbrahim Peygamber'in ateşe atıldığı yerde oluşan kutsal göller ile çevresindeki asırlık balıkları ve Rızvaniye Camii mimarisini kapsayan tarihi inanç merkezi.",
+      "gorsel_arama_terimi": "Balıklıgöl Şanlıurfa Halil-ür Rahman",
+      "wikidata_qid": "Q805878"
+    },
+    {
+      "ad": "Urfa Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Damlacık Dağı eteklerinde yükselen, üzerinde halk arasında Mancınık olarak bilinen iki anıtsal Korint sütunu barındıran ve ovaya hakim konuma sahip tarihi kale.",
+      "gorsel_arama_terimi": "Urfa Kalesi sütunlar",
+      "wikidata_qid": "Q6073105"
+    },
+    {
+      "ad": "Tarihi Gümrük Hanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Kanuni Sultan Süleyman döneminde inşa edilen, ortasından su kanalı geçen iki katlı avlusu ve çevresindeki geleneksel çarşılarıyla kentin en canlı ticaret yapısı.",
+      "gorsel_arama_terimi": "Gümrük Hanı Şanlıurfa",
+      "wikidata_qid": "Q23989932"
+    },
+    {
+      "ad": "Mevlid-i Halil Camii ve Mağarası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İbrahim Peygamber'in doğduğuna inanılan doğal mağaranın hemen bitişiğinde yer alan, Osmanlı döneminde genişletilmiş tarihi ibadet ve ziyaret alanı.",
+      "gorsel_arama_terimi": "Mevlid-i Halil Camii Şanlıurfa",
+      "wikidata_qid": "Q6074127"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Urfa Kebabı",
+      "aciklama": "Zırhla çekilmiş koyun eti ve sade tuz ile yoğrularak meşe kömürü ateşinde pişirilen geleneksel tescilli kebap."
+    },
+    {
+      "ad": "Çiğ Köfte",
+      "aciklama": "Esmer bulgur, yağsız kara et, tescilli Urfa isotu ve özel baharatların geniş bakır leğende uzun süre yoğrulmasıyla hazırlanan kültürel miras lezzeti."
+    },
+    {
+      "ad": "Şıllık Tatlısı",
+      "aciklama": "İnce akıtma hamurlarının arasına bol Urfa cevizi serpilip üzerine sadeyağ ve sıcak şerbet dökülerek servis edilen geleneksel tatlı."
+    },
+    {
+      "ad": "Mırra",
+      "aciklama": "Birkaç kez kaynatılarak yoğun kıvama getirilen, kulpsuz fincanlarda az miktarda sunulan geleneksel acı kahve."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (Mart-Mayıs) ve sonbahar (Eylül-Kasım) ayları, bölgedeki aşırı yaz sıcaklarından kaçınarak tarihi alanları yürüyerek gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Şanlıurfa şehir merkezinin güney çekirdeğinde yer alan ilçe merkezine kent içi toplu taşıma hatlarıyla veya çarşı bölgesinden yürüyerek kolayca ulaşılır.",
+    "kulturel_ipucu": "Tarihi hanlar ve kapalı çarşılarda geleneksel bakırcılık, yemenicilik ve baharat dokusu yakından incelenebilir; kutsal mekan ziyaretlerinde kılık kıyafet özenine dikkat edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Balıklıgöl Şanlıurfa",
+    "Urfa Kalesi",
+    "Gümrük Hanı Şanlıurfa",
+    "Halil-ür Rahman Camii"
+  ]
+}

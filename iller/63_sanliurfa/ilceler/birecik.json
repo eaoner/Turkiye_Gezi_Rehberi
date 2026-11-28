@@ -1,0 +1,64 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Birecik",
+  "ilce_slug": "birecik",
+  "ilce_qid": "Q49101346",
+  "spot": "Fırat Nehri'nin kıyısında yükselen tarihi kalesi, nesli koruma altındaki kelaynak kuşları ve verimli tarım havzasıyla Şanlıurfa'nın batı kapısı.",
+  "genel_bakis": "Birecik, Mezopotamya'ya hayat veren Fırat Nehri'nin doğu kıyısında, kadim kervan ve ticaret yollarının nehir geçiş noktasında kurulmuştur. Tarih boyunca Hitit, Asur, Roma, Bizans ve Osmanlı medeniyetlerine ev sahipliği yapan yerleşim, nehir boyunca uzanan kireçtaşı yamaçları ve sarp tepeye inşa edilen görkemli kalesiyle karakteristik bir coğrafi konuma sahiptir. Bölgenin simgesi haline gelen nesli tükenme tehlikesindeki kelaynak kuşlarının dünyadaki sayılı tabii üreme sahalarından biri Birecik'te yer almaktadır.\n\nİlçe, zengin fıstık bahçeleri ve nehir havzasının bereketli topraklarında yetişen tarım ürünleriyle çevrilidir. Fırat kıyısındaki geleneksel taş mimari örnekleri, tarihi köprüsü ve yerel mutfak kültürüyle öne çıkan Birecik; doğa gözlemcileri, tarih meraklıları ve Fırat vadisi gezginleri için güzergâhın vazgeçilmez duraklarından birini oluşturmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Birecik Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fırat Nehri'ne hâkim yüksek kireçtaşı bir tepe üzerine inşa edilen kale, Asur ve Roma dönemlerinden izler taşımakta olup Memlükler ve Osmanlılar devrinde kapsamlı onarımlar görmüştür. Heybetli burçları nehir vadisi boyunca uzanır.",
+      "gorsel_arama_terimi": "Birecik Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Birecik Kelaynak Üretme İstasyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Nesli küresel ölçekte tükenme tehlikesi altında olan kelaynak (Geronticus eremita) kuşlarının korunması ve çoğaltılması amacıyla 1977 yılında kurulan merkez, türün doğal kaya oyuklarındaki üreme döngüsünü koruma altında tutmaktadır.",
+      "gorsel_arama_terimi": "Birecik Kelaynak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Birecik Fırat Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fırat Nehri üzerine inşa edilen ve uzun yıllar Güneydoğu Anadolu ile batı bölgeleri arasındaki ana nehir geçişini sağlayan tarihi köprü, çelik kemerli tasarımıyla ilçenin kentsel siluetinin simge yapılarındandır.",
+      "gorsel_arama_terimi": "Birecik Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Birecik Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Memlük dönemine dayanan köklü geçmişi ve kesme taş işçiliğiyle dikkat çeken yapı, Fırat kıyısına yakın konumu ve sade revaklı mimarisiyle ilçenin önde gelen dini anıtları arasındadır.",
+      "gorsel_arama_terimi": "Birecik Ulu Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Birecik Patlıcan Kebabı",
+      "aciklama": "Birecik'in nehir boyu alüvyonlu topraklarında yetişen yöresel tescilli patlıcanları ile zırhta çekilmiş kuzu etinin şişe dizilerek köz ateşinde pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Haşhaş Kebabı",
+      "aciklama": "Kuzu kıymasının zırh ile çekildikten sonra sarımsak, kırmızı kapya biber ve baharatlarla harmanlanıp şişte pişirilmesiyle yapılan Birecik'e özgü kebap çeşididir."
+    },
+    {
+      "ad": "Birecik Fıstığı",
+      "aciklama": "Fırat havzasının kireçli topraklarında ve mikroklimalı ikliminde yetişen, dolgun yapısı ve aromatik tadıyla öne çıkan kabuklu kuru yemiştir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) hem ılıman hava şartları hem de kelaynak kuşlarının kuluçka ve hareketlilik dönemi açısından en uygun zaman dilimidir; sonbahar dönemi de tercih edilebilir.",
+    "ulasim_notu": "Şanlıurfa il merkezine yaklaşık 80 kilometre, Gaziantep'e ise yaklaşık 60 kilometre mesafededir. O-52 / E90 otoyolu ve D400 karayolu üzerinden karayoluyla doğrudan ulaşım mümkündür.",
+    "kulturel_ipucu": "Kelaynak kuşlarının bahar aylarında göç ve üreme döngüsünü gözlemlemek için nehir yamacındaki istasyon sahasında sessizliği korumaya özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Birecik Kalesi",
+    "Birecik Kelaynak",
+    "Birecik Köprüsü Fırat",
+    "Birecik Ulu Camii"
+  ]
+}

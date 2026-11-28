@@ -1,0 +1,56 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Haliliye",
+  "ilce_slug": "haliliye",
+  "ilce_qid": "Q49103997",
+  "spot": "İnsanlık tarihinin bilinen en eski anıtsal tapınak komplekslerine ve zengin Mezopotamya kültür mirasına ev sahipliği yapan kadim merkez.",
+  "genel_bakis": "Şanlıurfa il merkezinin doğu ve kuzeydoğu kesimini kapsayan Haliliye, insanlık tarihinin başlangıç noktası kabul edilen arkeolojik alanlarıyla küresel ölçekte büyük bir öneme sahiptir. İlçe sınırlarında yer alan Göbeklitepe, yerleşik hayata geçiş ve inanç sistemlerinin kökenine dair bilinen tüm ezberleri değiştirmiş, anıtsal T biçimli dikilitaşları ve kabartma figürleriyle Neolitik Çağ mimarisinin en gelişmiş örneğini sunmuştur. Verimli Harran Ovası'nın kuzey sınırında konumlanan ilçe, binlerce yıllık kesintisiz kültürel birikimi modern kentsel yaşamla bir arada taşır.\n\nHaliliye, zengin kırsal alanları ve Neolitik Çağ Taş Tepeler projesi kapsamındaki arkeolojik kazı sahalarıyla açık hava müzesi niteliğindedir. İlçede geleneksel taş işçiliği ve Mezopotamya'nın köklü mutfak kültürü günlük yaşamın merkezinde yer alır. Karasal iklim koşullarının hâkim olduğu coğrafya, özellikle bahar aylarında tarih ve kültür odaklı geziler için elverişli bir güzergâh oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Göbeklitepe Arkeolojik Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "Günümüzden yaklaşık 12 bin yıl öncesine tarihlenen ve UNESCO Dünya Mirası Listesi'nde yer alan Göbeklitepe, dairesel planlı anıtsal yapıları ve üzerinde hayvan kabartmaları bulunan T biçimli dikilitaşlarıyla Neolitik Çağ'ın en önemli inanç merkezidir.",
+      "gorsel_arama_terimi": "Göbeklitepe",
+      "wikidata_qid": "Q188981"
+    },
+    {
+      "ad": "Karahantepe Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Taş Tepeler projesinin önemli duraklarından biri olan Karahantepe, Neolitik döneme ait sütunlu yapıları, kaya zeminine oyulmuş özel alanları ve insan başı heykelleriyle dönemin sanatsal ve toplumsal yapısını yansıtır.",
+      "gorsel_arama_terimi": "Karahantepe",
+      "wikidata_qid": "Q108785641"
+    },
+    {
+      "ad": "Germuş Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dağeteği Köyü yakınlarında bulunan ve 19. yüzyılda inşa edilen Surp Asdvadzadzin Kilisesi olarak da bilinen tarihi yapı, kesme taş mimarisi ve tonozlu tavan örtüsüyle dönemin kırsal mimari mirasını günümüze taşır.",
+      "gorsel_arama_terimi": "Germuş Kilisesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Urfa Kebabı",
+      "aciklama": "Zırhla kıyılan koyun eti ve sade kuyruk yağının şişe dizilerek köz ateşinde pişirilmesiyle hazırlanan acısız geleneksel kebap."
+    },
+    {
+      "ad": "Şıllık Tatlısı",
+      "aciklama": "İnce akıtma hamurlarının arasına ceviz içi yerleştirilip üzerine tereyağlı sıcak şerbet dökülerek servis edilen tescilli tatlı."
+    },
+    {
+      "ad": "Urfa Çiğ Köftesi",
+      "aciklama": "İnce esmer bulgur, yağsız kara et, tescilli Urfa isotu ve özel baharatların geniş bakır leğende uzun süre yoğrulmasıyla hazırlanan kültürel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (mart-mayıs) ve sonbahar (eylül-kasım) ayları, aşırı yaz sıcaklarının görülmediği en elverişli gezi dönemidir.",
+    "ulasim_notu": "Şanlıurfa GAP Havalimanı ve il merkezinden ilçe merkezine düzenli servis ve toplu taşıma araçlarıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Göbeklitepe ve Karahantepe açık kazı alanlarını gezerken güneş koruyucu şapka bulundurulması ve rahat yürüyüş ayakkabıları tercih edilmesi tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Göbeklitepe",
+    "Karahantepe",
+    "Germuş Kilisesi"
+  ]
+}

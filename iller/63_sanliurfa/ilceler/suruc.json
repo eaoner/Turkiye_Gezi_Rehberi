@@ -1,0 +1,56 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Suruç",
+  "ilce_slug": "suruc",
+  "ilce_qid": "Q2203170",
+  "spot": "Suruç Ovası'nın bereketli toprakları üzerinde yükselen höyükleri, kadim su kuyuları ve ipek dokumacılığı geçmişiyle öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Suruç, Güneydoğu Anadolu Bölgesi'nde Şanlıurfa il merkezinin güneybatısında, Mezopotamya'nın verimli tarım havzalarından biri olan geniş Suruç Ovası üzerinde yer alır. Antik dönemde Batnae (Batna) adıyla anılan ve İpek Yolu'nun güney geçiş hatlarından birini oluşturan ilçe, tarih boyunca Asur, Roma, Bizans, Emevi ve Osmanlı idaresi altında önemli bir ticaret ve konaklama merkezi hüviyetini korumuştur.\n\nKarasal iklim kuşağında yer alan Suruç, geçmişten bu yana ünlü narları, pamuk tarlaları ve geleneksel ipekçilik zanaatıyla anılır. Düz ova coğrafyasına serpilmiş onlarca antik höyük, asırlık taş sarnıçlar ve kadim su kuyuları, ilçenin bin yıllara uzanan yerleşim sürekliliğini ve kültürel derinliğini somut biçimde gözler önüne serer.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Suruç Höyüğü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yükselen ve ilk Tunç Çağı'ndan itibaren kesintisiz yerleşim gördüğü bilinen höyük, kadim ova uygarlıklarının arkeolojik katmanlarını bünyesinde barındırır.",
+      "gorsel_arama_terimi": "Suruç Höyüğü Şanlıurfa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Ziyaret Tepesi ve Su Kuyuları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Suruç yerleşiminin su ihtiyacını yüzyıllar boyunca karşılayan geleneksel su sarnıçları ve çevresindeki tarihi taş doku, yörenin kadim su mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Suruç tarihi su kuyuları Şanlıurfa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Suruç Ovası Nar Bahçeleri ve Tarım Havzası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Coğrafi işaret tescilli Suruç narı ağaçları ve uçsuz bucaksız tarım düzlükleri, ovada karakteristik bir Akdeniz-Mezopotamya tarımsal peyzajı meydana getirir.",
+      "gorsel_arama_terimi": "Suruç nar bahçeleri Şanlıurfa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Suruç Narı",
+      "aciklama": "İnce kabuğu, iri ve yumuşak çekirdekleri ile mayhoş tadıyla bilinen, coğrafi işaret tescilli ünlü yöresel nar."
+    },
+    {
+      "ad": "Urfa Kebabı",
+      "aciklama": "Zırhtan geçirilmiş kuzu eti ve sade yağın yoğrulup meşe kömürü ateşinde pişirildiği geleneksel kebap."
+    },
+    {
+      "ad": "Ağzı Yumuk",
+      "aciklama": "İnce açılmış hamur bezelerinin içine baharatlı kıymalı harç konularak bohça şeklinde kapatılıp derin yağda kızartılmasıyla hazırlanan hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz sıcaklarının bunaltıcı etkisinden korunmak ve nar hasadına tanıklık etmek için ilkbahar ile sonbahar (eylül-kasım) ayları uygundur.",
+    "ulasim_notu": "Şanlıurfa il merkezine yaklaşık 45 kilometre uzaklıkta bulunur; D400 karayolu ve düzenli minibüs seferleriyle kolayca erişim sağlanır.",
+    "kulturel_ipucu": "Yörede konuk ağırlama kültürü ve mırra kahvesi ikramı köklü bir gelenektir; nar hasadı döneminde açık hava bahçe yürüyüşleri yapılabilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Suruç Ovası nar bahçeleri",
+    "Suruç Höyüğü Şanlıurfa",
+    "Suruç tarım arazileri manzarası"
+  ]
+}

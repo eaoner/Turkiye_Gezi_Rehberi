@@ -1,0 +1,55 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Karaköprü",
+  "ilce_slug": "karakopru",
+  "ilce_qid": "Q49105274",
+  "spot": "Şanlıurfa'nın kuzeyinde uzanan Karaköprü, köklü nar bahçeleri geleneğini çağdaş kentsel yaşam alanları ve zengin tematik müzelerle buluşturur.",
+  "genel_bakis": "Karaköprü, Şanlıurfa il merkezinin kuzey kesiminde, bereketli Mezopotamya platosunun hafif dalgalı tepeleri üzerinde yer alır. Tarihsel olarak kentin serin suları, verimli bağları ve meşhur nar bahçeleriyle bilinen ilçe, günümüzde modern yerleşim dokusu ve kültür mekanlarıyla öne çıkan önemli bir merkez konumundadır. Karaköprü Çayı çevresinde gelişen kırsal ve kentsel hayat, geçmişin ziraat hafızasını yeni nesil kültürel yatırımlarla harmanlamaktadır.\n\nİlçede kurulan tematik müzeler ve doğa parkları, Şanlıurfa'nın genel geleneksel mimari hattına ferah bir soluk katar. Karaköprü; bilim, sinema ve el sanatları odaklı kültür komplekslerinin yanı sıra, ilçe merkezine yayılan mesire ve dinlenme sahalarıyla dikkat çeker. Yöresel tarım mirasını simgeleyen nar ağaçları, ilçenin kimliğini belirleyen en temel unsurlardan biri olarak korunmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karaköprü Nar Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin meşhur nar yetiştiriciliği geleneğini yansıtan park, yürüyüş yolları ve dinlenme alanlarıyla modern kentin yeşil dokusunu oluşturur.",
+      "gorsel_arama_terimi": "Karaköprü Şanlıurfa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karaköprü Sinema ve Müze Kompleksi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçedeki kültürel yaşamı zenginleştiren yapı, Türk sinema tarihine ve yerel zanaat kültürüne dair zengin arşiv materyalleri sunar.",
+      "gorsel_arama_terimi": "Şanlıurfa kültür merkezi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Doğukent Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tepelik arazide yer alan mesire sahası, kentin kuzey yamaçlarında bozkır ikliminin dinlendirici panoramasını gözler önüne serer.",
+      "gorsel_arama_terimi": "Şanlıurfa park",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karaköprü Narı",
+      "aciklama": "İnce kabuğu, iri taneleri ve mayhoş tadıyla bilinen, ilçenin tarımsal mirasını simgeleyen tescilli meyve."
+    },
+    {
+      "ad": "Ağzı Açık",
+      "aciklama": "Mayalı hamur üzerine kıyma, soğan ve baharat karışımının yerleştirilip kızartılmasıyla hazırlanan geleneksel hamur işi."
+    },
+    {
+      "ad": "Şıllık Tatlısı",
+      "aciklama": "İnce akıtma hamurlarının arasına ceviz içi serpilip üzerine tereyağlı sıcak şerbet gezdirilerek sunulan yöresel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, aşırı sıcaklardan uzak açık hava yürüyüşleri ve ilçe gezileri için son derece elverişlidir.",
+    "ulasim_notu": "Şanlıurfa merkezden kuzey yönüne bağlanan ana arterler ve şehir içi toplu taşıma hatlarıyla ilçeye kısa sürede ulaşılabilir.",
+    "kulturel_ipucu": "İlçenin simgesi haline gelen nar kültürü ile Şanlıurfa'nın köklü hamur işi gelenekleri yerel yaşamın vazgeçilmez parçalarıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Karaköprü Şanlıurfa",
+    "Şanlıurfa nar bahçeleri"
+  ]
+}

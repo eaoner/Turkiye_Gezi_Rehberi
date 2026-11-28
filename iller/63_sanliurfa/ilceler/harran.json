@@ -1,0 +1,63 @@
+{
+  "plaka": "63",
+  "il_adi": "Şanlıurfa",
+  "ilce_adi": "Harran",
+  "ilce_slug": "harran",
+  "ilce_qid": "Q1967756",
+  "spot": "Konik kubbeli kümbet evleri, dünyanın en eski üniversite kalıntıları ve kadim Mezopotamya ovasındaki köklü geçmişiyle öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Güneydoğu Anadolu'nun bereketli toprakları üzerinde yükselen Harran, binlerce yıllık kesintisiz yerleşim geçmişiyle Mezopotamya'nın en kritik kültür kavşaklarından biridir. Arkeolojik kazılar ve antik metinler, ilçenin kadim çağlardan itibaren astronomi, felsefe ve dinler tarihi açısından önemli bir çekim merkezi olduğunu belgeler. Kerpiç mimarisi, anıtsal sur kalıntıları ve geniş bozkır manzarası, bölgenin tipik coğrafi karakterini gözler önüne serer.\n\nİlçenin kentsel dokusunu benzersiz kılan konik kubbeli kümbet evler, çamur harç ve tuğla kullanılarak inşa edilmiş geleneksel mimari mühendislik örnekleridir. Yaz sıcağında serin, kış aylarında ise ılık kalan bu yapılar, yerel yaşam kültürünü ve iklimle kurulan uyumu yansıtır. Tarihi üniversite kalıntıları, Ulu Cami ve höyük alanı, ziyaretçilere zengin bir açık hava müzesi niteliğinde deneyim sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Harran Kümbet Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Konik kubbe mimarisiyle inşa edilen geleneksel kerpiç yapılar, bölge iklimine tam uyum sağlayan harçsız kubbe tasarımlarıyla ilçenin simgesidir.",
+      "gorsel_arama_terimi": "Harran evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Harran Ulu Camii ve Üniversite Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Emeviler dönemine uzanan ulu cami kalıntıları ve İslamiyet'in ilk büyük bilim merkezlerinden sayılan tarihi Harran Üniversitesi derslik kalıntıları.",
+      "gorsel_arama_terimi": "Harran Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Harran Höyüğü ve Kalesi",
+      "kategori": "Antik Kent",
+      "aciklama": "Kökleri Tunç Çağı'na uzanan büyük höyük alanı ve kentin savunmasını üstlenen çok katmanlı tarihi kale kalıntıları.",
+      "gorsel_arama_terimi": "Harran Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Harran Şehir Surları ve Halep Kapısı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik dönemin savunma hattını çevreleyen sur hattı kalıntıları ve günümüze ulaşan tarihi anıtsal kapı mimarisi.",
+      "gorsel_arama_terimi": "Harran surları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Harran Ağzı Açık",
+      "aciklama": "Baharatlı kıymalı harcın açılmış yuvarlak hamur üzerine yerleştirilip kızartılmasıyla hazırlanan yöresel hamur işi."
+    },
+    {
+      "ad": "Şanlıurfa Çiğ Köftesi",
+      "aciklama": "İnce bulgur, yerel isot, et ve baharatların taş leğende uzun süre yoğrulmasıyla hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Mırra",
+      "aciklama": "Özel güğümlerde defalarca kaynatılarak demlenen, kulpsuz fincanda az miktarda sunulan sert ve geleneksel kahve."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (mart-mayıs) ve sonbahar (eylül-kasım) ayları, aşırı yaz sıcaklarından kaçınarak açık alanları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Şanlıurfa il merkezinden güneye doğru uzanan D885 karayolu üzerinden minibüs veya şahsi araçlarla yaklaşık 45 dakikada ulaşılabilir.",
+    "kulturel_ipucu": "Açık hava ören yerlerinde ve toprak zeminli yürüyüş alanlarında rahat tabanlı ayakkabı tercih edilmeli, güneşe karşı şapka bulundurulmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Harran evleri",
+    "Harran Ulu Camii",
+    "Harran Kalesi"
+  ]
+}

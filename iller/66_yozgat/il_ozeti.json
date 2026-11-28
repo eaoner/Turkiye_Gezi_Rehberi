@@ -1,0 +1,81 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "il_slug": "yozgat",
+  "il_qid": "Q75445",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Bozkırın Kalbinde Çam Kokusu ve Roma Mirası",
+  "kapak_alt_baslik": "Antik kaplıcalardan ulu çamlık ormanlarına, konaklardan leziz tandır sofralarına uzanan İç Anadolu rotası",
+  "kapak_gorsel_sorgulari": [
+    "Basilica Therma Sarıkaya",
+    "Yozgat Çamlığı Millî Parkı",
+    "Çapanoğlu Camii Yozgat",
+    "Yozgat Saat Kulesi"
+  ],
+  "editoryal_giris": "İç Anadolu Bölgesi'nin Orta Kızılırmak Bölümü'nde konumlanan Yozgat, binlerce yıllık yerleşim geçmişini bozkırın dingin doğasıyla birleştirir. Hititlerden Friglere, Roma'dan Osmanlı'ya uzanan köklü tarihi miras, kentin dört bir yanına yayılan höyükler, kalıntılar ve anıtsal yapılarla günümüze taşınır. Sarıkaya ilçesinde yükselen ve iki bin yıldır sıcak suları akmaya devam eden Basilica Therma, Roma döneminin görkemli mimarisini gözler önüne sererken, şehir merkezindeki Barok ve Osmanlı üslubunun harmanlandığı Çapanoğlu Büyük Camii ile saat kulesi kentsel silueti belirler.\n\nCoğrafi olarak dalgalı platolar ve vadilerle çevrili olan şehir, aynı zamanda Türkiye'nin ilk millî parkı unvanına sahip Yozgat Çamlığı Millî Parkı'na ev sahipliği yapar. Kafkas çamı türü olan karaçamların korunduğu bu yeşil sığınak, Akdağmadeni'nin gür çam ormanları ve Kazankaya Kanyonu'nun sarp kireçtaşı kayalıklarıyla birlikte kentin zengin doğasını tamamlar. Yüzyıllardır kervan yollarının kavşağında yer alan Yozgat, geleneksel konak mimarisi, zengin taş işçiliği ve köklü mutfak kültürüyle İç Anadolu bozkırının derinlikli hafızasını yansıtır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Anadolu'nun doğusunda, dalgalı platolar ve plato düzlükleri üzerinde yer alır. Kışları soğuk ve kar yağışlı, yazları kurak ve sıcak geçen sert karasal iklim hakimdir.",
+    "en_iyi_mevsim": "Mayıs ve haziran ile eylül ve ekim ayları açık hava gezileri ve tarihi alanları keşfetmek için en elverişli zamanlardır.",
+    "ulasim_mantigi": "Ankara-Sivas yüksek hızlı tren hattı ve bölünmüş karayolu ağı sayesinde çevre illerden şehre ulaşım son derece kolay ve düzenlidir.",
+    "one_cikan_kimlik": [
+      "Basilica Therma (Sarıkaya Roma Hamamı)",
+      "Yozgat Çamlığı Millî Parkı",
+      "Çapanoğlu Büyük Camii",
+      "Testi Kebabı ve Arabaşı Geleneği"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve İlk Millî Park",
+      "duraklar": [
+        "Yozgat Saat Kulesi",
+        "Çapanoğlu Büyük Camii",
+        "Nizamoğlu Konağı",
+        "Yozgat Çamlığı Millî Parkı"
+      ],
+      "aciklama": "Günün ilk yarısında şehir meydanındaki asırlık saat kulesi, barok süslemeleriyle dikkat çeken Çapanoğlu Camii ve geleneksel sivil mimari örneği Nizamoğlu Konağı gezilir. Öğleden sonra Türkiye'nin tescilli ilk millî parkı olan Yozgat Çamlığı'nda yürüyüş yolları ve temiz orman havası eşliğinde doğa gezisi tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Antik Miras ve Kaplıca Kültürü",
+      "duraklar": [
+        "Kerkenes Harabeleri",
+        "Basilica Therma"
+      ],
+      "aciklama": "Günün ilk bölümünde Sorgun ilçesi yakınlarındaki Demir Çağı yerleşimi Kerkenes antik kenti kalıntıları incelenir. Ardından Sarıkaya'ya geçilerek yaklaşık iki bin yıllık geçmişi, yarı tanrıça figürlü sütunları ve termal suyuyla bilinen Basilica Therma Roma Hamamı ziyaret edilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Vadiler ve Dağ Etekleri",
+      "duraklar": [
+        "Kazankaya Kanyonu",
+        "Akdağmadeni Ormanları"
+      ],
+      "aciklama": "Aydıncık ilçesinde yer alan ve içinden Çekerek Irmağı'nın geçtiği derin Kazankaya Kanyonu boyunca vadi manzaraları izlenir. Öğleden sonra Akdağmadeni yönüne ilerlenerek bölgenin geniş sarıçam ormanları, temiz yayla havası ve tarihi taş yapıları keşfedilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Testi Kebabı",
+      "aciklama": "Kuzu eti, sarımsak ve domatesin özel toprak testilere doldurularak ağzının hamurla kapatılması ve köz ateşinde saatlerce pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Arabaşı",
+      "aciklama": "Tavuk veya hindi etiyle hazırlanan acılı ve sıcak çorbanın, özel kıvamda soğutulup dilimlenen kaygan hamur eşliğinde çiğnenmeden yutulmasıyla tüketilen köklü kış geleneğidir."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bahar aylarında bozkır düzlüklerinden toplanan taze madımak otunun ince kıyılarak bulgur, soğan ve tereyağı ile pişirildiği yöresel bir yemektir."
+    },
+    {
+      "ad": "Parmak Çörek",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, dilim dilim ayrılabilen biçimi ve gevrek kabuğuyla bilinen geleneksel bir Yozgat ekmek türüdür."
+    },
+    {
+      "ad": "Akdağmadeni Salebi",
+      "aciklama": "Akdağmadeni dağlık alanlarında doğal olarak yetişen yabani orkide yumrularından elde edilen, kendine has kıvam ve rayihaya sahip toz salep içeceğidir."
+    }
+  ],
+  "editoryal_not": "Karasal iklim sebebiyle kış ve ilkbahar başlarında hava sert geçebilir; bahar sonu ve sonbahar ayları tarihi kalıntılar ile doğa alanlarını dolaşmak için en uygun iklim şartlarını sunar."
+}

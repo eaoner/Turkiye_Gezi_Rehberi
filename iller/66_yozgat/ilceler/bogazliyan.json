@@ -1,0 +1,57 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Boğazlıyan",
+  "ilce_slug": "bogazliyan",
+  "ilce_qid": "Q1869200",
+  "spot": "İç Anadolu düzlüklerinde zengin jeotermal kaynakları, tarihî yeraltı yerleşimleri ve köklü tarım kültürüyle öne çıkan sakin bir yerleşim.",
+  "genel_bakis": "Boğazlıyan, Yozgat'ın güney kesiminde, Kayseri sınırına komşu geniş tarım arazileri ve bozkır vadileri üzerinde kuruludur. Tarih boyunca Hitit, Roma, Bizans ve Selçuklu medeniyetlerine ev sahipliği yapmış olan ilçe, bereketli ovaları ve stratejik coğrafi konumuyla İç Anadolu'nun kadim yerleşim noktalarından biri olmayı sürdürmüştür. Yeraltı su kaynakları ve termal zenginlikleri, bölgenin hem geçmişteki yaşam modellerini hem de günümüzdeki kırsal kimliğini şekillendirmiştir.\n\nİlçenin mimari ve kültürel dokusu; Geç Osmanlı dönemine uzanan sivil yapılar, höyükler, kaya oyma yeraltı şehirleri ve şifalı kaplıca kaynakları çevresinde gelişmiştir. Bozkır ikliminin karakteristik sükûnetini yansıtan ilçe merkezi ve köyleri, geleneksel tarım faaliyetleri ile tahıl ambarı olma niteliğini korurken, zengin mutfak kültürü ve asırlık gelenekleriyle ziyaretçilerine dingin bir keşif rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bahariye Cavlak Termal Kaynakları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Boğazlıyan'a bağlı Bahariye köyü yakınlarında bulunan termal alan, mineral bakımından zengin sıcak su kaynaklarıyla tanınır. Bölge halkı tarafından yüzyıllardır şifa amacıyla değerlendirilen kaplıca alanı, çevresindeki açık bozkır manzarası eşliğinde dinlenme ve doğal sağlık molası imkânı sağlar.",
+      "gorsel_arama_terimi": "Bahariye Cavlak Boğazlıyan termal",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Özler Yeraltı Şehri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Özler köyü sınırları içerisinde yer alan çok katlı yeraltı kompleksi, tüf kayalara oyulmuş galerilerden, havalandırma bacalarından ve yaşam odalarından oluşur. Erken Hristiyanlık ve Roma dönemlerinde savunma ile barınma gayesiyle kullanılmış kadim bir yeraltı mimarisi örneğidir.",
+      "gorsel_arama_terimi": "Özler Yeraltı Şehri Boğazlıyan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çalapverdi Höyüğü ve Tarihi Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Çalapverdi yerleşiminde bulunan höyük ve çevresindeki kalıntılar, Hitit ve Roma çağlarına ait izler taşır. Yüzey araştırmalarında ortaya çıkarılan taş işçilikleri ve seramik buluntular, sahanın antik çağlarda önemli bir idari veya ticari durak olduğunu ortaya koyar.",
+      "gorsel_arama_terimi": "Çalapverdi Höyüğü Boğazlıyan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Boğazlıyan Testi Kebabı",
+      "aciklama": "Geleneksel toprak testiler içerisine kuzu eti, domates, biber ve sarımsak doldurularak kor ateşte ağır ağır pişirilen meşhur yöresel et yemeğidir."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "İlkbahar aylarında Boğazlıyan meralarından toplanan taze madımak otunun bulgur, soğan ve pastırma veya çemenle pişirilmesiyle yapılan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Arabaşı Çorbası ve Hamuru",
+      "aciklama": "Tavuk eti suyu ve acı biberle kaynatılan çorbanın, özel kıvamda pişirilip soğutulan tepsi hamuru ile çiğnenmeden yutulması esasına dayanan kış geleneğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbaharın son ayları ile erken sonbahar dönemi; bozkırın ılımanlaştığı ve açık hava gezilerine en elverişli zaman dilimidir.",
+    "ulasim_notu": "Yozgat il merkezine yaklaşık 90 kilometre mesafededir; Kayseri-Yozgat karayolu güzergâhı üzerinden düzenli karayolu seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Kış akşamlarında bir araya gelinerek icra edilen geleneksel arabaşı buluşmaları ve taziye/hasat imece kültürü yerel sosyal hayatın omurgasını oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Boğazlıyan Bahariye kaplıcaları",
+    "Özler Yeraltı Şehri Yozgat",
+    "Boğazlıyan genel görünüm",
+    "Çalapverdi kalıntıları Boğazlıyan"
+  ]
+}

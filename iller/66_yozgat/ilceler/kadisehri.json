@@ -1,0 +1,56 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Kadışehri",
+  "ilce_slug": "kadisehri",
+  "ilce_qid": "Q1991466",
+  "spot": "Deveci Dağları'nın eteklerinde uzanan Kadışehri, Tunç Çağı'na uzanan höyükleri, su havzaları ve yayla kültürüyle İç Anadolu ile Karadeniz geçişinde sakin bir rota sunar.",
+  "genel_bakis": "Kadışehri, Yozgat'ın kuzeydoğusunda, Tokat il sınırına komşu konumuyla İç Anadolu Platosu ile Orta Karadeniz dağlık kuşağının birleştiği geçiş alanında yer alır. Kuzeyini çevreleyen Deveci Dağları silsilesi, ilçenin iklim ve topoğrafyasında belirleyici rol oynar. Engebeli yaylalar, akarsu vadileri ve tarımsal düzlüklerle çevrili olan ilçe coğrafyası, geçmişten bugüne geleneksel kırsal yaşam biçimini ve yerel üretim alışkanlıklarını korumuştur.\n\nTarihsel kökleri Tunç Çağı yerleşimlerine dayanan ilçe sınırları içinde tescilli höyük alanları ve antik dönem yerleşim kalıntıları tespit edilmiştir. Osmanlı döneminde bölgenin idari ve kültürel yapısında önemli yer tutan yerleşim, Çekerek Irmağı havzasına yakınlığıyla tarım ve hayvancılık ekseninde gelişmiştir. Kadışehri günümüzde el değmemiş doğası, yayla havası ve köklü Bozok mutfak mirasıyla dingin bir gezi güzergahı niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Deveci Dağları Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kadışehri'nin kuzey kesimini kaplayan Deveci Dağları, 1900 metreye yaklaşan yükseltisi, çam korulukları ve geniş meralarıyla doğa yürüyüşü ve yayla gezileri için elverişli bir zemin sunar.",
+      "gorsel_arama_terimi": "Deveci Dağları Yozgat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Elmalı Baraj Gölü Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe topraklarındaki tarımsal sulama ihtiyacını karşılayan baraj gölü havzası, su aynası çevresindeki söğüt ağaçları ve dingin peyzajıyla doğa fotoğrafçılığı ve kıyı dinlenmesi için tercih edilir.",
+      "gorsel_arama_terimi": "Elmalı Barajı Kadışehri Yozgat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kadışehri Tunç Çağı Höyükleri",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçenin güney kesiminde yer alan ve koruma altına alınan tescilli höyükler, Eski Tunç Çağı'ndan Demir Çağı'na kadar uzanan kadim kırsal yerleşim tabakalarına ışık tutar.",
+      "gorsel_arama_terimi": "Kadışehri höyük Yozgat",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "İlkbaharda kırsal yamaçlardan toplanan madımak otunun bulgur, soğan ve tereyağı eşliğinde ağır ateşte pişirilmesiyle hazırlanan geleneksel lezzettir."
+    },
+    {
+      "ad": "Arabaşı",
+      "aciklama": "Kış gecelerinde tüketilen acılı kümes hayvanı suyu çorbası ile soğutulup baklava dilimi kesilen pürüzsüz hamurun çiğnenmeden yutulduğu tescilli sunumdur."
+    },
+    {
+      "ad": "Testi Kebabı",
+      "aciklama": "Kuşbaşı etin sarımsak, domates ve biberle toprak testiye doldurularak ağzının hamurla mühürlenmesi ve fırında pişirilmesi esasına dayanan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, Deveci Dağları yaylalarını ve baraj kıyılarını keşfetmek için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Kadışehri'ne Yozgat merkezden Sorgun ve Çekerek karayolu güzergahı üzerinden asfalt yolla rahatça ulaşım sağlanır.",
+    "kulturel_ipucu": "Kırsal köylerde süregelen imece kültürü, geleneksel tandır ekmeği yapımı ve yaylacılık pratikleri yerinde gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Deveci Dağları",
+    "Kadışehri Yozgat",
+    "Elmalı Barajı Yozgat"
+  ]
+}

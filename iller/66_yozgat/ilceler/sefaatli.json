@@ -1,0 +1,56 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Şefaatli",
+  "ilce_slug": "sefaatli",
+  "ilce_qid": "Q49110616",
+  "spot": "Karasu ve Kanak çaylarının birleştiği vadide kurulan Şefaatli, tarihi demiryolu mirası ve bozkır dokusunu yansıtan höyükleriyle İç Anadolu'nun sakin duraklarından biridir.",
+  "genel_bakis": "Yozgat'ın güneybatısında yer alan Şefaatli, Delice Irmağı'nı besleyen Karasu ve Kanak sularının kavuştuğu geniş bir vadi tabanında kuruludur. İlçe toprakları Neolitik ve Kalkolitik çağlardan Tunç ve Demir çağlarına uzanan höyük yerleşimleriyle zengin bir arkeolojik geçmişe tanıklık eder. 20. yüzyıl başında inşa edilen Ankara-Kayseri demiryolu hattının ilçeden geçmesi, yerleşimin gelişim çizgisinde dönüm noktası olmuş ve bölgeye mimari açıdan karakteristik bir istasyon yerleşkesi kazandırmıştır.\n\nBozkır ikliminin hüküm sürdüğü ilçe çevresi, dalgalı platolar ve vadiler boyunca uzanan tarım alanlarıyla çevrilidir. Konaklı Höyüğü başta olmak üzere çevredeki antik tepe yerleşimleri, Roma ve Bizans izleri taşıyan kalıntılarla harmanlanır. Sakin yaşam temposu, demiryolu nostaljisi ve İç Anadolu'nun geleneksel tarım kültürü ilçenin özgün kimliğini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Şefaatli Gar Binası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ankara-Kayseri demiryolu hattının önemli duraklarından biri olan tarihi istasyon kompleksi, erken dönem demiryolu mimarisinin kesme taş işçiliğini ve dönemsel çizgilerini yansıtır.",
+      "gorsel_arama_terimi": "Şefaatli Tren Garı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Konaklı Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe sınırları içindeki Konaklı köyü yakınlarında bulunan höyük alanı, Eski Tunç Çağı'ndan itibaren iskân görmüş yerleşim tabakaları ve yüzey buluntularıyla bölgenin kadim tarihine ışık tutar.",
+      "gorsel_arama_terimi": "Konaklı Höyüğü Yozgat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karasu ve Kanak Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinde bir araya gelerek Delice Çayı'na kavuşan akarsu yatakları, bozkır coğrafyasında yeşil bir hat oluşturan kavaklıkları ve vadi tabanındaki yürüyüş alanlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Şefaatli Karasu Çayı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Arabaşı Çorbası ve Hamuru",
+      "aciklama": "Kış aylarında tavuk veya hindi eti suyuyla acı pul biber harmanlanarak hazırlanan çorba, özel tepsilerde soğutulup baklava dilimi kesilen pürüzsüz hamurla birlikte çiğnenmeden yutulur."
+    },
+    {
+      "ad": "Yozgat Parmak Çöreği",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, çıtır kabuğu ve parmak şeklinde dilimlenen yumuşak iç dokusuyla bilinen geleneksel maya ekmeğidir."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "İlkbaharda bozkır meralarından taze toplanan madımak otunun pastırma veya kıyma, bulgur ve kuru soğanla kısık ateşte pişirilmesiyle yapılan yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bozkırın ılıman hava koşullarında vadileri ve tarihi yapıları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İlçe merkezine Yozgat karayolu üzerinden minibüslerle veya Ankara-Kayseri hattındaki bölgesel tren seferleriyle demiryolu üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "Demiryolu kültürü ilçe halkının belleğinde önemli yer tutar; istasyon çevresi yerel yaşamın nabzını gözlemlemek için ideal bir noktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Şefaatli Tren Garı",
+    "Şefaatli Yozgat",
+    "Karasu Çayı Şefaatli"
+  ]
+}

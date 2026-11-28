@@ -1,0 +1,56 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Sorgun",
+  "ilce_slug": "sorgun",
+  "ilce_qid": "Q2595151",
+  "spot": "Kerkenes Dağı eteklerinde yükselen Demir Çağı surları ve zengin jeotermal kaynaklarıyla Sorgun, İç Anadolu bozkırının kadim yerleşim merkezlerinden biridir.",
+  "genel_bakis": "Yozgat il merkezinin doğusunda yer alan Sorgun, zengin yer altı kaynakları ve binlerce yıllık iskân geçmişiyle bölgenin en canlı ilçelerinden biridir. Karasal iklim kuşağındaki ilçe, doğu ile batı arasındaki ana karayolu güzergâhında bulunması sebebiyle tarih boyunca kesintisiz bir kavşak noktası olmuştur. Sorgun'un simgesi haline gelen şifalı kaplıca suları, asırlardır yerel halkın ve gezginlerin ilgisini çekmektedir.\n\nİlçenin tarihsel omurgasını Şahmuratlı Köyü yakınlarında yükselen Kerkenes Dağı ve üzerindeki Pteria antik kenti oluşturur. Demir Çağı'nda inşa edilen görkemli taş savunma sistemleri, sarnıçlar ve kentsel planlama kalıntıları, Orta Anadolu arkeolojisi açısından mühim bir yere sahiptir. Tarım ve kaplıca kültürüyle şekillenen günlük hayat, köklü bozkır gelenekleriyle harmanlanmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kerkenes Harabeleri",
+      "kategori": "Antik Kent",
+      "aciklama": "Şahmuratlı Köyü sınırlarında yer alan ve Demir Çağı'nda Medler veya Frigler tarafından kurulduğu düşünülen antik yerleşim, kilometrelerce uzanan devasa taş surları ve kamu binalarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Kerkenes Harabeleri Yozgat",
+      "wikidata_qid": "Q6394140"
+    },
+    {
+      "ad": "Sorgun Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek mineral zenginliğine ve kükürtlü bileşenlere sahip jeotermal kaynaklar, antik dönemlerden günümüze şifalı termal sularıyla ilçenin geleneksel sağlık kültürünü temsil eder.",
+      "gorsel_arama_terimi": "Sorgun kaplıcaları Yozgat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alişar Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe yakınlarında Kalkolitik, Tunç ve Hitit çağlarına uzanan çok katmanlı yerleşim izlerini barındıran höyük, Orta Anadolu'nun en erken kronolojilerini aydınlatan önemli kazı alanlarındandır.",
+      "gorsel_arama_terimi": "Alişar Höyük Yozgat",
+      "wikidata_qid": "Q651111"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Testi Kebabı",
+      "aciklama": "Toprak testinin içine yerleştirilen kuzu eti, sarımsak ve domatesin hamurla sıvanıp meşe kömürü ateşinde ağır ağır pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Arabaşı",
+      "aciklama": "Özel tepside dondurulan un ve su karışımı soğuk hamurun, sıcak ve acılı tavuk çorbası eşliğinde çiğnenmeden yutulduğu kış geleneğidir."
+    },
+    {
+      "ad": "Parmak Çörek",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, parmak şeklinde dilimlenen ve dışı çıtır içi yumuşak dokusuyla bilinen tescilli yöresel ekmektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kerkenes platosunu rahat yürüyebilmek için mayıs-haziran ayları veya eylül-ekim dönemi en elverişli zamanlardır.",
+    "ulasim_notu": "Ankara-Sivas karayolu üzerinde bulunan ilçeye otobüs seferleri ve Yüksek Hızlı Tren Yozgat istasyonu üzerinden karayoluyla ulaşılır.",
+    "kulturel_ipucu": "İlçenin köylerinde madımak toplama zamanı ve kış gecelerindeki arabaşı geleneği toplumsal hafızada canlı tutulur."
+  },
+  "gorsel_arama_terimleri": [
+    "Kerkenes Harabeleri Yozgat",
+    "Kerkenes Dağı Şahmuratlı",
+    "Sorgun kaplıcaları termal Yozgat"
+  ]
+}

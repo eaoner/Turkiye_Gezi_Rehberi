@@ -1,0 +1,68 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Yozgat (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2705482",
+  "spot": "Bozok Platosu'nun kalbinde yükselen Yozgat Merkez, Osmanlı döneminden miras kalan anıtsal camisi, saat kulesi ve Türkiye'nin ilk millî parkına ev sahipliği yapar.",
+  "genel_bakis": "Bozok Platosu'nun engebeli vadilerinden birinde kurulan Yozgat il merkezi, 18. yüzyılda Çapanoğulları beyliğinin idari merkezi haline gelmesiyle hızlı bir kentsel gelişim göstermiştir. Şehir dokusunda sivil mimari örnekleri olan konaklar ve anıtsal taş yapılar dikkat çeker. Çapanoğlu Büyük Camii ve şehir meydanında yükselen asırlık Saat Kulesi, kentin tarihi kimliğini belirleyen en önemli mimari simgeler arasında yer alır.\n\nKentin güney sırtlarında uzanan ve 1958 yılında Türkiye'nin ilk millî parkı ilan edilen Yozgat Çamlığı, Kafkas karaçamı türünün relikt topluluklarını barındırır. Plato bozkırının ortasında yeşil bir sığınak oluşturan bu ormanlık alan, kentsel yaşam ile doğanın iç içe geçtiği özel bir coğrafi kesittir. Tarihi ticaret güzergâhlarının kesişiminde yer alan ilçe, zengin mutfak kültürü ve geleneksel el sanatlarıyla da İç Anadolu'nun köklü duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çapanoğlu Büyük Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1779 yılında Çapanoğlu Mustafa Bey tarafından yaptırılan ve daha sonra genişletilen cami, Osmanlı barok mimarisinin İç Anadolu'daki en seçkin örneklerindendir. İç mekanındaki renkli kalem işleri ve mermer işçiliği dikkat çeker.",
+      "gorsel_arama_terimi": "Çapanoğlu Camii Yozgat",
+      "wikidata_qid": "Q12813038"
+    },
+    {
+      "ad": "Yozgat Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1908 yılında belediye başkanı Tevfikzade Ahmet Bey döneminde inşa edilen yedi katlı kule, kesme taş mimarisi ve şehre hâkim konumuyla kentin en belirgin sembollerinden biridir.",
+      "gorsel_arama_terimi": "Yozgat Saat Kulesi",
+      "wikidata_qid": "Q17098485"
+    },
+    {
+      "ad": "Yozgat Çamlığı Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "1958 yılında kurulan Türkiye'nin ilk millî parkıdır. Bünyesinde barındırdığı asırlık Kafkas karaçamı korusu ve seyir terasları ile bozkırın ortasında korunmuş bir orman ekosistemi sunar.",
+      "gorsel_arama_terimi": "Yozgat Çamlığı Millî Parkı",
+      "wikidata_qid": "Q6576856"
+    },
+    {
+      "ad": "Nizamoğlu Konağı (Yozgat Müzesi)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "19. yüzyıl Osmanlı sivil mimarisini yansıtan ahşap karkaslı konak, günümüzde arkeolojik buluntular ile yöresel etnografik eserlerin sergilendiği bir müze olarak hizmet vermektedir.",
+      "gorsel_arama_terimi": "Nizamoğlu Konağı Yozgat",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Testi Kebabı",
+      "aciklama": "Özel toprak testiler içerisine kuzu eti, sarımsak ve domates yerleştirilerek meşe kömürü ateşinde ağır ağır pişirilen, sunumu testinin kırılmasıyla yapılan geleneksel fırın yemeğidir."
+    },
+    {
+      "ad": "Arabaşı Çorbası ve Hamuru",
+      "aciklama": "Kış aylarında pişirilen tavuklu ve acılı çorbanın, soğuk ve kaygan un hamuru ile çiğnenmeden yutulması esasına dayanan geleneksel bir kış ritüelidir."
+    },
+    {
+      "ad": "Parmak Çörek",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, un, su, tuz ve maya ile hazırlanan parmak biçimli kabarık dilimlere sahip tescilli bir yöresel ekmektir."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bahar aylarında platolardan toplanan taze madımak otunun pastırma veya kıyma ile kavrulup bulgur eklenerek pişirilmesiyle yapılan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, yayla ikliminin ılıman seyrettiği ve millî parkın doğal dokusunun en canlı olduğu dönemlerdir.",
+    "ulasim_notu": "Ankara-Sivas yüksek hızlı tren hattı ve bölünmüş karayolu ağı sayesinde kara ve demir yolu ile doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi konakların yoğunlaştığı eski mahalle sokaklarında yürüyüş yaparken geleneksel ahşap kapı tokmaklarını ve saçak işçiliklerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Çapanoğlu Camii Yozgat",
+    "Yozgat Saat Kulesi",
+    "Yozgat Çamlığı Millî Parkı",
+    "Nizamoğlu Konağı Yozgat"
+  ]
+}

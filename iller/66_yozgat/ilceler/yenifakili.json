@@ -1,0 +1,55 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Yenifakılı",
+  "ilce_slug": "yenifakili",
+  "ilce_qid": "Q3306177",
+  "spot": "Karasu Vadisi boyunca uzanan verimli tarım arazileri, tarih öncesi çağlara uzanan höyükleri ve dingin bozkır dokusuyla Yenifakılı.",
+  "genel_bakis": "Yozgat'ın güney sınırında, Nevşehir ve Kayseri platosu geçişinde konumlanan Yenifakılı, geniş tarım havzaları ve kadim yerleşim izleriyle şekillenen sakin bir İç Anadolu ilçesidir. Karasu Çayı havzasının sunduğu verimli topraklar, bölgenin Tunç Çağı'ndan bu yana kesintisiz bir iskân sahası olmasını sağlamıştır. Dalgalı bozkır düzlükleri, vadi tabanları boyunca uzanan kavaklıklar ve demiryolu hattının getirdiği ulaşım mirası ilçenin coğrafi kimliğini tanımlar.\n\nİlçe genelinde yer alan höyükler, kaya oyma sığınaklar ve eski yerleşim kalıntıları, Yenifakılı'nın köklü geçmişini somut olarak yansıtır. Geleneksel tarım ve hayvancılık kültürünün korunduğu yerleşim, İç Anadolu'nun telaşsız kır yaşamını gözlemlemek ve bozkır vadilerinin kendine has jeolojik oluşumlarını keşfetmek isteyenler için yalın bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Damlalı Yeraltı Kalıntıları ve Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Damlalı köyü çevresindeki vadi yamaçlarında yer alan kaya oyma mekanlar ve mağara oluşumları, erken dönemlerde sığınma amacıyla kullanılan yerleşim izlerini barındırır. Vadi tabanı boyunca uzanan yeşil doku, sakin doğa yürüyüşleri ve jeolojik gözlemler için uygundur.",
+      "gorsel_arama_terimi": "Damlalı Vadisi Yenifakılı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kaşaltı Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Karasu Çayı vadisi yakınında yükselen tescilli höyük alanı, yapılan arkeolojik yüzey araştırmalarında tespit edilen Tunç Çağı ve Demir Çağı seramik parçalarıyla yörenin en eski yerleşim katmanlarını belgeler.",
+      "gorsel_arama_terimi": "Kaşaltı Höyüğü Yenifakılı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kayapınar Arkeolojik Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "Yenifakılı çevresindeki kayalık arazide tespit edilen ana kayaya oyulmuş yaşam alanları, nişler ve havalandırma izleri, antik çağda savunma ve depolama amaçlı kullanılan kaya mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Kayapınar kaya yerleşimi Yenifakılı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "İlkbahar aylarında bozkır düzlüklerinden toplanan taze madımak otunun bulgur, soğan ve pastırma veya tereyağı eşliğinde ağır ateşte pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Arabaşı Çorbası ve Hamuru",
+      "aciklama": "Tavuk suyu, acı biber ve un kavurmasıyla kaynatılan sıcak çorbanın, soğutulup baklava dilimi kesilen pürüzsüz hamur ile çiğnenmeden yutulduğu geleneksel kış yemeğidir."
+    },
+    {
+      "ad": "Testi Kebabı",
+      "aciklama": "Kuzu eti, sarımsak ve domatesin toprak çömleğe konularak fırında közlenmesi ve servis anında testinin kırılarak sunulması esasına dayanan kadim bir yöre lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bozkır ikliminin aşırı sıcak ve kuru havasından kaçınarak vadileri ve arkeolojik alanları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İlçe, Boğazlıyan ve Sarıkaya karayolu bağlantılarının yanı sıra Kayseri-Ankara demiryolu güzergahı üzerindeki istasyonu sayesinde tren ve karayolu ile ulaşılabilir durumdadır.",
+    "kulturel_ipucu": "Bozkırın tarım takvimine bağlı geleneksel imece kültürü ve tandır ekmeği yapımı köylerde canlılığını korumaktadır; yerel halkla karşılaşmalarda bu pratiklere sıklıkla tanıklık edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Damlalı Vadisi Yenifakılı",
+    "Kaşaltı Höyüğü Yenifakılı"
+  ]
+}

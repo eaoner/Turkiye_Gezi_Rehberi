@@ -1,0 +1,56 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Çayıralan",
+  "ilce_slug": "cayiralan",
+  "ilce_qid": "Q2225384",
+  "spot": "Akdağlar eteklerinde uzanan geniş çam ormanları, Yahyasaray kıyısındaki dingin vadileri ve 16. yüzyıldan kalan taş kümbetiyle Yozgat'ın güneydoğu kapısı.",
+  "genel_bakis": "Yozgat'ın güneydoğu ucunda, İç Anadolu bozkırının Doğu Anadolu ve Akdağ silsileleriyle buluştuğu yüksek bir eşikte kurulan Çayıralan, zengin orman örtüsü ve serin yaylalarıyla öne çıkar. Karasal iklimin sert rüzgârlarına karşı Akdağlar'ın korunaklı yamaçlarında boy veren karaçam, sarıçam ve meşe toplulukları, ilçeyi Yozgat genelinde orman yoğunluğu en yüksek merkezlerden biri haline getirir. Tarih boyunca konar-göçer Türkmen aşiretlerinin yaylak sahası olan ilçe, Osmanlı döneminde Bozok Sancağı'na bağlı önemli bir idari merkez hüviyeti kazanmıştır.\n\nİlçenin tarihi dokusunun merkezinde, klasik Osmanlı taş işçiliğinin bölgedeki en belirgin anıtlarından olan Çerkez Bey Türbesi yer alır. Dört bir yana uzanan derelerin beslediği Yahyasaray Barajı ve verimli yaylalar, yöreye hem geleneksel arıcılık hem de açık hava dinlencesi için zengin bir coğrafi altyapı sunar. Çevresindeki yüksek dağ köyleri, kış aylarında kalın bir kar örtüsü altında kalırken yaz aylarında serin havası ve berrak su kaynaklarıyla yayla kültürünü yaşatmaya devam eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çerkez Bey Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki Kümbetli Cami avlusunda bulunan yapı, 16. yüzyılın ikinci yarısında Bozok ve Kırşehir Sancak Beyi Çerkez İsa Bey adına inşa edilmiştir. Kare kaide üzerine sekizgen gövdeli ve kesme taştan inşa edilen kümbet, klasik Osmanlı taş süsleme detaylarını barındırır.",
+      "gorsel_arama_terimi": "Çayıralan Çerkez Bey Türbesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akdağ Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çayıralan'ın doğu ve kuzey yamaçlarını kaplayan Akdağ silsilesi, geniş karaçam, sarıçam ve ardıç topluluklarıyla zengin bir bitki örtüsü sunar. Zengin oksijen kapasitesi, patika yürüyüşleri ve vadi tabanlarındaki su kaynaklarıyla bölgenin en önemli doğal alanıdır.",
+      "gorsel_arama_terimi": "Yozgat Akdağ ormanları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yahyasaray Barajı ve Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güney kesiminde tarımsal sulama amacıyla oluşturulan Yahyasaray Barajı, kıyısını çevreleyen bozkır tepeleri ve yeşil örtüyle açık hava dinlencesi için tercih edilen bir sulak alandır. Çevresinde yürüyüş ve doğa gözlemi yapılabilir.",
+      "gorsel_arama_terimi": "Yahyasaray Barajı Çayıralan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çayıralan Dağ Balı",
+      "aciklama": "Akdağlar'ın yüksek rakımlı florasında yetişen kekik, geven ve çeşitli kır çiçeklerinden elde edilen, yoğun kıvamı ve aromatik kokusuyla bilinen süzme ve petek yayla balıdır."
+    },
+    {
+      "ad": "Arabaşı Çorbası",
+      "aciklama": "Tavuk veya hindi eti suyuyla bol acılı ve sıcak olarak hazırlanan, özel un hamurunun çiğnenmeden yutulması esasına dayanan geleneksel kış lezzetidir."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "İlkbahar aylarında yüksek dağ ve yayla eteklerinden toplanan yabani madımak otunun pastırma veya kıyma, bulgur ve sarımsaklı yoğurt ile pişirilmesiyle yapılan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, yüksek rakımlı yaylaların, orman patikalarının ve baraj çevresinin açık hava koşullarında rahatça gezilmesi için en uygun zamandır.",
+    "ulasim_notu": "Yozgat il merkezine yaklaşık 110 kilometre mesafede bulunan ilçeye Sarıkaya güzergahı üzerinden kara yoluyla ulaşılır. Komşu il Kayseri ile de doğrudan kara yolu bağlantısı mevcuttur.",
+    "kulturel_ipucu": "Yörede dokumacılık ve yaylacılık geleneği köklüdür; köy yerleşimlerinde imece usulüyle hazırlanan kışlık yufka ekmek ve bulgur kaynatma geleneklerine denk gelinebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çayıralan Çerkez Bey Türbesi",
+    "Yozgat Akdağ ormanları",
+    "Yahyasaray Barajı"
+  ]
+}

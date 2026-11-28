@@ -1,0 +1,52 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Aydıncık",
+  "ilce_slug": "aydincik",
+  "ilce_qid": "Q2474862",
+  "spot": "Kazankaya Kanyonu'nun heybetli kireçtaşı kayalıkları ve zengin ametist rezervleriyle Aydıncık, Yozgat'ın kuzeydoğusundaki doğal ve jeolojik zenginlikleri barındırır.",
+  "genel_bakis": "Yozgat'ın kuzeydoğusunda Çorum ve Tokat sınırına yakın bir konumda yer alan Aydıncık, engebeli coğrafyası, zengin vadi sistemleri ve derin jeolojik mirasıyla dikkat çeker. Çekerek Irmağı havzasında şekillenen ilçe arazisi, tarih boyunca Hititlerden Osmanlı'ya kadar çeşitli uygarlıkların yerleşim ve geçiş güzergâhında bulunmuştur. İlçenin kırsal dokusu ve doğal alanları, bozkır platosundan Karadeniz ardı dağlık kuşağına geçişin izlerini taşır.\n\nİlçenin en belirgin simgelerinden olan Kazankaya Kanyonu, dik sarp kayalıkları ve akarsu koridoru boyunca uzanan tarihi izleriyle doğa yürüyüşü meraklıları için önemli bir rota niteliğindedir. Ayrıca yörede çıkarılan ve geleneksel el sanatlarında işlenen ametist ve kalsedon taşları, ilçenin jeolojik zenginliğini ve yerel üretim kültürünü simgeler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kazankaya Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çekerek Irmağı'nın aşındırmasıyla oluşan yaklaşık on kilometre uzunluğundaki kanyon, sarp kireçtaşı duvarları ve zengin bitki örtüsüyle dikkat çeker.",
+      "gorsel_arama_terimi": "Kazankaya Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kazankaya Tanrıça Kybele Kabartması",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kazankaya Kanyonu girişinde sarp bir kayalığa oyulmuş, Helenistik döneme tarihlenen ve bereketi simgeleyen anıtsal Tanrıça kabartmasıdır.",
+      "gorsel_arama_terimi": "Kazankaya Kybele kabartması",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aydıncık Ametist ve Taş İşleme Atölyeleri",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçe sınırlarında çıkarılan yarı değerli ametist, akik ve kalsedon taşlarının geleneksel yöntemlerle kesilip takıya dönüştürüldüğü atölyelerdir.",
+      "gorsel_arama_terimi": "Aydıncık ametist taşı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bahar aylarında kırlardan toplanan madımak otunun pastırma, bulgur ve yöresel tereyağıyla pişirildiği geleneksel lezzettir."
+    },
+    {
+      "ad": "Bağrıpıtrak Sarması",
+      "aciklama": "Yöreye özgü yabani otların ince bulgur ve baharatlı iç harçla hazırlanıp pişirilmesiyle yapılan yöresel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kanyon yürüyüşü ve açık hava gezileri için su debisinin dengelendiği mayıs ile ekim ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Yozgat il merkezine yaklaşık 95 kilometre mesafede bulunan ilçeye Çekerek üzerinden asfalt karayolu bağlantısıyla ulaşılır.",
+    "kulturel_ipucu": "Yörede çıkarılan doğal ametist ve akik taşlarından yapılan takı ve el sanatı süs eşyalarını inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kazankaya Kanyonu",
+    "Kazankaya Kanyonu Yozgat",
+    "Kazankaya Kybele kabartması"
+  ]
+}

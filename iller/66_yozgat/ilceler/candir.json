@@ -1,0 +1,56 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Çandır",
+  "ilce_slug": "candir",
+  "ilce_qid": "Q2367349",
+  "spot": "Yozgat'ın güneydoğusunda yükselen Şahruh Bey Mescidi ve Dulkadiroğulları Beyliği yadigârı türbesiyle köklü bir geçmişe tanıklık eden sakin bozkır ilçesi.",
+  "genel_bakis": "Yozgat il merkezine yaklaşık 120 kilometre mesafede yer alan Çandır, İç Anadolu'nun doğu kesiminde Kayseri sınırına komşu engebeli bir plato üzerinde uzanır. Bölgenin geçmişi Antik Dönem'e kadar uzanmakla birlikte, ilçenin asıl tarihi kimliği 15. yüzyıl sonlarında Dulkadiroğulları Beyliği egemenliği döneminde şekillenmiştir. Alaüddevle Bozkurt Bey'in oğlu Şahruh Bey tarafından yaptırılan anıtsal yapılar, ilçeyi beylik mimarisinin bölgedeki seçkin merkezlerinden biri haline getirmiştir.\n\nTarım ve hayvancılığın ana geçim kaynağı olduğu ilçe, sakin yerleşim dokusu, geniş tarlaları ve geleneksel İç Anadolu yaşam kültürüyle öne çıkar. Karasal iklimin hâkim olduğu Çandır; çevresindeki yaylalar, Göldağı etekleri ve tarihi türbeleriyle doğa ve kültür meraklılarına dingin bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şahruh Bey Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1499-1500 yıllarında Dulkadiroğlu Alaüddevle Bozkurt Bey'in oğlu Şahruh Bey adına inşa edilen türbe, sekizgen gövdesi, piramidal külahı ve kesme taş işçiliğiyle dikkat çeken önemli bir beylikler dönemi anıtıdır.",
+      "gorsel_arama_terimi": "Şahruh Bey Türbesi Çandır",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şahruh Bey Mescidi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Türbenin bitişiğinde yer alan ve aynı dönemde inşa edildiği değerlendirilen ibadethane, sade mimarisi ve devşirme taş detaylarıyla Dulkadirli mimari mirasını bugüne taşır.",
+      "gorsel_arama_terimi": "Şahruh Bey Camii Çandır",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göldağı Tepesi ve Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çandır ilçe merkezinin kuzeydoğusunda yer alan yükselti, geniş bozkır manzarasını tepeden seyretme imkânı sunarken temiz havası ve mevsimlik kır çiçekleriyle doğa yürüyüşlerine ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Çandır Göldağı Yozgat",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çandır Tandır Ekmeği",
+      "aciklama": "Geleneksel toprak tandırlarda meşe odunu ateşiyle pişirilen, mayalı hamurdan yapılan ve uzun süre tazeliğini koruyan yöresel kırsal ekmek."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bahar aylarında kırlardan toplanan taze madımak otunun pastırma veya kıyma, bulgur ve sarımsaklı yoğurt eşliğinde pişirilmesiyle hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Arabaşı Çorbası ve Hamuru",
+      "aciklama": "Tavuk veya hindi eti suyuyla bol acılı ve sıcak hazırlanan çorbanın, soğuk ve özel kıvamlı hamur ile çiğnenmeden yutularak tüketildiği kış yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başları, karasal iklimin sert sıcaklık ve ayazından uzak keyifli bir gezi için en uygun dönemdir.",
+    "ulasim_notu": "Yozgat il merkezine 120 km, Boğazlıyan ilçesine ise 25 km mesafededir; karayolu üzerinden minibüs veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Dulkadiroğlu beylik mirasını incelemek için ilçe merkezindeki Şahruh Bey külliyesi kalıntılarını sabah saatlerindeki ışıkla fotoğraflayabilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Şahruh Bey Türbesi",
+    "Şahruh Bey Camii Yozgat",
+    "Çandır Yozgat bozkır"
+  ]
+}

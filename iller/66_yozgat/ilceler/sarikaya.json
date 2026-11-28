@@ -1,0 +1,56 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Sarıkaya",
+  "ilce_slug": "sarikaya",
+  "ilce_qid": "Q2007700",
+  "spot": "Sarıkaya, Roma döneminden günümüze sıcak suyunu kaybetmeyen anıtsal kaplıcası Basilica Therma ve zengin İç Anadolu bozkır kültürüyle öne çıkar.",
+  "genel_bakis": "Sarıkaya, Yozgat il merkezinin güneydoğusunda, İç Anadolu bozkırının dalgalı düzlükleri ve geniş tarım arazileri arasında konumlanır. Antik dönemden itibaren jeotermal su kaynaklarının sunduğu şifa kültürü etrafında şekillenen ilçe, binlerce yıllık yerleşim izlerini bünyesinde barındırır. Antik Roma mimarisinin ayakta kalan nadir örneklerinden Basilica Therma, ilçenin tarihi kimliğinin ana omurgasını oluşturur.\n\nİlçenin geleneksel yaşamında tarım, hayvancılık ve köklü kaplıca geleneği belirleyici bir yer tutar. Yüzyıllardır kesintisiz akan şifalı termal sular, Sarıkaya'yı bozkır coğrafyasında özgün bir dinlenme ve kültür durağı haline getirir. Tarihi kervan yollarının kesişim noktasında bulunan ilçe, samimi yöre kültürü ve dingin coğrafi yapısıyla bölgenin dikkat çekici merkezlerindendir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Basilica Therma (Sarıkaya Roma Hamamı)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma İmparatorluğu döneminde inşa edilen ve günümüze kadar kesintisiz sıcak su kaynağını koruyan anıtsal termal yapıdır. UNESCO Dünya Mirası Geçici Listesi'nde yer alan hamam, mermer süslemeleri ve sütunlu cephesiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Sarıkaya Roma Hamamı",
+      "wikidata_qid": "Q20476400"
+    },
+    {
+      "ad": "Sarıkaya Tarihi Konakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin eski mahallelerinde yer alan geleneksel taş kaideli ahşap karkas evler, İç Anadolu sivil mimarisinin geç Osmanlı dönemindeki nitelikli çizgilerini yansıtır.",
+      "gorsel_arama_terimi": "Sarıkaya Yozgat tarihi evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kanak Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe arazisini besleyen Kanak Çayı boyunca uzanan vadi tabanı, bozkır ekosisteminde söğüt ağaçları ve sulak tarım alanlarıyla ilçenin en belirgin doğal koridorudur.",
+      "gorsel_arama_terimi": "Sarıkaya Kanak Çayı Yozgat",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yozgat Testi Kebabı",
+      "aciklama": "Toprak testilere et ve sarımsak doldurularak ağır ateşte közde pişirilen, servis aşamasında testinin kırılmasıyla sunulan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Arabaşı Çorbası ve Hamuru",
+      "aciklama": "Kış mevsiminde tüketilen tavuk sulu acı çorba ile un, su ve tuzla pişirilip tepsilerde dondurulan kaygan hamurun çiğnenmeden yutulduğu yöresel kültür ürünüdür."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bozkır arazilerinden ilkbaharda toplanan yabani madımak otunun pastırma veya kıyma ile tereyağında pişirilmesiyle hazırlanan klasik İç Anadolu lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bozkır sıcağının hafiflediği ve açık hava tarihi alanların rahatlıkla gezilebildiği en uygun dönemdir.",
+    "ulasim_notu": "Yozgat-Kayseri karayolu üzerinde yer alan ilçeye il merkezinden ve komşu ilçelerden düzenli karayolu seferleriyle rahatça ulaşım sağlanır.",
+    "kulturel_ipucu": "Roma Hamamı çevresindeki kazı alanını incelerken sütun başlıklarındaki mitolojik kabartmaları ve antik su kanalı detaylarını gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Basilica Therma Sarıkaya",
+    "Sarıkaya Roma Hamamı Yozgat",
+    "Sarıkaya Yozgat"
+  ]
+}

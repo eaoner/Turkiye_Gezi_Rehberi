@@ -1,0 +1,56 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Çekerek",
+  "ilce_slug": "cekerek",
+  "ilce_qid": "Q2936772",
+  "spot": "Çekerek Irmağı vadisinde verimli tarım arazileri, lavanta bahçeleri ve baraj gölü çevresindeki rekreasyon alanlarıyla öne çıkan sakin bir İç Anadolu ilçesi.",
+  "genel_bakis": "Çekerek, Yozgat'ın kuzeydoğusunda Yeşilırmak'ın en önemli kollarından biri olan Çekerek Irmağı havzasında konumlanır. Karadeniz Bölgesi ile İç Anadolu Bölgesi arasındaki geçiş kuşağında yer alması, ilçenin bitki örtüsü ve iklim yapısına belirgin bir çeşitlilik kazandırır. Antik dönemlerden itibaren yerleşime sahne olan ilçe toprakları, akarsu boyundaki tarımsal zenginliği ve stratejik vadi geçişleriyle tarihsel süreçte önemini korumuştur.\n\nİlçenin coğrafi çehresi, Çekerek Barajı'nın inşası ve çevresinde hayata geçirilen çevre projeleriyle yeni bir nitelik kazanmıştır. Baraj havzası etrafındaki yürüyüş ve rekreasyon alanları, geniş lavanta tarlaları ve meşe ormanlarıyla kaplı yüksek kesimler, bölgenin doğa odaklı ziyaret rotalarını şekillendirir. Karasal iklimin sertliğini ırmak vadisinin ılımanlaştırıcı etkisiyle hafifleten ilçe, dingin kırsal yapısını muhafaza etmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çekerek Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çekerek Irmağı üzerinde sulama ve taşkın koruma amacıyla kurulan baraj, geniş su yüzeyi ve çevresindeki ağaçlandırma sahalarıyla ilçenin en belirgin peyzaj alanını oluşturur. Kıyı şeridi boyunca yürüyüş ve seyir alanları yer alır.",
+      "gorsel_arama_terimi": "Çekerek Barajı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çekerek Lavanta Bahçesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Baraj kıyısındaki yamaçlarda oluşturulan geniş lavanta dikim alanı, yaz aylarında mor tonlara bürünen peyzajıyla görsel bir durak sunar. Tıbbi aromatik bitki üretim sahası olarak bölgeye özgü bir tarımsal kimlik kazandırmıştır.",
+      "gorsel_arama_terimi": "Çekerek Lavanta Bahçesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şehit Teğmen Uğur Aktaş Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumdaki koruma sahası, karaçam ve meşe toplulukları içeren doğal dokusuyla açık hava etkinlikleri ve yürüyüş rotaları barındırır.",
+      "gorsel_arama_terimi": "Çekerek Millet Bahçesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bahar aylarında kırlardan toplanan taze madımak otunun bulgur, pastırma veya kurutulmuş kıyma eşliğinde pişirilmesiyle hazırlanan geleneksel yöre yemeği."
+    },
+    {
+      "ad": "Arabaşı Çorbası ve Hamuru",
+      "aciklama": "Tavuk eti suyu ve pul biberle kaynatılan acılı sıcak çorba ile un ve suyla pişirilip soğutulan kaygan hamurun birlikte tüketildiği köklü bir kış geleneği."
+    },
+    {
+      "ad": "Parmak Çörek",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, dilimli formu ve gevreksi kabuğuyla bilinen Yozgat'a özgü geleneksel ekmek türü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Lavanta tarlalarının çiçeklendiği ve baraj gölü çevresinin yeşerdiği haziran ve temmuz ayları ile doğa yürüyüşlerine elverişli eylül ayı en uygun dönemdir.",
+    "ulasim_notu": "Yozgat il merkezine yaklaşık 90 kilometre mesafede bulunan ilçeye Sorgun ve Aydıncık bağlantılı karayolu güzergahından düzenli minibüs seferleriyle ulaşılır.",
+    "kulturel_ipucu": "İç Anadolu kırsal geleneklerini yansıtan haftalık ilçe pazarında civar köylerden getirilen doğal süt ürünleri, kurutulmuş meyveler ve dağ kekiği temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çekerek Barajı",
+    "Çekerek Yozgat",
+    "Çekerek Lavanta"
+  ]
+}

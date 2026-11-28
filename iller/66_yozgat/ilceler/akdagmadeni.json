@@ -1,0 +1,52 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Akdağmadeni",
+  "ilce_slug": "akdagmadeni",
+  "ilce_qid": "Q49100444",
+  "spot": "İç Anadolu'nun doğusunda çam ormanlarıyla çevrili Akdağmadeni, madencilik geçmişini yansıtan taş mimarisi ve zengin doğasıyla öne çıkar.",
+  "genel_bakis": "Yozgat'ın doğusunda, Akdağlar'ın eteklerinde kurulan Akdağmadeni, İç Anadolu bozkırının aksine geniş sarıçam ormanları ve serin yaylalarıyla çevrilidir. Tarih boyunca kurşun ve gümüş madenlerinin işletildiği ilçe, 19. yüzyıl Osmanlı döneminde madencilik faaliyetleriyle önemli bir idari ve ticari merkez haline gelmiştir. Bu dönemin izleri, kentsel dokuda yer alan kesme taş konaklar, kiliseler ve resmi yapılarda halen belirgin şekilde gözlemlenir.\n\nİlçe coğrafyası, yüksek rakımın getirdiği temiz dağ havası, yemyeşil vadileri ve flora çeşitliliğiyle doğa yürüyüşleri için uygun rotalar sunar. Tarihi dokuyu çevreleyen çam ormanları, zengin su kaynakları ve geleneksel el sanatları, ilçenin sakin ve köklü kimliğini tamamlayan unsurların başında gelir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Akdağmadeni Eski Cezaevi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyıl sonlarında inşa edilen ve uzun yıllar cezaevi olarak kullanılan kesme taş yapı, dönemin kentsel mimarisinin özgün örnekleri arasında yer alır.",
+      "gorsel_arama_terimi": "Akdağmadeni Eski Cezaevi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akdağmadeni Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Osmanlı döneminde maden ocaklarında çalışan topluluklar tarafından kesme taştan inşa edilmiş, tonozlu mimarisi ve taş süslemeleriyle dikkat çeken tarihi bir ibadethanedir.",
+      "gorsel_arama_terimi": "Akdağmadeni Kilisesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akdağmadeni Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bölgenin en geniş sarıçam örtüsüne sahip doğal alan, zengin biyolojik çeşitliliği, yürüyüş patikaları ve temiz su kaynaklarıyla çevrilidir.",
+      "gorsel_arama_terimi": "Akdağmadeni ormanları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akdağmadeni Salebi",
+      "aciklama": "Akdağlar eteklerindeki yabani orkide yumrularından geleneksel yöntemlerle elde edilen, yoğun kıvamı ve aromasıyla bilinen doğal içecek."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "İlkbahar aylarında dağ eteklerinden toplanan taze madımak otunun bulgur ve yöresel baharatlarla pişirildiği geleneksel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman yürüyüşleri ve tarihi alanları gezmek için en uygun dönem doğanın canlandığı mayıs ile eylül ayları arasıdır.",
+    "ulasim_notu": "Yozgat il merkezine yaklaşık 105 kilometre mesafede bulunan ilçeye Sivas-Yozgat karayolu üzerinden karayoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin taş konaklarını gezerken geleneksel ahşap tavan işçiliklerini ve taş oyma süslemelerini yakından inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Akdağmadeni ormanları",
+    "Akdağmadeni Kilisesi",
+    "Akdağmadeni tarihi evler"
+  ]
+}

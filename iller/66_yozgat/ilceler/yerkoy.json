@@ -1,0 +1,64 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Yerköy",
+  "ilce_slug": "yerkoy",
+  "ilce_qid": "Q2854924",
+  "spot": "Delice Çayı vadisinde konumlanan Yerköy, şifalı kaplıca kaynakları, tarihi demiryolu mirası ve zengin bozkır tarımıyla Yozgat'ın batıya açılan hareketli kapısıdır.",
+  "genel_bakis": "Yozgat'ın batısında, Kırşehir ve Kırıkkale sınırlarına komşu olan Yerköy, Delice Çayı'nın suladığı verimli tarım toprakları ve vadi tabanı üzerinde kuruludur. İlçe toprakları antik çağlardan itibaren yerleşime sahne olmuş, Roma ve Selçuklu dönemlerinin kervan ve geçiş güzergâhında yer almıştır. Yirminci yüzyılın ilk yarısında faaliyete geçen demiryolu hattı, kentin ticari ve kentsel gelişimini hızlandırarak bölgeyi önemli bir lojistik merkez haline getirmiştir.\n\nİlçe coğrafyası, geniş dalgalı platolar, akarsu boyları ve zengin yer altı termal kaynaklarıyla şekillenir. Özellikle Saray beldesi yakınlarında bulunan termal su kaynakları, asırlardır bölge halkının şifa aradığı kaplıca kültürünün önemli bir parçasıdır. Karasal iklimin hâkim olduğu Yerköy, demiryolu istasyon yerleşkesi, bereketli tarım arazileri ve sakin bozkır manzaralarıyla İç Anadolu'nun karakteristik dokusunu yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Yerköy Tren Garı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ankara-Kayseri demiryolu hattının önemli istasyonlarından biri olan gar binası, erken Cumhuriyet döneminin kesme taş işçiliği ve dönemsel mimari çizgilerini bünyesinde barındırır.",
+      "gorsel_arama_terimi": "Yerköy Tren Garı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yerköy Saray Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin Saray bölgesinde çıkan zengin mineralli jeotermal sular, bölgenin köklü termal ve şifa geleneğine ev sahipliği yapan doğal kaynak alanıdır.",
+      "gorsel_arama_terimi": "Yerköy Saray Kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Delice Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak'ın önemli kollarından olan Delice Çayı çevresi, kavak ağaçları, nehir boyu yürüyüş noktaları ve bozkır ortasında oluşturduğu verimli vadi manzaralarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Delice Çayı Yerköy",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Keçikalesi Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe sınırları içindeki antik yerleşim tepeciği, ilk çağlardan itibaren stratejik gözetleme ve iskân alanı olarak kullanılmış olup arkeolojik yüzey kalıntılarına sahiptir.",
+      "gorsel_arama_terimi": "Keçikalesi Yerköy",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Testi Kebabı",
+      "aciklama": "Özel toprak testiler içerisine kuşbaşı kuzu eti, sarımsak ve domates yerleştirilip ağzı hamurla kapatılarak meşe kömürü ateşinde ağır ağır pişirilen geleneksel yemektir."
+    },
+    {
+      "ad": "Arabaşı Çorbası ve Hamuru",
+      "aciklama": "Tavuk suyu ve acı biberle kaynatılan çorbanın, soğuk kıvama getirilen pürüzsüz un hamuru ile birlikte kaşıkla çiğnenmeden yutulduğu kış klasiğidir."
+    },
+    {
+      "ad": "Yozgat Parmak Çöreği",
+      "aciklama": "Taş fırınlarda odun alevinde pişirilen, kabarık şerit formu ve çıtır dış kabuğuyla yöre sofralarının vazgeçilmez ekmek türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, nehir vadisi gezileri ve ılıman hava şartlarında çevreyi keşfetmek için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Ankara-Yozgat karayolu güzergâhında bulunan ilçeye otobüs seferleri, şehiriçi minibüsler ve demiryolu hattı ile kolayca ulaşılabilir.",
+    "kulturel_ipucu": "İstasyon çevresindeki çay ocakları ve ilçe pazarı, İç Anadolu'nun samimi insan ilişkilerini ve yerel ticaret hayatını yakından gözlemlemek için uygundur."
+  },
+  "gorsel_arama_terimleri": [
+    "Yerköy Tren Garı",
+    "Delice Çayı Yerköy",
+    "Yerköy Yozgat",
+    "Yerköy Saray Kaplıcaları"
+  ]
+}

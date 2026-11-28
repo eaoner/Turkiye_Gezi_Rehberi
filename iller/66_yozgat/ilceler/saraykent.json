@@ -1,0 +1,56 @@
+{
+  "plaka": "66",
+  "il_adi": "Yozgat",
+  "ilce_adi": "Saraykent",
+  "ilce_slug": "saraykent",
+  "ilce_qid": "Q2372316",
+  "spot": "Tarihi İpek Yolu güzergâhında yer alan Saraykent, zengin şifalı termal kaynakları ve Selçuklu mirası Çinçinli Han kalıntılarıyla öne çıkan bir İç Anadolu ilçesidir.",
+  "genel_bakis": "Yozgat'ın doğusunda, Akdağmadeni ve Sorgun arasında uzanan Saraykent, İç Anadolu bozkırının kadim kervan rotalarından biri üzerinde kuruludur. Eski adı Karamağara olan ilçe, geçmiş çağlardan bu yana stratejik ulaşım hatlarının ve şifalı yer altı su kaynaklarının merkezinde yer almıştır. Tarım ve hayvancılığın temel geçim kaynağı olduğu ilçe topografyası, dalgalı düzlükler ve hafif engebeli platolardan meydana gelir.\n\nİlçenin kültürel kimliğinde Selçuklu döneminden kalan kervansaray kalıntıları ve şifalı sıcak sular belirleyici bir rol oynar. Saraykent kaplıcaları, yüksek mineral içeriğiyle termal sağlık odaklı geleneksel ziyaret kültürünü yaşatırken, çevredeki arkeolojik höyükler bölgenin İlk Tunç Çağı'na ve Roma devrine uzanan derin geçmişine tanıklık eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Saraykent Termal Kaynakları ve Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinde yüzeye çıkan zengin mineralli sıcak su kaynakları, romatizmal ve dermatolojik rahatsızlıklar için bölge halkı tarafından yüzyıllardır geleneksel tedavi ve dinlenme amaçlı kullanılmaktadır.",
+      "gorsel_arama_terimi": "Saraykent kaplıcaları Yozgat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çinçinli Sultan Hanı Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tarihi İpek Yolu üzerinde Selçuklu döneminde inşa edilmiş kervansarayın kalıntıları, ilçenin kadim dönemdeki ticari ve lojistik önemini yansıtan anıtsal taş mimari izleri barındırır.",
+      "gorsel_arama_terimi": "Çinçinli Han Saraykent",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karamağara Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçenin eski yerleşim alanında bulunan ve Tunç Çağı'ndan itibaren iskân gördüğü bilinen höyük, yüzey buluntuları ve tabakalanmasıyla yörenin kadim yerleşim tarihini gözler önüne serer.",
+      "gorsel_arama_terimi": "Karamağara Saraykent Yozgat",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Arabaşı Çorbası ve Hamuru",
+      "aciklama": "Tavuk veya hindi eti suyuyla acı pul biber katılarak hazırlanan sıcak çorba ile çiğnenmeden yutulan özel kıvamlı hamurun birlikteliğiyle sunulan kış geleneğidir."
+    },
+    {
+      "ad": "Madımak Yemeği",
+      "aciklama": "Bahar aylarında kırlardan toplanan madımak otunun pastırma veya kıyma, bulgur ve tereyağı eşliğinde ağır ateşte pişirilmesiyle yapılan yöresel lezzettir."
+    },
+    {
+      "ad": "Parmak Çörek",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, parmak şeklinde dilimli formu ve gevrek kabuk yapısıyla Yozgat fırın kültürünü yansıtan ekmektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları ılık hava koşullarıyla bölgeyi gezmek ve kaplıcalardan faydalanmak için en elverişli dönemdir.",
+    "ulasim_notu": "D200 (E88) Ankara-Sivas karayolu üzerinde bulunan ilçeye kara yolu ve Yozgat şehir merkezinden kalkan minibüslerle rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Kış akşamlarında sürdürülen arabaşı geleneğine katılmak ve kaplıca sularından faydalanırken yerel dinlenme kültürünü gözlemlemek tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Saraykent kaplıcaları Yozgat",
+    "Çinçinli Han Saraykent",
+    "Saraykent Yozgat"
+  ]
+}

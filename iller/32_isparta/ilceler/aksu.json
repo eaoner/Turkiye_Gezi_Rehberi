@@ -1,0 +1,56 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Aksu",
+  "ilce_slug": "aksu",
+  "ilce_qid": "Q15995616",
+  "spot": "Anamas Dağları'nın eteklerinde yer alan Aksu, Roma döneminden izler taşıyan Zindan Mağarası, Eurymedon kutsal alanı ve doğal su kaynaklarıyla Göller Yöresi'nin sakin bir durağıdır.",
+  "genel_bakis": "Aksu, Isparta il merkezinin doğusunda, Anamas Dağları silsilesinin batı yamaçlarında konumlanan bir dağ ilçesidir. Tarih boyunca Pisidia bölgesinin geçit hatları üzerinde yer alan ilçe, hem antik çağlardan günümüze ulaşan kalıntıları hem de karstik coğrafyasının sunduğu yer altı zenginlikleriyle öne çıkar. Yüksek rakımı ve vadileri çevreleyen orman dokusu, ilçede yayla ikliminin tipik özelliklerini şekillendirir.\n\nİlçenin en tanınmış kültürel ve doğal mirası, Eurymedon (Köprüçay) vadisi boyunca uzanan antik tapınak kalıntıları ve Zindan Mağarası'dır. Roma İmparatorluk devrinde nehir tanrısı Eurymedon adına inşa edilen açık hava kutsal alanı ile mağara girişi, suyun ve kayanın tarih boyunca kutsandığı bir ibadet merkezidir. Günümüzde doğa yürüyüşü rotaları, kaynak suları ve tarımsal üretimiyle bilinen Aksu, sakin atmosferini korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zindan Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aksu Çayı kıyısında yer alan ve yatay uzanışlı karstik yapısıyla bilinen mağara, içindeki sarkıt, dikit ve yer altı akarsuyuyla dikkat çeker. Girişindeki Roma dönemi kutsal alanıyla birleşen mağara içi yürüyüş yolu ışıklandırılmıştır.",
+      "gorsel_arama_terimi": "Zindan Mağarası Aksu Isparta",
+      "wikidata_qid": "Q12812739"
+    },
+    {
+      "ad": "Eurymedon Kutsal Alanı ve Roma Köprüsü",
+      "kategori": "Antik Kent",
+      "aciklama": "Zindan Mağarası'nın hemen önünde, Roma döneminde nehir tanrısı Eurymedon adına yapılmış açık hava tapınağı ve tek kemerli tarihi taş köprü kalıntıları yer alır. Alanda Eurymedon kabartması ve kitabeler bulunmaktadır.",
+      "gorsel_arama_terimi": "Eurymedon kutsal alanı Aksu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sorgun Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Anamas Dağları'nın eteklerinde, zengin çam ve sedir ormanları arasında uzanan yayla, temiz kaynak suları ve serin dağ havasıyla yürüyüş ve doğa gözlemi için elverişli bir zemin sunar.",
+      "gorsel_arama_terimi": "Sorgun Yaylası Aksu Isparta",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Aksu Alabalığı",
+      "aciklama": "Anamas Dağları'ndan süzülen soğuk kaynak sularında yetiştirilen, fırında veya ızgarada sade tereyağı ile hazırlanan yöresel tatlı su balığı."
+    },
+    {
+      "ad": "Banak",
+      "aciklama": "Tandırda pişirilen kuzu veya dana etinin suyuna batırılmış tırnak pide üzerine etlerin yerleştirilmesiyle sunulan geleneksel bir yemek."
+    },
+    {
+      "ad": "Kabune Pilavı",
+      "aciklama": "Haşlanmış et, nohut, pirinç ve soğan katmanlarının bakır kazanda ağır ateşte pişirilmesiyle yapılan düğün ve bayram aşı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ ikliminin yumuşadığı, doğal bitki örtüsünün ve su kaynaklarının en canlı olduğu mayıs ile ekim ayları arası ziyarete uygundur.",
+    "ulasim_notu": "Isparta merkezine yaklaşık 60 kilometre mesafededir. Eğirdir üzerinden ayrılan virajlı ve manzaralı karayolu takip edilerek ulaşılır.",
+    "kulturel_ipucu": "Zindan Mağarası civarındaki yürüyüşlerde antik köprü üzerindeki Roma yazıtları ve kaya kabartmaları yakından incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Zindan Mağarası Aksu Isparta",
+    "Eurymedon kutsal alanı Roma köprüsü Aksu",
+    "Aksu Isparta Anamas Dağları"
+  ]
+}

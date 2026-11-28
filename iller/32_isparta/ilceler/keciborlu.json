@@ -1,0 +1,52 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Keçiborlu",
+  "ilce_slug": "keciborlu",
+  "ilce_qid": "Q1320304",
+  "spot": "Göller Bölgesi'nin kavşak noktasında yer alan Keçiborlu, mor lavanta tarlaları ve geleneksel gül tarımı mirasıyla öne çıkar.",
+  "genel_bakis": "Göller Yöresi'nin kuzeybatısında, Burdur Gölü havzasına komşu bir coğrafyada konumlanan Keçiborlu, tarih boyunca İç Anadolu ile Akdeniz arasındaki ulaşım koridorlarının kesişim noktasında yer almıştır. Engebeli tepelerle çevrili plato arazisi, yüzyıllar boyunca kükürt madenciliği ve geleneksel tarım faaliyetleriyle şekillenmiştir. İlçe, son yıllarda özellikle Kuyucak Köyü çevresinde yoğunlaşan lavanta tarımıyla birlikte tarımsal peyzaj kimliğini pekiştirmiştir.\n\nKarasal iklim ile Akdeniz geçiş kuşağının özelliklerini taşıyan yörede, taş mimarili köy yerleşimleri ve kırsal yaşam kültürü korunmaktadır. İlkbahar ve yaz aylarında mor ve pembe tonlara bürünen tarlalar, Göller Bölgesi'nin doğal dokusunu yansıtırken yerel kültürün zenginliğini de ziyaretçilere sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kuyucak Lavanta Tarlaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Torosların eteklerinde uzanan Kuyucak Köyü, Türkiye'deki lavanta üretiminin önemli bir kısmına ev sahipliği yapar. Yaz aylarında mor tonlara bürünen yamaçlar kırsal peyzaj alanı oluşturur.",
+      "gorsel_arama_terimi": "Kuyucak lavanta tarlası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sinan Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan Osmanlı dönemine ait cami, sade ahşap işçiliği, tavan süslemeleri ve geleneksel taş duvar örgüsüyle dönemin kırsal mimari karakterini yansıtır.",
+      "gorsel_arama_terimi": "Keçiborlu Sinan Bey Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Keçiborlu Kükürt Ocakları Tarihi Alanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cumhuriyet döneminin ilk sanayi hamlelerinden biri olan ve antik çağlardan bu yana işletilen tarihi kükürt madeni sahası, endüstriyel miras niteliğindeki kalıntıları barındırır.",
+      "gorsel_arama_terimi": "Keçiborlu kükürt fabrikası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kabune Pilavı",
+      "aciklama": "Haşlanmış et, nohut ve pirincin soğanla harmanlanıp kat kat tencerede demlendirilmesiyle hazırlanan geleneksel yöre aşıdır."
+    },
+    {
+      "ad": "Gül Reçeli",
+      "aciklama": "Sabahın erken saatlerinde toplanan pembe yağ güllerinin yapraklarından doğal yöntemlerle kaynatılarak yapılan yöresel tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Lavanta çiçeklerinin tam olgunluğa ulaştığı haziran sonu ile temmuz ayları ziyarete en uygundur.",
+    "ulasim_notu": "Isparta-Afyonkarahisar kara yolu üzerinde yer alan ilçeye otobüs ve dolmuş seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Geleneksel lavanta hasadının yapıldığı yaz aylarında köylerde kurulan tezgahlarda kurutulmuş lavanta keseleri bulunur."
+  },
+  "gorsel_arama_terimleri": [
+    "Kuyucak lavanta tarlası",
+    "Keçiborlu Isparta",
+    "Kuyucak köyü lavanta"
+  ]
+}

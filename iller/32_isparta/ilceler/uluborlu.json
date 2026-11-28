@@ -1,0 +1,64 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Uluborlu",
+  "ilce_slug": "uluborlu",
+  "ilce_qid": "Q1952991",
+  "spot": "Sarp kayalıklar üzerindeki bin yıllık kalesi, Selçuklu mirası anıtsal yapıları ve verimli vadileri donatan kiraz bahçeleriyle Uluborlu, köklü bir geçmişi barındırır.",
+  "genel_bakis": "Göller Yöresi'nin kuzeybatısında, Toros Dağları'nın uzantısı olan dik kayalık yamaçlara kurulan Uluborlu, antik dönemde Apollonia adıyla bilinen kadim bir yerleşim merkezidir. Frig, Roma, Bizans, Selçuklu ve Osmanlı dönemleri boyunca stratejik konumu ve savunmaya elverişli topoğrafyası sayesinde kesintisiz iskân görmüştür. Günümüzde eski yerleşim dokusu vadide kurulan yeni şehir merkezine doğru taşınmış olsa da kaya kütlesi üzerindeki kale çevresi ve tarihi meydanlar geçmişin mimari katmanlarını sergiler.\n\nİlçenin bereketli toprakları, geleneksel bağ ve bahçe tarımıyla şekillenir. Bahar aylarında çiçek açan kiraz ağaçları vadiyi açık renkli bir örtüyle kaplar ve ilçenin en önemli zirai faaliyetini oluşturur. Tarihi sokakları süsleyen taş çeşmeler, Selçuklu döneminden kalan camiler ve bölge halkının koruduğu mutfak kültürü, Uluborlu'yu bölgenin önemli kültür ve tarih duraklarından biri yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Uluborlu Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yüksek ve sarp kayalık bir tepe üzerinde yükselen kale, antik çağlardan itibaren doğal savunma noktası olarak kullanılmıştır. Roma, Bizans ve Selçuklu devirlerinde onarılan sur duvarları ve burç kalıntıları, çevredeki geniş vadiyi yüksekten gören stratejik bir konumdadır.",
+      "gorsel_arama_terimi": "Uluborlu Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Uluborlu Alaaddin Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Anadolu Selçuklu Sultanı I. Alaeddin Keykubad döneminde 1281 yılında inşa edilen yapı, eski yerleşim alanının merkezinde yer alır. Kesme taş mimarisi, mihrabı ve ahşap işçiliğiyle Selçuklu taş işçiliğinin bölgedeki belirgin örnekleri arasındadır.",
+      "gorsel_arama_terimi": "Uluborlu Alaaddin Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eski Uluborlu Evleri ve Tarihi Sokaklar",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Eski yerleşimin kurulduğu dik yamaç boyunca sıralanan kerpiç, taş ve ahşap karkas evler, geleneksel sivil mimarinin izlerini taşır. Tarihi çeşmeler ve dar taş döşeli sokaklar, geçmiş asırların gündelik mahalle dokusunu yansıtır.",
+      "gorsel_arama_terimi": "Uluborlu tarihi evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Uluborlu Kiraz Bahçeleri Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezini çevreleyen verimli tarım havzasında yer alan bahçeler, özellikle bahar aylarında çiçeklenmeyle birlikte görsel bir dinginlik sunar. Bölgenin tarımsal kimliğini belirleyen geniş kiraz ağaçlıkları vadi boyunca uzanır.",
+      "gorsel_arama_terimi": "Uluborlu kiraz bahceleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Uluborlu Banağı",
+      "aciklama": "Küp doğranmış pide parçalarının üzerine ağır ateşte pişirilmiş kuzu eti ve et suyunun eklenmesiyle hazırlanan, geleneksel tören ve düğün sofralarının vazgeçilmez fırın yemeğidir."
+    },
+    {
+      "ad": "Kuyruğu Sulu Mantı",
+      "aciklama": "İç harcında kıyma ve baharat kullanılan, hamuru elde özenle kapatılıp haşlandıktan sonra sarımsaklı süzme yoğurt ve kızdırılmış tereyağlı sosla sunulan yöresel mantı türüdür."
+    },
+    {
+      "ad": "Uluborlu Kirazı",
+      "aciklama": "Bölgenin mikroklima özellikleri ve toprak yapısı sayesinde iri taneli, tatlı ve sert dokusuyla öne çıkan, taze tüketimin yanında reçel ve komposto yapımında değerlendirilen tescilli meyvedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı; nisan ayında çiçek açan ağaçlar, haziran ve temmuz aylarında ise hasat dönemi ziyaret için uygundur.",
+    "ulasim_notu": "Isparta il merkezine yaklaşık 65 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ulaşım sağlanır; çevre ilçelerle düzenli minibüs seferleri mevcuttur.",
+    "kulturel_ipucu": "Tarihi kale yamacındaki eski yerleşim alanını gezerken dik ve taşlık patikalar bulunduğundan kaymayan yürüyüş ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Uluborlu Kalesi",
+    "Uluborlu Alaaddin Camii",
+    "Uluborlu",
+    "Uluborlu tarihi evler"
+  ]
+}

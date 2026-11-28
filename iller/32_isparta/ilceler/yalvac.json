@@ -1,0 +1,60 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Yalvaç",
+  "ilce_slug": "yalvac",
+  "ilce_qid": "Q49110068",
+  "spot": "Sultan Dağları'nın eteklerinde antik çağın inanç merkezlerinden Pisidia Antiokheia'ya ve zengin Selçuklu mirasına ev sahipliği yapan kadim yerleşim.",
+  "genel_bakis": "Sultan Dağları'nın güney yamaçlarında verimli bir ovaya kurulan Yalvaç, Neolitik çağlardan itibaren kesintisiz yerleşime sahne olmuş köklü bir tarihe sahiptir. Antik Pisidia bölgesinin başkenti konumundaki Pisidia Antiokheia, Roma İmparatorluğu devrinde bölgenin idari ve dini merkezi haline gelmiştir. Havari Pavlus'un kente gelerek ilk vaazlarından birini vermesi, yerleşimi erken Hristiyanlık dönemi hac rotalarının önemli duraklarından biri yapmıştır.\n\nİlçenin tarihsel katmanları Helenistik ve Roma dönemleriyle sınırlı kalmayıp Selçuklu ve Osmanlı miraslarıyla zenginleşir. Dev çınar ağaçlarının gölgelediği meydanları, geleneksel sivil mimari örnekleri, taş döşeli sokakları ve deri işlemeciliği ile keçecilik gibi köklü zanaatları Yalvaç'ın kentsel kimliğini şekillendirir. Günümüzde ilçe, zengin arkeolojik alanları ve korunan kültürel dokusuyla Göller Bölgesi'nin önde gelen kültür duraklarındandır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pisidia Antiokheia Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Roma dönemine ait Augustus Tapınağı, su kemerleri, anıtsal çeşmesi ve Aziz Pavlus adına inşa edilmiş bazilikasıyla bilinen antik merkez, bölgenin en görkemli arkeolojik alanlarındandır.",
+      "gorsel_arama_terimi": "Antiochia in Pisidia",
+      "wikidata_qid": "Q579308"
+    },
+    {
+      "ad": "Yalvaç Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Pisidia Antiokheia kazılarında bulunan adak stelleri, heykeller, mimari parçalar ile bölgedeki fosil yataklarından çıkarılan milyonlarca yıllık kalıntıların sergilendiği arkeoloji müzesidir.",
+      "gorsel_arama_terimi": "Yalvaç Museum",
+      "wikidata_qid": "Q8047535"
+    },
+    {
+      "ad": "Devlethan Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu devrine tarihlenen ve antik devşirme taşların kullanıldığı düz damlı ahşap direkli cami mimarisi, ilçenin Türk-İslam dönemi mirasının önemli bir tanığıdır.",
+      "gorsel_arama_terimi": "Devlethan Camii Yalvaç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Çınaraltı Meydanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yüzyıllık anıt çınar ağacının çevresinde biçimlenen meydan, geleneksel zanaat atölyeleri ve yöresel dükkanlarıyla kentin sosyal hafızasını yansıtır.",
+      "gorsel_arama_terimi": "Yalvaç Çınaraltı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yalvaç Hamursuzu",
+      "aciklama": "Mayasız hamurun haşhaş ezmesi veya tahin ile harmanlanıp kat kat açılarak taş fırınlarda nar gibi pişirildiği geleneksel börek türüdür."
+    },
+    {
+      "ad": "Yalvaç Güveci",
+      "aciklama": "Toprak kaplarda kemikli kuzu eti, domates, sarımsak ve tereyağının taş fırınlarda uzun süre ağır ağır pişirilmesiyle yapılan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, açık hava ören yerlerini ve tarihi sokakları gezmek için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "Isparta kent merkezine yaklaşık yüz kilometre mesafede bulunan ilçeye karayolu ile düzenli otobüs ve minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Havari Pavlus'un geçtiği rotaları izleyen Aziz Pavlus Yolu yürüyüş parkuru üzerindeki işaretli alanlar arkeoloji tutkunları için zengin detaylar barındırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Antiochia in Pisidia",
+    "Yalvaç Museum",
+    "Devlethan Camii Yalvaç",
+    "Pisidia Antioch ruins"
+  ]
+}

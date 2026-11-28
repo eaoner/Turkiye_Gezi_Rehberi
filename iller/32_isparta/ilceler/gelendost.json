@@ -1,0 +1,56 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Gelendost",
+  "ilce_slug": "gelendost",
+  "ilce_qid": "Q2623010",
+  "spot": "Eğirdir Gölü'nün doğu kıyısında uzanan Gelendost, Selçuklu mirası kervansarayı, verimli elma bahçeleri ve Miryokefalon Zaferi'ne tanıklık eden tarihi coğrafyasıyla öne çıkar.",
+  "genel_bakis": "Gelendost, Akdeniz Bölgesi'nin Göller Yöresi kesiminde, Eğirdir Gölü'nün doğu sahilinde verimli bir ova üzerinde kuruludur. Tarih boyunca Orta Anadolu ile Akdeniz arasındaki kervan yollarının kavşağında yer alan ilçe, Anadolu Selçuklu Devleti döneminde önemli bir menzil noktası haline gelmiştir. 1176 yılında Bizans İmparatorluğu'na karşı kazanılan ve Anadolu'nun kesin olarak Türk yurdu olmasını sağlayan Miryokefalon Muharebesi'nin geçtiği sahalardan biri olarak kabul edilen bölge, tarihi hafızasını günümüze taşır.\n\nİlçenin ekonomik ve kırsal hayatında meyvecilik, özellikle elma üretimi belirleyici bir yere sahiptir. Göl kıyısındaki sazlıklar, bağlar ve elma bahçeleri mevsim döngüsüne göre değişen zengin bir kırsal peyzaj sunar. Eğirdir Gölü kıyısındaki doğal dinlenme alanları ve Selçuklu döneminden kalan anıtsal Ertokuş Kervansarayı, Gelendost'un kültürel ve coğrafi dokusunu oluşturan başlıca unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ertokuş Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yeşilköy sınırlarında yer alan han, 1223 yılında Selçuklu kumandanı Mübarizeddin Ertokuş tarafından yaptırılmıştır. Kesme taş mimarisi, kapalı kışlık holü ve avlulu plan şemasıyla Anadolu Selçuklu kervansaray mimarisinin tipik örneklerindendir.",
+      "gorsel_arama_terimi": "Ertokus Kervansarayi Gelendost",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gelendost Kordon Kıyı Şeridi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eğirdir Gölü'nün doğu kıyısında uzanan rekreasyon ve yürüyüş alanıdır. Göl ekosistemi, su kuşları ve gün batımı manzarasıyla sakin bir açık hava dinlenme sahası sunar.",
+      "gorsel_arama_terimi": "Egirdir Golu Gelendost",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Miryokefalon Zafer Alanı ve Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1176 yılında Selçuklu Sultanı II. Kılıç Arslan'ın Bizans ordusunu mağlup ettiği tarihi muharebenin anısına düzenlenmiş anıt alanıdır. Bölgenin askeri ve siyasi tarihindeki dönüm noktasını temsil eder.",
+      "gorsel_arama_terimi": "Miryokefalon Gelendost",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gelendost Elması",
+      "aciklama": "İlçenin mikroklima iklimi ve göl etkisiyle yetişen, aromatik kokusu ve sulu dokusuyla ünlü elma türüdür."
+    },
+    {
+      "ad": "Kabune Pilavı",
+      "aciklama": "Haşlanmış nohut, lif lif ayrılmış dana eti ve pirincin katmanlar halinde bakır kazanlarda demlenmesiyle hazırlanan geleneksel yöre pilavıdır."
+    },
+    {
+      "ad": "Göl Balığı ve Sazan Dolması",
+      "aciklama": "Eğirdir Gölü'nden avlanan tatlı su balıklarının, özellikle baharatlı pirinç harcıyla fırınlanan sazan balığının sunulduğu yerel tat."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbaharda çiçek açan elma bahçeleri ile sonbahardaki hasat dönemi olan nisan-ekim ayları arası en uygun zamandır.",
+    "ulasim_notu": "Isparta ve Konya'yı birbirine bağlayan D330 karayolu üzerinde bulunan ilçeye Eğirdir ve Yalvaç üzerinden düzenli karayolu seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Sonbahar aylarında ilçe genelindeki bahçelerde elma hasadı telaşı yaşanır; kervansaray ziyaretinde taş işçiliği ve Selçuklu kitabeleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ertokus Kervansarayi",
+    "Egirdir Golu Gelendost",
+    "Gelendost elma bahceleri"
+  ]
+}

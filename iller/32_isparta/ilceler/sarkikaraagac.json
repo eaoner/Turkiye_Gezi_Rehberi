@@ -1,0 +1,52 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Şarkikaraağaç",
+  "ilce_slug": "sarkikaraagac",
+  "ilce_qid": "Q1974411",
+  "spot": "Beyşehir Gölü'nün batı kıyısında yükselen ve sedir ormanlarıyla kaplı Kızıldağ'ın eteklerinde kurulan Şarkikaraağaç, temiz dağ havası ve köklü Selçuklu mirasıyla öne çıkar.",
+  "genel_bakis": "Isparta'nın doğusunda yer alan Şarkikaraağaç, Akdeniz ile İç Anadolu bölgelerinin geçiş kuşağında, verimli bir ova üzerinde konumlanır. Doğusunda Beyşehir Gölü'nün dingin sularına komşu olan ilçe, güney ve batısında yükselen Anamas Dağları ile çevrilidir. Tarih boyunca Pisidia bölgesinin doğu ucunda önemli bir yerleşim olan ilçe, Selçuklu ve Hamidoğulları dönemlerinde stratejik bir kavşak noktası niteliği kazanmıştır.\n\nİlçenin en belirgin simgesi, oksijen yoğunluğu ve endemik mavi sedir ormanlarıyla bilinen Kızıldağ'dır. Hem göl kıyısındaki geleneksel kırsal yaşamı hem de asırlık anıt ağaçları ve tarihi ibadethaneleri bünyesinde barındıran Şarkikaraağaç, doğa yürüyüşleri ve kültür gezileri için Göller Yöresi'nin sakin durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kızıldağ Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yaklaşık beş kilometre uzaklıkta bulunan millî park, saf mavi sedir ormanları ve temiz hava sirkülasyonuyla tanınır. Doğa yürüyüşü rotaları, seyir noktaları ve zengin flora çeşitliliği barındırır.",
+      "gorsel_arama_terimi": "Kızıldağ Millî Parkı Isparta",
+      "wikidata_qid": "Q61073862"
+    },
+    {
+      "ad": "Beyşehir Gölü Şarkikaraağaç Kıyısı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gölün batı kıyısında sazlıklar, kuş gözlem alanları ve balıkçı barınakları uzanır. Kıyı şeridi, gün batımı manzaraları ve sulak alan ekosistemini gözlemlemek için elverişli bir açık alan sunar.",
+      "gorsel_arama_terimi": "Beyşehir Gölü Şarkikaraağaç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şarkikaraağaç Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan tarihi cami, ahşap direkli ve tavan işlemeli Selçuklu ve beylikler dönemi mimari geleneklerini yansıtır. Taş duvar işçiliği ve dönemsel onarımlarla günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Şarkikaraağaç Ulu Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şarkikaraağaç Helvası",
+      "aciklama": "Geleneksel yöntemlerle susam ve tahinin harmanlanmasıyla hazırlanan, lifli dokusu ve kendine has kıvamıyla bilinen tescilli yöresel tatlıdır."
+    },
+    {
+      "ad": "Göl Sazanı Dolması",
+      "aciklama": "Beyşehir Gölü'nden avlanan tatlı su balıklarının pirinç, soğan ve yöresel baharatlarla hazırlanan iç harçla fırınlanmasıyla yapılan geleneksel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, dağ yürüyüşleri ve açık hava gezileri için sıcaklık dengesi bakımından en uygun zamandır.",
+    "ulasim_notu": "Isparta ve Konya kara yolu bağlantısı üzerinden karayoluyla ulaşılır; il merkezine yaklaşık 120 kilometre mesafededir.",
+    "kulturel_ipucu": "İlçe pazarında köylülerin ürettiği taze peynir çeşitleri ve geleneksel tahin ürünleri yöre kültürünü yakından tanıma fırsatı sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Kızıldağ Millî Parkı",
+    "Beyşehir Gölü Şarkikaraağaç",
+    "Şarkikaraağaç Ulu Camii"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Yenişarbademli",
+  "ilce_slug": "yenisarbademli",
+  "ilce_qid": "Q2002498",
+  "spot": "Beyşehir Gölü'nün batı kıyısında, Anamas Dağları ile Dedegöl Dağı'nın eteklerinde sedir ormanları ve karstik mağaralarla çevrili huzurlu bir Akdeniz ilçesi.",
+  "genel_bakis": "Yenişarbademli, Isparta'nın doğusunda Beyşehir Gölü'nün batı sahil şeridinde konumlanan, sırtını Dedegöl Dağları ve Anamas ormanlarına yaslamış dağlık bir ilçedir. Yüksek rakımı, zengin su kaynakları, anıt sedir ağaçları ve el değmemiş yaylalarıyla Göller Yöresi'nin en sakin köşelerinden birini teşkil eder. Yörenin tarihi, antik Pisidia bölgesine kadar uzanmakta olup Selçuklu ve Hamitoğulları dönemlerinde de kervan ve yaylak yolları üzerinde yer almıştır.\n\nİlçe sınırlarında yer alan Pınargözü Mağarası ve çevresi, karstik kaynak suları ve zengin florasıyla doğa sporları ve mağara araştırmaları için mühim bir merkezdir. Beyşehir Gölü kıyısındaki sazlıklar ve göl koyları ise zengin bir kuş popülasyonuna ev sahipliği yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pınargözü Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dedegöl Dağı eteklerinde yer alan ve içerisinden güçlü bir karstik su akışı çıkan mağara, Türkiye'nin bilinen en uzun mağara sistemlerinden biri olarak kabul edilir. Girişinden fışkıran soğuk kaynak suyu ve etrafındaki gür orman dokusu doğa yürüyüşleri için uygun bir duraktır.",
+      "gorsel_arama_terimi": "Pinargozu Magarasi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Melikler Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dedegöl Dağı zirve tırmanışlarının ana kamp alanı olan yayla, geniş çayırları ve asırlık sedir ağaçlarıyla çevrilidir. Dağcılık faaliyetleri, kampçılık ve gökyüzü gözlemleri için bölgenin en elverişli açık alanlarındandır.",
+      "gorsel_arama_terimi": "Melikler Yaylasi Dedegol",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gedikli Köyü Beyşehir Gölü Kıyısı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yenişarbademli'nin Beyşehir Gölü ile buluştuğu kıyı şeridinde yer alan bu alan, tatlı su gölü manzarası, sazlıkları ve göçmen kuş izleme noktalarıyla sakin bir dinlenme ve seyir güzergahıdır.",
+      "gorsel_arama_terimi": "Beysehir Golu Yenisarbademli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yenişarbademli Elması",
+      "aciklama": "Mikroklima etkisi ve temiz dağ havası sayesinde kendine has aroması ve yüksek sululuk oranıyla yetişen yerel elma çeşitleri."
+    },
+    {
+      "ad": "Sazan Balığı Çorbası ve Izgarası",
+      "aciklama": "Beyşehir Gölü'nden avlanan tatlı su sazanlarının geleneksel yöntemlerle pişirildiği yöresel bir balık lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla yürüyüşleri, dağcılık ve göl manzaraları için haziran ve eylül ayları arasındaki dönem en ideal vakittir.",
+    "ulasim_notu": "Isparta il merkezine yaklaşık 175 km, Konya'nın Beyşehir ilçesine ise yaklaşık 50 km mesafededir; karayolu bağlantısı virajlı dağ yollarından sağlanır.",
+    "kulturel_ipucu": "İlçe, her yıl yaz aylarında amatör ve profesyonel gökyüzü gözlemcilerini Melikler Yaylası'nda buluşturan karanlık gökyüzü gözlem etkinliklerine ev sahipliği yapar."
+  },
+  "gorsel_arama_terimleri": [
+    "Pinargozu Magarasi",
+    "Melikler Yaylasi",
+    "Dedegol Dagi",
+    "Yenisarbademli"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Isparta (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2204619",
+  "spot": "Göller Bölgesi'nin gül ve lavanta kokulu kalbi Isparta Merkez, Mimar Sinan mirası tarihi yapıları ve krater gölüyle doğa ve kültürü buluşturur.",
+  "genel_bakis": "Akdeniz Bölgesi'nin iç kesimlerinde Göller Yöresi kuşağında yer alan Isparta Merkez, binlerce yıllık geçmişi ve zengin tarımsal kimliğiyle öne çıkar. Kent dokusu; Selçuklu, Hamidoğulları ve Osmanlı dönemlerinin taş işçiliğini yansıtan anıtsal camiler, geleneksel çarşılar ve Mimar Sinan'ın bölgedeki nadide eseriyle şekillenmiştir. Çevresini kuşatan dağ silsileleri ve verimli ovalar, kente özgün bir mikroklima ve dingin bir coğrafi kimlik kazandırır.\n\nİlçe, dünya çapında ün kazanan yağ gülü tarımının ve halıcılık geleneğinin tarihsel merkezidir. Kent merkezine kısa bir mesafede yükselen volkanik oluşumlu Gölcük Krater Gölü, zengin bitki örtüsü ve yürüyüş rotalarıyla doğal yaşamın korunmuş bir kesitini sunar. Şehir merkezindeki müzeler ve etnografik miras alanları ise Pisidia bölgesinin köklü arkeolojik birikimini günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Firdevs Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Isparta Valisi Firdevs Bey tarafından 16. yüzyılda Mimar Sinan'a yaptırılan eser, kare planı ve kesme taş mimarisiyle kentin en önemli Osmanlı mirasıdır.",
+      "gorsel_arama_terimi": "Firdevs Bey Camii Isparta",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gölcük Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Şehir merkezinin güneybatısında yer alan maar tipi krater gölü, çevresindeki karaçam ve sedir ormanlarıyla koruma altında zengin bir ekosistem barındırır.",
+      "gorsel_arama_terimi": "Gölcük Tabiat Parkı Isparta",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Isparta Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Pisidia bölgesinden çıkarılan heykeller, sikkeler, etnografik eserler ve geleneksel Isparta halılarının sergilendiği kapsamlı bir kültür durağıdır.",
+      "gorsel_arama_terimi": "Isparta Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kutlubey (Ulu) Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hamidoğulları Beyliği döneminden kalma kentin en eski ibadethanelerinden biri olup ahşap tavan işçiliği ve taş mimarisiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Kutlubey Camii Isparta",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Isparta Fırın Kebabı",
+      "aciklama": "Kuzu etinin taş fırınlarda odun ateşinde uzun süre kendi yağında pişirilmesiyle hazırlanan geleneksel et yemeğidir."
+    },
+    {
+      "ad": "Kabune Pilavı",
+      "aciklama": "Haşlanmış et, nohut ve pirincin soğan ve baharatlarla kat kat dizilerek bakır tencerelerde ağır ateşte demlendirilmesiyle yapılır."
+    },
+    {
+      "ad": "Gül Reçeli",
+      "aciklama": "Mayıs ve haziran aylarında toplanan pembe yağ güllerinin yapraklarından doğal yöntemlerle hazırlanan aromatik reçeldir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Gül hasadının yapıldığı mayıs sonu ile haziran dönemi ve doğa yürüyüşleri için uygun sonbahar ayları idealdir.",
+    "ulasim_notu": "Şehir merkezine Süleyman Demirel Havalimanı'ndan ve çevre illerden kara yolu bağlantısıyla rahatça ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi Bedesten ve Firdevs Bey Çarşısı çevresinde geleneksel dokuma halı ve doğal gül ürünleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Firdevs Bey Camii Isparta",
+    "Gölcük Tabiat Parkı Isparta",
+    "Isparta Müzesi",
+    "Kutlubey Camii Isparta"
+  ]
+}

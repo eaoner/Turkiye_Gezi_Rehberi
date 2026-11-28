@@ -1,0 +1,86 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "il_slug": "isparta",
+  "il_qid": "Q268043",
+  "bolge": "Akdeniz",
+  "kapak_baslik": "Göllerin, Güllerin ve Kadim Yolların Kavşağı",
+  "kapak_alt_baslik": "Eğirdir Gölü kıyılarından Pisidia Antiokheia kalıntılarına ve lavanta bahçelerine uzanan Göller Bölgesi mirası.",
+  "kapak_gorsel_sorgulari": [
+    "Eğirdir Gölü Yeşilada",
+    "Pisidia Antiokheia Yalvaç",
+    "Yazılı Kanyon Tabiat Parkı"
+  ],
+  "editoryal_giris": "Göller Bölgesi'nin merkezinde konumlanan Isparta, Akdeniz ile İç Anadolu platoları arasındaki coğrafi geçiş kuşağında yer alır. Dağ sıraları arasına yerleşmiş tatlı su havzaları, antik çağlardan bu yana bölgede kesintisiz bir yerleşim dokusu kurmuştur. Pisidia uygarlığının metropolü Antiokheia ve Selçuklu mirasını yansıtan taş medreseler, kentin çok katmanlı geçmişini açık hava müzesine dönüştürür. Eğirdir ve Kovada göllerinin çevrelediği dik kanyonlar ile karstik vadiler, Toros Dağları'nın sunduğu zengin bitki örtüsünü ve doğal yaşam alanlarını barındırır.\n\nKarasal iklim ile Akdeniz iklimi arasındaki dengeli hava akımı, ovayı saran gül bahçeleri ve lavanta tarlaları için elverişli bir tarım ekosistemi yaratmıştır. Yazılı Kanyon'daki antik yazıtlar ve Aziz Paul rotasının dağ patikaları, coğrafyayı yürüyüş ve doğa keşifleri için önemli bir merkez kılar. Geleneksel taş mimarinin korunduğu köyler, yerel dokuma kültürü ve asırlık mutfak mirasıyla Isparta, dingin göl manzaraları eşliğinde köklü bir Akdeniz yaylası kimliği sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Toros Dağları'nın uzantıları ile Eğirdir ve Kovada göllerinin çevrelediği ilde, Akdeniz ve karasal iklim geçişi hüküm sürer. Kışlar soğuk ve yağışlı, yazlar serin ve kuraktır.",
+    "en_iyi_mevsim": "Gül hasadının yapıldığı mayıs ve haziran ayları ile lavanta çiçeklenmesinin ve göl gezilerinin öne çıktığı temmuz ayı en elverişli dönemdir.",
+    "ulasim_mantigi": "İl merkezine kara yolu bağlantılarının yanı sıra Süleyman Demirel Havalimanı üzerinden ulaşılır. İlçeler ve göl havzaları arasındaki ulaşım asfalt kara yollarıyla sağlanır.",
+    "one_cikan_kimlik": [
+      "Göller Bölgesi",
+      "Gül ve Lavanta Tarımı",
+      "Pisidia Arkeolojik Mirası",
+      "Kanyon ve Dağ Doğa Alanları"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Eğirdir Havzası",
+      "duraklar": [
+        "Firdevs Bey Camii",
+        "Eğirdir Kalesi",
+        "Dündar Bey Medresesi",
+        "Yeşilada"
+      ],
+      "aciklama": "Güne Mimar Sinan yapıtı Firdevs Bey Camii ziyaretiyle başlanır. Ardından Eğirdir Gölü kıyısına geçilerek tarihi Eğirdir Kalesi, Selçuklu mimarisinin örneği Dündar Bey Medresesi ve göl içerisine uzanan Yeşilada'nın sokakları gezilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kuzey Mirası ve Pisidia Arkeolojisi",
+      "duraklar": [
+        "Atabey Ertokuş Medresesi",
+        "Ertokuş Kervansarayı",
+        "Pisidia Antiokheia Antik Kenti"
+      ],
+      "aciklama": "İl merkezinin kuzeyine doğru uzanan güzergahta Atabey'deki Ertokuş Medresesi ve Gelendost'taki tarihi kervansaray incelenir. Öğleden sonra Yalvaç'ta yer alan Pisidia Antiokheia Antik Kenti'nin anıtsal caddeleri ve tiyatrosu adımlanır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kanyonlar, Milli Parklar ve Lavanta Vadisi",
+      "duraklar": [
+        "Yazılı Kanyon Tabiat Parkı",
+        "Kovada Gölü Millî Parkı",
+        "Kuyucak Köyü"
+      ],
+      "aciklama": "Günün ilk saatlerinde Sütçüler sınırındaki Yazılı Kanyon Tabiat Parkı'nda Epiktetos yazıtı ve vadi patikaları görülür. Kovada Gölü çevresindeki orman yürüyüşünün ardından Keçiborlu'daki Kuyucak lavanta tarlalarında rota tamamlanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Isparta Fırın Kebabı",
+      "aciklama": "Özel taş fırınlarda bakır tavalar içinde saatlerce ağır ateşte pişirilen, kemikli kuzu etinin kendi yağıyla hazırlandığı geleneksel et yemeği."
+    },
+    {
+      "ad": "Kabune Pilavı",
+      "aciklama": "Haşlanmış et, nohut ve pirincin soğanla birlikte katmanlar halinde tencereye dizilip et suyuyla demlendirilerek sunulduğu yöresel pilav."
+    },
+    {
+      "ad": "Banak",
+      "aciklama": "Doğranmış pide veya ekmeklerin üzerine kemik suyunda pişmiş dana veya kuzu etinin et suyuyla birlikte aktarılmasıyla yapılan tirit benzeri geleneksel yemek."
+    },
+    {
+      "ad": "Yalvaç Hamursuzu",
+      "aciklama": "Mayasız hamur, tahin ve haşhaş ezmesi katmanlarıyla hazırlanan, fırında nar gibi kızartılan gevrek hamur işi."
+    },
+    {
+      "ad": "Gül Reçeli",
+      "aciklama": "Isparta'ya özgü yağ gülü taç yapraklarının şeker ve limon suyuyla kaynatılmasıyla üretilen aromatik yöresel tatlı."
+    },
+    {
+      "ad": "Eğirdir Sazan Dolması",
+      "aciklama": "Eğirdir Gölü'nden avlanan sazan balığının içinin baharatlı, pirinçli ve soğanlı harçla doldurularak fırınlanmasıyla hazırlanan göl mutfağı klasiği."
+    }
+  ],
+  "editoryal_not": "Isparta'da göl kenarlarında ve yüksek vadilerde akşam saatlerinde sıcaklık belirgin şekilde düşer. Yürüyüş parkurları ve kanyon gezileri için kaymayan ayakkabılar tercih edilmelidir."
+}

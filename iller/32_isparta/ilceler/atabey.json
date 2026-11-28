@@ -1,0 +1,51 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Atabey",
+  "ilce_slug": "atabey",
+  "ilce_qid": "Q49100894",
+  "spot": "Selçuklu döneminin ilim merkezi Ertokuş Medresesi ve köklü tarımsal mirasıyla Göller Yöresi'nin sakin tarihi yerleşimi.",
+  "genel_bakis": "Eski adıyla Ağros olarak bilinen Atabey, Isparta il merkezinin kuzeydoğusunda, verimli ovalarla çevrili kadim bir yerleşimdir. İlçe, adını Anadolu Selçuklu Devleti'nin önemli devlet adamlarından ve bölgenin fatihi olarak kabul edilen Mübarizeddin Ertokuş Bey'den almıştır. Tarih boyunca Pisidia bölgesinin stratejik geçiş noktalarından biri konumunda bulunan Atabey, Selçuklu ve Hamidoğulları dönemlerinde önemli bir ilim ve kültür merkezine dönüşmüştür. Günümüzde geniş tarım arazileri, elma bahçeleri ve sakin kırsal dokusuyla geçmişin kültürel izlerini harmanlayan karakteristik bir Anadolu ilçesidir.\n\nİlçenin mimari dokusunda Anadolu Türk-İslam mirasının özgün taş işçiliği belirgin bir yer tutar. Başta kubbeli medrese mimarisinin seçkin bir örneği olan Ertokuş Medresesi olmak üzere Selçuklu eserleri, devşirme antik taşların ve dönemin taş işçiliğinin uyumunu sergiler. Verimli topraklarında yetişen meyveler ve geleneksel ev mutfağı kültürü, ilçenin kültürel kimliğini tamamlar. Sakin atmosferi, açık hava müzesini andıran tarihi yapıları ve Eğirdir Gölü havzasına yakın konumuyla bölge tarihini keşfetmek isteyenler için dikkat çekici bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ertokuş Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1224 yılında Selçuklu komutanı Mübarizeddin Ertokuş tarafından yaptırılan medrese, kapalı avlulu ve kubbeli planıyla Selçuklu mimarisinin dikkat çeken yapılarındandır. Yapımında kullanılan devşirme antik taşlar ve taş işçiliği dikkat çeker.",
+      "gorsel_arama_terimi": "Ertokuş Medresesi Atabey",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sinan Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve Hamidoğulları dönemine uzanan köklü geçmişiyle bilinen yapı, geleneksel taş duvar örgüsü ve ahşap tavan işçiliğiyle dönemin yöresel mimari üslubunu yansıtır.",
+      "gorsel_arama_terimi": "Sinan Bey Camii Atabey",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Feyzullah Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç dönem Osmanlı mimarisinin izlerini taşıyan cami, sade kütlesi, klasik taş işçiliği ve ilçenin geleneksel mahalle dokusu içerisindeki konumuyla tarihi sürekliliği temsil eder.",
+      "gorsel_arama_terimi": "Feyzullah Paşa Camii Atabey",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kabune Pilavı",
+      "aciklama": "Düğün ve özel günlerde pirinç, nohut ve haşlanmış etin katlar halinde bakır kazanlarda ağır ateşte demlendirilmesiyle pişirilen geleneksel Göller Yöresi yemeği."
+    },
+    {
+      "ad": "Banak",
+      "aciklama": "Pide veya ekmek parçalarının üzerine kemik suyunda pişirilmiş dana etinin yerleştirilmesi ve kızgın tereyağı gezdirilmesiyle hazırlanan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; elma bahçelerinin çiçek açtığı veya hasat dönemine denk gelen serin hava koşulları yürüyüş ve incelemeler için uygundur.",
+    "ulasim_notu": "Isparta il merkezine yaklaşık yirmi kilometre mesafededir; il merkezinden düzenli çalışan minibüs hatları ve özel araçla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Ertokuş Medresesi'nin avlusunda yer alan aydınlık feneri ve devşirme taşlardaki antik dönem izlerini dikkatle incelemek tarihi katmanları anlamayı kolaylaştırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Ertokuş Medresesi",
+    "Atabey Ertokus Medresesi Isparta"
+  ]
+}

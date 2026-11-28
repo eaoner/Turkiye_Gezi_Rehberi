@@ -1,0 +1,68 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Senirkent",
+  "ilce_slug": "senirkent",
+  "ilce_qid": "Q1937212",
+  "spot": "Eğirdir Gölü'nün kuzeybatı yamacında uzanan Senirkent, asırlık bağcılık geleneği, Yassıören antik kalıntıları ve dingin vadi manzaralarıyla öne çıkar.",
+  "genel_bakis": "Senirkent, Göller Yöresi'nin kuzey kesiminde, Sultan Dağları'nın güney etekleri ile Eğirdir Gölü'nün Hoyran havzası arasına kurulmuş kadim bir yerleşim merkezidir. Tunç Çağı'ndan itibaren kesintisiz iskân gören verimli Senirkent Ovası, Roma ve Bizans devirlerinde Pisidia coğrafyasının önemli tarım alanlarından biri olmuştur. Yassıören çevresinde kalıntıları görülen Tymandos antik yerleşimi ve yöredeki höyükler, ilçenin binlerce yıllık geçmişini gözler önüne serer.\n\nGeleneksel bağcılık kültürüyle tanınan Senirkent, geniş üzüm bağları, meyve bahçeleri ve tipik sivil mimari örnekleriyle dingin bir Anadolu atmosferi sunar. Gelincik Dağı'nın eteklerinde yer alan mesire alanları ve göl kıyısına açılan vadiler, doğa yürüyüşü ve fotoğraf meraklıları için elverişli doğal güzergâhlar barındırır. Yöresel dokusunu koruyan ilçe merkezi, geçmişten bugüne aktarılan mutfak mirası ve el sanatlarıyla ziyaretçilerine samimi bir rota vadeder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tymandos Antik Kenti Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Senirkent'e bağlı Yassıören Köyü civarında yer alan Tymandos, Pisidia bölgesinin kuzey sınırındaki Roma dönemi yerleşimlerindendir. Alanda yüzeyde izlenebilen mimari taşlar, yazıt parçaları ve mezar stelleri antik dönemin idari ve sosyal yapısına ışık tutar.",
+      "gorsel_arama_terimi": "Tymandos Yassıören kalıntıları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Santral Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda, su kaynakları ve ulu ağaçların gölgesinde yer alan mesire yeri, yöre halkının dinlenme ve açık hava yürüyüşü noktasıdır. Gelincik Dağı yamaçlarından gelen serin sular ve yeşil doku dinlendirici bir ortam oluşturur.",
+      "gorsel_arama_terimi": "Senirkent Santral mesire alanı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Senirkent Evleri ve Sokakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin eski mahallelerinde yer alan geleneksel konutlar, taş zemin üzerine ahşap karkas ve kerpiç dolgulu yapılarıyla Geç Osmanlı dönemi sivil mimarisini yansıtır. Geniş cumbaları, ahşap tavan işlemeleri ve avlulu plan şemaları ilçenin geleneksel yaşam kültürünü korur.",
+      "gorsel_arama_terimi": "Senirkent tarihi evleri sokak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hoyran Gölü Kıyı Bandı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eğirdir Gölü'nün kuzey havzası olan Hoyran kesimi, Senirkent ovasının doğu ucunda sazlıkları ve sucul yaşamıyla geniş bir sulak alan manzarası sunar. Kuş gözlemi ve sakin doğa gözlemleri için uygun bir kıyı şerididir.",
+      "gorsel_arama_terimi": "Hoyran Gölü Senirkent kıyısı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Goruk Sulu Bamya",
+      "aciklama": "Senirkent bağlarından toplanan ham üzümlerin (goruk) ekşimsi suyuyla ağır ateşte pişirilen, ilçeye has karakteristik bir zeytinyağlı tencere yemeğidir."
+    },
+    {
+      "ad": "Senirkent Samsa Tatlısı",
+      "aciklama": "İnce açılmış hamur katlarının arasına ceviz serpiştirilip fırınlandıktan sonra hafif şerbetle buluşturulmasıyla hazırlanan geleneksel bir kutlama tatlısıdır."
+    },
+    {
+      "ad": "Banak",
+      "aciklama": "Bakır tepsilerde dinlendirilmiş pide dilimleri üzerine kemik suyunda pişirilmiş lifli dana veya kuzu etinin yerleştirilmesiyle servis edilen köklü bir yöre yemeğidir."
+    },
+    {
+      "ad": "Haşhaşlı Senirkent Hamursuzu",
+      "aciklama": "Geleneksel sac üzerinde veya fırında, ezilmiş sarı haşhaş ve unun kat kat yoğrulmasıyla hazırlanan gevrek dokulu bir hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve üzüm hasadının yapıldığı eylül-ekim ayları, ilçenin bağlarını ve doğasını keşfetmek için en uygun dönemdir.",
+    "ulasim_notu": "Isparta il merkezine yaklaşık 75 kilometre uzaklıkta olup Eğirdir ve Yalvaç güzergâhı üzerinden karayoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yüzyıllardır süregelen bağcılık ve pekmez kaynatma gelenekleri, sonbahar aylarında mahalle fırınları ve kazan başlarında canlılığını korur."
+  },
+  "gorsel_arama_terimleri": [
+    "Senirkent genel görünüm bağlar",
+    "Tymandos Yassıören Isparta",
+    "Hoyran Gölü manzarası",
+    "Senirkent tarihi sokak dokusu"
+  ]
+}

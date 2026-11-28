@@ -1,0 +1,64 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Sütçüler",
+  "ilce_slug": "sutculer",
+  "ilce_qid": "Q2581964",
+  "spot": "Torosların sarp vadilerinde yükselen Adada Antik Kenti ve Yazılı Kanyon ile doğa sporları ve antik mirasın buluştuğu dağlık ilçe.",
+  "genel_bakis": "Sütçüler, Akdeniz Bölgesi'nin Göller Yöresi kesiminde, engebeli Toros Dağları silsilesinin derin kanyonlar ve vadilerle yarıldığı dağlık bir coğrafyada konumlanır. Antik Pisidia bölgesinin güneydoğu sınırında yer alan ilçe, tarih boyunca stratejik geçit noktalarından biri olmuş, korunaklı topoğrafyası sayesinde antik çağlardan Selçuklu ve Osmanlı dönemlerine uzanan özgün kültürel mirasını muhafaza etmiştir. Dağ yamaçlarına kurulu yerleşim dokusu, asırlık çınar ağaçları ve zengin orman varlığı ilçenin karakterini şekillendirir.\n\nİlçenin en belirleyici iki değeri, sağlam kalmış anıtsal tapınakları ve taş döşeli antik yoluyla Adada Antik Kenti ile Aziz Paul Yolu rotasının önemli bir kesitini oluşturan Yazılı Kanyon Tabiat Parkı'dır. Yüksek rakımlı yaylaları, yabani kekik ve adaçayı kokan sarp yamaçları, berrak dereleri ve karstik kaya oluşumları; doğa yürüyüşü, kaya tırmanışı ve botanik meraklıları için geniş bir açık hava sahası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Adada Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Sağlam kalmış taş döşeli antik yolu, forum alanı, bouleuterion yapısı ve Roma imparatorluk kültüne adanmış tapınak kalıntılarıyla Pisidia bölgesinin en iyi korunmuş ören yerlerindendir.",
+      "gorsel_arama_terimi": "Adada Antik Kenti Isparta",
+      "wikidata_qid": "Q346747"
+    },
+    {
+      "ad": "Yazılı Kanyon Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sarp kayalık duvarlarında Stoacı filozof Epiktetos'un Hür İnsan Üzerine Şiiri'nin kazılı olduğu, Göksu Çayı boyunca uzanan zengin bitki örtüsü ve yürüyüş patikalarına sahip kanyon alanıdır.",
+      "gorsel_arama_terimi": "Yazılı Kanyon Tabiat Parkı Sütçüler",
+      "wikidata_qid": "Q6026938"
+    },
+    {
+      "ad": "Seferağa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan, geleneksel ahşap direkli ve bindirme tavanlı mimari özellikleriyle dikkat çeken, Osmanlı dönemine ait tarihi ibadethane.",
+      "gorsel_arama_terimi": "Sütçüler Seferağa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çandır Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karstik kaynak sularının beslediği berrak akarsuyu, sarp vadi yamaçları ve doğal fauna çeşitliliğiyle öne çıkan doğa yürüyüşü alanı.",
+      "gorsel_arama_terimi": "Çandır Kanyonu Sütçüler",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sütçüler Yayla Kekiği Çayı",
+      "aciklama": "İlçenin yüksek rakımlı kayalık dağ yamaçlarından toplanan yabani kekik türlerinin kurutulmasıyla demlenen yoğun aromatik bitki çayı."
+    },
+    {
+      "ad": "Kabune Pilavı",
+      "aciklama": "Özel günlerde bakır kazanlarda haşlanmış kuzu eti, nohut, pirinç ve soğan katmanlarının ağır ateşte demlendirilmesiyle hazırlanan geleneksel pilav."
+    },
+    {
+      "ad": "Dağ Zambağı Reçeli",
+      "aciklama": "Yörenin florasında yetişen yabani çiçek ve zambak yapraklarının geleneksel yöntemlerle şekerle kaynatılmasıyla üretilen yöresel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; kanyon yürüyüşleri ve antik kent gezileri için serin ve dengeli bir iklim sağlar.",
+    "ulasim_notu": "Isparta merkezden Eğirdir üzerinden ayrılan virajlı ve manzaralı dağ yolu takip edilerek ilçeye ulaşım sağlanır.",
+    "kulturel_ipucu": "Yazılı Kanyon'daki Epiktetos yazıtını incelemek ve antik taş döşeli yollarda yürümek için bileği saran yürüyüş ayakkabıları önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Adada Antik Kenti Sütçüler",
+    "Yazılı Kanyon Tabiat Parkı Isparta",
+    "Sütçüler Yazılı Kanyon",
+    "Adada Antik Kenti tapınak"
+  ]
+}

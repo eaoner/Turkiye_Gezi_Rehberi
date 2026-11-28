@@ -1,0 +1,71 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Eğirdir",
+  "ilce_slug": "egirdir",
+  "ilce_qid": "Q1911174",
+  "spot": "Eğirdir Gölü kıyısında Selçuklu mirası taş yapıları, yarımadaları ve elma bahçeleriyle Göller Yöresi'nin kadim yerleşimi.",
+  "genel_bakis": "Eğirdir, Akdeniz Bölgesi'nin iç kesiminde, Göller Yöresi'nin en karakteristik tatlı su havzalarından biri olan Eğirdir Gölü'nün güney kıyısında kuruludur. Antik Çağ'dan itibaren Pisidia bölgesinin stratejik geçiş güzergâhında bulunan yerleşim; Roma, Bizans, Selçuklu ve Hamidoğulları Beyliği dönemlerinde önemli bir idari ve ticari merkez vasfı taşımıştır. Gölün içine doğru uzanan Can Ada ve Yeşilada (Nis), kentin kimliğinde belirleyici rol oynar. Selçuklu döneminden kalan anıtsal taş eserler ile geleneksel göl kıyısı mimarisi, ilçenin köklü geçmişini bugüne taşır.\n\nİlçenin coğrafi yapısı, yüksek dağ silsileleri ile göl ekosisteminin birleştiği zengin bir topoğrafyaya sahiptir. Tarımsal üretimde Türkiye'nin önde gelen elma yetiştiriciliği havzalarından biri olan Eğirdir, tatlı su balıkçılığı geleneğiyle de öne çıkar. Dündar Bey Medresesi ve Hızır Bey Camii gibi taş işçiliğinin seçkin örnekleri ilçe merkezinde yer alırken, kıyı şeridi boyunca uzanan yürüyüş güzergâhları doğa ve kültür meraklılarına çok yönlü bir keşif imkânı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Eğirdir Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gölün daraldığı kıyı burun üzerinde yer alan ve tarihi Lidyalılara kadar uzanan tahkimat, Roma ve Bizans dönemlerinin ardından Selçuklular tarafından onarılarak genişletilmiştir.",
+      "gorsel_arama_terimi": "Eğirdir Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dündar Bey Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyılda Selçuklu Sultanı II. Gıyaseddin Keyhüsrev döneminde han olarak yaptırılan, ardından Hamidoğulları döneminde medreseye dönüştürülen anıtsal taş taçkapılı yapı.",
+      "gorsel_arama_terimi": "Dündar Bey Medresesi Eğirdir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hızır Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dündar Bey Medresesi'nin karşısında yer alan, ahşap direkli ve ahşap tavanlı kurgusuyla Selçuklu mimari geleneğini yansıtan, bölgenin en büyük tarihi ibadethanelerinden biri.",
+      "gorsel_arama_terimi": "Hızır Bey Camii Eğirdir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeşilada",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Eğirdir Gölü içerisine uzanan ince bir mendirek yoluyla karaya bağlanan, geleneksel ahşap kagir evleri ve tarihi Aya Stefanos Kilisesi kalıntısıyla tanınan yerleşim alanı.",
+      "gorsel_arama_terimi": "Eğirdir Yeşilada",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eğirdir Gölü ve Kovada Kanalı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye'nin dördüncü büyük gölü olan tatlı su havzası, zengin su kuşları faunası ve kıyı sedir ormanlarıyla Göller Yöresi'nin en önemli sulak alan ekosistemini oluşturur.",
+      "gorsel_arama_terimi": "Eğirdir Gölü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Eğirdir Sazan Dolması",
+      "aciklama": "Eğirdir Gölü'nden avlanan iri sazan balıklarının içinin baharatlı, çam fıstıklı ve kuş üzümlü pirinç harcıyla doldurulup fırınlanmasıyla hazırlanan yöresel yemek."
+    },
+    {
+      "ad": "Eğirdir Elması",
+      "aciklama": "Göl mikroklimasında yetişen, gevrek dokusu, yoğun aroması ve dayanıklılığı ile bilinen coğrafi tescilli elma çeşitleri."
+    },
+    {
+      "ad": "Tatar Mantısı",
+      "aciklama": "Kıyma harcıyla hazırlanan üçgen biçimli hamurların haşlanarak yoğurt ve kızdırılmış tereyağlı sos eşliğinde sunulduğu geleneksel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Göl kıyısı aktiviteleri, elma bahçelerinin çiçek açma ve hasat dönemleri için mayıs ile ekim ayları arasındaki dönem en verimli zamandır.",
+    "ulasim_notu": "Isparta il merkezine yaklaşık 35 kilometre mesafede bulunan ilçeye D330 ve D685 karayolları üzerinden düzenli karayolu seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Yeşilada içerisindeki dar taş sokaklar ve geleneksel mimari doku taşıt trafiği yerine yürüyerek keşfedilmeye oldukça elverişlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Eğirdir Gölü",
+    "Dündar Bey Medresesi",
+    "Eğirdir Kalesi",
+    "Eğirdir Yeşilada"
+  ]
+}

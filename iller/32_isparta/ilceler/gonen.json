@@ -1,0 +1,52 @@
+{
+  "plaka": "32",
+  "il_adi": "Isparta",
+  "ilce_adi": "Gönen",
+  "ilce_slug": "gonen",
+  "ilce_qid": "Q2297581",
+  "spot": "Göller Yöresi'nin verimli topraklarında elma bahçeleri, göletleri ve köklü eğitim mirasıyla öne çıkan sakin bir ilçe.",
+  "genel_bakis": "Gönen, Isparta il merkezinin kuzeybatısında, verimli Gönen Ovası üzerinde yer alan köklü bir yerleşimdir. Antik çağlardan itibaren Pisidia bölgesinin bir parçası olan yöre, Selçuklu ve Osmanlı dönemlerinde de tarımsal üretimi ve stratejik konumuyla önemini korumuştur. Cumhuriyet döneminde kurulan Gönen Köy Enstitüsü, ilçenin kültürel ve toplumsal kimliğinde derin izler bırakmış, yöreyi bölgenin aydınlanma merkezlerinden biri haline getirmiştir.\n\nGünümüzde ilçe, meyve bahçeleri ve tarımsal zenginliğiyle dikkat çeker. Özellikle elma, vişne ve kiraz yetiştiriciliği ilçe ekonomisinin temel direğini oluşturur. İlçe çevresindeki göletler ve kırsal doku, doğaseverler için huzurlu bir rota sunarken, geleneksel el dokuma kültürü ile iğne oyaları ilçenin zengin folklorik mirasını yaşatmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Köy Enstitüsü Yerleşkesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "1940 yılında temelleri atılan ve Türkiye'nin kırsal kalkınma hamlesine büyük katkı sağlayan enstitünün tarihi derslikleri, atölyeleri ve idari binaları, dönemin mimari ve pedagojik anlayışını yansıtır.",
+      "gorsel_arama_terimi": "Isparta Gonen Koy Enstitusu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gönen Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumdaki sulama ve rekreasyon alanı, çevresindeki ağaçlık doku ve yürüyüş parkurlarıyla doğa yürüyüşleri ile kuş gözlemi için sakin bir mola noktası oluşturur.",
+      "gorsel_arama_terimi": "Isparta Gonen Goleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sinan Efendi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve Osmanlı dönemi mimari özelliklerini barındıran tarihi cami, ahşap tavan işçiliği ve sade taş işçiliğiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Isparta Gonen Sinan Efendi Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kabune Pilavı",
+      "aciklama": "Düğün ve özel günlerde pirinç, haşlanmış nohut ve tiftilmiş dana etinin kat kat dizilerek kısık ateşte demlendirilmesiyle pişirilen geleneksel Göller Yöresi lezzeti."
+    },
+    {
+      "ad": "Gönen Elması",
+      "aciklama": "Yörenin mikroklima özellikleri ve verimli topraklarında yetişen, aroması ve sulu dokusuyla öne çıkan tescilli lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Meyve bahçelerinin çiçek açtığı ilkbahar ayları ile hasat mevsimi olan eylül ve ekim ayları ilçeyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Isparta il merkezine yaklaşık 25 kilometre uzaklıkta bulunan ilçeye D685 karayolu ve düzenli çalışan ilçe minibüsleri ile ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede sürdürülen geleneksel iğne oyası ve el dokuması el işleri, yöre kadınlarının el emeği kültürel mirası olarak yaşatılmaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Isparta Gonen",
+    "Gonen Isparta Koy Enstitusu",
+    "Isparta Gonen Goleti"
+  ]
+}

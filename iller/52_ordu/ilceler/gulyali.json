@@ -1,0 +1,55 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Gülyalı",
+  "ilce_slug": "gulyali",
+  "ilce_qid": "Q2670812",
+  "spot": "Karadeniz kıyısında fındık bahçeleriyle çevrili Gülyalı, doğal kumsalları ve deniz üzerine inşa edilen Ordu-Giresun Havalimanı ile bölgenin giriş kapısıdır.",
+  "genel_bakis": "Ordu'nun doğu sınırında yer alan Gülyalı, Karadeniz boyunca uzanan sahil şeridi ve yemyeşil yamaçlarıyla tipik bir Doğu Karadeniz kıyı yerleşimidir. Tarihsel süreçte kıyı balıkçılığı ve tarımla öne çıkan ilçe, günümüzde Ordu ve Giresun illerine hizmet veren modern ulaşım bağlantılarıyla stratejik bir konuma kavuşmuştur. Deniz kıyısından itibaren yükselen tepelerde fındık tarımı yaygın şekilde sürdürülmektedir.\n\nİlçenin kıyı şeridi boyunca uzanan doğal plajlar, yaz aylarında deniz turizmi için tercih edilen duraklar arasında yer alır. Karadeniz sahil yolu güzergahında bulunan yerleşim, Turnasuyu Deresi vadisi ve iç kesimlerdeki kestane ile kızılağaç koruluklarıyla zengin bir kırsal peyzaj sunmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ordu-Giresun Havalimanı Seyir Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Deniz dolgusu üzerine inşa edilmiş Türkiye'nin ilk kıyı havalimanının Gülyalı sahilinden izlenebildiği yürüyüş ve seyir hattıdır. Kıyı boyunca uzanan sahil düzenlemesi, deniz ile havacılık mühendisliğinin kesiştiği manzarayı izleme imkanı sunar.",
+      "gorsel_arama_terimi": "Ordu Giresun Havalimani",
+      "wikidata_qid": "Q15291244"
+    },
+    {
+      "ad": "Turnasuyu Sahili ve Doğal Kumsalları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Turnasuyu Deresi'nin Karadeniz'e döküldüğü mevkide yer alan doğal kumsal şerididir. İnce kumu ve sakin kıyı dokusuyla özellikle yaz aylarında deniz aktiviteleri ve kıyı yürüyüşleri için değerlendirilir.",
+      "gorsel_arama_terimi": "Turnasuyu Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kestane Köyü Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin iç kesimlerinde yer alan geleneksel Karadeniz ahşap mimarisi unsurlarını barındıran köy camisidir. Ahşap işçiliği ve taş temel yapısıyla bölgenin kırsal mimari mirasını yansıtır.",
+      "gorsel_arama_terimi": "Gulyali Kestane Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ordu Tostu",
+      "aciklama": "Özel fırınlanmış ekmek arasına yöresel ezme sucuk konularak preslenip tereyağı sürülerek hazırlanan tescilli lezzettir."
+    },
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "Yöreye özgü galdirik (ıspıt) otunun haşlanıp soğan ve mısır unu ile tavada sotelenmesiyle yapılan geleneksel yemek."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Taş değirmenlerde öğütülen yerli mısır unu ve suyla harmanlanıp fırında pişirilen geleneksel Karadeniz ekmeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı şeridi ve doğa yürüyüşleri için en uygun dönem mayıs ile ekim ayları arasındaki ılıman süreçtir.",
+    "ulasim_notu": "İlçe merkezine Karadeniz Sahil Yolu üzerinden düzenli çalışan toplu taşıma araçlarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Ağustos ayında fındık hasadı döneminde kırsal mahallelerde geleneksel imece kültürüne tanıklık edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ordu Giresun Havalimani",
+    "Turnasuyu Ordu"
+  ]
+}

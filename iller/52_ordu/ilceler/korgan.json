@@ -1,0 +1,55 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Korgan",
+  "ilce_slug": "korgan",
+  "ilce_qid": "Q1885052",
+  "spot": "Canik Dağları'nın engebeli yamaçlarında yer alan Korgan, yüksek yaylaları, geleneksel ahşap mimarisi ve zengin orman dokusuyla öne çıkar.",
+  "genel_bakis": "Ordu'nun iç kesimlerinde konumlanan Korgan, Karadeniz Bölgesi'nin tipik dağlık coğrafyasına sahiptir. Tarih boyunca farklı medeniyetlerin geçiş güzergâhında bulunan ilçe, geleneksel yaşam tarzını ve yayla kültürünü günümüze kadar korumuştur. İlçe arazisi, derin vadiler ve sarp tepelerle çevrili olup bitki örtüsü açısından gürgen, kayın ve kestane ormanlarıyla kaplıdır.\n\nİlçede ekonomik yaşam büyük oranda fındık tarımı ve hayvancılığa dayanır. Yaz aylarında yaylalara göç geleneği canlılığını sürdürürken, menderesleri andıran dere yatakları ve serin dağ havası doğa yürüyüşü ile açık hava etkinlikleri için elverişli güzergâhlar sunar. Korgan, kırsal dokusunu kaybetmemiş yerleşimleriyle sakin bir Karadeniz tecrübesi vadeder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Korgan Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güneyindeki yüksek kesimlerde yer alan yayla, geniş çayırları ve temiz su kaynaklarıyla geleneksel hayvancılık faaliyetlerinin merkezidir. Geniş açık alanları ve çevresindeki çam ormanlarıyla doğa yürüyüşleri için uygun rotalar barındırır.",
+      "gorsel_arama_terimi": "Korgan Yaylası Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İteniçi Mesire Yeri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gürgen ve meşe ormanları arasında uzanan mesire alanı, dere kenarındaki dinlenme noktaları ve temiz havasıyla ilçe halkının açık havada vakit geçirdiği başlıca doğal toplanma alanlarından biridir.",
+      "gorsel_arama_terimi": "İteniçi Korgan Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yalman Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Korgan vadisine hâkim yüksek bir noktada bulunan tepe, ilçe merkezini ve çevre köyleri kuşbakışı izleme imkânı sunar. Yamaç paraşütü ve manzara seyri için tercih edilen bir coğrafi yükseltidir.",
+      "gorsel_arama_terimi": "Yalman Tepesi Korgan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Diken ucu sürgünlerinin mevsiminde toplanıp haşlandıktan sonra soğan ve mısır unu eşliğinde tereyağında kavrulmasıyla hazırlanan yöresel bir ottur."
+    },
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "Bölge dağlarında doğal olarak yetişen hodan saplarının ayıklanıp soğanla sotelenmesiyle yapılan geleneksel Karadeniz yemeğidir."
+    },
+    {
+      "ad": "Korgan Mısır Ekmeği",
+      "aciklama": "Taş değirmende çekilen yerli mısır ununun fırınlarda odun ateşinde pişirilmesiyle yapılan sıkı dokulu ekmektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla yollarının açık ve havanın açık olduğu haziran ile eylül ayları arasındaki dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Fatsa kıyı hattından güneye ayrılan asfalt dağ yolu üzerinden minibüs veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yaz aylarında düzenlenen geleneksel yayla şenlikleri döneminde yöreye özgü davul-zurna ezgileri ve horon kültürü gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Korgan Yaylası Ordu",
+    "İteniçi Korgan Ordu"
+  ]
+}

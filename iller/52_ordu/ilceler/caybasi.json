@@ -1,0 +1,64 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Çaybaşı",
+  "ilce_slug": "caybasi",
+  "ilce_qid": "Q2475341",
+  "spot": "Canik Dağları'nın kuzey yamaçlarında çantı tekniğiyle yükselen asırlık ahşap camileri, gür ormanları ve vadilere dökülen şelaleleriyle Çaybaşı, Karadeniz geleneksel yaşam kültürünü korur.",
+  "genel_bakis": "Ordu'nun iç kesimlerinde, Canik Dağları'nın engebeli eteklerinde konumlanan Çaybaşı, Doğu Karadeniz kırsal mimarisinin ve geleneksel ahşap ustalığının önemli merkezleri arasında yer alır. Karadeniz iklim kuşağının belirlediği gür orman örtüsü, vadi tabanları boyunca uzanan akarsular ve dik yamaçlara serpiştirilmiş fındık bahçeleri, ilçenin karakteristik coğrafi yapısını meydana getirir. Kıyı şeridine kıyasla daha sakin ve dağlık bir yaşam dokusuna sahip olan bölge, bozulmamış köy yerleşimleri ve doğal peyzajıyla öne çıkar.\n\nİlçenin somut kültürel mirasını çivi kullanılmadan inşa edilen ve çantı tekniğiyle bir araya getirilen asırlık ahşap camiler oluşturur. Ağaç işçiliği ve tavan süslemeleriyle bölgenin marangozluk mirasını yansıtan bu yapılar, fındık tarımı ve geleneksel yaylacılıkla yoğrulmuş yerel gündelik hayatla bütünleşir. Engebeli araziler boyunca akan vadilerin sakladığı şelaleler ve yüksek seyir sırtları, doğa yürüyüşü ve kırsal keşifler için elverişli güzergahlar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Çayır Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çayır Mahallesi'nde bulunan yapı, taş kaide üzerine ahşap yığma çantı tekniğiyle çivi kullanılmadan inşa edilmiştir. Kirişlerindeki zarif ahşap oymacılığı ve avlusundaki tarihi taş çeşmesiyle bölgenin geleneksel marangozluk sanatını belgeler.",
+      "gorsel_arama_terimi": "Çaybaşı Çayır Camii Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kapılı Kazankaya Şelaleleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gür orman örtüsü ve sarp kayalıklar arasından dökülen basamaklı çağlayanlar topluluğudur. Vadi tabanındaki yürüyüş parkurları ve doğal kaya havuzları, doğa yürüyüşü ve fotoğrafçılık için zengin peyzaj sunar.",
+      "gorsel_arama_terimi": "Kapılı Şelalesi Çaybaşı Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeni Cuma Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bölgedeki ahşap çivisiz mimari geleneğin diğer seçkin temsilcisidir. Birbirine geçme kalın ahşap kütüklerle inşa edilen cami, iç mekandaki ahşap sütunları ve tavan detaylarıyla Karadeniz'in dinsel sivil mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Yeni Cuma Camii Çaybaşı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tirfil Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin topoğrafyasına hakim yüksek bir sırtta yer alan seyir noktasıdır. Çevre vadileri, basamaklı ormanları ve sisli tepeleri panoramik açıdan izleme imkanı veren ferah bir duraktır.",
+      "gorsel_arama_terimi": "Tirfil Tepesi Çaybaşı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Ormanlık alanlardan toplanan diken ucu filizlerinin haşlanıp soğan ve mısır unu eşliğinde tavada sotelenmesiyle hazırlanan yöresel bir lezzettir."
+    },
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "Doğada kendiliğinden yetişen hodan (galdirik) bitkisinin taze gövdelerinin haşlanarak tereyağı ve sarımsakla kavrulduğu geleneksel bir yemektir."
+    },
+    {
+      "ad": "Ordu Mısır Ekmeği",
+      "aciklama": "Taş fırınlarda veya sac üzerinde yerel mısır unundan yoğrularak pişirilen, Karadeniz sofralarının vazgeçilmez kıtır dokulu ekmeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve köy yollarının açık olduğu mayıs ile ekim ayları arası bölgeyi ziyaret etmek için en uygun zamandır.",
+    "ulasim_notu": "Ünye veya Fatsa sahil aksından güneye ayrılan virajlı il yollarıyla ulaşılır; dağ köylerindeki ahşap camilere özel araçla gidilmesi önerilir.",
+    "kulturel_ipucu": "Asırlık ahşap çivisiz camiler ziyaret edilirken zemin ve ahşap yapı elemanlarının korunması adına sessizliğe ve yapıya özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çaybaşı Çayır Camii Ordu",
+    "Kapılı Şelalesi Çaybaşı",
+    "Çaybaşı ahşap cami",
+    "Tirfil Tepesi Çaybaşı"
+  ]
+}

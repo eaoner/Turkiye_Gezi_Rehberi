@@ -1,0 +1,56 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Çatalpınar",
+  "ilce_slug": "catalpinar",
+  "ilce_qid": "Q2158475",
+  "spot": "Bolaman Çayı Vadisi boyunca uzanan verimli fındık bahçeleri, engebeli coğrafyası ve geleneksel köy mimarisiyle öne çıkan sakin bir Orta Karadeniz ilçesi.",
+  "genel_bakis": "Ordu il merkezinin güneybatısında, Canik Dağları'nın engebeli kuzey yamaçlarında yer alan Çatalpınar, Bolaman Irmağı ve kollarının şekillendirdiği derin vadiler üzerine kuruludur. Uzun yıllar Fatsa ve Aybastı ilçelerine bağlı bir yerleşim birimi olarak varlığını sürdüren bölge, 1990 yılında ilçe statüsü kazanmıştır. Dik yamaçlara basamaklar halinde tutunan tarım arazileri, gür orman örtüsü ve tipik Karadeniz kır dokusu ilçenin ana coğrafi karakterini oluşturur.\n\nİlçe ekonomisi ve günlük yaşamı neredeyse bütünüyle fındık tarımı etrafında şekillenir. Dağınık yerleşim desenine sahip mahallelerde ahşap ve taş işçiliğinin harmanlandığı geleneksel tahıl ambarları olan serenderler ile dik meyilli arazilere uyum sağlayan konut mimarisi dikkat çeker. Bolaman Çayı havzasındaki doğal vadiler, akarsu kıyıları ve tepe yamaçları, doğa yürüyüşü ve sakin kırsal yaşamı gözlemlemek isteyenler için yalın bir ortam sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bolaman Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çatalpınar yerleşiminin içinden geçen ve Karadeniz'e dökülen Bolaman Çayı boyunca uzanan vadi, zengin bitki örtüsü ve akarsu peyzajıyla kırsal yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Bolaman Cayi Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çatalpınar Köy Serenderleri ve Geleneksel Mimari",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin engebeli köylerinde fındık ve mısır kurutmak amacıyla inşa edilen, ahşap geçme tekniği ve kemirgenlere karşı tekerlekli ayaklarıyla öne çıkan geleneksel serender yapılarıdır.",
+      "gorsel_arama_terimi": "Karadeniz serender ahsap",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Madendüzü ve Çevre Tepeler Seyir Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezine hâkim yüksek tepelerden Bolaman Vadisi'ni ve yamaçlara yayılan teraslanmış fındık bahçelerini panoramik açıyla izleme imkânı veren doğal seyir noktalarıdır.",
+      "gorsel_arama_terimi": "Ordu findik bahcesi tepe",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "Bölgenin nemli yamaçlarından toplanan yabani galdirik (hodan) otunun haşlanıp soğan ve tereyağında kavrulmasıyla hazırlanan geleneksel sebze yemeği."
+    },
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "İlkbaharda orman altlarından toplanan diken ucu (melocan) sürgünlerinin mısır unu ve tereyağı eşliğinde pişirildiği yöreye özgü bir lezzet."
+    },
+    {
+      "ad": "Ordu Usulü Mısır Ekmeği",
+      "aciklama": "Yörede yetiştirilen yerli mısırların taş değirmende öğütülmesi ve geleneksel fırınlarda nar gibi pişirilmesiyle yapılan sıkı dokulu ekmek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, doğanın canlılığı ve açık hava yürüyüşleri için en uygun iklim koşullarını sunar.",
+    "ulasim_notu": "Fatsa sahil yolundan ayrılarak Aybastı yönüne ilerleyen vadi karayolu üzerinden ilçe merkezine düzenli minibüs ve özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Ağustos ayında fındık hasadının başlamasıyla köylerde imece kültürü ve yoğun bir tarımsal hareketlilik yaşanır."
+  },
+  "gorsel_arama_terimleri": [
+    "Bolaman Cayi Ordu",
+    "Karadeniz serender ahsap",
+    "Ordu findik bahcesi"
+  ]
+}

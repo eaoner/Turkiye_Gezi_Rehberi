@@ -1,0 +1,64 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Kabataş",
+  "ilce_slug": "kabatas",
+  "ilce_qid": "Q2687507",
+  "spot": "Canik Dağları'nın vadilerinde yükselen Kabataş; tescilli helvası, köklü derviş mirası ve orman içindeki doğal maden sularıyla iç kesimlerin özgün Karadeniz dokusunu yaşatır.",
+  "genel_bakis": "Ordu'nun orta kesiminde, Bolaman Çayı havzasının yüksek vadilerinde kurulu olan Kabataş, Canik Dağları'nın engebeli yamaçlarına yayılan yemyeşil fındık bahçeleri ve gürgen ormanlarıyla çevrilidir. Sahil şeridinden Aybastı ve Reşadiye yönüne uzanan tarihi geçiş güzergâhında yer alan ilçe, tipik Doğu Karadeniz kırsal mimarisinin ahşap ve taş detaylarını günümüze taşır. Dik yamaçlara serpiştirilmiş köy yerleşimleri, derin vadi tabanları ve serin hava akımları, yörenin geleneksel yaşam tarzını belirleyen temel coğrafi unsurlardır.\n\nİlçenin tarihi kökleri, 14. yüzyılda bölgeye yerleşen Türkmen boylarının ve Horasan erenlerinin kurduğu zaviyelere kadar uzanır. Kuzköy ve çevresindeki erken dönem vakıf izleri, yörenin kültürel kimliğini asırlardır korumasını sağlamıştır. Günümüzde coğrafi işaretli helvası, zengin mineralli kaynak suları ve yüksek kesimlerdeki yayla kültürüyle öne çıkan ilçe, doğa yürüyüşü ve kültür rotaları için sakin bir durak niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şid Abdal Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kuzköy Mahallesi'nde yer alan türbe, 14. yüzyılda yörenin iskânında öncülük eden derviş Şid Abdal'a aittir. Osmanlı tahrir defterlerinde kayıtlı zaviye mirasını yansıtan yapı, manevi dokusuyla öne çıkar.",
+      "gorsel_arama_terimi": "Şid Abdal Türbesi Kabataş",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alankent Acısu Kaynağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Alankent çevresindeki ormanlık vadide kaynayan doğal maden suyu, yüksek mineral bileşimiyle bilinir. Çevresindeki dinlenme alanlarıyla doğa içinde mola noktası sunar.",
+      "gorsel_arama_terimi": "Alankent Kabataş Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Taşarası Şifa Suyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Taşarası mevkiinde gürgen ve fındık ağaçları arasından çıkan kaynak suyu, vadi tabanındaki serin atmosferi ve mesire alanıyla yöre halkının uğrak noktalarındandır.",
+      "gorsel_arama_terimi": "Kabataş Taşarası Şifasuyu Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Asar Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ilıcak mevkiindeki sarp kayalık tepe üzerine kurulu gözetleme noktası kalıntıları, Bolaman Çayı vadisine hâkim konumuyla geçmiş dönemlerin savunma stratejilerini yansıtır.",
+      "gorsel_arama_terimi": "Asar Kalesi Kabataş Ordu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kabataş Helvası",
+      "aciklama": "Pekmez, un, şeker ve bol ceviz içiyle bakır kazanlarda ağır ateşte dövülerek pişirilen, dilimlenerek sunulan coğrafi işaretli geleneksel tatlıdır."
+    },
+    {
+      "ad": "Kabataş Köy Peyniri",
+      "aciklama": "Yüksek rakımlı otlaklarda beslenen ineklerin sütünden geleneksel yöntemlerle mayalanıp gözenekli yapısıyla hazırlanan yöresel peynirdir."
+    },
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "İlkbaharda vadi yamaçlarından toplanan hodan (galdirik) saplarının mısır unu veya soğanla kavrulmasıyla hazırlanan yabani ot yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ile sonbahar başı arasındaki dönem, yayla yollarının açık ve doğanın canlı olduğu en elverişli zamandır.",
+    "ulasim_notu": "Fatsa-Aybastı karayolu üzerinden minibüslerle veya özel araçla virajlı dağ rotası takip edilerek ulaşılır.",
+    "kulturel_ipucu": "İlçe merkezindeki pazarlarda köylerden getirilen taze fındık, pekmez ve kurutulmuş meyveler temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kabataş Ordu manzarası",
+    "Şid Abdal Türbesi Kabataş",
+    "Kabataş yaylaları orman",
+    "Bolaman Çayı vadisi Kabataş"
+  ]
+}

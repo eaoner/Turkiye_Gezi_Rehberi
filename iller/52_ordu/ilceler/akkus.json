@@ -1,0 +1,52 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Akkuş",
+  "ilce_slug": "akkus",
+  "ilce_qid": "Q49100464",
+  "spot": "Canik Dağları'nın yüksek platolarında gürgen ve çam ormanlarıyla çevrili Akkuş, yayla kültürü ve serin coğrafyasıyla öne çıkar.",
+  "genel_bakis": "Ordu'nun iç ve yüksek kesiminde, Tokat ve Samsun sınırında yer alan Akkuş, Karadeniz ardı dağ kuşağının sert ve serin karasal iklim özelliklerini taşır. Deniz seviyesinden bini aşan ortalama rakımı, ilçeyi sahil şeridinin nemli atmosferinden ayırarak gürgen, kayın ve çam ormanlarıyla kaplı bir plato coğrafyasına dönüştürür. Tarih boyunca kıyı ile İç Anadolu arasındaki dağ geçitlerine komşuluk eden ilçe, geleneksel yaylacılık pratiklerini ve özgün kırsal mimari dokusunu korumayı başarmıştır.\n\nİlçenin orman varlığı ve yüksek yaylaları, doğa yürüyüşleri ve dinlenme rotaları için elverişli güzergâhlar sunar. Kış aylarında yoğun kar yağışı altında kalan yerleşim, yaz aylarında serin havası ve geniş otlaklarıyla canlanır. Akkuş fasulyesi başta olmak üzere yerel tarım ürünleri ve ahşap yapı mirası, bölgenin kültürel kimliğinin temel unsurları arasında bulunur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Argan Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan yayla, geniş çayırları ve orman örtüsüyle çevrilidir. Yaz aylarında geleneksel yayla şenliklerine ev sahipliği yapan alan, serin havası ve yürüyüş rotalarıyla bilinir.",
+      "gorsel_arama_terimi": "Akkuş Argan Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kertil Ormanları Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Akkuş-Ünye karayolu güzergâhında yer alan alan, yoğun çam ve kayın ağaçlarıyla kaplı bir orman dokusuna sahiptir. Doğa yürüyüşü ve mola noktası olarak kullanılan saha, zengin bitki örtüsü sunar.",
+      "gorsel_arama_terimi": "Akkuş Kertil ormanı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gökçebayır Tarihi Ahşap Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bölgenin geleneksel ahşap çandı tekniğiyle inşa edilen yapı, Karadeniz kırsal mimarisinin geçme kütük işçiliğini ve sade süsleme unsurlarını günümüze aktarır.",
+      "gorsel_arama_terimi": "Akkuş ahşap cami",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akkuş Şeker Fasulyesi",
+      "aciklama": "Yüksek rakım ve kireçli toprak yapısının etkisiyle ince kabuklu ve çabuk pişen yapısıyla coğrafi işaret tesciline sahip yöresel kuru fasulyedir."
+    },
+    {
+      "ad": "Mısır Ekmeği ve Keş",
+      "aciklama": "Taş değirmenlerde öğütülen yerel mısır unundan fırınlanan ekmek, yaylalarda üretilen kurutulmuş süzme yoğurt çökeleği keş ile tüketilir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım nedeniyle ilkbahar sonu ve yaz ayları açık hava gezileri için en konforlu dönemdir.",
+    "ulasim_notu": "Ünye üzerinden kıvrımlı ve manzaralı dağ yolu takip edilerek karayoluyla yaklaşık bir saatlik sürüşle ulaşılır.",
+    "kulturel_ipucu": "İlçe merkezindeki haftalık pazar gününde tescilli Akkuş şeker fasulyesi ve taze yayla süt ürünleri temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Akkuş Argan Yaylası",
+    "Akkuş doğası orman",
+    "Akkuş kış manzarası"
+  ]
+}

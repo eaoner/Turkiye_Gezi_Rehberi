@@ -1,0 +1,57 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Perşembe",
+  "ilce_slug": "persembe",
+  "ilce_qid": "Q49107694",
+  "spot": "Karadeniz kıyısındaki yarımadası, tarihi deniz feneri ve sakin koylarıyla öne çıkan sahil ilçesi.",
+  "genel_bakis": "Ordu kent merkezinin batısında yer alan Perşembe, Karadeniz boyunca uzanan girintili çıkıntılı kıyı şeridi ve yeşil tepeleriyle tanınır. Antik Çağ'daki adıyla Vona olarak bilinen ilçe, doğal bir liman niteliği taşıyan koyları sayesinde tarih boyunca denizcilerin sığınma noktası olmuştur. Günümüzde sakin yaşam kültürü ve kıyı peyzajıyla bölgenin öne çıkan durakları arasında yer alır.\n\nİlçenin en bilinen coğrafi noktası olan Yason Burnu, mitolojik Argonotlar efsanesine ev sahipliği yapmasıyla bilinir. Sahil boyunca sıralanan balıkçı köyleri, fındık bahçeleriyle kaplı yamaçlar ve tarihi yapılar, Perşembe'nin kültürel kimliğini şekillendirir. Kıyı boyunca uzanan eski sahil yolu, virajlı rotasıyla Karadeniz'in doğal dokusunu yakından gözlemleme olanağı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yason Burnu ve Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yarımadanın ucunda yer alan ve 1869 yılında inşa edilen Rum Ortodoks kilisesi, kesme taş mimarisi ve deniz feneriyle sahil peyzajını tamamlar.",
+      "gorsel_arama_terimi": "Yason Kilisesi",
+      "wikidata_qid": "Q6026938"
+    },
+    {
+      "ad": "Hoynat Adası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kıyıya yakın konumuyla dikkat çeken ada, tepeli karabatak ve gümüş martıların önemli bir üreme ve dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Hoynat Adası",
+      "wikidata_qid": "Q6073868"
+    },
+    {
+      "ad": "Çiseli Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin iç kesimlerindeki ormanlık vadide kayalıklar arasından dökülen şelale, doğal göleti ve bitki örtüsüyle dikkat çeker.",
+      "gorsel_arama_terimi": "Çiseli Şelalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sakarca Mıhlaması",
+      "aciklama": "Doğadan toplanan sakarca otunun soğan ve yumurtayla tavada pişirilmesiyle hazırlanan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Diken ucu olarak da bilinen melocan sürgünlerinin haşlanıp soğanla kavrulmasıyla yapılan yöresel bir tat."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Taş fırınlarda mısır unu ile pişirilen, kıyı köylerinin temel ekmek çeşidi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları kıyı gezileri ve açık hava yürüyüşleri için en elverişli zamanlardır.",
+    "ulasim_notu": "Ordu kent merkezine yaklaşık 15 kilometre mesafede olup eski sahil yolu üzerinden kolayca ulaşılır.",
+    "kulturel_ipucu": "Kıyı şeridinde balıkçılık kültürü ve tarımsal faaliyet olarak fındık hasadı yerel yaşamın merkezindedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yason Kilisesi",
+    "Hoynat Adası",
+    "Yason Burnu",
+    "Çiseli Şelalesi"
+  ]
+}

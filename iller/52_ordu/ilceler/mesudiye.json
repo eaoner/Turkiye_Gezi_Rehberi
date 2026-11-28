@@ -1,0 +1,56 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Mesudiye",
+  "ilce_slug": "mesudiye",
+  "ilce_qid": "Q2429773",
+  "spot": "Doğu Karadeniz Dağları ile İç Anadolu platosunun kesişiminde yer alan Mesudiye, zengin ahşap mimarisi, yaylaları ve köklü vadi yerleşimleriyle öne çıkar.",
+  "genel_bakis": "Ordu ilinin güney kesiminde konumlanan Mesudiye, Melet Irmağı Vadisi boyunca uzanan dağlık ve engebeli arazisiyle Karadeniz ile İç Anadolu iklim geçiş kuşağında yer alır. Tarihsel süreçte Danişmendliler, Hacıemiroğulları Beyliği ve Osmanlı idaresinde önemli bir yerleşim olan ilçe, geçmişte Milas adıyla da anılmıştır. Yüksek rakımlı vadiler boyunca sıralanan geleneksel yerleşim dokusu, taş temelli ve ahşap karkas mimari unsurları bünyesinde barındırır.\n\nİlçenin doğal yapısını çam ormanlarıyla çevrili yaylalar, sarp kaya oluşumları ve derin akarsu yarıkları şekillendirir. Keyfalan Yaylası gibi geniş otlak alanları geleneksel yaylacılık kültürünün canlılığını koruduğu başlıca merkezler arasındadır. Yöredeki anıtsal mezar taşları, tarihi camiler ve su değirmenleri geçmiş yüzyılların kırsal yaşam kültürünü belgeleyen somut miras ögeleri olarak varlığını sürdürmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Keyfalan Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanlarıyla çevrili geniş meraları, geleneksel ahşap yayla evleri ve temiz su kaynaklarıyla ilçenin en tanınmış yayla alanlarından biridir.",
+      "gorsel_arama_terimi": "Keyfalan Yaylası Mesudiye",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Melet Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe boyunca akan Melet Irmağı'nın açtığı derin vadi tabanı, dik yamaçları ve kırsal yerleşim manzaralarıyla doğal bir rota sunar.",
+      "gorsel_arama_terimi": "Melet Vadisi Mesudiye Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Samugüney Ahşap Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bölgeye özgü ahşap işçiliği ve bindirme tekniğiyle inşa edilen geleneksel köy camisi, dönemin kırsal mimari ustalığını yansıtır.",
+      "gorsel_arama_terimi": "Samugüney Camii Mesudiye",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mesudiye Ekmeği",
+      "aciklama": "Geleneksel taş fırınlarda ekşi maya ile pişirilen, kalın kabuklu ve uzun süre tazeliğini koruyan yöresel somun ekmeğidir."
+    },
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "Bölgenin dağlık alanlarından toplanan galdirik otunun saplarının haşlanıp soğan ve mısır unu eşliğinde tavada kavrulmasıyla hazırlanır."
+    },
+    {
+      "ad": "Sakarca Mıhlaması",
+      "aciklama": "Erken ilkbaharda doğadan toplanan yabani sakarca otlarının soğan ve yumurta ile harmanlanarak tereyağında pişirilmesiyle yapılan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım koşulları nedeniyle yayla gezileri ve vadi keşifleri için haziran ile eylül ayları arasındaki dönem uygundur.",
+    "ulasim_notu": "Ordu merkezden güneye uzanan kara yolu üzerinden veya Koyulhisar yönünden virajlı dağ yolları takip edilerek ulaşım sağlanır.",
+    "kulturel_ipucu": "Kırsal mahallelerde ahşap serender ve tahıl ambarı mimarisini incelemek yörenin geleneksel depolama kültürünü anlamayı sağlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Keyfalan Yaylası",
+    "Mesudiye Ordu",
+    "Melet Vadisi"
+  ]
+}

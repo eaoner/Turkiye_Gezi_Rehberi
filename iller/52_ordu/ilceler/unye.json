@@ -1,0 +1,64 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Ünye",
+  "ilce_slug": "unye",
+  "ilce_qid": "Q334985",
+  "spot": "Karadeniz kıyısındaki kadim liman dokusu, sarp kayalık üzerindeki kalesi ve korunan konaklarıyla öne çıkan sahil kenti.",
+  "genel_bakis": "Ordu'nun batı sahilinde yer alan Ünye, Antik Çağ'dan itibaren Karadeniz deniz ticaretinin ve iç kesimlerle bağlantı sağlayan kervan yollarının kilit noktalarından biridir. Tarih boyunca Pontus, Roma, Bizans ve Osmanlı idaresinde önemli bir yerleşim yeri olan ilçe, denizle bütünleşen topoğrafyası ve zengin kültürel katmanlarıyla bölgesel kimliğini korumuştur.\n\nİlçenin iç kesimlerinde sarp volkanik bir tepeye kurulan Ünye Kalesi ve çevresindeki kaya mezarları geçmişin savunma mimarisini yansıtırken, sahil şeridinde yer alan tescilli ahşap konaklar Osmanlı dönemi kentsel yerleşim geleneğini sergiler. Verimli fındık bahçeleri, falezli kıyı şeridi ve kentsel anıtlarıyla Ünye, Doğu Karadeniz kıyı kuşağının belirgin tarihi durakları arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ünye Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine yakın volkanik bir kaya kütlesi üzerine inşa edilen yapı, Pontus Krallığı döneminden kalan kaya mezarları, gizli dehlizleri ve sarnıçlarıyla önemli bir savunma noktasıdır.",
+      "gorsel_arama_terimi": "Unye Castle",
+      "wikidata_qid": "Q6073860"
+    },
+    {
+      "ad": "Ünye Yaşayan Müze",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Klasik Karadeniz ahşap ve bağdadi mimarisini yansıtan tarihi Kaptanoğlu Konağı'nda hizmet veren müze, geleneksel yaşam kültürünü ve el sanatlarını aktarır.",
+      "gorsel_arama_terimi": "Ünye Yaşayan Müze",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çakırtepe",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezine ve Karadeniz kıyı şeridine hâkim bir yükseltide yer alan tepe, Ünye'nin kentsel yerleşimini ve sahil silüetini panoramik açıdan izleme imkânı sunar.",
+      "gorsel_arama_terimi": "Ünye Çakırtepe",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Asarkaya Kent Ormanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ünye ile Fatsa arasındaki yükseltilerde bulunan ormanlık saha, zengin Karadeniz bitki örtüsü ve yürüyüş rotalarıyla ilçenin başlıca doğa alanlarından biridir.",
+      "gorsel_arama_terimi": "Asarkaya Kent Ormanı Ünye",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ünye Pidesi",
+      "aciklama": "İnce açılmış mayalı hamurun kıymalı, peynirli veya kuşbaşılı harçla harmanlanıp taş fırında odun ateşinde pişirilmesiyle hazırlanan tescilli yöresel hamur işi."
+    },
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Bölgedeki fındık bahçeleri ve ormanlık alanlarda kendiliğinden yetişen diken ucu filizlerinin haşlanıp soğan ve tereyağında kavrulmasıyla yapılan ot yemeği."
+    },
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "Karadeniz florasına özgü zembil çiçeği saplarının temizlenerek haşlanması, ardından sarımsak ve soğanla sotelenmesiyle hazırlanan geleneksel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, yağışların nispeten dengelendiği ve sahil ile doğa rotalarının rahat gezilebildiği en elverişli zamandır.",
+    "ulasim_notu": "Karadeniz Sahil Yolu üzerinde bulunan ilçeye kara yoluyla doğrudan ulaşım sağlanır; hava yolu için Ordu-Giresun veya Samsun Çarşamba havalimanları tercih edilir.",
+    "kulturel_ipucu": "Tarihi Bakırcılar Arastası ve Kadılar Yokuşu boyunca yürüyerek Osmanlı dönemi taş döşeli sokak dokusu ile taş işçiliği yakından incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Unye Castle",
+    "Ünye Kalesi",
+    "Ünye sahili",
+    "Asarkaya Ünye"
+  ]
+}

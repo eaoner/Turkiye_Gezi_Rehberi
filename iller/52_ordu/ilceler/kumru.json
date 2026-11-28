@@ -1,0 +1,56 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Kumru",
+  "ilce_slug": "kumru",
+  "ilce_qid": "Q49105644",
+  "spot": "Canik Dağları'nın eteklerinde geleneksel ahşap mimarisi, serin su kaynakları ve geniş yayla meralarıyla öne çıkan iç kesim ilçesi.",
+  "genel_bakis": "Kumru, Orta Karadeniz Bölümü'nde Canik Dağları'nın engebeli kuzey yamaçlarında yer alır. Fatsa sahil şeridinden iç kesimlere doğru yükselen vadi tabanları boyunca kurulan ilçe, tipik Karadeniz bitki örtüsü olan gürgen, kayın ve kestane ormanlarıyla çevrilidir. Akarsu vadilerinin yardığı derin coğrafya, tarımsal üretimin temelini oluşturan fındık bahçeleri ve yüksek kesimlerde yerini alan meralarla şekillenir.\n\nİlçenin tarihî dokusu, geleneksel Karadeniz ahşap mimarisinin en özgün örneklerinden olan çivisiz çantı camileriyle temsil edilir. Yüksek rakımlı yayla platoları, yaz aylarında hayvancılık faaliyetlerinin sürdüğü obalara ve köklü yayla pazarı kültürüne ev sahipliği yapar. Karadeniz'in kıyı hattından iç vadilere uzanan Kumru, orman içi dereleri, şelaleleri ve yayla rotalarıyla doğa odaklı bir coğrafi kimlik sergiler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Düzoba Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş çayırları ve orman dokusuyla ilçenin en bilinen yayla alanıdır. Çevresindeki obalarla birlikte yaz aylarında geleneksel yayla kültürünün ve pazar geleneğinin yaşatıldığı önemli bir yayla platosudur.",
+      "gorsel_arama_terimi": "Düzoba Yaylası Kumru",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şenyurt Ahşap Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çivi kullanılmadan, meşe ve kestane kalaslarının kurtboğazı tekniğiyle birbirine geçirilmesi yöntemiyle inşa edilen tarihî çantı tipi ahşap camidir. Bölgenin geleneksel mimari ustalığını yansıtır.",
+      "gorsel_arama_terimi": "Kumru ahşap cami",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pesgüden Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ericek mevkisinde yer alan ve kayalık yamaçlardan dökülen doğal şelaledir. Orman içi dere yatağı boyunca uzanan bitki örtüsü ve serin mikro klimasıyla çevre sakinleri için mola noktası niteliğindedir.",
+      "gorsel_arama_terimi": "Pesgüden Şelalesi Kumru",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kumru Ballı Fındığı",
+      "aciklama": "Yüksek kesimlerdeki yayla ve orman florasından elde edilen kestane-çiçek ballarının yöre fındığı ile harmanlandığı geleneksel tat."
+    },
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Yörede diken ucu adıyla toplanan taze sürgünlerin soğan ve tereyağı eşliğinde sotelenmesiyle hazırlanan Karadeniz yemeği."
+    },
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "Bahar aylarında doğadan toplanan hodan yaprak ve saplarının haşlanıp soğanla kavrulmasıyla yapılan ot yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla meralarının canlandığı, şelale ve vadilerin gezilebildiği haziran ile eylül ayları arasındaki dönem en uygun zamandır.",
+    "ulasim_notu": "Fatsa kıyı hattından ayrılan güney kara yolu üzerinden virajlı vadiler takip edilerek ilçe merkezine ve yaylalara ulaşılır.",
+    "kulturel_ipucu": "Yaz aylarında pazar günleri kurulan yayla pazarlarında yerel üreticilerin tereyağı, peynir ve bal gibi doğal ürünleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Düzoba Yaylası Kumru",
+    "Kumru Ordu manzara",
+    "Pesgüden Şelalesi"
+  ]
+}

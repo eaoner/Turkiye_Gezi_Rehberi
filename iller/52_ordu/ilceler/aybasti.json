@@ -1,0 +1,63 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Aybastı",
+  "ilce_slug": "aybasti",
+  "ilce_qid": "Q1855544",
+  "spot": "Canik Dağları'nın yüksek platolarında uzanan Aybastı, dünya çapında bilinen Perşembe Yaylası menderesleri ve köklü yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Ordu'nun iç kesimlerinde, Canik Dağları silsilesi üzerinde yer alan Aybastı, Karadeniz kıyı şeridinin dik yamaçlarından İç Anadolu geçiş kuşağına uzanan engebeli bir topoğrafyaya sahiptir. Tarih boyunca Danişmendliler ve Canik Beylikleri döneminde önemli bir yaylak ve geçit merkezi olan ilçe, günümüzde de geleneksel hayvancılık pratiklerinin ve yayla yaşamının kesintisiz sürdüğü yerleşimler arasında bulunur.\n\nİlçenin en belirgin coğrafi simgesi, yaklaşık bin beş yüz metre rakımda uzanan Perşembe Yaylası'dır. Çayır örtüsü arasından kıvrılarak akan akarsuyun oluşturduğu menderes dizisi, hem jeomorfolojik bir doğa mirası hem de bölgenin ekolojik dengesini besleyen bir su havzası niteliği taşır. Geniş otlakları, yaz aylarında düzenlenen asırlık yayla şenlikleri ve zengin orman dokusu, ilçeyi doğa yürüyüşleri ve kültürel gözlemler için Karadeniz yaylalarının vazgeçilmez duraklarından biri yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Perşembe Yaylası Menderesleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yaklaşık 1500 metre rakımdaki geniş çayırlık tabanda kıvrımlar çizerek uzanan menderesler, bölgenin en karakteristik jeomorfolojik oluşumudur. Tabiat anıtı niteliğindeki vadide su yolları ve etrafındaki otlaklar özgün bir yayla manzarası sunar.",
+      "gorsel_arama_terimi": "Perşembe Yaylası menderesleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Perşembe Yaylası Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yayla yerleşiminin yakınında yer alan yapay gölet, çevresindeki yürüyüş patikaları ve menderes havzasıyla birleşen su dokusuyla bölgedeki açık hava rotalarının başlangıç noktalarından biridir.",
+      "gorsel_arama_terimi": "Aybastı Perşembe Yaylası göleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çiseli Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aybastı ile komşu yayla geçiş güzergâhı üzerinde ormanlık vadi tabanına dökülen şelale, çevresindeki gürgen ve kayın ağaçlarıyla Karadeniz'in serin su kaynaklarını yansıtır.",
+      "gorsel_arama_terimi": "Çiseli Şelalesi Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Emir Kümbet Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Danişmendliler dönemine dayanan köklü Türk-İslam geçmişine işaret eden türbe, Perşembe Yaylası civarında şehit düştüğü rivayet edilen komutan ve askerlerin anısına yapılmış tarihi bir ziyaret noktasıdır.",
+      "gorsel_arama_terimi": "Emir Kümbet Türbesi Aybastı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "Bahar aylarında doğadan toplanan hodan (galdirik) saplarının haşlanıp soğan ve tereyağı eşliğinde kavrulmasıyla hazırlanan geleneksel bir ot yemeğidir."
+    },
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Yörede diken ucu olarak bilinen taze sürgünlerin mısır unu ya da soğanla sotelenmesiyle yapılan lezzetli bir Karadeniz klasiğidir."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, yayla tereyağı ve peyniriyle tüketilen sert kabuklu geleneksel mısır unlu ekmektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mendereslerin yeşillendiği ve yayla yollarının ulaşıma en uygun olduğu haziran ile eylül ayları arasındaki yaz dönemi en elverişli zamandır.",
+    "ulasim_notu": "Fatsa kıyı hattından güneye ayrılan il yolu üzerinden virajlı dağ güzergâhı takip edilerek ilçeye ve Perşembe Yaylası'na karayoluyla ulaşılır.",
+    "kulturel_ipucu": "Temmuz ayında düzenlenen asırlık Perşembe Yaylası Şenlikleri'nde geleneksel karakucak güreşleri ve yayla göçü gelenekleri gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Perşembe Yaylası menderesleri",
+    "Aybastı Perşembe Yaylası gölü",
+    "Emir Kümbet Türbesi Ordu"
+  ]
+}

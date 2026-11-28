@@ -1,0 +1,56 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Fatsa",
+  "ilce_slug": "fatsa",
+  "ilce_qid": "Q2046545",
+  "spot": "Karadeniz sahil şeridinde yer alan Fatsa, köklü tarihi kaleleri, doğal göl ekosistemi ve zengin fındık bahçeleriyle öne çıkan bir kıyı ilçesidir.",
+  "genel_bakis": "Fatsa, Doğu Karadeniz Bölgesi'nde kıyı boyunca uzanan verimli vadi ve tepelerin üzerinde kuruludur. Antik çağlardan itibaren deniz ticaretinde önemli bir durak olan yerleşim, Roma, Bizans, Selçuklu ve Osmanlı dönemlerinde stratejik liman ve savunma noktası olma özelliğini sürdürmüştür. Dik yamaçları kaplayan fındık bahçeleri ve gür orman örtüsü, ilçenin coğrafi karakterini belirleyen başlıca unsurlar arasındadır.\n\nİlçe sınırlarında yer alan Bolaman Kalesi ve Hazinedaroğlu Konağı, geleneksel Karadeniz mimarisinin sivil ve askeri yapılaşmasını bir arada sunan nadir örneklerdendir. Sahil bandından iç kesimlere uzanan rotada bulunan Gaga Gölü ve çevresindeki doğal alanlar, hem biyolojik çeşitlilik hem de peyzaj bütünlüğü açısından bölgenin önemli duraklarını oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bolaman Kalesi ve Hazinedaroğlu Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bolaman beldesinde denize uzanan bir burun üzerinde yükselen kale kalıntıları üzerine 19. yüzyılda inşa edilmiş geleneksel ahşap konaktır. Bölge sivil mimarisini yansıtan yapı, denize hakim konumuyla tarihi bir savunma ve yerleşim merkezidir.",
+      "gorsel_arama_terimi": "Bolaman Kalesi Fatsa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gaga Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fatsa ilçe merkezine yaklaşık 10 kilometre mesafede bulunan göl, zengin bitki örtüsü ve sucul ekosistemiyle dikkat çeker. Doğal sit alanı statüsündeki havza, göçmen kuşların ve çevredeki endemik türlerin sığınak alanıdır.",
+      "gorsel_arama_terimi": "Gaga Gölü Fatsa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cıngırt Kayası ve Kalesi",
+      "kategori": "Antik Kent",
+      "aciklama": "Yapaklı Mahallesi sınırlarında yer alan ve Pontus Krallığı dönemine tarihlenen arkeolojik yerleşimdir. Kayaya oyulmuş merdivenli tünelleri ve savunma kalıntıları, ilçenin antik dönem askeri yapısını ortaya koyar.",
+      "gorsel_arama_terimi": "Cıngırt Kalesi Fatsa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Diken ucu olarak da bilinen melocan sürgünlerinin haşlanıp soğan ve mısır unu eşliğinde kavrulmasıyla hazırlanan yöresel bir ottur."
+    },
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "Bölge dağlarında doğal olarak yetişen galdirik bitkisinin sap ve yapraklarının ayıklanıp tereyağında kavrulmasıyla pişirilir."
+    },
+    {
+      "ad": "Fatsa Pidesi",
+      "aciklama": "İnce açılmış mayalı hamurun yöre peyniri ve tereyağı ile harmanlanıp taş fırında odun ateşinde pişirilmesiyle yapılan geleneksel Karadeniz pidesidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası dönemi kapsayan aylar, doğa yürüyüşleri ve sahil gezileri için en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "İlçe, Karadeniz Sahil Yolu üzerinde konumlandığından Ordu ve Samsun yönünden karayolu ile kesintisiz erişim sağlanır.",
+    "kulturel_ipucu": "Ağustos ayında başlayan fındık hasadı dönemi, kırsal mahallelerdeki geleneksel imece kültürünü gözlemlemek için uygundur."
+  },
+  "gorsel_arama_terimleri": [
+    "Bolaman Kalesi Fatsa",
+    "Gaga Gölü Fatsa",
+    "Cıngırt Kalesi Fatsa"
+  ]
+}

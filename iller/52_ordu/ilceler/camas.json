@@ -1,0 +1,55 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Çamaş",
+  "ilce_slug": "camas",
+  "ilce_qid": "Q49110398",
+  "spot": "Ordu'nun iç kesimlerinde fındık bahçeleri ve engebeli vadilerle çevrili Çamaş, derin Çamaş Kanyonu ve köklü yerleşim dokusuyla öne çıkar.",
+  "genel_bakis": "Ordu il merkezinin güneybatısında, Canik Dağları'nın Karadeniz'e doğru alçalan engebeli yamaçlarında yer alan Çamaş, tipik bir Orta Karadeniz vadi yerleşimidir. İlçe coğrafyası, zengin bitki örtüsü, fındık bahçeleri ve derin akarsu yarıklarıyla şekillenmiştir. Çamaş Deresi ve çevresindeki vadiler, bölgenin tarımsal kimliğini belirlerken geleneksel Karadeniz kırsal mimarisinin örneklerini de barındırır.\n\nİlçenin en belirgin doğal çekim merkezi, sarp kaya duvarları ve doğal yürüyüş parkurlarıyla dikkat çeken Çamaş Kanyonu'dur. Çamaş Hanedanı'ndan kalan tarihi konaklar ve taş köprüler, ilçenin geçmişteki idari ve ticari önemini yansıtır. Sakin yapısı, yayla geçiş güzergahları ve zengin orman dokusuyla Çamaş, doğa ve kültür meraklıları için özgün bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çamaş Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çamaş Deresi boyunca uzanan kanyon, metrelerce yükseklikteki dik kaya duvarları, doğal havuzları ve şelaleleriyle ilçenin en önemli tabiat alanıdır. Doğa yürüyüşü ve fotoğrafçılık için elverişli parkurlara sahiptir.",
+      "gorsel_arama_terimi": "Çamaş Kanyonu Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hisarbey Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bölgenin köklü ailelerinden Çamaşoğulları tarafından 19. yüzyılda inşa edilen konak, geleneksel Karadeniz taş ve ahşap karkas mimarisinin inceliklerini yansıtır. Dönemin sivil mimari anlayışını günümüze taşır.",
+      "gorsel_arama_terimi": "Çamaş Hisarbey Konağı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çamaş Tarihi Taş Köprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dere yatağı üzerine kesme ve moloz taştan tek kemerli olarak inşa edilmiş olan köprü, vadiler arası ulaşımı sağlayan tarihi yol ağının günümüze ulaşan özgün anıtsal örneklerindendir.",
+      "gorsel_arama_terimi": "Çamaş tarihi köprü Ordu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Diken ucu sürgünlerinin mevsiminde toplanıp haşlandıktan sonra soğan ve mısır unu eşliğinde tavada kavrulmasıyla hazırlanan yöresel bir lezzettir."
+    },
+    {
+      "ad": "Sakarca Mıhlaması",
+      "aciklama": "Doğada kendiliğinden yetişen sakarca otunun kök ve yapraklarının ayıklanıp yumurta ve mısır unu ile pişirildiği geleneksel Karadeniz yemeğidir."
+    },
+    {
+      "ad": "Fasulye Diblesi",
+      "aciklama": "Taze fasulyelerin pirinç, soğan ve tereyağı ile harmanlanarak kısık ateşte demlendirilmesiyle pişirilen hafif ve yaygın bir tencere yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kanyon yürüyüşleri ve vadi tabiatının canlandığı mayıs ile ekim ayları arasındaki dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Fatsa ilçesi üzerinden güneye uzanan asfalt il yolu ile yaklaşık yarım saatlik sürüş mesafesinde Çamaş ilçe merkezine ulaşılır.",
+    "kulturel_ipucu": "İlçe genelinde fındık tarımı hayatın merkezindedir; ağustos ayındaki fındık hasadı dönemi kırsal yaşamın en hareketli evresidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çamaş Kanyonu Ordu",
+    "Çamaş Hisarbey Konağı"
+  ]
+}

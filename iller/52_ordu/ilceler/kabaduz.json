@@ -1,0 +1,56 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Kabadüz",
+  "ilce_slug": "kabaduz",
+  "ilce_qid": "Q2502626",
+  "spot": "Doğu Karadeniz dağlarının eteklerinden iki bin metreye uzanan Kabadüz, görkemli Çambaşı Yaylası ve gür ladin ormanlarıyla öne çıkar.",
+  "genel_bakis": "Kabadüz, Ordu kıyılarının hemen güneyinde yükselen dağlık arazide, Melet Vadisi ile Turnasuyu Havzası arasında konumlanan bir yayla ilçesidir. Sahilden iç kesimlere doğru dik yamaçlarla tırmanan coğrafya, alt kesimlerde fındık bahçeleri ve gürgen koruluklarıyla başlarken rakım arttıkça yerini sisli göknar ve ladin ormanlarına bırakır. İlçenin geleneksel yerleşim dokusu, eğimli vadi tabanlarına dağılmış ahşap yapılar ve asırlık yayla yollarıyla şekillenmiştir.\n\nİlçe topraklarının en bilinen odağı, yaklaşık iki bin metre irtifadaki geniş düzlüğüyle Çambaşı Yaylası'dır. Kış aylarında kar örtüsü altında kış sporlarına ev sahipliği yapan bu yüksek plato, yaz mevsiminde asırlık obaları, serin pınarları ve geleneksel yaylacılık kültürüyle canlanır. Yıl boyu zengin bitki örtüsü ve tertemiz dağ havası sunan ilçe, doğa yürüyüşü rotaları ve yayla yaşamını keşfetmek isteyenler için bölgenin en önemli duraklarındandır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çambaşı Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yaklaşık iki bin metre rakımda geniş bir alana yayılan yayla, gür çayırları, ladin ormanları ve geleneksel yayla evleriyle Doğu Karadeniz'in en bilinen yaylalarındandır. Yazın şenliklere sahne olurken kışın kayak merkezine ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Çambaşı Yaylası Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Turnasuyu Vadisi Rotaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Turnasuyu Deresi boyunca uzanan vadi, zengin flora ve fauna çeşitliliğiyle yürüyüş tutkunları için doğal parkurlar sunar. Vadi boyunca sıralanan gürgen ve kızılağaçlar arasında berrak dağ suları akar.",
+      "gorsel_arama_terimi": "Turnasuyu Vadisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ablak Taşı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Çambaşı mevkisinde derin vadilere ve ladin ormanlarına tepeden bakan sarp kayalık seyir noktasıdır. Geniş manzara açısı sayesinde özellikle gün doğumu ve sis denizini izlemek için tercih edilir.",
+      "gorsel_arama_terimi": "Çambaşı Ablak Taşı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sakarca Mıhlaması",
+      "aciklama": "İlkbahar aylarında dağ eteklerinden toplanan yabani sakarca otunun tereyağında kavrulup yumurtayla buluşturulduğu yöresel lezzettir."
+    },
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "Yüksek kesimlerde yetişen hodan saplarının haşlandıktan sonra soğan ve mısır unu eşliğinde tereyağında kavrulmasıyla hazırlanır."
+    },
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Diken ucu olarak da bilinen taze melocan sürgünlerinin soğan ve mısır ekmeği kırıntılarıyla sotelenerek sunulduğu geleneksel bir Karadeniz yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla havası ve doğa yürüyüşleri için haziran ile eylül ayları; kar manzarası ve kış sporları için ocak ve şubat ayları tercih edilmelidir.",
+    "ulasim_notu": "Ordu il merkezinden Kabadüz ilçe merkezine ve Çambaşı Yaylası'na asfalt dağ yolu üzerinden minibüslerle veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yaz aylarında obalar arasında sürdürülen asırlık yaylacılık geleneklerini gözlemleyebilir, yayla pazarlarında yerel ürünleri inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Çambaşı Yaylası",
+    "Çambaşı Kayak Merkezi",
+    "Turnasuyu Vadisi"
+  ]
+}

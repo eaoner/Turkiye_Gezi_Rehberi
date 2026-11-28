@@ -1,0 +1,56 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Gölköy",
+  "ilce_slug": "golkoy",
+  "ilce_qid": "Q2140352",
+  "spot": "Doğu Karadeniz'in iç kesimlerinde yükselen Gölköy, krater gölü niteliğindeki Ulugöl'ü, sarp kayalıklar üzerine kurulu tarihi kalesi ve zengin yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Gölköy, Ordu il merkezinin güneyinde, Canik Dağları'nın engebeli ve ormanlık yükseltileri arasında konumlanır. İlçe coğrafyası; derin vadiler, sık kayın ve gürgen ormanları ile zengin su kaynaklarıyla şekillenmiştir. Antik çağlardan itibaren stratejik bir geçiş güzergâhında bulunan bölge, tarih boyunca farklı medeniyetlerin savunma ve yerleşim alanı olarak kullanılmış, sarp yamaçlara inşa edilen kaleler bu dönemin izlerini günümüze taşımıştır.\n\nİlçenin en bilinen doğal varlığı olan Ulugöl, heyelan set gölü ekosistemi ve çevresindeki zengin flora örtüsüyle Karadeniz doğasını temsil eden önemli tabiat parklarından biridir. Yüksek rakımlı yaylaları, ahşap mimarili köy evleri ve geleneksel yaylacılık yaşamı, Gölköy'ün kırsal kültürel mirasını oluşturan temel ögeler arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ulugöl Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gölköy ilçe merkezine yaklaşık 14 kilometre uzaklıkta yer alan heyelan set gölüdür. Etrafını saran kayın, kızılağaç ve meşe ormanlarıyla biyolojik çeşitliliğe ev sahipliği yapan alan, yürüyüş parkurları ve göl çevresi peyzajıyla öne çıkar.",
+      "gorsel_arama_terimi": "Ulugöl Tabiat Parkı Gölköy",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gölköy Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim sarp ve yüksek kaya kütlesi üzerine inşa edilmiş tarihi savunma yapısıdır. Girişi tek açıklıktan sağlanan kale, gözetleme kuleleri ve çevreyi bütünüyle gören konumuyla stratejik askeri mimari örneğidir.",
+      "gorsel_arama_terimi": "Gölköy Kalesi Ordu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çermik Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gölköy sınırları içerisindeki ormanlık vadi tabanında kayalık yamaçlardan dökülen doğal şelaledir. Zengin orman dokusu ve temiz su kaynaklarıyla çevrili alan, Karadeniz akarsu ekosisteminin korunmuş bir örneğidir.",
+      "gorsel_arama_terimi": "Çermik Şelalesi Gölköy",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sakarca Mıhlaması",
+      "aciklama": "Bölgenin nemli topraklarında doğal yetişen yabani sakarca otunun yumurta, mısır unu ve tereyağı ile harmanlanarak tavada pişirilmesiyle yapılan yöresel yemektir."
+    },
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "İlkbahar aylarında toplanan galdirik bitkisinin sap ve yapraklarının haşlanıp soğan ve tereyağında kavrulmasıyla hazırlanır."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Taş değirmende öğütülmüş yerel sarı mısır ununun su ve tuzla yoğrulup taş fırınlarda nar gibi kızarana kadar pişirilmesiyle yapılan geleneksel ekmektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs başından ekim ayı sonuna kadar olan dönem, yayla yollarının açık olduğu ve orman dokusunun en canlı peyzaj sunduğu zamandır.",
+    "ulasim_notu": "Ordu il merkezinden Ulubey güzergâhı takip edilerek güneye inen karayolu üzerinden virajlı dağ rotasıyla ilçeye ulaşılır.",
+    "kulturel_ipucu": "Yaz aylarında yaylalara göç eden yerel halkın sürdürdüğü imece kültürü ve ahşap yayla mimarisi yakından gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ulugöl Tabiat Parkı Gölköy",
+    "Gölköy Kalesi Ordu",
+    "Çermik Şelalesi Gölköy"
+  ]
+}

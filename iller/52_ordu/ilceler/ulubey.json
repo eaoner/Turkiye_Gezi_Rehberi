@@ -1,0 +1,56 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Ulubey",
+  "ilce_slug": "ulubey",
+  "ilce_qid": "Q49109755",
+  "spot": "Doğu Karadeniz Dağları eteklerinde fındık bahçeleri, derin vadiler ve gürül gürül akan şelalelerle çevrili Ulubey, dingin doğasıyla öne çıkar.",
+  "genel_bakis": "Ordu kent merkezinin güneyinde, Canik Dağları silsilesinin kuzey yamaçlarında yer alan Ulubey, engebeli coğrafyası ve zengin su kaynaklarıyla tipik bir Orta Karadeniz ilçesidir. Tarih boyunca kıyı şeridini iç kesimlere bağlayan vadi tabanları boyunca gelişen yerleşim, fındık tarımının ve geleneksel köy yaşamının biçimlendirdiği özgün bir kültürel dokuyu barındırır. İlçe toprakları derin vadiler, sık orman örtüsü ve dik yamaçlardan dökülen akarsularla şekillenmiştir.\n\nİlçenin doğal mirası, özellikle karstik kanyon yapıları ve şelaleleriyle dikkat çeker. Kardeşler Köyü sınırlarında bulunan Küpkaya Kanyonu ile Karadeniz bölgesinin debisi yüksek çağlayanlarından biri olan Ohtamış Şelalesi, ilçenin en belirgin doğal çekim noktalarını oluşturur. Dört mevsim bol yağış alan bölgede yemyeşil doğa, yöresel taş kemer köprüler ve yayla yolları ziyaretçilere ferah bir Karadeniz panoraması sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ohtamış Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karadeniz Bölgesi’nin yüksekten dökülen şelalelerinden biri olan Ohtamış Şelalesi, yaklaşık otuz metre yükseklikten dökülen sularıyla etkileyici bir hidrolojik anıttır. Çevresindeki gürgen, kestane ve kızılağaç ormanları arasında vadi tabanına ulaşan patika, doğa yürüyüşü için elverişli bir zemin sunar.",
+      "gorsel_arama_terimi": "Ohtamış Şelalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Küpkaya Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kardeşler Köyü sınırlarında yer alan Küpkaya Kanyonu, sert bazaltik kayaların akarsu tarafından binlerce yılda aşındırılmasıyla meydana gelmiştir. Soğuk su kaynakları, doğal kaya göletleri ve dik kanyon duvarları ilçenin jeomorfolojik zenginliğini yansıtır.",
+      "gorsel_arama_terimi": "Küpkaya Kanyonu Ulubey",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sayacabaşı Mesire Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Ulubey ile Gürgentepe arasındaki tepe yamaçlarında yer alan Sayacabaşı, asırlık kayın ve gürgen ağaçlarıyla kaplı yüksek bir orman içi dinlenme noktasıdır. Serin havası ve geniş seyir terasıyla vadi panoramalarını izlemek mümkündür.",
+      "gorsel_arama_terimi": "Sayacabaşı Ulubey Ordu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "İlkbahar aylarında fındık bahçeleri ve orman tabanlarından toplanan galdirik otunun mısır unu, soğan ve tereyağıyla tavada sotelenmesiyle hazırlanan geleneksel bir sebze yemeğidir."
+    },
+    {
+      "ad": "Sakarca Mıhlaması",
+      "aciklama": "Bölgede doğal olarak yetişen sakarca bitkisinin yumrulu kökleriyle birlikte haşlanıp mısır unu ve yumurtayla tavada pişirilmesiyle yapılan yöresel bir yemektir."
+    },
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Diken ucu olarak da bilinen melocan sürgünlerinin taze soğan ve tereyağında hafif kavrulmasıyla servis edilen karakteristik bir Karadeniz lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Su debisinin yükseldiği ve doğanın yeşillendiği mayıs ile eylül ayları arasındaki dönem gezi için en uygun zamandır.",
+    "ulasim_notu": "Ordu şehir merkezine yaklaşık 20 kilometre mesafede bulunan ilçeye kara yolu ve düzenli minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Ağustos ayında fındık hasadı döneminde bölge tarımsal açıdan oldukça hareketlidir; köy yollarında yerel üreticilerin telaşı gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ohtamış Şelalesi",
+    "Küpkaya Kanyonu Ordu",
+    "Ulubey Ordu doğa manzarası"
+  ]
+}

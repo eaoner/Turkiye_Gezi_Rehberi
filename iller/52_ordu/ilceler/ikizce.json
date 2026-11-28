@@ -1,0 +1,55 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "İkizce",
+  "ilce_slug": "ikizce",
+  "ilce_qid": "Q2568279",
+  "spot": "Canik Dağları'nın kuzey yamaçlarında yer alan İkizce, Akçay Vadisi'nin yemyeşil coğrafyası, çantı tekniğiyle inşa edilen tarihi ahşap camileri ve sarp kayalıklar üzerine kurulu beylik dönemi kaleleriyle öne çıkar.",
+  "genel_bakis": "Ordu'nun batı kesiminde, Samsun sınırına komşu olan İkizce, Canik Dağları'nın dik yamaçlarından doğan akarsuların şekillendirdiği derin vadiler üzerine kuruludur. İlçenin ortasından geçen Akçay Irmağı ve kollarının yardığı vadi tabanları, yoğun fındık bahçeleri ve kestane ormanlarıyla kaplı engebeli bir topoğrafya sunar. Karadeniz'in nemli iklim kuşağında yer alan ilçe, geleneksel kırsal mimarisi, zengin bitki örtüsü ve özgün ahşap işçiliğiyle Karadeniz ahşap kültürünün önemli merkezleri arasında yer alır.\n\nİlçenin yerleşim geçmişi Orta Çağ'a ve bölgede hâkimiyet kuran Hacıemiroğulları Beyliği dönemine kadar uzanır. Doğal savunma hatları oluşturan sarp tepeler üzerine inşa edilen kaleler, vadileri denetleyen stratejik gözetleme noktaları olarak kullanılmıştır. Osmanlı ve Cumhuriyet dönemlerinde kırsal karakterini koruyan İkizce, çivi kullanılmadan birbirine geçme yöntemiyle yapılan tarihi ahşap çantı camileri, taş kemer köprüleri ve kestane balı üretimiyle sakin bir doğa ve kültür rotası niteliği taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Laleli Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Düzpelit Mahallesi'nde bulunan ve Çivisiz Cami olarak da bilinen yapı, pelit ağacından çantı (kurtboğazı) tekniğiyle inşa edilmiştir. Yaklaşık beş asırlık geçmişe sahip olan ahşap eserin giriş kapısında ve ahşap yüzeylerinde Selçuklu ve beylikler dönemi geleneğini yansıtan lale motifleri ile hayat ağacı oymaları yer alır.",
+      "gorsel_arama_terimi": "İkizce Laleli Camii ahşap",
+      "wikidata_qid": "Q132134417"
+    },
+    {
+      "ad": "Gençağa Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karlıtepe Mahallesi sınırlarında sarp ve sarp bir kaya kütlesi üzerine 13. yüzyılda Hacıemiroğulları Beyliği döneminde inşa edilmiştir. Moloz ve kesme taş surları, gözetleme tünelleri ve Akçay Vadisi'nden Karadeniz kıyılarına kadar uzanan panoramik görüş açısıyla birinci derece arkeolojik sit alanıdır.",
+      "gorsel_arama_terimi": "Gençağa Kalesi İkizce",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akçay Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İkizce yerleşimini iki yakaya bölen ve Canik Dağları'ndan Karadeniz'e doğru akan Akçay Irmağı boyunca uzanan vadidir. Çevresindeki yoğun fındık bahçeleri, kestane korulukları, nehir yatağı ve kırsal patikalar yürüyüş ve doğa gözlemi için elverişli doğal hatlar oluşturur.",
+      "gorsel_arama_terimi": "Akçay Deresi İkizce",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İkizce Kestane Balı",
+      "aciklama": "Canik yamaçlarındaki doğal kestane ormanlarından elde edilen, koyu rengi ve buruk aromasıyla bilinen yöreye özgü doğal yayla balı."
+    },
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Diken ucu sürgünlerinin mevsiminde toplanıp haşlandıktan sonra tereyağı ve soğan eşliğinde kavrulmasıyla hazırlanan yöresel ot yemeği."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Taş değirmenlerde öğütülen yerel mısır ununun fırınlanmasıyla yapılan, Karadeniz yemeklerinin ve çorbalarının vazgeçilmez geleneksel ekmeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem doğa yürüyüşleri, vadi gezileri ve tarihi ahşap yapıların fotoğraflanması için en elverişli mevsimdir.",
+    "ulasim_notu": "İlçeye Karadeniz sahil yolundaki Ünye veya Terme güzergahından ayrılan asfalt il yolu üzerinden minibüs ve şahsi araçlarla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yörede çantı tekniğiyle yapılmış asırlık ahşap ambar ve samanlık mimarisinin incelenmesi, Karadeniz orman kültürünü anlamak için tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "İkizce Laleli Camii ahşap",
+    "Gençağa Kalesi İkizce"
+  ]
+}

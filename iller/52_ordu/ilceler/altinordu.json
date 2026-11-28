@@ -1,0 +1,68 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Altınordu",
+  "ilce_slug": "altinordu",
+  "ilce_qid": "Q14489529",
+  "spot": "Karadeniz kıyısında Boztepe'nin eteklerine kurulan Altınordu, tarihi Taşbaşı Mahallesi, Kurul Kalesi arkeolojik alanı ve sahil şeridiyle kentin kültürel kalbidir.",
+  "genel_bakis": "Ordu'nun merkez ilçesi konumundaki Altınordu, Karadeniz sahil şeridi boyunca uzanan yerleşimi ve arkasında yükselen Boztepe yamacıyla kendine has bir coğrafi kimliğe sahiptir. Bölgenin geçmişi antik Kotyora yerleşimine kadar uzanmakta, Osmanlı döneminde ise Bucak adıyla gelişen liman kasabası Cumhuriyet döneminde il merkezine dönüşmektedir. Taşbaşı Mahallesi'nin tarihi dokusu, taş döşeli sokakları ve sivil mimari örnekleri kentin denizle kurduğu yüzyıllık bağı görünür kılar.\n\nİlçe sınırlarında yer alan Kurul Kalesi, Doğu Karadeniz'in ilk arkeolojik kazı alanı olarak öne çıkmakta ve antik dönemin inanç pratiklerine ışık tutmaktadır. Kıyı boyunca uzanan yürüyüş yolları, teleferik hattı ve fındık bahçeleriyle çevrili yamaçlar, kentin hem kültürel hem de coğrafi karakterini şekillendirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kurul Kalesi",
+      "kategori": "Antik Kent",
+      "aciklama": "Bayadı Köyü sınırlarında sivri bir kaya kütlesi üzerine kurulu, VI. Mithridates dönemine ait antik yerleşim alanıdır. Karadeniz Bölgesi'nin ilk arkeolojik kazılarından birine sahne olan alanda tapınak kalıntıları ve tahtında oturan Kibele heykeli bulunmuştur.",
+      "gorsel_arama_terimi": "Kurul Castle Ordu",
+      "wikidata_qid": "Q28828114"
+    },
+    {
+      "ad": "Taşbaşı Kültür Merkezi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Taşbaşı Mahallesi'nde yer alan ve 19. yüzyılda Ortodoks Hristiyan cemaati tarafından inşa edilen eski Rum kilisesidir. Kesme taş mimarisi ve kentsel sit alanı içindeki konumuyla kentin simge yapıları arasında bulunur.",
+      "gorsel_arama_terimi": "Taşbaşı Kültür Merkezi Ordu",
+      "wikidata_qid": "Q20473950"
+    },
+    {
+      "ad": "Boztepe",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Altınordu ilçe merkezini ve Karadeniz kıyı şeridini kuşbakışı gören yaklaşık beş yüz metre rakımlı seyir noktasıdır. Kent merkezinden teleferik hattıyla veya kara yoluyla ulaşılabilen alan, panoramik manzara sunar.",
+      "gorsel_arama_terimi": "Boztepe Ordu",
+      "wikidata_qid": "Q12808953"
+    },
+    {
+      "ad": "Paşaoğlu Konağı Etnografya Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "19. yüzyıl sonunda Paşaoğlu Hüseyin Efendi tarafından yaptırılan üç katlı sivil mimari örneğidir. Yöresel yaşam kültürünü, etnografik eserleri ve arkeolojik buluntuları sergileyen yapı, taş işçiliği ve ahşap tavanlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Paşaoğlu Konağı Ordu",
+      "wikidata_qid": "Q12811342"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Yörede diken ucu olarak bilinen melocan bitkisinin taze sürgünlerinin soğan, tereyağı ve baharatlarla sotelenmesiyle hazırlanan geleneksel bir ot yemeğidir."
+    },
+    {
+      "ad": "Sakarca Mıhlaması",
+      "aciklama": "İlkbaharda fındık bahçelerinden toplanan sakarca otunun haşlanıp mısır unu, yumurta ve tereyağı ile harmanlanarak tavada pişirilmesiyle yapılan yöresel lezzettir."
+    },
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "Hodan otunun gövde ve yaprak kısımlarının haşlandıktan sonra soğan ve tereyağında kavrulup üzerine yumurta kırılarak servis edildiği kır yemeğidir."
+    },
+    {
+      "ad": "Ordu Tostu",
+      "aciklama": "Yöreye özgü büyük boy fındık kabuğu rengindeki mayalı ekmek içerisine dana sucuk ve kaşar peyniri konularak preslenen meşhur bir atıştırmalıktır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arası kıyı şeridini ve açık hava arkeolojik alanlarını keşfetmek için en elverişli dönemdir; bahar aylarında yağış ihtimaline karşı hazırlıklı olunmalıdır.",
+    "ulasim_notu": "Ordu-Giresun Havalimanı ilçeye yaklaşık yirmi kilometre mesafededir. Şehir merkezinden Boztepe'ye teleferik hattıyla, Taşbaşı ve Kurul Kalesi mevkilerine ise minibüs veya kara yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Taşbaşı Mahallesi'nin tarihi sokaklarını yürüyerek keşfetmek ve fındık hasadı döneminde kırsal yamaçlardaki kültürel hareketliliği gözlemlemek tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ordu Boztepe",
+    "Kurul Castle Ordu",
+    "Taşbaşı Church Ordu",
+    "Paşaoğlu Mansion Ordu"
+  ]
+}

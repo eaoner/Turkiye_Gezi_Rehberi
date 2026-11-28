@@ -1,0 +1,56 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "ilce_adi": "Gürgentepe",
+  "ilce_slug": "gurgentepe",
+  "ilce_qid": "Q2329135",
+  "spot": "Canik Dağları'nın sisli zirvelerinde yükselen Gürgentepe, kayalara oyulmuş antik mezarları, asırlık ahşap mimarisi ve geleneksel yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Ordu'nun iç kesimlerinde, Canik Dağları silsilesinin yüksek yamaçlarında yer alan Gürgentepe, deniz seviyesinden yaklaşık bin iki yüz metre yükseklikte kuruludur. Osmanlı döneminde Ordu ile Sivas arasındaki tarihi kervan yolunun önemli bir konaklama ve menzil geçidi olan ilçe, adını bölgeyi bütünüyle saran gürgen ve kayın ormanlarından alır. Dağlık ve derin vadilerle yarılmış engebeli coğrafyası, ilçeye tipik bir Karadeniz orman ve yayla iklimi kazandırır.\n\nİlçenin tarihi katmanları, vadilere bakan kayalık yamaçlara oyulmuş antik mezarlardan geleneksel ahşap çantı mimarisine kadar uzanır. Orman örtüsüyle çevrili dağ mahalleleri, geniş meraları, serin pınarları ve yöreye özgü çoban fasulyesi üretimiyle Gürgentepe, doğa yürüyüşü rotaları ve kırsal miras meraklıları için Karadeniz dağ kültürünün yalın halini koruyan sakin bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dikenlice Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Dikenlice Mahallesi sınırlarındaki sarp kayalıklara oyulmuş olan mezarlar, antik dönem ölü gömme geleneklerini yansıtır. Kuzgunkayası ve Şimşirtepe mevkilerinde yoğunlaşan ve birinci derece arkeolojik sit alanı olarak korunan alanda, kaya yüzeylerine oyulmuş tek odalı mezar odaları ve taş sekiler incelenebilir.",
+      "gorsel_arama_terimi": "Dikenlice kaya mezarları Gürgentepe",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eskiköy Tarihi Ahşap Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eskiköy yerleşiminde bulunan tarihi ibadethane, Karadeniz geleneksel ahşap mimarisinin çivisiz geçme (çantı) tekniğiyle inşa edilmiş nadide örneklerindendir. Asırlık kerestelerin birbirine kenetlenmesiyle yükselen yapı, ahşap işçiliği ve tescilli mimari dokusuyla ilçenin önemli bir kültürel anıtıdır.",
+      "gorsel_arama_terimi": "Gürgentepe Eskiköy ahşap camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çamlıca Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Gölköy güzergahında yükselen tepe, ilçe merkezini ve çevre vadileri geniş bir açıdan izleme olanağı sunan hakim bir noktadır. Geleneksel Karadeniz serender mimarisini yansıtan ahşap yapıların ve yürüyüş patikalarının yer aldığı alan, sis denizini ve dağ silsilesini izlemek için tercih edilir.",
+      "gorsel_arama_terimi": "Gürgentepe Çamlıca tepesi serender",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gürgentepe Çoban Fasulyesi Yemeği",
+      "aciklama": "İlçenin yüksek rakımlı köylerinde yetiştirilen coğrafi işaret tescilli iri taneli çoban fasulyesinden yapılan, kıvamlı ve aromatik geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Melocan Kavurması",
+      "aciklama": "Orman altı florasında toplanan diken ucu (melocan) sürgünlerinin soğan ve mısır unu eşliğinde tavada sotelenmesiyle hazırlanan yöresel yemektir."
+    },
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış taze karalahana yapraklarının pirinç ve soğanla harmanlanıp kısık ateşte demlendirilmesiyle pişirilen temel Karadeniz lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım nedeniyle ilkbahar sonu ve yaz ayları (haziran-eylül) açık hava ve doğa yürüyüşleri için en uygun dönemdir.",
+    "ulasim_notu": "Ordu sahilinden Ulubey üzerinden ayrılan virajlı ve tırmanışlı dağ yolu takip edilerek ilçeye kara yolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Her yıl mayıs ayında düzenlenen geleneksel Hıdırellez buluşmaları yöre halkının yayla adetlerini yansıtan köklü bir ritüeldir."
+  },
+  "gorsel_arama_terimleri": [
+    "Dikenlice kaya mezarları Gürgentepe",
+    "Gürgentepe Eskiköy ahşap camii",
+    "Gürgentepe Canik dağları sis"
+  ]
+}

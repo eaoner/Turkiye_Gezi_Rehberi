@@ -1,0 +1,87 @@
+{
+  "plaka": "52",
+  "il_adi": "Ordu",
+  "il_slug": "ordu",
+  "il_qid": "Q483180",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Maviyle Yeşilin Buluştuğu Kıyı ve Yaylalar",
+  "kapak_alt_baslik": "Karadeniz kıyılarından dumanlı zirvelere uzanan vadiler, köklü kaleler ve asırlık yayla kültürü",
+  "kapak_gorsel_sorgulari": [
+    "Yason Burnu",
+    "Perşembe Yaylası Menderesleri",
+    "Kurul Kalesi",
+    "Boztepe Ordu"
+  ],
+  "editoryal_giris": "Doğu Karadeniz Dağları'nın dik yamaçlarla denize kavuştuğu Ordu, binlerce yıllık liman yerleşimlerinin, korunaklı koyların ve bereketli kıyı vadilerinin merkezinde yer alır. Antik dönemden bu yana Karadeniz deniz ticaretinin önemli duraklarından biri olan bölge, kıyı şeridindeki savunma kaleleri, Yason Burnu gibi efsanelere konu olmuş coğrafi burunları ve iç kesimlerde yükselen sarp topoğrafyasıyla katmanlı bir tarihsel birikim sunar. Verimli fındık bahçeleriyle kaplı kıyı tepeleri, kentin iktisadi ve kültürel dokusunu şekillendiren en belirleyici unsurların başında gelir.\n\nKıyı hattından iç vadilere doğru ilerledikçe coğrafya hızla yükselerek Canik Dağları'nın geniş yayla düzlüklerine açılır. Aybastı'daki kıvrımlı menderesleriyle tanınan Perşembe Yaylası ve Çambaşı Yaylası, geleneksel ahşap mimarisi ve zengin biyolojik çeşitliliğiyle bölgenin pastoral kimliğini günümüze taşır. Doğu Karadeniz'in ılıman kıyı iklimi ile iç kesimlerin serin dağ iklimi arasında köprü kuran bu coğrafya, hem zengin bitki örtüsü hem de köklü geleneksel yaşam kültürüyle özgün bir karaktere sahiptir.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Kıyı kesiminde her mevsim yağışlı ılıman Karadeniz iklimi, iç ve yüksek kesimlerde kışları soğuk ve kar yağışlı dağ iklimi egemendir. Kuzeyde Karadeniz, güneyde Canik Dağları uzanır.",
+    "en_iyi_mevsim": "Kıyı hattı ve tarihi kaleler için mayıs-ekim ayları, yayla menderesleri ve doğa yürüyüşleri için haziran-eylül dönemi en verimli zamandır.",
+    "ulasim_mantigi": "Ordu-Giresun Havalimanı ve Karadeniz Sahil Yolu ile kıyı ilçelerine ulaşım kolaydır. Yüksek rakımlı yaylalara ve iç vadilere virajlı dağ yollarıyla geçiş sağlanır.",
+    "one_cikan_kimlik": [
+      "Fındık Üretimi ve Tarım Mirası",
+      "Perşembe Yaylası Menderesleri",
+      "Yason Burnu Deniz Feneri ve Yarımada",
+      "Karadeniz Ahşap ve Taş Mimarisi"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kıyı Mirası ve Tarihi Kaleler",
+      "duraklar": [
+        "Taşbaşı Kültür Merkezi",
+        "Kurul Kalesi",
+        "Yason Burnu ve Kilisesi",
+        "Bolaman Kalesi"
+      ],
+      "aciklama": "Güne Altınordu kıyısındaki Taşbaşı Mahallesi'nin tarihi taş dokusunu inceleyerek başlayın. Ardından antik dönem yerleşimi Kurul Kalesi kalıntılarına çıkarak vadi manzarasını seyredin. Öğleden sonra eski sahil yolunu takip edip Yason Burnu Yarımadası'ndaki tarihi kilise ve deniz fenerini ziyaret edin; günü Fatsa kıyısındaki Bolaman Kalesi ve Hazinedaroğlu Konağı ile tamamlayın."
+    },
+    {
+      "gun": 2,
+      "baslik": "Doğal Göller ve Yayla Menderesleri",
+      "duraklar": [
+        "Ulugöl Tabiat Parkı",
+        "Perşembe Yaylası",
+        "Çiseli Şelalesi"
+      ],
+      "aciklama": "İç kesimlere doğru yükselerek Gölköy sınırlarında yer alan Ulugöl Tabiat Parkı'nın sık ormanlarla çevrili krater gölü kıyısında yürüyüş yapın. Ardından Aybastı ilçesindeki Perşembe Yaylası'na geçip eşsiz kıvrımlar çizen doğal menderesleri ve yayla düzlüklerini fotoğraflayın. Dönüş yolunda derin bir vadide akan Çiseli Şelalesi'nin doğal havzasını görerek günü sonlandırın."
+    },
+    {
+      "gun": 3,
+      "baslik": "Zirveler ve Tarihi Kıyı Kasabaları",
+      "duraklar": [
+        "Boztepe",
+        "Ünye Kalesi",
+        "Gaga Gölü"
+      ],
+      "aciklama": "Kente hâkim Boztepe'ye çıkarak Altınordu kıyılarını ve Karadeniz ufkunu panoramik açıdan izleyin. Sonrasında kıyı boyunca batıya ilerleyip Gaga Gölü'nün doğal sulak alan ekosistemini gözlemleyin. Geziyi kaya mezarları, savunma tünelleri ve sur kalıntılarıyla Ünye Kalesi'nin sarp kayalık yapısını keşfederek noktalayın."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Melocan (Diken Ucu) Kavurması",
+      "aciklama": "Ormanlık alanlarda toplanan diken ucu sürgünlerinin soğan ve mısır unu eşliğinde tavada kavrulmasıyla hazırlanan yöresel bir kır otu yemeğidir."
+    },
+    {
+      "ad": "Galdirik Kavurması",
+      "aciklama": "Bölgenin nemli vadilerinde yetişen galdirik (hodan) bitkisinin sap ve yapraklarının haşlanıp soğanla sotelenmesiyle yapılan geleneksel lezzettir."
+    },
+    {
+      "ad": "Sakarca Mıhlaması",
+      "aciklama": "Yabani soğan türü olan sakarca otunun temizlenip yumurta ve mısır unu ile tavada pişirilmesiyle yapılan yöreye özgü bir yemektir."
+    },
+    {
+      "ad": "Ordu Tostu",
+      "aciklama": "Özel fırınlanmış büyük boy ekmek arasına yöresel ezme sucuk ve kaşar peyniri konularak preslenen meşhur bir lezzettir."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Taş değirmende öğütülmüş mısır unu, su ve tuz ile yoğrularak fırın tepsisinde nar gibi kızarana kadar pişirilen geleneksel Karadeniz ekmeğidir."
+    },
+    {
+      "ad": "Ordu Fındığı",
+      "aciklama": "Yüksek yağ oranı ve ince kabuğuyla bilinen, yöre tarımının ve tatlılarının temelini oluşturan coğrafi işaretli tarım ürünüdür."
+    }
+  ],
+  "editoryal_not": "Yaylalara ve iç vadi şelalelerine giden dağ yolları sisli hava ve yağış durumunda kayganlaşabilir. Kıyı şeridi ile yaylalar arasındaki belirgin sıcaklık farkına hazırlıklı olunmalıdır."
+}

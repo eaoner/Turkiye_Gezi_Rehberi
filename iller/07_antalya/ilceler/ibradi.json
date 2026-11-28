@@ -1,0 +1,64 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "İbradı",
+  "ilce_slug": "ibradi",
+  "ilce_qid": "Q343180",
+  "spot": "Batı Toroslar'ın karstik coğrafyasında düğmeli evleri, anıtsal kestane ağacı ve yer altı gölüyle öne çıkan dağ yerleşimi.",
+  "genel_bakis": "İbradı, Antalya'nın kuzeydoğusunda Toros Dağları'nın engebeli yaylalarında yer alan köklü bir dağ yerleşimidir. Akdeniz kıyılarının sıcak iklimine tezat oluşturan yüksek rakımı, sedir ve ardıç ormanlarıyla çevrili vadileri ve zengin karstik morfolojisi ilçenin karakteristik peyzajını biçimlendirir. Harç kullanılmadan taş ve sedir hatıllarla inşa edilen geleneksel düğmeli evler, Ormana başta olmak üzere ilçe genelinde sivil mimarinin en yetkin örneklerini barındırır.\n\nİlçenin coğrafi mirası, dünyanın sayılı karstik göllerinden birine ev sahipliği yapan Altınbeşik Mağarası ve asırlık Arapastı Kestanesi gibi anıtsal doğal unsurlarla derinleşir. Tarih boyunca dağlık Pisidia ile Pamfilya arasındaki geçiş koridorunda konumlanan yerleşim; taş döşeli dar sokakları, dağ yaylaları ve kendine özgü dokusuyla Toros kültürünün özgün bir temsilcisidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Altınbeşik Mağarası Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Manavgat Vadisi'nin batı yamacında uzanan mağara, Türkiye'nin en büyük, dünyanın ise sayılı yer altı göllerinden birini barındırır. Mağara içindeki turkuaz karstik göl, beyaz traverten oluşumları ve sarkıtlarla çevrilidir. Çevresindeki millî park alanı ise zengin Toros florasına ve yaban hayatına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Altınbeşik Mağarası",
+      "wikidata_qid": "Q4736990"
+    },
+    {
+      "ad": "Ormana Düğmeli Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Harç kullanılmadan yöreye özgü kireç taşlarının yığılması ve sedir ya da katran ağacından ahşap hatıllarla birbirine kilitlenmesi tekniğiyle inşa edilen düğmeli evler, Ormana köyü sokaklarında bütüncül bir mimari doku meydana getirir. Çıkıntılı hatıl uçları bölgenin sivil mimarlık mirasını yansıtır.",
+      "gorsel_arama_terimi": "Ormana düğmeli evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Arapastı Kestanesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İbradı ilçe merkezinde yer alan ve yaklaşık bin yılı aşkın bir yaşa sahip olduğu tahmin edilen anıtsal kestane ağacı, heybetli gövde çevresi ve geniş dallarıyla bölgenin en dikkat çekici tabii anıtları arasında yer alır.",
+      "gorsel_arama_terimi": "Arapastı kestanesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eynif Ovası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Toros Dağları arasında uzanan geniş bir karstik polye olan ova, yılkı atlarının serbestçe dolaştığı geniş otlakları ve tarihi kervan rotalarının geçtiği panoramik bozkır peyzajıyla öne çıkar.",
+      "gorsel_arama_terimi": "Eynif Ovası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İbradı Kestanesi",
+      "aciklama": "Yüksek rakımlı dağ eteklerinde yetişen, iri taneli ve aromatik yapısıyla tanınan yöresel kestaneler közlenerek veya haşlanarak tüketilir."
+    },
+    {
+      "ad": "Ormana Çavuş Üzümü ve Pekmezi",
+      "aciklama": "Bölgenin kireçli topraklarında geleneksel bağcılık yöntemleriyle yetiştirilen ince kabuklu üzümlerden kaynatılarak hazırlanan yoğun kıvamlı pekmez."
+    },
+    {
+      "ad": "Toros Yayla Balı",
+      "aciklama": "Sedir ve kekik florasından beslenen arı kovanlarından elde edilen koyu renkli, keskin aromalı doğal yayla balı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-ekim dönemi dağ havası, açık yayla yolları ve mağara ziyareti için en uygun zamandır.",
+    "ulasim_notu": "Antalya veya Manavgat üzerinden virajlı dağ yolları takip edilerek özel araçla ulaşılır; kışın kar yağışı görülebilir.",
+    "kulturel_ipucu": "Düğmeli evlerin yoğun olduğu sokak dokusu sessizce gezilmeli, ahşap hatıl işçiliği yakından incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Altınbeşik Mağarası",
+    "Ormana düğmeli evler",
+    "İbradı Antalya",
+    "Eynif Ovası"
+  ]
+}

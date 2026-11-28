@@ -1,0 +1,64 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Konyaaltı",
+  "ilce_slug": "konyaalti",
+  "ilce_qid": "Q15995624",
+  "spot": "Beydağları'nın Akdeniz ile buluştuğu kıyılarda uzanan Konyaaltı, antik Likya yollarından kanyon vadilerine uzanan zengin bir doğa ve tarih rotası sunar.",
+  "genel_bakis": "Konyaaltı, Antalya kent merkezinin batısında, Beydağları'nın heybetli yamaçları ile Akdeniz'in masmavi suları arasında konumlanan önemli bir sahil ve doğa yerleşimidir. Antik çağlarda Likya ile Pamfilya sınırını belirleyen bu coğrafya, kıyı şeridinden yükselen sarp kayalıkları, çam ormanlarıyla kaplı yaylaları ve dağ eteklerinden denize dökülen Boğaçayı havzasıyla çok katmanlı bir topografyaya sahiptir. Tarih boyunca Likya kara ticaret yollarının ve göçer Yörük kültürünün geçiş kapısı işlevi görmüştür.\n\nİlçe, kilometrelerce uzanan çakıl sahili, deniz seviyesinden hızla yükselen dağ zirveleri ve tırmanış rotalarıyla doğa sporları açısından Akdeniz kuşağının mühim durakları arasındadır. Yaz aylarında deniz turizmiyle öne çıkan yerleşim, kışın Saklıkent üzerinden dağ turizmini, bahar aylarında ise Geyikbayırı ve Doyran gibi vadilerde kaya tırmanışı ile doğa yürüyüşlerini bir araya getirerek dört mevsim zengin bir coğrafi kimlik barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Geyikbayırı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Beydağları eteklerinde yer alan Geyikbayırı, kalker kaya blokları ve zengin orman dokusuyla uluslararası ölçekte tanınan bir kaya tırmanışı ve yürüyüş rotasıdır.",
+      "gorsel_arama_terimi": "Geyikbayırı Antalya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tünektepe",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Konyaaltı sahilinin batı ucunda 618 metre yükseklikte yükselen tepe, Antalya Körfezi, liman ve Akdeniz kıyı çizgisini bütüncül biçimde izleme imkanı sunan bir seyir noktasıdır.",
+      "gorsel_arama_terimi": "Tünektepe Antalya",
+      "wikidata_qid": "Q7862211"
+    },
+    {
+      "ad": "Doyran Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Beydağları'nın iç kesimlerinde çam ormanlarıyla çevrili Doyran Göleti, su havzası ve çevresindeki yürüyüş patikalarıyla bölgenin huzurlu dağ ekosistemini yansıtır.",
+      "gorsel_arama_terimi": "Doyran Göleti Antalya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Saklıkent",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Beydağları'nın Bakırlıdağı eteklerinde yaklaşık 2000 metre rakımda yer alan Saklıkent, kışın karlı dorukları, yazın ise serin yayla havasıyla Akdeniz'in tezat coğrafyasını sergiler.",
+      "gorsel_arama_terimi": "Saklıkent Antalya",
+      "wikidata_qid": "Q4118320"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tahinli Antalya Piyazı",
+      "aciklama": "Haşlanmış küçük taneli Çandır fasulyesinin tarator sosu kıvamındaki tahin, limon, sarımsak ve zeytinyağı karışımıyla harmanlandığı tescilli bir lezzettir."
+    },
+    {
+      "ad": "Hibeş",
+      "aciklama": "Tahin, taze limon suyu, kimyon, sarımsak ve acı toz kırmızı biberin homojen kıvama getirilmesiyle hazırlanan köklü bir Akdeniz mezesidir."
+    },
+    {
+      "ad": "Turunç Reçeli",
+      "aciklama": "Bölgede bolca yetişen narenciye ağaçlarının kalın turunç kabuklarının ipe dizilip acılığı giderildikten sonra kaynatılmasıyla üretilen yöresel reçeldir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı aktiviteleri için ilkbahar sonu ve sonbahar ayları; tırmanış ve doğa yürüyüşleri için ekim ile nisan arası dönem en elverişli zamandır.",
+    "ulasim_notu": "Antalya kent merkezinden kıyı şeridine ve ilçenin yukarı köylerine belediye otobüs hatları ve minibüs seferleriyle düzenli olarak ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağ köylerinde yaylacılık ve Yörük kültürü gelenekleri sürmekte olup bahar geçişlerinde kıyı ile yüksek yaylalar arasındaki mevsimsel hareketlilik gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Konyaaltı sahili Antalya",
+    "Geyikbayırı kaya tırmanışı",
+    "Tünektepe Antalya",
+    "Beydağları Konyaaltı"
+  ]
+}

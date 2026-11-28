@@ -1,0 +1,64 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Gündoğmuş",
+  "ilce_slug": "gundogmus",
+  "ilce_qid": "Q49103928",
+  "spot": "Batı Toroslar'ın sarp yamaçlarında, Geyik Dağları'nın eteklerinde kurulu Gündoğmuş; sedir ormanları, Uçansu Şelalesi ve antik dağ yerleşimleriyle öne çıkan bir yayla ilçesidir.",
+  "genel_bakis": "Gündoğmuş, Antalya'nın doğusunda, Akdeniz kıyı şeridinin gerisinde yükselen dağlık kütle üzerinde konumlanır. Tarih boyunca Roma ve Bizans dönemlerinde Pisidia ile Pamfilya sınırındaki geçit yollarını denetleyen ilçe toprakları, Selçuklu fethiyle birlikte Türkmen boylarının yaylak ve kışlak rotası hâline gelmiştir. Dağlık topografya, geleneksel ahşap hatıllı taş mimarinin ve yaylacılık kültürünün günümüze kadar korunmasını sağlamıştır.\n\nİlçe coğrafyası, Alara Çayı'nı besleyen zengin karstik su kaynakları, derin vadiler ve yüksek rakımlı yaylalarla şekillenir. Geyik Dağları silsilesi boyunca uzanan sedir ve ardıç ormanları, doğa yürüyüşü ve dağcılık rotaları sunar. Kıyı Antalya'sının nemli ve sıcak havasından uzaklaşmak isteyenler için serin yayla iklimi, zengin flora ve gürül gürül akan kaynak suları ilçenin belirleyici karakterini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Uçansu Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kayabükü Köyü yakınlarında Alara Çayı'nın kollarından birini oluşturan şelale, yaklaşık elli metre yükseklikten vadi tabanındaki kalker kayalıklara dökülür. Kar erimeleriyle beslenen debisi ilkbahar aylarında en yüksek seviyeye ulaşır. Çevresindeki çınar ve meşe korulukları, zengin su sesleri eşliğinde yürüyüş ve doğa gözlemi için doğal bir duraktır.",
+      "gorsel_arama_terimi": "Gündoğmuş Uçansu Şelalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gedefi Kalesi ve Antik Yerleşimi",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezine bakan sarp kayalık tepe üzerinde yer alan savunma kalesi, antik dönemden Orta Çağ'a kadar vadi geçişlerini kontrol etmek amacıyla kullanılmıştır. Kayaya oyulmuş sarnıçlar, gözetleme kuleleri ve sur temelleri, sarp arazinin sunduğu doğal koruma olanaklarını gözler önüne serer.",
+      "gorsel_arama_terimi": "Gedefi Kalesi Gündoğmuş",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Geyik Dağları ve Eğrigöl Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Batı Toroslar'ın iki bin metreyi aşan sarp zirvelerinde yer alan Eğrigöl, karstik çanağın tabanında oluşmuş doğal bir dağ gölüdür. Çevresindeki yaylalar yaz aylarında geleneksel hayvancılık faaliyetlerine sahne olur. Alpin çayırlar, endemik dağ çiçekleri ve berrak sularıyla bölgenin önemli yüksek irtifa doğa rotasıdır.",
+      "gorsel_arama_terimi": "Eğrigöl Gündoğmuş Geyik Dağları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cem Sultan Kervansarayı Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Alara Vadisi güzergâhında, tarihi kervan yolunu emniyete almak üzere inşa edilen menzil yapısının kalıntılarıdır. Selçuklu ve erken Osmanlı dönemlerinde kıyı ile İç Anadolu arasındaki ticaret akışını sağlayan yapının kesme taş duvarları ve kemer izleri günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Gündoğmuş kervansaray Alara",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gündoğmuş Çam Balı",
+      "aciklama": "Toroslar'ın yüksek yamaçlarındaki yaşlı kızılçam ve sedir ormanlarında geleneksel kovanlarda üretilen, koyu kıvamlı ve aromatik bir orman balıdır."
+    },
+    {
+      "ad": "Yayla Keçi Peyniri",
+      "aciklama": "Geyik Dağları eteklerinde doğal bitki örtüsüyle beslenen keçilerin sütünden üretilen, kıl tulumlarda olgunlaştırılan sert ve tuzlu peynirdir."
+    },
+    {
+      "ad": "Gündoğmuş Cevizi",
+      "aciklama": "İlçenin mikroklima alanlarında yetiştirilen, ince kabuklu, dolgun içli ve yüksek yağ oranına sahip coğrafi değere sahip cevizdir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası; karların eridiği ilkbaharda şelaleler, yaz aylarında ise yüksek yaylalar serin havasıyla en uygun dönemdir.",
+    "ulasim_notu": "Antalya-Alanya karayolundan Manavgat veya Akseki sapağı üzerinden ayrılan dağ yolları virajlı olup dikkatli sürüş gerektirir.",
+    "kulturel_ipucu": "Yaz aylarında geleneksel yaylacılık göçüne ve yayla düzlüklerindeki yerel imece kültürüne tanıklık edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gündoğmuş Uçansu Şelalesi",
+    "Gündoğmuş Eğrigöl Yaylası",
+    "Gündoğmuş Geyik Dağları",
+    "Gündoğmuş genel görünüm"
+  ]
+}

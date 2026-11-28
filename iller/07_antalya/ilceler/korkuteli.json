@@ -1,0 +1,57 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Korkuteli",
+  "ilce_slug": "korkuteli",
+  "ilce_qid": "Q2225198",
+  "spot": "Torosların eteklerinde uzanan verimli yayla coğrafyası, Selçuklu mirası anıtsal yapıları ve zengin meyve bahçeleriyle Korkuteli.",
+  "genel_bakis": "Antalya Körfezi'nin kuzeybatısında, Batı Torosların yayla platosunda konumlanan Korkuteli, antik dönemde Pisidya sınırları içinde yer alan kadim bir yerleşim merkezidir. Tarihsel adı İstanos olarak bilinen ilçe, Roma ve Bizans çağlarından sonra Selçuklu ile Hamitoğulları Beyliği egemenliğine girmiş, sonrasında Osmanlı idaresine bağlanmıştır. Kıyı şeridine kıyasla serin ve karasal nitelik taşıyan yayla iklimi, yöreyi tarih boyunca göçer topluluklar ve Akdeniz sıcağından kaçan yaylacılar için önemli bir uğrak noktası kılmıştır.\n\nGeniş tarım alanlarına ve meyve bahçelerine sahip olan ilçe; elma, armut ve özellikle kültür mantarı üretimiyle öne çıkar. Selçuklu mimarisinin taş işçiliğini yansıtan tarihi yapıları, sulama göletleri ve zengin çam ormanlarıyla çevrili vadileri, doğa yürüyüşleri ile kırsal kültür gözlemi yapmak isteyenlere dengeli bir güzergah sunar. İlçe merkezi ve çevresindeki köyler, Akdeniz ile Göller Yöresi arasındaki coğrafi ve kültürel geçiş karakterini taşımaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sultan Alaaddin Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu Sultanı I. Alâeddin Keykubad dönemine tarihlenen yapı, kesme taş mimarisi ve anıtsal giriş taçkapısıyla ilçenin en eski ibadethanelerindendir. Ahşap tavan işçiliği ve dönemin izlerini taşıyan plan şeması ile korunmaktadır.",
+      "gorsel_arama_terimi": "Korkuteli Sultan Alaaddin Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Korkuteli Baraj Gölü ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Korkuteli Çayı üzerinde kurulu olan baraj gölü, çevresini saran karaçam ormanları ve yürüyüş parkurlarıyla ilçe sakinlerinin ve doğaseverlerin açık hava etkinlikleri için tercih ettiği geniş bir su havzasıdır.",
+      "gorsel_arama_terimi": "Korkuteli Barajı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Güllüpınar Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Doğal pınar kaynaklarının yer aldığı ve çınar ağaçlarının gölgelediği vadi yatağında konumlanan alan, yayla havasında serinlemek ve doğa yürüyüşü yapmak isteyenler için sakin bir dinlenme noktasıdır.",
+      "gorsel_arama_terimi": "Korkuteli Güllüpınar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Korkuteli Yanık Dondurması",
+      "aciklama": "Keçi sütünün kaynatılması sırasında taban tutturulması yöntemiyle elde edilen hafif isli rayihası ve kıvamlı dokusuyla bilinen geleneksel yayla dondurması."
+    },
+    {
+      "ad": "Korkuteli Şiş Köftesi",
+      "aciklama": "Özel besi dana ve kuzu etinin kıyma haline getirilip sade baharatlarla yoğrularak kömür ateşinde pişirildiği ince uzun yayla şiş köftesi."
+    },
+    {
+      "ad": "Kültür Mantarı Sotesi",
+      "aciklama": "Türkiye'nin önemli mantar üretim merkezlerinden olan ilçede taze toplanan kültür mantarlarının tereyağı, soğan ve biberle kavrulmasıyla hazırlanan yöresel sıcak tabak."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı doğa gezileri için en konforlu dönemdir; yaz ayları ise sahil sıcağından kaçış sağlayan serin yayla havası sunar.",
+    "ulasim_notu": "Antalya kent merkezine yaklaşık 60 kilometre mesafedeki ilçeye D350 karayolu üzerinden karayoluyla rahatça erişilebilir; Denizli ve Burdur yönüne bağlanan ana güzergahtadır.",
+    "kulturel_ipucu": "İlçe pazarının kurulduğu günlerde çevre köylerden getirilen taze meyveler, yerel kuru bakliyatlar ve el dokuması yayla ürünleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Korkuteli Sultan Alaaddin Camii",
+    "Korkuteli Barajı",
+    "Korkuteli genel görünüm",
+    "Korkuteli meyve bahçeleri"
+  ]
+}

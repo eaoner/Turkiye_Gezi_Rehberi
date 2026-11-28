@@ -1,0 +1,63 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Manavgat",
+  "ilce_slug": "manavgat",
+  "ilce_qid": "Q2218182",
+  "spot": "Akdeniz kıyısında antik liman mirası Side ile Toroslar'dan süzülen Manavgat Irmağı'nın buluştuğu zengin bir tarih ve doğa coğrafyası.",
+  "genel_bakis": "Manavgat, antik çağda Pamfilya bölgesinin en stratejik liman ve ticaret merkezlerinden biri olan Side'ye ve verimli nehir havzasına ev sahipliği yapar. Batı Toroslar'ın eteklerinden doğup ilçeyi ikiye bölerek Akdeniz'e dökülen Manavgat Irmağı, bin yıllardır yerleşimin, tarımın ve tatlı su kaynaklarının merkezinde yer almıştır. Side Antik Kenti ve görkemli Apollon Tapınağı gibi anıtsal miraslar, bölgenin deniz aşırı ticaret ve kültür ağındaki kritik rolünü günümüze taşır.\n\nİlçenin kuzeyine doğru uzanan dağlık kesimler ve nehir vadileri, gür debili şelalelerden derin kanyon oluşumlarına uzanan zengin bir doğal çeşitlilik sunar. Roma dönemine ait anıtsal su kemerleri, kıyı yerleşimleri ve zengin orman dokusu, Manavgat'ı hem arkeolojik derinliği hem de akarsu ekosistemi açısından Akdeniz kuşağının en önemli duraklarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Side Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Pamfilya'nın en önemli liman kenti olan Side; anıtsal surları, sütunlu caddeleri, antik tiyatrosu ve agora kalıntılarıyla geniş bir yarımada üzerine yayılır.",
+      "gorsel_arama_terimi": "Side Antik Kenti",
+      "wikidata_qid": "Q465851"
+    },
+    {
+      "ad": "Apollon Tapınağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Side yarımadasının deniz kıyısındaki ucunda yükselen ve Roma mimarisinin korint başlıklı mermer sütunlarıyla öne çıkan anıtsal bir tapınaktır.",
+      "gorsel_arama_terimi": "Side Apollon Tapinagi",
+      "wikidata_qid": "Q465851"
+    },
+    {
+      "ad": "Manavgat Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Manavgat Irmağı'nın geniş bir karstik falez üzerinden dökülmesiyle oluşan, yüksek debisi ve zengin yeşil çevresiyle bilinen nehir şelalesidir.",
+      "gorsel_arama_terimi": "Manavgat Selalesi",
+      "wikidata_qid": "Q2344799"
+    },
+    {
+      "ad": "Side Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Side Antik Kenti'nin restore edilen Roma agora hamamı yapısında yer alan müze, bölgeden çıkarılan heykeller, lahitler ve yazıtlara ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Side Muzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tahinli Antalya Piyazı",
+      "aciklama": "Haşlanmış küçük taneli kuru fasulyenin tahin, sarımsak, limon suyu ve sirke sosuyla harmanlandığı, haşlanmış yumurta dilimleriyle sunulan yöresel lezzet."
+    },
+    {
+      "ad": "Hibeş",
+      "aciklama": "Tahin, limon suyu, sarımsak, kimyon ve kırmızı toz biberin yoğun kıvamda yoğrulmasıyla hazırlanan geleneksel meze türü."
+    },
+    {
+      "ad": "Turunç Reçeli",
+      "aciklama": "Yörede yetişen narenciye ağaçlarının kalın kabuklu turunç meyvelerinden hazırlanan hafif buruk ve aromatik geleneksel reçel."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava antik alan yürüyüşleri ve ırmak havzasını gezmek için en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "Antalya kent merkezine yaklaşık yetmiş beş kilometre mesafede yer alan ilçeye D400 karayolu ve düzenli otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Side yarımadasındaki arkeolojik kalıntılar ile modern yerleşimin iç içe geçtiği dokuyu yürüyerek keşfetmek detayları incelemeyi kolaylaştırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Side Antik Kenti",
+    "Side Apollon Tapinagi",
+    "Manavgat Selalesi"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Muratpaşa",
+  "ilce_slug": "muratpasa",
+  "ilce_qid": "Q49106734",
+  "spot": "Antalya'nın tarihi çekirdeğini oluşturan Muratpaşa; Kaleiçi'nin dar sokakları, Hadrianus Kapısı, falezler ve Akdeniz'e dökülen Aşağı Düden Şelalesi ile kentin simgesel merkezidir.",
+  "genel_bakis": "Muratpaşa, Antalya kent merkezinin kalbinde yer alan, binlerce yıllık kesintisiz yerleşim geçmişini Akdeniz kıyısıyla buluşturan ana merkez ilçesidir. Helenistik dönemden Roma'ya, Bizans'tan Selçuklu ve Osmanlı'ya kadar pek çok uygarlığın izlerini barındıran Kaleiçi, ilçenin tarihi omurgasını oluşturur. Yüksek traverten falezler üzerine kurulu kentsel doku, geleneksel ahşap karkaslı konakları, korunaklı tarihi yat limanı ve anıtsal taş surlarıyla Akdeniz şehircilik mirasının en seçkin örneklerinden birini sunar.\n\nİlçe genelinde falezler boyunca uzanan geniş park hatları ve Akdeniz'e dökülen Aşağı Düden Şelalesi, kentsel canlılıkla kıyı coğrafyasını dengeler. Antalya Arkeoloji Müzesi gibi kentin köklü hafıza kurumlarını da sınırlarında barındıran Muratpaşa; zengin taşınmaz kültür varlıkları, yürüyüş aksları ve deniz manzaralı falez teraslarıyla kentin kültürel ve idari odak noktası konumundadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kaleiçi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Roma, Bizans, Selçuklu ve Osmanlı izlerini taşıyan sur duvarları, Arnavut kaldırımlı sokakları ve geleneksel cumbalı konaklarıyla Antalya'nın tarihi çekirdeğidir.",
+      "gorsel_arama_terimi": "Antalya Kaleiçi sokakları",
+      "wikidata_qid": "Q6352011"
+    },
+    {
+      "ad": "Hadrianus Kapısı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma İmparatoru Hadrianus'un kenti ziyareti anısına MS 130 yılında inşa edilen üç gözlü anıtsal mermer tak ve sur kapısıdır.",
+      "gorsel_arama_terimi": "Hadrian's Gate Antalya",
+      "wikidata_qid": "Q1233816"
+    },
+    {
+      "ad": "Yivli Minare Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyılda Anadolu Selçuklu Sultanı I. Alaeddin Keykubad tarafından yaptırılan, yivli gövdesi ve turkuaz çinileriyle kentin simgesi sayılan yapıdır.",
+      "gorsel_arama_terimi": "Yivli Minare Antalya",
+      "wikidata_qid": "Q1813470"
+    },
+    {
+      "ad": "Antalya Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Perge, Termessos ve bölgedeki antik kentlerden çıkarılan heykeltıraşlık eserleri ve Roma dönemi lahit koleksiyonlarını barındıran zengin bir arkeoloji müzesidir.",
+      "gorsel_arama_terimi": "Antalya Museum statues",
+      "wikidata_qid": "Q573516"
+    },
+    {
+      "ad": "Aşağı Düden Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Düden Çayı'nın yüksek traverten falezlerden yaklaşık kırk metre yükseklikten doğrudan Akdeniz'e döküldüğü doğal kıyı alanıdır.",
+      "gorsel_arama_terimi": "Lower Duden Waterfall Antalya",
+      "wikidata_qid": "Q3892797"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tahinli Antalya Piyazı",
+      "aciklama": "Haşlanmış Çandır fasulyesinin tahin, limon suyu, sirke ve sarımsak karışımıyla harmanlandığı, üzerinde haşlanmış yumurta ile sunulan coğrafi işaretli lezzettir."
+    },
+    {
+      "ad": "Hibeş",
+      "aciklama": "Tahin, limon suyu, sarımsak, kimyon ve kırmızı toz biberin yoğun kıvamda yoğrulmasıyla hazırlanan mezedir."
+    },
+    {
+      "ad": "Serpme Börek",
+      "aciklama": "İncecik açılan hamurun havada döndürülerek kat kat tül kıvamına getirilmesi ve kıymalı ya da lorlu harçla fırınlanmasıyla yapılan geleneksel hamur işidir."
+    },
+    {
+      "ad": "Tahinli Cevizli Kabak Tatlısı",
+      "aciklama": "Kireç suyunda bekletilerek pişirilen çıtır dış kabuklu balkabağı dilimlerinin yoğun tahin ve ceviz içiyle buluşturulduğu geleneksel tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları; yaz aylarının yoğun nem ve sıcağından uzak, tarihi sokakları ve açık alanları yürüyerek gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İlçe merkezine tramvay ve otobüs hatlarıyla kolayca ulaşılır. Kaleiçi bölgesi araç trafiğine büyük oranda kapalı olup yürüyerek gezilmelidir.",
+    "kulturel_ipucu": "Kaleiçi'ndeki Selçuklu dönemi eserleri ile liman çevresindeki sur kalıntılarını kapsayan yürüyüş aksı sabahın erken saatlerinde daha sakin deneyimlenir."
+  },
+  "gorsel_arama_terimleri": [
+    "Antalya Kaleici",
+    "Hadrian's Gate Antalya",
+    "Yivli Minare Mosque Antalya",
+    "Lower Duden Waterfall Antalya"
+  ]
+}

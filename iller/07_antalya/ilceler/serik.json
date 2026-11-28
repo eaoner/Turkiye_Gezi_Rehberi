@@ -1,0 +1,64 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Serik",
+  "ilce_slug": "serik",
+  "ilce_qid": "Q1850419",
+  "spot": "Pamfilya Ovası'nın verimli topraklarında yükselen Aspendos Antik Tiyatrosu, Roma dönemi su kemerleri ve Akdeniz kıyısındaki kumul sahil ekosistemiyle öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Serik, Toros Dağları'nın eteklerinden Akdeniz kıyılarına uzanan geniş bir coğrafyada, antik çağlardan günümüze kesintisiz iskân görmüş zengin bir Pamfilya yerleşimidir. İlçenin kalbinde yer alan ve mimar Zenon tarafından inşa edilen Aspendos Antik Tiyatrosu, Akdeniz havzasında Roma döneminden günümüze akustiği ve sahne binasıyla en kusursuz ulaşmış anıtsal yapılardan biridir. Köprüçay ve zeytinliklerle çevrili verimli ova, yüzyıllar boyunca ticaret yollarının ve su mühendisliğinin kesişim noktası olmuştur.\n\nİç kesimlerde yükselen antik su kemerleri, Roma mühendisliğinin bölgedeki anıtsal izlerini taşırken; güneyde Belek kıyı şeridinin fıstık çamı ormanları ve kumul florası biyolojik çeşitliliğe ev sahipliği yapar. Köprüçay'ın dağlık kanyonlardan ovaya döküldüğü su yolları ve vadiler, Serik'i hem arkeolojik miras hem de doğal peyzaj açısından Pamfilya bölgesinin kilit duraklarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aspendos Antik Tiyatrosu",
+      "kategori": "Antik Kent",
+      "aciklama": "Roma İmparatoru Marcus Aurelius döneminde mimar Zenon tarafından tasarlanan yapı, iki katlı sahne binasının sağlamlığı ve akustiğiyle dünya arkeoloji mirasının en seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Aspendos Antik Tiyatrosu",
+      "wikidata_qid": "Q2867138"
+    },
+    {
+      "ad": "Aspendos Su Kemerleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Toroslar'dan antik kente basınçlı sifon sistemiyle su taşıyan Roma mühendisliği harikası köprü ayakları ve kemerler, ovanın ortasında anıtsal bir silüet oluşturur.",
+      "gorsel_arama_terimi": "Aspendos su kemerleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sillyon Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Yüksek bir tepe platosu üzerine kurulu kent; Helenistik kulesi, Bizans surları, stadyum ve Selçuklu mescidi kalıntılarıyla Pamfilya'nın savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Sillyon Antik Kenti",
+      "wikidata_qid": "Q1758509"
+    },
+    {
+      "ad": "Zeytintaşı Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Oluşumu devam eden makarna ve iğne biçimli narin sarkıtları, kristal göletleri ve zengin damlataş yapılarıyla jeolojik açıdan koruma altındaki önemli bir doğa alanıdır.",
+      "gorsel_arama_terimi": "Zeytintaşı Mağarası",
+      "wikidata_qid": "Q8069941"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tahinli Antalya Piyazı",
+      "aciklama": "Haşlanmış Çandır fasulyesinin tarator sosu, tahin, limon, sarımsak, zeytinyağı ve haşlanmış yumurta ile harmanlanmasıyla hazırlanan tescilli lezzet."
+    },
+    {
+      "ad": "Hibeş",
+      "aciklama": "Tahin, taze limon suyu, sarımsak, kimyon ve kırmızı toz biberin dövülerek yoğun kıvama getirilmesiyle sunulan geleneksel meze."
+    },
+    {
+      "ad": "Turunç Reçeli",
+      "aciklama": "Akdeniz ikliminde yetişen turunç meyvelerinin kalın kabuklarının kıvrılarak ipe dizilmesi ve şerbetle kaynatılmasıyla üretilen yöresel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik alanları açık havada incelemek için en uygun dönem nisan-mayıs ile eylül-ekim ayları arasındaki ılıman bahar mevsimidir.",
+    "ulasim_notu": "Antalya-Alanya D400 karayolu üzerinden karayoluyla doğrudan ulaşım sağlanır; ören yerleri ilçe merkezine kısa mesafededir.",
+    "kulturel_ipucu": "Yaz aylarında antik tiyatroda düzenlenen uluslararası opera ve bale etkinliklerini takip etmek akustik deneyimi pekiştirir."
+  },
+  "gorsel_arama_terimleri": [
+    "Aspendos Antik Tiyatrosu",
+    "Aspendos su kemerleri",
+    "Sillyon Antik Kenti",
+    "Zeytintaşı Mağarası"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Finike",
+  "ilce_slug": "finike",
+  "ilce_qid": "Q49103504",
+  "spot": "Akdeniz kıyısında narenciye bahçeleriyle çevrili, Likya Uygarlığı'nın dağ yerleşimlerine ve kıyı limanlarına ev sahipliği yapan tarihi ilçe.",
+  "genel_bakis": "Finike, antik çağda Likya Bölgesi'nin liman kenti Phoenicus adıyla kurulan ve bereketli alüvyon ovalarıyla öne çıkan bir yerleşimdir. İlçe, Beydağları'nın dik yamaçlarından Akdeniz'in berrak sularına uzanan coğrafyasında binlerce yıllık bir tarihin izlerini taşır. Yöre, özellikle kendine has aroması ve coğrafi işaret tesciliyle tanınan portakallarıyla bilinen geniş narenciye bahçeleriyle çevrilidir.\n\nİlçe sınırları içerisinde dağlık yamaçlara teraslar halinde inşa edilmiş Arykanda ve Limyra antik kentleri yer alır. Finike kıyıları boyunca uzanan kanyonlar, mağaralar ve doğal koylar bölgenin zengin jeolojik yapısını yansıtır. Tarih boyunca deniz ticareti ile tarımsal üretimin kesişim noktasında bulunan ilçe, Likya Yolu yürüyüş rotasının da önemli durakları arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Arykanda Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Beydağları'nın sarp yamaçlarında teraslar halinde kurulmuş olan kent; anıtsal tiyatrosu, agorası, odeonu ve hamam kalıntılarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Arykanda",
+      "wikidata_qid": "Q717942"
+    },
+    {
+      "ad": "Limyra Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Likya Krallığı'na başkentlik yapmış, Perikle Heroonu, anıtsal kaya mezarları ve sütunlu caddeleriyle tanınan su kenarındaki ören yeri.",
+      "gorsel_arama_terimi": "Limyra",
+      "wikidata_qid": "Q1755106"
+    },
+    {
+      "ad": "Suluin Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Asya kıtasının bilinen en derin su altı mağaralarından biri olan ve karstik yapısıyla dikkat çeken anıtsal doğal oluşum.",
+      "gorsel_arama_terimi": "Suluin Cave Finike",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gökbük Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gökbük Deresi'nin kireçtaşı kayalıkları yarmasıyla oluşmuş, zengin bitki örtüsü ve yürüyüş patikaları barındıran sarp kanyon vadisi.",
+      "gorsel_arama_terimi": "Gokbuk Canyon Finike",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Finike Portakalı",
+      "aciklama": "Bölgenin alüvyonlu topraklarında yetişen, yüksek şeker oranı, ince kabuğu ve aromatik suyuyla tescilli narenciye türü."
+    },
+    {
+      "ad": "Turunç Reçeli",
+      "aciklama": "Yörede yetişen turunç meyvelerinin kalın kabuklarının özenle kıvrılarak geleneksel yöntemlerle kaynatılmasıyla hazırlanan reçel."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık antik kentleri gezmek ve narenciye hasadını görmek için ilkbahar ile sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "Antalya kent merkezinden D400 sahil kara yolu takip edilerek veya Kumluca yönünden düzenli seferlerle ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağlık arazide kurulan Arykanda Antik Kenti'nde basamaklı terasları rahat gezebilmek için araziye uygun ayakkabılar tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Arykanda",
+    "Limyra",
+    "Finike marina",
+    "Finike Antalya"
+  ]
+}

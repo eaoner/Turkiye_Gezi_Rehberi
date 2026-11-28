@@ -1,0 +1,91 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "il_slug": "antalya",
+  "il_qid": "Q40249",
+  "bolge": "Akdeniz",
+  "kapak_baslik": "Antik Çağların Kıyısında Turkuaz Miras",
+  "kapak_alt_baslik": "Toros Dağları ile Akdeniz arasında Pamfilya ve Likya uygarlıklarının izinde anıtsal bir rota",
+  "kapak_gorsel_sorgulari": [
+    "Hadrian's Gate Antalya",
+    "Yivli Minaret Mosque Antalya",
+    "Aspendos Theater Antalya"
+  ],
+  "editoryal_giris": "Toros Dağları'nın sarp yamaçları ile Akdeniz'in berrak suları arasına kurulan coğrafya, antik çağlardan bu yana Likya, Pamfilya ve Pisidya uygarlıklarının kesişim noktasını oluşturur. Falezlerin üzerine kurulu tarihi liman kenti, dar sokaklarını saran geleneksel mimarisi, Roma döneminden kalan anıtsal kapıları ve Selçuklu mirası kuleleriyle Akdeniz havzasının en köklü yerleşimlerinden biridir. Bölgenin zengin jeolojik yapısı, dağlardan kıyıya uzanan derin kanyonlar ve çağlayan şelaleler ile tarih öncesi dönemlere uzanan karstik mağaralara ev sahipliği yapar.\n\nKentin kültürel mirası, doğudan batıya yüzlerce kilometrelik sahil şeridi boyunca yayılan antik tiyatrolar, akropoller ve su kemerleriyle şekillenir. Aspendos'un korunmuş mimarisinden Perge'nin sütunlu caddelerine, Kaş ve Demre kıyılarındaki kaya mezarlarından Side'nin liman kalıntılarına kadar her köşe geçmişin mimari zarafetini taşır. Verimli kıyı ovaları ile yaylaların buluştuğu bu Akdeniz coğrafyası, narenciye kokulu havası ve özgün mutfak kültürüyle dengeli bir keşif sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Toros Sıradağları ile Akdeniz arasında uzanan sahil şeridi, karstik platolar ve vadilerden oluşur; tipik Akdeniz iklimi hakimdir.",
+    "en_iyi_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-kasım) ayları doğa ve antik kent gezileri için idealdir.",
+    "ulasim_mantigi": "Kente havayolu ve karayolu ile ulaşılır; ilçe ve ören yerlerine ulaşım sahil boyunca uzanan D400 karayolu ve minibüs hatlarıyla sağlanır.",
+    "one_cikan_kimlik": [
+      "Antik Kentler ve Arkeolojik Miras",
+      "Karstik Kanyonlar ve Şelaleler",
+      "Kaleiçi ve Selçuklu Mimarisi",
+      "Akdeniz Kıyı Coğrafyası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Pamfilya Başkentleri",
+      "duraklar": [
+        "Hadrianus Kapısı",
+        "Kaleiçi",
+        "Yivli Minare",
+        "Perge Antik Kenti",
+        "Düden Şelalesi"
+      ],
+      "aciklama": "Güne Roma dönemi Hadrianus Kapısı'ndan Kaleiçi sokaklarına adım atarak başlayın. Tarihi dokuyu ve Yivli Minare'yi inceledikten sonra sütunlu caddeleriyle öne çıkan Perge Antik Kenti'ne geçin. Günü karstik yapısıyla denize dökülen falezler veya çağlayan su kaynakları çevresinde tamamlayın."
+    },
+    {
+      "gun": 2,
+      "baslik": "Doğu Hattı ve Anıtsal Tiyatrolar",
+      "duraklar": [
+        "Aspendos Tiyatrosu",
+        "Aspendos Su Kemerleri",
+        "Köprülü Kanyon Millî Parkı",
+        "Side Antik Kenti",
+        "Apollon Tapınağı"
+      ],
+      "aciklama": "Akustiği ve mimarisiyle ayakta duran Aspendos Tiyatrosu ile antik su kemerlerini ziyaret edin. Köprülü Kanyon Millî Parkı'nın vadi manzarasını deneyimledikten sonra Side Antik Kenti kalıntıları ve kıyıdaki Apollon Tapınağı sütunları arasında antik liman tarihine tanıklık edin."
+    },
+    {
+      "gun": 3,
+      "baslik": "Batı Kıyısı ve Likya Yolu İzleri",
+      "duraklar": [
+        "Phaselis Antik Kenti",
+        "Olympos Antik Kenti",
+        "Yanartaş (Chimaera)",
+        "Myra Antik Kenti",
+        "Aziz Nikolaos Anıt Müzesi"
+      ],
+      "aciklama": "Çam ormanlarıyla kucaklaşan antik liman Phaselis ve dere yatağında uzanan Olympos kalıntılarını keşfedin. Günün devamında Demre yönüne ilerleyerek Myra'nın kaya mezarlarını ve Aziz Nikolaos Anıt Müzesi'nin tarihi fresklerini inceleyin."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Tahinli Antalya Piyazı",
+      "aciklama": "Haşlanmış kuru fasulyenin tarator sosu, tahin, limon suyu, sirke ve sarımsak karışımıyla harmanlandığı coğrafi işaretli özgün lezzet."
+    },
+    {
+      "ad": "Hibeş",
+      "aciklama": "Tahin, sarımsak, kimyon, kırmızı toz biber ve limon suyunun kıvam alana kadar çırpılmasıyla hazırlanan soğuk meze."
+    },
+    {
+      "ad": "Serpme Börek",
+      "aciklama": "Elde savrularak zar inceliğinde açılan hamurun kıyma veya çökelek ile fırınlanmasıyla sunulan geleneksel hamur işi."
+    },
+    {
+      "ad": "Tahinli Kabak Tatlısı",
+      "aciklama": "Fırında pişirilerek şerbetlenen bal kabağının üzerine yoğun tahin ve dövülmüş ceviz eklenerek servis edilen tatlı."
+    },
+    {
+      "ad": "Alanya Gülüklü Çorbası",
+      "aciklama": "Minik kıyma köfteleri, tavuk eti, nohut ve pirincin domatesli et suyu ve nane eşliğinde pişirildiği geleneksel düğün çorbası."
+    },
+    {
+      "ad": "Turunç Reçeli",
+      "aciklama": "Akdeniz narenciyelerinin kabuklarının kıvrılarak ipe dizilmesi ve acılığı giderildikten sonra şerbetle kaynatılmasıyla üretilen reçel."
+    }
+  ],
+  "editoryal_not": "Yaz aylarındaki yüksek sıcaklıklar ve nem oranı göz önünde bulundurularak antik kent yürüyüşlerinin günün erken saatlerine planlanması tavsiye edilir. Geniş yüzölçümüne sahip ilçeler arasındaki mesafeler nedeniyle doğu ve batı rotalarını ayrı günlerde planlamak zaman kazandırır."
+}

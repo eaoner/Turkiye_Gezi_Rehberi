@@ -1,0 +1,56 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Aksu",
+  "ilce_slug": "aksu",
+  "ilce_qid": "Q3710598",
+  "spot": "Pamfilya'nın görkemli başkenti Perge'nin anıtsal kalıntıları ve Kurşunlu Şelalesi'nin dingin doğasıyla Aksu, Antalya'nın zengin tarihini bereketli kıyı ovasında buluşturur.",
+  "genel_bakis": "Antalya kent merkezinin doğusunda yer alan Aksu, antik çağlarda Pamfilya bölgesinin en stratejik yerleşimlerine ev sahipliği yapmış verimli bir ovada uzanır. İlçe sınırları içerisindeki Perge Antik Kenti; anıtsal kuleleri, sütunlu caddeleri, stadyumu ve Roma mimarisinin inceliklerini yansıtan tiyatrosuyla Anadolu arkeolojisinin en önemli merkezlerinden biri kabul edilir. Aksu Çayı'nın hayat verdiği bu kadim topraklar, Helenistik ve Roma dönemlerinde ticaret ile sanatın kavşak noktası olmuştur.\n\nTarihi mirasının yanı sıra Aksu, Akdeniz maki toplulukları ve çam ormanlarıyla çevrili doğal alanlara sahiptir. Kurşunlu Şelalesi ve çevresindeki tabiat parkı, gür su kaynakları ve zengin biyolojik çeşitliliğiyle ilçenin doğal dokusunu tamamlar. Tarımsal üretimin yoğun olduğu bereketli topraklar, narenciye bahçeleri ve seralarla kaplı olup Akdeniz havzasının karakteristik kırsal ve kültürel peyzajını yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Perge Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Pamfilya bölgesinin başkenti konumundaki Perge, Geç Klasik, Helenistik ve Roma dönemlerine ait anıtsal kuleleri, agora kalıntıları, sütunlu caddesi ve iyi korunmuş stadyumuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Perge Antik Kenti",
+      "wikidata_qid": "Q849978"
+    },
+    {
+      "ad": "Kurşunlu Şelalesi Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aksu Nehri'nin kollarından biri üzerinde oluşan şelale, zengin bitki örtüsü, göletleri ve yürüyüş patikalarıyla Akdeniz doğasını yansıtan koruma altındaki bir tabiat alanıdır.",
+      "gorsel_arama_terimi": "Kurşunlu Şelalesi",
+      "wikidata_qid": "Q3180479"
+    },
+    {
+      "ad": "Perge Tiyatrosu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yaklaşık 15 bin kişilik kapasitesi, kabartmalı sahne binası ve anıtsal mimari ögeleriyle Roma mühendisliğinin bölgedeki en etkileyici tiyatro örnekleri arasında yer alır.",
+      "gorsel_arama_terimi": "Perge tiyatro",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tahinli Antalya Piyazı",
+      "aciklama": "Tarator sosu kıvamındaki tahin, limon suyu, sirke ve sarımsak karışımının haşlanmış Çandır fasulyesiyle harmanlandığı, bölgeye özgü tescilli bir lezzettir."
+    },
+    {
+      "ad": "Hibeş",
+      "aciklama": "Tahin, sarımsak, kimyon ve taze sıkılmış limon suyunun dengeli uyumuyla hazırlanan, Akdeniz sofralarının geleneksel soğuk mezesidir."
+    },
+    {
+      "ad": "Turunç Reçeli",
+      "aciklama": "Bölgede yetişen turunç meyvelerinin kalın kabuklarının kıvrılarak ipe dizilmesi ve şerbetle kaynatılmasıyla üretilen geleneksel reçel türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri ve antik kent gezileri için ilkbahar ile sonbahar ayları en elverişli dönemdir.",
+    "ulasim_notu": "Antalya kent merkezinden ve havalimanından D400 kara yolu veya hafif raylı sistem hattıyla ilçeye kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Perge kazılarından çıkarılan heykeltıraşlık eserlerinin ve lahitlerin önemli kısmı Antalya Arkeoloji Müzesi'nde sergilenmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Perge Antik Kenti",
+    "Kurşunlu Şelalesi",
+    "Perge stadyumu"
+  ]
+}

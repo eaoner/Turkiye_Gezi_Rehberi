@@ -1,0 +1,64 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Kemer",
+  "ilce_slug": "kemer",
+  "ilce_qid": "Q2740318",
+  "spot": "Batı Toroslar'ın Akdeniz ile buluştuğu kıyıda çam ormanları, antik liman kalıntıları ve kanyon rotalarıyla öne çıkan sahil ilçesi.",
+  "genel_bakis": "Kemer, Antalya Körfezi'nin batı sahilinde, Beydağları'nın dik yamaçları ile Akdeniz'in masmavi suları arasında uzanan bir yerleşimdir. İlçe merkezi ve çevresindeki kıyı şeridi, kızılçam ormanlarının denizle birleştiği zengin bir coğrafi yapı sunar. Bölgenin geçmişi Likya uygarlığına kadar uzanmakta olup kıyı boyunca sıralanan antik liman kentleri, Doğu Akdeniz ticaret tarihinin önemli izlerini günümüze taşımaktadır.\n\nİlçe coğrafyası sadece sahil bandıyla sınırlı kalmayıp Tahtalı Dağı'nın eteklerine doğru yükselen derin vadiler, kanyonlar ve yaylalarla çeşitlenir. Tarihi Likya Yolu'nun mühim duraklarına ev sahipliği yapan Kemer, doğa yürüyüşü ve açık hava etkinlikleri açısından Akdeniz kuşağının en belirgin rotalarından birini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Phaselis Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "MÖ 7. yüzyılda Rodoslu kolonistler tarafından kurulan liman kenti; kuzey, askeri ve güney limanları olmak üzere üç doğal koya sahiptir. Su kemerleri, agora, tiyatro ve antik cadde kalıntıları çam ağaçları arasında yer alır.",
+      "gorsel_arama_terimi": "Phaselis",
+      "wikidata_qid": "Q846059"
+    },
+    {
+      "ad": "Göynük Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Beydağları Sahil Millî Parkı sınırlarında bulunan kanyon, dik kalker kayalıkları, şelaleleri ve zengin bitki örtüsüyle Likya Yolu'nun önemli yürüyüş parkurlarından biridir.",
+      "gorsel_arama_terimi": "Goynuk Canyon",
+      "wikidata_qid": "Q12809765"
+    },
+    {
+      "ad": "Olympos Teleferik ve Tahtalı Dağı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "2365 metre yüksekliğindeki Tahtalı Dağı zirvesine ulaşım sağlayan hat, Akdeniz kıyılarından dağ zirvesine uzanan panoramik seyir imkânı sunar.",
+      "gorsel_arama_terimi": "Olympos Teleferik",
+      "wikidata_qid": "Q15276632"
+    },
+    {
+      "ad": "Idyros Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Ayışığı Koyu yakınında yer alan antik yerleşimde Bizans dönemine ait bazilika kalıntıları ve taban mozaikleri bulunmaktadır.",
+      "gorsel_arama_terimi": "Idyros",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tahinli Antalya Piyazı",
+      "aciklama": "Haşlanmış Çandır fasulyesinin tarator sosu niteliğindeki tahin, sarımsak, limon suyu ve zeytinyağı karışımıyla harmanlanmasıyla hazırlanan tescilli lezzet."
+    },
+    {
+      "ad": "Hibeş",
+      "aciklama": "Tahin, limon suyu, sarımsak, kimyon ve kırmızı toz biberin yoğun kıvamda yoğrulmasıyla hazırlanan geleneksel Akdeniz mezesi."
+    },
+    {
+      "ad": "Turunç Reçeli",
+      "aciklama": "Bölgede yetişen turunç meyvelerinin kalın kabuklarının kıvrılarak ipe dizilmesi ve acılığı giderildikten sonra şerbetle kaynatılmasıyla üretilen yöresel tat."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve antik kent gezileri için nisan-mayıs ile eylül-ekim ayları sıcaklık bakımından en elverişli dönemdir.",
+    "ulasim_notu": "Antalya Otogarı'ndan ve şehir merkezinden kalkan ilçe minibüsleri veya D400 kara yolu üzerinden düzenli seferlerle ulaşım sağlanır.",
+    "kulturel_ipucu": "Antik liman yerleşimlerinde yürüyüş yaparken kıyı şeridindeki arkeolojik kalıntıların korunması adına belirlenen patikalardan ayrılmamaya özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Phaselis aqueduct",
+    "Goynuk Canyon Antalya",
+    "Tahtali Dagi Kemer",
+    "Phaselis ancient city"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Demre",
+  "ilce_slug": "demre",
+  "ilce_qid": "Q2612378",
+  "spot": "Likya uygarlığının liman kenti Andriake, kaya mezarlarıyla ünlü Myra ve Noel Baba olarak bilinen Aziz Nikolaos'un tarihi mirasını barındıran Akdeniz ilçesi.",
+  "genel_bakis": "Demre, Akdeniz kıyısında antik Likya coğrafyasının en önemli merkezlerinden biri üzerinde yer alır. Tarihte Myra olarak adlandırılan bölge, Roma ve Bizans dönemlerinde dini ve ticari açıdan önemli bir liman ve piskoposluk merkezi haline gelmiştir. Verimli alüvyal ovası, narenciye bahçeleri ve seracılık faaliyetleriyle çevrili ilçe, binlerce yıllık kaya mezarları ve anıtsal tiyatrosuyla zengin bir arkeolojik birikim sunar.\n\nİlçenin kıyı kesiminde yer alan Andriake Antik Limanı ve Likya Uygarlıkları Müzesi, Akdeniz deniz ticaret tarihine ışık tutar. Ayrıca Hristiyan dünyasında saygın bir yere sahip olan Aziz Nikolaos'un yaşamını sürdürdüğü ve piskoposluk yaptığı kilise, dönemin mimarisini ve fresklerini yansıtan en önemli kültür varlıkları arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Myra Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Likya Birliği'nin önemli metropollerinden biri olan kent, dik bir yamaca oyulmuş görkemli kabartmalı kaya mezarları ve Roma döneminden kalan tiyatrosuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Myra ancient city Demre",
+      "wikidata_qid": "Q737862"
+    },
+    {
+      "ad": "Aziz Nikolaos Anıt Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Noel Baba olarak bilinen Aziz Nikolaos'un ebedi istirahatgâhı olarak inşa edilmiş, Bizans mimarisinin izlerini ve duvar fresklerini barındıran tarihi bazilikadır.",
+      "gorsel_arama_terimi": "St Nicholas Church Demre",
+      "wikidata_qid": "Q2707663"
+    },
+    {
+      "ad": "Andriake Antik Kenti ve Likya Uygarlıkları Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Myra'nın antik limanı olan Andriake'de yer alan devasa Roma tahıl ambarı (Granarium), restore edilerek bölgenin zengin arkeolojik eserlerinin sergilendiği müzeye dönüştürülmüştür.",
+      "gorsel_arama_terimi": "Andriake Demre",
+      "wikidata_qid": "Q4759323"
+    },
+    {
+      "ad": "Simena Kalesi ve Batık Şehir",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kekova bölgesinde yer alan, içinde antik bir tiyatro barındıran ortaçağ kalesi ve kıyısında depremler sonucu sular altında kalmış rıhtım kalıntılarını barındırır.",
+      "gorsel_arama_terimi": "Simena castle Kekova Demre",
+      "wikidata_qid": "Q1756598"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tahinli Antalya Piyazı",
+      "aciklama": "Tarator sosu kıvamındaki tahin, sarımsak, sirke ve zeytinyağı karışımıyla haşlanmış Çandır fasulyesinin harmanlandığı özgün yöresel lezzet."
+    },
+    {
+      "ad": "Hibeş",
+      "aciklama": "Tahin, taze limon suyu, sarımsak, kimyon ve kırmızı toz biberin yoğun kıvamda yoğrulmasıyla hazırlanan meze."
+    },
+    {
+      "ad": "Turunç Reçeli",
+      "aciklama": "Akdeniz kıyılarında yetişen turunç meyvesinin acılığı giderilmiş kabuklarından kaynatılan aromatik reçel."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, sıcaklıkların açık hava arkeoloji gezileri için en elverişli olduğu dönemdir.",
+    "ulasim_notu": "Antalya ve Kaş yönünden sahil yolu takip edilerek karayoluyla veya Kekova yönünden teknelerle ulaşım sağlanır.",
+    "kulturel_ipucu": "Likya Uygarlıkları Müzesi ve ören yerlerindeki açık alanlarda engebeli araziler bulunduğundan yürüyüşe uygun ayakkabılar tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Myra rock tombs Demre",
+    "St Nicholas Church Demre",
+    "Andriake Granarium Demre",
+    "Simena Castle Kaleköy"
+  ]
+}

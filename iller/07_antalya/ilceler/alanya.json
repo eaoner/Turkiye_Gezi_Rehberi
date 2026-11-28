@@ -1,0 +1,71 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Alanya",
+  "ilce_slug": "alanya",
+  "ilce_qid": "Q1635214",
+  "spot": "Akdeniz'e uzanan sarp yarımadası, Selçuklu mirası anıtsal kalesi ve turkuaz kıyılarıyla tarihin denizle bütünleştiği kıyı kenti.",
+  "genel_bakis": "Alanya, Akdeniz kıyısında denize doğru uzanan kayalık bir yarımada üzerine kurulmuş, köklü geçmişi antik çağlara uzanan stratejik bir yerleşim merkezidir. Helenistik, Roma, Bizans ve özellikle Selçuklu dönemlerinde önemli bir deniz üssü ve kışlık başkent olarak öne çıkmıştır. Yarımadayı çevreleyen surlar, kentin savunma mimarisindeki mühendislik dehasını gözler önüne sererken, Toros Dağları'nın eteklerine yayılan zengin bitki örtüsü ve verimli narenciye bahçeleri ilçenin karakteristik coğrafyasını tamamlar.\n\nİlçe, kara ve deniz ticaretinin kesiştiği anıtsal tersanesi, kenti koruyan Kızılkule'si ve doğal karstik oluşumlarıyla Akdeniz sahil kuşağının en dikkat çekici merkezlerindendir. Hem sahil boyunca uzanan falezleri ve mağaraları hem de iç kesimlerdeki yaylaları ve serin su vadileriyle ziyaretçilerine derin bir tarih ve doğa mozaiği sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Alanya Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Denizden yüzlerce metre yükseklikteki yarımada üzerinde yükselen, Selçuklu Sultanı I. Alâeddin Keykubad döneminde tahkim edilen anıtsal kale kompleksi; iç kale, sarnıçlar ve kenti kuşatan çift sıra surlarıyla dönemin askeri mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Alanya Kalesi",
+      "wikidata_qid": "Q163901"
+    },
+    {
+      "ad": "Kızılkule",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Limanı korumak amacıyla 13. yüzyılda inşa edilen sekizgen planlı kule, kızıl tuğla örgüsü ve abidevi yapısıyla Alanya'nın simgelerindendir. Yapı zemininden seyir katına kadar uzanan mimarisiyle Akdeniz savunma sanatının başyapıtlarındandır.",
+      "gorsel_arama_terimi": "Kızıl Kule Alanya",
+      "wikidata_qid": "Q2069151"
+    },
+    {
+      "ad": "Alanya Tersanesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçukluların Akdeniz'deki ilk tersanesi olan beş kemerli gözden oluşan deniz yapısı, Selçuklu Sultanlığı'nın 'iki denizin sultanı' unvanını simgeler. Kemerli tonozları doğrudan deniz suyuna açılan yapı günümüzde denizcilik mirasını aktarır.",
+      "gorsel_arama_terimi": "Alanya Tersanesi",
+      "wikidata_qid": "Q12808381"
+    },
+    {
+      "ad": "Damlataş Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kalenin batı yamacında tesadüfen keşfedilen sarkıt ve dikitlerle bezeli karstik mağara, binlerce yıllık çökelme süreçlerinin oluşturduğu jeolojik şekilleri ve kendine özgü mikroklimasıyla tanınır.",
+      "gorsel_arama_terimi": "Damlataş Mağarası",
+      "wikidata_qid": "Q3622437"
+    },
+    {
+      "ad": "Dim Çayı ve Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toroslar'dan doğup denize dökülen nehir vadisi serin mikroiklimi ve zengin orman dokusuyla dikkat çekerken, vadinin yamacındaki karstik mağara zengin damlataş oluşumlarıyla doğal bir jeolojik zenginlik oluşturur.",
+      "gorsel_arama_terimi": "Dim Mağarası Alanya",
+      "wikidata_qid": "Q4161746"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gülüklü Çorba",
+      "aciklama": "Özel günlerin vazgeçilmez başlangıcı olan bu çorba, pirinç veya bulgur, nohut, küçük köfteler (gülük) ve limonlu nane aromasıyla hazırlanan yöresel bir lezzettir."
+    },
+    {
+      "ad": "Dikenli Kabak Taraması",
+      "aciklama": "Bölgeye has şayot (dikenli kabak) kullanılarak hazırlanan, sarımsak ve zeytinyağı ile tatlandırılan ferahlatıcı bir Alanya sebze mezesidir."
+    },
+    {
+      "ad": "Öksüz Helvası",
+      "aciklama": "Üzüm pekmezi, un ve tereyağının ağır ateşte kavrulmasıyla pişirilen ve ortasına açılan çukura tereyağı dökülerek servis edilen geleneksel bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbahar dönemi yürüyüş, tarihi surları keşif ve açık hava gezileri için en elverişli iklim koşullarını sunar.",
+    "ulasim_notu": "Antalya kent merkezine D400 karayolu üzerinden düzenli otobüs seferleriyle veya Gazipaşa-Alanya Havalimanı aracılığıyla karayolu üzerinden kolayca erişilebilir.",
+    "kulturel_ipucu": "Tophane ve Ehmedek mevkisindeki geleneksel Alanya evleri ahşap mimarisi ve ipek böcekçiliği geçmişiyle kentin somut olmayan kültürel mirasını yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Alanya Kalesi",
+    "Kızıl Kule Alanya",
+    "Alanya Tersanesi",
+    "Damlataş Mağarası"
+  ]
+}

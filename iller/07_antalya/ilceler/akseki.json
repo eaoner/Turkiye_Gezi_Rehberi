@@ -1,0 +1,64 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Akseki",
+  "ilce_slug": "akseki",
+  "ilce_qid": "Q15989046",
+  "spot": "Batı Toroslar'ın eteklerinde harçsız taş duvar ve ahşap hatıllarla inşa edilen düğmeli evleri ve zengin yayla kültürüyle öne çıkan dağ yerleşimi.",
+  "genel_bakis": "Antalya'nın kuzeydoğusunda, Batı Toroslar kuşağında konumlanan Akseki, köklü geçmişi ve özgün yerel mimarisiyle Akdeniz'in yayla karakterini yansıtır. İlçe merkezinde ve Sarıhacılar başta olmak üzere çevre köylerde yoğunlaşan geleneksel yapılar, yöreye özgü düğmeli ev mimarisinin en yetkin örneklerini barındırır. Taş ve ahşabın harç kullanılmadan birbirine kilitlenmesiyle kurulan bu anıtsal yapılar, zorlu dağ coğrafyasına uyum sağlayan geleneksel yapı bilgisinin günümüze ulaşmış yaşayan temsilcileridir.\n\nİlçe toprakları, karstik kireçtaşı platoları, derin kanyon yarıkları ve zengin sedir ormanlarıyla çevrilidir. Tarihi Roma yollarından biri olan kervan güzergahlarının kesiştiği Akseki, endemik kardelen soğanlarının doğal yetişme alanı olarak önemli bir biyolojik çeşitliliğe de ev sahipliği yapar. Taş döşeli patikaları, asırlık camileri ve dingin dağ atmosferiyle ilçe, kültürel miras ile bozulmamış Akdeniz doğasının dengeli bir birlikteliğini ziyaretçilerine sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sarıhacılar Köyü ve Düğmeli Evler",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Harç kullanılmadan sedir ve ardıç hatıllarla örülen geleneksel düğmeli ev mimarisinin korunduğu köy, tarihi kervan yolu üzerindeki taş döşeli sokakları ve özgün ahşap oymacılığı örnekleriyle açık hava müzesi niteliğindedir.",
+      "gorsel_arama_terimi": "Sarıhacılar düğmeli evler Akseki",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarıhacılar Tarihi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Köy merkezinde yer alan tarihi ibadethane, ahşap tavan işçiliği, kök boyalı süslemeleri ve asırlık kervan yollarından kalma tarihi sancağıyla Toroslar'daki geleneksel ahşap cami mimarisini belgeler.",
+      "gorsel_arama_terimi": "Sarıhacılar Camii Akseki",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göktepe Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toros Dağları'nın yüksek platolarında uzanan yayla, karstik çöküntü gölleri, zengin kır çiçekleri, kardelen popülasyonları ve asırlık Yörük yaylacılık geleneğinin sürdüğü açık alanlarıyla tanınır.",
+      "gorsel_arama_terimi": "Akseki Göktepe Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çimi Vadisi ve Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sarp kayalık yamaçları, sedir ormanları ve kardelen florasıyla çevrili vadi, doğal yürüyüş rotaları ve karstik jeolojik formasyonlarıyla ilçe coğrafyasının dağlık yapısını sergiler.",
+      "gorsel_arama_terimi": "Akseki Çimi Vadisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akseki Cive Yemeği",
+      "aciklama": "Taze domates, biber, pirinç ve fesleğen yapraklarının zeytinyağında ağır ateşte pişirilmesiyle hazırlanan yöreye has sebze yemeği."
+    },
+    {
+      "ad": "Çimi Tulum Peyniri",
+      "aciklama": "Toros yaylalarında otlayan keçilerin sütünden yapılarak keçi tulumunda mağara ve serin mahzenlerde olgunlaştırılan tuzlu peynir."
+    },
+    {
+      "ad": "Öküz Helvası",
+      "aciklama": "Üzüm pekmezi, un ve tereyağının bakır kazanlarda sürekli kavrulmasıyla kıvam kazanan geleneksel yayla tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ ikliminin yumuşadığı, yaylaların canlandığı ve kardelenlerin açtığı mayıs ile ekim ayları arasındaki dönem gezi için en elverişli zamandır.",
+    "ulasim_notu": "Antalya-Konya karayolu üzerindeki Manavgat ayrımından Toros Dağları'na tırmanan virajlı ve manzaralı asfalt hat üzerinden ilçeye ulaşım sağlanır.",
+    "kulturel_ipucu": "Düğmeli evlerin dış cephesinde dışa taşan ahşap hatıllar, geçmişte yapının dış sıva ve tamiratı sırasında iskele desteği amacıyla bırakılmıştır."
+  },
+  "gorsel_arama_terimleri": [
+    "Akseki düğmeli evler",
+    "Sarıhacılar Akseki",
+    "Akseki Sarıhacılar Camii",
+    "Göktepe Yaylası Akseki"
+  ]
+}

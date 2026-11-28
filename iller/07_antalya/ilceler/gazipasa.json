@@ -1,0 +1,64 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Gazipaşa",
+  "ilce_slug": "gazipasa",
+  "ilce_qid": "Q13640468",
+  "spot": "Akdeniz'in doğu ucunda muz bahçeleri, falezli koyları ve antik Dağlık Kilikya kentleriyle öne çıkan kıyı ilçesi.",
+  "genel_bakis": "Gazipaşa, Antalya'nın en doğusunda, Toros Dağları'nın Akdeniz kıyılarına dik indiği engebeli bir topoğrafyada kuruludur. Dağlık Kilikya bölgesinin batı sınırında yer alan ilçe, antik dönemde Selinus olarak anılmış ve Roma İmparatoru Trajan'ın dönüş yolunda vefat ettiği liman kenti kimliğiyle tarihe geçmiştir. Geniş kıyı şeridi boyunca uzanan muz ve tropikal meyve bahçeleri, kıyı düzlüklerinin tarımsal dokusunu şekillendirir.\n\nİlçenin kıyı hattı, falezlerle çevrili doğal havuzlar ve geniş kumsallarla bezelidir. Koru Sahili'nde deniz suyunun kayaları aşındırmasıyla oluşan doğal taş havuzlar, jeolojik oluşumların kıyıdaki en belirgin örneklerindendir. İç kesimlerde ise derin kanyonlar ve karstik mağaralar yer alır. Gazipaşa, antik çağın liman ve savunma yerleşimleri ile Akdeniz maki florasının iç içe geçtiği sakin bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Selinus Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Hacı Musa Çayı'nın denize döküldüğü burnun sarp kayalıkları üzerinde yükselen antik yerleşimdir. Roma İmparatoru Trajan'ın öldüğü yer olarak bilinen kentte akropol, su kemerleri, agora, anıtsal mezarlar ve Selçuklu döneminde köşk olarak kullanılan Şekerhane Köşkü kalıntıları görülebilir.",
+      "gorsel_arama_terimi": "Selinus Gazipasa",
+      "wikidata_qid": "Q2258284"
+    },
+    {
+      "ad": "Antiocheia ad Cragum Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Güneyköy sınırları içinde, denize dik inen yamaçlar üzerinde kurulmuş Dağlık Kilikya kentidir. Sütunlu caddesi, hamam kompleksi, nekropol alanı ve geometrik desenli taban mozaikleriyle öne çıkar. Antik kentin aşağısında sarp kayalarla çevrili Kral Koyu yer alır.",
+      "gorsel_arama_terimi": "Antiocheia ad Cragum",
+      "wikidata_qid": "Q578278"
+    },
+    {
+      "ad": "Koru Doğal Havuzları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Koru sahilinde deniz suyunun yalıtaşı kayalıklarını aşındırması sonucu kendiliğinden filtrelenen doğal kaya havuzlarıdır. Dalgaların dindiği durgun su yapısı ve basamaklı kayaç katmanlarıyla Akdeniz kıyısında nadir görülen jeolojik bir kıyı oluşumudur.",
+      "gorsel_arama_terimi": "Gazipasa Koru Sahili",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yalan Dünya Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Beyrebucak köyü yakınlarında bulunan karstik mağara, sarkıt, dikit ve sütun oluşumlarıyla kaplı galerilere sahiptir. Dört mevsim sabit kalan hava sıcaklığı ve yüksek nem oranıyla Toroslar'ın altındaki zengin mağara ekosistemini yansıtır.",
+      "gorsel_arama_terimi": "Yalan Dunya Magarasi",
+      "wikidata_qid": "Q17505193"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gazipaşa Muzu ve Tropikal Meyveler",
+      "aciklama": "Mikroklima iklimin hâkim olduğu kıyı vadilerinde yetişen ince kabuklu, aromatik muz ile avokado ve ejder meyvesi yörenin temel tarımsal değerleridir."
+    },
+    {
+      "ad": "Darı Bazlaması",
+      "aciklama": "Mısır ununun sac üzerinde pişirilmesiyle hazırlanan ve geleneksel yayla sofralarında tereyağı ve tulum peyniri eşliğinde tüketilen yerel ekmektir."
+    },
+    {
+      "ad": "Gülüklü Çorba",
+      "aciklama": "İnce pirinç, nohut, tavuk eti ve küçük kıyma köfteleriyle pişirilen, domates ve nane aromalı geleneksel kutlama çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hem antik kent tırmanışları hem de yürüyüş rotaları için en elverişli dönemdir.",
+    "ulasim_notu": "İlçe, Alanya-Mersin D400 karayolu üzerindedir; Gazipaşa-Alanya Havalimanı bölgeye hava yoluyla erişim imkânı sunar.",
+    "kulturel_ipucu": "Dağlık Kilikya kent kalıntılarını ve sarp kıyı burunlarını gezerken engebeli araziler için kaymayan ayakkabılar tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Selinus Gazipasa",
+    "Antiocheia ad Cragum",
+    "Gazipasa Koru Sahili",
+    "Yalan Dunya Magarasi"
+  ]
+}

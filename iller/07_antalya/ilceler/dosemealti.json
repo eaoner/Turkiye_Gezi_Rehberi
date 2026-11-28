@@ -1,0 +1,64 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Döşemealtı",
+  "ilce_slug": "dosemealti",
+  "ilce_qid": "Q49103145",
+  "spot": "Antalya'nın kuzeyinde Toros Dağları'nın eteklerinde uzanan Döşemealtı, Paleolitik çağ kalıntılarından Selçuklu kervansaraylarına ve köklü halı dokuma mirasına ev sahipliği yapar.",
+  "genel_bakis": "Döşemealtı, Antalya kent merkezinin kuzeyinde, Akdeniz kıyı kuşağı ile Göller Yöresi ve İç Anadolu platosu arasındaki geçiş havzasında yer alır. Adını antik çağlardan bu yana kullanılan, taşlarla döşenmiş tarihi kervan yolundan alan ilçe; traverten platosu, verimli ovaları ve Toroslar'dan inen serin havasıyla tanınır. Bölge, binlerce yıllık insanlık tarihinin Akdeniz havzasındaki en erken izlerini barındıran yerleşimlere ve Selçuklu döneminin önemli menzil yapılarına ev sahipliği yapar.\n\nİlçe, somut kültürel mirasın yanı sıra köklü dokumacılık geleneğiyle öne çıkar. Yörede kök boyalı yün ipliklerle el tezgahlarında dokunan geleneksel halılar, geometrik motifleri ve dayanıklı yapılarıyla bilinen önemli bir kültürel simgedir. Döşemealtı ayrıca nar bahçeleri, zeytinlikleri ve tarihi su kaynaklarıyla zengin bir tarım ve doğa dokusunu günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karain Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Deniz seviyesinden yaklaşık 430 metre yükseklikteki Şam Dağı yamaçlarında yer alan mağara, Anadolu'nun en eski Paleolitik yerleşim alanlarından biridir ve insanlık tarihine ışık tutar.",
+      "gorsel_arama_terimi": "Karain Cave",
+      "wikidata_qid": "Q1729352"
+    },
+    {
+      "ad": "Evdir Han",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "I. İzzeddin Keykavus döneminde 13. yüzyılda inşa edilen yapı, Selçuklu kervan yolunun Antalya çıkışındaki ilk menzili olup taç kapısındaki taş işçiliğiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Evdirhan",
+      "wikidata_qid": "Q6078712"
+    },
+    {
+      "ad": "Kırkgöz Han",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "II. Gıyaseddin Keyhüsrev döneminde yaptırılan kervansaray, Kırkgöz su kaynaklarının yanı başında yer alır ve günümüze sağlam ulaşmış Selçuklu taş mimarisi örneklerindendir.",
+      "gorsel_arama_terimi": "Kirkgöz Han",
+      "wikidata_qid": "Q6078725"
+    },
+    {
+      "ad": "Döşeme Yolu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Antik Çağ'da Pamfilya kıyılarını Pisidia yaylalarına bağlayan ve taş döşemeleri günümüze kadar ulaşan tarihi yol, doğa yürüyüşü rotaları üzerinde yer alır.",
+      "gorsel_arama_terimi": "Döşemealtı antik döşeme yolu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Döşemealtı Narı",
+      "aciklama": "İlçenin mikroklimal ikliminde yetişen, iri taneli, tatlı ve sulu yapısıyla tanınan tescilli bir meyvedir."
+    },
+    {
+      "ad": "Tahinli Antalya Piyazı",
+      "aciklama": "Haşlanmış kuru fasulyenin tarator sosu, tahin, limon ve sarımsakla harmanlanmasıyla hazırlanan geleneksel meze."
+    },
+    {
+      "ad": "Hibeş",
+      "aciklama": "Tahin, limon suyu, sarımsak, kimyon ve kırmızı toz biberin yoğun kıvamda yoğrulmasıyla yapılan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, Toroslar eteğindeki mağaraları ve açık hava kalıntılarını gezmek için en elverişli dönemdir.",
+    "ulasim_notu": "Antalya il merkezinden Burdur-Burdur yönüne giden D650 kara yolu ve düzenli ilçe toplu taşıma seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Yörede dokunan el emeği kök boyalı halıların desenleri, Yörük kültürünün simgelerini ve geleneksel motiflerini yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Karain Cave",
+    "Evdirhan",
+    "Kirkgöz Han",
+    "Döşemealtı halısı"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Elmalı",
+  "ilce_slug": "elmali",
+  "ilce_qid": "Q49103271",
+  "spot": "Batı Toroslar'ın yüksek platosunda konumlanan Elmalı, Osmanlı klasik mimarisinin anıtsal örnekleri, geleneksel ahşap konakları ve binlerce yıllık Likya yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Antalya'nın güneybatı kesiminde, Beydağları'nın ardında yükselen geniş bir plato üzerinde yer alan Elmalı, tarih boyunca Likya, Roma, Selçuklu ve Osmanlı medeniyetlerinin kesişim noktası olmuştur. Akdeniz kıyılarından iç kesimlere uzanan ticaret yollarının kavşağında kurulmuş ilçe, sedir ormanları ve zengin tarım arazileriyle çevrilidir. Likya Dağlık Bölgesi'nin kadim yerleşimlerinden biri kabul edilen coğrafya, yüzyıllar boyunca bölgenin dini ve idari merkezlerinden biri olarak gelişimini sürdürmüştür.\n\nİlçenin kentsel dokusu, geleneksel Türk sivil mimarisini yansıtan ahşap karkaslı konaklar, dar sokaklar ve Osmanlı dönemi anıtsal yapılarıyla şekillenmiştir. Başta Mimar Sinan ekolünün nadide eserlerinden Ömer Paşa Camii olmak üzere pek çok tarihi cami, medrese ve türbe yerleşimin siluetini oluşturur. Tarihi Çarşı çevresinde korunan doku, zengin yayla tarımı ve kültürel mirasla birleşerek Elmalı'yı Antalya'nın yayla kimliğini en belirgin taşıyan odak noktalarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ömer Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "17. yüzyıl başında Ketenci Ömer Paşa tarafından inşa ettirilen külliye, tek kubbeli klasik Osmanlı mimarisinin Antalya yöresindeki en abidevi örneğidir. Kesme taş işçiliği ve dönemin kalem işleriyle süslü kubbe kasnağı dikkat çeker.",
+      "gorsel_arama_terimi": "Elmalı Ömer Paşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Elmalı Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Bölgedeki höyük ve tümülüs kazılarında gün ışığına çıkarılan Kalkolitik Çağ'dan Roma dönemine uzanan buluntuların sergilendiği müze, zengin sikke koleksiyonu ve mezar stelleriyle Likya yayla arkeolojisine ışık tutar.",
+      "gorsel_arama_terimi": "Elmalı Müzesi Antalya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Elmalı Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Taş zemin üzerine ahşap karkas ve kerpiç dolgulu geleneksel konaklar, çıkmaları ve geniş saçaklarıyla Osmanlı dönemi yayla mimarisinin özgün yerleşim planını korur.",
+      "gorsel_arama_terimi": "Tarihi Elmalı Evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sedir Ormanları ve Çığlıkara Tabiatı Koruma Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Anadolu lübnan sedirinin saf ormanlar oluşturduğu en önemli sahalardan biri olan bölge, anıt ağaçları, karstik kireçtaşı morfolojisi ve endemik yayla bitki örtüsüyle biyolojik açıdan büyük öneme sahiptir.",
+      "gorsel_arama_terimi": "Çığlıkara sedir ormanı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Elmalı Leblebisi",
+      "aciklama": "Yüzyıllardır geleneksel fırınlarda odun ateşinde nohutun kavrulmasıyla üretilen, gevrekliği ve aromasıyla ünlü yerel ürün."
+    },
+    {
+      "ad": "Yayla Helvası",
+      "aciklama": "Tahin, un ve şekerin özel kazanlarda uzun süre dövülerek pişirilmesiyle hazırlanan geleneksel tatlı."
+    },
+    {
+      "ad": "Elmalı Elması ve Pekmezi",
+      "aciklama": "Yüksek rakımlı plato bahçelerinde yetişen aromatik elmalardan geleneksel yöntemlerle kaynatılan yoğun kıvamlı pekmez."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, yüksek rakımın serin ve açık havası eşliğinde yürüyüşler için en elverişli dönemdir.",
+    "ulasim_notu": "Antalya kent merkezinden ve Korkuteli yönünden dağ yolları ve asfalt kara yolu bağlantısıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi çarşı bölgesindeki bakırcılık ve leblebicilik geleneğini inceleyebilir, tarihi camilerin ahşap kapı oymalarını yakından görebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Elmalı Ömer Paşa Camii",
+    "Tarihi Elmalı Evleri",
+    "Çığlıkara sedir ormanı",
+    "Elmalı Müzesi"
+  ]
+}

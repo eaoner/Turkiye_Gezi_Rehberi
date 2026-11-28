@@ -1,0 +1,56 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Kepez",
+  "ilce_slug": "kepez",
+  "ilce_qid": "Q727065",
+  "spot": "Antalya havzasının kuzey eşiğinde yer alan Kepez, kentin simgelerinden Düden Şelalesi'nin doğduğu kaynaklara, zengin koruluklara ve çağdaş kültür alanlarına ev sahipliği yapar.",
+  "genel_bakis": "Antalya kent merkezinin kuzey kesimini kaplayan Kepez, Toros Dağları'nın eteklerinden Akdeniz kıyı düzlüğüne uzanan traverten basamakları üzerinde konumlanır. Karstik su kaynaklarının yüzeye çıktığı vadi tabanları ve çam ormanlarıyla kaplı tepeler, ilçenin doğal omurgasını meydana getirir. Hızlı kentsel dönüşümle birlikte geniş parklar, rekreasyon alanları ve kültür merkezleri ilçenin sosyal yaşamında belirleyici hale gelmiştir.\n\nİlçenin en tanınmış coğrafi zenginliği, yeraltı karstik sistemlerinden beslenerek sarp traverten kayalıklarından dökülen Yukarı Düden Şelalesi'dir. Yüzyıllardır devam eden traverten oluşumları ve suyun şekillendirdiği kanyonlar, Kepez'i hem tarihsel doğal peyzajın hem de modern kentsel dinlenmenin kesişim noktası yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yukarı Düden Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kırkgöz ve Pınarbaşı karstik kaynaklarının birleşmesiyle beslenen şelale, yaklaşık yirmi metre yükseklikten derin bir traverten havuzuna dökülür. Suyun döküldüğü kaya yüzeyinin arkasında uzanan doğal mağara galerisi, karstik oluşumları yakından inceleme olanağı tanır.",
+      "gorsel_arama_terimi": "Düden Şelalesi Kepez Antalya",
+      "wikidata_qid": "Q17478028"
+    },
+    {
+      "ad": "DokumaPark",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Cumhuriyet dönemi sanayi mirasının simgelerinden olan eski Antalya Dokuma Fabrikası yerleşkesi, müzeler, sergi salonları, bilim merkezi ve geniş korulukların yer aldığı bir kültür parkına dönüştürülmüştür.",
+      "gorsel_arama_terimi": "DokumaPark Kepez Antalya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kent Ormanı ve Seyir Terası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Antalya Körfezi ve Toroslar'ı kuşbakışı gören tepede yer alan geniş çam ormanı, yürüyüş yolları ve kentin tamamını panoramik açıdan izleme olanağı sunan açık alanlarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Kepez Kent Ormanı Antalya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tahinli Antalya Piyazı",
+      "aciklama": "Haşlanmış Çandır fasulyesinin tarator sosu, tahin, limon suyu, sarımsak, sirke ve zeytinyağı ile harmanlanmasıyla hazırlanan tescilli bir yöresel yemektir."
+    },
+    {
+      "ad": "Hibeş",
+      "aciklama": "Tahin, taze sıkılmış limon suyu, sarımsak, kimyon ve kırmızı toz biberin koyu bir kıvam alana dek karıştırılmasıyla hazırlanan Akdeniz mezesidir."
+    },
+    {
+      "ad": "Tahinli Kabak Tatlısı",
+      "aciklama": "Fırında veya tencerede şerbetle ağır ağır pişirilen bal kabağının üzerine yoğun tahin gezdirilip iri dövülmüş ceviz içi serpilerek servis edilir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hem açık hava parkları hem de şelale çevresindeki doğal yürüyüş rotaları için en elverişli dönemdir.",
+    "ulasim_notu": "İlçe merkezine ve şelale çevresine Antalya şehir içi tramvay (Antray) hatları ve belediye otobüs seferleri ile kolayca ulaşım sağlanır.",
+    "kulturel_ipucu": "Düden Şelalesi'nin ardındaki karstik galeride yürürken kayaların nemli ve kaygan yapısı nedeniyle dikkatli adımlar atılması önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Duden Waterfalls Antalya",
+    "Yukari Duden Selalesi",
+    "DokumaPark Antalya"
+  ]
+}

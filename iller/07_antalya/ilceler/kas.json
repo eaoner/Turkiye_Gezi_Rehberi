@@ -1,0 +1,71 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Kaş",
+  "ilce_slug": "kas",
+  "ilce_qid": "Q2413977",
+  "spot": "Likya medeniyetinin dağ ve denizle kesiştiği antik kentleri, anıtsal lahitleri ve zengin su altı coğrafyasıyla Akdeniz kıyısında köklü bir yerleşim merkezidir.",
+  "genel_bakis": "Antik Çağ'da Antiphellos adıyla anılan Kaş, Likya Yarımadası'nın güneybatı ucunda, sarp kireçtaşı yamaçlar ile Akdeniz arasına kurulmuş kadim bir liman kentidir. Tarih boyunca Likya Birliği'nin önemli deniz ticaret merkezlerinden biri olmuş, Phellos kentinin limanı olarak gelişerek Roma ve Bizans dönemlerinde anıtsal yapılarla donatılmıştır. Kent merkezine serpiştirilmiş kaya mezarları, akropol surları ve dönemin taş işçiliğini yansıtan Aslanlı Lahit gibi anıtlar, geçmişin izlerini günümüze ulaştırmaktadır.\n\nİlçe coğrafyası, girintili çıkıntılı koyları, Akdeniz flora ve faunasını barındıran kıyı şeridi ve hemen gerisinde yükselen Teke Platosu ile belirginleşir. Kıyı boyunca uzanan Kekova bölgesindeki batık mimari kalıntılar, binlerce yıllık tektonik hareketlerin denizle buluştuğu özgün bir arkeolojik peyzaj oluşturur. Kaş, aynı zamanda zengin su altı ekosistemi, mağaraları ve Likya Yolu güzergahındaki patikalarıyla doğa ve kültürün iç içe geçtiği bir Akdeniz merkezidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Antiphellos Antik Tiyatrosu",
+      "kategori": "Antik Kent",
+      "aciklama": "MÖ 1. yüzyıla tarihlenen ve denize dönük inşa edilen yaklaşık dört bin kişilik antik tiyatro, kentin en iyi korunmuş anıtlarındandır. Akdeniz manzarasına hakim konumu ve yamaca yaslanan taş basamaklarıyla klasik Likya mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Antiphellos theatre Kas",
+      "wikidata_qid": "Q12808488"
+    },
+    {
+      "ad": "Ksanthos Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "UNESCO Dünya Mirası Listesi'nde yer alan Ksanthos, Likya Birliği'nin idari başkentidir. Kınık yakınlarında bulunan kent, Harpy Anıtı, kabartmalı dikme mezarları, tiyatrosu ve agorasıyla Likya geleneksel ölü gömme kültürünün görkemli örneklerini barındırır.",
+      "gorsel_arama_terimi": "Xanthos Lycia",
+      "wikidata_qid": "Q188611"
+    },
+    {
+      "ad": "Patara Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Likya Birliği'nin oy hakkına sahip üç başkentinden biri olan liman kentinde meclis binası (Bouleuterion), deniz feneri, zafer takı ve antik tiyatro yer alır. Geniş kumulları ve antik limanıyla Akdeniz arkeolojisinin ana duraklarındandır.",
+      "gorsel_arama_terimi": "Patara archaeological site",
+      "wikidata_qid": "Q748530"
+    },
+    {
+      "ad": "Kekova Batık Şehir",
+      "kategori": "Antik Kent",
+      "aciklama": "MS 2. yüzyıldaki depremlerle sular altında kalan antik yerleşim, deniz içindeki merdivenleri, rıhtım kalıntılarını ve taş ev temellerini korumaktadır. Bölge, Sit Alanı statüsünde korunmakta ve deniz rotalarıyla gözlemlenebilmektedir.",
+      "gorsel_arama_terimi": "Kekova sunken city",
+      "wikidata_qid": "Q607421"
+    },
+    {
+      "ad": "Aslanlı Lahit (Kral Mezarı)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve MÖ 4. yüzyıla tarihlenen anıtsal Likya lahdi, üzerindeki aslan başı kabartmaları ve sekiz satırlık Likya yazıtıyla dönemin taş oymacılığını yansıtan simgesel bir eserdir.",
+      "gorsel_arama_terimi": "Lycian sarcophagus Kas",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tahinli Antalya Piyazı",
+      "aciklama": "Haşlanmış Çandır fasulyesinin tarator sosu (tahin, sarımsak, limon suyu ve sirke), zeytinyağı, haşlanmış yumurta ve maydanoz ile harmanlanmasıyla hazırlanan tescilli bir lezzettir."
+    },
+    {
+      "ad": "Hibeş",
+      "aciklama": "Tahin, taze limon suyu, sarımsak, kimyon ve kırmızı pul biberin dövülerek pürüzsüz kıvama getirilmesiyle yapılan geleneksel bir soğuk meze ve sostur."
+    },
+    {
+      "ad": "Turunç Reçeli",
+      "aciklama": "Bölgede yetişen turunç meyvelerinin kabuklarının rendelenip rulo yapıldıktan sonra ipe dizilmesi ve acısının giderilerek şeker şerbetinde kaynatılmasıyla üretilen yöresel reçeldir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, aşırı sıcaklardan kaçınarak açık hava yürüyüşleri, antik kent gezileri ve deniz aktiviteleri için en elverişli iklim şartlarını sunar.",
+    "ulasim_notu": "Dalaman Havalimanı yaklaşık 150 km, Antalya Havalimanı ise 200 km mesafededir. D400 sahil kara yolu üzerinden düzenli otobüs ve minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Likya Yolu yürüyüş rotasında yer alan antik kentleri gezerken zemin yapısı engebeli ve kayalık olduğundan sert tabanlı yürüyüş ayakkabıları ve güneşten koruyucu giysiler tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Antiphellos theatre Kas",
+    "Patara archaeological site",
+    "Kekova sunken city",
+    "Xanthos Lycia"
+  ]
+}

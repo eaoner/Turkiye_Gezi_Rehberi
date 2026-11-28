@@ -1,0 +1,64 @@
+{
+  "plaka": "07",
+  "il_adi": "Antalya",
+  "ilce_adi": "Kumluca",
+  "ilce_slug": "kumluca",
+  "ilce_qid": "Q1954421",
+  "spot": "Akdeniz kıyısında verimli Alakır Vadisi ile Beydağları'nın kesişiminde yer alan Kumluca, antik Likya limanları, sarp pelerin üzerindeki deniz feneri ve zengin narenciye bahçeleriyle öne çıkar.",
+  "genel_bakis": "Kumluca, Antalya Körfezi'nin batısında, Akdeniz'in berrak suları ile Toros Dağları'nın güney yamaçları arasında uzanan verimli bir kıyı ovasında kuruludur. Antik Likya uygarlığının önemli deniz ticareti merkezlerine ev sahipliği yapan coğrafya, Alakır Çayı ve Gavur Deresi'nin alüvyonlarıyla beslenen zengin topraklarıyla tarih boyunca kesintisiz bir yerleşim dokusu barındırmıştır. Kıyı hattında sarp burunlar, korunaklı koylar ve çam ormanlarıyla çevrili vadiler ilçenin karakteristik topoğrafyasını meydana getirir.\n\nİlçe sınırları içerisinde yer alan Rhodiapolis ve Olympos gibi antik kentler, Likya Birliği'nin kurumsal ve ticari geçmişini günümüze taşır. Likya Yolu'nun zorlu kıyı etaplarından birini oluşturan Gelidonya Feneri ve çevresindeki dik patikalar, bölgenin denizcilik mirası ile Akdeniz coğrafyasını bütünleştirir. Tarımsal üretimin kıyı kültürüyle harmanlandığı Kumluca, doğa yürüyüşü ve arkeoloji odaklı rotalar için dengeli bir durak niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Rhodiapolis Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Sarıcasu Köyü yakınlarındaki tepede yer alan kent, Rodoslular tarafından kurulmuştur. Ünlü hayırsever Opramoas'ın anıtı, tiyatrosu, tapınak kalıntıları ve sarnıçlarıyla Likya Birliği'nin önemli merkezlerindendir.",
+      "gorsel_arama_terimi": "Rhodiapolis",
+      "wikidata_qid": "Q942637"
+    },
+    {
+      "ad": "Gelidonya Feneri ve Taşlık Burnu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Taşlık Burnu üzerinde 1936 yılında inşa edilen deniz feneri, Türkiye kıyılarının en yüksek fenerlerindendir. Beş Adalar manzarasına hakim sarp kayalıklarda Likya Yolu yürüyüşçülerinin önemli duraklarındandır.",
+      "gorsel_arama_terimi": "Cape Gelidonya lighthouse",
+      "wikidata_qid": "Q1525287"
+    },
+    {
+      "ad": "Olympos Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Akçay Deresi'nin denize döküldüğü vadide kurulu antik liman kenti, Helenistik ve Roma dönemlerine ait tiyatro, bazilika, anıt mezarlar ve kıyı surlarıyla defne ormanları arasında uzanır.",
+      "gorsel_arama_terimi": "Olympus Lycia",
+      "wikidata_qid": "Q1141071"
+    },
+    {
+      "ad": "Adrasan Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanlarıyla çevrili iki kilometrelik kumsalı ve sığ deniziyle bilinen doğal korunaklı koy, antik çağlardan bu yana denizciler için tabii bir sığınak işlevi görmüştür.",
+      "gorsel_arama_terimi": "Adrasan Bay",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tahinli Antalya Piyazı",
+      "aciklama": "Haşlanmış Çandır fasulyesinin tarator sosu, tahin, limon ve sarımsakla harmanlanmasıyla hazırlanan tescilli yöresel lezzet."
+    },
+    {
+      "ad": "Turunç Reçeli",
+      "aciklama": "Bölgede bolca yetişen yerel turunç kabuklarının kıvrılarak ipe dizilmesi ve şerbetle kaynatılmasıyla üretilen geleneksel narenciye tatlısı."
+    },
+    {
+      "ad": "Hibeş",
+      "aciklama": "Tahin, limon suyu, sarımsak, kimyon ve kırmızı toz biberin yoğun kıvamda yoğrulmasıyla hazırlanan meze."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, yüksek yaz sıcaklıklarından kaçınarak antik kentleri ve doğa parkurlarını gezmek için en elverişli dönemdir.",
+    "ulasim_notu": "Antalya il merkezine yaklaşık 95 kilometre uzaklıktaki ilçeye D400 karayolu üzerinden düzenli otobüs ve minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağlık parkurlarda ve Gelidonya Feneri yürüyüşünde engebeli kayalık zemin nedeniyle boğazlı doğa yürüyüşü ayakkabısı tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Rhodiapolis",
+    "Cape Gelidonya lighthouse",
+    "Olympus Lycia",
+    "Adrasan Bay"
+  ]
+}

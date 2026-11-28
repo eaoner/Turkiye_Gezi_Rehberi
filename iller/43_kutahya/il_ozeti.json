@@ -1,0 +1,85 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "il_slug": "kutahya",
+  "il_qid": "Q126874",
+  "bolge": "Ege",
+  "kapak_baslik": "Çininin, Zaferin ve Kadim Frig Vadilerinin Başkenti",
+  "kapak_alt_baslik": "Aizanoi'nin anıtsal sütunlarından Germiyan konaklarına, bin yıllık seramik geleneğinden Domaniç ormanlarına uzanan kültür rotası.",
+  "kapak_gorsel_sorgulari": [
+    "Aizanoi Zeus Temple Kutahya",
+    "Kutahya Castle",
+    "Kutahya Cinili Mosque",
+    "Dumlupinar Monument Kutahya"
+  ],
+  "editoryal_giris": "İç Batı Anadolu'nun kadim kavşak noktasında yükselen Kütahya, binlerce yıllık seramik mirası ve zengin tarihi dokusuyla Ege havzasının en köklü kültür duraklarından biridir. Friglerden Romalılara, Germiyanoğullarından Osmanlıya uzanan kesintisiz yerleşim geçmişi, kentin mimarisinden zanaat kültürüne kadar her köşesinde kendini hissettirir. Çavdarhisar ovasında göğe yükselen Aizanoi Zeus Tapınağı ile dünyanın ilk borsa yapılarından biri sayılan Macellum, Roma döneminin ihtişamını günümüze taşırken; sarp kayalıklar üzerine kurulu Kütahya Kalesi ve eteklerine dizilen tarihi Germiyan konakları kentin sivil mimari birikimini sergiler. Toprağın ateşte şekil bulduğu çini atölyeleri, yüzyıllardır aktarılan el emeği ve estetik inceliği canlı tutarak kenti bir açık hava müzesine dönüştürür.\n\nKütahya, arkeolojik ve kentsel mirasının ötesinde Dumlupınar Meydan Muharebesi'nin yaşandığı bağımsızlık toprakları ve Domaniç'in gür meşe ve kayın ormanlarıyla çok boyutlu bir gezi rotası sunar. Murat Dağı'nın serin yaylaları ve zengin jeotermal kaynaklar, İç Ege'nin dinlendirici doğasını keşfetmek isteyenler için özgün bir coğrafi zemin oluşturur. Kent merkezindeki müzelerden Frig Vadisi'nin tüf kayalara oyulmuş sığınak ve şapellerine uzanan geniş coğrafyada; taş, çini ve ahşabın uyumu ziyaretçilere derinlikli bir Anadolu yolculuğu vadediyor.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Batı Anadolu eşiğinde yer alan ilde İç Anadolu karasallığı ile Ege iklimi arasında geçiş özellikleri görülür; kışlar soğuk ve yağışlı, yazlar kurak geçer.",
+    "en_iyi_mevsim": "Tarihi ören yerleri, kent merkezi ve doğa yürüyüşleri için en elverişli dönem mayıs ile ekim ayları arasıdır.",
+    "ulasim_mantigi": "İç Anadolu ve Marmara'yı Ege'ye bağlayan kara ve demiryolu hatları üzerinde yer alır; Zafer Havalimanı bölgeye hava yolu bağlantısı sağlar.",
+    "one_cikan_kimlik": [
+      "Geleneksel Çini ve Seramik Sanatı",
+      "Aizanoi Antik Kenti ve Roma Mirası",
+      "Frig Vadisi Kaya Yerleşimleri",
+      "Milli Mücadele ve Zafer Tarihi"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Çini Mirası",
+      "duraklar": [
+        "Kütahya Kalesi",
+        "Kütahya Ulu Camii",
+        "Dönenler Mevlevihanesi",
+        "Germiyan Sokağı",
+        "Macar Evi Müzesi"
+      ],
+      "aciklama": "Güne sarp tepede yer alan Kütahya Kalesi'nden kenti panoramik olarak izleyerek başlayın. Ardından Yıldırım Bayezid döneminden kalan Ulu Camii ve Dönenler Mevlevihanesi'ni ziyaret edin. Ahşap konaklarıyla ünlü restore edilmiş Germiyan Sokağı'nda yürüyüş yaparak Lajos Kossuth'un kaldığı tarihi Macar Evi'ni inceleyin."
+    },
+    {
+      "gun": 2,
+      "baslik": "Aizanoi ve Antik Çağ İzleri",
+      "duraklar": [
+        "Aizanoi Zeus Tapınağı",
+        "Aizanoi Stadyum ve Tiyatro Kompleksi",
+        "Aizanoi Macellum",
+        "Çinili Camii"
+      ],
+      "aciklama": "Çavdarhisar ilçesine geçerek Anadolu'nun en iyi korunmuş Roma tapınaklarından biri olan Aizanoi Zeus Tapınağı'nı, bitişik nizam stadyum-tiyatro yapısını ve antik dönemin gıda borsası olan Macellum'u gezin. Öğleden sonra merkeze dönüp mavi tonlu dış cephe çinileriyle ünlü Çinili Camii'yi görün."
+    },
+    {
+      "gun": 3,
+      "baslik": "Milli Mücadele ve Frig Vadisi",
+      "duraklar": [
+        "Dumlupınar Şehitliği ve Müzesi",
+        "Frig Vadisi Kaya Yerleşimleri",
+        "Domaniç Ormanları"
+      ],
+      "aciklama": "Günün ilk bölümünü Başkomutan Meydan Muharebesi'nin anısına kurulan Dumlupınar Şehitliği ve Müzesi'ne ayırarak kurtuluş tarihine tanıklık edin. Ardından tüf kayalıklara oyulmuş Frig kaya mezarlarını ve yerleşimlerini keşfedip, yolculuğu Domaniç ormanlarının serin doğasında tamamlayın."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Cimcik Aşı",
+      "aciklama": "İnce açılan hamurun küçük kareler halinde kesilip ortasından sıkılmasıyla hazırlanan, haşlandıktan sonra sarımsaklı yoğurt ve tereyağlı sosla sunulan geleneksel bir mantı türüdür."
+    },
+    {
+      "ad": "Sıkıcık Çorbası",
+      "aciklama": "İnce bulgur, un ve baharat karışımından minik köfteler yuvarlanarak et suyu veya yoğurtlu terbiyede pişirilen, üzerine nane ve kırmızı biberli yağ gezdirilen doyurucu bir yöre çorbasıdır."
+    },
+    {
+      "ad": "Sini Mantısı",
+      "aciklama": "Kıymalı iç harçla kapatılan hamurların tepsiye dizilip fırınlandıktan sonra et suyuyla yumuşatılması ve yoğurt sosuyla buluşturulması esasına dayanan bir fırın yemeğidir."
+    },
+    {
+      "ad": "Ispanaklı Şibit",
+      "aciklama": "Elde açılan yufka hamurunun ıspanak ve çökelek harcıyla doldurulup sac üzerinde pişirilmesiyle yapılan yöresel bir hamur işidir."
+    },
+    {
+      "ad": "Tavşanlı Leblebisi",
+      "aciklama": "Özel fırınlarda odun ateşinde defalarca kavrularak hazırlanan, çıtırlığı ve lezzetiyle coğrafi işaret tescili bulunan geleneksel bir nohut kavurmasıdır."
+    }
+  ],
+  "editoryal_not": "Kütahya gezinizi planlarken Aizanoi Antik Kenti'nin geniş açık alanlarını rahat gezebilmek adına yürüyüş ayakkabısı tercih edin; Germiyan Sokağı'ndaki zanaat atölyelerinde usta ellerin geleneksel fırınlama ve desenleme aşamalarını yakından gözlemleyin."
+}

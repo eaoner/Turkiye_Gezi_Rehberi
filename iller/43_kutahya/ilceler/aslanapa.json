@@ -1,0 +1,56 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Aslanapa",
+  "ilce_slug": "aslanapa",
+  "ilce_qid": "Q2534870",
+  "spot": "İç Batı Anadolu'nun verimli tarım havzasında yer alan Aslanapa, Kalkolitik Çağ'a uzanan köklü höyükleri, baraj kıyısındaki dingin manzaraları ve geleneksel köy dokusuyla sakin bir rota sunar.",
+  "genel_bakis": "Aslanapa, Kütahya il merkezinin güneybatısında, İç Batı Anadolu platosunun dalgalı düzlükleri üzerinde uzanan tarihi bir kırsal yerleşimdir. İlçe toprakları, tarih öncesi devirlerden itibaren kesintisiz yerleşim izleri barındıran stratejik bir tarım ve geçiş havzası niteliği taşır. Yüzey araştırmalarıyla Kalkolitik Çağ ve Erken Tunç Çağı katmanları tespit edilen höyükler, bölgenin binlerce yıllık geçmişini ortaya koymaktadır. Selçuklu ve Osmanlı dönemlerinde de kırsal niteliğini ve geleneksel üretim biçimlerini koruyan yöre, sakin yapısını günümüze kadar sürdürmüştür.\n\nİlçenin coğrafi karakterini geniş tarım arazileri, yaylalar ve yöreye hayat veren akarsular belirler. Kureyşler Barajı ve çevresindeki sulak alanlar, hem tarımsal verimliliği desteklemekte hem de bozkır peyzajı içinde dingin su manzaraları oluşturmaktadır. Tipik karasal iklim koşullarının hüküm sürdüğü Aslanapa'da, geleneksel taş ve ahşap karkas mimariye sahip köy camileri, asırlık yaşam tarzını ve kırsal mimari mirası sessizce yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kureyşler Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kureyşler Çayı üzerinde sulama amacıyla inşa edilen baraj, çevresini saran sakin tepeler ve su yüzeyinden yükselen eski köy kalıntılarıyla dikkat çeken bir duraktır. Baraj kıyısı, olta balıkçılığı ve doğa yürüyüşü için dingin bir çevre sunar.",
+      "gorsel_arama_terimi": "Kureyşler Barajı Aslanapa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aslanapa Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezinin güneyinde konumlanan ve tescilli arkeolojik sit alanı olan höyük, yüzey araştırmalarında saptanan Erken Kalkolitik ve Tunç Çağı buluntularıyla yörenin binlerce yıllık yerleşim tarihine ışık tutar.",
+      "gorsel_arama_terimi": "Aslanapa Höyüğü Kütahya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Yalnızsaray Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yalnızsaray köyünde yer alan ve 19. yüzyıl geleneksel kırsal mimarisini yansıtan cami, kesme taş duvarları ve ahşap işçiliğiyle dikkat çeker. Kapsamlı restorasyon çalışmalarının ardından kültürel kimliğini korumaya devam etmektedir.",
+      "gorsel_arama_terimi": "Yalnızsaray Camii Aslanapa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkıcık Çorbası",
+      "aciklama": "İnce bulgur, tarhana ve un ile yoğrulan minik hamur köftelerinin salçalı ve naneli suda pişirilmesiyle hazırlanan, sarımsaklı yoğurt eşliğinde sunulan doyurucu yöresel çorbadır."
+    },
+    {
+      "ad": "Cimcik Aşı",
+      "aciklama": "Açılan sert mantı hamurunun küçük kareler halinde kesilip ortasından sıkıştırılarak fiyonk biçimi verilmesiyle yapılan, sarımsaklı yoğurt ve kızdırılmış tereyağıyla servis edilen geleneksel yemektir."
+    },
+    {
+      "ad": "Kızılcık Tarhanası",
+      "aciklama": "Olgun yabani kızılcık meyvelerinin un ile yoğrulup kurutulmasıyla elde edilen, kendine has pembe rengi ve ekşimsi aromasıyla öne çıkan şifalı kış çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başları; bozkırın yeşerdiği veya hasat döneminin sarı tonlarının izlendiği ılıman aylar ziyaret için en uygun dönemdir.",
+    "ulasim_notu": "Kütahya il merkezine yaklaşık 40 kilometre mesafede bulunan ilçeye kara yolu üzerinden düzenli minibüs seferleri ve özel araçla kolayca ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin köylerinde yüzyıllardır sürdürülen imece geleneği ve açık hava köy fırınlarında pişirilen ev ekmeği kültürü yerel yaşamın merkezindedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kureyşler Barajı Aslanapa",
+    "Aslanapa Höyüğü",
+    "Yalnızsaray Camii Aslanapa"
+  ]
+}

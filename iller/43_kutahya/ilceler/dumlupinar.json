@@ -1,0 +1,52 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Dumlupınar",
+  "ilce_slug": "dumlupinar",
+  "ilce_qid": "Q2421723",
+  "spot": "Kurtuluş Savaşı'nın dönüm noktası Başkomutan Meydan Muharebesi'nin gerçekleştiği, anıtları ve şehitlikleriyle öne çıkan tarihi ilçe.",
+  "genel_bakis": "Kütahya'nın güneybatısında yer alan Dumlupınar, Türkiye Cumhuriyeti'nin kuruluş sürecindeki en kritik askeri harekatlardan biri olan Başkomutan Meydan Muharebesi'ne sahne olmuş simge bir yerleşimdir. İlçe toprakları, 30 Ağustos 1922 tarihinde zafere ulaşılan tarihi muharebe alanlarının ve şehitliklerin merkezini oluşturur. Tarih boyunca batı Anadolu geçiş yollarında stratejik bir mevkide bulunan ilçe, günümüzde bu tarihi mirası koruyan anıtsal yapılarıyla tanınır.\n\nİlçenin genel dokusu, açık hava müzesi niteliğindeki geniş anıt alanları, müzeler ve şehitliklerle şekillenmiştir. Başkomutan Tarihi Millî Parkı sınırları içinde kalan Dumlupınar Şehitliği ve Kurtuluş Savaşı Müzesi, milli mücadele döneminin askeri ve insani boyutunu belgeleyen temel duraklar arasındadır. Bozkır platosunun sade doğasıyla bütünleşen bu anıtlar, ilçeye sakin ve saygın bir ziyaret ortamı kazandırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dumlupınar Şehitliği",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "30 Ağustos 1922 Başkomutan Meydan Muharebesi'nde hayatını kaybeden askerlerin anısına inşa edilen, anıt rölyefler, sembolik mezar taşları ve anıt figürlerinden oluşan anıtsal komplekstir.",
+      "gorsel_arama_terimi": "Dumlupınar Şehitliği",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dumlupınar Kurtuluş Savaşı Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Milli Mücadele ve Başkomutan Meydan Muharebesi dönemine ait silahlar, haritalar, askeri teçhizatlar ve dönemin fotoğraflarının sergilendiği ilçe merkezindeki resmi müzedir.",
+      "gorsel_arama_terimi": "Dumlupınar Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İlk Hedef Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gazi Mustafa Kemal Paşa'nın 'Ordular, ilk hedefiniz Akdeniz'dir, ileri!' emrini verdiği süreci simgeleyen, ilçe meydanında konumlanan anıtsal yapıdır.",
+      "gorsel_arama_terimi": "Dumlupınar Atatürk Anıtı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkıcık Çorbası",
+      "aciklama": "İnce bulgurun baharatlarla yoğrulup küçük köfteler haline getirilmesi ve yoğurtlu, naneli salçalı sosla pişirilmesiyle hazırlanan geleneksel çorba."
+    },
+    {
+      "ad": "Cimcik Aşı",
+      "aciklama": "Elde açılan hamurun küçük kareler şeklinde kesilip ortasından sıkılmasıyla yapılan, sarımsaklı yoğurt ve tereyağlı sos eşliğinde sunulan yöresel hamur aşı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları açık hava anıt alanlarını gezmek için en elverişli dönemdir; özellikle 30 Ağustos anma günleri tarihi atmosferi yaşamak adına önemlidir.",
+    "ulasim_notu": "Kütahya ve Uşak karayolu bağlantıları üzerinden karayoluyla rahatlıkla ulaşılabilir; ilçe merkezindeki anıt alanlarına yürüyerek veya kısa araç sürüşleriyle erişim mümkündür.",
+    "kulturel_ipucu": "Anıt ve şehitlik alanlarını ziyaret ederken tarihi bilgilendirme panolarının okunması ve askeri coğrafya dağılımının incelenmesi tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Dumlupınar Şehitliği",
+    "Dumlupınar Müzesi",
+    "Dumlupınar Anıtı"
+  ]
+}

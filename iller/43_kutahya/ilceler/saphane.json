@@ -1,0 +1,63 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Şaphane",
+  "ilce_slug": "saphane",
+  "ilce_qid": "Q49110607",
+  "spot": "Şaphane Dağı'nın eteklerinde kurulu ilçe, asırlık ahşap işçiliğine sahip Kocaseyfullah Camii ve antik dönemden miras kalan madencilik geçmişiyle öne çıkar.",
+  "genel_bakis": "Şaphane, Kütahya'nın güneybatısında, adını aldığı heybetli Şaphane Dağı'nın eteklerinde kurulu dağlık ve ormanlık bir yerleşimdir. İlçe adını, antik çağlardan ve Bizans devrinden itibaren işletilen zengin şap madeni yataklarından almıştır. Ortaçağ ve Osmanlı döneminde bölgenin ekonomik yaşamında stratejik bir yer edinen maden sahaları, yerleşimin tarihsel kimliğini şekillendirmiştir. Şaphane, yüksek rakımlı yaylaları, çam ormanlarıyla kaplı yamaçları ve geleneksel Ege-İç Batı Anadolu kırsal dokusunu bir arada barındırır.\n\nİlçe merkezinde yer alan erken Osmanlı dönemi ahşap mimari mirası, geleneksel sokak dokusuyla bütünleşir. Koca Seyfullah Camii gibi taşıyıcı sistemi ardıç ve çam ağaçlarından oluşan kündekâri ve kalem işi süslemeli yapılar, ahşap işçiliğinin bölgedeki en somut örneklerini oluşturur. Zengin tarımsal üretimi, özellikle coğrafi işaret tesciline sahip aromatik Şaphane vişnesi ve geleneksel dağ köyleri, sakin bir kültürel rota arayanlar için özgün bir keşif alanı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Koca Seyfullah Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1490 yılında inşa edilen yapı, Anadolu ahşap hipostil mimarisinin bölgedeki nadide örneklerindendir. Metal çivi kullanılmadan bindirme tekniğiyle dikilen ardıç direkleri, mihrap önü ahşap tavan göbeği ve yapının dengesini kontrol etmek üzere tasarlanan dönen ahşap sütunlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Koca Seyfullah Camii Şaphane",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şaphane Dağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İki bin metreyi aşan yükseltisiyle ilçenin doğal sınırını çizen dağ kütlesi; karaçam, ardıç ormanları ve zengin otsu bitki örtüsüyle kaplıdır. Dağcılık, doğa yürüyüşü ve yayla rotaları açısından İç Batı Anadolu'nun önemli doğal odak noktalarından biridir.",
+      "gorsel_arama_terimi": "Şaphane Dağı Kütahya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Şaphane Maden Alanı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Antik Roma ve Bizans döneminden itibaren tekstil boyamacılığında kullanılan şap cevherinin çıkarıldığı tarihi ocaklar ve maden cürufları, ilçenin adının ve ekonomik geçmişinin kökenini yansıtan endüstriyel arkeoloji izleridir.",
+      "gorsel_arama_terimi": "Şaphane maden ocakları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Şaphane Şadırvanı ve Çarşı Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinde geleneksel taş işçiliğiyle biçimlendirilmiş tarihi şadırvan ve etrafındaki ahşap karkaslı kagir çarşı binaları, geçmişten günümüze korunan küçük ölçekli geleneksel Anadolu ticaret dokusunu sergiler.",
+      "gorsel_arama_terimi": "Şaphane çarşı meydanı Kütahya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şaphane Vişnesi",
+      "aciklama": "Şaphane Dağı'nın eteklerindeki mikroklimal iklim şartlarında yetişen, koyu yakut rengi ve belirgin asiditeye sahip tescilli meyvedir."
+    },
+    {
+      "ad": "Sıkıcık Çorbası",
+      "aciklama": "İnce bulgurun un ve baharatla yoğrulup minik köfteler haline getirilmesi ve yoğurtlu-naneli sos eşliğinde pişirilmesiyle hazırlanan yöresel çorbadır."
+    },
+    {
+      "ad": "Kütahya Cimcik Aşı",
+      "aciklama": "Elde açılan mantı hamurunun fiyonk şeklinde cimciklenerek kaynatılması, sarımsaklı yoğurt ve tereyağlı sosla sunulmasıyla yapılan hamur yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arası dağ yürüyüşleri ve tarihi mekanları keşfetmek için en uygun iklim koşullarını sunar.",
+    "ulasim_notu": "Kütahya merkezden Gediz ve Simav karayolu güzergâhı üzerinden ayrılan il yolu takip edilerek ilçeye kara yoluyla ulaşılır.",
+    "kulturel_ipucu": "Koca Seyfullah Camii içindeki ahşap oyma işçiliklerini ve mihrap yanındaki hareketli denge sütunlarını yakından inceleyin."
+  },
+  "gorsel_arama_terimleri": [
+    "Koca Seyfullah Camii Şaphane",
+    "Şaphane Dağı Kütahya",
+    "Şaphane genel görünüm"
+  ]
+}

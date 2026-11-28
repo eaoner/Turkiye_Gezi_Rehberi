@@ -1,0 +1,64 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Çavdarhisar",
+  "ilce_slug": "cavdarhisar",
+  "ilce_qid": "Q2424690",
+  "spot": "Anadolu'nun en iyi korunmuş Zeus Tapınağı'na ve dünyanın ilk borsa yapısına ev sahipliği yapan kadim Frigya yerleşimi.",
+  "genel_bakis": "Kütahya'nın güneybatısında yer alan Çavdarhisar, kökleri antik çağlara uzanan derin bir tarihi mirası bünyesinde barındırır. İlçe toprakları, Frigya bölgesinin en önemli dini ve idari merkezlerinden biri olan Aizanoi Antik Kenti ile bütünleşmiş durumdadır. Penkalas (Kocaçay) kıyısında kurulan yerleşim, binlerce yıllık mimari anıtları, Roma dönemi köprüleri ve stadyum-tiyatro kompleksiyle geçmişi günümüze taşır.\n\nİç Ege bozkır coğrafyasında tarım ve hayvancılık kültürünü yaşatan ilçe, sakin kırsal dokusunu antik kalıntıların görkemiyle harmanlar. Zeus Tapınağı'nın devasa sütunları ve dünyanın ilk borsa yapısı olarak bilinen macellum kalıntıları, açık hava müzesi niteliğindeki yerleşimin temel odak noktalarını oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aizanoi Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Penkalas Irmağı vadisinde kurulan antik kent, Frigya dönemine uzanan geçmişi ve Roma devrindeki anıtsal imar faaliyetleriyle Anadolu'nun en iyi korunmuş arkeolojik alanları arasında yer alır.",
+      "gorsel_arama_terimi": "Aizanoi",
+      "wikidata_qid": "Q411425"
+    },
+    {
+      "ad": "Aizanoi Zeus Tapınağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İmparator Hadrianus döneminde inşa edilen tapınak, pseudodipteros planı, ayakta kalan sütunları ve tonozlu yeraltı mahzeniyle antik dünyanın en sağlam korunmuş kutsal alanlarındandır.",
+      "gorsel_arama_terimi": "Aizanoi Temple of Zeus",
+      "wikidata_qid": "Q12808383"
+    },
+    {
+      "ad": "Aizanoi Stadyum ve Tiyatro Kompleksi",
+      "kategori": "Antik Kent",
+      "aciklama": "Antik dünyada tiyatro ve stadyumun bitişik nizamda bir arada inşa edildiği nadir mimari düzenlemelerden biri olup görkemli sahne kalıntılarına sahiptir.",
+      "gorsel_arama_terimi": "Aizanoi theatre stadium complex",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aizanoi Roma Binası ve Macellum",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İmparator Diocletianus'un enflasyonla mücadele amacıyla yayımladığı fiyat tespit fermanının taşlara kazındığı alan, tarihin ilk ticaret borsası kabul edilir.",
+      "gorsel_arama_terimi": "Aizanoi macellum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Cimcik Aşı",
+      "aciklama": "Elle sıkılarak küçük fiyonk şekli verilen hamur tanelerinin haşlanıp sarımsaklı yoğurt ve kızdırılmış tereyağı sosuyla buluşturulduğu geleneksel mantı aşı."
+    },
+    {
+      "ad": "Sıkıcık Çorbası",
+      "aciklama": "İnce bulgurun baharat ve salçayla yoğrulup küçük köfteler haline getirilmesiyle pişirilen, nane ve yoğurt sosuyla zenginleştirilen yöresel çorba."
+    },
+    {
+      "ad": "Kızılcık Tarhanası",
+      "aciklama": "Yabani dağ kızılcıklarının ekşi püresiyle unun yoğrulup kurutulmasıyla hazırlanan, kendine has kırmızı rengi ve mayhoş tadıyla öne çıkan şifalı çorba harcı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı, bozkır sıcağına veya kış soğuğuna yakalanmadan açık hava ören yerlerini yürüyerek gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Kütahya merkezden Gediz ve Simav istikametine giden karayolu üzerinden minibüs ve otobüs seferleriyle ilçeye yaklaşık bir saatte ulaşılabilir.",
+    "kulturel_ipucu": "Zeus Tapınağı'nın taş bloklarına kazınmış atlı Frig süvarisi ve savaşçı figürlerini yakından incelemek tarihi katmanları anlamayı kolaylaştırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Aizanoi",
+    "Aizanoi Temple of Zeus",
+    "Aizanoi macellum",
+    "Cavdarhisar"
+  ]
+}

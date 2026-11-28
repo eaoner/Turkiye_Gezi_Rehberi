@@ -1,0 +1,71 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Kütahya (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q1958902",
+  "spot": "Germiyanoğulları Beyliği'ne başkentlik yapmış kadim şehir; çini sanatının incelikleri, hisar kalıntıları ve geleneksel ahşap konaklarıyla zengin bir kültürel birikim sunar.",
+  "genel_bakis": "Kütahya merkez ilçesi, Friglerden Bizans'a, Selçuklulardan Germiyanoğulları ve Osmanlı İmparatorluğu'na uzanan çok katmanlı bir yerleşim tarihine sahiptir. Yüksek tepeye kurulan Kütahya Kalesi kenti çevrelerken, eteklerinde gelişen geleneksel mahalleler Osmanlı dönemi sivil mimarisinin özgün örneklerini korur. Kent kimliğinin en belirleyici unsurlarından biri olan çinicilik sanatı, yüzyıllar boyunca zanaatkâr ocaklarında gelişerek sokak çeşmelerinden cami cephelerine kadar kentsel dokunun ayrılmaz bir parçası haline gelmiştir.\n\nİlçe merkezinde yer alan tarihi Germiyan Sokağı, restore edilmiş ahşap konaklarıyla eski Türk kenti yaşantısını günümüze taşır. Dönenler Mevlevihanesi ve Yıldırım Bayezid döneminden miras kalan Ulu Cami, Anadolu tasavvuf ve ibadet mimarisinin dingin atmosferini hissettirir. Zengin seramik ve çini işçiliğiyle donatılmış Çinili Cami ile Macar bağımsızlık mücadelesi önderi Lajos Kossuth'un kaldığı tarihi konak, kentin evrensel tarih ve sanat mirasındaki seçkin yerini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kütahya Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yüksek bir tepe üzerine kurulan ve Bizans, Selçuklu, Germiyanoğlu ile Osmanlı dönemlerinde onarılarak kullanılan kale, iç, orta ve aşağı hisar bölümlerinden meydana gelir. Surlardan kentin panoramik manzarası izlenebilir.",
+      "gorsel_arama_terimi": "Kütahya Kalesi",
+      "wikidata_qid": "Q6077598"
+    },
+    {
+      "ad": "Germiyan Sokağı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Kütahya sivil mimarisini yansıtan iki ve üç katlı ahşap karkas konakların sıralandığı tarihi sokaktır. Arnavut kaldırımları ve cumba detaylarıyla kentin Osmanlı dönemi mahalle yaşamını günümüze ulaştırır.",
+      "gorsel_arama_terimi": "Kütahya Germiyan Sokağı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kütahya Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yıldırım Bayezid döneminde yapımına başlanıp 1410 yılında tamamlanan cami, Kütahya'nın en büyük tarihi ibadethanesidir. İç mekânındaki ahşap işçiliği, hat levhaları ve kubbe mimarisiyle erken dönem Osmanlı cami sanatını temsil eder.",
+      "gorsel_arama_terimi": "Kütahya Ulu Camii",
+      "wikidata_qid": "Q6081077"
+    },
+    {
+      "ad": "Dönenler Mevlevihanesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mevlevilik tarihinde Konya ve Afyonkarahisar'dan sonra önemli bir merkez kabul edilen yapı, ondördüncü yüzyılda Germiyanoğulları devrinde inşa edilmiştir. Dairesel semahane planıyla dönemin mimari anlayışını yansıtır.",
+      "gorsel_arama_terimi": "Dönenler Camii Kütahya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kossuth Müzesi (Macar Evi)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Macaristan bağımsızlık mücadelesinin önderi Lajos Kossuth'un 1850-1851 yıllarında ikamet ettiği onsekizinci yüzyıl Osmanlı konağıdır. Yapıda dönemin kentsel konak yaşamı ile Kossuth'un şahsi eşyaları ve yazışmaları sergilenir.",
+      "gorsel_arama_terimi": "Kossuth House Museum Kutahya",
+      "wikidata_qid": "Q6444855"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Cimcik Aşı",
+      "aciklama": "Elde açılan hamurun küçük kareler halinde kesilip ortasından sıkılarak fiyonk şekli verilmesiyle hazırlanan, yoğurt ve tereyağlı sos eşliğinde servis edilen geleneksel bir mantı türüdür."
+    },
+    {
+      "ad": "Sıkıcık Çorbası",
+      "aciklama": "İnce bulgur ve tarhana karışımının yoğrulup küçük yuvarlak köfteler haline getirilmesiyle hazırlanan, nane ve yoğurtlu sosla zenginleştirilen besleyici bir çorbadır."
+    },
+    {
+      "ad": "Kızılcık Tarhanası",
+      "aciklama": "Yabani kızılcık meyvelerinin ezilip unla yoğrulması ve kurutulmasıyla üretilen, kendine has ekşimsi aroması ve kırmızı rengiyle bilinen şifalı yöresel tarhana çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, İç Ege'nin sert karasal ikliminin yumuşadığı ve tarihi sokaklarda yürüyüş için en uygun zaman dilimidir.",
+    "ulasim_notu": "İl merkezine şehirlerarası karayolu bağlantıları ve demiryolu hattı üzerinden düzenli seferlerle rahatlıkla ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi çarşılarda ve çinici atölyelerinde usta çırak geleneğiyle süregelen seramik desenlerinin kökenlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kütahya Kalesi",
+    "Kütahya Ulu Camii",
+    "Kütahya Germiyan Sokağı",
+    "Kossuth House Museum Kutahya"
+  ]
+}

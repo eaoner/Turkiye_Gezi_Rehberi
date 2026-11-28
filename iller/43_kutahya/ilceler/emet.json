@@ -1,0 +1,64 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Emet",
+  "ilce_slug": "emet",
+  "ilce_qid": "Q1859664",
+  "spot": "Zengin bor madenleri, asırlık çam ormanları ve şifalı jeotermal kaynaklarıyla öne çıkan Emet, İç Batı Anadolu'nun dingin dağ coğrafyasında yer alır.",
+  "genel_bakis": "Kütahya'nın batı kesiminde, Eğrigöz Dağı'nın eteklerinde konumlanan Emet, köklü tarihi ve zengin yer altı kaynaklarıyla dikkat çeker. Antik çağlardan bu yana yerleşime sahne olan ilçe toprakları, Roma ve Bizans dönemlerinde kaplıcalarıyla tanınmış, Selçuklu ve Osmanlı idaresi altında ise tarım ve madencilik odaklı bir yaşam alanı niteliğini korumuştur. Çam ormanlarıyla kaplı dağlık arazisi, temiz yayla havası ve vadi tabanlarına yayılan kırsal dokusuyla bölge, doğa ile iç içe sakin bir yapı sunar.\n\nİlçe, dünyanın en büyük bor rezervlerinden birine ev sahipliği yapmasının yanı sıra zengin mineralli jeotermal sularıyla da bölgesel bir kaplıca merkezi olarak bilinir. İlçe merkezinde ve kırsal alanlarında yüzeye çıkan termal kaynaklar, geleneksel hamam kültürünün günümüze taşınmasını sağlamıştır. Tarihi sokak dokusunda yer alan sivil mimarlık örnekleri, derin kanyonlar ve el değmemiş yaylalar, Emet'in hem kültürel hem de jeolojik mirasını oluşturan temel unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Emet Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinde kaynayan ve yüksek oranda kükürt ile bikarbonat içeren termal sular, Roma döneminden beri kullanılmaktadır. Yeşil bir peyzajla çevrili açık ve kapalı havuzlar, bölgenin asırlık jeotermal kültürünü yansıtır.",
+      "gorsel_arama_terimi": "Emet termal kaplica",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eğrigöz Dağı ve İkioluk Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Emet sınırlarında yükselen Eğrigöz Dağı, yoğun karaçam ormanları ve zengin bitki örtüsüyle çevrilidir. Dağın eteklerindeki İkioluk Yaylası, doğa yürüyüşleri ve dağ sporları için uygun rota seçenekleri sunar.",
+      "gorsel_arama_terimi": "Emet Egrigoz Dagi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dereli Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Emet'e bağlı Günlüce Köyü yakınlarında, Günlüce Çayı kenarında yer alan doğal kaplıca alanı, vadinin yamaçlarından kaynayan şifalı termal suları ve bakir doğasıyla tanınır.",
+      "gorsel_arama_terimi": "Emet Dereli kaplicasi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Emet Babuk Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı dönemine tarihlenen ve Babuk Bey Vakfı tarafından inşa ettirilen yapı, kesme taş mimarisi ve ahşap tavan işçiliğiyle ilçenin köklü idari geçmişini belgeleyen önemli dini anıtlarındandır.",
+      "gorsel_arama_terimi": "Emet Babuk Bey Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Emet Pidesi",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, ince çıtır hamur içerisine keçi peyniri veya kıyma harcı konularak hazırlanan geleneksel fırın lezzetidir."
+    },
+    {
+      "ad": "Cimcik Mantısı",
+      "aciklama": "Elde açılan hamurun küçük kareler halinde kesilip ortasından sıkılarak fiyonk yapılması ve kaynar suda haşlanıp sarımsaklı yoğurt ile tereyağı eşliğinde sunulmasıyla yapılır."
+    },
+    {
+      "ad": "Kızılcık Tarhanası",
+      "aciklama": "Yabani dağ kızılcıklarının unla yoğrulup gölgede kurutulmasıyla elde edilen, kendine has pembe rengi ve ekşimsi tadıyla öne çıkan şifalı bir kış çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kaplıca ziyareti ve doğa yürüyüşleri için ilkbahar ayları ile sonbaharın ılıman günleri en verimli dönemdir.",
+    "ulasim_notu": "Kütahya il merkezine yaklaşık 100 kilometre uzaklıkta yer alır; Tavşanlı ve Gediz yönünden asfalt kara yolu bağlantısı mevcuttur.",
+    "kulturel_ipucu": "Haftanın belirli günlerinde ilçe merkezinde kurulan üretici pazarında dağlardan toplanan kekik, kızılcık ekşisi ve çam balı temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Emet Kütahya kaplıca",
+    "Eğrigöz Dağı Emet",
+    "Emet genel görünüm",
+    "Emet doğa manzara"
+  ]
+}

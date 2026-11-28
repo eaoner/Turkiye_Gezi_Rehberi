@@ -1,0 +1,63 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Domaniç",
+  "ilce_slug": "domanic",
+  "ilce_qid": "Q1816825",
+  "spot": "Osmanlı Devleti'nin kuruluş coğrafyasında yer alan Domaniç, geniş kayın ve çam ormanları, yaylaları ve köklü tarihsel mirasıyla öne çıkar.",
+  "genel_bakis": "Kütahya'nın kuzeyinde, Marmara ve İç Anadolu bölgelerinin geçiş kuşağında konumlanan Domaniç, Osmanlı Devleti'nin filizlendiği tarihi yaylak topraklarıdır. Dağlık arazi yapısı, yoğun orman varlığı ve zengin su kaynakları, bölgeyi tarih boyunca stratejik ve doğal bir sığınak haline getirmiştir. Kayı Boyu'nun yaz aylarını geçirdiği bu coğrafya, Ertuğrul Gazi ve Hayme Ana gibi tarihi şahsiyetlerin izlerini taşır.\n\nİlçe merkezi ve çevre köyler, zengin bitki örtüsüyle çevrili anıt ağaçlar, serin dereler ve yaylalarla bezelidir. Tarihsel anlatıların doğayla iç içe geçtiği Domaniç, geleneksel yaşam kültürünü koruyan köyleri, asırlık orman dokusu ve dingin atmosferiyle kültür ve doğa odaklı rotalar için önemli bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hayme Ana Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çarşamba köyünde bulunan türbe, Ertuğrul Gazi'nin annesi ve Osmanlı Devleti'nin manevi kurucularından Hayme Ana'nın anısına inşa edilmiştir. Yüzyıllardır her yıl düzenlenen anma etkinlikleriyle canlı tutulan yapı, klasik Osmanlı türbe mimarisinin izlerini taşır.",
+      "gorsel_arama_terimi": "Hayme Ana Türbesi Domaniç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Topuk Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek rakımlı kayın ve çam ormanlarıyla çevrili olan yayla, küçük bir gölet ve geniş açıklıklarıyla doğa yürüyüşü rotaları sunar. Yaz aylarında serin havasıyla öne çıkan bölge, Domaniç dağlarının karakteristik bitki örtüsünü yansıtır.",
+      "gorsel_arama_terimi": "Domaniç Topuk Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mızık Çamı Kalıntısı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Domurköy sınırlarında yer alan ve asırlar boyunca korunan karaçam ağacı, rivayete göre Osman Gazi'nin çocukluğunda beşiğinin kurulduğu yer olarak bilinir. Günümüzde koruma altındaki gövde kalıntısıyla simgesel bir tarihi duraktır.",
+      "gorsel_arama_terimi": "Mızık Çamı Domaniç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ilıcaksu Sarıkız Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Doğal kaynak sularının yüzeye çıktığı Ilıcaksu mevkiinde yer alan mesire alanı, dev çınar ağaçları ve berrak su yataklarıyla çevrilidir. Bölge sakinleri ve gezginler için serin bir dinlenme ve yürüyüş noktasıdır.",
+      "gorsel_arama_terimi": "Domaniç Ilıcaksu Sarıkız",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkıcık Çorbası",
+      "aciklama": "İnce bulgurun baharatlar ve unla yoğrularak küçük köfteler haline getirilmesi ve naneli, salçalı sosta pişirilmesiyle hazırlanan geleneksel bir başlangıç yemeğidir."
+    },
+    {
+      "ad": "Cimcik Aşı",
+      "aciklama": "Elle hazırlanan hamurların küçük parçalar halinde kıvrılarak haşlanması, ardından tereyağı, yoğurt ve sos ile servis edilmesiyle yapılan yöresel bir lezzettir."
+    },
+    {
+      "ad": "Kızılcık Tarhanası",
+      "aciklama": "Domaniç ormanlarından toplanan ekşi kızılcık meyvelerinin unla yoğrulup kurutulmasıyla elde edilen, kendine has pembe renkli ve ekşimsi bir kış çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası yemyeşil orman dokusunu ve yayla havasını deneyimlemek için en elverişli dönemdir; sonbaharda ise zengin yaprak dökümü manzaraları izlenir.",
+    "ulasim_notu": "Kütahya il merkezine yaklaşık 90 kilometre mesafedeki ilçeye Tavşanlı üzerinden asfalt karayoluyla veya İnegöl yönünden virajlı orman yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Eylül ayının ilk pazar günü Çarşamba köyünde düzenlenen geleneksel Hayme Ana anma şenlikleri, bölgenin asırlık Yörük ve Türkmen geleneklerini gözlemleme fırsatı verir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hayme Ana Türbesi Domaniç",
+    "Domaniç ormanları",
+    "Domaniç Topuk Yaylası"
+  ]
+}

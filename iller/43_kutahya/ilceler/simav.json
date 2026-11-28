@@ -1,0 +1,63 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Simav",
+  "ilce_slug": "simav",
+  "ilce_qid": "Q1948344",
+  "spot": "Simav Dağı eteklerinde zengin jeotermal kaynakları, çam ormanlarıyla çevrili yaylaları ve köklü el sanatlarıyla öne çıkan Ege ilçesi.",
+  "genel_bakis": "Kütahya'nın güneybatısında yer alan Simav, volkanik kökenli tektonik çöküntü ovası ve verimli topraklarıyla antik çağlardan bu yana yerleşime sahne olmuştur. Tarih boyunca Synaus adıyla anılan ilçe, Frig, Roma, Bizans, Germiyanoğulları ve Osmanlı dönemlerinin izlerini taşır. Çevresini saran Simav Dağları ve zengin su havzaları, bölgenin hem ormancılık hem de tarımsal üretim açısından canlı kalmasını sağlamıştır.\n\nİlçe, Türkiye'nin önemli jeotermal sahalarından biri konumundadır. Doğal mineralli sıcak su kaynakları, sera tarımından ilçe merkezinin ısıtılmasına ve kaplıca kültürüne kadar geniş bir alanda hayatın merkezindedir. Simav Dağı üzerindeki yaylalar, kestane ormanları, krater gölü niteliğindeki göletler ve geleneksel dokumacılık ile ahşap oymacılığı mirası ilçenin coğrafi kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Eynal Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Evliya Çelebi'nin Seyahatnâme'sinde övgüyle bahsettiği Eynal, yüksek mineral değerine sahip termal suları ve jeotermal buharıyla tanınan bir kaplıca alanıdır. Simav Ovası'nın kuzeyinde yer alır.",
+      "gorsel_arama_terimi": "Eynal Kaplıcaları Simav",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gölcük Yaylası ve Krater Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Simav Dağı'nın zirveye yakın kesiminde yaklaşık 1450 metre rakımda yer alan göl, çam ormanlarıyla çevrili volkanik bir krater çanağında doğa yürüyüşü ve dinlenme imkânı sunar.",
+      "gorsel_arama_terimi": "Simav Gölcük Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Simav Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Germiyanoğulları Beyliği döneminde inşa edilmiş olan cami, taş işçiliği, ahşap kündekari detayları ve geniş harimiyle ilçenin ayakta kalan önemli erken dönem dini mimari eserlerindendir.",
+      "gorsel_arama_terimi": "Simav Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karakoca Çayı Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Simav Dağları'ndan süzülen suların kalker kayaları aşındırmasıyla oluşan derin vadi, zengin bitki örtüsü ve akarsu peyzajıyla doğa sporcularının tercih ettiği bir parkurdur.",
+      "gorsel_arama_terimi": "Simav Karakoca Kanyonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Simav Güveci",
+      "aciklama": "Toprak güveç kaplarında kuzu eti, arpacık soğan ve domatesle odun ateşinde uzun süre pişirilen geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Kestane Şekeri ve Kestane Unu",
+      "aciklama": "Simav Dağı eteklerindeki yaşlı kestane ormanlarından toplanan yerli kestanelerle üretilen geleneksel tatlı ve un mamulleri."
+    },
+    {
+      "ad": "Kızılcık Tarhanası",
+      "aciklama": "Doğal dağ kızılcıklarının ekşi püresiyle unun yoğrulup kurutulmasıyla hazırlanan pembe renkli geleneksel çorba harcı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; yaylalarda serin orman dokusunu ve vadilerdeki doğa yürüyüşlerini en verimli şekilde deneyimlemek için uygundur.",
+    "ulasim_notu": "Kütahya merkezden Tavşanlı veya Gediz bağlantılı karayoluyla, Balıkesir yönünden ise Dursunbey veya Demirci güzergâhı takip edilerek ulaşılır.",
+    "kulturel_ipucu": "İlçenin pazar günlerinde kurulan köylü pazarında yerel kestane, kuru fasulye ve el dokuması kilim örnekleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Simav Kütahya",
+    "Eynal Kaplıcaları",
+    "Simav Gölcük Yaylası"
+  ]
+}

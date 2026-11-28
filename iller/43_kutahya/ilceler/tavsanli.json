@@ -1,0 +1,59 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Tavşanlı",
+  "ilce_slug": "tavsanli",
+  "ilce_qid": "Q2512452",
+  "spot": "Kocasu Çayı vadisinde konumlanan Tavşanlı, köklü leblebicilik geleneği, termal kaynakları ve sivil mimari mirasıyla Kütahya'nın batısındaki önemli kültür duraklarındandır.",
+  "genel_bakis": "Tavşanlı, İç Ege ile Marmara geçiş kuşağında, verimli tarım havzaları ve dağlık yükseltiler arasında uzanan zengin bir yerleşim merkezidir. Hititler ve Friglerden itibaren iskan gören bölge, Selçuklu ve Germiyanoğulları dönemlerinde stratejik bir ticaret ve zanaat odağına dönüşmüştür. İlçe merkezindeki koruma altına alınmış geleneksel ahşap karkas evler, tarihi camiler ve çarşı dokusu, kentin Osmanlı dönemi sosyoekonomik yapısını günümüze taşır.\n\nİlçenin kimliğinde asırlık leblebi imalatı ve çevresindeki zengin termal su kaynakları merkezi bir yer tutar. Göbel kaplıcalarının mineralce zengin termal suları, yayla ormanları ve Kocasu Çayı çevresindeki doğal peyzaj, kültür gezilerinin yanında doğa ve sağlık turizmi olanakları da sunar. Kütahya zanaat geleneğinin özgün parçalarını barındıran Tavşanlı, yöresel mutfağı ve sakin ilçe yaşamıyla ziyaretçilerine özgün bir İç Batı Anadolu deneyimi sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Göbel Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede, çam ormanlarıyla çevrili vadide yer alan termal kaynaktır. Zengin kalsiyum ve magnezyum içeren şifalı suları, açık havuzları ve yürüyüş parkurlarıyla bölgenin önde gelen dinlenme alanlarındandır.",
+      "gorsel_arama_terimi": "Tavşanlı Göbel Kaplıcaları Kütahya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tavşanlı Tarihi Konakları ve Çarşı Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel ahşap çatkılı, cumbalı geç Osmanlı sivil mimari örneklerini yansıtan ilçe evleridir. Koruma altına alınan dar sokaklar ve tarihi arasta çevresi kentin zanaat geçmişini yansıtır.",
+      "gorsel_arama_terimi": "Tavşanlı tarihi evleri Kütahya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ulu Camii (Kavaklı Camii)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tavşanlı ilçe merkezinde yer alan, ahşap işçiliği ve klasik Osmanlı taş mimarisi özelliklerini bir arada sergileyen anıtsal ibadethanedir. İç mekandaki kalem işleri ve tavan süslemeleri dikkat çeker.",
+      "gorsel_arama_terimi": "Tavşanlı Kavaklı Camii Kütahya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tavşanlı Belediye Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçenin arkeolojik geçmişi ile etnografik hafızasını belgeleyen müzedir. Civar höyüklerden çıkarılan buluntular, geleneksel el sanatları ve leblebicilik aletleri kronolojik biçimde sergilenmektedir.",
+      "gorsel_arama_terimi": "Tavşanlı Belediye Müzesi Kütahya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tavşanlı Leblebisi",
+      "aciklama": "Coğrafi işaretli Tavşanlı leblebisi, özel tavlama fırınlarında geleneksel yöntemlerle çifte kavrularak hazırlanan, kıtırlığı ve aromasıyla ünlü bir lezzettir."
+    },
+    {
+      "ad": "Güveç (Tavşanlı Güveci)",
+      "aciklama": "Toprak kaplarda odun ateşinde uzun süre pişirilen kuzu eti, domates ve sarımsakla harmanlanan geleneksel bir fırın yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları ılık hava koşulları ve doğa yürüyüşleri için en uygun dönemdir.",
+    "ulasim_notu": "Kütahya il merkezine karayolu ile yaklaşık 50 kilometre mesafededir; il merkezinden düzenli toplu taşıma araçları çalışmaktadır.",
+    "kulturel_ipucu": "Tarihi arastada leblebicilik zanaatının asırlık üretim aşamaları ve bakır tavalarda kavurma teknikleri gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tavşanlı Göbel Kaplıcaları",
+    "Tavşanlı tarihi evleri Kütahya",
+    "Tavşanlı Kütahya camii"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Gediz",
+  "ilce_slug": "gediz",
+  "ilce_qid": "Q1958867",
+  "spot": "Murat Dağı eteklerinde zengin termal kaynakları, çam ormanları ve köklü el sanatlarıyla harmanlanan Gediz, Ege ve İç Anadolu arasındaki coğrafi geçişin sakin durağıdır.",
+  "genel_bakis": "Kütahya'nın güneybatısında yer alan Gediz, adını kıyısında kurulduğu ve Ege Denizi'ne dökülen Gediz Nehri'nden alır. İlçe, batı ve güneyini çevreleyen Murat Dağı kütlesinin yüksek yamaçları ile vadiler boyunca uzanan verimli arazilerin kesişiminde konumlanır. Tarih boyunca Frig, Lidya, Roma ve Germiyanoğulları egemenliğinde kalan bölge, hem önemli kervan yollarının üzerinde bulunmuş hem de zengin su kaynaklarıyla daima cazip bir yerleşim sahası olmuştur.\n\nGünümüzde Gediz, yüksek irtifadaki Murat Dağı Termal Turizm Merkezi ile hem kış sporlarını hem de kaplıca sularını aynı alanda buluşturan nadir coğrafyalardan biridir. İlçe merkezindeki tarihi camiler, geleneksel tarhana üretimi ve çevresindeki yaylalar, yörenin kültürel ve doğal dokusunu yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Murat Dağı Termal Turizm Merkezi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Murat Dağı eteklerinde yaklaşık 1450 metre yükseklikte bulunan merkez, çam ormanlarıyla kaplı bir yaylada şifalı sıcak su kaynaklarını kış sporları imkanlarıyla bir araya getirir.",
+      "gorsel_arama_terimi": "Murat Dağı Gediz Kütahya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ilıcasu Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gediz'in kuzeyinde yer alan Ilıcasu, zengin mineralli jeotermal suları ve çevresindeki vadi peyzajıyla öne çıkan geleneksel bir dinlenme ve kaplıca alanıdır.",
+      "gorsel_arama_terimi": "Gediz Ilıcasu Kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gediz Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve Germiyanoğulları ile erken Osmanlı döneminin mimari izlerini taşıyan tarihi ibadethane, ahşap tavan işçiliği ve taş duvar örgüsüyle dikkat çeker.",
+      "gorsel_arama_terimi": "Gediz Ulu Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gediz Tarhanası",
+      "aciklama": "Yöreye özgü domates, biber, nane ve süzme yoğurt harcıyla yoğrularak gölgede kurutulan, kendine has aromasıyla tescilli geleneksel çorbalık tarhana."
+    },
+    {
+      "ad": "Gediz Güveci",
+      "aciklama": "Toprak kaplarda odun ateşinde uzun süre pişirilen kuzu eti, domates ve sarımsakla hazırlanan yöresel fırın yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla yürüyüşleri ve doğa gezileri için mayıs-eylül ayları, kış sporları ve termal olanaklar için aralık-mart dönemi uygundur.",
+    "ulasim_notu": "Kütahya ve Uşak karayolu bağlantıları üzerinden düzenli otobüs seferleri mevcuttur; en yakın havalimanı Zafer Havalimanı'dır.",
+    "kulturel_ipucu": "İlçede perşembe günleri kurulan yerel pazarda ev yapımı kuru tarhana ve dağ kekiği çeşitleri temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Murat Dağı Kütahya",
+    "Gediz Kütahya",
+    "Gediz Ulu Camii"
+  ]
+}

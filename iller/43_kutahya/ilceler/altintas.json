@@ -1,0 +1,63 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Altıntaş",
+  "ilce_slug": "altintas",
+  "ilce_qid": "Q49100568",
+  "spot": "Milli Mücadele'nin dönüm noktası Başkomutan Meydan Muharebesi sahası ve Zafertepe anıtlarıyla tarihi hafızayı yaşatan ilçe.",
+  "genel_bakis": "Kütahya il merkezinin güneydoğusunda, İç Batı Anadolu platosunun verimli ovaları üzerinde konumlanan Altıntaş, kadim devirlerden günümüze uzanan yerleşim izleri ve bilhassa Türk istiklal mücadelesindeki müstesna yeriyle öne çıkar. Geniş tarım arazileri, antik taş ocakları ve pınar kaynaklarıyla çevrili olan ilçe coğrafyası, Roma ve Bizans çağlarından Selçuklu ile Osmanlı evrelerine kadar uzanan zengin bir geçmişe sahiptir.\n\nİlçenin yakın tarihteki en belirleyici rolü, 30 Ağustos 1922 tarihinde Zafertepeçalköy mevkiinde Gazi Mustafa Kemal Paşa'nın bizzat yönettiği Başkomutan Meydan Muharebesi'ne tanıklık etmesidir. Zafertepe Anıtı ve çevresindeki şehitlikler, bağımsızlık mücadelesinin askeri dehasını ve fedakarlıklarını simgelerken; Çakırsaz Kervansarayı kalıntıları ve verimli tarım düzlükleri ilçenin asırlara dayanan ticaret ve yaşam kültürünü günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zafertepe Çalköy Zafer Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gazi Mustafa Kemal Paşa'nın Başkomutan Meydan Muharebesi'ni bizzat sevk ve idare ettiği Çalköy sırtlarında yükselen anıt, çatılmış silahları andıran mimarisiyle milli mücadelenin kesin zaferini ebedileştirir.",
+      "gorsel_arama_terimi": "Zafertepe Anıtı Kütahya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yüzbaşı Şekip Efendi Şehitliği",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Büyük Taarruz sırasında süvari birliğiyle taarruza katılarak şehadete ulaşan Yüzbaşı Şekip Efendi ve silah arkadaşlarının hatırasını yaşatan manevi durak, ilçenin askeri mirasını simgeler.",
+      "gorsel_arama_terimi": "Yüzbaşı Şekip Efendi Şehitliği",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çakırsaz Hanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çakırsaz köyü sınırlarında konumlanan ve tarihi kervan güzergahı üzerinde yer alan yapı, bölgenin geleneksel ticaret yolları ve menzil mimarisine dair önemli kalıntılar sunar.",
+      "gorsel_arama_terimi": "Çakırsaz Hanı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Beşkarış Barajı Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe havzasında sulama amaçlı inşa edilen baraj gölü, su aynası ve çevresindeki bozkır peyzajıyla dingin bir mola ve doğa yürüyüşü güzergahı oluşturur.",
+      "gorsel_arama_terimi": "Beşkarış Barajı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkıcık Çorbası",
+      "aciklama": "İnce bulgur, tarhana ve baharatlarla hazırlanan küçük köftelerin yoğurtlu veya naneli sos eşliğinde kaynatılmasıyla pişirilen besleyici yöre çorbası."
+    },
+    {
+      "ad": "Cimcik Aşı",
+      "aciklama": "Elde açılan un hamurunun fiyonk şeklinde kıvrılarak haşlanması ve üzerine sarımsaklı yoğurt ile kızdırılmış tereyağı gezdirilmesiyle servis edilen geleneksel hamur aşı."
+    },
+    {
+      "ad": "Haşhaşlı Gözleme",
+      "aciklama": "Yöre tarımında yaygın yer tutan ezilmiş haşhaş tohumu ve sıvı yağ karışımının ince açılmış yufkaya sürülüp saç üzerinde pişirilmesiyle yapılan lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Milli park ve anıt alanlarında açık hava yürüyüşleri için en uygun dönem mayıs başından ekim ayı sonuna kadar olan ılık bahar ve yaz aylarıdır.",
+    "ulasim_notu": "Kütahya ve Afyonkarahisar ana karayolu hattı üzerinden karayoluyla kolayca ulaşılabilir; Zafer Havalimanı da ilçe mülki sınırları içerisindedir.",
+    "kulturel_ipucu": "Zafertepeçalköy mevkisinde her yıl 30 Ağustos Zafer Bayramı resmi anma etkinlikleri ve tarihi anlatım törenleri düzenlenmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Zafertepe Anıtı Kütahya",
+    "Altıntaş Kütahya",
+    "Çakırsaz Hanı"
+  ]
+}

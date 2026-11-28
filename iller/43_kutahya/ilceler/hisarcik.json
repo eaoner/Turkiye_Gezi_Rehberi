@@ -1,0 +1,55 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Hisarcık",
+  "ilce_slug": "hisarcik",
+  "ilce_qid": "Q2598459",
+  "spot": "Emet Çayı vadisi boyunca uzanan verimli toprakları, zengin termal kaynakları ve çam ormanlarıyla çevrili yaylalarıyla öne çıkan Hisarcık, şifalı kaplıcaları ve sakin kırsal yaşamıyla Batı Anadolu'nun huzurlu duraklarından biridir.",
+  "genel_bakis": "Kütahya'nın güneybatısında yer alan Hisarcık, Emet Çayı havzasında kurulu derin bir tarihi ve zengin doğal zenginlikleri barındırır. Antik dönemlerden bu yana yerleşim gören bölge, Frig, Roma, Bizans, Germiyanoğulları ve Osmanlı dönemlerinin izlerini taşımaktadır. Dağlık ve engebeli arazisi, yemyeşil çam ormanları ve vadi tabanlarındaki tarım alanlarıyla çevrelenen ilçe, zengin bor madeni yataklarının yanı sıra şifalı termal su kaynaklarıyla da bölgenin önemli merkezleri arasındadır.\n\nİlçenin jeotermal potansiyelini temsil eden Esire Kaplıcaları, yüksek mineral içeriği ve köklü geçmişiyle öne çıkar. Emet Çayı çevresindeki vadiler ve yüksek rakımlı mesire alanları, doğa yürüyüşü ve açık hava dinlenmesi için elverişli ortamlar sunar. Tarım ve hayvancılığın sürdürüldüğü Hisarcık'ta, geleneksel Ege ve İç Anadolu mutfak kültürünün harmanlandığı lezzetler yerel yaşamın ayrılmaz bir parçasını oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Esire Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede yer alan ve antik çağlardan bu yana kullanılan şifalı termal su kaynağıdır. Yüksek mineral değerine sahip suları ve çevresindeki yeşil dokusuyla dinlenme imkânı sunar.",
+      "gorsel_arama_terimi": "Hisarcık Esire Kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hisarcık Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim bir tepede yer alan ve savunma amacıyla inşa edilen tarihi kale kalıntılarıdır. Germiyanoğulları ve Osmanlı dönemlerinde de stratejik gözetleme noktası olarak değerlendirilmiştir.",
+      "gorsel_arama_terimi": "Hisarcık Kalesi Kütahya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Emet Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin içinden ve yakınından geçen nehir yatağının oluşturduğu derin vadi, söğüt ve kavak ağaçlarıyla çevrili kıyıları boyunca doğa yürüyüşü ve dinlenme rotası sağlar.",
+      "gorsel_arama_terimi": "Emet Çayı Kütahya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkıcık Çorbası",
+      "aciklama": "İnce bulgur ve unun yoğrulup küçük yuvarlak köfteler haline getirilmesiyle hazırlanan, yoğurt ve nane sosuyla servis edilen geleneksel bir çorbadır."
+    },
+    {
+      "ad": "Cimcik Aşı",
+      "aciklama": "Elde açılan mantı hamurunun fiyonk şeklinde sıkılmasıyla yapılan ve üzerine sarımsaklı yoğurt ile tereyağlı sos gezdirilerek sunulan yöresel hamur aşıdır."
+    },
+    {
+      "ad": "Haşhaşlı Gözleme",
+      "aciklama": "Mayalı yufka içerisine ezilmiş yerel haşhaş ve zeytinyağı sürülerek saç üzerinde pişirilen, Kütahya kırsalında yaygın tüketilen hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, hem kaplıca sularından faydalanmak hem de vadi çevresinde rahat yürüyüşler yapmak için en uygun dönemdir.",
+    "ulasim_notu": "Kütahya il merkezine yaklaşık 110 kilometre mesafede olup Emet ve Gediz ilçeleri üzerinden karayolu ile düzenli olarak ulaşım sağlanır.",
+    "kulturel_ipucu": "Haftalık kurulan ilçe pazarında köylerden gelen taze dağ kekiği, kestane balı ve kurutulmuş meyve gibi doğal ürünleri inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Hisarcık Esire Kaplıcaları Kütahya",
+    "Emet Çayı Vadisi Kütahya"
+  ]
+}

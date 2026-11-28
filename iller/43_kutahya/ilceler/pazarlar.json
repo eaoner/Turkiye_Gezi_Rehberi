@@ -1,0 +1,57 @@
+{
+  "plaka": "43",
+  "il_adi": "Kütahya",
+  "ilce_adi": "Pazarlar",
+  "ilce_slug": "pazarlar",
+  "ilce_qid": "Q14062615",
+  "spot": "Ege ile İç Anadolu geçiş kuşağında verimli vadileri, meyve bahçeleri ve sakin gölet kıyılarıyla öne çıkan tarım ilçesi.",
+  "genel_bakis": "Kütahya'nın güneybatı kesiminde yer alan Pazarlar, Şaphane Dağı eteklerinden Simav Çayı havzasına uzanan engebeli bir topoğrafya üzerinde kuruludur. İlçe, Ege Bölgesi'nin ılıman etkileri ile İç Anadolu'nun karasal iklimi arasında köprü oluşturan mikroklima özelliğiyle tanınır. Bu coğrafi konum, geniş alana yayılan kiraz ve vişne bahçelerinin gelişmesine zemin hazırlamış, yerleşimin temel iktisadi ve kültürel kimliğini şekillendirmiştir.\n\nİlçenin kırsal dokusu, geleneksel tarım havzaları ve sulama göletleri etrafında şekillenen doğal dinlenme alanlarıyla tamamlanır. Pazarlar Göleti çevresindeki yürüyüş hatları ve yüksek yamaçlardaki seyir noktaları, ziyaretçilere yörenin karakteristik vadi peyzajını gözlemleme imkanı sunar. Sakin yaşam temposu ve geleneksel imece kültürü, ilçenin kırsal mirasını günümüze taşıyan temel unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pazarlar Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin tarımsal sulama ihtiyacını karşılamak amacıyla inşa edilen gölet, çevresindeki ağaçlık alanlar ve sakin su yüzeyiyle kırsal bir dinlenme noktası sunar.",
+      "gorsel_arama_terimi": "Pazarlar Göleti Kütahya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şaphane Dağı Yamaçları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Pazarlar sınırlarında yükselen yamaçlar, çam ormanları ve mevsimlik kır çiçekleri arasında doğa yürüyüşü ile vadi manzaralarını izleme olanağı tanır.",
+      "gorsel_arama_terimi": "Şaphane Dağı Kütahya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pazarlar Kiraz Bahçeleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinden çevre köylere kadar yayılan geniş meyve bahçeleri, özellikle ilkbaharda çiçeklenme ve yaz başında hasat döneminde karakteristik kırsal bir manzara oluşturur.",
+      "gorsel_arama_terimi": "Pazarlar kiraz bahçeleri Kütahya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pazarlar Kirazı ve Vişnesi",
+      "aciklama": "Yörenin mikroklimasında yetişen, etli yapısı ve yüksek aromasıyla bilinen taze meyveler ile bunlardan hazırlanan ev yapımı reçeller."
+    },
+    {
+      "ad": "Sıkıcık Çorbası",
+      "aciklama": "İnce bulgurun baharat ve unla yoğrularak küçük köfteler haline getirilmesi ve salçalı yoğurtlu sosla pişirilmesiyle yapılan geleneksel çorba."
+    },
+    {
+      "ad": "Haşhaşlı Pide",
+      "aciklama": "Mayalı hamurun yöreye özgü ezilmiş haşhaş ezmesiyle harmanlanıp fırınlanmasıyla hazırlanan çıtır hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Bahçelerin çiçek açtığı nisan-mayıs ayları ile meyve hasadının yapıldığı haziran ve temmuz ayları ziyarete uygundur.",
+    "ulasim_notu": "Kütahya merkezine yaklaşık 130 kilometre mesafede bulunan ilçeye Simav ve Gediz üzerinden karayolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Yaz aylarındaki hasat döneminde kırsal alanda süregelen imece geleneği ve bahçe kültürü yakından gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Pazarlar Kütahya",
+    "Pazarlar Göleti",
+    "Şaphane Dağı",
+    "Pazarlar kiraz bahçeleri"
+  ]
+}

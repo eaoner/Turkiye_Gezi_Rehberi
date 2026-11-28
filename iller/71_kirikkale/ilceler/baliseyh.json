@@ -1,0 +1,57 @@
+{
+  "plaka": "71",
+  "il_adi": "Kırıkkale",
+  "ilce_adi": "Balışeyh",
+  "ilce_slug": "baliseyh",
+  "ilce_qid": "Q117613008",
+  "spot": "Selçuklu mirası tarihi camisi, kadim türbesi ve bozkırın ortasındaki bereketli tarım vadileriyle Balışeyh, Kırıkkale'nin köklü geçmişini bugüne taşıyan sakin bir kavşak noktasıdır.",
+  "genel_bakis": "Balışeyh, Kırıkkale il merkezinin doğusunda, İç Anadolu Bölgesi'nin bozkır coğrafyası ile İç Anadolu'yu Karadeniz ve Doğu Anadolu'ya bağlayan kadim geçiş yolları üzerinde kurulmuştur. İlçenin tarihsel temelleri, 12. yüzyılda bölgeye yerleşen Türkmen boylarına ve Şeyh Edebali'nin soyundan gelen Balı Şeyh adıyla anılan Türkmen dervişine uzanır. Selçuklu mimarisinin taş işçiliğini yansıtan anıtsal yapılarıyla tanınan ilçe, geniş tarım arazileri, tahıl üretimi ve tipik Orta Anadolu kırsal yaşam kültürünü barındıran yerleşim dokusuyla öne çıkar.\n\nİlçenin doğal çevresi, hafif dalgalı düzlükler, plato alanları ve Dinek Dağı eteklerine doğru yükselen engebeli arazi yapısıyla çevrilidir. Tarihi Balışeyh Camii ve Türbesi'nin temsil ettiği manevi ve kültürel miras, bölgenin asırlardır korunan kimliğini şekillendirmiştir. Karasal iklim koşullarının hâkim olduğu ilçede geniş buğday tarlaları mevsim boyunca bozkırın renk dönüşümüne eşlik ederken, sakin köy yerleşimleri ve tarihi duraklar ziyaretçilere dingin bir keşif rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Balışeyh Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "12. yüzyıl Selçuklu döneminde inşa edildiği bilinen, kesme taş mimarisi ve masif duvar yapısıyla dikkat çeken tarihi ibadethanedir. İlçenin en önemli anıtsal yapısı olup bölgedeki Türk-İslam mimarisinin erken örnekleri arasında yer alır.",
+      "gorsel_arama_terimi": "Balışeyh Camii Kırıkkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Balı Şeyh Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçeye adını veren ve Şeyh Edebali'nin yakınlarından olduğu rivayet edilen Türkmen dervişi Balı Şeyh'e atfedilen tarihi türbedir. Cami ile aynı külliye alanı içinde yer alır ve manevi mirasın önemli bir ziyaret durağıdır.",
+      "gorsel_arama_terimi": "Balı Şeyh Türbesi Kırıkkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dinek Dağı Etekleri ve Yayla Güzergâhı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güney kesiminde yükselen Dinek Dağı silsilesine bağlanan yamaçlar ve yayla düzlükleridir. Bozkır manzarası, temiz hava ve hafif tempolu doğa yürüyüşleri için uygun kırsal rotalar oluşturur.",
+      "gorsel_arama_terimi": "Dinek Dağı Kırıkkale",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keskin Tavası",
+      "aciklama": "Kuzu etinin domates, sarımsak ve biber eşliğinde sac üzerinde ağır ateşte pişirildiği, bölgenin en bilinen tescilli fırın yemeğidir."
+    },
+    {
+      "ad": "Tuvalak",
+      "aciklama": "İnce bulgur ve kıymayla hazırlanan küçük köftelerin salçalı ve nohutlu sıcak et suyunda kaynatılmasıyla yapılan geleneksel bir çorbadır."
+    },
+    {
+      "ad": "Omaç",
+      "aciklama": "Tandır yufkalarının ufalanıp tereyağında yumurtayla birlikte tavada pişirilmesiyle hazırlanan doyurucu bir yöresel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi yapıları gezmek ve açık arazide rahatça yürüyüş yapabilmek için nisan-haziran ile eylül-ekim ayları en elverişli zamanlardır.",
+    "ulasim_notu": "Kırıkkale il merkezine yaklaşık 20 kilometre uzaklıkta bulunan ilçeye, Kırıkkale-Samsun kara yolu üzerinden minibüslerle veya özel araçla yarım saatte varılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki Selçuklu taş işçiliğini yakından inceleyebilir, hasat döneminde buğday tarımı etrafında şekillenen köy imecesi kültürüne tanıklık edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Balışeyh Camii Kırıkkale",
+    "Balı Şeyh Türbesi",
+    "Balışeyh Kırıkkale",
+    "Dinek Dağı Kırıkkale"
+  ]
+}

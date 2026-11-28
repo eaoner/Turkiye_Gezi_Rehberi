@@ -1,0 +1,56 @@
+{
+  "plaka": "71",
+  "il_adi": "Kırıkkale",
+  "ilce_adi": "Yahşihan",
+  "ilce_slug": "yahsihan",
+  "ilce_qid": "Q117613001",
+  "spot": "Kızılırmak'ın kıyısında yükselen tarihi demir köprüsü ve demiryolu mirasıyla Yahşihan, Kırıkkale'nin nehir boyu tarihine ve doğasına tanıklık eden köklü bir geçiş noktasıdır.",
+  "genel_bakis": "Yahşihan, Kırıkkale il merkezinin batısında, İç Anadolu bozkırını yaran Kızılırmak yatağının hemen kenarında konumlanan köklü bir yerleşimdir. Tarih boyunca Ankara ile doğu vilayetleri arasındaki stratejik kervan ve geçiş güzergâhında yer alan ilçe, özellikle Osmanlı'nın son dönemi ve Milli Mücadele yıllarında askeri ve lojistik açıdan kritik bir rol üstlenmiştir. Kızılırmak üzerinde 20. yüzyıl başında inşa edilen anıtsal demir köprü ve Cumhuriyet devrinin ilk demiryolu hatlarından olan Ankara-Kayseri hattı, yerleşimin sanayi ve ulaştırma tarihindeki yerini perçinlemiştir.\n\nİlçenin fiziki coğrafyası, nehrin açtığı alüvyon vadisi ve etrafını çevreleyen dalgalı plato sırtlarından meydana gelir. Irmak boyundaki yeşil söğüt korulukları ile rekreasyon sahaları, bozkırın ortasında serin bir mola imkânı sunarken ilçenin sakin sokakları demiryolu lojmanları ve tarihi istasyon binalarıyla harmanlanır. Nehir kenarındaki yürüyüş parkurları, doğa koridorları ve geleneksel İç Anadolu köy mimarisi izleri, Yahşihan'ı Kırıkkale havzasının hem endüstriyel mirasını hem de nehir ekolojisini yansıtan değerli bir durağı yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Yahşihan Demir Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kızılırmak üzerine Sultan II. Abdülhamid döneminde inşa edilen köprü, Anadolu'nun ilk çelik-demir ayaklı köprülerinden biridir. Milli Mücadele yıllarında Ankara cephesine cephane naklinde hayati rol oynamış anıtsal bir mühendislik mirasıdır.",
+      "gorsel_arama_terimi": "Yahşihan Demir Köprü Kırıkkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Irmak Tren Garı Binası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yahşihan'ın Irmak mevkiinde yer alan tarihi demiryolu istasyon kompleksidir. Erken dönem demiryolu taş mimarisini yansıtan gar binası, bölgenin ulaştırma geçmişine ve Cumhuriyet'in raylı sistem atılımlarına ışık tutar.",
+      "gorsel_arama_terimi": "Irmak Tren Garı Yahşihan Kırıkkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yahşihan Kızılırmak Kıyı Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak boyunca uzanan doğal yürüyüş ve açık hava dinlenme sahasıdır. Irmak kenarındaki kavak ve söğüt ağaçları, su kuşları gözlem olanakları ve dingin nehir manzarasıyla bozkırda serin bir vaha atmosferi sağlar.",
+      "gorsel_arama_terimi": "Kızılırmak Yahşihan Kırıkkale",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keskin Tavası",
+      "aciklama": "Kuzu etinin domates, yeşil biber ve sarımsak ile harmanlanarak sac veya fırın tepsisinde kendi suyunda ağır ağır pişirildiği yöresel et yemeğidir."
+    },
+    {
+      "ad": "Tuvalak",
+      "aciklama": "İnce bulgur ve kıymanın küçük yuvarlak köfteler halinde yoğrulup nohutlu ve salçalı et suyu içinde kaynatılmasıyla hazırlanan geleneksel çorbadır."
+    },
+    {
+      "ad": "Omaç",
+      "aciklama": "Kurutulmuş ince yufka parçalarının tavada tereyağı ve yumurta ile harmanlanıp pişirilmesiyle yapılan pratik ve lezzetli bir hamur aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Nehir boyundaki yürüyüş rotaları ve tarihi köprü çevresini keşfetmek için mayıs-haziran ile eylül-ekim ayları en elverişli zamanlardır.",
+    "ulasim_notu": "Kırıkkale il merkezine bitişik konumda bulunan ilçeye şehiriçi dolmuş hatları, belediye otobüsleri ve tren yolu vasıtasıyla dakikalar içinde ulaşılır.",
+    "kulturel_ipucu": "Demiryolu mirasının izlerini taşıyan istasyon çevresini inceleyebilir, nehir boyundaki kırsal yerleşimlerde tandır ekmeği geleneğini gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Yahşihan Tarihi Demir Köprü",
+    "Yahşihan Kırıkkale Kızılırmak",
+    "Irmak Tren Garı Kırıkkale"
+  ]
+}

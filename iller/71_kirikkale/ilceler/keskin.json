@@ -1,0 +1,59 @@
+{
+  "plaka": "71",
+  "il_adi": "Kırıkkale",
+  "ilce_adi": "Keskin",
+  "ilce_slug": "keskin",
+  "ilce_qid": "Q49105431",
+  "spot": "Tarihi konakları, yer altı galerileri ve köklü bozlak geleneğiyle İç Anadolu bozkırının hafızasını yaşatan kadim yerleşim.",
+  "genel_bakis": "Kırıkkale'nin güneydoğusunda, Dinek Dağı eteklerinde yükselen Keskin, köklü geçmişi ve zengin kültürel mirasıyla İç Anadolu'nun önemli tarihi merkezlerinden biridir. Osmanlı döneminde madencilik ve ticaret faaliyetleriyle öne çıkan ilçe, kendine özgü sivil mimari örnekleri olan taş ve ahşap konaklarıyla geçmişin izlerini günümüze taşır. Aynı zamanda abdal müzik kültürünün ve bozlak geleneğinin en güçlü temsilcilerine ev sahipliği yapmış olan yerleşim, bölgenin folklorik kimliğinde belirleyici bir yere sahiptir.\n\nİlçenin jeolojik yapısı, doğal oluşumlar ile insan emeğinin birleştiği zengin bir yer altı mirasını barındırır. Antik çağlardan itibaren işletilmiş maden galerilerinin de yer aldığı karstik boşluklar, Keskin'in hem arkeolojik hem de doğal değerini artırır. Geleneksel zanaatların, halk müziğinin ve bozkır mutfağının harmanlandığı ilçe, tarih ve kültür meraklılarına İç Anadolu kırsalının özgün dokusunu sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sulu Mağara",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yatay gelişmiş, yarı doğal ve yarı yapay galerilerden oluşan karstik bir yer altı sistemidir. Antik madencilik izlerini barındıran mağara, sarkıt ve dikitleriyle dikkat çeker.",
+      "gorsel_arama_terimi": "Sulu Mağara Keskin Kırıkkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Rahmi Pehlivanlı Müze Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Ünlü ressam Rahmi Pehlivanlı'nın doğup büyüdüğü geleneksel Keskin konağıdır. Yapı, dönemin yöresel mimari üslubunu yansıtır ve sanatçının yaşamına dair izleri sergiler.",
+      "gorsel_arama_terimi": "Rahmi Pehlivanlı Müze Evi Keskin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Keskin Konakları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Osmanlı ve erken Cumhuriyet dönemine tarihlenen geleneksel ahşap ve kerpiç sivil mimari örnekleridir. Taş kemerli kapıları ve cumbamsı çıkmalarıyla ilçe merkezine tarihi karakter kazandırır.",
+      "gorsel_arama_terimi": "Keskin konakları Kırıkkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacı Taşan Kültür Merkezi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Tarihi Taş Mektep binasında hizmet veren merkez, Keskin yöresi bozlak geleneği ve abdal kültürünün ustalarından Hacı Taşan'ın müzikal mirasını yaşatır.",
+      "gorsel_arama_terimi": "Keskin Taş Mektep Kırıkkale",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keskin Tavası",
+      "aciklama": "Kuzu pirzola veya kaburga etinin domates, biber ve sarımsakla özel bakır tavalarda fırınlanmasıyla hazırlanan tescilli yöresel yemek."
+    },
+    {
+      "ad": "Tuvalak",
+      "aciklama": "İnce bulgur, et ve baharatların yoğrulup küçük yuvarlaklar halinde et suyu ve salçayla pişirilmesiyle yapılan geleneksel sıcak yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bozkır ikliminin yumuşadığı ve tarihi sokakların rahatça gezilebildiği en uygun dönemdir.",
+    "ulasim_notu": "Kırıkkale il merkezine yaklaşık otuz kilometre mesafede yer alan ilçeye Kırıkkale-Kırşehir kara yolu üzerinden düzenli minibüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Bozlak ve abdal müziği geleneğinin merkezlerinden olan ilçede yerel çalgı yapımı ve bağlama icra kültürüne dair anlatılar önemli yer tutar."
+  },
+  "gorsel_arama_terimleri": [
+    "Sulu Mağara Keskin",
+    "Rahmi Pehlivanlı Müze Evi",
+    "Keskin Taş Mektep"
+  ]
+}

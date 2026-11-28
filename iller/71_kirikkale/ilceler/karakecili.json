@@ -1,0 +1,52 @@
+{
+  "plaka": "71",
+  "il_adi": "Kırıkkale",
+  "ilce_adi": "Karakeçili",
+  "ilce_slug": "karakecili",
+  "ilce_qid": "Q1916491",
+  "spot": "Kızılırmak kavisinde yükselen Çeşnigir Köprüsü ve asırlık Yörük Türkmen geleneğiyle Karakeçili, bozkırın kadim tarihini yaşatır.",
+  "genel_bakis": "Kırıkkale il merkezinin güneybatısında, Kızılırmak havzasında yer alan Karakeçili, adını Oğuzların Kayı boyuna mensup Karakeçili aşiretinden alan tarihi bir yerleşimdir. Anadolu Selçuklu döneminden itibaren önemli kervan yollarının Kızılırmak geçiş noktasında kurulan ilçe, nehrin kıyısında şekillenen derin vadisi ve bozkır tepeleriyle tipik İç Anadolu topoğrafyasını yansıtır. Bölgedeki yerleşim izleri antik çağlara kadar uzanmakta olup Selçuklu ve Osmanlı devirlerinde kilit bir konaklama ve geçit merkezi olma hüviyetini kesintisiz sürdürmüştür.\n\nİlçe kimliğinin en belirgin unsuru, yüzyıllardır kuşaktan kuşağa aktarılan Yörük Türkmen kültürü ve dokuma mirasıdır. Kızılırmak üzerindeki anıtsal Çeşnigir Köprüsü ve çevresindeki kanyon oluşumları Karakeçili sınırlarında doğal ve tarihi bir bütünlük oluşturur. Karasal iklimin hâkim olduğu ilçe toprakları, geniş tarım arazileri ve nehir boyundaki sulak alanlarıyla bozkır coğrafyasının yalın dokusunu gözler önüne serer.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çeşnigir Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kızılırmak üzerinde Selçuklu döneminde inşa edilen, Osmanlı devrinde Mimar Sinan tarafından onarılan anıtsal kesme taş köprüdür.",
+      "gorsel_arama_terimi": "Cesnigir Koprusu",
+      "wikidata_qid": "Q12813009"
+    },
+    {
+      "ad": "Çeşnigir Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak nehrinin aşındırdığı sarp kayaç yamaçları, nehir boyu yürüyüş güzergâhı ve bozkır kanyon manzarası sunan doğal vadi oluşumudur.",
+      "gorsel_arama_terimi": "Cesnigir Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Büklükale Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Kızılırmak kıyısındaki stratejik kayalık burunda konumlanan, Hitit döneminden Osmanlı devrine uzanan çok katmanlı arkeolojik yerleşimdir.",
+      "gorsel_arama_terimi": "Buklukale",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karakeçili Yufka Ekmeği",
+      "aciklama": "Bozkır buğdayı unundan sac üzerinde incecik açılarak pişirilen ve uzun süre tazeliğini koruyan geleneksel köy ekmeği."
+    },
+    {
+      "ad": "Tuvalak",
+      "aciklama": "İnce bulgur, kıyma ve baharatların harmanlanıp yuvarlanmasıyla pişirilen ve salçalı sosla sunulan geleneksel sıcak yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, nehir kıyısındaki kanyon vadisini gezmek ve açık hava yürüyüşleri yapmak için en uygun zamandır.",
+    "ulasim_notu": "Kırıkkale ve Ankara yönünden karayolu ile düzenli olarak ulaşım sağlanır; köprü ve ören yeri ilçe merkezine yakın mesafededir.",
+    "kulturel_ipucu": "İlçede her yıl eylül ayında düzenlenen Karakeçili Uluslararası Kültür Şenliği, Yörük Türkmen geleneklerini yakından gözlemleme imkânı sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Cesnigir Koprusu",
+    "Cesnigir Kanyonu",
+    "Buklukale"
+  ]
+}

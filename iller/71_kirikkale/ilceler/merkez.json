@@ -1,0 +1,56 @@
+{
+  "plaka": "71",
+  "il_adi": "Kırıkkale",
+  "ilce_adi": "Kırıkkale (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2317097",
+  "spot": "Cumhuriyet dönemi sanayi atılımıyla şekillenen Kırıkkale il merkezi, savunma sanayisi mirası, anıtsal yapıları ve Kızılırmak havzasındaki kültürel kökleriyle öne çıkar.",
+  "genel_bakis": "Kırıkkale il merkezi, 20. yüzyılın başlarında küçük bir köy yerleşimi iken Makine ve Kimya Endüstrisi kurumunun temellerinin atılmasıyla hızla gelişen bir Cumhuriyet sanayi kentidir. Savunma sanayisinin omurgasını oluşturan fabrikaların çevresinde planlanan şehir, İç Anadolu'nun stratejik demiryolu ve karayolu kavşak noktasında modern bir kimlik kazanmıştır.\n\nKent dokusu sanayi mirası yapıları, geniş meydanları ve çevre köylerindeki köklü Alevi-Bektaşi kültürüyle zenginleşir. Merkeze bağlı Hasandede köyündeki tarihi külliye ve kent merkezindeki anıt müzeler, bölgenin hem manevi geçmişini hem de Türkiye'nin yakın dönem endüstriyel dönüşümünü yansıtan başlıca duraklar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "MKE Silah Sanayi Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Cumhuriyet dönemi Türk savunma sanayisinin gelişimini sergileyen müze, Osmanlı ve erken Cumhuriyet dönemine ait kılıçlar, tüfekler, ağır silahlar ve ilk yerli askeri üretim örneklerine ev sahipliği yapar.",
+      "gorsel_arama_terimi": "MKE Silah Sanayi Müzesi Kırıkkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hasandede Camii ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "16. yüzyılda inşa edilen ve Kanuni Sultan Süleyman döneminde yaşamış mutasavvıf Hasan Dede'ye atfedilen külliye, kesme taş mimarisi ve geleneksel avlu düzeniyle kentin önemli manevi merkezlerindendir.",
+      "gorsel_arama_terimi": "Hasandede Camii Kırıkkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Nur Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Klasik Osmanlı mimarisinden esinlenerek kesme taştan inşa edilen anıtsal külliye, revaklı avlusu, geniş kubbesi ve kalem işi süslemeleriyle kent merkezinin silüetini belirleyen ana yapılardan biridir.",
+      "gorsel_arama_terimi": "Kırıkkale Nur Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tuvalak",
+      "aciklama": "İnce bulgur, dövülmüş et ve çeşitli baharatların yoğrulup küçük yuvarlaklar halinde şekillendirilmesiyle hazırlanan, nohutlu ve salçalı sosla pişirilen geleneksel bir çorba ve ana yemektir."
+    },
+    {
+      "ad": "Omaç",
+      "aciklama": "Tandırda pişirilmiş yufka ekmeklerin ufalanıp tereyağında kavrulan yumurtayla harmanlanmasıyla yapılan, pratik ve yöreye özgü doyurucu bir lezzettir."
+    },
+    {
+      "ad": "Yoğurtlu Tarhana",
+      "aciklama": "Yöreye has süzme yoğurt, buğday yarması ve nane ile güneşte kurutularak hazırlanan, tereyağlı naneli sos eşliğinde kaynatılan hafif ekşimsi kış çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ve sonbahar başı (eylül-ekim), karasal iklimin sert sıcakları başlamadan kenti ve açık alanları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Ankara'ya yaklaşık 75 kilometre mesafede bulunan il merkezine Ankara-Sivas Yüksek Hızlı Tren hattı ve sık aralıklarla çalışan şehirlerarası otobüslerle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Hasandede köyü ziyareti sırasında yerel Alevi-Bektaşi nefes geleneği ve aşık edebiyatı mirası hakkında yerel halktan aktarılan sözlü kültürü dinlemek deneyimi zenginleştirir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kırıkkale Nur Camii",
+    "MKE Silah Sanayi Müzesi",
+    "Hasandede Camii Kırıkkale"
+  ]
+}

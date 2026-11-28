@@ -1,0 +1,56 @@
+{
+  "plaka": "71",
+  "il_adi": "Kırıkkale",
+  "ilce_adi": "Sulakyurt",
+  "ilce_slug": "sulakyurt",
+  "ilce_qid": "Q118875357",
+  "spot": "Kızılırmak havzasının kuzeydoğu yamacında yer alan Sulakyurt, köklü Şeyh Şami mirası, tarihi camisi ve tarımsal vadileriyle İç Anadolu'nun sakin yerleşimlerindendir.",
+  "genel_bakis": "Sulakyurt, Kırıkkale il merkezinin kuzeydoğusunda, Kızılırmak havzasına bakan engebeli tepeler ile sulak vadilerin birleştiği bir coğrafyada konumlanır. Eski adı Kalecik kazasına bağlı Konur veya Çukurcak olarak bilinen yerleşim, 15. yüzyıldan itibaren bölgeye yerleşen Horasan erenlerinden Şeyh Şami Türbesi etrafında gelişmiştir. Engebeli arazi yapısına karşın ilçeden geçen derelerin beslediği tarım arazileri, yerleşime adını veren sulak tabiatı oluşturur.\n\nİlçenin iklimi karasal nitelikler taşırken vadi tabanları bağcılık, meyvecilik ve sebze tarımı için elverişli mikro alanlar meydana getirir. Ahşap tavan işçiliği ve taş mimarisiyle dikkat çeken Şeyh Şami Camii, yerleşimin manevi ve kültürel kimliğinin ana merkezidir. Sulakyurt, hem Dinek Dağı silsilesine komşu vadileri hem de sakin kır yaşamıyla İç Anadolu geleneksel dokusunu günümüze aktaran sakin bir ilçedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şeyh Şami Camii ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "15. yüzyılda Horasan'dan geldiği bilinen Şeyh Şami anısına inşa edilmiş külliye yapısıdır. Taş duvarları, ahşap tavan işçiliği ve yanındaki türbesiyle ilçenin tarihsel çekirdeğini meydana getirir.",
+      "gorsel_arama_terimi": "Sulakyurt Seyh Sami Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sulakyurt Vadisi ve Çevre Bahçeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin içinden ve çevresinden geçen derelerin oluşturduğu tarım vadisidir. Elma, ceviz ve geleneksel bağ alanlarıyla çevrili yeşil kuşak, ilçenin coğrafi kimliğini yansıtır.",
+      "gorsel_arama_terimi": "Sulakyurt Kırıkkale vadisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Konur Çeşmesi ve Doku Alanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin eski yerleşim alanlarında yer alan taş çeşmeler ve geleneksel Anadolu köy mimarisini yansıtan kerpiç-taş ev kalıntıları, yerleşimin kırsal mirasını sergiler.",
+      "gorsel_arama_terimi": "Sulakyurt tarihi sokaklar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sulakyurt Bağ Pekmezi",
+      "aciklama": "İlçe vadilerindeki yerel üzüm bağlarından toplanan üzümlerin geleneksel şırahane yöntemleriyle kaynatılmasıyla üretilen koyu kıvamlı doğal pekmez."
+    },
+    {
+      "ad": "Katma Aşı",
+      "aciklama": "Yarma buğday, nohut ve yoğurt veya ayran kullanılarak pişirilen, kırsal kesimde yaygın biçimde yapılan hafif ve doyurucu geleneksel çorba."
+    },
+    {
+      "ad": "Kırıkkale Kömbe Çöreği",
+      "aciklama": "Un, maya, tereyağı veya iç yağıyla hazırlanan, taş fırınlarda veya sac üzerinde ağır ağır pişirilen çıtır kabuklu yöresel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, vadi bahçelerinin yeşillendiği ve bağ bozumunun gerçekleştiği en uygun dönemdir.",
+    "ulasim_notu": "Kırıkkale il merkezine yaklaşık 50 kilometre mesafededir; il merkezinden ve Balışeyh yönünden asfalt il yolu üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki Şeyh Şami Türbesi çevresinde sürdürülen anma ve ziyaret gelenekleri ile köy odası sohbetleri yerel kültürün temel taşlarıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sulakyurt Şeyh Şami Camii",
+    "Sulakyurt Kırıkkale manzarası",
+    "Sulakyurt vadi ve bahçeler"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "plaka": "71",
+  "il_adi": "Kırıkkale",
+  "ilce_adi": "Çelebi",
+  "ilce_slug": "celebi",
+  "ilce_qid": "Q2424608",
+  "spot": "Kızılırmak Havzası'nın güneyinde, geniş bozkır platoları ve Çelebi Dağı eteklerinde geleneksel kırsal dokuyu koruyan sakin bir ilçe.",
+  "genel_bakis": "Kırıkkale'nin güney ucunda yer alan Çelebi, İç Anadolu'nun karakteristik bozkır morfolojisini yansıtan dalgalı arazileri ve tarım havzalarıyla öne çıkar. Yükseltisi yer yer bin metreyi aşan Çelebi Dağı kütlesinin çevrelediği ilçe, tarihsel süreçte Kızılırmak kıvrımlarına yakın kırsal yerleşimlerin ve kadim göçer yollarının kesişim noktasında gelişmiştir. Tipik plato yapısı, ilçenin genelinde tarla tarımı ile küçükbaş hayvancılığa dayalı sakin ve dingin bir yaşam biçimi oluşturmuştur.\n\nİlçe genelinde yer alan vadiler, doğal tepe formasyonları ve kırsal mahalle dokuları, İç Anadolu bozkırının yalın peyzajını gözlemleme imkânı sunar. Kalabalık kent merkezlerinden uzakta, açık bozkır ufku ve özgün kırsal mimari izleriyle çevrili Çelebi, doğayla baş başa kalmak ve yöresel kültürel mirası yerinde deneyimlemek isteyenler için yalın bir rota niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çelebi Dağı ve Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin en belirgin yükseltisini oluşturan dağ kütlesi, bozkır platosuna hâkim konumuyla doğa yürüyüşleri ve seyir imkânı sunar. Zirve hattından çevre ovalar ve kırsal yerleşimler izlenebilir.",
+      "gorsel_arama_terimi": "Celebi Dagi Kirikkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çelebi Kırsal Yerleşim Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel İç Anadolu taş ve kerpiç mimarisi izlerini taşıyan ilçe merkezi sokakları, tarımsal avluları ve tipik köy meydanı düzeniyle bölgenin yalın kırsal kimliğini yansıtır.",
+      "gorsel_arama_terimi": "Celebi Kirikkale evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çelebi Bozkır Vadileri ve Yayla Alanları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Bahar aylarında yeşillenen, yaz aylarında sarı bozkır dokusuna bürünen ilçe vadileri, hafif eğimli rotaları ve geniş ufkuyla sakin doğa turları için elverişlidir.",
+      "gorsel_arama_terimi": "Celebi Kirikkale bozkir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tuvalak",
+      "aciklama": "İnce bulgur, un ve baharat karışımından yuvarlanan küçük köftelerin salçalı ve nohutlu sos içinde pişirilmesiyle hazırlanan doyurucu bir yöre yemeğidir."
+    },
+    {
+      "ad": "Katma Aşı",
+      "aciklama": "Yarma buğday ve bakliyatın yoğurt ve nane sosu eşliğinde harmanlanmasıyla yapılan geleneksel bir bozkır çorbasıdır."
+    },
+    {
+      "ad": "Omaç",
+      "aciklama": "Kuru yufka parçalarının tereyağında yumurta ile hafifçe kavrulmasıyla hazırlanan pratik ve köklü bir kırsal hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı; bozkırın ılımanlaştığı mayıs, haziran ve eylül ayları açık hava gezileri için en uygun dönemdir.",
+    "ulasim_notu": "Kırıkkale il merkezine ve Keskin güzergâhına bağlanan karayolu üzerinden minibüs veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe genelinde imece kültürü, geleneksel tandır ekmeği yapımı ve küçükbaş hayvancılığa bağlı kırsal yaşam ritmi sürdürülmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Celebi Kirikkale",
+    "Celebi Dagi Kirikkale"
+  ]
+}

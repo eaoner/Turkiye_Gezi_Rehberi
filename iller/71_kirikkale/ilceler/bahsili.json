@@ -1,0 +1,56 @@
+{
+  "plaka": "71",
+  "il_adi": "Kırıkkale",
+  "ilce_adi": "Bahşılı",
+  "ilce_slug": "bahsili",
+  "ilce_qid": "Q4668881",
+  "spot": "Kızılırmak kıyısında uzanan Bahşılı, yeşil nehir boyu dinlenme alanları, verimli tarım arazileri ve sakin vadileriyle Kırıkkale'nin doğaya açılan kapısıdır.",
+  "genel_bakis": "Bahşılı, Kırıkkale kent merkezinin hemen güneybatısında, İç Anadolu Bölgesi'nin can damarı olan Kızılırmak'ın kıvrımları boyunca konumlanmış sakin bir ilçedir. Tarihsel kökleri Orta Anadolu konargöçer Türkmen aşiretlerinin yerleşim hareketlerine uzanan bölge, verimli alüvyon toprakları ve zengin su kaynakları sayesinde uzun yıllar boyunca tarım ve bahçecilik geleneğini sürdürmüştür. Kızılırmak havzasının sunduğu mikroklima özellikleri, ilçeyi çevre bozkır örtüsünden ayıran canlı bir yeşil vadi koridoruna dönüştürmektedir.\n\nİlçenin coğrafi karakteri, nehir boyundaki rekreasyon alanları, söğüt ve kavak korulukları ile yüksek tepe yamaçlarının birleşiminden oluşur. Özellikle nehir kenarında yer alan Celal Bayar Parkı, yürüyüş yolları, yeşil dinlenme alanları ve su kenarı peyzajıyla bölge halkının yanı sıra çevre illerden gelen doğaseverlerin de uğrak noktasıdır. Bozkırın ortasında serin bir mola imkânı sunan ilçe, sakin yaşam temposu ve kırsal dokusunu koruyan mahalleleriyle dinlendirici bir seyahat rotası vadeder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Celal Bayar Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak kıyısında geniş bir yeşil alana kurulan rekreasyon sahasıdır. Ağaçlık yürüyüş yolları, nehir manzaralı dinlenme noktaları ve temiz havasıyla ilçe sakinlerinin ve şehirden gelenlerin doğayla buluştuğu başlıca açık hava merkezidir.",
+      "gorsel_arama_terimi": "Bahşılı Celal Bayar Parkı Kırıkkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılırmak Nehir Boyu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe boyunca kıvrılarak akan Kızılırmak yatağını çevreleyen doğal koridordur. Söğüt ve kavak ağaçlarının eşlik ettiği kıyı şeridi, kuş gözlemi, sakin doğa yürüyüşleri ve nehir manzarası izlemek için elverişli doğal güzergâhlar sunar.",
+      "gorsel_arama_terimi": "Kızılırmak Bahşılı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeşil Vadi Dinlenme Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak vadisi tabanında yer alan, ağaç gölgeleri ve nehir akıntısının buluştuğu dinlenme mevkisidir. Nehir ekosistemini yakından inceleme ve bozkırın ortasında serin su sesleri eşliğinde dinlenme fırsatı verir.",
+      "gorsel_arama_terimi": "Bahşılı Yeşil Vadi Kızılırmak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keskin Tavası",
+      "aciklama": "Kuzu etinin domates, sarımsak ve biber eşliğinde sac ya da toprak fırın kaplarında kendi suyunda ağır ateşte pişirildiği meşhur yöresel et yemeğidir."
+    },
+    {
+      "ad": "Tuvalak",
+      "aciklama": "İnce bulgur, kıyma ve baharatların yoğrulup misket şeklinde yuvarlanmasıyla hazırlanan, salçalı ve nohutlu sıcak et suyunda kaynatılan doyurucu bir çorba çeşididir."
+    },
+    {
+      "ad": "Omaç",
+      "aciklama": "Kurutulmuş yufka ekmeklerinin ufalanarak tereyağında yumurta ile kavrulması esasına dayanan, pratik ve geleneksel bir kahvaltı lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kızılırmak boyundaki açık alan aktiviteleri ve yeşil örtüyü deneyimlemek için nisan ile ekim ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Kırıkkale il merkezine yaklaşık 5 kilometre mesafede bulunan ilçeye şehir merkezinden düzenli dolmuş seferleriyle veya şahsi araçla çok kısa sürede ulaşılabilir.",
+    "kulturel_ipucu": "Nehir boyu bahçelerinde yetiştirilen taze mevsim sebzelerini inceleyebilir, kırsal mahallelerde sürdürülen yufka açma ve kışlık hazırlık kültürüne tanıklık edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Bahşılı Celal Bayar Parkı",
+    "Kızılırmak Bahşılı Kırıkkale",
+    "Bahşılı Kızılırmak nehri"
+  ]
+}

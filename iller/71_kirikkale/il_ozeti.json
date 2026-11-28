@@ -1,0 +1,70 @@
+{
+  "plaka": "71",
+  "il_adi": "Kırıkkale",
+  "il_slug": "kirikkale",
+  "il_qid": "Q484392",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Kızılırmak'ın Kavisinde Kadim Köprüler ve Bozkır Mirası",
+  "kapak_alt_baslik": "Selçuklu taş işçiliğinden Cumhuriyet sanayisine uzanan nehir boyu tanıklığı",
+  "kapak_gorsel_sorgulari": [
+    "Cesnigir Koprusu",
+    "Cesnigir Kanyonu",
+    "Hasandede Camii",
+    "Sulu Magara Keskin"
+  ],
+  "editoryal_giris": "İç Anadolu'nun kalbinde, Kızılırmak'ın geniş kavisler çizerek yardığı bozkır platosunda konumlanan Kırıkkale; Selçuklu döneminden günümüze intikal eden anıtsal taş köprüleri, kadim kervan yolları ve Cumhuriyet devrinde şekillenen sanayi kimliğiyle özgün bir bozkır yerleşimidir. Nehrin binlerce yılda aşındırdığı derin vadi tabanları ve kanyon yamaçları, İç Anadolu florasının en yalın hâlini sergilerken kıyı boyunca yükselen tarihi taş mimari, bölgenin kadim geçiş kavşağı rolünü somutlaştırır.\n\nKeskin'in sarp kayalık dokusundaki yeraltı boşluklarından Hasandede ve Haydar Sultan külliyelerinin manevi mimarisine kadar uzanan bu kültür havzası; yerel taş konaklar, zengin kervansaray geleneği ve usta işi halk çalgıcılığı ile beslenir. Kızılırmak Vadisi boyunca uzanan geniş kanyon manzaraları, Dinek Dağı eteklerindeki yaylalar ve bozkırın dingin akışı, kenti Orta Anadolu'nun tarih ve coğrafya kesişimindeki seçkin duraklarından biri yapar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Kızılırmak vadisi ve platolar üzerine kurulu ilde karasal iklim hakimdir; kışlar soğuk ve sert, yazlar kurak geçer.",
+    "en_iyi_mevsim": "Mayıs-Haziran ile Eylül-Ekim dönemleri ırmak vadisi gezileri ve saha araştırmaları için en ılıman zamanlardır.",
+    "ulasim_mantigi": "Ankara'ya komşu karayolu ağı ve Yüksek Hızlı Tren hattı üzerinden il merkezine ve çevre ilçelere rahatça ulaşılır.",
+    "one_cikan_kimlik": [
+      "Kızılırmak Havzası",
+      "Selçuklu Taş Mimarisi",
+      "Bozkır Kültürü",
+      "Keskin Halk Mirası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kızılırmak Vadisi ve Selçuklu Mirası",
+      "duraklar": [
+        "Çeşnigir Köprüsü",
+        "Çeşnigir Kanyonu",
+        "Karaahmetli Tabiat Parkı",
+        "Hasandede Camii ve Türbesi"
+      ],
+      "aciklama": "Güne Selçuklu yadigârı Çeşnigir Köprüsü ve kanyon çevresindeki jeolojik oluşumları inceleyerek başlayın; ardından Kızılırmak kıyısındaki Karaahmetli sahasında bozkır ekosistemini gözlemleyip Hasandede Külliyesi'nin taş işçiliğini yerinde görün."
+    },
+    {
+      "gun": 2,
+      "baslik": "Bozkırın Tarihi ve Keskin Havzası",
+      "duraklar": [
+        "Sulu Mağara",
+        "Rahmi Pehlivanlı Müzesi",
+        "Haydar Sultan Külliyesi",
+        "MKE Silah Sanayi Müzesi"
+      ],
+      "aciklama": "Keskin ilçesindeki doğal galerileri barındıran Sulu Mağara ve tarihi konak dokusunu gezdikten sonra Haydar Sultan Külliyesi'ni ziyaret edin; kent merkezinde sanayi tarihine odaklanan MKE müzesiyle rotayı tamamlayın."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Keskin Tavası",
+      "aciklama": "Kuzu eti, sarımsak ve biberin fırın tepsisinde kendi suyunda ağır ağır pişirilmesiyle hazırlanan yöreye has fırın yemeği."
+    },
+    {
+      "ad": "Tuvalak",
+      "aciklama": "İnce bulgur ve kıymanın baharatlarla yoğrulup yuvarlanmasıyla yapılan, salçalı ve naneli sosla sunulan geleneksel yemek."
+    },
+    {
+      "ad": "Omaç",
+      "aciklama": "Doğranmış yufka ekmeğinin tereyağında yumurtayla harmanlanıp pişirilmesiyle yapılan doyurucu bir bozkır lezzeti."
+    },
+    {
+      "ad": "Delice Doğal Kaynak Tuzu",
+      "aciklama": "Delice havzasındaki dağlık kaynaklardan mineral zengini yer altı sularının doğal yöntemlerle buharlaştırılmasıyla elde edilen saf tuz."
+    }
+  ],
+  "editoryal_not": "Kızılırmak boyundaki yürüyüş alanlarında ve Keskin'in yamaç yerleşimlerinde bozkır rüzgârı hissedilir; mevsime uygun giysi ve rüzgârlık bulundurmak faydalıdır."
+}

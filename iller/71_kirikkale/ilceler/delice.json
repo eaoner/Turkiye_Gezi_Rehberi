@@ -1,0 +1,52 @@
+{
+  "plaka": "71",
+  "il_adi": "Kırıkkale",
+  "ilce_adi": "Delice",
+  "ilce_slug": "delice",
+  "ilce_qid": "Q2499402",
+  "spot": "Kızılırmak havzasının bereketli topraklarında yer alan Delice, antik çağlardan günümüze uzanan doğal kaynak tuzu yatakları ve üzüm bağlarıyla tanınır.",
+  "genel_bakis": "Kırıkkale'nin doğusunda konumlanan Delice, İç Anadolu bozkırının kendine has coğrafi karakterini yansıtan bir yerleşimdir. Delice Çayı vadisi boyunca uzanan ilçe arazisi, tarih boyunca tarımsal üretim ve kervan yolları açısından kilit bir geçiş güzergâhı oluşturmuştur. Yöredeki zengin jeolojik yapı, yer altından kendiliğinden yüzeye çıkan mineral yüklü kaynak sularını ve bu sulardan elde edilen geleneksel tuz üretim kültürünü beslemiştir.\n\nİlçe genelinde bağcılık ve karpuz tarımı köklü bir geleneğe sahiptir. Çevresindeki tepelerde antik yerleşim izleri, höyükler ve kaya mezarları barındıran Delice, tarımsal üretimi ve kırsal mirasıyla İç Anadolu'nun sakin duraklarından birini oluşturur. Kırıkkale-Yozgat-Samsun kara yolu ağının kesişiminde yer alması da ilçenin ulaşım açısından kolay erişilebilir bir noktada bulunmasını sağlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Delice Doğal Kaynak Tuzu Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dağlık arazideki fay kırıklarından doğal yolla yüzeye çıkan zengin mineralli kaynak suyunun buharlaştırılması yöntemiyle tuz elde edilen üretim havzasıdır.",
+      "gorsel_arama_terimi": "Delice tuzlası Kırıkkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Delice Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak'ın en önemli kollarından biri olan Delice Çayı'nın şekillendirdiği geniş vadi tabanı, sulak alan dokusu ve tarımsal peyzajıyla öne çıkar.",
+      "gorsel_arama_terimi": "Delice Çayı Kırıkkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karaburç Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Delice sınırları içerisinde bulunan ve Eski Tunç Çağı ile Demir Çağı izlerini taşıyan arkeolojik sit alanıdır.",
+      "gorsel_arama_terimi": "Delice Kırıkkale höyük",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Delice Doğal Kaynak Tuzu",
+      "aciklama": "Yer altı kaynak sularının güneşte kurutulmasıyla katkısız elde edilen ve yüksek mineral içeriğine sahip coğrafi tescilli tuz."
+    },
+    {
+      "ad": "Delice Üzümü ve Pekmezi",
+      "aciklama": "Yöredeki geleneksel bağlarda yetiştirilen üzümlerden odun ateşinde kaynatılarak üretilen koyu kıvamlı katkısız pekmez."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı, bozkır ikliminin aşırı sıcak veya soğuklarından kaçınarak vadi boyunca gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Kırıkkale il merkezine yaklaşık elli kilometre mesafededir; Ankara-Samsun kara yolu üzerinden düzenli seferlerle kolayca ulaşılır.",
+    "kulturel_ipucu": "Hasat döneminde kurulan geleneksel pazar tezgâhlarında yöreye özgü bağ ürünlerini ve kaynak tuzunu yerel üreticilerden inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Delice Kırıkkale",
+    "Delice Çayı",
+    "Delice tuzlası"
+  ]
+}

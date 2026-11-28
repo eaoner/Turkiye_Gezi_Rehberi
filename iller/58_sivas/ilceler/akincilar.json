@@ -1,0 +1,63 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Akıncılar",
+  "ilce_slug": "akincilar",
+  "ilce_qid": "Q49100452",
+  "spot": "Kelkit Vadisi'nin bereketli havzasında yer alan Akıncılar, İç Anadolu ile Karadeniz kültürünün kesiştiği verimli tarım toprakları ve köklü yerleşim mirasıyla öne çıkar.",
+  "genel_bakis": "Sivas'ın kuzeydoğusunda konumlanan Akıncılar, tarihi adıyla Ezbider olarak bilinen ve Kelkit Çayı'nın şekillendirdiği verimli topraklarda kurulu kadim bir yerleşim merkezidir. İlçe coğrafyası, İç Anadolu'nun karasal yaylaları ile Karadeniz ardı dağ kuşaklarının geçiş koridorunda uzanır. Bölgenin çevresini saran sarp yükseltiler vadide yumuşayan bir mikroklima iklimi yaratırken, tarımsal bereketi ve yemyeşil ova tabanını besleyen su kaynakları tarih boyunca kesintisiz iskan görmesini sağlamıştır.\n\nİlçe genelinde kadim göç yolları, Roma ve Bizans izlerini taşıyan kale kalıntıları ile Osmanlı dönemi dini mimari örnekleri bir arada varlığını sürdürür. Kelkit Çayı taşkın ovasının zengin alüvyonları üzerinde yetişen yerel tarım ürünleri ve vadinin tipik mimarisini yansıtan kırsal konut dokusu Akıncılar'ın karakteristik kimliğini belirler. Yüksek kesimlerdeki yaylalar ise geleneksel yaylacılık pratiklerinin devam ettiği doğal yaşam sahaları olarak değer taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kelkit Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Akıncılar boyunca uzanan vadi tabanı, akarsu boyunca şekillenen zengin alüvyal düzlükleri ve flora çeşitliliğiyle yürüyüş ve doğa gözlemi için önemli bir güzergah sunar.",
+      "gorsel_arama_terimi": "Kelkit Cayi Vadisi Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kılıçkaya Baraj Gölü Kıyısı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kelkit Çayı üzerinde yer alan baraj gölünün ilçe sınırlarında kalan kıyı şeridi, geniş su yüzeyi manzarası ve çevresindeki doğal peyzajıyla sakin bir dinlenme alanı oluşturur.",
+      "gorsel_arama_terimi": "Kilickaya Baraj Golu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hatipoğlu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Akıncılar Yukarı Mahalle'de yer alan ve ilçenin en eski ibadethanelerinden biri kabul edilen yapı, sade taş işçiliği ve geleneksel bölge mimarisinin izlerini yansıtır.",
+      "gorsel_arama_terimi": "Akincilar Hatipoglu Camii Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Erence Köyü Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eski dönemlerde vadi geçişini denetlemek üzere yüksek bir kaya kütlesi üzerine inşa edilen sur ve burç kalıntıları, ilçenin stratejik askeri geçmişini belgeler.",
+      "gorsel_arama_terimi": "Erence Kalesi Akincilar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akıncılar Kavunu",
+      "aciklama": "Kelkit Vadisi'nin mikroklima özellikli alüvyal topraklarında yetişen, yoğun kokusu, lifsiz yapısı ve tatlı aromasıyla bilinen tescilli yerel tarım ürünüdür."
+    },
+    {
+      "ad": "Sivas Katmeri",
+      "aciklama": "Mayalı hamurun ince katlar halinde tereyağı ile açılarak fırınlanmasıyla hazırlanan, gevrek dokulu geleneksel hamur işidir."
+    },
+    {
+      "ad": "Hingel",
+      "aciklama": "Özenle açılan hamur bezelerinin patates veya baharatlı iç harçla muska şeklinde kapatılıp haşlanmasıyla sunulan yöresel mantı çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğanın yeşerdiği, tarımsal hasat döneminin başladığı ve ılıman hava koşullarının hüküm sürdüğü mayıs ile eylül ayları arası uygundur.",
+    "ulasim_notu": "D100 karayolu üzerinden Suşehri güzergahı takip edilerek ilçeye kara yolu ile rahatça ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Kelkit Vadisi geçiş kuşağında yer alan ilçede İç Anadolu gelenekleri ile Karadeniz yayla kültürü ve müzik unsurları iç içe yaşatılır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kelkit Cayi Vadisi",
+    "Kilickaya Baraj Golu",
+    "Akincilar Sivas manzarasi"
+  ]
+}

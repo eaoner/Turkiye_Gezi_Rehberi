@@ -1,0 +1,52 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Koyulhisar",
+  "ilce_slug": "koyulhisar",
+  "ilce_qid": "Q2621637",
+  "spot": "Kelkit Vadisi'nin kuzey yamacında orman dokusu, yaylaları ve köklü kale kalıntılarıyla Karadeniz ile İç Anadolu'yu buluşturan dağlık ilçe.",
+  "genel_bakis": "Koyulhisar, Sivas'ın kuzey kesiminde Kelkit Çayı Vadisi boyunca uzanan dağlık ve ormanlık arazisiyle dikkat çeker. İç Anadolu ile Karadeniz geçiş kuşağında konumlanması, ilçeye zengin bir bitki örtüsü, serin yaylalar ve nemli bir mikroiklim kazandırır. Tarih boyunca Roma, Bizans, Danişmentliler ve Osmanlı hakimiyetinde kalan ilçe, sarp kayalıklar üzerine kurulu kale kalıntılarıyla stratejik önemini uzun süre korumuştur.\n\nYükseltisi bin metrenin üzerinde seyreden ilçe coğrafyasında Eğriçimen Yaylası gibi geniş çayırlıklar, çam ormanları ve berrak su kaynakları yer alır. Tarım ve hayvancılığa dayalı kırsal yaşam kültürünü koruyan Koyulhisar; geleneksel yaylacılık pratikleri, vad boyunca uzanan meyve bahçeleri ve sakin doğasıyla bölgesel geçiş kuşağının özgün yerleşimlerinden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Eğriçimen Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güneybatısında sarıçam ormanlarıyla çevrili, ortasından kaynak sularının aktığı geniş çayırlık alan. Geleneksel ahşap yayla evleri ve temiz havasıyla yaz aylarında yöre halkının buluşma noktasıdır.",
+      "gorsel_arama_terimi": "Eğriçimen Yaylası Koyulhisar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Koyulhisar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim sarp kayalık tepe üzerinde yer alan savunma yapısı. Roma ve Orta Çağ dönemlerinden izler taşıyan sur kalıntıları Kelkit Vadisi'ne panoramik bakış sunar.",
+      "gorsel_arama_terimi": "Koyulhisar Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dumanbaba Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanları arasında yer alan, yüksek rakımlı çayırları ve doğal pınarlarıyla bilinen serin yayla yerleşimi. Doğa yürüyüşü ve açık hava etkinlikleri için elverişli bir güzergahtır.",
+      "gorsel_arama_terimi": "Dumanbaba Yaylası Koyulhisar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Koyulhisar Domatesi",
+      "aciklama": "Kelkit Vadisi'nin ılık mikroklimasında yetişen, ince kabuklu, sulu ve kendine has aromaya sahip coğrafi tescilli tarla domatesi."
+    },
+    {
+      "ad": "Pehli Pilavı",
+      "aciklama": "Haşlanmış ve kemiğinden ayrılmış kuzu etinin tereyağlı pirinç pilavı üzerinde servis edildiği geleneksel fırın yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaylaların yeşerdiği ve vadide serin havanın hissedildiği haziran ile eylül ayları arasındaki dönemdir.",
+    "ulasim_notu": "D100 karayolu üzerinden Kelkit Vadisi boyunca özel araç veya il merkezinden kalkan minibüslerle ulaşım sağlanır.",
+    "kulturel_ipucu": "Yaz aylarında düzenlenen yayla buluşmalarında yerel ezgiler ve imece kültürü yakından gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Eğriçimen Yaylası Koyulhisar",
+    "Koyulhisar Kalesi Sivas",
+    "Kelkit Vadisi Koyulhisar"
+  ]
+}

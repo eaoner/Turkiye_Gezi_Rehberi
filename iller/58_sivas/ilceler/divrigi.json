@@ -1,0 +1,59 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Divriği",
+  "ilce_slug": "divrigi",
+  "ilce_qid": "Q2755924",
+  "spot": "Anadolu taş işçiliğinin doruk noktası kabul edilen UNESCO tescilli anıtsal külliyesi, kalesi ve sivil mimari mirasıyla Divriği, tarihin derin izlerini taşır.",
+  "genel_bakis": "Divriği, Çaltı Çayı vadisi boyunca uzanan dağlık ve engebeli arazisi üzerinde, antik çağlardan bu yana stratejik konuma sahip köklü bir yerleşim merkezidir. Hititlerden Bizans'a, Mengüceklilerden Osmanlı dönemine kadar önemli kervan yollarının kesişim noktasında bulunan ilçe, özellikle Mengücek Beyliği döneminde inşa edilen anıtsal yapılarıyla Anadolu-İslam sanatının en nadide örneklerini bünyesinde barındırır.\n\nİlçenin sivil mimarisi, dik yamaçlara uyum sağlayan geleneksel Divriği konakları, taş sokak dokusu ve kalesiyle bir bütünlük sunar. Demir madenleri bakımından zengin olan yöre, Çaltı Kanyonu ve çevresindeki sarp vadilerle birlikte dağlık İç Anadolu ve Doğu Anadolu geçiş kuşağının coğrafi karakterini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Divriği Ulu Camii ve Darüşşifası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1228 yılında Mengücek hükümdarı Ahmed Şah ve eşi Melike Turan Melek tarafından yaptırılan külliye, eşsiz taş kabartmaları ve portalleriyle UNESCO Dünya Mirası Listesi'ndedir.",
+      "gorsel_arama_terimi": "Divrigi Great Mosque",
+      "wikidata_qid": "Q285514"
+    },
+    {
+      "ad": "Divriği Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çaltı Vadisi'ne hakim sarp kayalıklar üzerine inşa edilen kale, Mengücekliler ve Selçuklular döneminde onarılan sağlam burçları ve sur duvarlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Divrigi Castle",
+      "wikidata_qid": "Q4118847"
+    },
+    {
+      "ad": "Divriği Tarihi Konakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Ayan Kaymakam Konağı ve Tevrüzlü Konağı gibi örneklerle temsil edilen geleneksel yapılar, ahşap karkas arası taş dolgulu mimarisi ve cumbasıyla korunmuştur.",
+      "gorsel_arama_terimi": "Divrigi Mansions",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çaltı Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çaltı Çayı'nın sarp kalker kayalıkları yarmasıyla oluşan kanyon, demiryolu hattının da içinden geçtiği etkileyici kireçtaşı yarıklarıyla zengin jeolojik oluşumlar sunar.",
+      "gorsel_arama_terimi": "Calti Gorge Divrigi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Divriği Pilavı",
+      "aciklama": "Kuzu eti, nohut, badem ve kuş üzümüyle harmanlanan, özel baharatlarla demlendirilen tescilli yöresel pilav."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "Bahar aylarında dağlardan toplanan madımak otunun bulgur, soğan ve çemenle pişirilmesiyle yapılan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, açık hava yürüyüşleri ve tarihi mekan ziyaretleri için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Sivas il merkezine yaklaşık 175 kilometre mesafede yer alan ilçeye karayolu haricinde Sivas-Erzurum demiryolu hattı üzerinden trenle ulaşım mümkündür.",
+    "kulturel_ipucu": "Ulu Cami portallerindeki taş işçiliği, günün farklı saatlerinde vuran güneş ışığıyla değişen gölge oyunları meydana getirir."
+  },
+  "gorsel_arama_terimleri": [
+    "Divrigi Great Mosque",
+    "Divrigi Castle",
+    "Divrigi Mansions"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Hafik",
+  "ilce_slug": "hafik",
+  "ilce_qid": "Q1980478",
+  "spot": "Kızılırmak havzasındaki karstik gölleri ve prehistorik kazık direkli göl evleri mirasıyla öne çıkan doğa durağı.",
+  "genel_bakis": "Hafik, İç Anadolu Bölgesi'nin doğusunda, Sivas havzası ile Kelkit vadisi geçiş kuşağında yer alan köklü bir yerleşimdir. İlçe coğrafyasının en belirgin niteliği, jips karstı topografyası üzerinde meydana gelmiş çöküntü çanakları ve bu çanakları dolduran doğal göl sistemleridir. Neolitik ve Kalkolitik çağlardan itibaren yerleşime sahne olan ilçe toprakları, antik dönemlerden bu yana doğu-batı eksenli ticaret güzergâhlarının üzerinde konumlanmıştır.\n\nİlçenin doğal mirasının merkezinde yer alan Hafik Gölü, dip çamurlarında korunan ahşap kazık kalıntılarıyla Anadolu arkeolojisinde göl içi palafit yerleşimlerinin nadir örnekleri arasında kabul edilir. Kızılırmak'ın beslediği verimli vadi tabanları, sulak alan florası ve etrafını saran step tepeleri, Hafik'i hem biyoçeşitlilik gözlemleri hem de geleneksel İç Anadolu kırsal yaşam kültürünü incelemek isteyenler için sakin ve özgün bir rota haline getirmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hafik Gölü (Koçhisar Gölü)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Jips karstı erime çanağında oluşmuş tatlı su gölüdür. Dip tabakasında tespit edilen tarih öncesi ahşap kazıklı palafit yerleşim izleriyle arkeolojik değere sahiptir. Sazlık alanları su kuşlarının göç yolunda mola noktası oluşturur.",
+      "gorsel_arama_terimi": "Hafik Golu Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pekerç / Hafik Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezine yakın konumda bulunan höyük, Kalkolitik, Tunç Çağı ve Demir Çağı tabakalarını barındırır. Göl kıyısındaki kadim yerleşim dokusunun karasal uzantısını oluşturan alan, bölgenin tarihöncesi kronolojisine ışık tutar.",
+      "gorsel_arama_terimi": "Hafik Hoyugu Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tuzhisar Kilisesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçeye bağlı Tuzhisar Köyü sınırlarında yer alan ve Geç Osmanlı dönemine tarihlenen taş işçilikli dini yapıdır. Bölgedeki çok kültürlü kırsal mimari geçmişin somut tanıkları arasındadır.",
+      "gorsel_arama_terimi": "Tuzhisar Kilisesi Hafik",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hafik Sazanı Buğulama",
+      "aciklama": "İlçedeki karstik göllerden avlanan tatlı su sazanlarının tereyağı, soğan ve defne yaprağıyla fırınlanmasıyla hazırlanan göl havzasına özgü yemek."
+    },
+    {
+      "ad": "Sivas Katmeri",
+      "aciklama": "Mayalı hamurun arasına bol tereyağı sürülerek kat kat açılması ve saç üzerinde ya da taş fırında gevrek pişirilmesiyle yapılan geleneksel hamur işi."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "Bahar aylarında ilçe meralarından toplanan taze madımak otunun pastırma çemeni, bulgur, soğan ve sarımsakla pişirilmesiyle hazırlanan yöresel tencere aşı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-Ekim ayları arasındaki dönem, sulak alan çevresinde yürüyüş yapmak ve bozkır florasını incelemek için en elverişli iklim şartlarını sunar.",
+    "ulasim_notu": "Sivas il merkezine yaklaşık 38 kilometre mesafede olup D200/E88 karayolu üzerinden karayoluyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Göl çevresindeki kuş gözlem noktalarını ziyaret ederken sulak alan ekosistemini ve sazlık dokusunu korumaya özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hafik Golu",
+    "Hafik Sivas",
+    "Koc-hisar Golu Hafik"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "İmranlı",
+  "ilce_slug": "imranli",
+  "ilce_qid": "Q2628979",
+  "spot": "Kızılırmak'ın doğduğu Kızıldağ eteklerinde yükselen İmranlı, yüksek yaylaları, zengin arıcılık kültürü ve yalın doğasıyla dikkat çeker.",
+  "genel_bakis": "Sivas'ın doğusunda, İç Anadolu ile Doğu Anadolu geçiş kuşağında yer alan İmranlı, Türkiye'nin en uzun nehri olan Kızılırmak'ın kaynak noktasına ev sahipliği yapar. Yaklaşık 1600 metre rakıma kurulu olan ilçe, kuzeyinde Karadeniz sıra dağlarının uzantıları, güneyinde ise sert karasal iklimin belirlediği geniş plato düzlükleriyle çevrilidir. Dağ yamaçlarından fışkıran kaynak suları ve zengin flora yapısı, ilçenin coğrafi kimliğini şekillendiren temel unsurlar arasında bulunur.\n\nİmranlı ve çevresi, yüksek rakımın getirdiği temiz yayla havası ve endemik kır çiçekleriyle geleneksel arıcılık için elverişli bir ortam oluşturur. Kızıldağ'ın güney yamaçlarında doğan dereler vadi boyunca ilerleyerek nehir yatağını büyütür. Doğal yaşam ritmini koruyan yayla yerleşimleri, taş ve ahşap dokulu kırsal mimarisi ile sakin rota arayışındaki gezginler için dingin bir keşif coğrafyası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kızılırmak'ın Kaynağı (Kızıldağ)",
+      "kategori": "Doğal Alan",
+      "aciklama": "İmranlı sınırları içerisindeki Kızıldağ eteklerinden doğan Kızılırmak, yüzlerce kilometrelik yolculuğuna buradan başlar. Kaynak çevresindeki soğuk su gözeleri ve dağ manzarası ilgi çekicidir.",
+      "gorsel_arama_terimi": "Kızıldağ Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İmranlı Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak üzerinde sulama amacıyla inşa edilen baraj gölü, çevresindeki sarp tepeler ve geniş su aynası ile bölgenin en önemli sucul ekosistemlerinden biridir.",
+      "gorsel_arama_terimi": "İmranlı Barajı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızıldağ Geçidi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Sivas-Erzincan karayolu üzerinde 2190 metre irtifada yer alan geçit, İç Anadolu ile Doğu Anadolu arasındaki en yüksek ve zorlu dağ geçitlerinden biri olarak etkileyici panoramalar sunar.",
+      "gorsel_arama_terimi": "Kızıldağ Geçidi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İmranlı Balı",
+      "aciklama": "Kızıldağ eteklerindeki zengin kır çiçekleri ve geven otundan beslenen arıların ürettiği, aroması ve yoğun kıvamıyla öne çıkan tescilli nitelikteki yayla balı."
+    },
+    {
+      "ad": "Pehli",
+      "aciklama": "Kemikli koyun etinin yayla tereyağı eşliğinde fırında uzun süre ağır ateşte pişirilmesiyle hazırlanan geleneksel et yemeği."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "İlkbaharda yayla yamaçlarından toplanan taze madımak otunun bulgur ve soğanla harmanlanıp pişirildiği yöresel çorba niteliğindeki yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sert kış koşulları sebebiyle bölgeyi keşfetmek için kır çiçeklerinin açtığı haziran-ağustos arası yaz dönemi en elverişli zamandır.",
+    "ulasim_notu": "İlçe, Sivas-Erzincan D200 devlet karayolu üzerinde konumlanmış olup Sivas il merkezine kara yoluyla yaklaşık 105 kilometre uzaklıktadır.",
+    "kulturel_ipucu": "Yüksek yaylalarda süregelen arıcılık faaliyetleri ve geleneksel dokuma kilim motifleri ilçenin köklü kırsal kültür mirasını yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kızıldağ Sivas",
+    "İmranlı Barajı",
+    "Kızıldağ Geçidi"
+  ]
+}

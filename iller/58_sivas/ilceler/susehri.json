@@ -1,0 +1,55 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Suşehri",
+  "ilce_slug": "susehri",
+  "ilce_qid": "Q2319523",
+  "spot": "Kelkit Vadisi ile İç Anadolu düzlüklerinin kesişim noktasında yer alan Suşehri, verimli tarım havzası ve tarihi kervan yolları mirasıyla öne çıkar.",
+  "genel_bakis": "Sivas'ın kuzeydoğusunda, Karadeniz Bölgesi geçiş kuşağında konumlanan Suşehri, Kelkit Havzası'nın bereketli toprakları üzerinde kuruludur. Tarih boyunca doğu-batı ve kuzey-güney aksındaki ticaret ile askeri intikal yollarının kilit noktalarından biri olan ilçe, Roma ve Bizans dönemlerinde 'Nikopolis' yakınlarındaki yerleşim dokusuyla önem kazanmış, Selçuklu ve Osmanlı idaresi altında kervan konaklama merkezi kimliğini sürdürmüştür.\n\nİç Anadolu'nun karasal iklimi ile Karadeniz'in ılıman vadilerinin buluştuğu coğrafyası, ilçeye hem zengin bir tarımsal çeşitlilik hem de geniş yaylalar kazandırır. Kılıçkaya Baraj Gölü kıyısındaki doğal rekreasyon alanları, çam ormanlarıyla kaplı yüksek platolar ve geleneksel vadi kültürü, Suşehri'nin özgün kimliğini oluşturan başlıca unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kılıçkaya Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kelkit Çayı üzerinde kurulan baraj gölü, geniş su yüzeyi ve kıyı şeridindeki rekreasyon alanlarıyla ilçenin en önemli doğal dinlenme merkezidir. Su sporları ve doğa yürüyüşleri için uygun çevre koşullarına sahiptir.",
+      "gorsel_arama_terimi": "Kilicsekisi Kilickaya Dam Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kösedağ Zirvesi ve Mesire Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Tarihte 1243 Kösedağ Savaşı'na sahne olan dağ silsilesi, yüksek rakımı, zengin flora örtüsü ve panoramik vadi manzaralarıyla doğa yürüyüşü ve dağcılık rotaları sunar.",
+      "gorsel_arama_terimi": "Kosedag Mountain Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Balhatun Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin köklü geçmişini yansıtan Osmanlı dönemi mimari örneklerinden olan yapı, kesme taş işçiliği ve dönemin yöresel taş mimarisini yansıtan yalın kurgusuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Susehri Balhatun Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Suşehri Kuru Fasulyesi",
+      "aciklama": "Kelkit Vadisi'nin alüvyal topraklarında yetiştirilen, ince kabuklu, çabuk pişen ve lezzetiyle bilinen tescilli bakliyat türüdür."
+    },
+    {
+      "ad": "Suşehri Pidesi",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, yöresel peynir veya kıymalı harç ile hazırlanan çıtır kenarlı geleneksel hamur işidir."
+    },
+    {
+      "ad": "Kelle Tatlısı",
+      "aciklama": "Özellikle bayram ve özel günlerde fındık veya ceviz içiyle hazırlanan, şerbetli geleneksel bir fırın tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve yayla gezileri için haziran ile eylül ayları arasındaki dönem en elverişli iklim koşullarını sunar.",
+    "ulasim_notu": "D100 (E80) karayolu üzerinde bulunan ilçeye kara yolu ile ulaşım son derece rahattır; Sivas il merkezine yaklaşık 130 kilometre mesafededir.",
+    "kulturel_ipucu": "İlçenin zengin tarım ürünlerinin sergilendiği pazar günlerinde kurulan yerel üretici tezgâhlarını incelemek vadinin bereketini tanımak için önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Susehri Sivas",
+    "Kilickaya Baraji Sivas"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Kangal",
+  "ilce_slug": "kangal",
+  "ilce_qid": "Q4319786",
+  "spot": "Şifalı sularıyla tanınan Balıklı Çermik ve dünyaca ünlü Kangal çoban köpeğinin anavatanı olan ilçe, İç Anadolu'nun yüksek bozkır yaylalarında köklü bir kültürü yaşatır.",
+  "genel_bakis": "Kangal, İç Anadolu Bölgesi'nin doğusunda, Sivas havzası ile Doğu Anadolu geçiş kuşağında yer alan geniş platolar ve dağlık alanlarla çevrili kadim bir yerleşim merkezidir. Bölge tarih boyunca kervan yollarının kavşağında bulunmuş, Hitit, Roma, Selçuklu ve Osmanlı dönemlerinde iskân görmüştür. Karasal iklimin hâkim olduğu ilçe coğrafyası, yüksek rakımlı meraları ve bozkır bitki örtüsüyle geleneksel hayvancılık faaliyetleri için ideal bir zemin sunar.\n\nİlçenin en belirgin kültürel ve doğal simgeleri arasında dünyaca tanınan Kangal çoban köpeği ile sağlık turizminin önemli merkezlerinden Balıklı Kaplıca yer alır. Kaplıcadaki termal havuzlarda yaşayan hekim balıklar, cilt rahatsızlıklarının hafifletilmesinde geleneksel bir şifa kaynağı olarak kabul edilir. İlçe merkezi ve köylerinde yer alan tarihi camiler, köprüler ve yayla yerleşimleri, Kangal'ın sakin ve karakteristik Anadolu kimliğini pekiştirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kangal Balıklı Kaplıcası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine bağlı Kavak köyü yakınlarında yer alan ve yaklaşık 37 derece sıcaklıktaki termal sularında Cyprinion macrostomus ve Garra rufa türü balıkların yaşadığı kaplıcadır. Sedef hastalığı gibi cilt sorunlarına sağladığı doğal destek ile tıp literatüründe geniş yer bulur.",
+      "gorsel_arama_terimi": "Kangal Balıklı Kaplıca",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kangal Çoban Köpeği Eğitim ve Yetiştirme Çiftliği",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Dünya çapında bilinen Kangal köpeklerinin ırk standartlarının korunması ve yetiştirilmesi amacıyla kurulan merkezdir. Ziyaretçilere bozkır koşullarına uyum sağlamış bu kadim ırkın morfolojik özellikleri ve tarihsel çobanlık geçmişi tanıtılır.",
+      "gorsel_arama_terimi": "Kangal dog",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kangal Alacahan Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İpek Yolu güzergâhında yer alan ve Selçuklu döneminde inşa edildiği bilinen tarihi handır. Siyah ve beyaz kesme taş sıralarıyla örülü duvarları, anıtsal taçkapısı ve tonozlu iç mekân kurgusuyla Anadolu kervansaray mimarisinin özgün örneklerindendir.",
+      "gorsel_arama_terimi": "Alacahan Kangal",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kangal Koyun Yoğurdu",
+      "aciklama": "Yüksek rakımlı platolarda beslenen koyunların sütünden geleneksel yöntemlerle mayalanan, yoğun kıvamlı ve hafif aromalı bir yoğurttur."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "Bahar aylarında kırsal alanlardan toplanan madımak otunun bulgur, pastırma veya kıyma eşliğinde kısık ateşte pişirilmesiyle hazırlanan yöresel yemektir."
+    },
+    {
+      "ad": "Kesme Çorbası",
+      "aciklama": "Elde açılıp ince kesilen hamurların yeşil mercimek ve nane sosuyla harmanlandığı, doyurucu bir geleneksel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, sert geçen kış mevsiminin ardından yaylaları ve açık alanları gezmek için en elverişli dönemdir.",
+    "ulasim_notu": "Sivas il merkezine yaklaşık 85 kilometre mesafede bulunan ilçeye kara yolu ve demir yolu seferleri ile düzenli ulaşım sağlanır.",
+    "kulturel_ipucu": "Bozkır yayla kültürünün sürdüğü köylerde sürüler korunurken Kangal köpeklerine temkinli ve mesafeli yaklaşılması önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kangal Balıklı Kaplıca",
+    "Alacahan Kangal"
+  ]
+}

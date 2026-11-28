@@ -1,0 +1,75 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Sivas (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2545979",
+  "spot": "Selçuklu medreseleri, Osmanlı anıtları ve Millî Mücadele mirasıyla Anadolu tarihinin kesişim noktası.",
+  "genel_bakis": "Sivas Merkez, tarih boyunca İpek Yolu üzerinde yer alarak farklı medeniyetlerin idari ve kültürel merkezlerinden biri olmuştur. Selçuklu döneminde inşa edilen anıtsal medreseleri, çinili minareleri ve taş işçiliği örnekleriyle Anadolu Türk-İslam mimarisinin açık hava müzesi niteliğindedir. Kent merkezinde bir arada yükselen Çifte Minareli Medrese, Buruciye Medresesi ve Şifaiye Medresesi, dönemin ilim ve sanat hayatının ulaştığı seviyeyi yansıtır.\n\nCumhuriyet dönemine geçişte de kritik bir rol üstlenen ilçe, 4 Eylül 1919 Sivas Kongresi'ne ev sahipliği yaparak bağımsızlık mücadelesinin temel kararlarının alındığı merkez olmuştur. Geniş kent meydanı çevresinde toplanan tarihi yapılar, geleneksel zanaat kolları ve zengin mutfak kültürü, Sivas Merkez'in kadim kimliğini günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çifte Minareli Medrese",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1271 yılında İlhanlı veziri Şemseddin Cüveyni tarafından yaptırılan eser, anıtsal taş taç kapısı ve çinilerle bezeli iki zarif minaresiyle Selçuklu mimarisinin en bilinen simgelerindendir.",
+      "gorsel_arama_terimi": "Sivas Çifte Minareli Medrese",
+      "wikidata_qid": "Q6097151"
+    },
+    {
+      "ad": "Gök Medrese",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1271 yılında Sahip Ata Fahreddin Ali tarafından inşa ettirilen medrese, mermer taç kapısındaki kabartma süslemeleri ve gök mavisi çinilerle kaplı minareleriyle öne çıkar.",
+      "gorsel_arama_terimi": "Sivas Gök Medrese",
+      "wikidata_qid": "Q7532398"
+    },
+    {
+      "ad": "Buruciye Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1271 yılında Muzaffer Burucerdi tarafından fizik ve astronomi öğretimi amacıyla yaptırılan medrese, simetrik açık avlulu planı ve ince taş işçilikli kapısıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Buruciye Medresesi Sivas",
+      "wikidata_qid": "Q6078696"
+    },
+    {
+      "ad": "Şifaiye Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1217 yılında Selçuklu Sultanı I. İzzeddin Keykavus tarafından şifahane ve tıp medresesi olarak yaptırılmıştır. Selçuklu döneminden günümüze ulaşan en büyük hastane yapılarındandır.",
+      "gorsel_arama_terimi": "Şifaiye Medresesi Sivas",
+      "wikidata_qid": "Q8082496"
+    },
+    {
+      "ad": "Atatürk Kongre Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "1892 yılında Sivas Mülki İdadisi olarak inşa edilen tarihi yapı, 4 Eylül 1919 Sivas Kongresi'ne ev sahipliği yapmış olup günümüzde Millî Mücadele hatıralarını sergileyen müzedir.",
+      "gorsel_arama_terimi": "Sivas Kongre Müzesi",
+      "wikidata_qid": "Q6044719"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sivas Köftesi",
+      "aciklama": "Yalnızca dana ve koyun eti ile kaya tuzu kullanılarak hazırlanan, katkısız ve kendine has ince formuyla tescilli köfte."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "İlkbahar aylarında kırlardan toplanan taze madımak otunun bulgur, pastırma veya kıyma ile pişirilmesiyle yapılan geleneksel yemek."
+    },
+    {
+      "ad": "Sivas Katmeri",
+      "aciklama": "Mayalı hamurun tereyağı ile ince katlar halinde açılması ve taş fırınlarda pişirilmesiyle hazırlanan gevrek hamur işi."
+    },
+    {
+      "ad": "Hingel",
+      "aciklama": "Patates veya kıymalı iç harçla doldurularak üçgen ya da örgü şeklinde kapatılan, üzerine tereyağı gezdirilen yöresel mantı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Karasal iklim özelliklerine sahip ilçeyi gezmek için en uygun dönem, ılıman hava şartlarının sürdüğü mayıs-ekim ayları arasıdır.",
+    "ulasim_notu": "Ankara-Sivas yüksek hızlı tren hattı, kara yolu bağlantıları ve Nuri Demirağ Havalimanı üzerinden kente rahatça ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi kent meydanındaki medreseler yürüyüş mesafesindedir; çarşı içindeki geleneksel bıçak ve gümüş ustaları ziyaret edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sivas Çifte Minareli Medrese",
+    "Sivas Gök Medrese",
+    "Buruciye Medresesi Sivas",
+    "Atatürk Kongre Müzesi Sivas"
+  ]
+}

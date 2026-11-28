@@ -1,0 +1,55 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Şarkışla",
+  "ilce_slug": "sarkisla",
+  "ilce_qid": "Q2794185",
+  "spot": "Âşıklık geleneğinin ulu ozanı Âşık Veysel'in yurdu olan Şarkışla, köklü halk kültürü, kalesi ve canlı canlı hayvan pazarıyla Sivas'ın güneybatı kapısıdır.",
+  "genel_bakis": "Şarkışla, Sivas ile Kayseri arasındaki plato üzerinde, tarih boyunca doğuyu batıya bağlayan ana kervan yollarının kavşağında kurulmuş kadim bir yerleşimdir. İlçe toprakları; Hititlerden Romalılara, Selçuklulardan Osmanlılara kadar pek çok medeniyetin izlerini taşır. Yüksek yaylaları, tarıma elverişli geniş düzlükleri ve İç Anadolu ile Doğu Anadolu geçiş kuşağındaki coğrafi konumu ilçenin kültürel kimliğini şekillendirmiştir.\n\nİlçe, dünya çapında tanınan usta halk ozanı Âşık Veysel Şatıroğlu'nun doğum yeri olan Sivrialan Köyü ile âşıklık geleneğinin en güçlü merkezlerinden biridir. Şarkışla Kalesi ve çevresindeki tarihi doku geçmişin savunma mimarisini yansıtırken, geleneksel el sanatları ve zengin sözlü edebiyat birikimi ilçenin kültürel hafızasını ayakta tutmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Âşık Veysel Müzesi (Sivrialan)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Büyük halk ozanı Âşık Veysel'in yaşamını geçirdiği Sivrialan Köyü'ndeki evi, ozanın kişisel eşyaları, sazları, taş plakları ve fotoğraflarının sergilendiği bir anı müzesi olarak korunmaktadır.",
+      "gorsel_arama_terimi": "Aşık Veysel Müzesi Sivrialan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şarkışla Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim yüksek bir tepe üzerinde yer alan kale, antik dönemlerden itibaren savunma ve gözetleme amacıyla kullanılmış, çevresine geniş bir ova manzarası sunmaktadır.",
+      "gorsel_arama_terimi": "Şarkışla Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hardal Köyü Tarihi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel ahşap tavan işçiliği ve taş duvar örgüsüyle dikkat çeken köy camisi, bölgenin kırsal dini mimarisinin özgün örnekleri arasında yer alır.",
+      "gorsel_arama_terimi": "Şarkışla Hardal Köyü Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şarkışla Katmeri",
+      "aciklama": "İnce açılmış mayalı hamurun arasına yöresel tereyağı sürülerek sacda veya fırında kat kat pişirilen geleneksel bir hamur işidir."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "Bahar aylarında kırlardan toplanan taze madımak otunun bulgur, pastırma veya kurutulmuş et ile ağır ateşte pişirilmesiyle yapılan yöresel yemektir."
+    },
+    {
+      "ad": "Hingel (Sivas Mantısı)",
+      "aciklama": "Üçgen ya da örgü şeklinde kapatılan, içi patatesli veya kıymalı harçla doldurulan, üzerine tereyağı ve yoğurt gezdirilerek sunulan iri mantıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı, yaylaların yeşerdiği ve karasal iklimin ılıman seyrettiği en uygun dönemdir.",
+    "ulasim_notu": "Sivas ve Kayseri yönünden D260 karayolu üzerinden karayoluyla veya demiryolu hattı vasıtasıyla ilçeye rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "Sivrialan Köyü'ndeki Âşık Veysel kabri ve anı müzesini ziyaret ederken köy halkının sürdürdüğü ozanlık ve deyiş geleneğine kulak verilmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Aşık Veysel Müzesi Sivrialan",
+    "Şarkışla Kalesi Sivas"
+  ]
+}

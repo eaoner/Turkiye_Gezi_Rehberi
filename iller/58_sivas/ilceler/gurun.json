@@ -1,0 +1,56 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Gürün",
+  "ilce_slug": "gurun",
+  "ilce_qid": "Q49103942",
+  "spot": "İç Anadolu ile Doğu Anadolu geçişinde yer alan Gürün, berrak karstik kaynakları, sarp kanyon oluşumları ve köklü vadi yerleşimleriyle öne çıkar.",
+  "genel_bakis": "Gürün, Sivas'ın güney ucunda, Malatya ve Kayseri sınırlarına yakın stratejik bir havzada konumlanır. Tohma Çayı'nın hayat verdiği ilçe toprakları, yüksek platolar ile dik kireçtaşı vadilerinin kesiştiği karakteristik bir morfoloji sergiler. Binlerce yıllık geçmişe sahip ilçe, Hititlerden Roma'ya ve Selçuklulara uzanan ticaret yollarının doğal durak noktası olmuştur. Tohma Vadisi boyunca sıralanan kaya oyma mağaralar ve antik savunma izleri, coğrafyanın tarih boyunca korunaklı bir yerleşim alanı olarak kullanıldığını gösterir.\n\nİlçenin en belirgin doğal çekim merkezini karstik kaynaklar oluşturur. Yeraltı akiferlerinden beslenen ve yüksek berraklığıyla tanınan Gökpınar Gölü ile Tohma Çayı'nın kalkerli tabakaları aşındırmasıyla meydana gelen Şuğul Kanyonu, Gürün'ün ekolojik zenginliğini temsil eder. Hem sert karasal iklimin hem de su kaynaklarının belirlediği vadi ekosistemi, zengin cevizlikleri ve geleneksel tarım kültürüyle birleşerek bölgeye dingin bir coğrafi kimlik kazandırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gökpınar Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tabandan kaynayan soğuk ve kireç oranı dengeli karstik sularıyla oluşan doğal göl, turkuazdan laciverte uzanan olağanüstü su berraklığı ve su altı flora çeşitliliğiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Gökpınar Gölü Gürün",
+      "wikidata_qid": "Q6078759"
+    },
+    {
+      "ad": "Şuğul Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Şuğul Çayı'nın dik kireçtaşı kayalıklarını derinlemesine yarmasıyla oluşan jeolojik kanyon, sarp kaya duvarları, akarsu yatağı ve ahşap yürüyüş yoluyla vadi içi florasını sergiler.",
+      "gorsel_arama_terimi": "Şuğul Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gürün Kaya Mağaraları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tohma Çayı Vadisi yamaçlarındaki dik kayalıklara çok katlı olarak oyulmuş tarih öncesi ve antik dönem sığınakları, geçmiş yerleşimlerin mimari izlerini taşır.",
+      "gorsel_arama_terimi": "Gürün Kaya Evleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gürün Dutu ve Pekmezi",
+      "aciklama": "İlçenin mikroklima özelliği taşıyan vadi tabanlarında yetişen beyaz dutlardan geleneksel yöntemlerle kaynatılarak hazırlanan yoğun kıvamlı pekmez."
+    },
+    {
+      "ad": "Gürün Cevizi",
+      "aciklama": "Tohma Vadisi'nin alüvyal topraklarında yetişen, ince kabuğu ve yüksek yağ oranıyla tanınan coğrafi işaret tescilli yerel ceviz."
+    },
+    {
+      "ad": "Gürün Gerdan Tatlısı",
+      "aciklama": "Geleneksel ev mutfağında un, süt ve yerel ceviz içi kullanılarak özenle hazırlanan şerbetli bir yöre tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, karstik göl çevresi ve kanyon yürüyüşleri için en elverişli iklim şartlarını sunar.",
+    "ulasim_notu": "Sivas merkezine yaklaşık 135 km mesafede bulunan ilçeye Malatya-Kayseri karayolu üzerinden düzenli otobüs ve minibüs seferleriyle ulaşılır.",
+    "kulturel_ipucu": "Yaz aylarında sabahın erken saatlerinde Gökpınar Gölü çevresindeki sakin atmosfer, suyun berraklığını ve dip hareketliliğini gözlemlemek için uygundur."
+  },
+  "gorsel_arama_terimleri": [
+    "Gökpınar Gölü Gürün",
+    "Şuğul Kanyonu Gürün",
+    "Gürün Sivas"
+  ]
+}

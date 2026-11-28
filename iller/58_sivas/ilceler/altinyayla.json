@@ -1,0 +1,56 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Altınyayla",
+  "ilce_slug": "altinyayla",
+  "ilce_qid": "Q49100572",
+  "spot": "Hititlerin kutsal kenti Sarissa'ya ev sahipliği yapan Altınyayla, Kulmaç Dağları'nın eteklerindeki köklü tarihi ve kültürel mirasıyla öne çıkar.",
+  "genel_bakis": "Sivas'ın güneyinde, Kulmaç Dağları'nın eteklerinde yer alan Altınyayla, kadim uygarlıkların izlerini taşıyan sakin bir Anadolu ilçesidir. Geçmişte 'Tonus' adıyla anılan bölge, Hititlerin önemli dini merkezlerinden biri olan Sarissa Antik Kenti'ne ev sahipliği yapar. Karasal iklimin belirlediği geniş bozkır platosu, tarih boyunca önemli kervan ve göç yollarının kesişim noktasında bulunmuştur.\n\nİlçenin arkeolojik mirası, Anadolu'nun tunç ve demir çağlarına ışık tutan anıtsal açık hava tapınakları ve kutsal su havuzlarıyla zenginleşir. Yörede tarım ve geleneksel hayvancılık temel yaşam kaynağını oluştururken; dokuma kültürü ve asırlık mutfak adetleri, günlük yaşamın vazgeçilmez unsurları arasında varlığını korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sarissa (Kuşaklı) Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Hitit Dönemi'nin önemli kült ve idari merkezlerinden biridir. Baş Tanrı Teşup'a adanan büyük tapınak kalıntıları, anıtsal sur kapıları ve çivi yazılı tablet arşiviyle Anadolu arkeolojisinde seçkin bir yere sahiptir.",
+      "gorsel_arama_terimi": "Sarissa Kuşaklı",
+      "wikidata_qid": "Q1040082"
+    },
+    {
+      "ad": "Supitassu Açık Hava Kült Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "Sarissa Antik Kenti'nin yaklaşık dört kilometre kuzeyinde yer alan yapay göl ve açık hava tapınım merkezidir. Hitit krallarının bereket ve fırtına tanrısı ritüellerini gerçekleştirdiği önemli bir kutsal alandır.",
+      "gorsel_arama_terimi": "Sarissa Supitassu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Altınyayla Ahmet Ağa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Osmanlı döneminde inşa edilen cami, taş işçiliği ve ahşap tavan ayrıntılarıyla yöresel mimari geleneği günümüze aktaran tescilli bir ibadet yapısıdır.",
+      "gorsel_arama_terimi": "Altınyayla Ahmet Ağa Camii",
+      "wikidata_qid": "Q132133867"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sivas Katmeri",
+      "aciklama": "Mayalı hamurun tereyağı ile açılarak kat kat hazırlandığı ve taş fırınlarda pişirildiği çıtır hamur işidir."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "Bahar aylarında kırlardan toplanan taze madımak otunun bulgur, tereyağı ve baharatlarla ağır ateşte pişirildiği geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Pehli Kebabı",
+      "aciklama": "Koyun veya kuzu etinin büyük parçalar halinde tandırda uzun süre kendi buharı ve yağıyla pişirildiği köklü bir et yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sarissa ve açık hava ören yerlerini incelemek için hava koşullarının en elverişli olduğu mayıs ile ekim ayları arası ideal dönemdir.",
+    "ulasim_notu": "Sivas il merkezine yaklaşık 80 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ulaşım sağlanmaktadır.",
+    "kulturel_ipucu": "Yörede dokunan asırlık Tonus kilimleri, bölgenin geleneksel el sanatları hafızasını yansıtan özgün motifler barındırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sarissa Kuşaklı",
+    "Sarissa Supitassu",
+    "Altınyayla Ahmet Ağa Camii"
+  ]
+}

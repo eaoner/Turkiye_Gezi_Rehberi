@@ -1,0 +1,51 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Gölova",
+  "ilce_slug": "golova",
+  "ilce_qid": "Q3239548",
+  "spot": "Kelkit Vadisi ile İç Anadolu platosunun kesişiminde yer alan Gölova, verimli ovası ve baraj gölü çevresindeki dingin doğasıyla öne çıkar.",
+  "genel_bakis": "Gölova, Sivas'ın kuzeydoğusunda, Karadeniz Bölgesi ile İç Anadolu Bölgesi arasındaki geçiş kuşağında konumlanan sakin bir ilçedir. Tarih boyunca farklı medeniyetlerin geçiş güzergâhında bulunan yerleşim, Çobanlı Ovası'nın tarımsal bereketi ve çevresini saran dağ silsilesiyle kendine özgü bir coğrafi kimlik kazanmıştır. İlçenin temel geçim kaynağını geleneksel tarım ve hayvancılık faaliyetleri oluşturur.\n\nİlçe merkezine yakın mesafede yer alan Gölova Baraj Gölü, yörenin su ihtiyacını karşılarken etrafındaki yeşil alanlarla dinlenme ve yürüyüş rotaları sunar. Yaylaları, temiz su kaynakları ve geleneksel köy mimarisini yansıtan ahşap destekli taş evleriyle Gölova, bozulmamış kırsal yaşam kültürünü ve huzurlu vadi peyzajını keşfetmek isteyenler için özgün bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gölova Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çobanlı Çayı üzerinde sulama amacıyla inşa edilen baraj gölü, çevresindeki söğüt ve kavak ağaçlarıyla göçmen kuşların mola verdiği sakin bir sulak alandır.",
+      "gorsel_arama_terimi": "Gölova Baraj Gölü Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çobanlı Ovası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kelkit Havzası'nın bereketli uzantısı olan ova, ilkbahar ve yaz aylarında tarım arazilerinin renk çeşitliliğiyle geniş panoramik manzaralar sunar.",
+      "gorsel_arama_terimi": "Çobanlı Ovası Gölova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gölova Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin kuzey yamaçlarında yer alan yaylalar, temiz havası, gür çayırları ve geleneksel yaylacılık kültürüyle doğa yürüyüşlerine imkân tanır.",
+      "gorsel_arama_terimi": "Gölova yaylası doğa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gölova Balı",
+      "aciklama": "Kelkit Vadisi yamaçlarındaki zengin kır çiçekleri ve endemik dağ bitkilerinden üretilen yüksek aromalı yayla balıdır."
+    },
+    {
+      "ad": "Sivas Katmeri",
+      "aciklama": "Geleneksel mayalı hamurun tereyağıyla kat kat açılıp taş fırınlarda pişirilmesiyle yapılan yöresel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ile sonbahar başı arasındaki dönem, ova yeşilliğini görmek ve açık hava gezileri yapmak için en uygundur.",
+    "ulasim_notu": "D100 karayoluna yakın konumdaki ilçeye Sivas ve Erzincan istikametinden karayolu ile düzenli minibüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Yörede dokumacılık ve el sanatları geçmişi bilinmekte olup geleneksel yayla göçleri ve imece kültürü halen yaşatılmaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Gölova Baraj Gölü",
+    "Gölova Sivas doğa manzarası"
+  ]
+}

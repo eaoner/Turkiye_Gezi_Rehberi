@@ -1,0 +1,82 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "il_slug": "sivas",
+  "il_qid": "Q483100",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Taşın ve Tarihin Kadim Başkenti",
+  "kapak_alt_baslik": "Selçuklu medreselerinden Divriği'nin anıtsal taş işçiliğine uzanan köklü bir İç Anadolu mirası.",
+  "kapak_gorsel_sorgulari": [
+    "Divriği Great Mosque",
+    "Sivas Cifte Minareli Medrese",
+    "Gok Medrese Sivas",
+    "Buruciye Medresesi"
+  ],
+  "editoryal_giris": "Kızılırmak Havzası'nın yüksek platolarında konumlanan Sivas, binlerce yıllık geçmişiyle Anadolu coğrafyasının en köklü kültür kavşaklarından birini temsil eder. Hitit yerleşimlerinden Danişmentli ve Selçuklu devirlerine, Osmanlı ticaret kervanlarından Cumhuriyet'in kuruluş temellerine uzanan şehir dokusu, anıtsal taş mimarisiyle açık hava müzesi niteliği taşır. Selçuklu taş oyma sanatının zirveye ulaştığı medreseleri ve meydanları, geçmiş yüzyılların ilim ve ticaret birikimini günümüze aktarır.\n\nİl sınırları içerisindeki Divriği Ulu Camii ve Darüşşifası, taşın bir dantel gibi işlendiği anıtsal taç kapılarıyla evrensel kültürel mirasın en özgün örneklerindendir. İç Anadolu bozkırının Doğu Karadeniz ve Doğu Anadolu dağlarıyla kesiştiği bu geniş coğrafya, Gökpınar Gölü ve Şuğul Kanyonu gibi karstik doğal alanları ve köklü halk ozanlığı geleneğiyle derinlikli bir gezi güzergahı sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Anadolu'nun doğusunda geniş platolar, derin vadiler ve Kızılırmak havzasında yer alır; sert karasal iklim hakimdir.",
+    "en_iyi_mevsim": "Tarihi yapılar ve doğal kanyonları rahat gezmek için mayıs-ekim arası idealdir.",
+    "ulasim_mantigi": "İl merkezine yüksek hızlı tren, demiryolu ve karayolu ağlarıyla ulaşılır; uzak ilçeler için araç gerekir.",
+    "one_cikan_kimlik": [
+      "Selçuklu Taş Mimarisi",
+      "Divriği UNESCO Mirası",
+      "Cumhuriyet Kenti",
+      "Âşıklık ve Ozanlık Geleneği"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kent Meydanı ve Selçuklu Medreseleri",
+      "duraklar": [
+        "Çifte Minareli Medrese",
+        "Şifaiye Medresesi",
+        "Buruciye Medresesi",
+        "Atatürk Kongre Müzesi"
+      ],
+      "aciklama": "Kent merkezindeki Tarihi Kent Meydanı çevresinde yükselen Selçuklu dönemi medreseleri, çinileri ve taş işçiliği incelenir. Ardından Milli Mücadele'nin dönüm noktalarından olan kongre binası ziyaret edilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "UNESCO Mirası Divriği ve Taş İşçiliği",
+      "duraklar": [
+        "Divriği Ulu Camii ve Darüşşifası",
+        "Divriği Kalesi",
+        "Tarihi Divriği Konakları"
+      ],
+      "aciklama": "Günün tamamı taş oyma sanatının dünyadaki en nadide örneklerinden kabul edilen külliyeye ayrılır. Anıtsal kapılardaki bezemeler, kale çevresi ve geleneksel sivil mimari örnekleri keşfedilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Gürün Havzası ve Doğal Alanlar",
+      "duraklar": [
+        "Gökpınar Gölü",
+        "Şuğul Kanyonu"
+      ],
+      "aciklama": "İlin güney kesiminde yer alan doğal oluşumlar ziyaret edilir. Berrak turkuaz rengiyle öne çıkan karstik gölün çevresi ve dik kayalıklarla çevrili kanyon boyunca yürüyüş rotaları takip edilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Sivas Köftesi",
+      "aciklama": "Yalnızca dana ve koyun eti ile kaya tuzu kullanılarak hazırlanan tescilli köfte çeşidi."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "Bahar aylarında doğadan toplanan madımak otunun bulgur ve pastırma ile pişirilmesiyle yapılan geleneksel yemek."
+    },
+    {
+      "ad": "Hingel",
+      "aciklama": "Patatesli veya peynirli harçla doldurularak üçgen biçiminde kapatılan ve tereyağı ile servis edilen yöresel mantı."
+    },
+    {
+      "ad": "Divriği Pilavı",
+      "aciklama": "Kuşbaşı et, badem, kuru üzüm ve nohut eşliğinde harmanlanarak fırınlanan özel davet pilavı."
+    },
+    {
+      "ad": "Sivas Katmeri",
+      "aciklama": "İnce açılmış mayalı hamurun tereyağı ile katlanarak fırında nar gibi kızartılmasıyla hazırlanan hamur işi."
+    }
+  ],
+  "editoryal_not": "Divriği ilçesi il merkezine yaklaşık iki saatlik sürüş mesafesindedir; raybüs veya özel araç tercih edilmelidir. Medreselerdeki taç kapı detaylarını ışık gölge oyunlarıyla incelemek için ikindi saatleri önerilir."
+}

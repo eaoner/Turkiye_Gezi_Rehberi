@@ -1,0 +1,56 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Gemerek",
+  "ilce_slug": "gemerek",
+  "ilce_qid": "Q49103664",
+  "spot": "Kızılırmak Havzası'nın güneybatısında yer alan Gemerek, kanyon yarıkları arasından çağlayan doğal şelaleleri, yayla düzlükleri ve derin köklü kültürel mirasıyla öne çıkar.",
+  "genel_bakis": "Gemerek, Sivas'ın batı ucunda, İç Anadolu'nun dağlık geçiş sahası ile Kızılırmak Vadisi'nin kesiştiği noktada konumlanır. Hitit, Roma ve Selçuklu dönemlerinden izler taşıyan yöre, tarih boyunca kervan yollarının ve doğal geçitlerin bağlandığı stratejik bir durak olmuştur. İlçe coğrafyasının en belirgin unsuru olan kalker kanyon tabanları ve zengin su kaynakları, bölgenin tarımsal ve doğal kimliğini şekillendirir.\n\nİlçenin en tanınmış doğal anıtı olan Sızır Şelalesi ve çevresindeki Çat Ormanları, İç Anadolu bozkırının ortasında serin bir dağ ekosistemi meydana getirir. Ahşap sivil mimarlık örnekleri, yayla geleneği ve yerel dokuma kültürü ile harmanlanan Gemerek, doğa yürüyüşü rotaları ve jeomorfolojik zenginlikleriyle kültürel seyahat meraklılarına özgün alanlar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sızır Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Göksu Çayı üzerinde yer alan şelale, basamaklı traverten seti üzerinden dökülen serin suları ve etrafındaki gür söğüt ve çınar ağaçlarıyla tanınır.",
+      "gorsel_arama_terimi": "Sızır Şelalesi",
+      "wikidata_qid": "Q6066228"
+    },
+    {
+      "ad": "Çat Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sızır beldesinin yukarısında uzanan çam ve meşe örtülü yayla ormanları, zengin bitki çeşitliliği ve berrak su kaynaklarıyla doğa yürüyüşü rotalarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Gemerek Çat Ormanları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnkaya Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Doğal karstik aşınma sonucu oluşan mağara, yöredeki antik yerleşim izleri ve jeolojik kaya katmanlarıyla dikkat çeken önemli bir doğal boşluktur.",
+      "gorsel_arama_terimi": "Gemerek İnkaya Mağarası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sivas Katmeri",
+      "aciklama": "Un, maya ve bol tereyağı ile ince ince açılan yufkaların kat kat sacda veya taş fırında gevrek biçimde pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "İlkbaharda yayla eteklerinden toplanan taze madımak otunun pastırma veya kıyma, bulgur, soğan ve sarımsakla pişirildiği geleneksel bir yemektir."
+    },
+    {
+      "ad": "Hingel",
+      "aciklama": "Hamurun üçgen ya da bohça şeklinde katlanıp içine patates veya kıyma konularak haşlandığı, üzerine tereyağı gezdirilen yöresel mantı çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, gür debili şelaleyi görmek ve yayla yürüyüşleri yapmak için en uygun zaman dilimidir.",
+    "ulasim_notu": "Sivas-Kayseri karayolu (D260) üzerinden karayoluyla kolayca ulaşılır; Sivas il merkezine yaklaşık 120 kilometre mesafededir.",
+    "kulturel_ipucu": "Yörede her ilkbahar yaylalara çıkış geleneği canlıdır ve kırsal mahallelerde ahşap oymacılık geleneğinin izleri görülebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sızır Şelalesi Gemerek",
+    "Sızır Şelalesi",
+    "Gemerek Sivas"
+  ]
+}

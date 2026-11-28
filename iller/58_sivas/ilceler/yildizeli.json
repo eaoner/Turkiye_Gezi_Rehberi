@@ -1,0 +1,56 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Yıldızeli",
+  "ilce_slug": "yildizeli",
+  "ilce_qid": "Q1011921",
+  "spot": "Çamlıbel Dağları'nın eteklerinde, tarihi İpek Yolu ve Selçuklu kervan güzergahlarının kesişim noktasında yer alan Yıldızeli, köklü hanları ve şifalı termal sularıyla öne çıkar.",
+  "genel_bakis": "Yıldızeli, İç Anadolu'nun doğu kesiminde, Yıldız Dağı ve Çamlıbel silsilesinin çevrelediği geniş bir plato üzerine kuruludur. Antik çağlardan itibaren Anadolu'yu Karadeniz'e ve doğu illerine bağlayan stratejik kervan güzergâhlarının üzerinde konumlanan ilçe, tarih boyunca Hitit, Roma, Bizans ve Selçuklu medeniyetlerine ev sahipliği yapmıştır. Osmanlı döneminde Yenihan adıyla anılan yerleşim, adını bu dönemde inşa edilen menzil hanlarından almıştır.\n\nİlçenin coğrafyası yüksek dağ bozkırları, vadiler ve zengin jeotermal kaynaklarla karakterizedir. Sıcak Çermik kaplıca havzasının bir bölümüne komşu olan ve kendi sınırlarında da zengin mineralli kaynaklar barındıran Yıldızeli, hem şifalı suları hem de kervansaray mimarisiyle bölge kültürünün önemli durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Alacahan Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu döneminde kervan yollarının güvenliğini sağlamak amacıyla inşa edilen yapı, siyah ve beyaz kesme taş sıralarından oluşan özgün duvar örgüsü ve anıtsal taç kapısıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Alacahan Kervansarayı Yıldızeli Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alacahan Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kervansaray yerleşkesiyle bütünleşik bir düzende yükselen tarihi cami, geleneksel taş işçiliği ve dönemin menzil külliyesi mimarisini yansıtan yalın iç mekanıyla ayakta durmaktadır.",
+      "gorsel_arama_terimi": "Alacahan Camii Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yıldız Dağı Etekleri ve Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yıldızeli coğrafyasına hâkim olan volkanik Yıldız Dağı kütlesinin yamaçlarında uzanan yaylalar; yüksek rakımlı flora örtüsü, berrak dağ dereleri ve bozkır yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Yıldız Dağı Sivas doğa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sivas Katmeri",
+      "aciklama": "İnce açılmış yufkaların tereyağı ile katlanarak odun ateşinde pişirilmesiyle hazırlanan, dışı çıtır içi yumuşak geleneksel hamur işidir."
+    },
+    {
+      "ad": "Hingel",
+      "aciklama": "İç harcında patates veya kıyma kullanılan, üçgen ya da muska biçiminde kapatılıp haşlandıktan sonra üzerine tereyağı gezdirilen yöresel mantıdır."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "Bahar aylarında Yıldızeli meralarından toplanan taze madımak otunun bulgur ve pastırma çemeniyle pişirilmesiyle yapılan sıcak tencere yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, yayla havasının serinliği ve doğa yürüyüşleri için en uygun dönemdir.",
+    "ulasim_notu": "Sivas-Tokat ve Sivas-Ankara kara yollarının kesişim noktasında bulunan ilçeye il merkezinden kara yoluyla rahatça ulaşılır.",
+    "kulturel_ipucu": "İlçede kervansaray çevresindeki taş işçiliği incelenmeli, bahar aylarında madımak toplama geleneği gözlemlenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Alacahan Kervansarayı Sivas",
+    "Yıldız Dağı Sivas",
+    "Alacahan Yıldızeli"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Ulaş",
+  "ilce_slug": "ulas",
+  "ilce_qid": "Q2192942",
+  "spot": "Tecer Dağı eteklerinde karstik gölleri, kadim kervan yolu mirası ve zengin bozkır kültürüyle Ulaş.",
+  "genel_bakis": "Sivas havzasının güneyinde, Tecer Dağları'nın eteklerinde kurulu olan Ulaş, İç Anadolu'nun yüksek yayla ve bozkır karakterini yansıtan sakin bir yerleşim merkezidir. Bölge, tarih boyunca Sivas'ı güneye ve Malatya güzergâhına bağlayan tabii geçit üzerinde yer almış; antik dönemlerden Selçuklu ve Osmanlı çağlarına uzanan ticaret ve kervan yollarının emniyetli konaklama noktalarından biri olmuştur. Tarım ve mera hayvancılığına dayalı kırsal dokusu, asırlardır süregelen yaylacılık geleneğiyle birleşerek ilçenin sakin yaşam kültürünü biçimlendirir.\n\nİlçenin coğrafi çehresini belirleyen karstik göller ve sulak alanlar, göçmen kuşlar ile sucul ekosistemler açısından kıymetli bir doğal sığınak oluşturur. Ulaş Gölü ve çevresindeki sulak alan havzaları, bozkır ortasında özgün bir biyolojik çeşitlilik sunar. Tarihi Tecer Kalesi kalıntıları, Osmanlı dönemine tarihlenen taş köprüler ve yayla yerleşimleri, doğa gözlemcileri ve kültürel rota takipçileri için ilçeyi özgün bir gezi durağı haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ulaş Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan karstik kökenli sığ bir göldür. Çevresindeki sazlıklar ve sulak çayırlar, özellikle ilkbahar ile sonbahar göç dönemlerinde su kuşlarına barınma alanı sağlar; dingin bozkır manzarası eşliğinde yürüyüş ve doğa gözlemi imkânı sunar.",
+      "gorsel_arama_terimi": "Ulaş Gölü Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tecer Dağı ve Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güneyini kuşatan kireçtaşı ağırlıklı Tecer Sıradağları, yüksek rakımı, zengin karstik kayaç oluşumları ve yaz aylarında canlanan yayla yaşamıyla bilinir. Dağ yürüyüşü ve açık alan doğa sporları için elverişli güzergâhlar barındırır.",
+      "gorsel_arama_terimi": "Tecer Dağı Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tecer Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tecer Dağı yamaçlarında yer alan ve antik dönemlerden itibaren bölgedeki stratejik kervan yolunu denetim altında tutmak amacıyla inşa edilmiş gözetleme ve savunma tahkimatıdır. Günümüze ulaşan taş temel izleri bölgenin askeri geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Tecer Kalesi Ulaş Sivas",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sivas Katmeri",
+      "aciklama": "İnce açılmış mayalı hamurun arasına eritilmiş tereyağı sürülerek kat kat katlanıp fırınlanmasıyla hazırlanan, dışı gevrek içi yumuşak geleneksel hamur işi."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "Bozkır meralarından ilkbaharda toplanan madımak otunun bulgur, tereyağı ve pastırma veya çemen desteğiyle kısık ateşte pişirilmesiyle yapılan yöresel tencere yemeği."
+    },
+    {
+      "ad": "Kesme Aşı",
+      "aciklama": "Erişte hamurunun küçük kareler halinde kesilip yeşil mercimek ve nane aromalı tereyağı sosuyla pişirildiği besleyici çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı; göllerin su seviyesinin yüksek olduğu ve bozkırın yeşerdiği mayıs ve haziran ayları en uygun zamandır.",
+    "ulasim_notu": "Sivas il merkezine yaklaşık kırk kilometre mesafededir; Sivas-Malatya kara yolu üzerinden şahsi araç veya ilçe minibüsleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Yaz aylarında Tecer Dağı yaylalarında devam eden geleneksel koyunculuk ve süt işleme faaliyetlerini gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Ulaş Gölü Sivas",
+    "Tecer Dağı Sivas",
+    "Ulaş Sivas bozkır",
+    "Tecer Kalesi Ulaş Sivas"
+  ]
+}

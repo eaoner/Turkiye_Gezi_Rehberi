@@ -1,0 +1,56 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Zara",
+  "ilce_slug": "zara",
+  "ilce_qid": "Q49110333",
+  "spot": "Kızılırmak Havzası'nın kadim yerleşimlerinden Zara, zengin yayla kültürü, Tödürge Gölü ve kendine has balıyla Doğu Anadolu ile İç Anadolu geçiş kuşağında yer alır.",
+  "genel_bakis": "Sivas'ın doğusunda, Kızılırmak Vadisi boyunca uzanan Zara, İç Anadolu Bölgesi'nin Yukarı Kızılırmak Bölümü'nde stratejik bir kavşakta kuruludur. Tarih boyunca Hitit, Roma, Bizans, Selçuklu ve Osmanlı medeniyetlerinin izlerini barındıran ilçe, zengin akarsu kaynakları ve yüksek platolarıyla dikkat çeker. İlçe coğrafyası, kuzeyde Karadeniz dağ sıralarının uzantıları, güneyde ise Tecer ve Beydağları ile çevrili olup zengin bir biyolojik çeşitliliğe ev sahipliği yapar.\n\nGeleneksel yaylacılık geleneğini koruyan Zara, kültürel dokusu, halk ozanlığı mirası ve zengin florasıyla öne çıkar. Karasal iklimin sert özelliklerini taşıyan yörede, tarım ve arıcılık en önemli geçim kaynakları arasında bulunur. Özellikle yüksek rakımlı yaylalarda yetişen geven ve kekik florasından elde edilen Zara balı, ilçenin en bilinen tarımsal değeridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tödürge Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sivas-Erzincan kara yolu üzerinde yer alan karstik kökenli Tödürge Gölü, zengin kuş türlerine ev sahipliği yapar. Çevresindeki sulak alan ekosistemi ve kireçtaşı tepeleriyle doğa yürüyüşü ve kuş gözlemi için önemli bir duraktır.",
+      "gorsel_arama_terimi": "Tödürge Gölü",
+      "wikidata_qid": "Q6576856"
+    },
+    {
+      "ad": "Tarihi Zara Çarşısı ve Hükümet Konağı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinde geleneksel sivil mimari izlerini taşıyan tarihi yapılar ve çarşı dokusu, yörenin zanaat geçmişini yansıtır. Dönem mimarisini sergileyen kamu binaları ve taş işçiliği kentsel hafızayı yaşatır.",
+      "gorsel_arama_terimi": "Zara Sivas tarihi yapılar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılırmak Zara Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kızıldağ eteklerinden doğup ilçeyi boydan boya kateden Kızılırmak yatağı, geniş vadi tabanı ve çevresindeki mendereslerle dingin bir rota oluşturur. Nehir boyu jeolojik katmanlar ve flora gözlemine imkan verir.",
+      "gorsel_arama_terimi": "Kızılırmak Sivas",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Zara Balı",
+      "aciklama": "Zara'nın yüksek rakımlı yaylalarındaki kır çiçekleri ve geven bitkisinden elde edilen, kendine has kıvam ve aromaya sahip coğrafi tescilli çiçek balıdır."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "İlkbahar aylarında kırlardan toplanan taze madımak otunun bulgur, pastırma veya kıyma ile harmanlanıp tereyağıyla pişirildiği geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Sivas Katmeri",
+      "aciklama": "Mayalı hamurun ince açılarak arasına bol katı tereyağı sürülmesi ve fırınlanmasıyla hazırlanan, kat kat ayrılan geleneksel bir hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğal alanlar, göl çevresi ve yayla güzergahları için haziran ile eylül ayları arasındaki yaz dönemi en elverişli zamandır.",
+    "ulasim_notu": "İlçe, Sivas-Erzincan D200 devlet kara yolu üzerinde yer alır; il merkezine yaklaşık yetmiş kilometre mesafede olup düzenli karayolu seferleri bulunur.",
+    "kulturel_ipucu": "İlçenin zengin ozanlık geleneğini yakından tanımak adına yerel türküler ve derlemeler incelenebilir; yöresel bal üretimi hakkında yerel üreticilerden bilgi alınabilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tödürge Gölü Zara",
+    "Kızılırmak Sivas Zara",
+    "Zara Sivas genel görünüm"
+  ]
+}

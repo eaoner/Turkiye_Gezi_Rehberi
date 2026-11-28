@@ -1,0 +1,63 @@
+{
+  "plaka": "58",
+  "il_adi": "Sivas",
+  "ilce_adi": "Doğanşar",
+  "ilce_slug": "dogansar",
+  "ilce_qid": "Q2198211",
+  "spot": "İç Anadolu ile Karadeniz geçiş kuşağında yükselen Doğanşar, sarp kanyonları, gür ormanları ve karstik şelaleleriyle öne çıkan dağlık bir yerleşimdir.",
+  "genel_bakis": "Sivas'ın kuzey kesiminde, Yeşilırmak Havzası sınırları içinde yer alan Doğanşar, dağlık ve ormanlık topoğrafyasıyla İç Anadolu bozkırından Karadeniz iklimine geçişin belirgin izlerini taşır. Tarihsel süreçte Tozanlı Vadisi boyunca uzanan antik ve Selçuklu yollarının denetim noktalarından biri olan yerleşim, Tekeli Dağı eteklerinde kurulmuştur. Akarsuların aşındırdığı derin vadiler, kanyonlar ve karstik oluşumlar ilçenin karakteristik coğrafi yapısını meydana getirir.\n\nYüksek rakım ve engebeli arazi yapısı, ilçede geleneksel yaylacılık ve ahşap mimari kültürünün günümüze kadar korunmasını sağlamıştır. Geleneksel taş ve ahşap karkas yapıların çevrelediği köy dokusu, sarp kayalıkların altından doğan soğuk su kaynaklarıyla bütünleşir. Doğanşar; Dipsiz Göl, şelaleleri, çam ve meşe ormanlarıyla çevrili yürüyüş parkurları ve zengin florasıyla doğa araştırmaları açısından elverişli bir zemin sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dipsiz Göl ve Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yaklaşık 16 kilometre mesafede bulunan karstik göl, yüksek kaya duvarlarından yaklaşık 50 metre dökülen şelalesi ve yemyeşil çevre dokusuyla tanınır.",
+      "gorsel_arama_terimi": "Dipsiz Göl Şelalesi Doğanşar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karakaya Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tekeliçi Çayı'nın kalkerli kayalıkları derin biçimde aşındırmasıyla meydana gelen kanyon, dik vadi yamaçları ve yürüyüş rotalarıyla zengin bir coğrafi kesittir.",
+      "gorsel_arama_terimi": "Karakaya Kanyonu Doğanşar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Doğanşar Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçeye hakim sarp bir tepe üzerinde konumlanan kale kalıntıları, Tozanlı Vadisi'nin tarihsel gözetleme ve savunma hattının önemli bir parçasıdır.",
+      "gorsel_arama_terimi": "Doğanşar Kalesi Sivas",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göğseki ve Tikenli Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tekeli Dağı eteklerinde yüksek rakımda uzanan yaylalar, geleneksel çatma ahşap mimarisi, zengin çayırları ve orman dokusuyla yayla kültürünü yaşatır.",
+      "gorsel_arama_terimi": "Doğanşar yaylaları Sivas",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Peskütan Çorbası",
+      "aciklama": "Güz aylarında pişirilip derilerde saklanan peskütan yoğurdu, yarma ve naneli tereyağı sosuyla hazırlanan geleneksel yöre çorbası."
+    },
+    {
+      "ad": "Keşkek",
+      "aciklama": "Aşurelik buğday ve etin toprak çömleklerde uzun süre fırınlanıp dövülerek sakız kıvamına getirilmesiyle yapılan yöresel düğün yemeği."
+    },
+    {
+      "ad": "Madımak Aşı",
+      "aciklama": "İlkbaharda yayla ve yamaçlardan toplanan madımak otunun pastırma, bulgur ve baharatla kısık ateşte pişirilmesiyle elde edilen lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri, şelale debisinin yüksekliği ve yayla aktiviteleri için en uygun dönem haziran ile eylül ayları arasıdır.",
+    "ulasim_notu": "Sivas il merkezinden Hafik üzerinden ayrılan asfalt ve virajlı dağ yoluyla ilçeye ulaşım sağlanmaktadır.",
+    "kulturel_ipucu": "Bölge köylerinde geleneksel çatma ahşap mimariyi ve el dokuması kilim motiflerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Dipsiz Göl Şelalesi Doğanşar",
+    "Karakaya Kanyonu Doğanşar",
+    "Doğanşar manzarası Sivas"
+  ]
+}

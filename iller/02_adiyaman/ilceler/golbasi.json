@@ -1,0 +1,57 @@
+{
+  "plaka": "02",
+  "il_adi": "Adıyaman",
+  "ilce_adi": "Gölbaşı",
+  "ilce_slug": "golbasi",
+  "ilce_qid": "Q2686000",
+  "spot": "Doğu Anadolu ile Akdeniz geçiş kuşağında yer alan Gölbaşı, tektonik kökenli gölleri ve zengin kuş popülasyonuyla öne çıkan bir tabiat alanıdır.",
+  "genel_bakis": "Adıyaman il merkezinin batısında konuşlanan Gölbaşı, Güneydoğu Toroslar'ın eteklerinde, Doğu Anadolu Fay Hattı üzerindeki çöküntü oluğunda konumlanır. Karasal iklim ile Akdeniz iklimi arasında doğal bir geçiş koridoru oluşturan ilçe coğrafyası, zengin su kaynakları ve verimli tarım arazileriyle tarih boyunca stratejik bir kavşak noktası olmuştur. İlçe merkezinin bitişiğinde yer alan ve karstik-tektonik süreçlerle biçimlenen göller dizisi, bölgenin peyzaj kimliğini belirler.\n\nİlçenin en belirgin doğal mirasını Gölbaşı, İnekli ve Azaplı göllerinden oluşan sulak alan sistemi teşkil eder. Bu göller, göçmen kuşların kıtalararası göç rotası üzerinde mola ve üreme alanı işlevi görür. Dağlık siluet ile durgun su yüzeylerinin buluştuğu ilçe, doğa yürüyüşü, kuş gözlemciliği ve sucul ekosistem araştırmaları açısından Güneydoğu Anadolu'nun dikkat çekici doğal durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gölbaşı Gölleri Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gölbaşı ve İnekli göllerini kapsayan tabiat parkı; sazlık kıyıları, nilüfer yatakları ve zengin kuş popülasyonuyla koruma altındadır. Kıyı boyunca uzanan yürüyüş yolları ve ahşap seyir kuleleri sulak alan ekosistemini gözlemleme imkânı sunar.",
+      "gorsel_arama_terimi": "Gölbaşı Gölü Adıyaman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Azaplı Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gölbaşı göller zincirinin batı ucunda yer alan göl, el değmemiş sazlık alanları ve su mercimeği kaplı yüzeyiyle göçmen su kuşlarının doğal sığınma ve kuluçka alanıdır.",
+      "gorsel_arama_terimi": "Azaplı Gölü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Vijne Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Göksu Çayı üzerinde tarihi kervan yolunu bağlayan kesme taş kemerli köprü, geleneksel taş işçiliği ve dönemin taşkın mimarisine uygun sağlam payeleriyle ayaktadır.",
+      "gorsel_arama_terimi": "Vijne Köprüsü Göksu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Peygamber Üzümü",
+      "aciklama": "Gölbaşı ve çevresindeki bağlarda yetiştirilen, ince kabuklu, iri taneli ve çekirdeksiz kurutmalık yöresel üzüm türü."
+    },
+    {
+      "ad": "Kavurmalı Hıtap",
+      "aciklama": "Gevrek mayasız hamur içerisine kavrulmuş et, soğan ve yöresel baharatların harmanlanarak taş fırında pişirilmesiyle hazırlanan geleneksel kapalı pide."
+    },
+    {
+      "ad": "Göl Sazanı Buğulama",
+      "aciklama": "İlçedeki tatlı su göllerinden avlanan pullu sazanın defne yaprağı, domates ve sarımsak eşliğinde fırınlanmasıyla yapılan yöresel balık yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kuş göçlerinin yoğunlaştığı ve doğanın canlandığı ilkbahar ayları ile göl çevresinde renk geçişlerinin izlendiği sonbahar dönemi en uygun zamandır.",
+    "ulasim_notu": "Adıyaman-Kahramanmaraş ve Malatya-Gaziantep karayolu kesişiminde yer alan ilçeye Adıyaman il merkezinden düzenli kara yolu dolmuşlarıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Göller çevresindeki sazlık alanlar koruma statüsünde olduğundan kuş üreme dönemlerinde sessizliğin korunması ve doğal dokunun gözetilmesi önem taşır."
+  },
+  "gorsel_arama_terimleri": [
+    "Gölbaşı Tabiat Parkı Adıyaman",
+    "Gölbaşı Gölü Adıyaman",
+    "Azaplı Gölü",
+    "Göksu Çayı Gölbaşı"
+  ]
+}

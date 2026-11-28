@@ -1,0 +1,71 @@
+{
+  "plaka": "02",
+  "il_adi": "Adıyaman",
+  "ilce_adi": "Kahta",
+  "ilce_slug": "kahta",
+  "ilce_qid": "Q15989053",
+  "spot": "Kommagene Krallığı'nın anıtsal mirası Nemrut Dağı, Arsameia ve Cendere Köprüsü ile tarihin derinliklerine açılan açık hava müzesi.",
+  "genel_bakis": "Kahta, Kommagene Krallığı'nın kalbi niteliğindeki coğrafyasıyla Anadolu'nun en zengin arkeolojik merkezleri arasında yer alır. Nemrut Dağı zirvesindeki devasa heykeller ve tümülüs, antik çağın estetik ve mühendislik birikimini bugüne taşır. Bölgedeki kanyonlar ve vadiler boyunca sıralanan kaleler, anıt mezarlar ve Roma dönemi köprüleri, ilçenin çok katmanlı geçmişini somutlaştırır.\n\nİlçe toprakları, Kommagene hükümdarlarının kutsal alanları ile Fırat havzasının doğal geçitlerini bir araya getirir. Karakuş Tümülüsü'nün sütunları, Kahta Çayı üzerindeki Cendere Köprüsü ve sarp kayalıklara kurulu Yeni Kale, tarih boyunca kesintisiz bir yerleşim dokusu sunar. Bozkır ikliminin sarp dağ zirveleriyle buluştuğu bu saha, hem arkeoloji hem de coğrafya meraklıları için zengin bir araştırma rotasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Nemrut Dağı Tümülüsü ve Anıtları",
+      "kategori": "Antik Kent",
+      "aciklama": "I. Antiochos tarafından inşa ettirilen ve UNESCO Dünya Mirası Listesi'nde yer alan kutsal alan; Doğu ve Batı teraslarındaki devasa tanrı heykelleri, kireç taşı blokları ve tümülüsüyle antik çağın en önemli anıtsal yapılarından biridir.",
+      "gorsel_arama_terimi": "Nemrut Dağı heykelleri",
+      "wikidata_qid": "Q179679"
+    },
+    {
+      "ad": "Cendere Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma İmparatoru Septimius Severus döneminde Kahta Çayı üzerinde kesme taşlarla inşa edilen tek kemerli anıtsal köprü, iki bin yıllık geçmişine rağmen ayakta kalmış özgün bir mühendislik mirasıdır.",
+      "gorsel_arama_terimi": "Cendere Köprüsü",
+      "wikidata_qid": "Q1053459"
+    },
+    {
+      "ad": "Arsameia Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Kommagene Krallığı'nın yazlık başkenti olan ören yeri, Antiochos ile Herakles'in el sıkışma kabartması, Grekçe kaya yazıtı ve kayaya oyulmuş törensel tüneliyle öne çıkar.",
+      "gorsel_arama_terimi": "Arsameia",
+      "wikidata_qid": "Q704987"
+    },
+    {
+      "ad": "Karakuş Tümülüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kommagene kraliyet ailesi kadınları için inşa edilmiş anıt mezar sahasıdır; tepenin eteklerindeki kartal ve boğa figürlü sütunlar antik dönemin mezar mimarisini sergiler.",
+      "gorsel_arama_terimi": "Karakuş Tümülüsü",
+      "wikidata_qid": "Q1729112"
+    },
+    {
+      "ad": "Yeni Kale (Kahta Kalesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kocahisar Köyü yakınında sarp kayalıklar üzerine inşa edilen kale; su depoları, cami, zindan ve kitabeleriyle Kommagene, Roma ve Memlük dönemlerinin savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Kahta Kalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kavurmalı Hıtap",
+      "aciklama": "İnce açılmış mayasız hamurun kavrulmuş et, soğan ve yöresel baharat harcıyla doldurulup sac üzerinde pişirilmesiyle hazırlanan geleneksel bir börek türüdür."
+    },
+    {
+      "ad": "Tevenk Sarması",
+      "aciklama": "Bölgedeki bağlardan toplanan taze asma yapraklarının ince bulgur, baharat ve salça karışımı harçla sarılarak kısık ateşte pişirilmesiyle yapılan yöresel yemektir."
+    },
+    {
+      "ad": "Şillik Tatlısı",
+      "aciklama": "Sıvı hamurdan sacda pişirilen ince krep benzeri katların arasına dövülmüş Adıyaman bademi veya ceviz konularak üzerine kaynatılmış şerbet dökülen hafif bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-haziran ile eylül-ekim ayları, dağlık coğrafyada yürüyüş ve arkeolojik saha gezileri için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "Adıyaman kent merkezinden ve Kahta ilçe merkezinden Nemrut Dağı ören yerleri rotasına düzenli karayolu bağlantısı bulunmaktadır.",
+    "kulturel_ipucu": "Nemrut Dağı zirvesindeki anıtsal alanda hava sıcaklığı gün doğumu ve gün batımında hızla düşer; rüzgar geçirmez kalın kıyafetler tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Nemrut Dağı heykelleri",
+    "Cendere Köprüsü",
+    "Arsameia kabartma",
+    "Karakuş Tümülüsü"
+  ]
+}

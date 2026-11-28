@@ -1,0 +1,64 @@
+{
+  "plaka": "02",
+  "il_adi": "Adıyaman",
+  "ilce_adi": "Besni",
+  "ilce_slug": "besni",
+  "ilce_qid": "Q2411923",
+  "spot": "Fırat Havzası'nın kadim ticaret yolları üzerinde kurulan Besni, anıtsal Kızılin Köprüsü, görkemli kalesi, serin kanyonları ve zengin mutfak kültürüyle öne çıkar.",
+  "genel_bakis": "Güneydoğu Toroslar'ın güney eteklerinde yer alan Besni, Antik Çağ'dan itibaren Kommagene ve Roma medeniyetlerinin stratejik geçit noktalarından biri olmuştur. Eski Besni ören yerinde yükselen tarihi kale kalıntıları, ilçenin yüzyıllar boyunca savunma ve idare merkezi olarak üstlendiği rolü somut biçimde yansıtır. Göksu Çayı ve Fırat Nehri'nin beslediği derin vadiler, bölgede hem tarımsal üretimi hem de su mühendisliğinin erken örneklerini şekillendirmiştir.\n\nİlçenin bereketli toprakları, geleneksel bağcılık faaliyetleri ve meşhur Besni peygamber üzümü ile tanınır. Günümüzde tarihi köprüleri, kanyonları ve mesire alanlarıyla hem doğa hem de kültür mirasını bir arada sunan ilçe, sakin ve köklü Güneydoğu Anadolu yaşam tarzını günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kızılin Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Göksu Çayı ile Fırat Nehri'nin birleştiği stratejik boğazda, Roma döneminde inşa edilen anıtsal taş köprü, bölgenin en önemli antik ulaşım yapılarından biridir.",
+      "gorsel_arama_terimi": "Kızılin Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Besni Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eski Besni mevkiinde sarp bir kayalık tepe üzerinde yükselen kale, Hititlerden Osmanlılara kadar birçok medeniyet tarafından savunma amacıyla kullanılmıştır.",
+      "gorsel_arama_terimi": "Besni Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılin Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri ve Göksu Çayı boyunca uzanan sarp kireçtaşı kayalıkları, zengin su kuşu popülasyonu ve tekne rotalarıyla dikkat çeken doğal bir kanyon vadisidir.",
+      "gorsel_arama_terimi": "Kızılin Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sugözü Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kayalıklardan fışkıran gür karstik su kaynaklarının çevresinde yer alan Sugözü, çınar ağaçları gölgesinde uzanan serin bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Besni Sugözü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Besni Tavası",
+      "aciklama": "Kuzu eti, patlıcan, domates, biber ve sarımsağın taş fırında ağır ağır pişirilmesiyle hazırlanan yöreye özgü geleneksel fırın yemeği."
+    },
+    {
+      "ad": "Kavurmalı Hıtap",
+      "aciklama": "İnce açılmış mayasız hamurun kavurma, soğan ve baharat harcıyla doldurulup sac veya taş fırında pişirilmesiyle yapılan kapalı börek."
+    },
+    {
+      "ad": "Besni Üzümü",
+      "aciklama": "İlçenin bağlarında yetiştirilen, ince kabuklu ve sarı renkli, kurutularak kış boyu tüketilen meşhur peygamber üzümü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ve sonbahar dönemi (eylül-ekim), vadilerdeki doğanın canlandığı ve açık hava gezileri için sıcaklıkların uygun olduğu en elverişli zamanlardır.",
+    "ulasim_notu": "Adıyaman il merkezine yaklaşık 44 kilometre mesafede bulunan ilçeye D360 kara yolu üzerinden düzenli minibüs seferleriyle veya hususi araçla kolaylıkla ulaşılabilir.",
+    "kulturel_ipucu": "Eski Besni kalıntılarını ve Kızılin bölgesini gezerken engebeli araziler için yürüyüşe uygun dayanıklı tabanlı ayakkabı tercih edilmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kızılin Köprüsü",
+    "Besni Kalesi",
+    "Kızılin Kanyonu",
+    "Besni Sugözü"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "02",
+  "il_adi": "Adıyaman",
+  "ilce_adi": "Gerger",
+  "ilce_slug": "gerger",
+  "ilce_qid": "Q2408119",
+  "spot": "Fırat Nehri'nin sarp kanyonları ve Atatürk Baraj Gölü kıyısında yükselen Gerger, sarp kayalıklar üzerine kurulu tarihi kalesi ve kadim kaya anıtlarıyla öne çıkar.",
+  "genel_bakis": "Adıyaman'ın doğu ucunda, Fırat Nehri kıyısında yer alan Gerger, Güneydoğu Toroslar'ın engebeli silsileleri ile derin vadi sistemlerinin kesişim noktasında kuruludur. İlçe coğrafyası sarp kireçtaşı kayalıklar, kanyonlar ve Atatürk Baraj Gölü havzasıyla çevrilidir. Antik Çağ'dan itibaren Commagene Krallığı'nın stratejik sınır hatlarından birini oluşturan bölge, Fırat vadisine hakim konumuyla tarih boyunca doğal bir savunma ve geçit merkezi niteliği taşımıştır.\n\nİlçenin en belirgin kültürel mirası, dik bir kaya kütlesi üzerine inşa edilen Gerger Kalesi ve kale eteklerindeki kaya kabartmalarıdır. Baraj gölünün oluşturduğu su peyzajı, bölgenin kadim dağlık siluetiyle bütünleşir. Geleneksel kırsal mimarinin izlerini taşıyan köyleri, kanyon patikaları ve akarsu vadileri, bölgeyi sakin ve özgün bir doğa ve tarih durağı haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gerger Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Oymaklı Köyü yakınlarında, Fırat Vadisi'ne hakim sarp bir kayalık üzerine MÖ 2. yüzyılda Commagene Krallığı döneminde inşa edilen kale, Orta Çağ ve İslami dönemlerde de savunma amaçlı kullanılmıştır. Surlar, su sarnıçları ve tonozlu geçit kalıntıları günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Gerger Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kral Samos Kaya Kabartması",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gerger Kalesi'nin batı yamacındaki dikey kaya yüzeyine oyulmuş olan anıtsal kabartma, Commagene Kralı Samos'u geleneksel Pers ve Hellenistik giysileri içinde tasvir eder. Grekçe kitabeler içeren anıt, bölgenin hanedanlık kültünü yansıtır.",
+      "gorsel_arama_terimi": "Gerger Kaya Kabartması",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gerger Kanyonu ve Baraj Kıyısı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Fırat Nehri'nin sarp vadiler arasından geçerek Atatürk Baraj Gölü ile birleştiği kıyı şeridi, yüksek kalker yarları ve su yollarıyla heybetli bir kanyon peyzajı sunar. Doğa yürüyüşü ve seyir rotaları için uygundur.",
+      "gorsel_arama_terimi": "Gerger Fırat Kanyonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gerger Peyniri",
+      "aciklama": "İlçenin yüksek dağ köylerinde keçi ve koyun sütünden geleneksel yöntemlerle mayalanarak salamura edilen sert yapılı, aromatik bir peynir türüdür."
+    },
+    {
+      "ad": "Kavurmalı Hıtap",
+      "aciklama": "İnce açılmış hamur arasına kavrulmuş et, soğan ve yöresel baharatların harç olarak konulup taş fırınlarda pişirilmesiyle hazırlanan geleneksel bir börek çeşididir."
+    },
+    {
+      "ad": "Tevenk Sarması",
+      "aciklama": "İnce taze asma yapraklarına bulgur ve baharatlı harcın sarılmasıyla pişirilen, sumaklı ve yoğurtlu sosla sunulan geleneksel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık arazi koşulları ve yaz aylarındaki yüksek sıcaklıklar göz önüne alındığında, ziyaret için en elverişli dönem ilkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) aylarıdır.",
+    "ulasim_notu": "Adıyaman il merkezine yaklaşık 100 kilometre mesafededir. Kahta üzerinden ayrılan asfalt ve virajlı dağ yolları ile ulaşım sağlanır. İlçe içi yüksek köylere geçişte dikkatli sürüş önerilir.",
+    "kulturel_ipucu": "Tarihi Gerger Kalesi sarp bir kaya kütlesi üzerindedir; patikalarda yürüyüş yaparken uygun tabanlı ayakkabı tercih edilmeli ve dik uçurum kenarlarında dikkatli olunmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Gerger Kalesi",
+    "Gerger Kaya Kabartması",
+    "Gerger Adıyaman Fırat"
+  ]
+}

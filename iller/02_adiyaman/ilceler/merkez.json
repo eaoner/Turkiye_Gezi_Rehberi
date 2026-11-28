@@ -1,0 +1,68 @@
+{
+  "plaka": "02",
+  "il_adi": "Adıyaman",
+  "ilce_adi": "Adıyaman (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q13428422",
+  "spot": "Kommagene Krallığı'nın kadim mirasını barındıran Perre Antik Kenti ve canlı çarşı kültürüyle Güneydoğu'nun köklü yerleşimi.",
+  "genel_bakis": "Güneydoğu Toroslar'ın eteklerinden Fırat Havzası'na uzanan Adıyaman il merkezi, binlerce yıllık geçmişiyle çok katmanlı bir kültürel mirasa ev sahipliği yapar. Tarih boyunca Kommagene Krallığı başta olmak üzere Roma, Bizans ve Osmanlı dönemlerinde önemli bir kavşak noktası olan kent, bereketli ovaları ve stratejik konumuyla daima canlı bir yerleşim kimliği taşımıştır.\n\nİlçe merkezinin kuzeyinde kayalara oyulmuş nekropol alanı ve mozaikleriyle Perre Antik Kenti yükselirken, şehir çekirdeğinde Oturakçı Pazarı gibi geleneksel dokusunu koruyan tarihi çarşılar yer alır. Arkeoloji müzesi, yöresel taş mimari örnekleri ve Fırat Nehri'nin beslediği tarım havzası, ilçeyi tarih ve kültür odaklı güzergâhların merkezi kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Perre Antik Kenti ve Nekropolü",
+      "kategori": "Antik Kent",
+      "aciklama": "Kommagene Krallığı'nın beş büyük kentinden biri olan Perre, kayalara oyulmuş yüzlerce oda mezarı, devasa lahitleri, su sarnıçları ve taban mozaikleriyle dönemin ölü gömme geleneklerini yansıtır.",
+      "gorsel_arama_terimi": "Perre Antik Kenti",
+      "wikidata_qid": "Q2072173"
+    },
+    {
+      "ad": "Adıyaman Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Paleolitik dönemden İslami devirlere uzanan zengin koleksiyonunda bölgedeki kazılardan çıkarılan heykeller, steller, sikkeler ve Kommagene buluntuları sergilenmektedir.",
+      "gorsel_arama_terimi": "Adıyaman Arkeoloji Müzesi",
+      "wikidata_qid": "Q4683838"
+    },
+    {
+      "ad": "Tarihi Oturakçı Pazarı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel el dokuması kilimler, halılar, bakır eşyalar ve yöresel baharatların sunulduğu çarşı, kentin asırlık ticaret hayatının ve zanaat kültürünün kalbidir.",
+      "gorsel_arama_terimi": "Adıyaman Oturakçı Pazarı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Adıyaman Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dulkadiroğulları beyliği döneminde inşa edilen ve Osmanlı döneminde onarımlar gören yapı, kentin simgesel ibadethaneleri arasında yer alır.",
+      "gorsel_arama_terimi": "Adıyaman Ulu Camii",
+      "wikidata_qid": "Q117188169"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Adıyaman Çiğ Köftesi",
+      "aciklama": "İnce bulgur, isot, salça ve özel baharatların etsiz olarak uzun süre yoğrulmasıyla hazırlanan tescilli lezzet."
+    },
+    {
+      "ad": "Kavurmalı Hıtap",
+      "aciklama": "Kavrulmuş et, baharat ve hamurun fırınlanmasıyla yapılan yarım ay formunda geleneksel börek türü."
+    },
+    {
+      "ad": "Tevenk Sarması",
+      "aciklama": "İnce çekilmiş bulgur ve harçla sarılan taze asma yapraklarının yoğurtlu sosla buluştuğu yöresel yemek."
+    },
+    {
+      "ad": "Şillik Tatlısı",
+      "aciklama": "İnce akıtma hamurlarının arasına bol ceviz serpilip tereyağlı şerbetle tatlandırıldığı geleneksel hamur tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, açık hava arkeolojik alanlarını gezmek için en elverişli dönemdir.",
+    "ulasim_notu": "İl merkezine havayolu ve karayolu bağlantıları mevcuttur; ilçe içindeki tarihi noktalara ve Perre Antik Kenti'ne şehir içi ulaşım araçlarıyla ulaşılabilir.",
+    "kulturel_ipucu": "Tarihi çarşılarda dokunan geleneksel Pişinik kilimleri ve tescilli badem ürünleri bölgenin öne çıkan somut kültürel miras unsurlarıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Perre Antik Kenti",
+    "Adıyaman Müzesi",
+    "Adıyaman Oturakçı Pazarı",
+    "Adıyaman Ulu Camii"
+  ]
+}

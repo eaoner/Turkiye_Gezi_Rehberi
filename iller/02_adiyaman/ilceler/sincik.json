@@ -1,0 +1,52 @@
+{
+  "plaka": "02",
+  "il_adi": "Adıyaman",
+  "ilce_adi": "Sincik",
+  "ilce_slug": "sincik",
+  "ilce_qid": "Q28076961",
+  "spot": "Güneydoğu Toroslar'ın yüksek yamaçlarında yer alan Sincik; Roma dönemine uzanan Derik Kutsal Alanı, serin yaylaları ve kaliteli geven balıyla tanınır.",
+  "genel_bakis": "Sincik, Adıyaman'ın kuzeydoğu kesiminde Güneydoğu Toroslar'ın sarp dağ sıraları arasına kurulmuş, yüksek rakımlı ve engebeli bir yerleşimdir. İlçe coğrafyası derin akarsu vadileri, çam ve meşe örtüsüyle kaplı ormanlık alanlar ve zengin su kaynaklarıyla şekillenmiştir. Sert dağ ikliminin hâkim olduğu bölge, yaz aylarında çevre ovalara kıyasla oldukça serin bir yayla havası sunarak yöre halkının göçer hayvancılık ve arıcılık faaliyetlerine ev sahipliği yapar.\n\nİlçenin tarihi geçmişi, Kommagene Krallığı ile Roma İmparatorluğu dönemlerine uzanmaktadır. Antik kaynaklarda Locatena adıyla anılan bölge, Fırat havzasına açılan stratejik dağ geçitlerini kontrol eden bir yerleşim niteliğindedir. Yukarı Kaşkün köyü sınırlarındaki Heroon kutsal alanı ve Derik Kalesi kalıntıları bu kadim mirasın somut tanıklarıdır. Yüksek dağ yamaçlarında üretilen Sincik balı ve dokuma kültürü ilçenin özgün kimliğini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Derik Kalesi ve Kutsal Alanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fatih Mahallesi yakınlarında sarp bir tepe üzerine Roma döneminde inşa edilen savunma ve tapınak kompleksidir. Alanda anıtsal tapınak temelleri, tonozlu mezar yapıları ve yivli taş sütun parçaları görülebilir.",
+      "gorsel_arama_terimi": "Derik Kalesi Sincik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çatbahçe Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sincik vadisine bakan dikey kalker kaya yüzeylerine oyulmuş Roma dönemi anıt mezarlarıdır. Girişlerinde kemerli nişler ve oda içlerinde taş sekiler barındıran yapılar dönemin ölü gömme geleneklerini yansıtır.",
+      "gorsel_arama_terimi": "Çatbahçe kaya mezarları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çat Yaylası ve Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toroslar'ın eteklerinde yer alan yüksek rakımlı yayla, soğuk pınarları ve zengin florasıyla bilinir. Dağ yürüyüşü ve doğa gözlemi için elverişli parkurlara sahip olan vadi, yaz mevsiminde serin hava arayanları ağırlar.",
+      "gorsel_arama_terimi": "Sincik Çat Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sincik Dağ Balı",
+      "aciklama": "Yüksek rakımlı yaylalarda yetişen geven ve yabani kekik florasından arıların derlediği, yoğun aromalı ve açık renkli süzme bal."
+    },
+    {
+      "ad": "Kavurmalı Hıtap",
+      "aciklama": "Mayalı yufka hamuru içerisine kavrulmuş parça et ve soğan harcının yerleştirilerek taş fırında gevrek pişirilmesiyle yapılan yöresel börek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık coğrafyada kış ayları sert geçtiğinden ilçeyi keşfetmek için haziran ile ekim ayları arasındaki dönem uygundur.",
+    "ulasim_notu": "Adıyaman il merkezine yaklaşık yetmiş kilometre uzaklıktadır; Kahta üzerinden ayrılan virajlı ve eğimli asfalt dağ yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağ köylerinde köklü bir el dokumacılığı ve geleneksel yaylacılık kültürü canlılığını korumaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Derik Kalesi Sincik",
+    "Sincik Adıyaman yaylaları",
+    "Çatbahçe kaya mezarları"
+  ]
+}

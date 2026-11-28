@@ -1,0 +1,53 @@
+{
+  "plaka": "02",
+  "il_adi": "Adıyaman",
+  "ilce_adi": "Samsat",
+  "ilce_slug": "samsat",
+  "ilce_qid": "Q2797741",
+  "spot": "Kommagene Krallığı'nın kadim başkenti Samosata'nın mirasını taşıyan, Atatürk Baraj Gölü kıyısında kurulu yarımada ilçesi.",
+  "genel_bakis": "Samsat, kökleri Demir Çağı ve Helenistik döneme uzanan, antik Kommagene Krallığı'nın başkenti Samosata üzerine inşa edilmiş kadim bir yerleşimdir. Fırat Nehri'nin stratejik geçiş noktasında yer alan antik kent, tarih boyunca Roma, Bizans ve İslam medeniyetlerine ev sahipliği yapmış, hiciv ustası Lukianos'un doğduğu merkez olmuştur. Tarihi höyük ve eski ilçe merkezi, Atatürk Barajı suları altında kaldıktan sonra yerleşim göl kıyısındaki yeni konumuna taşınmıştır.\n\nGünümüzde Atatürk Baraj Gölü'nün oluşturduğu geniş yarımada üzerinde sakin bir profil çizen Samsat, baraj kıyısı peyzajı ve su sporları imkânlarıyla tanınır. Sahabe Safvan bin Muattal Türbesi, ilçenin önemli inanç duraklarından biri olup çevresiyle birlikte geniş bir ziyaret sahası sunar. Fırat havzasının bereketli toprakları ve göl ekosistemi, ilçenin kültürel kimliğini ve kırsal dokusunu bir arada yaşatmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sahabe Safvan bin Muattal Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İslamiyet'in erken döneminde bölgeye gelen ve Samsat kırsalında vefat ettiği rivayet edilen sahabi Safvan bin Muattal'a atfedilen türbe, külliye yerleşkesiyle çevrili önemli bir inanç merkezidir.",
+      "gorsel_arama_terimi": "Safvan bin Muattal Türbesi Samsat",
+      "wikidata_qid": "Q12811634"
+    },
+    {
+      "ad": "Samsat Höyüğü ve Samosata Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Atatürk Baraj Gölü sularının kıyısında yer alan ve bir bölümü su altında kalan tarihi höyük, antik Kommagene Krallığı'nın başkenti Samosata'nın savunma surları ile saray yapılarının temel kalıntılarını barındırır.",
+      "gorsel_arama_terimi": "Samosata Samsat Höyük Adıyaman",
+      "wikidata_qid": "Q98929941"
+    },
+    {
+      "ad": "Atatürk Baraj Gölü Samsat Kıyı Şeridi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçeyi üç taraftan çevreleyen göl havzası, dingin kıyı koyları, su sporları etkinlikleri ve Fırat kıyısı gün batımı manzaralarıyla ilçenin karakteristik açık hava güzergâhını oluşturur.",
+      "gorsel_arama_terimi": "Samsat Atatürk Barajı Adıyaman",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Samsat Fırat Sazan Dolması",
+      "aciklama": "Atatürk Baraj Gölü ve Fırat havzasından avlanan tatlı su sazanlarının pirinç, soğan, çam fıstığı ve baharatlı iç harçla doldurularak fırınlanmasıyla hazırlanan geleneksel balık aşı."
+    },
+    {
+      "ad": "Tevenk Sarması",
+      "aciklama": "Fırat vadisinde yetişen taze asma yapraklarına ince bulgur ve yerel baharatlar sarılarak sumak ekşisi eşliğinde pişirilen Adıyaman yöresine özgü zeytinyağlı lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki yüksek sıcaklıklar göz önüne alındığında, baraj kıyısı gezileri ve kültür ziyaretleri için nisan ile haziran başı veya sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "Adıyaman il merkezine yaklaşık kırk yedi kilometre mesafede bulunan ilçeye kara yolu ile ortalama kırk beş dakikada ulaşılabilmekte olup düzenli minibüs seferleri mevcuttur.",
+    "kulturel_ipucu": "Samsat, baraj suları altında kalan kadim tarihi nedeniyle yakın döneme ait hüzünlü ve köklü bir hafızayı taşır; göl kıyısında yerel halkın sözlü kültür anlatıları dinlenmeye değerdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Samsat Adıyaman",
+    "Safvan bin Muattal Türbesi Samsat",
+    "Samsat Atatürk Barajı",
+    "Samosata Adıyaman"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "02",
+  "il_adi": "Adıyaman",
+  "ilce_adi": "Tut",
+  "ilce_slug": "tut",
+  "ilce_qid": "Q116044330",
+  "spot": "Hacı Dağı eteklerinde su kaynakları, asırlık çınar ağacı, tarihi taş köprüleri ve dut bahçeleriyle çevrili dağ yamacı yerleşimi.",
+  "genel_bakis": "Güneydoğu Toroslar silsilesindeki Hacı Dağı eteklerine yaslanan Tut, gür pınarları, yemyeşil vadileri ve dik yamaçlara basamaklar halinde kurulan geleneksel taş dokusuyla Adıyaman'ın kendine özgü kırsal yerleşimlerinden biridir. Dağlık coğrafyanın sunduğu doğal korunaklılık sayesinde antik çağlardan bu yana iskân gören ilçe, vadileri birbirine bağlayan tarihi taş köprüleri ve sivil mimari örnekleriyle geçmişin izlerini korumayı başarmıştır.\n\nİsmini bereketli topraklarında yetişen dut ağaçlarından alan yerleşimde tarımsal üretim ve bağcılık kültürü gündelik yaşamın merkezinde yer alır. Göksu Çayı ve Şebker Çayı boyunca uzanan kanyonlar, doğa yürüyüşü rotaları ve serin su kaynakları, ilçeyi Adıyaman genelindeki bozkır ikliminden ayrılan huzurlu bir doğa ve dinlenme durağı haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Vijne Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Göksu Çayı üzerinde Çamlıca mevkisinde yer alan köprü, kesme taş mimarisi ve sağlam kemer dokusuyla asırlara meydan okuyan bir geçit yapısıdır. Tarihi kervan yollarının su geçişini sağlayan bu köprü, çevresini saran sarp vadi peyzajıyla bütünleşir.",
+      "gorsel_arama_terimi": "Vijne Köprüsü Adıyaman Tut",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Şebker Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şebker Çayı'nın derin ve kayalık yatağı üzerine ustalıkla inşa edilen tek kemerli köprü, geleneksel taş işçiliğinin bölgedeki başarılı örneklerindendir. Dar kanyon zeminini aşmak üzere kurulan köprü doğa rotalarının önemli bir durağıdır.",
+      "gorsel_arama_terimi": "Şebker Köprüsü Tut Adıyaman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tut Ulu Cami",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On yedinci yüzyılda inşa edilen yapı, düz damlı geleneksel taş mimarisi, ahşap kirişli tavan düzeni ve sade taş işçiliğiyle ilçenin köklü dini merkezini oluşturur.",
+      "gorsel_arama_terimi": "Tut Ulu Cami Adıyaman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Anıt Çınar Ağacı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinde yer alan ve yüzlerce yıllık geçmişe sahip tescilli ulu çınar, devasa gövdesi ve geniş taç yapısıyla pınar kenarında doğal bir buluşma noktası meydana getirir.",
+      "gorsel_arama_terimi": "Tut tarihi çınar ağacı Adıyaman",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tut Dut Pekmezi ve Pestili",
+      "aciklama": "İlçeye adını veren kaliteli beyaz ve kara dutlardan geleneksel kazanlarda kaynatılarak hazırlanan katkısız pekmez ile güneşte kurutulan meyve pestili."
+    },
+    {
+      "ad": "Kavurmalı Hıtap",
+      "aciklama": "Kavrulmuş et, soğan ve yöresel baharatların ince açılmış hamura sarılarak taş fırınlarda veya sac üzerinde gevrek biçimde pişirilmesiyle yapılan börek çeşidi."
+    },
+    {
+      "ad": "Meyir Çorbası",
+      "aciklama": "Yoğurt, aşurelik buğday, nohut ve dağ otlarının harmanlanmasıyla hazırlanan, hem sıcak hem ılık servis edilen ferahlatıcı yöresel çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dut ağaçlarının meyveye durduğu ve doğanın canlandığı mayıs ile ekim ayları arasındaki dönem ziyaret için en elverişli zamandır.",
+    "ulasim_notu": "Adıyaman il merkezine yaklaşık altmış kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ve düzenli ilçe dolmuşlarıyla erişilebilir.",
+    "kulturel_ipucu": "Yaz sonundaki dut hasadı ve pekmez kaynatma döneminde köy içi üretim geleneklerini yerinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Vijne Köprüsü Adıyaman",
+    "Tut Adıyaman",
+    "Şebker Köprüsü",
+    "Göksu Çayı Tut Adıyaman"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "plaka": "02",
+  "il_adi": "Adıyaman",
+  "il_slug": "adiyaman",
+  "il_qid": "Q43924",
+  "bolge": "Güneydoğu Anadolu",
+  "kapak_baslik": "Kommagene Krallığının Anıtsal Zirvesi",
+  "kapak_alt_baslik": "Nemrut Dağı Tümülüsü, Cendere Köprüsü, Arsameia Antik Kenti ve Perre Kaya Mezarlarıyla Güneydoğu Mirası",
+  "kapak_gorsel_sorgulari": [
+    "Nemrut Dağı Tümülüsü",
+    "Cendere Köprüsü",
+    "Karakuş Tümülüsü",
+    "Arsameia Antik Kenti"
+  ],
+  "editoryal_giris": "Güneydoğu Toroslarının güney yamaçlarından Fırat Nehri havzasına uzanan Adıyaman, antik çağlardan bu yana farklı uygarlıkların kesişim noktasında yer alır. Helenistik ve Pers kültürlerinin harmanlandığı Kommagene Krallığı döneminde anıtsal heykeller, yazıtlar, tümülüsler ve kaya mezarlarıyla donatılan bu coğrafya, mimari ve arkeolojik mirasıyla öne çıkar. Nemrut Dağı zirvesindeki devasa heykellerden Cendere Köprüsüne kadar uzanan tarihsel kalıntılar, bölgenin jeolojik yapısıyla bütünleşen görkemli bir açık hava müzesi niteliğindedir.\n\nİlin güneyinde Atatürk Baraj Gölü kıyıları ve verimli tarım havzaları yer alırken, kuzey kesimlerde derin kanyonlar, pınarlar ve dağlık patikalar dikkat çeker. Geleneksel taş dokusunu koruyan çarşıları, zengin mutfak kültürü ve köklü zanaat geleneğiyle Adıyaman, tarih ve doğa meraklıları için Güneydoğu Anadolu coğrafyasının en önemli duraklarından biridir.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Kuzeyde Güneydoğu Toroslar, güneyde Fırat Nehri havzası yer alır. Yazları sıcak ve kurak, kışları serin ve yağışlı karasal iklim etkilidir.",
+    "en_iyi_mevsim": "Nisan-Haziran ve Eylül-Kasım ayları hava sıcaklıklarının ılıman seyrettiği en uygun dönemlerdir.",
+    "ulasim_mantigi": "Adıyaman Havalimanı ve kara yolu bağlantıları mevcuttur. Tarihi ören yerleri il geneline yayıldığından şahsi araç veya kiralık araç tercih edilir.",
+    "one_cikan_kimlik": [
+      "Kommagene Krallığı Mirası",
+      "Nemrut Dağı Heykelleri",
+      "Fırat Havzası ve Baraj Gölleri",
+      "Antik Köprüler ve Kaya Mezarları"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kommagene Vadisi ve Nemrut Zirvesi",
+      "duraklar": [
+        "Karakuş Tümülüsü",
+        "Cendere Köprüsü",
+        "Yeni Kale",
+        "Arsameia Antik Kenti",
+        "Nemrut Dağı Tümülüsü"
+      ],
+      "aciklama": "Kahta üzerinden başlayan rota, Kommagene kraliyet kadınlarının anıt mezarı Karakuş Tümülüsü ile başlar. Roma döneminden kalan Cendere Köprüsü ve Arsameia kalıntıları gezildikten sonra günün son durağı Nemrut Dağındaki anıtsal tanrı heykelleridir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Şehir Merkezi, Perre ve Besni Mirası",
+      "duraklar": [
+        "Perre Antik Kenti",
+        "Adıyaman Müzesi",
+        "Oturakçı Pazarı",
+        "Kızılin Köprüsü"
+      ],
+      "aciklama": "Güne merkeze yakın Perre kaya mezarları ve mozaikli alanlarla başlanır. Adıyaman Müzesi ve tarihi çarşı ziyaretlerinin ardından Fırat kollarından Göksu Çayı üzerindeki tarihi Kızılin Köprüsü incelenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Çiğ Köfte",
+      "aciklama": "İnce esmer bulgur, isot, salça ve baharatların etsiz olarak yoğrulmasıyla hazırlanan coğrafi işaretli geleneksel lezzet."
+    },
+    {
+      "ad": "Besni Tavası",
+      "aciklama": "Kuzu eti, patlıcan, domates, sarımsak ve biberin fırın tepsisinde ağır ateşte pişirilmesiyle yapılan yöresel fırın yemeği."
+    },
+    {
+      "ad": "Kavurmalı Hıtap",
+      "aciklama": "Kavurma, kuru soğan ve baharat harcının ince mayalı hamur içine konularak fırınlandığı kapalı pide türü."
+    },
+    {
+      "ad": "Şillik Tatlısı",
+      "aciklama": "İnce dökülen krep hamurlarının arasına ceviz içi serpilip üzerine tereyağlı sıcak şerbet gezdirilerek servis edilen tatlı."
+    },
+    {
+      "ad": "Tevenk Sarması",
+      "aciklama": "Taze asma yapraklarına bulgur ve baharat harcı sarılarak pişirilen, yoğurt ve sosla sunulan geleneksel sarma."
+    }
+  ],
+  "editoryal_not": "Nemrut Dağı zirvesinde gün doğumu veya batımında rüzgar ve soğuk hava etkili olabildiğinden yanınızda rüzgarlık ve kalın kıyafet bulundurmanız, ören yerlerindeki dik patikalar içinse tabanı kaymaz yürüyüş ayakkabısı giymeniz tavsiye edilir."
+}

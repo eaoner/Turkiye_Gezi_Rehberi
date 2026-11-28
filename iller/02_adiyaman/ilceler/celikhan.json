@@ -1,0 +1,52 @@
+{
+  "plaka": "02",
+  "il_adi": "Adıyaman",
+  "ilce_adi": "Çelikhan",
+  "ilce_slug": "celikhan",
+  "ilce_qid": "Q116449235",
+  "spot": "Güneydoğu Toroslar'ın eteklerinde, Çat Baraj Gölü'ndeki yüzen adaları, yemyeşil yaylaları ve köklü tütün tarımıyla tanınan dağlık ilçe.",
+  "genel_bakis": "Çelikhan, Adıyaman'ın kuzeyinde Güneydoğu Toroslar'ın yüksek dağ sıraları arasında kurulmuş, zengin su kaynakları ve dağ coğrafyasıyla öne çıkan bir yerleşimdir. İlçe toprakları engebeli yapısı, serin dağ vadileri ve yüksek yaylalarıyla bölgenin genel karasal sıcak iklimine kıyasla daha serin bir mikroklima sunar. İlçe merkezine yakın konumdaki Çat Barajı havzası ile Abdulharap Tepesi çevresindeki doğal formasyonlar, yörenin karakteristik topografyasını şekillendirir.\n\nİlçenin tarih boyunca tarım ve hayvancılıkla şekillenen yerel kültürü, geleneksel dağ yaşamının izlerini korumaktadır. Çat Baraj Gölü üzerinde rüzgârın etkisiyle yer değiştiren doğal yüzen adalar, Türkiye'nin ender rastlanan jeomorfolojik oluşumları arasında yer alır. Yöreye özgü Çelikhan tütünü, doğal kaynak suları ve yüksek rakımlı yaylalarda üretilen çiçek balı, ilçenin iktisadi ve kültürel kimliğini oluşturan temel unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çat Baraj Gölü ve Yüzen Adalar",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çat Baraj Gölü üzerinde sazlık ve bitki köklerinin binlerce yılda keçeleşmesiyle oluşan turba tabakaları, rüzgârın yönüne göre göl yüzeyinde serbestçe hareket eden doğal yüzen adaları meydana getirir. Çevresindeki dağ silsilesiyle bütünleşen bu sulak alan peyzajı, zengin kuş popülasyonuna ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Çat Barajı Çelikhan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Abdulharap Tepesi ve Tarihi Yerleşimi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim bir tepe üzerinde konumlanan kalıntılar, antik dönemlerden Orta Çağ'a kadar gözetleme ve savunma amacıyla kullanılmış taş duvar temelleri ile kaya oyuklarını barındırır. Alan aynı zamanda Çelikhan havzasına bakan geniş bir seyir noktası niteliğindedir.",
+      "gorsel_arama_terimi": "Çelikhan Abdulharap Tepesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Beypınarı Mesire Alanı ve Pınar Kaynakları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toroslar'ın karstik kaynaklarından beslenen soğuk suların yüzeye çıktığı Beypınarı, ulu çınar ve söğüt ağaçlarının çevrelediği serin bir vadi tabanıdır. Yaz aylarında dağ meltemleriyle ferahlayan alan, yöre halkının doğayla buluştuğu geleneksel dinlenme duraklarından biridir.",
+      "gorsel_arama_terimi": "Çelikhan Beypınarı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çelikhan Balı",
+      "aciklama": "Güneydoğu Toroslar'ın yüksek rakımlı yaylalarında yetişen geven, kekik ve yüzlerce dağ çiçeğinin nektarıyla üretilen aromatik kır balı."
+    },
+    {
+      "ad": "Çat Balığı",
+      "aciklama": "Çat Baraj Gölü'nün soğuk tatlı sularından çıkarılan pullu sazan ve tatlı su balıklarının odun ateşinde pişirilmesiyle sunulan sade yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım sebebiyle kışların sert geçtiği ilçeyi ziyaret etmek için haziran ile ekim ayları arasındaki serin dönem uygundur.",
+    "ulasim_notu": "Adıyaman il merkezine yaklaşık elli kilometre mesafededir; virajlı dağ yolları asfalt kaplama olup düzenli minibüs seferleri çalışmaktadır.",
+    "kulturel_ipucu": "İlçe genelinde geleneksel tütün tarımı ve kurutma yöntemleri dağ köylerinde yaygın bir zanaat kültürü olarak sürdürülür."
+  },
+  "gorsel_arama_terimleri": [
+    "Çat Barajı Çelikhan",
+    "Çelikhan yüzen adalar",
+    "Çelikhan dağları Adıyaman"
+  ]
+}

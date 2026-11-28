@@ -1,0 +1,64 @@
+{
+  "plaka": "15",
+  "il_adi": "Burdur",
+  "ilce_adi": "Gölhisar",
+  "ilce_slug": "golhisar",
+  "ilce_qid": "Q2464730",
+  "spot": "Likya, Pisidya ve Karia kavşağında yükselen Kibyra Antik Kenti ve verimli ovasıyla Burdur'un güneybatı kapısı.",
+  "genel_bakis": "Burdur'un güneybatısında Toros Dağları'nın eteklerinde uzanan Gölhisar, antik çağda Likya, Pisidya ve Karia bölgelerinin kesişim noktasında kurulan stratejik bir yerleşim merkezidir. İlçe, geniş tarım arazilerine sahip verimli ovası ve bu ovaya hakim tepelerde yükselen köklü tarihi mirasıyla Batı Akdeniz ile Göller Yöresi arasında doğal bir geçiş koridoru oluşturur. Tarih boyunca demircilik, dericilik ve at yetiştiriciliğiyle ün kazanan bölge, zengin arkeolojik dokusunu dingin kırsal yaşamıyla bir arada yaşatır.\n\nİlçenin en önemli kültürel mirası, UNESCO Dünya Mirası Geçici Listesi'nde yer alan Kibyra Antik Kenti'dir. Üç bin yıllık geçmişe sahip bu anıtsal kent, binlerce kişilik stadyumu, anıtsal odeonu ve Türkiye'nin en iyi korunmuş döşeme mozaiklerinden olan Medusa mozaiğiyle bölgeye zengin bir arkeolojik kimlik kazandırır. Gölhisar Ovası çevresindeki yaylalar ve su kaynakları ise doğa yürüyüşleri için sakin açık hava güzergahları sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kibyra Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Gölhisar Ovası'na hakim tepelere kurulan Kibyra, geniş stadyumu, tiyatrosu, agora yapıları ve orkestrasında yer alan Medusa mozaiğiyle öne çıkan görkemli bir antik kenttir.",
+      "gorsel_arama_terimi": "Kibyra Antik Kenti",
+      "wikidata_qid": "Q1741235"
+    },
+    {
+      "ad": "Kibyra Odeonu ve Medusa Mozaiği",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik kentin meclis binası ve müzik salonu olarak kullanılan yapı, tabanındaki renkli mermer parçalarından yapılan Medusa mozaiği ile dikkat çeker.",
+      "gorsel_arama_terimi": "Kibyra Odeon Medusa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kibyra Stadyumu",
+      "kategori": "Antik Kent",
+      "aciklama": "Görkemli giriş kapısı ve geniş oturma basamaklarıyla Anadolu'nun günümüze sağlam ulaşmış antik yarış ve gladyatör stadyumlarından biridir.",
+      "gorsel_arama_terimi": "Kibyra Stadyumu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Böğrüdelik Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gölhisar çevresindeki dağ silsilesi üzerinde yer alan yayla, zengin bitki örtüsü ve serin kaynak sularıyla geleneksel yaylacılık kültürünü yaşatır.",
+      "gorsel_arama_terimi": "Gölhisar Böğrüdelik Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gölhisar Kavurması",
+      "aciklama": "Bölgenin meralarında yetişen hayvanların etinden geleneksel usullerle sac üzerinde ağır ateşte pişirilen tescilli yöre lezzetidir."
+    },
+    {
+      "ad": "Burdur Şiş",
+      "aciklama": "Sadece kıyma ve tuz kullanılarak hazırlanan, pide eşliğinde servis edilen Burdur genelinin tescilli lezzeti."
+    },
+    {
+      "ad": "Ceviz Ezmesi",
+      "aciklama": "Gölhisar ovasında toplanan yerli cevizlerin irmik ve şekerle ezilmesiyle hazırlanan geleneksel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, açık hava antik kent gezileri ve doğa yürüyüşleri için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Burdur il merkezine yaklaşık 105 km, Fethiye'ye 90 km mesafededir; kara yoluyla çevre il ve ilçelerden düzenli ulaşım sağlanır.",
+    "kulturel_ipucu": "Antik kentteki Medusa mozaiği koruma amacıyla yılın belirli dönemlerinde açıldığından gezi öncesi yerel duyurular incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kibyra Antik Kenti",
+    "Kibyra Medusa",
+    "Kibyra Odeon",
+    "Gölhisar Ovası"
+  ]
+}

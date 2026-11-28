@@ -1,0 +1,52 @@
+{
+  "plaka": "15",
+  "il_adi": "Burdur",
+  "ilce_adi": "Çavdır",
+  "ilce_slug": "cavdir",
+  "ilce_qid": "Q116824523",
+  "spot": "Göller Yöresi ile Akdeniz geçiş kuşağında verimli ovaları, yaylaları ve köklü Yörük kültürüyle öne çıkan bir yerleşim.",
+  "genel_bakis": "Çavdır, Burdur il merkezinin güneybatısında, Akdeniz Bölgesi ile Ege Bölgesi'nin kesişim hattında uzanan engebeli ve verimli bir ovada yer alır. Tarih boyunca Likya, Psidya ve Karya kültür bölgelerinin geçiş güzergâhında bulunan ilçe, Roma ve Bizans dönemlerinin ardından Selçuklu ve Osmanlı hâkimiyetine girmiştir. Konumu itibarıyla Fethiye, Kaş ve Denizli akslarını birbirine bağlayan önemli kavşak noktalarından biridir.\n\nİlçenin iklimi Akdeniz ile karasal İç Anadolu iklimi arasında geçiş özelliği taşır; yazları ılık ve kurak, kışları serin geçer. Çavdır ve çevresi, zengin tarımsal üretimi, meşe ve çam ormanlarıyla kaplı yaylaları, termal su kaynakları ve geleneksel el sanatlarıyla harmanlanan Yörük-Türkmen folkloru sayesinde ziyaretçilerine dingin bir keşif rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dengere Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bölçadı (Dengere) köyünde yer alan yapı, geleneksel ahşap direkli ve bindirme tavanlı kırsal mimarinin korunmuş tipik örneklerindendir. Taş temeller üzerine inşa edilen cami, zengin ahşap işçiliğiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Dengere Camii Çavdır Burdur",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çavdır Termal Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda yüzeye çıkan zengin mineralli sıcak su kaynakları, bölgenin önemli doğal zenginlikleri arasında bulunur. Çevre halkı tarafından şifalı özellikleri nedeniyle ziyaret edilir.",
+      "gorsel_arama_terimi": "Çavdır kaplıcaları Burdur",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kozağaç Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanlarıyla çevrili yüksek rakımlı yayla, yaz aylarında serin havası, doğal su pınarları ve geniş otlaklarıyla geleneksel yaylacılık yaşamını yansıtır. Doğa yürüyüşü için elverişli patikalara sahiptir.",
+      "gorsel_arama_terimi": "Kozağaç Yaylası Burdur",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çavdır Tarhanası",
+      "aciklama": "Yaz aylarında yoğurt, un, kırmızı biber ve yöresel otların yoğrulup kurutulmasıyla hazırlanan, kış aylarında pişirilen geleneksel kırsal çorba."
+    },
+    {
+      "ad": "Haşhaşlı Katmer",
+      "aciklama": "Burdur genelinde olduğu gibi ince açılan yufkaların dövülmüş yerli haşhaş ve tereyağı ile harmanlanıp sac üzerinde pişirilmesiyle yapılan lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğal alanlar ve yayla gezileri için mayıs ayından ekim ayı sonuna kadar olan dönem en uygun zamandır.",
+    "ulasim_notu": "Antalya-Fethiye-Denizli karayolu bağlantı hatları üzerinden kara yolu ve otobüs seferleriyle kolayca ulaşım sağlanabilir.",
+    "kulturel_ipucu": "İlçe pazarında köylülerin getirdiği doğal ürünleri, kurutulmuş meyveleri ve geleneksel dokuma ürünlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Dengere Camii Çavdır",
+    "Çavdır Burdur manzarası",
+    "Kozağaç Yaylası Burdur"
+  ]
+}

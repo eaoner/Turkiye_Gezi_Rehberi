@@ -1,0 +1,52 @@
+{
+  "plaka": "15",
+  "il_adi": "Burdur",
+  "ilce_adi": "Kemer",
+  "ilce_slug": "kemer",
+  "ilce_qid": "Q1023156",
+  "spot": "Batı Toroslar'ın eteklerinde bereketli yaylaları, orman dokusu ve antik çağ izleriyle çevrili sakin bir Göller Yöresi yerleşimi.",
+  "genel_bakis": "Kemer, Burdur il merkezinin güneybatısında, Batı Toroslar kuşağının dağlık engebesi ile yayla ovalarının kesiştiği noktada yer alır. Tarihsel olarak Pisidia bölgesinin iç kısımlarında bulunan ilçe, Roma ve Bizans devirlerinden günümüze uzanan yerleşim kalıntılarına ev sahipliği yapar. Karasal iklim ile Akdeniz iklimi arasındaki geçiş kuşağında konumlanan ilçe coğrafyası, yüksek rakımlı yaylaları ve çam ormanlarıyla doğaseverler için zengin yürüyüş rotaları barındırır.\n\nİlçenin kırsal dokusunda tarım ve geleneksel hayvancılık temel geçim kaynağını teşkil ederken, yayla kültürü gündelik yaşamın vazgeçilmez bir parçasını oluşturur. Çevredeki Akpınar Yaylası ve dağ köyleri, Yörük kültürünün geleneksel üretim biçimlerini, dokuma sanatını ve ahşap işçiliği mirasını muhafaza eder. Doğal su kaynakları, el değmemiş dağ yamaçları ve kırsal sükunetiyle Kemer, Göller Yöresi'nin özgün yayla kimliğini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Akpınar Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Batı Toroslar'ın yüksek yamaçlarında yer alan yayla, gür çam ormanları, soğuk su kaynakları ve zengin bitki örtüsüyle doğa yürüyüşü ve kamp etkinlikleri için elverişli bir güzergah oluşturur.",
+      "gorsel_arama_terimi": "Burdur Kemer Akpınar Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kemer Roma Köprüsü Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe sınırları içindeki antik yol güzergahında bulunan taş kemerli köprü kalıntıları, Roma döneminin taş işçiliğini ve dönemin ulaşım ağını yansıtan somut bir tarihi mirastır.",
+      "gorsel_arama_terimi": "Burdur Kemer taş köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Belentepe Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe düzlüğüne hakim bir tepe üzerinde yer alan höyük alanı, yüzey araştırmalarında tespit edilen Tunç Çağı ve Roma dönemi seramik parçalarıyla yörenin kadim geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Burdur Kemer Belentepe",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kemer Yayla Çorbası",
+      "aciklama": "Yöreye özgü süzme yoğurt, buğday yarması ve dağ kekiğiyle odun ateşinde pişirilen ferahlatıcı geleneksel yayla aşıdır."
+    },
+    {
+      "ad": "Kömbe Çöreği",
+      "aciklama": "Mayalı hamurun fırında veya sac üzerinde ağır ağır pişirilmesiyle yapılan, tahin ve yerel tereyağı aromalı yöresel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla havasının serinliği ve doğanın canlandığı mayıs ile eylül ayları arasındaki dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Burdur il merkezine yaklaşık 60 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla düzenli minibüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Yaz aylarında çevre yaylalarda kurulan geleneksel Yörük çadırları ve yayla şenlikleri kültürel dokuyu gözlemleme imkanı sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Burdur Kemer manzarası",
+    "Burdur Kemer Akpınar Yaylası",
+    "Burdur Kemer kırsalı"
+  ]
+}

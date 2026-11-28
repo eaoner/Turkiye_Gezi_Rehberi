@@ -1,0 +1,64 @@
+{
+  "plaka": "15",
+  "il_adi": "Burdur",
+  "ilce_adi": "Bucak",
+  "ilce_slug": "bucak",
+  "ilce_qid": "Q13635219",
+  "spot": "Toroslar'ın eteklerinde yükselen Kremna Antik Kenti ve Selçuklu mirası kervansaraylarıyla Bucak, Göller Yöresi'nin köklü tarihini ve zengin doğasını buluşturur.",
+  "genel_bakis": "Bucak, Burdur il merkezinin güneydoğusunda, Akdeniz Bölgesi ile Göller Yöresi geçiş kuşağında konumlanan önemli bir yerleşimdir. Dağlık arazi yapısı, çam ve sığla ormanlarıyla çevrili vadileri ve zengin su kaynakları, bölgenin tarih boyunca Pisidia uygarlığından Selçuklu ve Osmanlı dönemlerine uzanan kesintisiz bir yerleşim dokusuna sahip olmasını sağlamıştır. Coğrafi konumu itibarıyla Antalya ile İç Anadolu arasındaki tarihi kervan yollarının üzerinde yer alması, ilçede görkemli kervansaray yapılarının inşa edilmesine zemin hazırlamıştır.\n\nİlçenin en belirleyici simgelerinden olan Kremna Antik Kenti, yüksek bir tepe üzerinde kurulmuş savunma yapıları ve anıtsal kamu binalarıyla antik dönemin askeri ve idari gücünü yansıtır. Tarihi İpek Yolu güzergahındaki Susuz Han ve İncir Han gibi Selçuklu menzil durakları ise mimari zenginliği günümüze taşır. Verimli orman varlığı ve zengin flora yapısı, ilçede dağ salebi üretimini ve yaylacılık geleneğini besleyen en temel coğrafi unsurdur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kremna Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Çamlık Köyü sınırlarında sarp bir tepe üzerine kurulan Pisidia kenti Kremna; sütunlu caddeleri, propylonu, bazilikası ve tiyatro kalıntılarıyla etkileyici bir mimari miras sunar.",
+      "gorsel_arama_terimi": "Kremna Antik Kenti",
+      "wikidata_qid": "Q1788102"
+    },
+    {
+      "ad": "İncir Han",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyılda Selçuklu Sultanı II. Gıyaseddin Keyhüsrev döneminde yaptırılan kervansaray, özellikle istiridye kabuğu motifli anıtsal giriş kapısı ve taş işçiliğiyle dikkat çeker.",
+      "gorsel_arama_terimi": "İncir Han Burdur",
+      "wikidata_qid": "Q117865674"
+    },
+    {
+      "ad": "Susuz Han",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Susuz Köyü mevkiinde yer alan Selçuklu hanı, kare planlı kapalı mekanı, kesme taş duvarları ve giriş taçkapısındaki kabartmalı geometrik süslemeleriyle öne çıkar.",
+      "gorsel_arama_terimi": "Susuz Han Burdur",
+      "wikidata_qid": "Q6043132"
+    },
+    {
+      "ad": "Kargı Köyü Sığla Ormanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin Kargı Köyü civarında koruma altında bulunan Anadolu sığla ağaçları, zengin biyolojik çeşitliliği ve kendine has kokusuyla bölgenin nadir relikt orman ekosistemini oluşturur.",
+      "gorsel_arama_terimi": "Burdur Bucak Kargı Sığla",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bucak Salebi",
+      "aciklama": "Toroslar'ın yüksek yamaçlarından toplanan doğal orkide yumrularının geleneksel yöntemlerle işlenip öğütülmesiyle hazırlanan yoğun kıvamlı ve aromatik içecektir."
+    },
+    {
+      "ad": "Burdur Şiş",
+      "aciklama": "Yalnızca kıyma ve tuz harmanlanarak ince demir şişlerde kömür ateşinde pişirilen, pide eşliğinde sunulan coğrafi işaretli geleneksel lezzettir."
+    },
+    {
+      "ad": "Ceviz Ezmesi",
+      "aciklama": "Eşit oranda ceviz, irmik ve şeker karışımıyla pişirilmeden dövülerek hazırlanan, bölgeye özgü hafif ve geleneksel tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, Toroslar'ın serin ikliminde antik kentleri ve doğa alanlarını keşfetmek için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Burdur-Antalya ana karayolu üzerinde konumlanan ilçeye Burdur ve Antalya merkezden kalkan düzenli otobüs ve minibüs seferleriyle rahatça ulaşılır.",
+    "kulturel_ipucu": "Dağ orkidelerinden elde edilen Bucak salebinin üretim ve işleme teknikleri, ilçede kuşaktan kuşağa aktarılan önemli bir yerel mirastır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kremna Antik Kenti Burdur",
+    "İncir Han Burdur Bucak",
+    "Susuz Han Burdur Bucak",
+    "Bucak Burdur"
+  ]
+}

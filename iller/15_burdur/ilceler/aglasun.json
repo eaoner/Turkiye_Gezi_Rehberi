@@ -1,0 +1,52 @@
+{
+  "plaka": "15",
+  "il_adi": "Burdur",
+  "ilce_adi": "Ağlasun",
+  "ilce_slug": "aglasun",
+  "ilce_qid": "Q3454393",
+  "spot": "Batı Toroslar'ın eteklerinde yükselen Sagalassos kalıntıları, asırlık çınarları ve verimli vadileriyle Pisidia bölgesinin dağlık mirasını barındırır.",
+  "genel_bakis": "Ağlasun, Burdur'un doğusunda, Akdağ'ın güney yamaçlarına kurulu zengin bir Pisidia yerleşimidir. Deniz seviyesinden yaklaşık bin beş yüz metre yükseklikte konumlanan antik Sagalassos kentiyle öne çıkan ilçe, binlerce yıllık anıtsal su yapıları, tiyatroları ve kamu binalarıyla Akdeniz havzasının en iyi korunmuş dağ kentlerinden birine ev sahipliği yapar.\n\nİlçe merkezi; ceviz ağaçları, kiraz bahçeleri ve asırlık çınarlarla kaplı yeşil dokusuyla tipik Göller Yöresi coğrafyasını sergiler. Yüksek irtifaya özgü temiz havası, kireç taşı kayalıkları ve su kaynaklarıyla hem doğa yürüyüşleri hem de arkeolojik kültür rotaları açısından dikkat çekici bir odak noktasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sagalassos Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Akdağ eteklerinde yer alan kent; görkemli Antoninler Çeşmesi, Roma hamamı, agora kalıntıları ve yüksek rakımlı antik tiyatrosuyla Pisidia'nın en anıtsal merkezlerindendir.",
+      "gorsel_arama_terimi": "Sagalassos Antoninler Çeşmesi",
+      "wikidata_qid": "Q1570390"
+    },
+    {
+      "ad": "Antoninler Çeşmesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sagalassos yukarı agorasında yer alan ve restorasyon sonrası binlerce yıldır aktığı kaynaktan yeniden suyla buluşturulan çok katlı anıtsal mimari eserdir.",
+      "gorsel_arama_terimi": "Sagalassos Antonine Nymphaeum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağlasun Tarihi Çınar Ağacı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezindeki meydanda bulunan, gövde genişliği ve asırlık yaşıyla koruma altına alınmış anıt ulu çınar ağacıdır.",
+      "gorsel_arama_terimi": "Ağlasun anıt çınar ağacı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ağlasun Cevizi",
+      "aciklama": "İlçenin mikroklima yapısına sahip yüksek yamaçlarında yetiştirilen, ince kabuğu ve yağ oranıyla öne çıkan yöresel ceviz."
+    },
+    {
+      "ad": "Burdur Şiş",
+      "aciklama": "Kıyma ve kaya tuzuyla hazırlanıp pidelik yufka eşliğinde kömür ateşinde pişirilen tescilli yöre kebabı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Antik kentin yüksek rakımı nedeniyle mayıs ile ekim ayları arası açık hava gezileri için en elverişli dönemdir.",
+    "ulasim_notu": "Burdur il merkezine yaklaşık 30 kilometre mesafede olup karayolu bağlantısıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Dağlık arazideki basamaklı ve engebeli antik taş döşemelerde rahat adımlamak için sağlam zeminli yürüyüş ayakkabısı seçilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sagalassos",
+    "Sagalassos Antoninler Çeşmesi",
+    "Sagalassos Antik Tiyatrosu"
+  ]
+}

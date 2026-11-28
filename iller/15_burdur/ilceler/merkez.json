@@ -1,0 +1,63 @@
+{
+  "plaka": "15",
+  "il_adi": "Burdur",
+  "ilce_adi": "Burdur (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2198994",
+  "spot": "Göller Yöresi'nin kalbinde yer alan Burdur Merkez, zengin arkeolojik mirası, geleneksel konak mimarisi ve göl ekosistemiyle öne çıkar.",
+  "genel_bakis": "Burdur il merkezi, Batı Akdeniz ile Göller Yöresi'nin kesişim noktasında, Burdur Gölü'nün doğu kıyısında konumlanır. Tarih boyunca Pisidya bölgesinin önemli yerleşimlerine ev sahipliği yapan coğrafya; Neolitik Çağ'dan Roma ve Osmanlı dönemlerine uzanan derin bir kültürel birikimi muhafaza eder. Tarihi kent dokusunu süsleyen Osmanlı dönemi konakları, geleneksel el sanatları ve zengin yerel kimliğiyle ilçe, bölgesel bir kültür odağı niteliğindedir.\n\nİlçe sınırları içerisinde yer alan İnsuyu Mağarası ve Burdur Gölü havzası, karstik jeomorfolojinin ve endemik su kuşlarının önemli yaşam alanlarını oluşturur. Kent merkezindeki zengin arkeoloji koleksiyonu, Sagalassos ve Hacılar gibi kadim kazı alanlarından gün ışığına çıkarılan eserlerle ziyaretçilere açık hava müzesi niteliğinde bütüncül bir tarih perspektifi sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Burdur Arkeoloji Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Hacılar Höyüğü, Kuruçay Höyüğü ve Sagalassos Antik Kenti buluntularına ev sahipliği yapan müze; zengin mermer heykeltıraşlık eserleri ve prehistorik koleksiyonlarıyla Akdeniz arkeolojisinin önemli merkezlerindendir.",
+      "gorsel_arama_terimi": "Burdur Arkeoloji Müzesi",
+      "wikidata_qid": "Q13220387"
+    },
+    {
+      "ad": "İnsuyu Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye'de turizme açılan ilk mağaralardan biri olan oluşum; yüzlerce metre uzunluğundaki dehlizleri, karstik sarkıt ve dikitleri ile yer altı gölcükleriyle dikkat çeker.",
+      "gorsel_arama_terimi": "İnsuyu Mağarası",
+      "wikidata_qid": "Q1671758"
+    },
+    {
+      "ad": "Burdur Saat Kulesi ve Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hamitoğulları Beyliği ve Osmanlı mimarisinin izlerini taşıyan Ulu Camii ile bitişiğindeki kesme taş malzemeli tarihi saat kulesi, kentin anıtsal merkez dokusunu tanımlar.",
+      "gorsel_arama_terimi": "Burdur Saat Kulesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Taşoda Konağı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "17. yüzyıl Osmanlı sivil mimarisinin görkemli örneklerinden olan konak; ahşap tavan işlemeleri, kalem işi süslemeleri ve başodasıyla geleneksel yaşam kültürünü yansıtır.",
+      "gorsel_arama_terimi": "Burdur Taşoda Konağı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Burdur Şiş",
+      "aciklama": "Sadece dana kıyması ve tuz kullanılarak hazırlanan, kendine has ince şişlerde kömür ateşinde pişirilen coğrafi işaretli geleneksel kebap."
+    },
+    {
+      "ad": "Burdur Ceviz Ezmesi",
+      "aciklama": "Eşit oranda irmik, toz şeker ve dövülmüş ceviz içi harmanlanarak hazırlanan tescilli bir yöresel tatlı."
+    },
+    {
+      "ad": "Burdur Testi Kebabı",
+      "aciklama": "Kuzu eti ve çeşitli sebzelerin toprak testilere mühürlenerek fırın ateşinde ağır ağır pişirilmesiyle yapılan et yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğal alanlar ve arkeolojik rotalar için hava sıcaklıklarının ılıman seyrettiği nisan-haziran ile eylül-ekim ayları en elverişli dönemdir.",
+    "ulasim_notu": "Antalya ve Isparta kara yolu bağlantı noktası üzerindedir; çevre illerden düzenli otobüs seferleri ve kara yoluyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Salı günleri kurulan geleneksel halk pazarında ve Tarihi Bakırcılar Çarşısı'nda yöreye has el dövmesi bakır ürünler incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Burdur Arkeoloji Müzesi",
+    "İnsuyu Mağarası",
+    "Burdur Taşoda Konağı"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "plaka": "15",
+  "il_adi": "Burdur",
+  "ilce_adi": "Altınyayla",
+  "ilce_slug": "altinyayla",
+  "ilce_qid": "Q49100571",
+  "spot": "Teke Yöresi'nin yüksek dağ eteklerinde kurulan Altınyayla, köklü güreş geleneği, serin yaylaları ve çam ormanlarıyla öne çıkan sakin bir Akdeniz ilçesidir.",
+  "genel_bakis": "Burdur'un güneybatısında, Teke Yarımadası'nın dağlık yükseltilerinde konumlanan Altınyayla, eski adıyla Dirmil olarak bilinir. İlçe, Toros Dağları kuşağında yer alan zengin çam ormanları, yüksek rakımlı yaylaları ve su kaynaklarıyla Akdeniz ardı coğrafyasının özgün iklim özelliklerini yansıtır. Tarih boyunca Likya ve Psidya bölgelerinin geçiş hattında yer alan yöre, geleneksel Türkmen ve Yörük kültür mirasını korumuştur.\n\nİlçe kimliğinde önemli yer tutan Dirmil Altın Sipsi Yağlı Pehlivan Güreşleri, asırlık geleneklerin günümüzde de devam ettiğini gösterir. Yörede yaygın olan sipsi çalgısı, halk çalgıları geleneğinde önemli bir konuma sahiptir. Yayla yerleşimleri, doğal su kaynakları ve kentsel gürültüden uzak coğrafi yapısı, Altınyayla'yı bölgenin korunmuş kırsal merkezlerinden biri kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karanlıkdere Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Altınyayla ile Muğla sınırı hattında uzanan kanyon, dik kaya duvarları, yaban hayatı ve zengin bitki örtüsüyle dikkat çeker. Doğa yürüyüşü ve fotoğraf meraklıları için doğal peyzaj sunar.",
+      "gorsel_arama_terimi": "Karanlıkdere Kanyonu Altınyayla Burdur",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dirmil Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin çevresini saran Toros eteklerindeki yayla alanı, serin dağ havası, çam korulukları ve geleneksel yaylacılık yaşamının izleriyle huzurlu bir dinlenme ortamı sağlar.",
+      "gorsel_arama_terimi": "Altınyayla Burdur Dirmil yaylası manzara",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eski Hükümet Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan yapı, erken cumhuriyet ve geç Osmanlı dönemi ahşap-taş kentsel kamu mimarisi özelliklerini taşır ve ilçenin idari tarihine tanıklık eder.",
+      "gorsel_arama_terimi": "Altınyayla Burdur Eski Hükümet Konağı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dirmil Kebabı",
+      "aciklama": "Yüksek yaylalarda yetişen kuzuların etiyle hazırlanan, geleneksel yöntemlerle ağır ateşte pişirilen tescilli bir et yemeğidir."
+    },
+    {
+      "ad": "Dirmil Süzme Yoğurdu",
+      "aciklama": "Yayla florasında beslenen keçi ve koyunların sütünden mayalanan, kıvamı yoğun ve aromatik bir süt ürünüdür."
+    },
+    {
+      "ad": "Burdur Ceviz Ezmesi",
+      "aciklama": "Yöre cevizleri, irmik ve pancar şekerinin dengeli oranlarda harmanlanmasıyla yapılan geleneksel bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, yayla ikliminin serinliğini deneyimlemek ve doğa rotalarında yürümek için en uygun dönemdir.",
+    "ulasim_notu": "Burdur il merkezine yaklaşık 125 km mesafede olup Gölhisar ve Çavdır güzergahı üzerinden kara yolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Yörede icra edilen geleneksel sipsi dinletileri ve asırlık Dirmil yağlı pehlivan güreşleri geleneği bölgenin kültürel ruhunu yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Altınyayla Burdur Dirmil",
+    "Karanlıkdere Kanyonu Burdur"
+  ]
+}

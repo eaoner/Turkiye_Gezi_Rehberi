@@ -1,0 +1,93 @@
+{
+  "plaka": "15",
+  "il_adi": "Burdur",
+  "il_slug": "burdur",
+  "il_qid": "Q80088",
+  "bolge": "Akdeniz",
+  "kapak_baslik": "Göller Yöresinin Antik Mirası ve Berrak Suları",
+  "kapak_alt_baslik": "Pisidia'nın görkemli dağ kentlerinden turkuaz Salda kıyılarına uzanan tarih ve doğa rotası",
+  "kapak_gorsel_sorgulari": [
+    "Sagalassos Antonine Nymphaeum",
+    "Salda Golu",
+    "Kibyra Odeon Medusa Mosaic",
+    "Insuyu Cave Burdur"
+  ],
+  "editoryal_giris": "Göller Yöresi'nin batı eşiğinde konumlanan Burdur, Toros Dağları'nın kalkerli platoları ile tektonik göl çanaklarının buluştuğu zengin bir coğrafyaya sahiptir. Antik çağda Pisidia ve Kibyratis bölgeleri arasında köprü vazifesi gören kent, binlerce yıllık yerleşim izlerini Hacılar Höyüğü'nden günümüze taşıyan köklü bir geçmişe ev sahipliği yapar. Ağlasun yamaçlarında bulutlara komşu yükselen Sagalassos ve Gölhisar ovasına hâkim Kibyra, dönemin anıtsal mimarisini ve taş işçiliğini tüm yalınlığıyla sergiler.\n\nKarasal ve Akdeniz iklimi arasındaki geçiş kuşağında yer alan il, tabiat meraklıları için farklı ekosistemleri bir arada sunar. Beyaz hidromanyezit kıyılarıyla tanınan Salda Gölü ve karstik galerileriyle İnsuyu Mağarası, bölgenin jeolojik çeşitliliğini yansıtan başlıca doğal alanlardır. Konak mimarisinin özgün örneklerini koruyan kent dokusu, zengin halk kültürü ve yöreye özgü mutfak mirasıyla birleşerek ziyaretçilerine derinlikli bir keşif imkânı sağlar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Akdeniz ardı Göller Yöresi'nde yer alan il, engebeli kalker platolar ve tektonik göllerle çevrilidir. Akdeniz ile İç Anadolu karasal iklimi arasında bir geçiş tipi görülür; kışlar soğuk, yazlar sıcak ve kurak geçer.",
+    "en_iyi_mevsim": "Dağlık ören yerlerini ve gölleri gezmek için en uygun dönem nisan-haziran ile eylül-ekim ayları arasıdır.",
+    "ulasim_mantigi": "İl merkezine Antalya, Isparta ve Denizli kara yolu bağlantılarıyla kolayca ulaşılır. Dağlık antik kentler ve göller arasındaki geçişler için özel araç veya ilçe minibüs hatları elverişlidir.",
+    "one_cikan_kimlik": [
+      "Sagalassos ve Kibyra Antik Kentleri",
+      "Salda ve Burdur Gölleri",
+      "İnsuyu Mağarası",
+      "Geleneksel Konak Mimarisi",
+      "Teke Yöresi Kültürü"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kent Merkezi ve İnsuyu Mağarası",
+      "duraklar": [
+        "Burdur Arkeoloji Müzesi",
+        "Taşoda Konağı",
+        "Bakibey Konağı",
+        "Ulu Camii",
+        "İnsuyu Mağarası"
+      ],
+      "aciklama": "Günün ilk bölümünde Hacılar Höyüğü ve Sagalassos buluntularını barındıran Burdur Arkeoloji Müzesi incelenir. Ardından Osmanlı sivil mimarisini yansıtan Taşoda ve Bakibey Konakları ile tarihi Ulu Camii görülür. Öğleden sonra merkeze yakın mesafedeki karstik sarkıt ve dikitleriyle bilinen İnsuyu Mağarası gezilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Ağlasun ve Bucak Kervansarayları",
+      "duraklar": [
+        "Sagalassos Antik Kenti",
+        "Antoninler Çeşmesi",
+        "İncir Han",
+        "Susuz Han",
+        "Kremna Antik Kenti"
+      ],
+      "aciklama": "Ağlasun yamaçlarında kurulu Sagalassos Antik Kenti'nde faal durumdaki Antoninler Çeşmesi, tiyatro ve agora yapıları gezilir. Rota Bucak ilçesine çevrilerek Selçuklu kervan yollarının mirası İncir Han ve Susuz Han ziyaret edilir, gün Kremna Antik Kenti kalıntılarıyla tamamlanır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kibyra ve Salda Havzası",
+      "duraklar": [
+        "Kibyra Antik Kenti",
+        "Kibyra Odeonu",
+        "Salda Gölü",
+        "Yeşilova",
+        "Karataş Gölü"
+      ],
+      "aciklama": "Gölhisar ovasına hâkim Kibyra Antik Kenti'nde Medusa mozaiği ve anıtsal stadyum incelenir. Buradan Yeşilova sınırlarında yer alan Salda Gölü kıyılarına geçilerek jeolojik yapı gözlemlenir. Dönüş güzergâhında Karataş Gölü ve çevresindeki sulak alan ekosistemi ziyaret edilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Burdur Şiş",
+      "aciklama": "Yalnızca dana kıyması ve tuz kullanılarak hazırlanan, kuyruk yağı veya baharat eklenmeden şişlere dizilip kömür ateşinde pişirilen tescilli köfte."
+    },
+    {
+      "ad": "Ceviz Ezmesi",
+      "aciklama": "Eşit oranda öğütülmüş yerli ceviz içi, irmik ve kaynatılmış şeker şerbetinin yoğrulmasıyla yapılan geleneksel tatlı."
+    },
+    {
+      "ad": "Gazel Böreği",
+      "aciklama": "İnce açılmış yufkaların arasına kıyma, soğan ve patatesli harç konularak tepside pişirilen çıtır yöre böreği."
+    },
+    {
+      "ad": "Testi Kebabı",
+      "aciklama": "Kuzu eti ve sebzelerin toprak testiye doldurulup ağzı hamurla kapatılarak fırında ağır ateşte pişirildiği geleneksel et yemeği."
+    },
+    {
+      "ad": "Kabak Helvası",
+      "aciklama": "Bal kabağının rendelenip şeker ve bademle kıvam alana kadar kaynatılmasıyla üretilen hafif tatlı."
+    },
+    {
+      "ad": "Bucak Salebi",
+      "aciklama": "Toros Dağları'ndan toplanan yabani orkide yumrularının işlenip sütle kaynatılmasıyla elde edilen aromatik içecek."
+    }
+  ],
+  "editoryal_not": "Sagalassos ve Kibyra antik kentleri geniş dağlık yamaçlara yayıldığından engebeli patikalara uygun yürüyüş ayakkabıları seçilmelidir. Salda Gölü çevresindeki hassas hidromanyezit oluşumları korumak adına belirlenmiş gezi güzergâhlarının dışına çıkılmamalıdır."
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "15",
+  "il_adi": "Burdur",
+  "ilce_adi": "Tefenni",
+  "ilce_slug": "tefenni",
+  "ilce_qid": "Q2187253",
+  "spot": "Geniş Tefenni Ovası'nın kıyısında, şifalı kaynak suları, asırlık Yörük gelenekleri ve bereketli rezene tarlalarıyla tanınan köklü bir Göller Yöresi durağı.",
+  "genel_bakis": "Burdur'un güneybatısında yer alan Tefenni, Eşeler Dağı ile Rahat Dağı silsilelerinin kuşattığı verimli bir ovada kuruludur. Antik çağlardan itibaren Pisidia bölgesinin önemli geçiş güzergâhlarından biri olan ilçe, Selçuklu ve Osmanlı dönemlerinde canlı bir konaklama ve tarım merkezi hâline gelmiştir. Geleneksel kırsal mimarisi, ahşap işlemeli konakları ve sakin cadde dokusuyla tarihî kimliğini koruyan yerleşim, kültürel köklerine olan güçlü bağlılığıyla tanınır.\n\nİlçenin kimliği şifalı kabul edilen mineralli kaynak suları, yayla kültürü ve asırlardır kesintisiz yaşatılan ritüelleriyle şekillenir. Hasanpaşa başta olmak üzere çevre köylerinde sürdürülen Yörük-Türkmen gelenekleri, yörenin zengin folklorunu bugüne taşır. Geniş tarım alanlarında üretilen tescilli rezenesi, arıcılık faaliyetleri ve dağ eteklerine yayılan temiz yayla havası, Tefenni'yi Göller Yöresi keşiflerinde durup dinlenmeye değer özgün bir merkez yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Barutlu Su Kaynağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın Haraplanlı mevkiinde yer alan kaynak suyu, yüksek pH değeri, kükürt ve bromür bileşenleriyle tanınır. Karakteristik mineral kokusu sebebiyle bu adı alan kaynak, asırlardır şifa arayan ziyaretçilerin uğrak noktasıdır.",
+      "gorsel_arama_terimi": "Tefenni Barutlu Su",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hasanpaşa Yünüm Böğet Alanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yüzlerce yıllık Yörük-Türkmen çoban geleneğinin yaşatıldığı alanda, her sonbaharda koyun sürülerinin su göletinde yıkandığı ritüeller düzenlenir. Yaşayan kültürel mirasın en somut örneklerinden birine ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Tefenni Hasanpaşa Yünüm Böğet",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eşeler Dağı Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Tefenni Ovası'na hâkim yüksek rakımlı dağ eteklerinde uzanan yayla; zengin bitki örtüsü, serin su kaynakları ve geleneksel hayvancılık dokusuyla doğa yürüyüşü rotaları sunar.",
+      "gorsel_arama_terimi": "Tefenni Eşeler Dağı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tefenni Kent Belleği ve Kültür Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Tarihî bir yapının dönüştürülmesiyle oluşturulan sergileme alanında geleneksel tarım aletleri, yöresel kıyafetler ve geçmişe ait fotoğraflarla ilçenin kırsal hafızası kayıt altına alınmaktadır.",
+      "gorsel_arama_terimi": "Tefenni Kent Müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tefenni Rezenesi",
+      "aciklama": "İlçenin bereketli topraklarında yoğun olarak yetiştirilen, yüksek aroma ve uçucu yağ oranına sahip coğrafi işaret tescilli şifalı bitki."
+    },
+    {
+      "ad": "Tandır Çorbası",
+      "aciklama": "Köz ateşinde pişirilen kuru bakliyatlar, un terbiyesi ve yöresel tereyağı ile tatlandırılan doyurucu geleneksel çorba."
+    },
+    {
+      "ad": "Tefenni Höşmerimi",
+      "aciklama": "Bölgenin taze tuzsuz peyniri, un veya irmik ve pancar şekerinin kavrulmasıyla hazırlanan köklü bir tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla serinliğini hissetmek ve ovadaki tarım döngüsünü gözlemlemek için mayıs ile eylül ayları arasındaki dönem en verimlidir.",
+    "ulasim_notu": "Burdur il merkezine yaklaşık 70 kilometre mesafede bulunan ilçeye D330 kara yolu üzerinden düzenli minibüs ve otobüs seferleriyle ulaşılır.",
+    "kulturel_ipucu": "Hasanpaşa Köyü'nde eylül ayında gerçekleştirilen koyun yıkama geleneğini izlemek bölgenin asırlık Yörük kültürüne tanıklık etmek için iyi bir fırsattır."
+  },
+  "gorsel_arama_terimleri": [
+    "Tefenni Burdur Barutlu Su",
+    "Tefenni Eşeler Dağı",
+    "Tefenni Hasanpaşa",
+    "Tefenni Burdur manzarası"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "15",
+  "il_adi": "Burdur",
+  "ilce_adi": "Çeltikçi",
+  "ilce_slug": "celtikci",
+  "ilce_qid": "Q2936211",
+  "spot": "Burdur ve Antalya arasındaki geçiş koridorunda yer alan ilçe; verimli ovası, Osmanlı dönemine uzanan tarihi camisi ve geleneksel köy dokusuyla Göller Yöresi kırsalını yansıtır.",
+  "genel_bakis": "Çeltikçi, Burdur il merkezinin güneydoğusunda, Göller Yöresi ile Akdeniz kıyı kuşağını birbirine bağlayan doğal vadi hattı üzerinde kuruludur. Adını geçmiş yüzyıllarda sulak taban arazilerinde sürdürülen çeltik üretiminden alan yerleşim, etrafını çevreleyen kalker dağ sıraları ve verimli alüvyal ovasıyla tipik bir kırsal havza karakteri sergiler. Osmanlı döneminde padişah mülkü olarak yönetilen çiftlik arazileri, cumhuriyet devrinde ziraat ve hayvancılıkla geçinen yerleşik köy topluluklarının merkezine dönüşmüştür.\n\nİlçe merkezi ve çevresindeki köyler; tahıl tarlaları, meyve bahçeleri ve asırlık çınar ağaçlarının gölgelediği meydanlarıyla sakin bir yaşam ritmine sahiptir. Antalya ile Burdur arasındaki ana ulaşım arteri üzerinde bulunması sayesinde çevre ilçelerdeki antik Pisidia kalıntılarına ve karstik doğa alanlarına kolay erişim sunan bir mola ve geçiş durağı niteliği taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Konak Sultan II. Abdülhamit Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki Konak Mahallesi'nde yer alan ve 19. yüzyılın sonlarında Sultan II. Abdülhamit döneminde inşa edilen yapı, dönemin yalın taş mimarisini ve ahşap tavan işçiliğini barındırır.",
+      "gorsel_arama_terimi": "Çeltikçi Konak Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çeltikçi Ovası ve Kırsal Peyzajı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kalker dağ yamaçlarıyla çevrelenmiş alüvyal ova düzlüğü; mevsimlik tarım desenleri, su arkları ve yürüyüş rotalarıyla açık hava gözlemi sunar.",
+      "gorsel_arama_terimi": "Çeltikçi Burdur",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bağsaray Köyü ve Çevresi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Eski adıyla Arvallı olarak bilinen yerleşim; taş temelli geleneksel köy evleri, pınarları ve çevresindeki Roma dönemi kırsal mimari izleriyle dikkat çeker.",
+      "gorsel_arama_terimi": "Bağsaray Çeltikçi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Burdur Şiş",
+      "aciklama": "Kıyma ve kaya tuzuyla yoğrulup yassı şişlerde kömür korunda pişirilen, pidelik yufka eşliğinde sunulan yöreye özgü kebap."
+    },
+    {
+      "ad": "Ceviz Ezmesi",
+      "aciklama": "Eşit oranda dövülmüş yerli ceviz içi, irmik ve kaynatılmış şerbetin yoğrulmasıyla hazırlanan geleneksel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Ovanın yeşillendiği ve hava sıcaklıklarının ılıman seyrettiği nisan ile haziran ve eylül ile ekim ayları geziler için en uygun zamandır.",
+    "ulasim_notu": "Burdur ile Antalya karayolu güzergahında yer alan ilçeye Burdur merkezden kalkan ilçe minibüsleri veya şahsi araçlarla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe köylerinde haftalık kurulan pazarlarda yerel üreticilerin sunduğu taze meyve, ceviz ve süt ürünleri temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çeltikçi Burdur",
+    "Çeltikçi Ovası",
+    "Bağsaray Burdur"
+  ]
+}

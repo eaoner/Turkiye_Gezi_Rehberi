@@ -1,0 +1,56 @@
+{
+  "plaka": "15",
+  "il_adi": "Burdur",
+  "ilce_adi": "Yeşilova",
+  "ilce_slug": "yesilova",
+  "ilce_qid": "Q116824790",
+  "spot": "Turkuaz suları ve beyaz hidromanyezit kıyılarıyla tanınan Salda Gölü'ne ev sahipliği yapan Yeşilova, Göller Yöresi'nin en çarpıcı tabiat duraklarından biridir.",
+  "genel_bakis": "Yeşilova, Burdur il merkezinin batısında, Göller Yöresi ile Batı Akdeniz geçiş kuşağında konumlanan dingin bir ilçedir. Engebeli coğrafyasını çevreleyen çam ve ardıç ormanları, tektonik kökenli havzaları ve temiz yayla havasıyla dikkat çeker. Yörenin simgesi haline gelen Salda Gölü, sahip olduğu mineralli su yapısı ve jeolojik özellikleriyle dünya çapında bilimsel ve coğrafi bir öneme sahiptir.\n\nİlçe toprakları kadim dönemlerden bu yana Pisidia kültür sahasının batı sınırında yer almış, antik yerleşimler ve höyüklerle iskân görmüştür. Günümüzde Yeşilova; bozulmamış kırsal dokusu, doğal patikaları, kayak ve doğa sporları imkânları ve bölgeye özgü yöresel lezzetleriyle ziyaretçilerine huzurlu bir tabiat molası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Salda Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Beyaz hidromanyezit mineral kıyıları ve turkuaz tonlarındaki derin tektonik yapısıyla öne çıkan göl, Türkiye'nin en berrak ve özel sulak alanları arasındadır.",
+      "gorsel_arama_terimi": "Lake Salda",
+      "wikidata_qid": "Q2122676"
+    },
+    {
+      "ad": "Salda Kayak Merkezi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Tınaztepe yamaçlarında yer alan merkez, kış aylarında göl manzaralı pistleri ve orman içi parkurlarıyla kış sporları ve doğa yürüyüşü olanağı sunar.",
+      "gorsel_arama_terimi": "Salda Kayak Merkezi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Salda Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gölün güneybatı kıyısındaki karaçam ormanlarıyla kaplı koruma alanı, ahşap seyir terasları ve doğa gözlem rotalarıyla zengin bir çevre dokusuna sahiptir.",
+      "gorsel_arama_terimi": "Salda Lake Burdur",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Burdur Şiş",
+      "aciklama": "Sadece dana eti ve tuz kullanılarak hazırlanan kıymanın yassı şişlerde kısa sürede pişirilmesiyle yapılan yöresel lezzet, tırnak pideyle servis edilir."
+    },
+    {
+      "ad": "Yeşilova Pidesi",
+      "aciklama": "İlçeye özgü taş fırınlarda hazırlanan, ince hamurlu ve odun ateşinde pişirilen yöresel kapalı kıymalı pide çeşididir."
+    },
+    {
+      "ad": "Ceviz Ezmesi",
+      "aciklama": "Bölge cevizlerinin irmik ve şerbetle dövülerek yoğrulmasıyla yapılan, hafif kıvamlı geleneksel tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem doğa yürüyüşleri ve kıyı gezileri için en uygun zamandır.",
+    "ulasim_notu": "Burdur il merkezine yaklaşık 55 kilometre mesafede olup karayolu bağlantısıyla Denizli yönünden de kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Hassas kıyı şeridinin ve beyaz tortulların korunması adına kıyı alanlarındaki koruma kurallarına uyulmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Lake Salda",
+    "Lake Salda shore",
+    "Salda Golu Burdur"
+  ]
+}

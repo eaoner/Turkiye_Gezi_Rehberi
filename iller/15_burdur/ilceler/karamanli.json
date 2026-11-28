@@ -1,0 +1,55 @@
+{
+  "plaka": "15",
+  "il_adi": "Burdur",
+  "ilce_adi": "Karamanlı",
+  "ilce_slug": "karamanli",
+  "ilce_qid": "Q49105275",
+  "spot": "Göller Yöresi'nin verimli ova tabanında yer alan Karamanlı, köklü dokumacılık geçmişi, zengin mermer rezervleri ve sulak alan ekosistemiyle öne çıkar.",
+  "genel_bakis": "Burdur'un güneybatısında, Tefenni Ovası ile çevrili düzlükte konumlanan Karamanlı, Göller Yöresi'nin sakin ve tarımsal kimliği belirgin yerleşimlerindendir. İlçe arazisi, Akdeniz Bölgesi'nin iç kısımlarına özgü plato morfolojisini yansıtır. Tarihsel olarak Likya ile Pisidia sınır bölgeleri arasında bir geçiş hattında yer alan yerleşim, antik dönemlerden günümüze uzanan iskân izlerini kırsal dokusunda barındırır. Yörede uzun yıllar sürdürülen geleneksel dokumacılık, ceviz ve rezene tarımı, bölgenin kültürel ve ekonomik omurgasını şekillendirmiştir.\n\nİlçenin güneyinde yer alan Karamanlı Baraj Gölü, çevresindeki tarımsal sulama işlevinin yanı sıra sazlık alanları ve su kuşlarına sağladığı yaşam alanıyla dönemsel göç rotası niteliği taşır. Geniş mermer yataklarına ev sahipliği yapan dağlık kütleler ve verimli vadi tabanları, Karamanlı'ya doğa ile iç içe, yalın bir Akdeniz platosu karakteri kazandırmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karamanlı Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede yer alan baraj gölü, sulama amacının yanı sıra etrafındaki dinlenme alanları ve sazlık yapısıyla sulak alan kuşlarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Karamanlı Barajı Burdur",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karamanlı Evleri ve Kentsel Sokak Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel kerpiç ve taş işçiliğinin görülebildiği eski mahallelerde, yöreye özgü avlulu yerleşim nizamı ve ahşap hatıllı mimari örnekleri korunmaktadır.",
+      "gorsel_arama_terimi": "Karamanlı Burdur sokakları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Değirmen Deresi ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yaz aylarında ilçe halkının vadi tabanındaki su kaynakları ve çınar ağaçları gölgesinde vakit geçirdiği doğal serinleme alanıdır.",
+      "gorsel_arama_terimi": "Karamanlı Değirmen Deresi Burdur",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Burdur Şiş",
+      "aciklama": "Sadece kıyma ve tuz ile yoğrularak özel yassı şişlerde meşe kömürü ateşinde pişirilen, pide üzerinde servis edilen yöreye özgü köfte."
+    },
+    {
+      "ad": "Ceviz Ezmesi",
+      "aciklama": "Eşit oranda irmik, toz şeker ve dövülmüş yerli ceviz içi kullanılarak yoğrulan geleneksel tatlı."
+    },
+    {
+      "ad": "Rezene Tohumu ve Çayı",
+      "aciklama": "Karamanlı ovasında yaygın olarak yetiştirilen ve karakteristik kokusuyla bilinen yerel tarım ürünü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, ova tabanındaki tarımsal hareketliliği ve baraj gölü çevresindeki kuş hareketlerini gözlemlemek için en uygun dönemdir.",
+    "ulasim_notu": "Burdur il merkezine yaklaşık 60 kilometre mesafede bulunan ilçeye D330 ve D100 karayolları üzerinden düzenli minibüs ve otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında köylerden getirilen taze rezene, ceviz ve geleneksel el dokuması yün ürünleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karamanlı Barajı Burdur",
+    "Karamanlı Burdur genel görünüm"
+  ]
+}

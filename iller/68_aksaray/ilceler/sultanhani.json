@@ -1,0 +1,56 @@
+{
+  "plaka": "68",
+  "il_adi": "Aksaray",
+  "ilce_adi": "Sultanhanı",
+  "ilce_slug": "sultanhani",
+  "ilce_qid": "Q116692571",
+  "spot": "Tarihi İpek Yolu üzerinde Selçuklu anıtsal mimarisinin en görkemli kervansarayı ile geleneksel halı restorasyon mirasını buluşturan kadim bozkır ilçesi.",
+  "genel_bakis": "Sultanhanı, İç Anadolu Bölgesi'nin Konya Kapalı Havzası kesiminde, Aksaray ile Konya arasındaki köklü ticaret arteri üzerinde konumlanan tarihi bir yerleşim merkezidir. İlçenin kaderi ve kentsel kimliği, 13. yüzyılda Anadolu Selçuklu Sultanı I. Alâeddin Keykubad devrinde inşa edilen anıtsal Sultan Hanı etrafında şekillenmiştir. Düz ve geniş bozkır coğrafyasında yükselen bu heybetli menzil yapısı, dönemin uluslararası ticaret kervanlarının güvenliğini sağlamanın yanı sıra Selçuklu taş işçiliği ve mimari dehasının günümüze ulaşan en yetkin örneğini teşkil eder.\n\nGünümüzde ilçe, yalnızca anıtsal kervansaray mimarisiyle değil, aynı zamanda dünya çapında üne sahip geleneksel halı tamir ve dokuma ustalığıyla da tanınır. Nesillerden bu yana aktarılan zanaatkârlık kültürü sayesinde saray, müze ve koleksiyonlardaki kıymetli antika halılar Sultanhanı'ndaki ustaların elinde hayat bulur. Tuz Gölü havzasına yakın düzlükleri, tarımsal üretimi ve bozkır dokusuyla Sultanhanı, Anadolu kervan yollarının ruhunu yaşatan stratejik bir kültür durağı niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sultan Hanı Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1229 yılında Anadolu Selçuklu Sultanı I. Alâeddin Keykubad tarafından inşa ettirilen yapı, Anadolu'daki en büyük Selçuklu kervansarayıdır. Mermer işlemeli anıtsal taçkapısı, açık avlunun ortasında yer alan fevkani köşk mescidi ve kışlık kapalı holüyle taş işçiliğinin şaheseridir.",
+      "gorsel_arama_terimi": "Sultanhanı Kervansarayı",
+      "wikidata_qid": "Q15043516"
+    },
+    {
+      "ad": "Köşk Mescit",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sultan Hanı açık avlusunun tam merkezinde, dört kemerli paye üzerine yükseltilmiş olan fevkani ibadet mekanıdır. Cephelerindeki zengin geometrik taş kabartmaları ve Selçuklu süsleme sanatını yansıtan oyma detaylarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Sultanhanı Köşk Mescit",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Geleneksel Halı ve Kilim Restorasyon Atölyeleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Dünyanın dört bir yanından gelen antika halı ve kilimlerin geleneksel yöntemlerle, kök boyalı iplikler kullanılarak aslına uygun tamir edildiği zanaat atölyeleridir. İlçe merkezinde usta-çırak ilişkisiyle yaşatılan bu kültür dokuma mirasını canlı tutar.",
+      "gorsel_arama_terimi": "Sultanhanı halı tamiri atölye",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Aksaray Tavası",
+      "aciklama": "Kuzu eti, domates, sarımsak ve biberin taş fırınlarda bakır tepsilerde ağır ağır pişirilmesiyle hazırlanan, bölgenin en bilinen geleneksel et yemeğidir."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacta taze pişirilen ince yufka ekmeğinin içine çökelek, tereyağı veya tulum peyniri harcı sarılarak sıcak tüketilen yöresel bir börek türüdür."
+    },
+    {
+      "ad": "Bamya Çorbası",
+      "aciklama": "Kurutulmuş çiçek bamyaların kuşbaşı kuzu eti ve limonlu et suyuyla ağır ateşte kaynatılmasıyla pişirilen köklü bir ziyafet aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bozkır karasallığının getirdiği aşırı yaz sıcağı ve kış soğuklarından uzak rahat bir gezi ortamı sunar.",
+    "ulasim_notu": "Aksaray-Konya D300 karayolu üzerinde yer alan ilçeye şehirlerarası otobüsler ve il merkezinden hareket eden minibüs seferleriyle kolayca ulaşılır.",
+    "kulturel_ipucu": "Kervansarayı gezerken açık avlu merkezindeki köşk mescidin tonoz altı taş süslemelerini ve kapalı holün mukarnaslı portal detaylarını yakından inceleyin."
+  },
+  "gorsel_arama_terimleri": [
+    "Sultanhanı Kervansarayı Aksaray",
+    "Sultanhanı taçkapı Selçuklu",
+    "Sultanhanı kervansaray köşk mescid"
+  ]
+}

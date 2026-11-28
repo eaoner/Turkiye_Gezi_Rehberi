@@ -1,0 +1,56 @@
+{
+  "plaka": "68",
+  "il_adi": "Aksaray",
+  "ilce_adi": "Gülağaç",
+  "ilce_slug": "gulagac",
+  "ilce_qid": "Q116674327",
+  "spot": "Melendiz Çayı boyunca uzanan Gülağaç, Aşıklı Höyük'ün on bin yıllık yerleşik köy mirası ve Saratlı'nın çok katlı yeraltı sığınaklarıyla Kapadokya'nın köklü tarihini barındırır.",
+  "genel_bakis": "Aksaray'ın doğusunda, Kapadokya volkanik platosunun Melendiz havzasında yer alan Gülağaç, Neolitik Çağ'dan günümüze kesintisiz iskân görmüş kadim bir yerleşim merkezidir. Bölgenin can damarı olan Melendiz Çayı ve Hasan Dağı'ndan püsküren verimli tüf tabakası, ilk tarım topluluklarının ve erken köy yerleşimlerinin burada filizlenmesini sağlamıştır. Orta Anadolu'nun en eski yerleşik köy topluluklarından birine ev sahipliği yapan Aşıklı Höyük, mimarlık tarihi ve tıp geçmişi açısından dünya arkeolojisinde istisnai bir konuma sahiptir.\n\nİlçe coğrafyası, volkanik tüf kayalara oyulmuş çok katlı savunma ve barınma galerileriyle dikkat çeker. Saratlı beldesindeki yeraltı kentleri, erken Hristiyanlık devrinde ve baskın dönemlerinde toplulukların yer altındaki yaşam dinamiklerini somut olarak ortaya koyar. Verimli tarım arazileri, gölet çevreleri ve vadileriyle Gülağaç, tarih öncesi çağlardan Selçuklu ve Osmanlı'ya uzanan çok katmanlı bir kültürel dokuyu sessiz bir kırsal sükûnet içinde yaşatır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aşıklı Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "Kızılkaya köyü sınırlarında, Melendiz Çayı kenarında yer alan MÖ 8000'lere tarihlenen Neolitik höyük, Orta Anadolu'nun en eski köy yerleşimidir. İnsanlığın avcı-toplayıcılıktan yerleşik tarım ve hayvancılık düzenine geçişinin somut kalıntıları ile deneysel kerpiç konut canlandırmaları alanda incelenebilir.",
+      "gorsel_arama_terimi": "Aşıklı Höyük",
+      "wikidata_qid": "Q794830"
+    },
+    {
+      "ad": "Saratlı Kırkgöz Yeraltı Şehri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Saratlı beldesinde volkanik tüf kütlesine oyulan çok katlı yerleşke; tüneller, hava bacaları, sarnıçlar, zahire ambarları ve sürgü taşlı savunma kapılarıyla Roma ve Bizans devirlerindeki sığınma mimarisinin önemli bir örneğidir.",
+      "gorsel_arama_terimi": "Saratlı Kırkgöz Yeraltı Şehri",
+      "wikidata_qid": "Q109324727"
+    },
+    {
+      "ad": "Güvercinkayası Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Çatalsu köyü yakınında, Mamasın Baraj Gölü kıyısındaki yalçın kaya üzerinde yer alan Kalkolitik yerleşim, Anadolu'daki erken dönem müstahkem iç kale modellerinden biri olarak sur ve mimari hatlarıyla arkeolojik değer taşır.",
+      "gorsel_arama_terimi": "Güvercinkayası Höyüğü",
+      "wikidata_qid": "Q6100397"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Aksaray Tavası",
+      "aciklama": "Kuzu eti, domates, biber ve sarımsağın toprak güveç veya tepsilerde taş fırın ateşiyle ağır ağır pişirilmesiyle hazırlanan geleneksel fırın yemeğidir."
+    },
+    {
+      "ad": "Soğanlama",
+      "aciklama": "Kavrulmuş bol soğan, kıyma ve baharat harcının yufka ekmeği arasına sarılması veya tepsilerde pişirilmesiyle sunulan pratik yöre aşıdır."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen taze bazlama yufkalarının içine çökelek veya ovmaç peyniri sarılarak tereyağıyla tüketilen geleneksel kahvaltılık dürümdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, açık hava arkeolojik alanlarını ve vadi boylarını ılıman hava şartlarında yürümek için en uygun dönemdir.",
+    "ulasim_notu": "Aksaray il merkezine yaklaşık 40 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ulaşılır; höyük ve yeraltı şehri durakları arasında araçla kısa sürede geçiş yapılabilir.",
+    "kulturel_ipucu": "Aşıklı Höyük'te sürdürülen arkeolojik kazılarda çıkarılan erken dönem tıp bulguları ve kafatası örnekleri Aksaray Müzesi'nde incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Aşıklı Höyük",
+    "Saratlı Kırkgöz Yeraltı Şehri",
+    "Güvercinkayası Höyüğü"
+  ]
+}

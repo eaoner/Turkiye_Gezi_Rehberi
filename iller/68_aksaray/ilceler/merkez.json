@@ -1,0 +1,64 @@
+{
+  "plaka": "68",
+  "il_adi": "Aksaray",
+  "ilce_adi": "Aksaray (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q1977993",
+  "spot": "Tarihi İpek Yolu güzergâhında yükselen Selçuklu mirası anıtları ve Hasan Dağı manzarasıyla İç Anadolu'nun kadim kavşak noktası.",
+  "genel_bakis": "Aksaray il merkezi, Kapadokya bölgesinin batı kapısında, bin yıllık ticaret yollarının kesişiminde kurulmuş köklü bir yerleşimdir. Anadolu Selçuklu devrinde 'Şehri Süleha' (Salihler Şehri) unvanıyla anılan kent, kervansaray mimarisi, türbeleri ve medreseleriyle dönemin ilim ve ticaret merkezlerinden biri olmuştur. Hasan Dağı'nın eteklerine yayılan bereketli ovanın ortasında yer alan merkez, geçmiş ile bugünü birleştiren zengin kentsel dokusuyla dikkat çeker.\n\nİlçe merkezinde Selçuklu ve Karamanoğulları dönemlerinden günümüze ulaşan Ulu Cami, Zinciriye Medresesi ve eğik yapısıyla kentin simgesi haline gelen Kızıl Minare (Eğri Minare) gibi anıtsal yapılar tarihi kimliği görünür kılar. Düz ayak sokak yapısı, kentin tarihi çekirdeğini yürüyerek keşfetmeyi kolaylaştırırken meydanlar ve müzeler Anadolu kültür mirasının katmanlarını ziyaretçilerine sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Eğri Minare (Kızıl Minare)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kırmızı tuğla örgüsü ve eğik gövdesiyle dikkat çeken 13. yüzyıl Selçuklu yapısıdır. Silindirik gövdesinde zikzak motifli çiniler barındırır ve kentin en tanınan anıtsal simgesidir.",
+      "gorsel_arama_terimi": "Aksaray Egri Minare",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zinciriye Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karamanoğulları devrinde 14. yüzyılda inşa edilen medrese, açık avlulu ve revaklı plan şeması ile kesme taş işçiliğinin seçkin örneklerindendir. Günümüzde kültürel etkinliklere ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Zinciriye Medresesi Aksaray",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aksaray Ulu Camii (Karamanoğlu Mehmet Bey Camii)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "15. yüzyıl başında Karamanoğulları döneminde inşa edilen cami, çok ayaklı bazilikal planı ve Selçuklu ahşap oymacılığı geleneğini yansıtan özgün minberiyle kentin en önemli dini anıtlarındandır.",
+      "gorsel_arama_terimi": "Aksaray Ulu Cami",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aksaray Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Neolitik çağdan Osmanlı dönemine kadar bölgeden çıkarılan arkeolojik eserlerin, özellikle Aşıklı Höyük buluntularının ve mumyaların sergilendiği modern teşhir salonlarına sahip müzedir.",
+      "gorsel_arama_terimi": "Aksaray Muzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Aksaray Tavası",
+      "aciklama": "Kuzu eti, sarımsak, domates ve biberin taş fırınlarda bakır veya toprak tepside ağır ağır pişirilmesiyle hazırlanan geleneksel fırın yemeğidir."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Taze açılan sac yufkasının içine çökelek, tulum peyniri, tereyağı ve kavrulmuş soğan eklenerek sıcakken dürüm haline getirilen yöresel hamur işidir."
+    },
+    {
+      "ad": "Soğanlama",
+      "aciklama": "İnce doğranmış soğanların tereyağında kavrulup kıyma veya yumurta ile harmanlanmasıyla yapılan köklü bir kış yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-haziran) ve sonbahar (eylül-ekim) ayları, karasal iklimin ılıman seyrettiği en uygun gezi dönemidir.",
+    "ulasim_notu": "Ankara, Konya, Nevşehir ve Adana ana karayollarının kavşak noktasında yer alır; şehirlerarası otobüslerle doğrudan ulaşılabilir.",
+    "kulturel_ipucu": "Tarihi merkezde yer alan Selçuklu anıtları birbirine yürüme mesafesindedir; çarşı içindeki taş işçiliği ayrıntıları dikkat çeker."
+  },
+  "gorsel_arama_terimleri": [
+    "Aksaray Egri Minare",
+    "Zinciriye Medresesi Aksaray",
+    "Aksaray Ulu Cami",
+    "Aksaray Muzesi"
+  ]
+}

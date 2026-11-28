@@ -1,0 +1,51 @@
+{
+  "plaka": "68",
+  "il_adi": "Aksaray",
+  "ilce_adi": "Ağaçören",
+  "ilce_slug": "agacoren",
+  "ilce_qid": "Q116730136",
+  "spot": "Kızılırmak Havzası'nın kadim höyükleri, volkanik kaya oluşumları ve geleneksel ceviz yetiştiriciliğiyle öne çıkan Ağaçören, İç Anadolu'nun sakin bozkır mirasını sunar.",
+  "genel_bakis": "Aksaray'ın kuzeydoğusunda, Kırşehir ve Ankara il sınırlarına yakın bir platoda konumlanan Ağaçören, tarihsel kökleri Tunç Çağı'na ve antik dönemlere uzanan köklü bir yerleşimdir. Eski adıyla Panlı olarak bilinen ilçe, engebeli volkanik tepeler ve verimli dere vadileriyle çevrilidir. Bölgedeki arkeolojik yüzey araştırmaları, Kızılırmak havzasına komşu bu coğrafyanın Kalkolitik Çağ'dan itibaren kesintisiz iskân gördüğünü, Roma ve Bizans evrelerinde ise stratejik bir kırsal merkez niteliği taşıdığını göstermektedir.\n\nİlçenin kırsal dokusunu geniş tahıl arazileri, bademlikler ve Türkiye çapında lezzetiyle tanınan ceviz bahçeleri belirler. Tipik karasal iklim şartlarının hâkim olduğu yörede, köy yerleşimleri binlerce yıllık höyüklerin ve kaya sığınaklarının çevresinde biçimlenmiştir. Bozkır platosunda yükselen Taşkale gibi volkanik monolitler ve su havzaları, doğaseverler ve kültür meraklıları için sakin bir keşif güzergâhı oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Taşkale Mevkii ve Kaya Kalıntıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin güneybatısında bozkır ovasından aniden yükselen volkanik kaya kütlesi, çevresindeki antik basamaklar ve Bizans dönemine ait kaya sığınağı kalıntılarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Aksaray Taşkale kaya kalıntıları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Camili Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Camili köyü yakınlarında yer alan gölet, su içindeki karakteristik ağaç dokusu ve çevresindeki yürüyüş hatlarıyla ilçenin başlıca dinlenme ve su kuşu izleme noktasıdır.",
+      "gorsel_arama_terimi": "Ağaçören Camili Göleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağaçören Höyükleri",
+      "kategori": "Antik Kent",
+      "aciklama": "Karacaören ve Eskibağ başta olmak üzere ilçe arazisine dağılan höyükler, Eski Tunç ve Demir çağlarından Osmanlı'ya kadar uzanan çok katmanlı yerleşim izlerini barındırır.",
+      "gorsel_arama_terimi": "Aksaray Ağaçören höyüğü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ağaçören Cevizi",
+      "aciklama": "İnce kabuğu, yüksek yağ oranı ve yoğun aromasıyla bilinen yöre cevizi, ilçenin en önemli geleneksel tarım ürünüdür."
+    },
+    {
+      "ad": "Ağaçören Arabaşı",
+      "aciklama": "Kış aylarında tavuk suyu ve acı biberle kaynatılan çorbanın, özel kıvamlı soğuk hamurla birlikte çiğnenmeden yutulduğu kadim gelenektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve eylül ayları arasındaki dönem, bozkır ikliminin yumuşadığı ve doğa yürüyüşlerinin rahat yapılabildiği en uygun zamandır.",
+    "ulasim_notu": "Aksaray il merkezine yaklaşık 80 kilometre mesafedeki ilçeye karayolu ile Ortaköy veya Sarıyahşi güzergâhları üzerinden ulaşılır.",
+    "kulturel_ipucu": "Güz aylarında ceviz ve badem hasadı dönemine denk gelen köy imeceleri ve yerel pazarlar, yörenin tarım kültürünü yakından tanımak için idealdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ağaçören Camili Göleti Aksaray",
+    "Aksaray Ağaçören manzarası"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "68",
+  "il_adi": "Aksaray",
+  "ilce_adi": "Ortaköy",
+  "ilce_slug": "ortakoy",
+  "ilce_qid": "Q1434794",
+  "spot": "Kapadokya havzasının kuzeybatı eşiğinde yükselen Ortaköy, köklü yeraltı yerleşimleri, Yunus Emre'nin manevi mirası ve bozkır vadileriyle özgün bir İç Anadolu durağıdır.",
+  "genel_bakis": "Aksaray'ın kuzeyinde, Kırşehir ve Nevşehir sınırlarına komşu olan Ortaköy, İç Anadolu bozkırının kadim yerleşim kültürünü günümüze taşır. Kapadokya volkanik tüf kuşağının uzantısında yer alan ilçe coğrafyası, binlerce yıllık kaya oyma geleneğini ve erken dönem yer altı sığınaklarını barındırır. Erken Tunç Çağı'ndan Hititlere, Roma ve Doğu Roma döneminden Selçuklu ve Osmanlı idaresine uzanan kesintisiz tarihsel katmanlaşma, ilçenin her köşesinde höyükler, kalıntılar ve anıtsal yapılarla kendini gösterir.\n\nİlçe arazisi dalgalı platolar, verimli tarım düzlükleri ve su havzalarıyla çevrilidir. Sarıkaraman mevkisindeki Ziyaret Tepe eteklerinde yankılanan tasavvuf kültürü, Yunus Emre ve hocası Tapduk Emre ile özdeşleşen manevi anlatılarla bütünleşir. Volkanik zemin üzerine kurulu köylerinde geleneksel taş işçiliği ve kerpiç mimarinin izleri sürerken, çevredeki göletler ve vadi yamaçları sakin bir doğa dokusu sunar. Tarım ve hayvancılığa dayalı bereketli kırsal yaşam, ilçenin zengin mutfak kültürüne de zemin hazırlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yunus Emre Türbesi ve Makamı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sarıkaraman Köyü yakınlarındaki Ziyaret Tepe mevkiinde yer alan türbe ve külliye alanı, büyük halk ozanı Yunus Emre'ye atfedilen önemli makamlardandır. Çevresinde tarihi çilehane kalıntıları barındıran alan, her yıl çok sayıda ziyaretçiyi ağırlayan derin bir manevi duraktır.",
+      "gorsel_arama_terimi": "Sarıkaraman Yunus Emre Türbesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ersele Yeraltı Şehri",
+      "kategori": "Antik Kent",
+      "aciklama": "Ozancık Köyü sınırlarında Ersele Höyüğü eteğinde yer alan çok katlı yeraltı kenti, Doğu Roma döneminde savunma ve barınma amacıyla inşa edilmiştir. Volkanik tüfe oyulmuş geniş galerileri, sürgü taşları, yaşam odaları ve erzak depolarıyla Kapadokya kaya mimarisinin dikkat çekici bir örneğidir.",
+      "gorsel_arama_terimi": "Ersele Yeraltı Şehri Ozancık",
+      "wikidata_qid": "Q115777355"
+    },
+    {
+      "ad": "Balcı Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Balcı beldesi çevresinde yer alan gölet ve etrafındaki koruluk alan, bozkır ortasında zengin bir sulak alan ekosistemi oluşturur. Kuş gözlemciliği, doğa yürüyüşleri ve sakin kıyı manzarasıyla ilçenin öne çıkan dinlenme sahalarındandır.",
+      "gorsel_arama_terimi": "Ortaköy Balcı Göleti",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Aksaray Tavası",
+      "aciklama": "Kuzu eti, sarımsak, domates ve biberin taş fırınlarda bakır tepsilerde ağır ağır pişirilmesiyle hazırlanan yöreye özgü geleneksel fırın yemeğidir."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Kırsalda yaygın olarak sac üzerinde taze pişirilen sıcak yufka ekmeğinin içine çökelek, tulum peyniri veya patates harcı konularak sarılan yöresel bir dürümdür."
+    },
+    {
+      "ad": "Soğanlama",
+      "aciklama": "Bol miktarda kuru soğanın kıyma, tereyağı ve baharatlarla sotelenip üzerine yumurta kırılarak hazırlandığı doyurucu bir geleneksel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bozkır ikliminin yumuşadığı ve açık hava gezilerinin en rahat yapılabildiği dönemlerdir.",
+    "ulasim_notu": "Aksaray il merkezine yaklaşık kırk beş kilometre mesafede bulunan ilçeye kara yolu ve düzenli minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Sarıkaraman bölgesindeki türbe ve çilehane ziyaretlerinde yöre halkının asırlardır yaşattığı tasavvufi geleneklere saygı gösterilmesi önemlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sarıkaraman Yunus Emre Türbesi",
+    "Ersele Yeraltı Şehri",
+    "Ortaköy Balcı Göleti"
+  ]
+}

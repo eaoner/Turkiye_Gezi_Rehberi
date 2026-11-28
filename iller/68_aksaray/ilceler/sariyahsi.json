@@ -1,0 +1,56 @@
+{
+  "plaka": "68",
+  "il_adi": "Aksaray",
+  "ilce_adi": "Sarıyahşi",
+  "ilce_slug": "sariyahsi",
+  "ilce_qid": "Q116701049",
+  "spot": "Kızılırmak havzasında Hirfanlı Baraj Gölü kıyısına yaslanan Sarıyahşi, bozkırın sükunetini göl manzarası ve köklü yerleşim izleriyle buluşturur.",
+  "genel_bakis": "Aksaray'ın en kuzey ucunda konumlanan Sarıyahşi, İç Anadolu bozkırının Hirfanlı Baraj Gölü ile kesiştiği kıyı şeridinde yer alır. Tarihsel süreçte Kızılırmak havzasının verimli toprakları ve stratejik su geçişleri sayesinde Hitit, Roma, Bizans ve Selçuklu dönemlerine uzanan kadim bir yerleşim dokusuna sahne olmuştur. İlçe merkezine adını veren Yahşi Han anlatısı, bölgenin Türk-İslam dönemindeki iskân serüvenini somutlaştırırken yöredeki taş işçiliği ve ören yerleri geçmiş uygarlıkların izlerini yansıtır.\n\nİlçenin coğrafi kimliğini belirleyen en temel unsur, kıyısında kurulduğu Hirfanlı Baraj Gölü'nün yarattığı geniş su aynasıdır. Tipik karasal iklim koşullarına sahip olan Sarıyahşi, göl kıyısındaki doğal yürüyüş hatları, olta balıkçılığına elverişli koyları ve tarımsal üretimiyle sakin bir kırsal yaşam ritmi sunar. İlçe çevresindeki granit ocakları ve geleneksel mimari ögeler, kırsal İç Anadolu kimliğinin korunmasını sağlamıştır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hirfanlı Baraj Gölü Kıyısı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak üzerine kurulan Hirfanlı Barajı'nın Sarıyahşi kıyıları, bozkır coğrafyasında geniş bir su manzarası ve kıyı şeridi oluşturur. Su kuşlarının göç rotasında mola verdiği kıyılar, kırsal yürüyüşler ve tatlı su balıkçılığı için elverişli bir doğal dinlenme sahasıdır.",
+      "gorsel_arama_terimi": "Hirfanli Dam Lake Aksaray",
+      "wikidata_qid": "Q1618635"
+    },
+    {
+      "ad": "Sarıyahşi Aşağı Cami",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin en eski ibadethanesi olan yapı, Selçuklu ve Osmanlı dönemlerine uzanan mimari katmanları taşır. Yöreye özgü taş işçiliğiyle inşa edilen cami, ilçenin ilk yerleşim çekirdeğini temsil eden köklü bir anıtsal mirastır.",
+      "gorsel_arama_terimi": "Sariyahsi tarihi cami Aksaray",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarıyahşi Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim yükseltide yer alan kale kalıntıları, Hirfanlı Baraj Gölü havzası ile Sarıyahşi Ovası'nı denetleyen stratejik bir gözetleme noktası niteliğindedir. Alandan çevre bozkır ve göl manzarası panoramik olarak izlenebilmektedir.",
+      "gorsel_arama_terimi": "Sariyahsi Kalesi Aksaray",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Aksaray Tavası",
+      "aciklama": "Kuzu eti, sarımsak, domates ve biberin taş fırınlarda bakır tepsilerde ağır ağır pişirilmesiyle hazırlanan geleneksel fırın yemeğidir."
+    },
+    {
+      "ad": "Hirfanlı Tatlı Su Balığı",
+      "aciklama": "Baraj gölünden temin edilen sazan ve tatlı su levreğinin unlanarak tavada veya ızgarada sade biçimde pişirilmesiyle sunulan yöresel lezzettir."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "İnce açılmış sac yufkasının içerisine tulum peyniri, tereyağı veya çökelek konularak rulo şeklinde sarılan pratik bozkır kahvaltılığıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Göl kıyısı aktiviteleri ve açık hava gezileri için en elverişli zamanlar ilkbahar sonu ve sonbahar aylarıdır.",
+    "ulasim_notu": "Aksaray il merkezine yaklaşık 90 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki eski yerleşim alanlarında yerel taş işçiliği örnekleri ve geleneksel bağ kültürü gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hirfanli Baraji Sariyahsi",
+    "Sariyahsi Aksaray",
+    "Hirfanli Dam Lake"
+  ]
+}

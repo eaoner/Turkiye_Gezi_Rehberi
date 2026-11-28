@@ -1,0 +1,89 @@
+{
+  "plaka": "68",
+  "il_adi": "Aksaray",
+  "il_slug": "aksaray",
+  "il_qid": "Q83073",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Kervan Yollarının ve Kanyonların Kavşağı",
+  "kapak_alt_baslik": "Hasan Dağı'nın eteklerinde yükselen Selçuklu kervansarayları, kaya oyma manastırları ve Ihlara Vadisi'nin kadim mirası.",
+  "kapak_gorsel_sorgulari": [
+    "Sultanhanı Kervansarayı Aksaray",
+    "Ihlara Vadisi Melendiz Çayı",
+    "Selime Katedrali Aksaray",
+    "Hasan Dağı Aksaray"
+  ],
+  "editoryal_giris": "İç Anadolu Bozkırı'nın kalbinde yer alan Aksaray, görkemli volkanik kütlesiyle gökyüzüne uzanan Hasan Dağı'nın gölgesinde binlerce yıllık bir yerleşim dokusuna ev sahipliği yapar. Aşıklı Höyük ile Anadolu'nun ilk tarım ve cerrahi izlerine tanıklık eden bu coğrafya, Melendiz Çayı'nın bazalt platoları yararak oluşturduğu Ihlara Vadisi boyunca uzanan kaya oyma kiliseleri, Selime Katedrali ve freskleriyle Kapadokya bölgesinin manastır geleneğini günümüze taşır.\n\nİpek Yolu'nun en önemli ticaret kavşaklarından biri olan kent, Selçuklu mimarisinin anıtsal örneği Sultanhanı ve eğri minaresiyle bozkır mimarisini taçlandırır. Batısında Tuz Gölü'nün uçsuz bucaksız beyazlığı, doğusunda ise Güzelyurt'un taş konakları ve Narlıgöl'ün termal krater dokusuyla Aksaray; doğanın, ticaretin ve inancın ortaklaşa kurduğu zengin bir açık hava müzesi niteliğindedir.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Anadolu karasal ikliminin hâkim olduğu kentte kışlar soğuk ve yağışlı, yazlar sıcak ve kuraktır. Volkanik Hasan Dağı ile güneybatıdaki Tuz Gölü havzası coğrafyayı belirler.",
+    "en_iyi_mevsim": "Doğa yürüyüşleri ve vadi keşifleri için en ideal dönem nisan-haziran ile eylül-ekim aylarıdır.",
+    "ulasim_mantigi": "İç Anadolu'yu Akdeniz ve Kapadokya'ya bağlayan karayolu kavşağında yer alır. En yakın havalimanları Nevşehir Kapadokya ve Konya'dadır.",
+    "one_cikan_kimlik": [
+      "İpek Yolu ve Selçuklu Kervansarayları",
+      "Ihlara Kanyonu ve Manastır Mimarisi",
+      "Aşıklı Höyük Neolitik Mirası",
+      "Hasan Dağı Volkanik Coğrafyası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Bozkırın Taş Mimarisi ve Selçuklu Mirası",
+      "duraklar": [
+        "Sultanhanı Kervansarayı",
+        "Eğri Minare",
+        "Zinciriye Medresesi",
+        "Aksaray Müzesi"
+      ],
+      "aciklama": "Güne İpek Yolu'nun en görkemli yapılarından Sultanhanı'nı inceleyerek başlayın. Kent merkezinde Kızıl Minare olarak da bilinen Eğri Minare ve Selçuklu eseri Zinciriye Medresesi'ni ziyaret edin, ardından bölgenin mumya ve arkeolojik buluntularını sergileyen Aksaray Müzesi ile günü tamamlayın."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kanyonun İzinde: Ihlara ve Manastırlar",
+      "duraklar": [
+        "Ihlara Vadisi",
+        "Ağaçaltı Kilisesi",
+        "Sümbüllü Kilise",
+        "Selime Katedrali"
+      ],
+      "aciklama": "Melendiz Çayı'nın akış yönünde Ihlara Vadisi boyunca uzanan merdivenleri inerek kaya oyma tapınakları ve erken dönem Hristiyan fresklerini gezin. Vadinin kuzey çıkışında yükselen devasa Selime Katedrali ve Manastırı kompleksi ile doğa yürüyüşünü tamamlayın."
+    },
+    {
+      "gun": 3,
+      "baslik": "Yeraltı Şehirleri, Tarihi Konaklar ve Krater Gölü",
+      "duraklar": [
+        "Aşıklı Höyük",
+        "Güzelyurt Tarihi Evleri",
+        "Yüksek Kilise",
+        "Narlıgöl"
+      ],
+      "aciklama": "Neolitik dönemin ilk beyin ameliyatı izlerini barındıran Aşıklı Höyük'ü gördükten sonra Gelveri mimarisinin taş evlerini barındıran Güzelyurt sokaklarını ve Yüksek Kilise'yi ziyaret edin. Günü volkanik kökenli Narlıgöl krater gölünün panoramik manzarasını izleyerek noktalayın."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Aksaray Tavası",
+      "aciklama": "Kuzu eti, sarımsak, domates ve biberin taş fırınlarda güveç tepsisinde ağır ağır pişirilmesiyle hazırlanan geleneksel fırın yemeği."
+    },
+    {
+      "ad": "Bamya Çorbası",
+      "aciklama": "Kurutulmuş çiçek bamyaların kuşbaşı et ve limon suyu ile kısık ateşte kaynatılmasıyla pişirilen davet çorbası."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen taze yufka ekmeğinin içine küflü çökelek veya peynir ile tereyağı harcının sarılmasıyla yapılan yöresel lezzet."
+    },
+    {
+      "ad": "Soğanlama",
+      "aciklama": "İnce doğranmış soğanların tereyağında kavrulup kıyma veya yumurta ile harmanlanarak sac ekmeği eşliğinde sunulduğu yemek."
+    },
+    {
+      "ad": "Güzelyurt Çömlek Peyniri",
+      "aciklama": "Toprak çömleklere basılarak mağara veya yer altı mahzenlerinde olgunlaştırılan tuzlu ve aromatik yöresel peynir."
+    },
+    {
+      "ad": "Sarıağız Tatlısı",
+      "aciklama": "Şerbetli geleneksel hamur tatlıları arasında yer alan ve özel günlerde pişirilen köklü bir tatlı çeşidi."
+    }
+  ],
+  "editoryal_not": "Aksaray seyahatinizde Ihlara Vadisi'ndeki merdiven iniş ve çıkışları ile Selime Katedrali tırmanışı için kaymayan tabanlı yürüyüş ayakkabıları tercih edilmelidir. Vadideki kaya kiliselerinin fresklerini korumak amacıyla flaşlı fotoğraf çekilmemesi tavsiye edilir."
+}

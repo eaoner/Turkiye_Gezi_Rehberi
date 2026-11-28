@@ -1,0 +1,59 @@
+{
+  "plaka": "68",
+  "il_adi": "Aksaray",
+  "ilce_adi": "Güzelyurt",
+  "ilce_slug": "guzelyurt",
+  "ilce_qid": "Q2303836",
+  "spot": "Kapadokya'nın köklü geçmişini kaya oyma manastırları, yeraltı şehirleri ve geleneksel Gelveri taş konaklarıyla yaşatan kadim yerleşim.",
+  "genel_bakis": "Eski adıyla Gelveri olarak bilinen Güzelyurt, volkanik Hasan Dağı'nın eteklerinde, derin vadiler ve tüf kayalıklar üzerine kurulmuş köklü bir Kapadokya yerleşimidir. Erken Hristiyanlık döneminin önemli din adamlarından Nenizili Gregorios'un yaşamını geçirdiği bölge, Ortodoks teolojisinin şekillendiği mühim merkezlerden biri kabul edilir. Yamaçlara kademeli olarak inşa edilen ve geleneksel taş işçiliğinin ince örneklerini barındıran Gelveri evleri, ilçenin özgün mimari kimliğini oluşturur.\n\nİlçe genelinde dik kayalıklara oyulmuş çok sayıda manastır, şapel ve kaya kilisesi ile binlerce yıllık savunma ve barınma alanları olan yeraltı şehirleri yer alır. Doğal dokunun sivil mimariyle bütünleştiği sokaklar, Manastır Vadisi boyunca uzanan patikalar ve panoramik vadi manzaraları, Güzelyurt'u Kapadokya coğrafyasının en önemli kültürel ve tarihi duraklarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Manastır Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Güzelyurt ilçe merkezinden başlayıp vadi boyunca uzanan, dik tüf kayalıklarına oyulmuş elliye yakın kilise, şapel, manastır ve kaya yerleşimini barındıran kanyon yapısındaki tarihi vadi.",
+      "gorsel_arama_terimi": "Güzelyurt Manastır Vadisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yüksek Kilise",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim dik bir tepe üzerinde yükselen, kesme taş mimarisi ve gölet ile Hasan Dağı'nı içine alan panoramik manzarasıyla bilinen tarihi manastır kompleksi.",
+      "gorsel_arama_terimi": "Güzelyurt Yüksek Kilise",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gelveri Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Kapadokya volkanik tüf taşından inşa edilmiş, kemerli girişleri, oyma avluları, ahşap tavan işlemeleri ve bezemeli cepheleriyle dikkat çeken özgün sivil mimari örnekleri.",
+      "gorsel_arama_terimi": "Gelveri evleri Güzelyurt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Küçük Ayasofya Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dördüncü yüzyılda Nenizili Gregorios adına inşa edilen ve sonrasında camiye dönüştürülerek Kilise Camii adını alan, kapalı Yunan haçı planlı önemli erken dönem ibadethanesi.",
+      "gorsel_arama_terimi": "Güzelyurt Kilise Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Güzelyurt Çömlek Peyniri",
+      "aciklama": "Koyun ve keçi sütünden mayalanan peynirin geleneksel toprak küplere basılarak yer altı mahzenlerinde olgunlaştırılmasıyla elde edilen aromatik peynir."
+    },
+    {
+      "ad": "Gelveri Ekmeği",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, ekşi mayalı ve uzun süre bayatlamayan kıvamıyla bilinen yöresel somun ekmek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; aşırı yaz sıcağı veya kış donlarından etkilenmeden vadide ve tarihi sokaklarda yürümek için en uygun dönemdir.",
+    "ulasim_notu": "Aksaray il merkezinden güneydoğu yönüne giden karayolu takip edilerek yaklaşık kırk beş kilometrelik asfalt yolla ilçe merkezine ulaşılır.",
+    "kulturel_ipucu": "Tarihi sokaklarda yürürken vadideki kaya oyma kiliseleri ve Gelveri konaklarının taş işçiliklerindeki taş ustası motiflerini incelemek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Güzelyurt Manastır Vadisi",
+    "Güzelyurt Yüksek Kilise",
+    "Gelveri evleri Güzelyurt"
+  ]
+}

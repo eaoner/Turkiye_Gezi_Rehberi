@@ -1,0 +1,51 @@
+{
+  "plaka": "68",
+  "il_adi": "Aksaray",
+  "ilce_adi": "Eskil",
+  "ilce_slug": "eskil",
+  "ilce_qid": "Q49103364",
+  "spot": "Tuz Gölü Havzası'nın güney kıyısında uzanan Eskil, geniş bozkır düzlükleri, kadim höyük yerleşimleri ve zengin kuş varlığıyla öne çıkar.",
+  "genel_bakis": "Eskil, İç Anadolu Bölgesi'nin güneyinde, Aksaray il merkezinin batısında yer alan ve Tuz Gölü Havzası'nın karakteristik bozkır coğrafyasını yansıtan tarihi bir yerleşimdir. Düz ve geniş tarım arazileri, tuzcul göl ekosistemi ve yayla kültürü ilçenin temel kimliğini oluşturur. Bölgedeki yerleşim izleri antik dönemlere kadar uzanmakta olup bölgedeki höyükler Neolitik ve Tunç Çağı'ndan itibaren devam eden kırsal yaşamı belgeler.\n\nİlçenin kuzey sınırını çizen Tuz Gölü kıyıları, mevsimsel olarak flamingolar başta olmak üzere göçmen su kuşlarının uğrak noktasıdır. Bozkır mimarisinin yalın örnekleri, geleneksel tarım ve hayvancılık pratikleri ile Tuz Gölü'nün ufuk çizgisiyle bütünleşen sakin doğası, Eskil'i İç Anadolu'nun özgün durağı haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tuz Gölü Güney Kıyıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eskil sınırları içerisinde uzanan Tuz Gölü kıyı şeridi, geniş tuz düzlükleri ve mevsimsel sığ su tabakasıyla göçmen kuşlara doğal bir barınma alanı sunar.",
+      "gorsel_arama_terimi": "Tuz Golu Aksaray",
+      "wikidata_qid": "Q211836"
+    },
+    {
+      "ad": "Eskil Höyüğü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan höyük, Tunç Çağı ve Demir Çağı tabakalarından izler barındıran kadim bir yerleşim yükseltisidir.",
+      "gorsel_arama_terimi": "Eskil Hoyuk Aksaray",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bozcamahmut Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin geniş bozkır platosunda yer alan yayla yerleşimi, geleneksel kırsal üretim biçimlerini ve açık ufuk manzaralarını gözlemleme olanağı tanır.",
+      "gorsel_arama_terimi": "Eskil Aksaray bozkir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Aksaray Tavası",
+      "aciklama": "Kuzu eti, sarımsak, domates ve biberin taş fırında ağır ateşte pişirilmesiyle hazırlanan yöresel tepsi yemeğidir."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "İnce açılan saç ekmeğinin içerisine çökelek, tulum peyniri veya tereyağı konularak sarılan geleneksel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, bozkır ikliminin aşırı sıcak veya sert kış soğuklarından uzak rahat bir gezi imkanı sunar.",
+    "ulasim_notu": "Aksaray il merkezine yaklaşık 67 kilometre mesafededir; D300 ve ilçe bağlantı yolları üzerinden kara yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Tuz Gölü kıyılarındaki hassas kuş üreme ve beslenme alanlarında doğaya zarar vermeden gözlem yapılması önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tuz Golu Aksaray",
+    "Eskil Aksaray bozkir"
+  ]
+}

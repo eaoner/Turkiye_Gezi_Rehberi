@@ -1,0 +1,64 @@
+{
+  "plaka": "57",
+  "il_adi": "Sinop",
+  "ilce_adi": "Boyabat",
+  "ilce_slug": "boyabat",
+  "ilce_qid": "Q2168792",
+  "spot": "Gökırmak Vadisi boyunca uzanan verimli topraklarda kurulan Boyabat, sarp kayalıklar üzerindeki görkemli kalesi, kaya mezarları ve kendine özgü ahşap konak dokusuyla dikkat çeker.",
+  "genel_bakis": "Sinop'un iç kesiminde, Gökırmak Havzası'nın verimli alüvyal tabanında yer alan Boyabat, köklü geçmişi ve zengin mimari mirasıyla bölgenin önemli kültür merkezlerinden biridir. İlçenin silüetini belirleyen sarp kalker kayalıklar üzerindeki tahkimat, Paflagonya döneminden Osmanlı'ya uzanan kesintisiz bir yerleşim sürekliliğini kanıtlar. Coğrafi konumu sayesinde Karadeniz kıyıları ile İç Anadolu yaylaları arasında köprü vazifesi görmüş olan yerleşim, pirinç tarımı ve geleneksel el sanatlarıyla da tarih boyunca canlılığını korumuştur.\n\nGeleneksel Boyabat evleri, zemin katları taştan ve üst katları ahşap karkas ile kerpiç dolgudan inşa edilen özgün cepheleriyle ilçenin kentsel kimliğini oluşturur. Tarihi sokak dokusunu çevreleyen kaya mezarları ve sarp vadiler, hem arkeolojik hem de doğal peyzaj niteliği taşır. Yıl boyunca düzenlenen panayır kültürü ve yöreye özgü zanaat gelenekleri, ilçenin kültürel sürekliliğini günümüzde de hissettiren başlıca unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Boyabat Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gökırmak Vadisi'ne hâkim sarp bir kaya kütlesi üzerine inşa edilen kale; Paflagonya, Roma, Bizans ve Osmanlı izleri taşır. İç kaleden vadi tabanındaki su kaynağına inen gizli tünelleri ve savunma burçlarıyla dikkat çeken yapı, bölgenin en önemli anıtsal savunma kompleksidir.",
+      "gorsel_arama_terimi": "Boyabat Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Salar Kaya Mezarı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Boyabat ilçe merkezine yakın Salar Köyü sınırlarında sarp kalker kayalara oyulmuş anıt mezar, Paflagonya kaya mimarisinin tipik sütunlu cephe özelliklerini ve alınlık kabartmalarını taşır.",
+      "gorsel_arama_terimi": "Boyabat Salar Kaya Mezarı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Boyabat Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinde yer alan Osmanlı son dönemi konakları; taş zemin katları, ahşap karkas cumba yapıları, geniş saçakları ve sokak dokusuna uyumlu mimarileriyle Karadeniz iç kesiminin sivil mimari karakterini yansıtır.",
+      "gorsel_arama_terimi": "Boyabat tarihi evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bazalt Kayalıkları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine bağlı Kurusaray Köyü Fındıklık mevkisinde vadi boyunca yükselen altıgen prizmatik bazalt sütunları, volkanik soğuma sonucu oluşmuş ender jeolojik oluşumlardandır.",
+      "gorsel_arama_terimi": "Boyabat Bazalt Kayalıkları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Boyabat Sırık Kebabı",
+      "aciklama": "Özel olarak beslenen kuzuların bütün olarak çam ağacından hazırlanan sırığa geçirilip özel ocaklarda köz ateşi eşliğinde saatlerce çevrilerek nar gibi kızartılmasıyla hazırlanan tescilli lezzet."
+    },
+    {
+      "ad": "Boyabat Pirinci",
+      "aciklama": "Gökırmak Vadisi'nin verimli alüvyal topraklarında ve ırmak suyuyla yetiştirilen, iri taneli yapısı ve pişme kalitesiyle bilinen tescilli çeltik ürünü."
+    },
+    {
+      "ad": "Boyabat Ezmesi",
+      "aciklama": "Kavrulmuş fındık, un ve şeker karışımından elde edilen, hafif yapısı ve geleneksel reçetesiyle bilinen yöresel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, hava sıcaklığının kaleye tırmanış ve vadideki doğal alan gezileri için en uygun olduğu dönemdir.",
+    "ulasim_notu": "Sinop il merkezine karayolu ile yaklaşık 90 kilometre mesafede olup Kastamonu ve Samsun yönünden gelen ana karayolu hatlarıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "İlçede sonbahar aylarında asırlık bir gelenek olarak düzenlenen tarihi Boyabat Panayırı, bölgenin tarım ve ticaret kültürünü gözlemlemek için eşsiz bir fırsat sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Boyabat Kalesi",
+    "Boyabat tarihi evler",
+    "Boyabat Bazalt Kayalıkları",
+    "Boyabat Salar Kaya Mezarı"
+  ]
+}

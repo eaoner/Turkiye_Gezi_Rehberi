@@ -1,0 +1,63 @@
+{
+  "plaka": "57",
+  "il_adi": "Sinop",
+  "ilce_adi": "Ayancık",
+  "ilce_slug": "ayancik",
+  "ilce_qid": "Q2235310",
+  "spot": "Karadeniz kıyısında ahşap mimarisi, zengin çam ormanları ve Akgöl Tabiat Parkı ile öne çıkan sahil ilçesi.",
+  "genel_bakis": "Ayancık, Sinop'un batısında Küre Dağları silsilesinin Karadeniz'e kavuştuğu engebeli ve yoğun ormanlık vadiler boyunca uzanır. Kıyı şeridindeki balıkçı barınakları ve ilçe merkezini bölen Ayancık Çayı, yerleşimin karakteristik dokusunu belirler. Yirminci yüzyılın başlarında kurulan kereste fabrikasıyla birlikte gelişen ilçe, cumhuriyet döneminin ilk planlı sanayi ve konut yerleşimlerinden birine ev sahipliği yapmıştır.\n\nİlçenin güneyinde yükselen dağlık kesimler, göknar ve kayın ormanlarıyla kaplı yaylaları barındırır. Bu doğal koridorun merkezinde yer alan Akgöl Tabiat Parkı ile çevredeki karstik mağaralar ve kanyon oluşumları, ekoturizm ve doğa yürüyüşü rotaları açısından önemli zenginlik sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Akgöl Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Küre Dağları uzantısındaki sık çam ve köknar ormanlarıyla çevrili yapay gölet ve çevresindeki yürüyüş patikaları, zengin bitki örtüsü ve yaban hayatıyla bölgenin öne çıkan doğa alanıdır.",
+      "gorsel_arama_terimi": "Ayancık Akgöl",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnaltı Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ayancık kırsalında yüksek bir kireçtaşı yamacında yer alan mağara, geniş giriş kemeri, sarkıt, dikit ve traverten oluşumlarıyla dikkat çeken önemli bir karstik jeomorfolojik yapıdır.",
+      "gorsel_arama_terimi": "İnaltı Mağarası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Ayancık Ahşap Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinde yer alan ve yirminci yüzyıl başlarındaki ormancılık ile sanayi yerleşimi döneminden günümüze ulaşan geleneksel ahşap konut dokusu sivil mimari mirasını yansıtır.",
+      "gorsel_arama_terimi": "Ayancık ahşap evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çangal Yaylası Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ayancık'ın güney sırtlarında uzanan anıt ağaç niteliğindeki göknar ve kayın ormanları, zengin ekosistemi ve flora çeşitliliğiyle doğa gözlemi için önemli bir alandır.",
+      "gorsel_arama_terimi": "Çangal Ormanları Ayancık",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ayancık Kestanesi ve Kestane Şekeri",
+      "aciklama": "İlçenin nemli yamaçlarında yetişen kaliteli kestanelerden hazırlanan geleneksel tatlı ve kavurma lezzeti."
+    },
+    {
+      "ad": "Sinop Mantısı",
+      "aciklama": "İnce açılmış hamur bohçalarının üzerine ceviz içi veya sarımsaklı yoğurt gezdirilerek servis edilen yöresel lezzet."
+    },
+    {
+      "ad": "Nokul",
+      "aciklama": "Mayalı yufka içerisine ceviz, kuru üzüm veya kıyma harcı konularak rulo biçiminde fırınlanan geleneksel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman içi yaylalar ve göl çevresi gezileri için mayıs ile ekim ayları arasındaki dönem en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "Sinop il merkezine kıyı yolu üzerinden yaklaşık 55 kilometre mesafede olup virajlı Karadeniz sahil karayolu ile ulaşılır.",
+    "kulturel_ipucu": "İlçe kültüründe ormancılık ve keten dokumacılığı köklü bir geçmişe sahiptir; haftalık yerel pazarlarda dağ kestaneleri ve kestane balı bulunabilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ayancık Akgöl",
+    "İnaltı Mağarası",
+    "Ayancık sahili Sinop"
+  ]
+}

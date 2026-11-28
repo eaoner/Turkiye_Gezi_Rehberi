@@ -1,0 +1,71 @@
+{
+  "plaka": "57",
+  "il_adi": "Sinop",
+  "ilce_adi": "Sinop (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2598233",
+  "spot": "Karadeniz'in kuzeye uzanan korunaklı yarımadasında yükselen Sinop Merkez, bin yıllık kale surları, köklü denizcilik mirası ve zengin kültürel dokusuyla öne çıkar.",
+  "genel_bakis": "Boztepe Yarımadası'nın berzahında konumlanan Sinop il merkezi, antik çağlardan bu yana Karadeniz'in doğal limanlarından biri olarak stratejik önemini korumuştur. Şehri çevreleyen surlar, iç liman ile açık deniz arasında uzanarak yerleşimin tarihi kimliğini belirler. Miletos kolonizasyonundan Roma, Bizans, Selçuklu, Candaroğulları ve Osmanlı dönemlerine uzanan çok katmanlı geçmiş, mimari yapılarda ve şehir planında kesintisiz izler bırakmıştır.\n\nKentin coğrafi yapısı, hem rüzgârlara kapalı güney limanının sakin sularını hem de açık Karadeniz'e bakan kuzey kıyılarını bir arada sunar. Tarihi tersane alanı, anıtsal medreseler, ibadethaneler ve geleneksel sivil mimari örnekleri, geçmiş ile bugünü birleştiren dengeli bir kentsel doku oluşturur. Şehir aynı zamanda ahşap tekne maketçiliği ve özgün mutfak kültürüyle Karadeniz geleneklerini yaşatır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Sinop Cezaevi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sinop İç Kalesi içinde yer alan ve uzun yıllar cezaevi olarak kullanılan tarihi taş yapı topluluğu, kalın burçları, gözetleme kuleleri ve avlularıyla kentin simge mimari miraslarındandır.",
+      "gorsel_arama_terimi": "Sinop Tarihi Cezaevi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sinop Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yarımadayı boydan boya koruma altına alan, MÖ yedinci yüzyıldan itibaren çeşitli dönemlerde onarılarak güçlendirilen kale surları ve deniz kıyısındaki burçları ile dikkat çeker.",
+      "gorsel_arama_terimi": "Sinop Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alaaddin Camii ve Pervane Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu dönemine ait anıtsal Alaaddin Camii ile hemen karşısındaki avlulu ve revaklı Pervane Medresesi, dönemin taş işçiliğini ve eğitim mirasını sergiler.",
+      "gorsel_arama_terimi": "Pervane Medresesi Sinop",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Balatlar Yapı Topluluğu",
+      "kategori": "Antik Kent",
+      "aciklama": "Roma dönemine ait hamam ve gymnasion yapılarının yanı sıra Geç Antik ve Bizans evrelerini gösteren taban mozaikleriyle öne çıkan geniş bir arkeolojik alandır.",
+      "gorsel_arama_terimi": "Balatlar Kilisesi Sinop",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hamsilos Koyu Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Denizin karaya doğru kıvrımlı bir fiyort benzeri boğaz şeklinde girdiği, çam ormanlarıyla çevrili korunaklı bir ria tipi kıyı oluşumudur.",
+      "gorsel_arama_terimi": "Hamsilos Koyu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sinop Mantısı",
+      "aciklama": "İnce açılmış hamurun kıymayla doldurulup haşlanmasının ardından üzerine ceviz içi ve sarımsaklı yoğurt ile tereyağı gezdirilerek servis edilen geleneksel hamur işi."
+    },
+    {
+      "ad": "Sinop Nokulu",
+      "aciklama": "Mayalı hamurun ceviz, üzüm veya kıyma harcıyla rulo şeklinde sarılıp fırınlanmasıyla hazırlanan yöresel hamur işi."
+    },
+    {
+      "ad": "İçli Tava",
+      "aciklama": "Mısır unu, pirinç ve baharatlarla harmanlanmış hamsilerin tavaya dizilerek fırınlanması veya pişirilmesiyle yapılan deniz ürünü yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı ılıman hava şartları ile tarihi alanları yürüyerek gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İlçe merkezindeki kale, cezaevi ve medreseler yürüme mesafesindedir; kıyı koylarına ve çevre tabiat parklarına düzenli minibüslerle ulaşılabilir.",
+    "kulturel_ipucu": "Sinop'a özgü geleneksel ahşap gemi ve takaka maketçiliği, tersane mirasından günümüze aktarılan önemli bir el sanatıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sinop Tarihi Cezaevi",
+    "Sinop Kalesi",
+    "Pervane Medresesi",
+    "Hamsilos Koyu"
+  ]
+}

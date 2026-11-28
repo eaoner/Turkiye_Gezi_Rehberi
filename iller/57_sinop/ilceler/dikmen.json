@@ -1,0 +1,56 @@
+{
+  "plaka": "57",
+  "il_adi": "Sinop",
+  "ilce_adi": "Dikmen",
+  "ilce_slug": "dikmen",
+  "ilce_qid": "Q2379923",
+  "spot": "Karadeniz kıyısından yükselen dik yamaçları, yaylaları ve çam ormanlarıyla doğanın dinginliğini koruyan sahil ilçesi.",
+  "genel_bakis": "Dikmen, Sinop il merkezinin güneydoğusunda, Karadeniz kıyı şeridinde uzanan ve gerisinde sarp dağ sıralarıyla çevrelenen küçük ve huzurlu bir sahil yerleşimidir. İlçe, adını aldığı dik ve engebeli yeryüzü şekilleri nedeniyle tarih boyunca yoğun kentsel gelişmelerin uzağında kalmış, bu sayede kıyı balıkçılığına ve yayla kültürüne dayalı geleneksel yaşam biçimini günümüze kadar taşımıştır. İlçenin kıyı kesiminde Karadeniz'in hırçın dalgalarının şekillendirdiği koylar yer alırken, iç kesimlere doğru yükselen arazide yemyeşil gürgen ve çam ormanları uzanır.\n\nİlçenin kırsal dokusunda ahşap mimari geleneği ve yüksek rakımlı yaylalar önemli bir yer tutar. Yaz aylarında serin havası ve geniş otlaklarıyla öne çıkan yaylalar, bölgenin otantik yaşamını yansıtır. Dikmen Çayı vadisi boyunca sıralanan doğal güzellikler ve vadinin denize kavuştuğu sahil bandı, Karadeniz doğasını sessiz bir rotada deneyimlemek isteyenler için sakin duraklar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dikmen Sahili ve Balıkçı Limanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karadeniz'in serin sularına açılan kıyı şeridi ve yöre balıkçılarının teknelerine ev sahipliği yapan liman, deniz havası almak ve kıyı manzarasını seyretmek için ideal bir noktadır.",
+      "gorsel_arama_terimi": "Dikmen Sinop sahil",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dumanlı Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güneyindeki yüksek dağlık kesimde yer alan yayla, zengin çam ormanları, geniş otlakları ve temiz dağ havasıyla yürüyüş ve doğa gözlemi imkanı sağlar.",
+      "gorsel_arama_terimi": "Sinop yaylaları orman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dikmen Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dağ yamaçlarından doğup Karadeniz'e dökülen Dikmen Çayı boyunca uzanan vadi, zengin bitki örtüsü ve orman içi patikalarıyla doğa yürüyüşleri için elverişli bir güzergah sunar.",
+      "gorsel_arama_terimi": "Dikmen Çayı Sinop",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sinop Mantısı",
+      "aciklama": "İnce açılmış hamur bohçalarının haşlandıktan sonra üzerine bol dövülmüş ceviz içi veya yoğurt ile tereyağı gezdirilerek servis edildiği köklü lezzet."
+    },
+    {
+      "ad": "Nokul",
+      "aciklama": "Mayalı hamurun kıymalı, cevizli veya üzümlü harçla rulo yapılıp fırınlanmasıyla hazırlanan geleneksel yöre çöreği."
+    },
+    {
+      "ad": "Mısır Çorbası",
+      "aciklama": "Kurutulmuş ve dövülmüş mısır tanelerinin fasulye ve kemik suyuyla ağır ateşte kaynatılmasıyla pişirilen besleyici yöresel çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve yayla gezileri için yağışların azaldığı, ormanların canlandığı mayıs ile eylül ayları arasındaki dönem en uygun zamandır.",
+    "ulasim_notu": "Sinop ve Samsun sahil yolu üzerinden Gerze ayrımıyla veya doğrudan kıyı bağlantısıyla virajlı ve manzaralı asfalt yollarla ulaşılır.",
+    "kulturel_ipucu": "Köy yerleşimlerindeki geleneksel ahşap ambar ve samanlık mimarisini incelemek, bölgenin kırsal marangozluk mirasını anlamak açısından değerlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Dikmen Sinop sahil",
+    "Dikmen Sinop liman",
+    "Sinop Dikmen orman manzarası"
+  ]
+}

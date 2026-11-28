@@ -1,0 +1,56 @@
+{
+  "plaka": "57",
+  "il_adi": "Sinop",
+  "ilce_adi": "Türkeli",
+  "ilce_slug": "turkeli",
+  "ilce_qid": "Q2166363",
+  "spot": "Küre Dağları'nın Karadeniz'e kavuştuğu kıyıda kestane ormanları, doğal şelaleler ve kanyon vadileriyle çevrili sahil ilçesi.",
+  "genel_bakis": "Türkeli, Sinop'un en batısında Küre Dağları'nın denize dik inen engebeli yamaçları ile Karadeniz kıyı şeridi arasında kurulmuştur. Dikmen Tepesi eteklerinden doğup denize dökülen Türkeli Çayı vadisi, yerleşimin coğrafi ve kentsel çekirdeğini belirler. Kıyı boyunca uzanan kumsalları ve balıkçı barınağı, denizcilik ve kıyı kültürünün ilçe hayatındaki merkezi rolünü pekiştirir.\n\nİlçenin iç kesimlerine doğru yükselen vadi tabanları ve sık orman kuşağı; çam, kestane ve gürgen ağaçlarıyla kaplı zengin bir bitki örtüsüne sahiptir. Derin kanyon yarıkları, karstik mağara oluşumları ve Kurugöl ile Güllüsu çevresindeki doğal peyzajlar, Karadeniz orman ekosistemini gözlemlemek isteyenler için sakin rotalar barındırır.",
+  "gorulecek_yerler": [
+  {
+    "ad": "Güllüsu Koyu ve Kumsalı",
+    "kategori": "Doğal Alan",
+    "aciklama": "Türkeli sahil şeridinde ormanlık yamaçların kıyıyla buluştuğu noktada yer alan doğal koy, temiz çakıllı kumsalı ve dalgakıran görevi gören falez yapısıyla dikkat çeker.",
+    "gorsel_arama_terimi": "Türkeli Güllüsu Sahili",
+    "wikidata_qid": null
+  },
+  {
+    "ad": "Kurugöl Kanyonu",
+    "kategori": "Doğal Alan",
+    "aciklama": "İlçe kırsalındaki derin vadi yarıntısı boyunca uzanan kanyon, dik kireçtaşı yamaçları, orman içi yürüyüş rotaları ve temiz akarsu yatağıyla öne çıkan bir jeomorfolojik alandır.",
+    "gorsel_arama_terimi": "Türkeli Kurugöl Kanyonu",
+    "wikidata_qid": null
+  },
+  {
+    "ad": "Türkeli Balıkçı Limanı",
+    "kategori": "Kentsel Doku",
+    "aciklama": "Türkeli Çayı'nın denize kavuştuğu noktada yer alan liman, geleneksel Karadeniz kıyı balıkçılığının, takaların ve sahil yerleşim dokusunun gözlemlenebileceği merkezdir.",
+    "gorsel_arama_terimi": "Türkeli Limanı Sinop",
+    "wikidata_qid": null
+  }
+],
+  "yoresel_lezzetler": [
+  {
+    "ad": "Türkeli Kestane Balı",
+    "aciklama": "Küre Dağları yamaçlarındaki yoğun kestane ormanlarında geleneksel arıcılık yöntemleriyle üretilen koyu renkli ve keskin aromalı bal."
+  },
+  {
+    "ad": "Sinop Mantısı",
+    "aciklama": "İnce açılmış hamur bohçalarının üzerine ceviz içi veya sarımsaklı yoğurt gezdirilerek sunulan köklü yöresel hamur aşı."
+  },
+  {
+    "ad": "Nokul",
+    "aciklama": "Mayalı yufka içerisine ceviz içi, kuru üzüm veya kıyma harcı sarılarak fırınlanan geleneksel Karadeniz çöreği."
+  }
+],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı gezileri, doğa yürüyüşleri ve orman rotaları için yağışların azaldığı Mayıs ile Eylül ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Sinop veya Kastamonu sahil yolu üzerinden karayoluyla ulaşılır; ilçe merkezinden vadi köylerine giden yollar virajlı dağ güzergahlarıdır.",
+    "kulturel_ipucu": "Sonbahar aylarında kestane hasadı ve geleneksel kestane balı üretimi kırsal yaşamın en belirgin kültürel dinamiğidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Türkeli Sinop",
+    "Türkeli Güllüsu Koyu",
+    "Türkeli Limanı"
+  ]
+}

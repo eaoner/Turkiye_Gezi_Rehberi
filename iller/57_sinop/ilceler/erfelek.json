@@ -1,0 +1,57 @@
+{
+  "plaka": "57",
+  "il_adi": "Sinop",
+  "ilce_adi": "Erfelek",
+  "ilce_slug": "erfelek",
+  "ilce_qid": "Q1872912",
+  "spot": "Karasu Çayı vadisinde basamaklar halinde sıralanan yirmi sekiz şelalesi, kestane ormanları ve geleneksel kırsal kültürüyle öne çıkan Karadeniz ilçesi.",
+  "genel_bakis": "Erfelek, Sinop'un güneybatısında, Küre Dağları'nın Karadeniz'e uzanan kuzey yamaçları üzerinde yer alır. Tarihsel olarak zengin su kaynakları ve verimli tarım vadileriyle çevrili olan ilçe, gür orman örtüsü, kestane ağaçları ve derin kanyon oluşumlarıyla tanımlanan kendine özgü bir coğrafi kimliğe sahiptir.\n\nİlçenin kırsal dokusunu vadiler boyunca sıralanan dağınık yerleşimler, geleneksel ahşap mimari öğeleri ve tarımsal üretim oluşturur. Doğal peyzajı şekillendiren şelaleler ve kanyon hatları, Karadeniz florasının karakteristik çeşitliliğini barındırarak doğa yürüyüşü ve açık hava keşifleri için elverişli güzergahlar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Erfelek Tatlıca Şelaleleri Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karasu Çayı vadisi boyunca basamaklı olarak art arda sıralanan yirmi sekiz şelaleden ve kanyon patikasından oluşan tabiat parkıdır. Ahşap yürüyüş platformları ve doğal su havuzlarıyla zengin bir doğa rotası sunar.",
+      "gorsel_arama_terimi": "Erfelek waterfalls",
+      "wikidata_qid": "Q6018898"
+    },
+    {
+      "ad": "Erfelek Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan göl, etrafını saran çam ve kestane ormanlarıyla sakin bir kıyı manzarası sunar. Çevresindeki yürüyüş yolları ve dinlenme noktaları ile açık hava etkinliklerine olanak tanır.",
+      "gorsel_arama_terimi": "Erfelek Dam",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Erfelek Orman Kuşağı ve Kestane Yolu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe sırtlarını kaplayan kestane ve kayın ormanları arasından geçen kırsal yürüyüş rotaları, Karadeniz'in değişken bitki örtüsünü ve dağ topoğrafyasını yakından gözlemleme imkanı sunar.",
+      "gorsel_arama_terimi": "Erfelek kestane ormanı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Erfelek Kestanesi",
+      "aciklama": "İlçenin ormanlık alanlarında doğal olarak yetişen, kabuğundan kolay ayrılması ve ince zarlı yapısıyla bilinen tescilli yerel ürün."
+    },
+    {
+      "ad": "Sinop Mantısı",
+      "aciklama": "İnce açılmış hamur bohçalarının haşlanıp üzerine ceviz içi ve sarımsaklı süzme yoğurt eklenerek servis edildiği geleneksel lezzet."
+    },
+    {
+      "ad": "Mısır Çorbası",
+      "aciklama": "Yöreye özgü kurutulmuş mısır danelerinin barbunya veya bakliyatla birlikte ağır ateşte pişirilmesiyle hazırlanan geleneksel Karadeniz çorbası."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem şelale rotası ve orman yürüyüşleri için en uygun hava koşullarını sunar.",
+    "ulasim_notu": "Sinop il merkezine yaklaşık 45 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla düzenli olarak ulaşım sağlanır.",
+    "kulturel_ipucu": "Sonbahar mevsiminde kestane hasadı dönemine denk gelen kırsal hareketlilik, ilçe merkezinde ve köy pazarlarında canlı bir geleneksel alışveriş ortamı oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Erfelek waterfalls",
+    "Erfelek Tatlica Selaleleri",
+    "Erfelek Karasu Cayi",
+    "Erfelek Sinop"
+  ]
+}

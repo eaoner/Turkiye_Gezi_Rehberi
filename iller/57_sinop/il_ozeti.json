@@ -1,0 +1,86 @@
+{
+  "plaka": "57",
+  "il_adi": "Sinop",
+  "il_slug": "sinop",
+  "il_qid": "Q134413",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Kuzeyin En Uç Sığınağı ve Karadeniz Kalesi",
+  "kapak_alt_baslik": "Antik deniz ticaret yollarından fiyort benzeri koylara, kale burçlarından yemyeşil şelalelere uzanan yarımada.",
+  "kapak_gorsel_sorgulari": [
+    "Sinop Castle",
+    "Hamsilos Koyu",
+    "Inceburun Lighthouse",
+    "Erfelek Tatlica Waterfalls"
+  ],
+  "editoryal_giris": "Anadolu yarımadasının en kuzey ucunda yer alan Sinop, Boztepe Burnu berzahında kurulmuş kadim bir liman kentidir. Antik Çağ'dan itibaren Karadeniz'in sert fırtınalarına karşı doğal bir dalgakıran görevi gören korunaklı limanı, kenti Miletos kolonizasyonundan Roma, Bizans, Selçuklu ve Osmanlı dönemlerine kadar deniz ticaretinin vazgeçilmez duraklarından biri kılmıştır. Şehrin dar berzahını baştan başa kapatan surlar, binlerce yıllık savunma mimarisini ve liman kültürünü bugüne taşır.\n\nİlin coğrafi karakteri yalnızca sahil şeridiyle sınırlı kalmaz; Küre Dağları'nın denize paralel uzanan eteklerinde fiyort morfolojisini andıran Hamsilos Koyu, basamaklar halinde yükselen Erfelek Tatlıca Takım Şelaleleri ve İnaltı Mağarası gibi jeolojik oluşumlar zengin bir doğa dokusu sunar. Sinop, hem Karadeniz'in en kuzey noktası olan İnceburun'un dinginliği hem de ahşap tekne yapımcılığı ve köklü kent hafızasıyla bölgenin özgün durakları arasında yer alır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Karadeniz'e uzanan Boztepe Yarımadası üzerinde yer alır. Kıyılarda ılıman Karadeniz iklimi, iç kısımlardaki Boyabat ve Durağan havzalarında ise daha kurak geçiş iklimi hakimdir.",
+    "en_iyi_mevsim": "Doğa yürüyüşleri, şelale gezileri ve kıyı turları için Mayıs ile Ekim ayları arasındaki dönem idealdir.",
+    "ulasim_mantigi": "Kente sahil yolu üzerinden karayoluyla veya Sinop Havalimanı aracılığıyla ulaşılabilir. İl içi ulaşımda kıyı ve iç kesim vadilerini bağlayan güzergahlar kullanılır.",
+    "one_cikan_kimlik": [
+      "Tarihi Liman ve Kale Kenti",
+      "Doğal Fiyort ve Kıyı Jeolojisi",
+      "Selçuklu ve Osmanlı Deniz Mirası",
+      "Ahşap Gemi Maketçiliği"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Yarımada ve Liman Dokusu",
+      "duraklar": [
+        "Sinop Kalesi",
+        "Tarihi Sinop Cezaevi",
+        "Alaaddin Camii",
+        "Pervane Medresesi",
+        "Balatlar Yapı Topluluğu"
+      ],
+      "aciklama": "Günün ilk yarısında kale surları ve kentin simgesi haline gelmiş tarihi yapılar gezilir. Ardından Selçuklu mirası Alaaddin Camii ile Pervane Medresesi ziyaret edilerek berzah boyunca yürüyüş yapılır."
+    },
+    {
+      "gun": 2,
+      "baslik": "En Kuzey Nokta ve Doğal Kıyılar",
+      "duraklar": [
+        "İnceburun Feneri",
+        "Hamsilos Koyu Tabiat Parkı",
+        "Sarıkum Gölü Tabiatı Koruma Alanı",
+        "Erfelek Tatlıca Takım Şelaleleri"
+      ],
+      "aciklama": "Türkiye'nin en kuzey noktası olan İnceburun'daki fenerden başlanarak kıyı erozyonuyla şekillenen Hamsilos Koyu ve Sarıkum lagünü görülür, ardından orman içi şelale basamaklarına geçilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "İç Kesimler ve Vadiler",
+      "duraklar": [
+        "Boyabat Kalesi",
+        "Salar Kaya Mezarı",
+        "İnaltı Mağarası",
+        "Akgöl Tabiat Parkı"
+      ],
+      "aciklama": "Küre Dağları aşılarak Boyabat Havzası'na inilir; sarp kayalık üzerindeki kale ve antik kaya mezarları incelendikten sonra yayla gölü ve mağara ekosistemi keşfedilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Sinop Mantısı",
+      "aciklama": "İnce açılmış hamurun kıymayla doldurulup haşlanmasının ardından üzerine dövülmüş ceviz içi ve sarımsaklı yoğurt ilave edilerek sunulan geleneksel hamur aşı."
+    },
+    {
+      "ad": "Nokul",
+      "aciklama": "Mayalı hamur içerisine ceviz, kuru üzüm veya kıyma harcı konularak rulo şeklinde sarılıp fırınlanan yöresel hamur işi."
+    },
+    {
+      "ad": "İçli Tava",
+      "aciklama": "Taze hamsilerin mısır unu, soğan ve pirinçli baharatlı harçla tavada kat kat dizilerek pişirildiği Karadeniz balık yemeği."
+    },
+    {
+      "ad": "Boyabat Sırık Kebabı",
+      "aciklama": "Kuzu etinin özel ocaklarda sırığa geçirilerek odun ateşinin közünde çevrile çevrile uzun sürede pişirilmesiyle hazırlanan yöresel et yemeği."
+    },
+    {
+      "ad": "Mısır Çorbası",
+      "aciklama": "Yarma mısır ve barbunya tanelerinin et veya kemik suyuyla ağır ateşte kaynatılmasıyla pişirilen geleneksel çorba."
+    }
+  ],
+  "editoryal_not": "Sinop'ta kıyı şeridi ile dağlık iç kesimler arasında belirgin iklim ve rakım farkı bulunur. Erfelek Şelaleleri ve İnaltı Mağarası gibi doğal alanlarda yürüyüş yaparken arazi koşullarına uygun ayakkabılar tercih edilmelidir."
+}

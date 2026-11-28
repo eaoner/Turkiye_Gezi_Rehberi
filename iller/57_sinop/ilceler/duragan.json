@@ -1,0 +1,63 @@
+{
+  "plaka": "57",
+  "il_adi": "Sinop",
+  "ilce_adi": "Durağan",
+  "ilce_slug": "duragan",
+  "ilce_qid": "Q2026398",
+  "spot": "Kızılırmak ile Gökırmak vadilerinin kesişiminde yer alan Durağan, Selçuklu kervan yollarının mirası Durakhan ve kaya mezarlarıyla Karadeniz'in iç kesiminde köklü bir geçmişi yaşatır.",
+  "genel_bakis": "Durağan, Sinop ilinin güneyinde, İç Anadolu ile Karadeniz arasındaki geçiş sahasında konumlanır. İlçe coğrafyası, Gökırmak'ın Kızılırmak ile kavuştuğu geniş vadi havzası ve çevresini saran engebeli dağ silsileleriyle şekillenmiştir. Bu stratejik kavşak noktası, Antik Çağ'dan itibaren Karadeniz kıyılarını Anadolu içlerine bağlayan ticaret rotalarının vazgeçilmez geçitlerinden biri olmuştur. Bölgenin iklimi ve bitki örtüsü, tipik sahil Karadeniz yapısından ayrılarak karasal etkilerin hissedildiği meşe ve çam ormanlarıyla harmanlanır.\n\nİlçenin tarihsel çekirdeğini, 13. yüzyılda Selçuklu Veziri Pervane Muineddin Süleyman tarafından inşa ettirilen Durakhan Kervansarayı oluşturur. Yerleşim adını da kervanların konakladığı bu anıtsal menzil yapısından almıştır. Boyabat ve Durağan boyunca uzanan vadi tabanındaki kaya mezarları ise yerleşimin Paflagonya dönemine kadar uzanan çok katmanlı geçmişine ışık tutar. Doğal alanları, bereketli akarsu havzaları ve kırsal dokusuyla Durağan, bölgesel tarihin izlerini günümüze aktarır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Durakhan Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1266 yılında Selçuklu Veziri Muineddin Süleyman Pervane tarafından inşa ettirilen kervansaray, Sinop Limanı'nı İç Anadolu'ya bağlayan tarihi ticaret yolu üzerindeki en önemli menzil duraklarındandır. Kesme taştan inşa edilen yapı, kapalı barınak bölümü ve revaklı avlusuyla Selçuklu mimarisinin klasik unsurlarını sergiler.",
+      "gorsel_arama_terimi": "Durakhan Kervansarayı Sinop",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Terelek Kaya Mezarı",
+      "kategori": "Antik Kent",
+      "aciklama": "Durağan ilçesi sınırlarında, sarp kayalık yamaçlara oyulmuş Paflagonya dönemi kaya mezarıdır. Giriş cephesinde yer alan sütunlu düzenleme ve kabartmalar, antik çağdaki vadi hakimiyetini ve bölgenin ölü gömme geleneklerini yansıtır.",
+      "gorsel_arama_terimi": "Terelek Kaya Mezarı Durağan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İsmail Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Candaroğulları Beyliği döneminde inşa edilen tarihi ibadethane, bölgedeki beylikler dönemi ahşap ve taş işçiliğinin yalın örneklerinden biridir. Moloz taş örgüsü ve geleneksel çatısıyla ilçenin dini mimari mirasını temsil eder.",
+      "gorsel_arama_terimi": "İsmail Bey Camii Durağan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gökırmak Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kastamonu havzasından doğup Durağan sınırlarında Kızılırmak ile buluşan akarsu vadisi, tarımsal zenginliği ve zengin nehir taşkın yatağı ekosistemiyle ilçenin en belirgin doğal koridorunu oluşturur.",
+      "gorsel_arama_terimi": "Gökırmak Vadisi Durağan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sinop Nokulu",
+      "aciklama": "İnce açılmış mayalı hamur içerisine ceviz, kuru üzüm ve baharat harcı sarılarak fırınlanan, bölgeye özgü geleneksel bir hamur işidir."
+    },
+    {
+      "ad": "Sırık Kebabı",
+      "aciklama": "Gökırmak havzasında yaygın olan, bütün kuzunun özel ocaklarda sırığa geçirilerek odun ateşinde ağır ağır çevrilmesiyle hazırlanan yöresel ettir."
+    },
+    {
+      "ad": "Mısır Çorbası",
+      "aciklama": "Kurutulup dövülmüş tane mısır ve barbunya fasulyenin et suyuyla ağır ateşte kaynatılmasıyla pişirilen besleyici yöresel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, nehir havzasının serin iklimi ve doğa gezileri için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Sinop il merkezine yaklaşık 110 kilometre uzaklıktaki ilçeye Boyabat karayolu üzerinden minibüs ve otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Durakhan Kervansarayı'nın taç kapısındaki taş işçiliğini ve kitabe ayrıntılarını sabah ışığında incelemek mimari detayları daha net gösterir."
+  },
+  "gorsel_arama_terimleri": [
+    "Durakhan Kervansarayı Sinop",
+    "Terelek Kaya Mezarı Durağan",
+    "Durağan Sinop Kızılırmak"
+  ]
+}

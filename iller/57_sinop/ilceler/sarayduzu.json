@@ -1,0 +1,56 @@
+{
+  "plaka": "57",
+  "il_adi": "Sinop",
+  "ilce_adi": "Saraydüzü",
+  "ilce_slug": "sarayduzu",
+  "ilce_qid": "Q1834901",
+  "spot": "Kızılırmak ve Gökırmak havzalarının kesişiminde yer alan Saraydüzü, antik kaya mezarları, baraj gölü kıyıları ve geleneksel köy dokusuyla dingin bir Karadeniz iç havzası kimliği taşır.",
+  "genel_bakis": "Saraydüzü, Karadeniz Bölgesi'nin iç kesiminde, Sinop'un güney sınırında yer alan sakin ve tarımsal kimliği belirgin bir yerleşimdir. İlçe toprakları, Karadeniz kıyı dağlarının ardında uzanan plato kuşağı ile Kızılırmak ve Gökırmak havzalarının bereketli vadi tabanları üzerinde konumlanır. Karadeniz iklimi ile İç Anadolu karasal iklimi arasında geçiş kuşağında bulunması, bölgede çam ve meşe ormanlarının yanı sıra geniş tarım alanlarının ve meyve bahçelerinin bir arada görülmesini sağlar. Tarih boyunca Paflagonya sınırlarında stratejik bir kırsal hat oluşturan ilçe, derin geçmişini vadilere gizlenmiş arkeolojik kalıntılarla günümüze taşır.\n\nİlçenin kırsal dokusunda ahşap ve taş mimarinin harmanlandığı köy yerleşimleri, su değirmenleri ve akarsu boyları dikkat çeker. Asarcık Çayı ve Saraydüzü Baraj Gölü çevresindeki yeşil alanlar doğa yürüyüşü ve amatör kıyı etkinlikleri için elverişli doğal sahalar sunarken, sarp yamaçlara oyulmuş antik kaya mezarları geçmiş medeniyetlerin izlerini yansıtır. Geleneksel keşkek kültürü ve yöresel lezzetleriyle canlılığını koruyan Saraydüzü, gürültüden uzak, dingin kırsal yaşamı ve kültürel sürekliliği deneyimlemek isteyen gezginler için özgün bir rota niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yukarı Arım Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Arım Köyü yakınlarındaki kireçtaşı yamaçlara oyulmuş mezar anıtları, Paflagonya döneminin kaya mimarisi mirasını yansıtır. Mezar odalarının giriş cephelerinde yer alan sütun kaideleri ve figüratif kabartmalar, antik çağdaki yerleşim sürekliliğini belgeler.",
+      "gorsel_arama_terimi": "Yukarı Arım Kaya Mezarları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Saraydüzü Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Asarcık Çayı üzerinde tarımsal sulama amacıyla kurulan baraj gölü, çam korulukları ve tepelerle çevrelenmiş durgun su yüzeyiyle ilçenin en geniş açık hava dinlenme sahasıdır. Çevresindeki yürüyüş patikaları kıyı gözlemi için elverişlidir.",
+      "gorsel_arama_terimi": "Saraydüzü Baraj Gölü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Saraydüzü Merkez Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde geleneksel moloz ve kesme taş işçiliğiyle inşa edilmiş olan tarihi ibadethane, bölgenin kırsal mimari karakterini yansıtır. Sade minaresi ve korunan ahşap taşıyıcı unsurlarıyla tescilli kültürel varlık statüsündedir.",
+      "gorsel_arama_terimi": "Saraydüzü Merkez Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Saraydüzü Keşkeği",
+      "aciklama": "Dövülmüş buğday ile etin büyük kazanlarda uzun süre tahta tokmaklarla dövülerek pişirilmesiyle hazırlanan ve üzerine eritilmiş tereyağı gezdirilen geleneksel kutlama yemeğidir."
+    },
+    {
+      "ad": "Cevizli ve Yoğurtlu Sinop Mantısı",
+      "aciklama": "İnce açılan hamur bezelerinin kıymalı harçla üçgen formda kapatılıp haşlanmasının ardından yarısına süzme yoğurt, yarısına ise bol dövülmüş ceviz içi dökülerek servis edilen yöresel lezzettir."
+    },
+    {
+      "ad": "Sinop Nokulu",
+      "aciklama": "Mayalı hamurun ince katlar halinde açılarak içine ceviz, kuru üzüm veya kıymalı harç konulup rulo biçiminde sarılması ve fırınlanmasıyla yapılan geleneksel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, baraj gölü çevresindeki yeşil örtüyü ve vadi içi yürüyüş rotalarını ılıman hava şartlarında keşfetmek için en uygun dönemdir.",
+    "ulasim_notu": "İlçeye Sinop ve Boyabat üzerinden karayolu bağlantısıyla ulaşılır. İlçe merkezinden köy yollarına ve kaya mezarlarına uzanan hatlar asfalt ve stabilize zeminlerden oluşur.",
+    "kulturel_ipucu": "İlçede her yıl düzenlenen geleneksel keşkek buluşmaları ve köy meydanı imeceleri, yörenin ortak mutfak ve dayanışma kültürünü en canlı yansıtan etkinliklerdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Saraydüzü Barajı Sinop",
+    "Yukarı Arım Kaya Mezarları",
+    "Saraydüzü Sinop manzarası"
+  ]
+}

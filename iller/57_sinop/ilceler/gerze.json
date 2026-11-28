@@ -1,0 +1,51 @@
+{
+  "plaka": "57",
+  "il_adi": "Sinop",
+  "ilce_adi": "Gerze",
+  "ilce_slug": "gerze",
+  "ilce_qid": "Q2014028",
+  "spot": "Karadeniz kıyısında sakin yaşam felsefesini simgeleyen Gerze, geleneksel ahşap ev mimarisi, sahil şeridi ve köklü el sanatlarıyla öne çıkar.",
+  "genel_bakis": "Sinop'un güney kıyısında yer alan Gerze, Karadeniz boyunca uzanan kıyı şeridi ve yeşil tepeleriyle sakin bir kıyı yerleşimidir. Tarih boyunca balıkçılık, tarım ve dokumacılıkla geçinen ilçe, sakin şehir anlayışını yansıtan gündelik ritmi ve düzenli yerleşim dokusuyla tanınır.\n\nİlçe merkezi, deniz feneri çevresindeki sahil yürüyüş aksı, geleneksel ahşap konutları ve geniş meydanlarıyla dengeli bir mimari bütünlük sunar. Kıyı boyunca uzanan park alanları ve iç kesimlerdeki yaylalar, ilçenin doğal peyzajını biçimlendiren temel unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gerze Feneri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki yarımada burnunda yer alan yapı, Karadeniz rotasındaki deniz ulaşımına uzun yıllardır rehberlik eden taş mimarisiyle sahil silüetinin ana simgesidir.",
+      "gorsel_arama_terimi": "Gerze Deniz Feneri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gerze Tarihi Ahşap Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Karadeniz ahşap karkas tekniğiyle inşa edilen ve bahçeli nizamda konumlanan tarihi konutlar, ilçenin sivil mimari mirasını oluşturur.",
+      "gorsel_arama_terimi": "Gerze ahşap evler Sinop",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çeçe Sultan Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yenikent sınırları yakınında yer alan türbe, bölgenin erken dönem kültürel ve inanç tarihine ışık tutan önemli bir anıtsal ziyaret noktasıdır.",
+      "gorsel_arama_terimi": "Cece Sultan Turbesi Gerze",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gerze Nokulu",
+      "aciklama": "Mayalı hamurun kıymalı veya cevizli üzümlü harçla rulo şeklinde sarılmasıyla fırınlanan geleneksel hamur işi."
+    },
+    {
+      "ad": "Cevizli Sinop Mantısı",
+      "aciklama": "İnce açılmış hamur bohçalarının haşlandıktan sonra üzerine dövülmüş ceviz içi serpilerek servis edildiği yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı şeridinin ve açık alanların rahatça gezilebildiği mayıs ile ekim ayları arasındaki dönem en uygun zamandır.",
+    "ulasim_notu": "Sinop il merkezine yaklaşık kırk kilometre mesafede bulunan ilçeye sahil kara yolu üzerinden düzenli minibüs ve otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye özgü el tezgâhlarında dokunan peşkir ve ahşap gemi maketçiliği yerel zanaat kültürünün yaşayan örnekleridir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gerze feneri Sinop",
+    "Gerze sahili Sinop"
+  ]
+}

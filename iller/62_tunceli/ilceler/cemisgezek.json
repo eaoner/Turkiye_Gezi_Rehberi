@@ -1,0 +1,64 @@
+{
+  "plaka": "62",
+  "il_adi": "Tunceli",
+  "ilce_adi": "Çemişgezek",
+  "ilce_slug": "cemisgezek",
+  "ilce_qid": "Q116797333",
+  "spot": "Keban Baraj Gölü kıyısında yükselen Çemişgezek, Urartu döneminden kalan kaya yerleşimleri, Selçuklu mirası camileri ve Tağar Çayı kanyonuyla öne çıkar.",
+  "genel_bakis": "Çemişgezek, Tunceli'nin güneybatısında, Keban Baraj Gölü kıyısında yer alan derin bir tarihi geçmişe sahip kadim bir yerleşimdir. İlk Çağlardan itibaren iskân gören ilçe, Roma, Bizans, Selçuklu, Mengücekliler, Akkoyunlular ve Osmanlı dönemlerinde önemli bir kale kenti ve idari merkez olarak varlığını sürdürmüştür. Dik kireçtaşı kayalıklar arasına oyulmuş kadim mağara yerleşimleri ve vadi tabanına yayılan taş dokulu geleneksel sokak dokusu, ilçeye karakteristik bir mimari ve topografik çehre kazandırmaktadır.\n\nİlçe arazisini ikiye bölen Tağar Çayı ve oluşturduğu kanyon, bölgenin hem doğal koruma kalkanını hem de can damarını oluşturur. Keban Baraj Gölü'nün yükselmesiyle yarımada silueti kazanan kıyı kesimleri su ekosistemiyle bütünleşirken, vadiler boyunca uzanan bağlar, dutluklar ve asırlık ceviz ağaçları ilçenin geleneksel tarım kültürünü besler. Tarihi köprüleri, türbeleri ve anıtsal camileriyle Çemişgezek, Doğu Anadolu'nun zengin kültürel ve coğrafi çeşitliliğini doğrudan yansıtmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İn Delikleri (Derviş Hücreleri)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tağar Çayı Vadisi'nin sarp kayalık yamaçlarına çok katlı olarak oyulmuş kaya odaları ve su sarnıçlarından oluşur. Urartu ve erken Hristiyanlık dönemlerine tarihlenen yapı kompleksi, basamaklı galerileri ve savunma amaçlı tasarımıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Cemisgezek In Delikleri Dervis Hucreleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yelmaniye Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Medrese Mahallesi'nde yer alan cami, 14. yüzyıl sonlarında Akkoyunlular döneminde inşa edilmiştir. Kesme taş işçiliği, Selçuklu ahşap oymacılığı geleneğini yansıtan minberi ve sivri kemerli tonoz örtüsüyle bölgenin anıtsal dini yapıları arasındadır.",
+      "gorsel_arama_terimi": "Cemisgezek Yelmaniye Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tahar (Tağar) Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tağar Çayı üzerinde 1807 yılında kesme kalker taşından inşa edilmiş tek kemerli anıtsal bir köprüdür. Yüksek kemer açıklığı ve sağlam taş örgü sistemiyle iki dağ yamacını birbirine bağlayan köprü, Osmanlı dönemi su mimarisini temsil eder.",
+      "gorsel_arama_terimi": "Cemisgezek Tagar Koprusu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tağar Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinden geçen Tağar Çayı'nın dik kireçtaşı yamaçları aşındırmasıyla oluşan derin bir vadi yarığıdır. Kanyon tabanında yer alan kaynak suları, doğal yürüyüş parkurları ve zengin bitki örtüsüyle belirgin bir doğal yaşam koridorudur.",
+      "gorsel_arama_terimi": "Cemisgezek Tagar Kanyonu Vadisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çemişgezek Dut Pekmezi",
+      "aciklama": "Yörede yetişen beyaz dutların geleneksel yöntemlerle bakır kazanlarda kaynatılması ve güneşte koyulaştırılmasıyla hazırlanan katkısız pekmez çeşididir."
+    },
+    {
+      "ad": "Babuko (Sırın)",
+      "aciklama": "Fırınlanan sert ekmek hamurunun içi oyularak ufalanması, üzerine sarımsaklı süzme yoğurt ve kızdırılmış tereyağı gezdirilmesiyle yapılan geleneksel sıcak yemektir."
+    },
+    {
+      "ad": "Gulik Otu Yemeği",
+      "aciklama": "İlkbaharda dağ yamaçlarından toplanan çiriş otunun (gulik) pirinç veya bulgurla kavrulup pişirilmesiyle yapılan yöresel sebze aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, baraj gölü çevresindeki ılıman hava ve Tağar Kanyonu'nun debisi açısından en elverişli gezi dönemidir.",
+    "ulasim_notu": "Elazığ merkezden feribot veya Keban karayolu güzergâhı üzerinden ya da Tunceli merkez ve Pertek hattı üzerinden karayolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Kayalık yamaçlardaki tarihi kaya mezarları ve İn Delikleri gezerken uygun tabanlı arazi ayakkabısı tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Cemisgezek In Delikleri",
+    "Cemisgezek Tagar Koprusu",
+    "Cemisgezek Yelmaniye Camii",
+    "Cemisgezek Tunceli genel gorunum"
+  ]
+}

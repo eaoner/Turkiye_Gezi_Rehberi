@@ -1,0 +1,56 @@
+{
+  "plaka": "62",
+  "il_adi": "Tunceli",
+  "ilce_adi": "Nazımiye",
+  "ilce_slug": "nazimiye",
+  "ilce_qid": "Q2286641",
+  "spot": "Sarp dağ silsileleri, gürül gürül akan kaynak suları ve asırlık inanç mirasıyla Nazımiye, doğanın ve kadim geleneklerin iç içe geçtiği sarp bir coğrafyadır.",
+  "genel_bakis": "Nazımiye, Tunceli'nin doğusunda sarp kayalıklar, meşe ormanlarıyla kaplı derin vadiler ve yüksek yaylalar arasına kurulu dağlık bir yerleşimdir. Tarihsel kökleri Orta Çağ'a kadar uzanan ve geçmişte Kızıl Kilise adıyla anılan ilçe, Pülümür Çayı havzası ile Peri Çayı havzası arasında yükselen engebeli topografyasıyla dikkat çeker. Yüksek rakımlı zirveleri, kış aylarında yoğun kar örtüsü altına girerken bahar aylarında eriyen kar sularıyla beslenen güçlü derelere ve gür şelalelere hayat verir.\n\nİlçe, bozulmamış doğal alanlarının yanı sıra bölge kültüründe derin izler taşıyan manevi merkezleriyle öne çıkar. Yöredeki kayalık yükseltiler, asırlardır korunan kutsal ziyaretgâhlar ve doğayla bütünleşen geleneksel yaşam tarzı, Nazımiye'ye kendine has bir kimlik kazandırmıştır. Derin kanyon geçişleri, endemik bitki örtüsü ve yaban hayatı varlığı, doğa yürüyüşçüleri ve coğrafya meraklıları için sakin ve özgün bir keşif rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dereova Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine bağlı Dereova Köyü sınırlarında bulunan şelale, yaklaşık yirmi metre yükseklikteki dik kayalıklardan üç ayrı koldan dökülür. Halk arasında Gelin Pınarı olarak da anılan çağlayan, kış aylarında devasa buz sütunlarına bürünürken yazın serin mikro klimasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Dereova Selalesi Nazimiye Tunceli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Düzgün Baba Ziyaretgâhı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Nazımiye ilçe merkezine yaklaşık on beş kilometre mesafede yükselen iki bin metre rakımlı Düzgün Baba Dağı, bölgenin en bilinen inanç ve yürüyüş merkezidir. Dik patikalar aşılarak ulaşılan zirve alanı, geniş bir dağ panoraması ve kadim manevi geleneklerin izlerini barındırır.",
+      "gorsel_arama_terimi": "Duzgun Baba Dagi Nazimiye",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pülümür Çayı Vadisi Nazımiye Kesimi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin batı sınırları boyunca uzanan vadi, sarp kanyon duvarları, berrak akarsu yatakları ve yaşlı meşe ormanlarıyla bezeli doğal bir koridordur. Vadi tabanındaki sakin patikalar, doğa yürüyüşü ve fotoğraf çalışmaları için zengin bakı noktaları sağlar.",
+      "gorsel_arama_terimi": "Pulumur Cayi Vadisi Tunceli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Babuko",
+      "aciklama": "Sert hamurun fırınlanıp içinin oyulması, ardından ufalanan ekmek parçalarının tereyağı ve sarımsaklı süzme yoğurtla harmanlanmasıyla hazırlanan geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Zerefet",
+      "aciklama": "Közde veya fırında pişirilen kalın hamurun oyularak sıcak tereyağı ve ayran karışımıyla doyurulduğu, özel günlerde paylaşılan köklü bir lezzettir."
+    },
+    {
+      "ad": "Gulik Kavurması",
+      "aciklama": "İlkbaharda yüksek yaylalardan toplanan yabani çiriş otunun tereyağında soğan veya yumurta ile sotelenmesiyle yapılan mevsimlik şifalı bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının kardan temizlendiği, akarsuların ve şelalenin en coşkulu aktığı mayıs ile eylül ayları arası ziyaret için en elverişli dönemdir.",
+    "ulasim_notu": "Tunceli merkezden kalkan minibüslerle veya özel araçla dağlık ve virajlı asfalt güzergâh izlenerek ilçeye yaklaşık kırk beş dakikada varılır.",
+    "kulturel_ipucu": "Dağ ve ziyaret alanlarında doğaya saygı göstermek, bölge insanının kutsal kabul ettiği mekânlardaki geleneksel sessizlik kurallarına uymak esastır."
+  },
+  "gorsel_arama_terimleri": [
+    "Dereova Selalesi Nazimiye Tunceli",
+    "Duzgun Baba Dagi Nazimiye",
+    "Pulumur Vadisi Tunceli manzarasi"
+  ]
+}

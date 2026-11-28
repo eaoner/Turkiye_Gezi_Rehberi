@@ -1,0 +1,56 @@
+{
+  "plaka": "62",
+  "il_adi": "Tunceli",
+  "ilce_adi": "Hozat",
+  "ilce_slug": "hozat",
+  "ilce_qid": "Q116947438",
+  "spot": "Munzur Dağları'nın güney yamaçlarında kadim inanç durakları, kanyon tabiatı ve zengin kültürel belleğiyle öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Hozat, Tunceli'nin batı kesiminde sarp dağ sıraları ile meşe ormanlarının kesiştiği yüksek platolarda kuruludur. Tarih boyunca farklı medeniyetlerin geçiş güzergâhında yer alan ilçe, Osmanlı döneminde Dersim Sancağı'nın idari merkezliğini üstlenmiş, bu sayede hem sivil mimarisi hem de idari yapılarıyla köklü bir geçmiş biriktirmiştir. Dağlık arazi yapısını yaran derin vadiler ve gür dereler, yerleşimin coğrafi karakterini belirler.\n\nİlçe kültürel dokusuyla da Doğu Anadolu'nun özgün inanç ve ocak merkezlerinden biridir. Yüzyıllardır korunan Sarı Saltuk Türbesi ve kadim derviş ocakları, bölgenin manevi coğrafyasını şekillendirir. İlkbahar ve yaz aylarında canlanan yaylaları, yabani flora çeşitliliği ve geleneksel köy mimarisiyle Hozat, tarih ile doğanın iç içe geçtiği sakin bir rota niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sarı Saltuk Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hozat ilçe merkezine bağlı Sarı Saltuk köyü sınırlarında, bölgenin saygın inanç önderlerinden Sarı Saltuk anısına inşa edilmiş önemli bir inanç ve ziyaret merkezidir.",
+      "gorsel_arama_terimi": "Sarı Saltuk Türbesi Hozat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ergen Kilisesi (Yukarı Ağzunik)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geçmiş dönem taş işçiliğini ve mimari zarafetini yansıtan Ergen Kilisesi, ilçenin köklü çok kültürlü geçmişinden günümüze ulaşan önemli bir anıtsal mirastır.",
+      "gorsel_arama_terimi": "Ergen Kilisesi Hozat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tahar Vadisi ve Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hozat topraklarından süzülen akarsuların biçimlendirdiği derin kanyon, dik kaya yamaçları, zengin bitki örtüsü ve yürüyüş rotalarıyla dikkat çeken doğal bir alandır.",
+      "gorsel_arama_terimi": "Tahar Vadisi Tunceli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Babuko",
+      "aciklama": "Sert hamurun fırında pişirilip içinin oyulması, ardından sarmısaklı ayran ve kızgın tereyağı ile harmanlanmasıyla hazırlanan geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Zerefet",
+      "aciklama": "Hamurun özenle pişirilip tereyağı ve süzme yoğurtla buluşturulduğu, özel sofralarda ikram edilen kadim bir hamur aşıdır."
+    },
+    {
+      "ad": "Gulik Çorbası ve Yemeği",
+      "aciklama": "İlkbaharda yüksek yaylalardan toplanan yabani çiriş otunun (gulik) bulgur ve tereyağı ile pişirilmesiyle yapılan yöresel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının ulaşıma elverişli olduğu, yaylaların yeşerdiği mayıs ile ekim ayları arasındaki dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Tunceli il merkezinden batı yönüne ayrılan virajlı dağ asfaltı üzerinden yaklaşık bir saatlik kara yolu sürüşüyle ulaşılır.",
+    "kulturel_ipucu": "İnanç merkezleri ve ocaklar ziyaret edilirken yerel geleneklere ve çevreye saygı gösterilmesi köklü bir nezaket kuralıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sarı Saltuk Türbesi Hozat",
+    "Ergen Kilisesi Hozat",
+    "Tahar Vadisi Tunceli"
+  ]
+}

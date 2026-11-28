@@ -1,0 +1,84 @@
+{
+  "plaka": "62",
+  "il_adi": "Tunceli",
+  "il_slug": "tunceli",
+  "il_qid": "Q620742",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Munzur'un Berrak Suları ve Kadim Dağların Mirası",
+  "kapak_alt_baslik": "Sarp kanyonlar, endemik vadiler, ada kalesi ve derin köklere sahip anıtsal kültürel miras",
+  "kapak_gorsel_sorgulari": [
+    "Munzur Vadisi Milli Parkı",
+    "Pertek Kalesi Keban",
+    "Munzur Gözeleri Ovacık",
+    "Pülümür Ağlayan Kayalar"
+  ],
+  "editoryal_giris": "Munzur ve Pülümür nehirlerinin derin dağ kanyonları arasından süzülerek Keban Baraj Gölü havzasına ulaştığı Tunceli, coğrafi yapısının sunduğu zengin biyolojik çeşitlilik ve korunmuş doğasıyla öne çıkar. Yüksek rakımlı Mercan ve Munzur dağlarının çevrelediği vadi tabanları, buzul gölleri, meşe ormanları ve kireç taşı kaya oluşumları kentin özgün jeolojik peyzajını belirler.\n\nUrartulardan Mengüceklilere, Akkoyunlulardan Osmanlılara uzanan tarihsel süreç; sarp kayalıklar üzerine kurulu savunma kaleleri, taş köprüler, kaya odaları ve ocak geleneğine dayalı kutsal mekanlarla somutlaşır. Keban Baraj Gölü suları üzerinde tek başına yükselen ada kalesi, kanyonları aşan asırlık yolları ve doğayla iç içe süregelen yaşam kültürü, bölgeye özgü derinlikli bir kimlik kazandırır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Sarp dağ sıraları, derin vadi kanyonları ve zengin su havzalarıyla kaplı arazide sert karasal iklim egemendir; kışlar uzun ve karlı, yazlar vadi tabanlarında kurak geçer.",
+    "en_iyi_mevsim": "Dağ sularının coştuğu, yaylaların yeşerdiği mayıs ve haziran ayları ile vadilerde sararan yaprakların serinlikle buluştuğu eylül ve ekim ayları.",
+    "ulasim_mantigi": "İl merkezine karayolu ile Elazığ ve Erzincan üzerinden ulaşılır; Keban Baraj Gölü üzerinden Pertek feribotu ile bağlantı sağlanırken dağ yolları vadileri birbirine bağlar.",
+    "one_cikan_kimlik": [
+      "Munzur Vadisi Ekosistemi",
+      "Keban Baraj Gölü ve Pertek Ada Kalesi",
+      "Kaya Mimarisi ve Tarihi Köprüler",
+      "Alevilik Kültürü ve Ocak Geleneği"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Vadi Tabanından Ovacık Yaylalarına",
+      "duraklar": [
+        "Tunceli Müzesi",
+        "Munzur Vadisi Millî Parkı",
+        "Munzur Gözeleri"
+      ],
+      "aciklama": "Güne il merkezinde kentin arkeolojik ve etnografik birikimini barındıran Tunceli Müzesi ile başlayıp Munzur Suyu boyunca uzanan derin vadiyi takip ederek sarp kanyonlar arasından Ovacık ovasına ve kayalıklardan fışkıran karstik Munzur Gözeleri kaynağına ulaşılır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Keban Sularında Tarih ve Çemişgezek Kaya Yapıları",
+      "duraklar": [
+        "Pertek Kalesi",
+        "Sağman Camii",
+        "Tahar Köprüsü",
+        "Çemişgezek İn Delikleri"
+      ],
+      "aciklama": "Günün ilk bölümünde Keban Baraj Gölü adacığında yer alan Pertek Kalesi ve Sağman Köyü tarihi dokusu incelenir; ardından batıya yönelerek Tağar Çayı üzerindeki anıtsal Tahar Köprüsü ile kayalara oyulmuş çok katlı Çemişgezek İn Delikleri ziyaret edilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Pülümür Kanyonu ve Mazgirt Kalesi",
+      "duraklar": [
+        "Kutuderesi",
+        "Ağlayan Kayalar",
+        "Elti Hatun Türbesi",
+        "Bağın Kalesi"
+      ],
+      "aciklama": "Pülümür Vadisi boyunca devam eden yol hattında Kutuderesi ve yol kenarındaki sarp yamaçlardan sızan Ağlayan Kayalar oluşumu görülür; ardından Mazgirt yönüne geçilerek Elti Hatun Türbesi ve Peri Çayı kanyonundaki Bağın Kalesi kalıntıları keşfedilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Babuko",
+      "aciklama": "Fırında pişirilen sert hamurun içi oyularak hazırlanan, üzerine sarımsaklı süzme ayran ve kızdırılmış tereyağı dökülerek servis edilen geleneksel hamur aşı."
+    },
+    {
+      "ad": "Zerefet",
+      "aciklama": "Közde veya fırında pişirilen kete hamurunun ufalanıp ortasına eritilmiş tereyağı ve sarımsaklı süzme yoğurt eklenmesiyle yapılan köklü bir yöre yemeği."
+    },
+    {
+      "ad": "Gulik Otu Yemeği",
+      "aciklama": "İlkbaharda yüksek yaylalardan toplanan yabani çiriş otunun (gulik) soğan ve bulgur eşliğinde kavrulmasıyla hazırlanan mevsimsel lezzet."
+    },
+    {
+      "ad": "Ovacık Kuru Fasulyesi",
+      "aciklama": "Munzur Dağları eteklerinde doğal kaynak sularıyla sulanan topraklarda yetiştirilen, ince kabuklu ve çabuk pişen tescilli kuru fasulye."
+    },
+    {
+      "ad": "Şir",
+      "aciklama": "Mayasız hamur parçalarının pişirilip tereyağı ve ayran veya süt dökülerek hazırlandığı sade ve geleneksel bir kırsal lezzet."
+    }
+  ],
+  "editoryal_not": "Munzur Dağları eteklerinde doğanın ve kültürel dokunun korunması esastır; özellikle kanyon geçişlerinde ve dik vadilerde karayolu seyahatlerinde yol durumuna dikkat edilmelidir."
+}

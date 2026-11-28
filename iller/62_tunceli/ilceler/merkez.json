@@ -1,0 +1,63 @@
+{
+  "plaka": "62",
+  "il_adi": "Tunceli",
+  "ilce_adi": "Tunceli (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q202195",
+  "spot": "Munzur ve Pülümür çaylarının birleştiği vadide kurulan Tunceli Merkez, zengin etnografik mirası ve dağlık coğrafyasıyla öne çıkar.",
+  "genel_bakis": "Tunceli il merkezi, Munzur ve Pülümür çaylarının kesiştiği derin vadi tabanında, sarp dağ sıralarının çevrelediği bir coğrafyada yer alır. Tarihsel süreçte Dersim coğrafyasının idari ve kültürel merkezlerinden biri haline gelen yerleşim, doğal korunaklı yapısı ve zengin su kaynaklarıyla şekillenmiştir. Bölgenin geçmişi Urartulardan Selçuklulara ve Osmanlı dönemine kadar uzanan çok katmanlı bir kültürel birikimi barındırır.\n\nİlçe sınırları, Munzur Vadisi Millî Parkı'nın başlangıç noktasına ev sahipliği yapması ve kentsel belleği koruyan Tunceli Müzesi gibi anıtsal yapılarıyla dikkat çeker. Geleneksel inanç durakları, kanyon tabanlarını izleyen akarsu vadileri ve dağ ekosistemi, kenti Doğu Anadolu'nun özgün doğa ve kültür duraklarından biri kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tunceli Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "1930'lu yıllarda inşa edilen eski kışla binasının restore edilmesiyle kurulan müze, bölgenin arkeolojik ve etnografik geçmişine dair kapsamlı bir koleksiyon sunar. Yapı, taş mimarisi ve avlulu plan şemasıyla kentin en belirgin anıtsal simgesidir.",
+      "gorsel_arama_terimi": "Tunceli Müzesi binası",
+      "wikidata_qid": "Q109315359"
+    },
+    {
+      "ad": "Munzur Vadisi Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Merkez ilçe sınırlarından başlayıp kuzeybatıya uzanan millî park; sarp kanyonları, endemik meşe türleri, yaban hayatı ve dik kayalıkları yaran akarsu yatağıyla bölgenin başlıca doğal alanıdır.",
+      "gorsel_arama_terimi": "Munzur Vadisi Millî Parkı kanyon",
+      "wikidata_qid": "Q1953457"
+    },
+    {
+      "ad": "Kutudere Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Pülümür Çayı boyunca uzanan vadi, dik dağ yamaçları arasındaki kıvrımlı rotası, ardıç ve meşe örtüsü ile jeolojik kaya oluşumlarını içeren doğal seyir güzergahıdır.",
+      "gorsel_arama_terimi": "Kutudere Tunceli Pülümür Vadisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gola Çetu Parkı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Munzur ve Pülümür çaylarının birleştiği noktada yer alan alan, yöre halkı için manevi değeri olan bir ziyaretgah kimliği taşırken nehir kıyısı yürüyüş imkanı sağlar.",
+      "gorsel_arama_terimi": "Gola Çetu Tunceli Munzur Pülümür",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Babuko",
+      "aciklama": "Sert hamurun fırınlanıp içinin oyulması, ardından ufalanan ekmek parçalarının tereyağı ve sarmısaklı ayranla harmanlanmasıyla hazırlanan geleneksel hamur yemeği."
+    },
+    {
+      "ad": "Zerefet",
+      "aciklama": "Gevrek pişirilen hamur tabanının oyularak tereyağı, sarımsaklı süzme yoğurt veya ayran karışımıyla doldurulmasıyla yapılan yöresel yemek."
+    },
+    {
+      "ad": "Gulik Yemeği",
+      "aciklama": "İlkbahar aylarında yüksek dağ yamaçlarından toplanan çiriş benzeri yabani gulik otunun kavrularak veya bulgurla pişirilmesiyle yapılan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arası akarsu debisinin dengelendiği ve dağ florasının gözlemlenebildiği en uygun dönemdir.",
+    "ulasim_notu": "Elazığ veya Erzincan üzerinden kara yolu ile ulaşılabilir; vadi geçişlerinde virajlı dağ yolları bulunmaktadır.",
+    "kulturel_ipucu": "Bölgedeki su kaynakları ve ziyaretgahlar yöre kültüründe kutsal kabul edildiğinden doğal alanlara özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tunceli Müzesi",
+    "Munzur Vadisi Millî Parkı",
+    "Kutudere Tunceli"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "62",
+  "il_adi": "Tunceli",
+  "ilce_adi": "Pülümür",
+  "ilce_slug": "pulumur",
+  "ilce_qid": "Q116954254",
+  "spot": "Sarp dağ kütleleri arasından süzülen Pülümür Çayı, heybetli kanyonları, Ağlayan Kayalar doğal oluşumu ve köklü yayla kültürüyle öne çıkan dağlık bir coğrafya.",
+  "genel_bakis": "Tunceli'nin kuzeydoğusunda, Munzur ve Karagöl dağ sıralarının çevrelediği sarp bir vadide yer alan Pülümür, zengin su kaynakları ve dik kaya duvarlarıyla şekillenen karakteristik bir Doğu Anadolu ilçesidir. Erzincan ile Tunceli'yi birbirine bağlayan Pülümür Vadisi boyunca uzanan ilçe, binlerce yıllık yerleşim izlerini barındıran sarp kaleleri, anıtsal mezar taşları ve bozulmamış dağ ekosistemiyle bilinir. Zorlu kış şartlarının ardından gürleşen akarsular, ilkbahar aylarında coğrafyaya dinamik bir çehre kazandırır.\n\nİlçenin tarihsel serüveni Urartulardan Selçuklulara ve Osmanlılara kadar uzanan stratejik geçit konumuyla biçimlenmiştir. Geleneksel taş mimari örnekleri, zengin florası, endemik bitki örtüsü ve nesillerdir korunan yaylacılık pratikleri Pülümür'ün kültürel dokusunu oluşturur. Coğrafyanın sunduğu kekik, geven ve zengin nektar kaynakları sayesinde üretilen Pülümür balı ile yöreye has tulum peyniri, ilçenin kimliğini tamamlayan en belirgin unsurlar arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pülümür Vadisi ve Ağlayan Kayalar",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tunceli-Erzincan karayolu boyunca kıvrılarak uzanan sarp kanyon vadisidir. Yol kenarındaki dik kaya yüzeylerinden sızan kaynak sularının oluşturduğu Ağlayan Kayalar, özellikle ilkbahar ve kış aylarında etkileyici buz ve su saçakları meydana getirir.",
+      "gorsel_arama_terimi": "Pülümür Vadisi Ağlayan Kayalar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gelin Odaları ve Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Pülümür Çayı kıyısındaki sarp kalker kayalıklara oyulmuş Urartu dönemi kaya mezarları ve sığınak alanlarıdır. Basamaklarla inilen odalar ve gözetleme pencereleri, bölgenin kadim savunma ve mezar mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Pülümür Gelin Odaları kaya mezarları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Meydan Dağı ve Karagöl Gölleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Pülümür'ün yüksek rakımlı dağ kütleleri üzerinde yer alan buzul kökenli sirk gölleridir. Çevresindeki geniş alpin çayırlar ve karlı zirveler, yaz aylarında geleneksel yaylacılık faaliyetlerine ve doğa yürüyüşü rotalarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Pülümür Karagöl buzul gölü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bağırpaşa Dağı ve Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Üç bin metreyi aşan doruklarıyla bölgenin en yüksek noktalarından biri olan dağ kütlesidir. Zengin su gözenekleri, endemik dağ çiçekleri ve serin yayla havasıyla geleneksel hayvancılık rotalarının merkezinde yer alır.",
+      "gorsel_arama_terimi": "Bağırpaşa Dağı Pülümür",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pülümür Balı",
+      "aciklama": "Üç bin metreyi aşan dağ yamaçlarındaki geven ve kekik florasından elde edilen, keskin aromalı ve açık renkli saf yayla balıdır."
+    },
+    {
+      "ad": "Şir",
+      "aciklama": "Hamurun fırınlanıp lokma boyutunda doğranması, üzerine ezilmiş sarımsaklı süzme yoğurt ve kızdırılmış yayık tereyağı gezdirilmesiyle hazırlanan geleneksel yemektir."
+    },
+    {
+      "ad": "Gulik Kavurması",
+      "aciklama": "İlkbaharda karların erimesiyle yüksek yaylalardan toplanan yabani çiriş otunun (gulik) ince doğranıp tereyağında soğan ve yumurtayla kavrulmasıyla yapılır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının tamamen açıldığı, akarsuların gür aktığı ve yaylaların yeşillendiği haziran ile eylül ayları arası ziyaret için en uygun dönemdir.",
+    "ulasim_notu": "İlçe merkezi Tunceli-Erzincan D885 devlet yolu üzerindedir. Tunceli merkezden kalkan minibüslerle veya Erzincan bağlantılı karayoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağ keçileri ve yaban hayatı yöre halkı tarafından kutsal kabul edilir; vadide ve yaylalarda çevreye azami saygı gösterilmesi beklenir."
+  },
+  "gorsel_arama_terimleri": [
+    "Pülümür Vadisi",
+    "Ağlayan Kayalar Pülümür",
+    "Pülümür Çayı Tunceli",
+    "Pülümür Dağları"
+  ]
+}

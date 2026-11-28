@@ -1,0 +1,63 @@
+{
+  "plaka": "62",
+  "il_adi": "Tunceli",
+  "ilce_adi": "Mazgirt",
+  "ilce_slug": "mazgirt",
+  "ilce_qid": "Q116783840",
+  "spot": "Munzur ile Peri Çayı havzalarının kesişiminde yükselen Mazgirt; Urartu kaya kitabelerinden Akkoyunlu türbelerine uzanan kadim mirası ve şifalı kaplıcalarıyla öne çıkar.",
+  "genel_bakis": "Tunceli'nin güneydoğusunda, Munzur Dağları'nın engebeli uzantıları ile Peri Çayı Vadisi arasında yer alan Mazgirt, Doğu Anadolu'nun en köklü yerleşim alanlarından biridir. Tarihi Urartu Krallığı'na kadar uzanan ilçe; Med, Pers, Roma, Bizans, Selçuklu, Akkoyunlu ve Osmanlı dönemlerinin izlerini taşır. Sarp tepeler üzerine kurulu tarihi kalesi, kaya mezarları ve kitabeleriyle bölgenin askeri ve idari savunma zincirinde daima kilit bir rol oynamıştır.\n\nİlçe coğrafyası yüksek platolar, meşe ormanlarıyla kaplı derin vadiler ve zengin jeotermal su kaynakları ile şekillenmiştir. Özellikle Bağın Kalesi eteklerindeki termal kaynaklar ve Peri Çayı havzası, doğayla baş başa vakit geçirmek isteyen gezginlere sakin bir rota sunar. Akkoyunlu mimarisini yansıtan Elti Hatun Türbesi ve Çoban Baba Türbesi gibi anıtsal yapılar, Mazgirt'in köklü inanç ve kültür mirasını günümüze taşımaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mazgirt Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim dik bir kayalık tepe üzerinde yer alan kale, Urartu dönemine tarihlenen kaya basamakları, sarnıçlar ve sur kalıntılarıyla dikkat çeker. Çivi yazılı kitabelerin izlerini barındıran yapıdan tüm ilçe panoraması izlenebilir.",
+      "gorsel_arama_terimi": "Mazgirt Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Elti Hatun Camii ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Akkoyunlu hükümdarı Uzun Hasan'ın kız kardeşi Elti Hatun adına 13. yüzyılda inşa edilen külliye, kesme taş mimarisi ve sekizgen kasnaklı kubbe yapısıyla dönemin Anadolu Türk-İslam sanatını yansıtır.",
+      "gorsel_arama_terimi": "Elti Hatun Türbesi Mazgirt",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bağın Kalesi ve Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dedebağ köyü sınırlarında, Peri Çayı kıyısında yükselen Urartu yapımı sarp kale kalıntıları ile nehir yatağındaki doğal sıcak su kaynakları bir arada bulunur. Vadi peyzajı ve termal sular bölgenin en önemli uğrak noktasıdır.",
+      "gorsel_arama_terimi": "Bağın Kalesi Tunceli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çoban Baba Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mazgirt merkezinde yer alan ve kesme taştan inşa edilen türbe, Selçuklu kümbet mimarisi geleneğini sürdüren silindirik gövdesi ve konik külahıyla kentin simgesel inanç merkezleri arasında bulunur.",
+      "gorsel_arama_terimi": "Çoban Baba Türbesi Mazgirt",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Babuko",
+      "aciklama": "Sert fırınlanmış hamurun içi oyulduktan sonra ufalanarak tereyağı ve sarımsaklı süzme yoğurtla harmanlanan geleneksel bir fırın yemeğidir."
+    },
+    {
+      "ad": "Zerefet",
+      "aciklama": "Fırında pişirilen kalın hamur ekmeğinin içinin oyulup tereyağı ve ayran karışımıyla doyurulduğu yöresel bir hamur işidir."
+    },
+    {
+      "ad": "Gulik Kavurması",
+      "aciklama": "İlkbaharda Mazgirt dağlarından toplanan çiriş otu yapraklarının soğan ve tereyağında sotelenmesiyle hazırlanan şifalı bir kır lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; Peri Çayı havzasının yeşerdiği mayıs ve haziran dönemleri kanyon ve kale gezileri için en elverişli zamandır.",
+    "ulasim_notu": "Tunceli il merkezine yaklaşık 40 kilometre mesafededir; il merkezinden kalkan minibüslerle veya Elazığ güzergahı üzerinden asfalt karayolu ile ulaşılır.",
+    "kulturel_ipucu": "İlçedeki türbe ve ziyaretgâh alanlarında yerel inanç ritüellerine saygı gösterilmeli, sarp kale tırmanışlarında kaygan zemin için uygun yürüyüş ayakkabısı seçilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mazgirt Kalesi",
+    "Elti Hatun Türbesi Mazgirt",
+    "Bağın Kalesi Tunceli"
+  ]
+}

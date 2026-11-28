@@ -1,0 +1,56 @@
+{
+  "plaka": "62",
+  "il_adi": "Tunceli",
+  "ilce_adi": "Ovacık",
+  "ilce_slug": "ovacik",
+  "ilce_qid": "Q1848850",
+  "spot": "Munzur Dağları eteklerinde kurulu Ovacık, buzul gölleri, zengin su kaynakları ve kendine has vadi coğrafyasıyla bölgenin önemli yayla yerleşimlerindendir.",
+  "genel_bakis": "Munzur Dağları ile Mercan Sıradağları arasında geniş bir tektonik düzlükte yer alan Ovacık, deniz seviyesinden yaklaşık bin üç yüz metre yükseklikte kuruludur. Bölgenin can damarı olan Munzur Çayı'nın ana kaynaklarına ev sahipliği yapan ilçe, yüksek dağ zirveleri, derin vadiler ve kireç taşı kaya bloklarıyla çevrili kendine özgü bir dağ peyzajına sahiptir. Kış aylarında yoğun kar yağışı altında kalan ova, bahar aylarında karların erimesiyle birlikte gür akarsulara ve yeşeren zengin bir flora kuşağına kavuşur.\n\nİlçenin tarihsel ve kültürel dokusu, doğayla iç içe süregelen kırsal gelenekler ve yaylacılık faaliyetleri etrafında şekillenmiştir. Munzur Vadisi boyunca uzanan doğal alanlar, hem biyoçeşitlilik açısından önem taşır hem de yöre halkının doğaya atfettiği kadim saygı kültürünü yansıtır. Geleneksel tarımsal üretimin korunduğu ilçe düzlüğü, organik tarım alanları, sedir ve meşe ormanlarıyla bütünleşerek Doğu Anadolu'nun en karakteristik coğrafi havzalarından birini meydana getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Munzur Gözeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Munzur Dağları'nın eteklerindeki kalkerli kayalıklardan fışkıran çok sayıda karstik kaynak, Munzur Çayı'nın doğuş noktasını oluşturur. Şelaleler halinde dökülen soğuk su kaynakları, yörenin inanç ve doğa kültüründe önemli bir yere sahiptir.",
+      "gorsel_arama_terimi": "Munzur Gözeleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mercan Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Mercan Sıradağları boyunca uzanan vadi, sarp kanyon duvarları, buzul gölleri ve bakir dağ ekosistemiyle öne çıkar. Doğa yürüyüşü ve dağcılık rotaları barındıran saha, zengin yaban hayatına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Mercan Vadisi Ovacık",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırkmerdiven Şelaleleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Munzur Vadisi'nin üst kotlarında basamaklı kaya teraslarından dökülen şelaleler silsilesidir. Zorlu doğa yürüyüşü parkurlarıyla ulaşılan alan, dağ çayırları ve yüksek irtifa florasıyla çevrilidir.",
+      "gorsel_arama_terimi": "Kırkmerdiven Şelaleleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ovacık Kuru Fasulyesi",
+      "aciklama": "Yüksek rakımlı Ovacık Ovası'nda doğal kaynak sularıyla yetiştirilen, ince kabuklu ve çabuk pişen coğrafi işaretli bir bakliyattır."
+    },
+    {
+      "ad": "Babuko",
+      "aciklama": "Sert kıvamlı hamurun fırınlanıp içi oyulduktan sonra ufalanması, üzerine dövülmüş sarımsaklı ayran ve eritilmiş tereyağı dökülmesiyle hazırlanan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Gulik Yemeği",
+      "aciklama": "İlkbaharda Munzur yamaçlarından toplanan çiriş otunun kavrulup bulgur veya yumurta eklenerek pişirildiği yöresel bir ottur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve kaynakların en coşkulu dönemini görmek için haziran ile eylül ayları arasındaki dönem en uygun zamandır.",
+    "ulasim_notu": "Tunceli il merkezinden Munzur Vadisi karayolu takip edilerek yaklaşık bir saatlik araç yolculuğuyla ilçeye ulaşılır.",
+    "kulturel_ipucu": "Munzur Gözeleri yöre halkı için manevi bir ziyaretgah kabul edildiğinden alanda çevre temizliğine ve sessizliğe özen gösterilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Munzur Gözeleri",
+    "Munzur Vadisi Ovacik",
+    "Mercan Vadisi Tunceli"
+  ]
+}

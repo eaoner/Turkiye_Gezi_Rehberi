@@ -1,0 +1,64 @@
+{
+  "plaka": "62",
+  "il_adi": "Tunceli",
+  "ilce_adi": "Pertek",
+  "ilce_slug": "pertek",
+  "ilce_qid": "Q2540906",
+  "spot": "Keban Baraj Gölü sularıyla çevrili tarihi kalesi, taşınan Osmanlı anıtları ve feribot seferleriyle öne çıkan göl kıyısı ilçesi.",
+  "genel_bakis": "Pertek, Tunceli'nin güney sınırında, Keban Baraj Gölü kıyısında yer alan ve zengin geçmişi su havzasıyla bütünleşen tarihi bir yerleşimdir. Keban Barajı'nın inşasıyla birlikte eski ilçe merkezi ve Murat Nehri kıyısındaki kadim yerleşim su altında kalmış, ilçe bugünkü yamaç konumuna taşınmıştır. Eski Pertek'ten kurtarılan Çelebi Ali Camii ve Sungur Bey Camii gibi değerli Osmanlı yapıları taş taş sökülüp numaralandırılarak yeni ilçe merkezine başarıyla nakledilmiştir. Bu titiz koruma mühendisliği, ilçenin tarihsel sürekliliğini günümüze taşımıştır.\n\nİlçenin en belirgin simgesi, baraj sularının yükselmesiyle ada haline gelen yalçın bir kayalık üzerindeki Pertek Kalesi'dir. Elazığ ile Tunceli arasındaki ulaşımı sağlayan düzenli feribot seferleri, yolculara göl üzerinde kaleyi ve dağ silsilelerini izleme imkânı sunar. Yamaçlara yayılan badem ve dut ağaçları, kıyı şeridindeki rekreasyon alanları ve sakin coğrafyasıyla Pertek, Doğu Anadolu'nun suyla harmanlanan özgün duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pertek Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Keban Baraj Gölü suları altında kalmaktan sarp bir tepe üzerinde yer alması sayesinde kurtulan ve göl ortasında bir ada kalesine dönüşen tarihi savunma yapısı. Mengücekliler ve Selçuklular döneminde onarılan kale, feribot yolculuğunda sunduğu silüetle dikkat çeker.",
+      "gorsel_arama_terimi": "Pertek Kalesi",
+      "wikidata_qid": "Q12811364"
+    },
+    {
+      "ad": "Sungur Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "16. yüzyıl Osmanlı döneminde inşa edilen, Keban Barajı su toplama sahasında kalmaması için bloklar halinde sökülerek bugünkü yerine taşınan kesme taş işçilikli tarihi cami. Mukarnaslı taçkapısı ve geometrik süslemeleriyle dikkat çeker.",
+      "gorsel_arama_terimi": "Sungur Bey Camii Pertek",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çelebi Ali Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eski Pertek yerleşiminde 16. yüzyılda inşa edilen ve baraj sularının yükselmesi öncesinde yeni yerleşim yerine taşınarak korunan bir diğer önemli Osmanlı eseri. Selçuklu ve erken Osmanlı mimari çizgilerini yansıtan taçkapısıyla bilinir.",
+      "gorsel_arama_terimi": "Celebi Ali Camii Pertek",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sağman Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Pertek'in Sağman köyünde sarp kayalık bir sırt üzerine kurulu, 16. yüzyıldan kalan cami, türbe ve çeşmeden oluşan tarihi külliye. Kesme taştan zarif minaresi ve vadiye hâkim manzarasıyla bölgenin dikkat çekici mirasları arasındadır.",
+      "gorsel_arama_terimi": "Sagman Camii Pertek",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Babuko",
+      "aciklama": "Fırında pişirilen kalın hamurun içinin oyulup ufalanması, ardından sarımsaklı süzme ayran ve kızgın tereyağı dökülerek servis edilmesiyle hazırlanan geleneksel hamur aşı."
+    },
+    {
+      "ad": "Şir",
+      "aciklama": "Közde ya da fırında pişirilen mayasız sert hamurun dilimlenip üzerine bol sarımsaklı ayran ve eritilmiş tereyağı gezdirilmesiyle yapılan yöresel lezzet."
+    },
+    {
+      "ad": "Pertek Dutu ve Pekmezi",
+      "aciklama": "Göl kıyısındaki ılıman mikroklimalı bahçelerde yetişen dutlardan geleneksel yöntemlerle kaynatılarak elde edilen katkısız doğal pekmez."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası; baraj gölü çevresindeki hava koşullarının yumuşak, feribot geçişlerinin ve çevre gezilerinin en keyifli olduğu dönemdir.",
+    "ulasim_notu": "Elazığ yönünden Keban Baraj Gölü üzerinden kalkan düzenli feribot seferleriyle veya Tunceli il merkezinden karayolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Baraj gölünden taşınarak kurtarılan tarihi camilerin mimari kitabeleri ve taş işçiliği, bölgenin zengin geçmişine dair önemli ipuçları sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Pertek Kalesi",
+    "Sungur Bey Camii Pertek",
+    "Pertek feribot Keban Baraji",
+    "Sagman Kalesi Camii"
+  ]
+}

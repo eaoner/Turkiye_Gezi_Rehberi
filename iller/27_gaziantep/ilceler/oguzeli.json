@@ -1,0 +1,63 @@
+{
+  "plaka": "27",
+  "il_adi": "Gaziantep",
+  "ilce_adi": "Oğuzeli",
+  "ilce_slug": "oguzeli",
+  "ilce_qid": "Q1022230",
+  "spot": "Afrin Çayı kıyısında bereketli toprakları, nar bahçeleri, el sanatı yemeniciliği ve köklü kırsal mimarisiyle öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Gaziantep kent merkezinin güneydoğusunda yer alan Oğuzeli, verimli Barak Ovası ile Afrin Çayı Vadisi'nin kesişim noktasında konumlanır. Antik Çağ'dan itibaren tarımsal üretimin ve ticaret yollarının kesiştiği ilçe, tarihsel süreçte Hitit, Roma, Bizans ve Osmanlı medeniyetlerinin izlerini barındıran zengin bir kırsal mirasa ev sahipliği yapar. Fırat havzasına uzanan coğrafi yapısı, ilçeye karakteristik bir Güneydoğu Anadolu kültürel kimliği kazandırmıştır.\n\nİlçe genelinde geleneksel zanaat kolları arasında yer alan yemenicilik, deri işlemeciliği ve dokuma kültürü asırlardır korunarak yaşatılmaktadır. Akarsu boyundaki geniş nar bahçeleri ve fıstıklıklar ilçenin tarımsal omurgasını oluştururken, kırsal mahallelerdeki kerpiç ve kesme taş mimari doku bölgenin geçmişteki yerleşim kültürünü günümüze taşır. Oğuzeli, dingin doğası ve zanaat mirasıyla kentin özgün kültür duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karpuzatan Mesire Alanı ve Kaynak Çıkışı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Afrin Çayı'nı besleyen doğal su kaynaklarının yüzeye çıktığı alan, gür söğüt ağaçları ve yeşil dokusuyla ilçenin en önemli dinlenme noktasıdır. Su debisinin yüksek olduğu kaynak çevresi, geleneksel su değirmenleri kalıntıları ve tabiatıyla öne çıkar.",
+      "gorsel_arama_terimi": "Oğuzeli Karpuzatan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Geleneksel Oğuzeli Yemeni Atölyeleri",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçede usta-çırak ilişkisiyle yüzyıllardır sürdürülen yemenicilik zanaatının icra edildiği tarihi çarşı atölyeleridir. Doğal manda, sığır ve keçi derisinden el dikimiyle üretilen geleneksel ayakkabılar ilçenin en önemli somut olmayan kültürel mirasıdır.",
+      "gorsel_arama_terimi": "Oğuzeli yemeni üretimi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Afrin Çayı Vadisi ve Tarihi Köprü Kalıntıları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Oğuzeli topraklarından geçerek güneye uzanan Afrin Çayı boyunca uzanan vadi tabanı, nar bahçeleri ve tarihi su bentleri kalıntılarıyla görsel bir peyzaj sunar. Kırsal yürüyüş rotaları ve nehir ekosistemi açısından dikkat çekicidir.",
+      "gorsel_arama_terimi": "Afrin Çayı Oğuzeli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tilbeşar Höyüğü ve Kalesi Çevresi",
+      "kategori": "Antik Kent",
+      "aciklama": "Tunç Çağı'ndan Orta Çağ'a kadar kesintisiz yerleşim gören devasa höyük ve eteklerindeki Haçlı Seferleri dönemine ait kale kalıntıları, bölgenin kadim jeopolitik önemini sergileyen arkeolojik sit alanıdır.",
+      "gorsel_arama_terimi": "Tilbeshar höyüğü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Oğuzeli Narı ve Nar Ekşisi",
+      "aciklama": "İlçenin mikroklimasında yetişen ince kabuklu, sulu ve mayhoş nar tanelerinden geleneksel odun ateşinde koyulaştırılarak hazırlanan katkısız doğal nar ekşisi."
+    },
+    {
+      "ad": "Oğuzeli Kurutmalıkları",
+      "aciklama": "Yaz aylarında oyularak iplere dizilen ve kuru yaz sıcağında kurutulan dolmalık patlıcan, biber ve kabaklar; kışlık dolma yemeklerinin vazgeçilmez temelidir."
+    },
+    {
+      "ad": "Barak Tavası",
+      "aciklama": "Koyun eti, sarımsak, taze biber ve domatesin baharatlarla harmanlanarak taş fırınlarda tepsi içinde ağır ağır pişirilmesiyle yapılan yöresel fırın yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ile nar hasadı ve kurutmalık mevsimi olan sonbahar ayları (eylül-ekim) ziyaret için en elverişli dönemdir.",
+    "ulasim_notu": "Gaziantep Havalimanı ilçeye oldukça yakındır; il merkezinden ve çevre ilçelerden kalkan minibüs ve karayolu bağlantılarıyla rahatça ulaşılır.",
+    "kulturel_ipucu": "Haftalık kurulan ilçe pazarında köylülerin getirdiği taze nar ekşisi, kurutmalık sebzeler ve el işi yemeni ustalarının üretim süreçleri yerinde gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Oğuzeli Karpuzatan",
+    "Tilbeşar",
+    "Afrin Çayı Gaziantep"
+  ]
+}

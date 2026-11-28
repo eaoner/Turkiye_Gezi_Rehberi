@@ -1,0 +1,57 @@
+{
+  "plaka": "27",
+  "il_adi": "Gaziantep",
+  "ilce_adi": "Nizip",
+  "ilce_slug": "nizip",
+  "ilce_qid": "Q13899160",
+  "spot": "Fırat Nehri kıyısında yükselen Zeugma Antik Kenti ve köklü zeytincilik geleneğiyle Mezopotamya kapısı Nizip.",
+  "genel_bakis": "Nizip, Güneydoğu Anadolu Bölgesi'nde Gaziantep platosunun doğusunda, Fırat Nehri havzasının verimli toprakları üzerinde konumlanır. Tarih boyunca Mezopotamya ile Akdeniz arasındaki ticaret ve askeri intikal yollarının kilit geçiş noktası olan ilçe, köklü geçmişiyle öne çıkar. Roma İmparatorluğu'nun doğu sınırındaki en güçlü garnizonlarından olan ve Fırat kıyısında kurulan Zeugma Antik Kenti, ilçenin tarihi kimliğinin merkezinde yer alır. Verimli alüvyal araziler ve Fırat'ın sunduğu su kaynakları, bölgenin bin yıllar boyunca kesintisiz bir yerleşim sahası olmasını sağlamıştır.\n\nİlçenin coğrafi peyzajı, geniş zeytinlikler, fıstık bahçeleri ve Fırat Nehri kıyısındaki dik kireçtaşı yamaçlarla şekillenir. Nizip, Güneydoğu Anadolu'nun en önemli zeytin ve zeytinyağı üretim merkezlerinden biridir; bölgede geleneksel sabun imalatı ve tarıma dayalı kırsal üretim kültürü günümüzde de canlılığını korur. Belkıs köyü sırtlarında yer alan antik kalıntılar, kentin tarihi su mimarisi ve Fırat Vadisi'nin sunduğu doğal hat, ilçeyi kültürel ve coğrafi açıdan bölgenin en dikkat çekici merkezlerinden biri kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zeugma Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Büyük İskender'in generallerinden Selevkos I Nikator tarafından Fırat kıyısında kurulan antik kent, Roma döneminde lejyon garnizonu ve ticaret merkezi olarak önem kazanmıştır. Belkıs köyü yamaçlarındaki mozaikli villaları, tiyatrosu ve koruma çatısı altındaki kalıntıları görülür.",
+      "gorsel_arama_terimi": "Zeugma Belkis Gaziantep",
+      "wikidata_qid": "Q197410"
+    },
+    {
+      "ad": "Fevkani Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Nizip merkezinde Şıhlar Mahallesi'nde yer alan tarihi bazilikal planlı taş kilise, 19. yüzyıl Osmanlı dönemi Hristiyan mimarisinin izlerini taşır. Kesme taştan inşa edilmiş yapı, uzun yıllar farklı amaçlarla kullanıldıktan sonra restore edilerek korunmuştur.",
+      "gorsel_arama_terimi": "Nizip Fevkani Kilisesi",
+      "wikidata_qid": "Q117322964"
+    },
+    {
+      "ad": "Belkıs Harabeleri ve Fırat Kıyısı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Fırat Nehri ve Birecik Baraj Gölü havzasına bakan Belkıs tepesi, antik nekropol alanları, kaya mezarları ve sarp kireçtaşı vadileri boyunca uzanan panoramik nehir manzarası sunar.",
+      "gorsel_arama_terimi": "Zeugma Firat Nehri manzarasi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Nizip Zeytinyağı",
+      "aciklama": "Nizip yağlık zeytinlerinden soğuk sıkım yöntemiyle elde edilen, kendine has meyvemsi aromaya ve düşük asit oranına sahip coğrafi işaretli zeytinyağı."
+    },
+    {
+      "ad": "Antep Fıstığı",
+      "aciklama": "İlçe genelindeki kireçli topraklarda yetiştirilen, yağ oranı dengeli ve yoğun aromalı geleneksel fıstık çeşitleri."
+    },
+    {
+      "ad": "Nizip Patlıcan Kebabı",
+      "aciklama": "Yörede yetişen taze patlıcanlar ile zırhta çekilmiş kuzu kıymasının şişe sırayla dizilerek odun ateşinde pişirilmesiyle hazırlanan kebap."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ile sonbahar dönemi (eylül-ekim), açık hava antik kent gezisi ve ılıman hava şartları için en uygun dönemdir.",
+    "ulasim_notu": "Gaziantep il merkezine yaklaşık 45 kilometre mesafede bulunan ilçeye D400 karayolu üzerinden minibüs ve otobüs seferleriyle düzenli olarak ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki tarihi çarşılarda geleneksel yöntemlerle üretilen katkısız Nizip zeytinyağı sabunlarını ve yerel baharatları inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Zeugma Belkis",
+    "Nizip Fevkani Kilisesi",
+    "Zeugma mosaics",
+    "Firat Nehri Zeugma"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "plaka": "27",
+  "il_adi": "Gaziantep",
+  "ilce_adi": "Şahinbey",
+  "ilce_slug": "sahinbey",
+  "ilce_qid": "Q2195037",
+  "spot": "Gaziantep'in kadim ticaret aksını, taş konaklarla bezeli tarihi mahallelerini ve geleneksel zanaat kollarını barındıran kültür merkezidir.",
+  "genel_bakis": "Gaziantep'in güney kesimini kapsayan Şahinbey, kentin köklü geçmişini ve geleneksel şehir dokusunu günümüze taşıyan ana merkez konumundadır. Tarihi İpek Yolu güzergahında yer alan ilçe; hanlar, bedestenler, camiler ve taş sokaklarla örülü geleneksel mahalleleriyle canlı bir ticaret ve zanaat odağı oluşturur. Bakırcılık, sedef kakmacılığı ve yemenicilik gibi asırlık el sanatları çarşılarda varlığını sürdürürken, kentin savunma belleği de sembol yapılarla korunmaktadır.\n\nİlçenin mimari karakteri, yerel kalker taşından inşa edilmiş avlulu evler ve kastel adı verilen tarihi su yapılarıyla şekillenmiştir. Bey Mahallesi gibi özgün yerleşim alanları dar sokakları ve anıtsal konaklarıyla öne çıkarken, ilçenin mutfak mirası da güneydoğu Anadolu'nun zengin yemek kültürünü en katıksız biçimiyle yansıtır. Şahinbey, hem anıtsal kültür durakları hem de yaşayan kentsel dokusuyla derinlikli bir gezi güzergahı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bakırcılar Çarşısı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yüzyıllardır çekiç seslerinin yankılandığı tarihi çarşı, geleneksel el dövmesi bakır işleme sanatının ve ahşap dükkan mimarisinin en canlı merkezidir.",
+      "gorsel_arama_terimi": "Gaziantep Bakırcılar Çarşısı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zincirli Bedesten",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "18. yüzyılda Hüseyin Paşa tarafından yaptırılan kapalı çarşı, tonozlu koridorları ve geleneksel el sanatları üreticileriyle kentin ticaret hafızasını yaşatır.",
+      "gorsel_arama_terimi": "Zincirli Bedesten Gaziantep",
+      "wikidata_qid": "Q85976527"
+    },
+    {
+      "ad": "Bey Mahallesi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Antep taş evlerinin, dar sokakların ve avlulu konakların korunduğu mahalle, kentin sivil mimarisini ve tarihi yaşam tarzını yansıtır.",
+      "gorsel_arama_terimi": "Bey Mahallesi Gaziantep",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pişirici Kasteli",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yeraltı su kanalları sistemiyle bağlantılı olarak Selçuklu döneminde inşa edilen kastel, yıkanma, dinlenme ve su temini işlevlerini bir arada sunan anıtsal bir su yapısıdır.",
+      "gorsel_arama_terimi": "Pişirici Kasteli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Beyran",
+      "aciklama": "Kuzu eti, iç yağı, pirinç ve sarımsak ile bakır sahanlarda yüksek ateşte pişirilen, acı ve ekşi dengesiyle öne çıkan geleneksel çorba."
+    },
+    {
+      "ad": "Yuvalama",
+      "aciklama": "Kıyma ve pirinçten yapılan ufak köftelerin nohut ve et suyu ile yoğurtlu sos içinde bir araya getirildiği bayram yemeği."
+    },
+    {
+      "ad": "Ali Nazik",
+      "aciklama": "Közlenmiş patlıcan ile sarımsaklı süzme yoğurdun harmanlanması ve üzerine tereyağlı kıyma ya da kuşbaşı et eklenmesiyle hazırlanan kebap türü."
+    },
+    {
+      "ad": "Katmer",
+      "aciklama": "İncecik açılan yufka içerisine taze Antep fıstığı, kaymak ve şeker serpilerek fırında gevrek hale getirilen geleneksel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman hava koşullarıyla tarihi sokakları ve açık hava çarşılarını yürüyerek gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İlçe merkezine şehirlerarası otobüs terminalinden veya havalimanından kalkan belediye otobüsleri ve hafif raylı sistem hatlarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Geleneksel el sanatları çarşılarında ustaların üretim süreçlerini yerinde izleyebilir, taş sokak dokusunu sabahın erken saatlerinde sakinlik içinde keşfedebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Bakırcılar Çarşısı Gaziantep",
+    "Zincirli Bedesten Gaziantep",
+    "Bey Mahallesi Gaziantep",
+    "Pişirici Kasteli"
+  ]
+}

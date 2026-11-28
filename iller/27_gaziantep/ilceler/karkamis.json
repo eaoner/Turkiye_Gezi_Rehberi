@@ -1,0 +1,56 @@
+{
+  "plaka": "27",
+  "il_adi": "Gaziantep",
+  "ilce_adi": "Karkamış",
+  "ilce_slug": "karkamis",
+  "ilce_qid": "Q1018531",
+  "spot": "Fırat Nehri'nin kıyısında, Geç Hitit döneminin görkemli başkenti Karkamış Antik Kenti'ne ev sahipliği yapan kadim sınır yerleşimi.",
+  "genel_bakis": "Karkamış, Gaziantep'in güneydoğusunda, Fırat Nehri'nin Suriye sınırını çizdiği bereketli topraklarda konumlanan köklü bir yerleşimdir. İlçe, adını Yakın Doğu arkeolojisinin en önemli merkezlerinden biri sayılan ve binlerce yıllık Geç Hitit, Asur ve Roma izlerini barındıran antik kentten alır. Coğrafi konumu itibarıyla Fırat havzasının tarımsal zenginliğini ve kadim ticaret yollarının kesişim noktasını temsil eden Karkamış, tarih boyunca stratejik bir savunma ve idare merkezi olmuştur.\n\nGünümüzde nehir kıyısındaki sulak alanları, fıstık bahçeleri ve sınır hattındaki sakin kentsel dokusuyla öne çıkan ilçe, bölgenin arkeolojik mirasını yakından tanımak isteyenler için önemli bir duraktır. Karkamış Arkeoparkı projesi kapsamında gün yüzüne çıkarılan anıtsal kabartmalar, saray kalıntıları ve savunma surları, Hitit medeniyetinin taş işçiliğindeki ustalığını gözler önüne sererken Fırat'ın sunduğu doğal peyzaj da bu tarihsel yolculuğa dingin bir fon oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karkamış Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Geç Hitit döneminin en kudretli krallık merkezlerinden biri olan ören yeri, Fırat Nehri kıyısında anıtsal surları, kabartmalı taş levhaları ve saray kalıntılarıyla Yakın Doğu arkeolojisinin en kıymetli hazinelerindendir.",
+      "gorsel_arama_terimi": "Karkamış Antik Kenti",
+      "wikidata_qid": "Q504446"
+    },
+    {
+      "ad": "Fırat Nehri Karkamış Kıyısı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin doğu sınırını çizen nehir yatağı, kıyı boyunca uzanan sazlıkları, sulak alan ekosistemi ve baraj gölü çevresindeki dingin peyzajıyla bölgenin ana yaşam damarıdır.",
+      "gorsel_arama_terimi": "Fırat Nehri Karkamış",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karkamış Tren İstasyonu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tarihi Bağdat Demiryolu hattının önemli duraklarından biri olan istasyon binası, dönemin taş işçiliğini ve demir yolu mühendisliği mirasını günümüze taşıyan sembolik bir yapıdır.",
+      "gorsel_arama_terimi": "Karkamış Tren İstasyonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Antep Fıstığı",
+      "aciklama": "Karkamış'ın Fırat kıyısındaki kireçli topraklarında yetişen, aroması ve yağ oranı yüksek tescilli ürün."
+    },
+    {
+      "ad": "Karkamış Tarhana Çorbası",
+      "aciklama": "Güneşte kurutulan yerel yoğurt ve buğday yarmasıyla pişirilen, nane ve tereyağı ile tatlandırılan geleneksel kış çorbası."
+    },
+    {
+      "ad": "Fırat Balığı Buğulama",
+      "aciklama": "Fırat Nehri'nden avlanan tatlı su balıklarının sarımsak, biber ve domates eşliğinde fırınlanmasıyla hazırlanan yöresel yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik kalıntıları ve açık arazileri rahat gezebilmek için ilkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları en elverişli dönemdir.",
+    "ulasim_notu": "Gaziantep il merkezine yaklaşık 75 kilometre mesafede yer alır; Nizip üzerinden veya D850 karayolu bağlantısıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Antik kent sınır hattında yer aldığından ziyaret öncesinde güncel yerel ziyaret düzenlemeleri hakkında bilgi edinilmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karkamış Antik Kenti",
+    "Karkamış Arkeopark",
+    "Fırat Nehri Karkamış"
+  ]
+}

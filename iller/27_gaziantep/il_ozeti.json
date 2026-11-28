@@ -1,0 +1,83 @@
+{
+  "plaka": "27",
+  "il_adi": "Gaziantep",
+  "il_slug": "gaziantep",
+  "il_qid": "Q483154",
+  "bolge": "Güneydoğu Anadolu",
+  "kapak_baslik": "Mozaiklerin, Taş Hanların ve Kadim Lezzetlerin Başkenti",
+  "kapak_alt_baslik": "İpek Yolu'nun bin yıllık ticaret hafızası, Zeugma'nın zarafeti ve Fırat kıyılarının kültürel mirası",
+  "kapak_gorsel_sorgulari": [
+    "Zeugma Mosaic Museum",
+    "Gaziantep Castle",
+    "Rumkale Gaziantep",
+    "Bakırcılar Çarşısı Gaziantep"
+  ],
+  "editoryal_giris": "Gaziantep, Mezopotamya ile Akdeniz havzasını birbirine bağlayan bereketli hilalin kilit noktasında, bin yıllardır kesintisiz süren kentsel yaşamıyla öne çıkar. Tarihi İpek Yolu üzerinde kurulan şehir dokusu; Dülük'ten Zeugma'ya, Yesemek'ten Karkamış'a uzanan derin arkeolojik katmanları, görkemli kalesi ve geleneksel zanaatların nabzını tutan hanlarıyla anıtsal bir açık hava belleğidir.\n\nFırat Nehri'nin bereket verdiği bu coğrafya, mimari ve arkeolojik zenginliğinin yanı sıra gastronomi kültürüyle de yaşayan bir mirasa sahiptir. Bey Mahallesi'nin kesme taş konakları, dar sokakları gölgeleyen kemerli geçitleri ve yüzyıllık çarşılarındaki bakır sesleri, kentin köklü zanaat ve üretim geleneğini günümüze taşır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Güneydoğu Anadolu Platosu'nun batısında yer alan ilde Akdeniz ile karasal iklim geçiş özellikleri görülür; yazlar sıcak ve kurak, kışlar serin geçer.",
+    "en_iyi_mevsim": "Kültür gezileri ve şehir yürüyüşleri için hava sıcaklıklarının ılıman seyrettiği nisan-mayıs ile eylül-kasım ayları uygundur.",
+    "ulasim_mantigi": "Havalimanı ve otoyol bağlantılarıyla bölgenin ulaşım merkezidir; tarihi merkezdeki anıtsal yapılar ve çarşılar yürüyerek gezilebilir.",
+    "one_cikan_kimlik": [
+      "Arkeolojik mozaik mirası",
+      "Geleneksel el zanaatları ve bakırcılık",
+      "Tarihi taş mimari ve yer altı kastelleri",
+      "Zengin gastronomi kültürü"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Geleneksel Çarşılar",
+      "duraklar": [
+        "Gaziantep Kalesi",
+        "Bakırcılar Çarşısı",
+        "Zincirli Bedesten",
+        "Bey Mahallesi"
+      ],
+      "aciklama": "Günün ilk bölümünde tepede yükselen kale ve çevresindeki tarihi sokaklar gezilir; ardından yüzyıllık bakırcı atölyeleri, kapalı bedestenler ve kesme taş konaklarıyla Bey Mahallesi yürüyerek keşfedilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Zeugma Mozaikleri ve Antik Dülük",
+      "duraklar": [
+        "Zeugma Mozaik Müzesi",
+        "Dülük Antik Kenti",
+        "Dülükbaba Tabiat Parkı"
+      ],
+      "aciklama": "Fırat kıyısından kurtarılan dünyaca ünlü Roma mozaiklerinin sergilendiği müze incelenir; öğleden sonra antik dönemin önemli inanç merkezlerinden Dülük ve çevresindeki tabiat parkı ziyaret edilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Fırat Kıyısı ve Rumkale Hattı",
+      "duraklar": [
+        "Rumkale",
+        "Zeugma Antik Kenti Ören Yeri",
+        "Nizip"
+      ],
+      "aciklama": "Fırat Nehri ile Merzimen Çayı'nın birleştiği sarp kayalıklar üzerindeki Rumkale ve baraj gölü kıyısında yer alan Zeugma Antik Kenti kalıntıları yerinde incelenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Gaziantep Baklavası",
+      "aciklama": "İnce açılmış yufkalar arasına yöreye özgü boz fıstık ve sade yağ konularak taş fırınlarda pişirilen tescilli tatlı."
+    },
+    {
+      "ad": "Beyran",
+      "aciklama": "Uzun süre haşlanan kuzu eti, pirinç, kemik suyu, sarımsak ve pul biberle sahanlarda harlı ateşte hazırlanan yöresel lezzet."
+    },
+    {
+      "ad": "Yuvalama",
+      "aciklama": "Pirinç unu ve kıymayla hazırlanan minik köftelerin nohut, kuzu eti ve süzme yoğurtlu sosla pişirildiği geleneksel bayram yemeği."
+    },
+    {
+      "ad": "Ali Nazik",
+      "aciklama": "Közlenmiş patlıcan ve süzme yoğurt harcının üzerine tereyağında kavrulmuş marine kuzu eti konularak servis edilen sıcak yemek."
+    },
+    {
+      "ad": "Katmer",
+      "aciklama": "İncecik hamur içerisine kaymak, toz şeker ve Antep fıstığı sarılarak fırınlanan geleneksel hamur tatlısı."
+    }
+  ],
+  "editoryal_not": "Gaziantep'in bin yıllık su dağıtım ağı olan livaslar ve yer altı kastelleri ile Yesemek Heykel Atölyesi, şehrin somut kültürel derinliğini anlamak için öne çıkan kritik duraklardır."
+}

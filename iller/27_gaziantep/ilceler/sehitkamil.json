@@ -1,0 +1,64 @@
+{
+  "plaka": "27",
+  "il_adi": "Gaziantep",
+  "ilce_adi": "Şehitkâmil",
+  "ilce_slug": "sehitkamil",
+  "ilce_qid": "Q388703",
+  "spot": "Dünyaca ünlü Zeugma Mozaik Müzesi ve kadim Dülük Antik Kenti'ne ev sahipliği yapan Şehitkâmil, Gaziantep'in köklü tarihini ve zengin mutfak kültürünü bir arada sunar.",
+  "genel_bakis": "Gaziantep'in iki merkez ilçesinden biri olan Şehitkâmil, köklü geçmişi ve zengin kültürel mirasıyla öne çıkar. İlçenin sınırları içerisinde yer alan Zeugma Mozaik Müzesi, Fırat Nehri kıyısındaki antik Zeugma kentinden kurtarılan Roma dönemi taban mozaiklerini barındırır. Roma sanatının seçkin örnekleri arasında sayılan Çingene Kızı mozaiği ve Mars heykeli gibi anıtsal eserler, bu koleksiyonun merkezinde bulunur. Müze, mozaik işçiliğinin ulaştığı teknik ve sanatsal derinliği günümüze taşır.\n\nİlçenin kuzeyinde konumlanan Dülük Antik Kenti ve çevresi, kesintisiz yerleşim izleriyle bölgenin en eski inanç ve ticaret merkezlerindendir. Dülükbaba Tepesi etrafındaki kaya mezarları ve Dülük Mitras Yeraltı Tapınağı, Geç Hitit ve Roma devirlerinin izlerini barındırır. Tarihi değerlerinin yanı sıra çam ormanlarıyla kaplı Dülük Tabiat Parkı, kentsel doku ile doğal yaşamı buluşturur. Yöresel mutfak kültürü, bakır işçiliği ve taş mimari unsurları ilçenin zengin kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zeugma Mozaik Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Antik Zeugma kentinden çıkarılan Roma dönemi mozaiklerinin sergilendiği dünyanın en önemli mozaik müzelerindendir. Çingene Kızı mozaiği ve bronz Mars heykeli gibi dünya çapında tanınan anıtsal eserlere ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Zeugma Mosaic Museum",
+      "wikidata_qid": "Q8069502"
+    },
+    {
+      "ad": "Dülük Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Geç Hitit, Hellenistik ve Roma dönemlerine uzanan köklü bir geçmişe sahip ören yeridir. Kayalara oyulmuş tapınakları, anıt mezarları ve taş ocaklarıyla antik dönemin önemli dini merkezlerinden biri olarak kabul edilir.",
+      "gorsel_arama_terimi": "Doliche Gaziantep",
+      "wikidata_qid": "Q1235650"
+    },
+    {
+      "ad": "Dülük Mitras Yeraltı Tapınağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Dülük Antik Kenti sınırlarında yer alan ve doğal kayalıkların oyulmasıyla inşa edilen tapınak, Doğu Akdeniz havzasındaki en büyük Mithras mabetleri arasında yer alır.",
+      "gorsel_arama_terimi": "Doliche Mithraeum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dülükbaba Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılçam ve karaçam ormanlarıyla kaplı geniş koruma alanı, kentin kuzeyinde temiz hava ve doğal yürüyüş parkurları sunar. Şehrin tarihi dokusuyla iç içe bir dinlenme ortamı sağlar.",
+      "gorsel_arama_terimi": "Dülükbaba Tabiat Parkı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Beyran",
+      "aciklama": "Kuzu eti, et suyu, pirinç, pul biber ve sarımsak ile bakır sahanlarda yüksek ateşte hazırlanan geleneksel bir sabah yemeğidir."
+    },
+    {
+      "ad": "Yuvalama",
+      "aciklama": "Pirinç ve kıymanın küçük taneler halinde yuvarlanıp nohut, kuşbaşı et ve süzme yoğurtlu sos ile pişirildiği bayram yemeğidir."
+    },
+    {
+      "ad": "Gaziantep Baklavası",
+      "aciklama": "İnce açılmış yufkalar arasına Antep fıstığı ve sade yağ serpiştirilerek taş fırınlarda pişirilen tescilli tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava arkeolojik alanlarını ve müzeleri gezmek için en elverişli dönemdir.",
+    "ulasim_notu": "Gaziantep şehir merkezinden tramvay, belediye otobüsleri ve minibüs hatlarıyla Zeugma Mozaik Müzesi ve Dülük bölgesine kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Zeugma Mozaik Müzesi'ndeki ışıklandırma detaylarını yakından görmek için sakin sabah saatleri tercih edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Zeugma Mosaic Museum",
+    "Zeugma mosaics",
+    "Doliche Gaziantep",
+    "Dülükbaba"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "plaka": "27",
+  "il_adi": "Gaziantep",
+  "ilce_adi": "Araban",
+  "ilce_slug": "araban",
+  "ilce_qid": "Q623678",
+  "spot": "Fırat Havzası'nın bereketli ovasında yükselen anıt mezarları ve Karasu kıyısındaki tarihi kale kalıntılarıyla öne çıkan kadim bir yerleşim.",
+  "genel_bakis": "Gaziantep'in kuzeydoğusunda yer alan Araban, Karasu Çayı ve Fırat Nehri'nin suladığı verimli Araban Ovası üzerinde kuruludur. Tarih boyunca Mezopotamya ile Anadolu yaylaları arasındaki geçiş yollarının kavşağında bulunan ilçe, Roma ve Orta Çağ dönemlerine ait anıtsal mezar yapılarıyla dikkat çeker. İlçenin geçmişi, bölgedeki höyük yerleşimleri ve askeri garnizon kalıntılarıyla binlerce yıl öncesine uzanır.\n\nİlçe coğrafyasında Elif, Hisar ve Hasanoğlu kırsalında yer alan Roma dönemi anıt mezarları, kesme taş mimarisi ve korunan sütunlarıyla bölgenin en özgün arkeolojik mirasları arasındadır. Tarımsal üretimde sarımsağı ile tanınan Araban, düzlük vadileri çevreleyen kireçtaşı tepeleri ve Fırat'a dökülen su kaynaklarıyla sakin bir keşif rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Elif Beldesi Anıt Mezarı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Elif Mahallesi'nde yer alan yapı, MS 2. veya 3. yüzyıl Roma dönemine tarihlenir. Kesme taş bloklardan inşa edilen anıt mezar, kemerli geçitleri ve korinth başlıklı sütun mimarisiyle ayakta kalan önemli antik kalıntılardandır.",
+      "gorsel_arama_terimi": "Araban Elif anıt mezarı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hisar Anıt Mezarı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hisar Mahallesi sınırlarında bulunan Roma dönemine ait anıtsal mezar, yüksek bir podyum üzerinde yükselen kesme taş sütunları ve beşik tonozlu mezar odasıyla Antik Çağ mimarisinin detaylarını yansıtır.",
+      "gorsel_arama_terimi": "Araban Hisar anıt mezarı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hasanoğlu Anıt Mezarı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hasanoğlu kırsalında yer alan anıt mezar, düzgün kesme taş işçiliği ve sütunlu revak düzeniyle bölgedeki diğer Roma anıt mezarlarıyla aynı mimari üslubu sergiler.",
+      "gorsel_arama_terimi": "Araban Hasanoğlu anıt mezarı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Araban Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki yüksek bir höyük üzerinde yükselen kale, Roma ve Orta Çağ dönemlerinde savunma ve gözetleme amacıyla kullanılmıştır. Günümüze sur kalıntıları ve temel izleri ulaşmıştır.",
+      "gorsel_arama_terimi": "Araban Kalesi Gaziantep",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Araban Sarımsağı",
+      "aciklama": "Coğrafi işaret tesciline sahip olan Araban sarımsağı, iri diş yapısı, belirgin aroması ve yüksek etken madde oranıyla yöre tarımının temel simgesidir."
+    },
+    {
+      "ad": "Antep Fıstıklı Firik Pilavı",
+      "aciklama": "Olgunlaşmadan önce tütsülenmiş buğdaydan elde edilen firik bulguru ile pişirilen, et suyu ve tereyağı aromalı geleneksel bir yöre pilavıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ova tabanındaki açık hava anıtlarını ve kalıntıları serin havada incelemek için en elverişli dönemdir.",
+    "ulasim_notu": "Gaziantep kent merkezine yaklaşık 65 kilometre mesafede bulunan ilçeye D850 karayolu üzerinden minibüs veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Roma dönemi anıt mezarları ilçeye bağlı farklı kırsal mahallelere dağılmış olduğundan rota planlamasını köy yollarını kapsayacak şekilde yapmak kolaylık sağlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Araban Elif anıt mezarı",
+    "Araban Hisar anıt mezarı",
+    "Araban Kalesi Gaziantep"
+  ]
+}

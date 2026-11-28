@@ -1,0 +1,64 @@
+{
+  "plaka": "27",
+  "il_adi": "Gaziantep",
+  "ilce_adi": "İslahiye",
+  "ilce_slug": "islahiye",
+  "ilce_qid": "Q4923745",
+  "spot": "Amanos Dağları'nın doğu eteklerinde uzanan İslahiye, UNESCO Geçici Miras Listesi'ndeki Yesemek Taş Ocağı ve binlerce yıllık höyükleriyle kadim bir taş işçiliği merkezidir.",
+  "genel_bakis": "Gaziantep'in batısında, Hatay ve Osmaniye sınır hattında konumlanan İslahiye, bereketli İslahiye Ovası ve Amanos Dağları'nın yükseltileri arasında stratejik bir geçit noktasıdır. Tarih boyunca Hitit, Asur, Roma ve Osmanlı medeniyetlerinin kesişim sahasında yer alan ilçe, zengin su kaynakları ve verimli topraklarıyla Neolitik çağlardan itibaren kesintisiz yerleşime sahne olmuştur.\n\nİlçenin en belirgin kültürel simgesi, Geç Hitit dönemine tarihlenen Yesemek Açık Hava Müzesi ve Heykel Atölyesi'dir. Açık havada yüzlerce heykel taslağının özgün konumunda sergilendiği bu merkez, Yakın Doğu'nun en büyük taş ocakları arasında sayılır. Bunun yanında Tilmen Höyük gibi anıtsal saray ve sur kalıntıları barındıran arkeolojik sahalar, ilçenin arkeolojik önemini pekiştirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yesemek Açık Hava Müzesi ve Heykel Atölyesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Geç Hitit döneminde kurulan ve yüzlerce sfenks, aslan ile dağ tanrısı kabartmasının yerinde görülebildiği açık hava atölyesidir. UNESCO Dünya Mirası Geçici Listesi'nde yer alan alan, antik taş işleme tekniklerinin safhalarını somut olarak belgeler.",
+      "gorsel_arama_terimi": "Yesemek Taş Ocağı ve Heykel Atölyesi",
+      "wikidata_qid": "Q1371569"
+    },
+    {
+      "ad": "Tilmen Höyük Arkeolojik Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "MÖ 2. binyıla tarihlenen anıtsal saray, sur duvarları ve tapınak kalıntılarıyla öne çıkan önemli bir ticaret ve idare merkezidir. Kazılarda açığa çıkarılan bazalt mimari doku ve taş döşeli yollar dönemin kent planlamasını yansıtır.",
+      "gorsel_arama_terimi": "Tilmen Höyük",
+      "wikidata_qid": "Q651167"
+    },
+    {
+      "ad": "Zincirli Höyük (Sam'al)",
+      "kategori": "Antik Kent",
+      "aciklama": "Demir Çağı'nda Sam'al Krallığı'nın başkenti olan yerleşim, çift sur duvarı ve anıtsal kapılarıyla bilinir. Bazalt kabartmalı ortostatları ve saray kalıntıları Geç Hitit ve Arami kültürünün bölgedeki izlerini sergiler.",
+      "gorsel_arama_terimi": "Zincirli Höyük Samal",
+      "wikidata_qid": "Q693351"
+    },
+    {
+      "ad": "Tahtaköprü Baraj Gölü Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karasu Çayı üzerinde kurulu barajın çevresi, su kuşlarının göç güzergâhında bulunan sulak alan ekosistemi ve doğa yürüyüşü rotalarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Tahtaköprü Barajı Gaziantep",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İslahiye Kırmızı Biberi",
+      "aciklama": "İslahiye Ovası'nın verimli topraklarında yetiştirilen, kendine has aroması ve parlak rengiyle bilinen kurutulmuş pul biberdir."
+    },
+    {
+      "ad": "Söğürme",
+      "aciklama": "Közlenmiş patlıcanların zırhtan geçirilip sarımsak, zeytinyağı ve yöre baharatlarıyla harmanlanmasıyla hazırlanan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Nohut Dürümü",
+      "aciklama": "Kemik suyuyla haşlanmış nohutların baharat, maydanoz ve sumaklı soğan eşliğinde tırnaklı pideye sarılmasıyla tüketilen pratik bir yöre lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları açık hava ören yerlerini ve höyükleri gezmek için iklim koşulları bakımından en elverişli dönemdir.",
+    "ulasim_notu": "Gaziantep il merkezine yaklaşık 90 kilometre mesafede yer alır; D825 karayolu üzerinden minibüs veya özel araçla ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Yesemek Açık Hava Müzesi'ndeki eserlerin detaylarını görebilmek için sabahın erken saatlerinde yatay gelen güneş ışığı tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yesemek Açık Hava Müzesi ve Heykel Atölyesi",
+    "Tilmen Höyük",
+    "Zincirli Höyük",
+    "Tahtaköprü Barajı"
+  ]
+}

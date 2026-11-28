@@ -1,0 +1,52 @@
+{
+  "plaka": "27",
+  "il_adi": "Gaziantep",
+  "ilce_adi": "Nurdağı",
+  "ilce_slug": "nurdagi",
+  "ilce_qid": "Q117195946",
+  "spot": "Amanos Dağları'nın eteklerinde, Akdeniz ile Güneydoğu Anadolu arasındaki tarihi geçit güzergâhında yükselen kaleleri ve köklü kültürel mirasıyla öne çıkan ilçe.",
+  "genel_bakis": "Gaziantep'in batı ucunda konumlanan Nurdağı, Amanos Dağları silsilesinin eteklerinde, tarih boyunca Kilikya ovasını Mezopotamya ve Suriye düzlüklerine bağlayan doğal ve stratejik bir geçit noktasıdır. İlçe coğrafyası, sarp dağ yamaçları ile verimli ova tabanının kesiştiği zengin bir topoğrafyaya sahiptir. Tarih boyunca Hitit, Roma, Bizans, Memlûk ve Osmanlı dönemlerinde önemli bir kervan ve ordu ikmal hattı üzerinde yer alması, bölgede gözetleme ve savunma amaçlı tahkimatların kurulmasını sağlamıştır.\n\nİlçenin en belirgin tarihi anıtı, sarp bir tepe üzerine inşa edilen Hurşit Kalesi ve çevresindeki antik kalıntılardır. Ayrıca Hz. Ukkaşe Türbesi, bölgenin manevi belleğinde yüzyıllardır korunan önemli bir inanç merkezidir. Tarımsal üretimin yoğun olduğu ova arazilerinde buğday, mısır ve biber yetiştiriciliği yapılırken, dağ yamaçları temiz havası ve zengin flora dokusuyla Akdeniz ve karasal iklim geçişinin izlerini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hazreti Ukkaşe Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Nurdağı ilçe merkezinin kuzeyinde, hâkim bir tepe üzerinde yer alan türbe, bölgenin en köklü ziyaret ve inanç merkezlerindendir. Çevresindeki meşe korusu ve seyir alanı, tarihi peyzajla iç içe bir atmosfer sunar.",
+      "gorsel_arama_terimi": "Hazreti Ukkase Turbesi Gaziantep",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hurşit Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Amanos eteklerinde stratejik geçit noktasını denetlemek üzere kurulan kale, kesme taş mimarisi ve sarp kayalık üzerindeki sur kalıntılarıyla bölgenin askeri tarihine ışık tutar.",
+      "gorsel_arama_terimi": "Hursit Kalesi Nurdagi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ökkeşiye Dağı Seyir Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçeyi ve çevre ovaları geniş bir açıdan gören dağ hattı, Akdeniz ile Güneydoğu Anadolu coğrafi geçişinin panoramasını sunan doğal bir gözlem noktasıdır.",
+      "gorsel_arama_terimi": "Nurdagi Amanos Daglari manzarasi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Nurdağı Kırmızı Biberi",
+      "aciklama": "İlçenin bereketli ovalarında yetiştirilen, kurutularak veya pul biber haline getirilerek tüketilen, kendine has aromaya ve yoğun renge sahip tescilli tarım ürünüdür."
+    },
+    {
+      "ad": "Tava Tiridi",
+      "aciklama": "Et suyu, tandır ekmeği ve yöresel baharatların harmanlanmasıyla hazırlanan, köklü geçmişe sahip doyurucu bir kış yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık ve açık arazilerin rahatça gezilebilmesi için ilkbahar ayları ile sonbaharın ılıman günleri en uygun zamandır.",
+    "ulasim_notu": "Gaziantep il merkezine yaklaşık 65 kilometre mesafede yer alır; D400 ve otoyol bağlantıları sayesinde karayoluyla kolayca ulaşılır.",
+    "kulturel_ipucu": "İlçe, zengin dokuma ve el işi geleneklerinin yanı sıra yerel hasat dönemlerinde kurulan pazar kültürüyle tanınır."
+  },
+  "gorsel_arama_terimleri": [
+    "Hazreti Ukkase Turbesi Gaziantep",
+    "Hursit Kalesi Nurdagi",
+    "Amanos Daglari Nurdagi Gaziantep"
+  ]
+}

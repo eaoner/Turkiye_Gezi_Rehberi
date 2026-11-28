@@ -1,0 +1,52 @@
+{
+  "plaka": "27",
+  "il_adi": "Gaziantep",
+  "ilce_adi": "Yavuzeli",
+  "ilce_slug": "yavuzeli",
+  "ilce_qid": "Q49110175",
+  "spot": "Fırat Nehri ile Merzimen Çayı'nın kesişiminde yer alan Yavuzeli, sarp kayalıklar üzerine kurulu görkemli Rumkale ve antik yerleşim izleriyle öne çıkan tarihi bir Güneydoğu durağıdır.",
+  "genel_bakis": "Gaziantep'in kuzeydoğusunda Fırat Havzası boyunca uzanan Yavuzeli, antik çağlardan itibaren stratejik bir geçiş ve savunma güzergâhı olmuştur. Eski adı Cingife olan ilçe, sarp kireçtaşı vadileri ve akarsu yataklarıyla şekillenen engebeli bir topoğrafyaya sahiptir. Tarih boyunca Hitit, Asur, Roma, Bizans, Memlük ve Osmanlı hâkimiyetinde kalan bölge, özellikle Fırat ile Merzimen Çayı'nın buluştuğu yüksek kayalık burnundaki tahkimatlarla bölgesel savunmanın merkezlerinden biri hâline gelmiştir.\n\nİlçe toprakları, Rumkale ve çevresindeki dik kanyon oluşumları sayesinde kültürel miras ile zengin vadi peyzajını bir arada sunar. Tarım ve bağcılığın geleneksel yaşamı belirlediği kırsal dokuda Antep fıstığı yetiştiriciliği öne çıkar. Baraj gölü sularının vadi tabanlarını çevrelemesiyle oluşan su yolu güzergâhı, bölgenin tarihi mimarisini ve dik kanyon yamaçlarını su seviyesinden inceleme olanağı sağlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Rumkale",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fırat Nehri ile Merzimen Çayı'nın birleştiği dik kayalık tepe üzerinde yükselen kale; Aziz Nerses Kilisesi, Barşavma Manastırı kalıntıları, su sarnıçları ve kayaya oyulmuş savunma hendekleriyle bölgenin en önemli anıtsal yapısıdır.",
+      "gorsel_arama_terimi": "Rumkale Gaziantep",
+      "wikidata_qid": "Q2175480"
+    },
+    {
+      "ad": "Merzimen Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yavuzeli düzlüklerinden doğarak derin kireçtaşı kanyonları arasından Fırat'a dökülen çay yatağı, dik yamaçları ve kıyı bitki örtüsüyle havzanın en belirgin doğal koridorunu oluşturur.",
+      "gorsel_arama_terimi": "Merzimen Cayi Yavuzeli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aziz Nerses Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Rumkale yarımadasının güney ucunda 12. yüzyılda inşa edilen yapı, Geç dönem Doğu Hristiyan mimarisinin ince taş işçiliğini ve tonozlu galeri kalıntılarını barındırır.",
+      "gorsel_arama_terimi": "Rumkale Aziz Nerses Kilisesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Antep Fıstığı",
+      "aciklama": "İlçenin kireçli yamaçlarında geleneksel kuru tarım yöntemleriyle yetiştirilen, yağ oranı yüksek ve aromatik kuruyemiş."
+    },
+    {
+      "ad": "Yavuzeli Bağ Pekmezi",
+      "aciklama": "Merzimen Vadisi bağlarından toplanan beyaz ve kırmızı üzümlerin taş havuzlarda ezilip odun ateşinde kaynatılmasıyla üretilen koyu kıvamlı geleneksel tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, kanyon tabanındaki yürüyüşler ve kale keşfi için hava sıcaklığının en uygun olduğu dönemdir.",
+    "ulasim_notu": "Gaziantep il merkezine yaklaşık 40 kilometre uzaklıkta bulunan ilçeye D850 karayolu üzerinden karayoluyla, Rumkale kesimine ise göl kıyısındaki teknelerle ulaşılır.",
+    "kulturel_ipucu": "Rumkale ve çevresindeki sarp kayalık arazide zemin eğimli ve kireçtaşı blokları kaygan olduğundan kaydırmaz tabanlı arazi ayakkabısı tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Rumkale Gaziantep",
+    "Rumkale aerial",
+    "Merzimen Cayi Rumkale"
+  ]
+}

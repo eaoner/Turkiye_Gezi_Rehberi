@@ -1,0 +1,64 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Salıpazarı",
+  "ilce_slug": "salipazari",
+  "ilce_qid": "Q2671116",
+  "spot": "Canik Dağları'nın eteklerinde gür şelaleleri, çivisiz ahşap camileri ve kadim kaya mezarlarıyla Karadeniz'in yeşil doğasını buluşturan ilçe.",
+  "genel_bakis": "Salıpazarı, Orta Karadeniz Bölgesi'nde Canik Dağları'nın kuzey yamaçları ile Çarşamba Ovası'nın kesişiminde yer alır. Terme Çayı'nın kollarından beslenen derin vadileri, fındık bahçeleri ve gürgen meşe ormanlarıyla kaplı engebeli arazisi ilçenin temel coğrafi karakterini belirler. Doğal su kaynaklarının bolluğu, sarp kanyonlar boyunca Karacaören ve Çağlayan gibi yüksek debili şelalelerin oluşmasını sağlamıştır.\n\nİlçenin yerleşim geçmişi Tunç Çağı'na ve antik dönemlere kadar uzanır. Bölgedeki kaya mezarları, runik alfabeli kaya kitabeleri ve geleneksel çantı tekniğiyle çivi kullanılmadan inşa edilmiş ahşap camiler, zengin bir kültürel sürekliliğin kanıtıdır. Tarım ve arıcılığın yaygın olduğu Salıpazarı, doğa yürüyüşü ve kültür rotalarını bir arada sunan dingin bir Karadeniz coğrafyasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karacaören Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine bağlı Karacaören sınırlarında yer alan şelale, sarp kayalık yamaçtan dökülen yüksek su debisi ve çevresindeki yoğun gürgen ile kayın ormanlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Karacaören Şelalesi Salıpazarı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çağlayan Şelaleleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çağlayan Deresi vadisi boyunca art arda basamaklanan takım şelaleler ve aşınmayla oluşan doğal dev kazanları, orman içi yürüyüş rotaları için elverişli bir zemin sunar.",
+      "gorsel_arama_terimi": "Çağlayan Şelalesi Salıpazarı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeşilköy Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Yeşilköy sınırlarında sarp kaya bloklarına oyulmuş mezar odaları ve çevresindeki kayalıklarda yer alan erken dönem damga ve kitabe izleri bölgenin arkeolojik önemini ortaya koyar.",
+      "gorsel_arama_terimi": "Yeşilköy Kaya Mezarları Salıpazarı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Albak Ahşap Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yeşilköy mevkisinde bulunan yapı, ahşap geçme tekniğiyle metal çivi kullanılmadan inşa edilmiş bölge mimarisinin özgün çantı geleneğini günümüze taşır.",
+      "gorsel_arama_terimi": "Albak Ahşap Camii Salıpazarı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Salıpazarı Kestane Balı",
+      "aciklama": "Canik Dağları eteklerindeki doğal kestane ormanlarından elde edilen, koyu rengi ve yoğun aromasıyla bilinen coğrafi tescilli bal."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, yörede yetiştirilen yerli mısır unundan hazırlanan geleneksel ekmek."
+    },
+    {
+      "ad": "Fasulye Turşusu Kavurması",
+      "aciklama": "Salamura taze fasulyelerin mısırözü yağı ve bol soğan eşliğinde tavada sotelenmesiyle hazırlanan yöreye has sıcak başlangıç."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları şelalelerin su debisinin yüksek olduğu ve orman yürüyüşleri için hava şartlarının en dengeli seyrettiği dönemdir.",
+    "ulasim_notu": "Samsun merkezden ve Çarşamba ilçesinden kara yolu ile ulaşım sağlanır. Vadi içi şelale yolları virajlı ve yer yer stabilize olduğundan dikkatli sürüş gerektirir.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında köylülerin getirdiği kestane balı, yerel fındık ve kurutulmuş dağ otları gibi yöresel ürünler incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karacaören Şelalesi Salıpazarı",
+    "Çağlayan Şelalesi Salıpazarı",
+    "Yeşilköy Kaya Mezarları Salıpazarı",
+    "Albak Ahşap Camii Salıpazarı"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Ondokuzmayıs",
+  "ilce_slug": "ondokuzmayis",
+  "ilce_qid": "Q10802916",
+  "spot": "Karadeniz kıyısında Kızılırmak Deltası'nın sulak alanları, zengin kuş varlığı ve verimli tarım topraklarıyla öne çıkan sahil ilçesi.",
+  "genel_bakis": "Ondokuzmayıs, Karadeniz kıyı şeridinde yer alan ve doğal peyzajını Kızılırmak Deltası'nın sulak alan sistemiyle bütünleştiren bir kıyı yerleşimidir. İlçe, geniş kumsalları, subasar orman kalıntıları ve tarıma elverişli kıyı ovasıyla dikkat çeker. Karadeniz sahil yolu güzergahında bulunması, bölgeyi Samsun merkez ile batı ilçeleri arasında doğal bir geçiş noktası haline getirir.\n\nİlçenin en belirleyici coğrafi değeri, uluslararası öneme sahip Kızılırmak Deltası Sulak Alanı'nın doğu uzantılarına ev sahipliği yapmasıdır. Yüzlerce kuş türünün göç ve üreme alanı olan kıyı gölleri ve sazlıklar, biyolojik çeşitlilik açısından korunması gereken hassas ekosistemler oluşturur. Kıyı boyunca uzanan kumsal hatları ve kırsal alanlardaki geleneksel yaşam kültürü, ilçenin sakin ve dengeli yapısını pekiştirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kızılırmak Deltası ve Kuş Cenneti (Doğu Sahası)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ramsar Sözleşmesi kapsamında koruma altında bulunan deltanın Ondokuzmayıs sınırlarında kalan göl ve sazlık alanları, zengin biyolojik çeşitliliğe ve göçmen kuş popülasyonlarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Kızılırmak Deltası Kuş Cenneti",
+      "wikidata_qid": "Q1819658"
+    },
+    {
+      "ad": "Yörükler Kıyısı ve Kumulları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş kıyı kordonu, kumul bitki örtüsü ve açık deniz manzarasıyla doğa yürüyüşleri ve kıyı gözlemleri için elverişli doğal bir sahil bandıdır.",
+      "gorsel_arama_terimi": "Yörükler Samsun sahili",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Nebiyan Yaylası ve Çam Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güney yükseltilerinde yer alan, serin havası, gürgen ve çam ormanlarıyla doğa yürüyüşü ve yayla peyzajı sunan doğal açık alan.",
+      "gorsel_arama_terimi": "Nebiyan Dağı Samsun",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Nokul",
+      "aciklama": "Mayalı hamurun ceviz, kuru üzüm ve kıyma gibi farklı iç harçlarla rulo halinde sarılıp fırınlanmasıyla hazırlanan geleneksel hamur işi."
+    },
+    {
+      "ad": "Fasulye Turşusu Kavurması",
+      "aciklama": "Salamura yeşil taze fasulye turşusunun soğan ve tereyağında hafifçe sotelenmesiyle yapılan bölgeye özgü bir sıcak lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları göçmen kuşların gözlemlenmesi, yaz ayları ise sahil yürüyüşleri için en uygun dönemdir.",
+    "ulasim_notu": "Samsun il merkezine yaklaşık otuz kilometre uzaklıkta olup Karadeniz sahil yolu ve düzenli minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Sulak alan ekosisteminde kuş gözlemi yaparken doğayı rahatsız etmeyecek mesafede kalmak ve dürbün kullanmak önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kızılırmak Deltası Kuş Cenneti",
+    "Nebiyan Ormanları Samsun"
+  ]
+}

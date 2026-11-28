@@ -1,0 +1,64 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Çarşamba",
+  "ilce_slug": "carsamba",
+  "ilce_qid": "Q49110417",
+  "spot": "Yeşilırmak'ın ikiye böldüğü bereketli delta ovasında yükselen Çarşamba, çivisiz ahşap mimarisi, zengin su ekosistemi ve köklü zanaat geleneğiyle Karadeniz'in kadim yerleşimlerinden biridir.",
+  "genel_bakis": "Orta Karadeniz kıyı şeridinde Yeşilırmak Nehri'nin taşıdığı alüvyonlarla şekillenen Çarşamba, Türkiye'nin en verimli tarım havzalarından biri olan Çarşamba Ovası'nın merkezinde konumlanır. İlçe merkezinin ortasından süzülen ırmak, yerleşimi doğu ve batı yakası olarak ikiye ayırırken kentin tarihsel ve sosyal dokusunun da ana omurgasını oluşturur. Neolitik çağlardan itibaren kesintisiz iskân gören bu verimli topraklar, tarih boyunca Hitit, Roma, Doğu Roma, Danişmentli, Selçuklu, Canik Beylikleri ve Osmanlı idaresinde önemli bir tarım ve ticaret kavşağı kimliğini korumuştur.\n\nİlçenin mimari mirasında ahşap işçiliği belirleyici rol oynar. Selçuklu döneminden günümüze ulaşan çivisiz ahşap camiler, çatkı ve kurtboğazı geçme teknikleriyle Anadolu Türk-İslam mimarisinin nadide örneklerini sunar. Güneyinde fındık bahçeleriyle kaplı dağ silsilesi, kuzeyinde ise Yeşilırmak'ın Karadeniz ile buluştuğu zengin delta lagünleri ve gölleriyle çevrili olan Çarşamba, zengin biyoçeşitliliği, kendine özgü el yapımı kundura ve kıvratma gibi somut olmayan kültürel değerleriyle öne çıkar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Göğceli Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyılda Selçuklu döneminde inşa edildiği bilinen yapı, tek bir çivi dahi kullanılmadan kurtboğazı geçme tekniğiyle yontulmuş kalın kalaslardan yapılmıştır. Deprem hareketlerine esneyerek direnç gösteren ahşap iskeleti, ahşap üzeri geleneksel boyama süslemeleri ve sekiz asırlık geçmişiyle Anadolu ahşap mimarlık mirasının en kıymetli anıtları arasında kabul edilir.",
+      "gorsel_arama_terimi": "Gogceli Camii Carsamba",
+      "wikidata_qid": "Q6073100"
+    },
+    {
+      "ad": "Tarihi Çarşamba Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yeşilırmak üzerine cumhuriyetin ilk yıllarında inşa edilen betonarme köprü, ilçenin Doğu Yaka ve Batı Yaka mahallelerini birbirine bağlar. Uzun yıllar araç trafiğine hizmet ettikten sonra yayalaştırılan köprü, Yeşilırmak boyunca uzanan yürüyüş yolları ve su silueti için kentin simgesel merkez noktasıdır.",
+      "gorsel_arama_terimi": "Carsamba Yesilirmak Koprusu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şeyh Habil Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yaycılar Köyü mevkisinde yer alan cami, Göğceli Camii gibi tamamen ahşap kütüklerin birbirine geçirilmesi yöntemiyle inşa edilmiş çivisiz çatkı camilerindendir. Karadeniz'in nemli iklimine asırlardır dayanan kestane ağacı kütükleri ve sade iç mekanı, yöredeki kırsal ahşap cami geleneğini gözler önüne serer.",
+      "gorsel_arama_terimi": "Seyh Habil Camii Carsamba",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Simenit Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yeşilırmak Deltası kıyı bölgesinde yer alan Simenit Gölü ve bağlı lagün sahası, sazlıkları, sucul bitki örtüsü ve göçmen kuş popülasyonuyla bölgenin en hassas sulak alan ekosistemlerinden biridir. Kıyı kordonları ile Karadeniz'den ayrılan göl, fauna gözlemleri ve sakin doğa yürüyüşleri için elverişli ortam sunar.",
+      "gorsel_arama_terimi": "Simenit Golu Carsamba",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çarşamba Pidesi",
+      "aciklama": "İnce açılmış yumuşak hamurun içine kavrulmuş kıyma veya yöresel peynir harcı konularak fırınlanan, pişirildikten sonra tereyağı ile yağlanan kapalı ve açık çeşitleriyle ünlü tescilli hamur işi."
+    },
+    {
+      "ad": "Çarşamba Kıvratması",
+      "aciklama": "İncecik açılan yufkaların içine dövülmüş yerli fındık ve şeker serpilip oklavaya büzülerek sarılmasıyla hazırlanan, kuru veya hafif şerbetli tüketilen geleneksel bayram tatlısı."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Bereketli delta ovasında yetiştirilen sarı ve beyaz mısır ununun su ve tuzla yoğrulup taş fırınlarda nar gibi kızartılmasıyla yapılan dolgun kıvamlı ekmek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbahar başı, hem delta tabiatındaki canlılığı ve ılık iklimi gözlemlemek hem de tarihi ahşap yapıları gezmek için en dengeli dönemdir.",
+    "ulasim_notu": "Samsun-Ordu Karadeniz sahil yolu güzergâhında yer alan ilçeye Samsun il merkezinden karayoluyla yaklaşık 35 dakikada düzenli dolmuş ve otobüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "İlçenin simgelerinden olan el işi Çarşamba kasketi ve arkasına basılarak giyilen yumurta topuk Çarşamba ayakkabısı zanaatı, ilçe merkezindeki tarihi çarşı atölyelerinde halen yaşatılmaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Gogceli Camii Carsamba",
+    "Carsamba Yesilirmak Koprusu",
+    "Simenit Golu",
+    "Seyh Habil Camii"
+  ]
+}

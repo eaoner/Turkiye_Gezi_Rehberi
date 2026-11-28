@@ -1,0 +1,52 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Yakakent",
+  "ilce_slug": "yakakent",
+  "ilce_qid": "Q1858384",
+  "spot": "Samsun'un batı ucunda Sinop sınırında yer alan Yakakent, Karadeniz boyunca uzanan kıyı bandı, balıkçılık kültürü ve yemyeşil yamaçlarıyla öne çıkan sakin bir sahil ilçesidir.",
+  "genel_bakis": "Samsun il merkezine yaklaşık seksen kilometre uzaklıkta bulunan Yakakent, kentin batı sınırında Karadeniz ile Küre Dağları silsilesinin doğu uzantıları arasında kuruludur. Tarih boyunca kıyı denizciliği ve balıkçılıkla anılan yerleşim, Çamgölü çevresindeki çam ormanlarının kıyı çizgisiyle buluştuğu sahil dokusuyla dikkat çeker.\n\nİlçe genelinde balıkçılık barınakları, kıyı boyunca uzanan yürüyüş güzergâhları ve iç kesimlerde yükselen ormanlık yaylalar doğal bir bütünlük sunar. Doğu ve batı doğrultusundaki sahil yolu üzerinden kolayca ulaşılan Yakakent, Karadeniz kıyı kültürünün gündelik yaşamla harmanlandığı dingin bir gezi rotası niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çamgölü Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Deniz kıyısına kadar inen çam ağaçları ve sahil koyunun birleştiği alan, yürüyüş ve doğa gözlemi için ilçenin en bilinen kıyı duraklarından biridir.",
+      "gorsel_arama_terimi": "Yakakent Çamgölü Samsun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yakakent Sahil Şeridi ve Balıkçı Barınağı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezinde Karadeniz boyunca uzanan kıyı kordonu ve balıkçı teknelerinin bağlandığı barınak, deniz kültürünü yakından tanıma ve gün batımını izleme olanağı sunar.",
+      "gorsel_arama_terimi": "Yakakent balıkçı barınağı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuzguncuk Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yakakent'in güneyinde yükselen orman içi yamaçlarda yer alan yayla, zengin Karadeniz bitki örtüsü ve serin hava akımlarıyla doğa yürüyüşleri için uygundur.",
+      "gorsel_arama_terimi": "Yakakent yaylası Samsun",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Taze Karadeniz Mezgit ve Kalkanı",
+      "aciklama": "İlçenin temel geçim kaynağı olan kıyı balıkçılığının sunduğu, mevsimine göre tavada veya ızgarada hazırlanan yerel deniz ürünleri."
+    },
+    {
+      "ad": "Nokul",
+      "aciklama": "Bölge mutfağında yaygın olarak hazırlanan, cevizli ve üzümlü harçla yoğrulmuş geleneksel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı aktiviteleri, sahil yürüyüşleri ve yayla rotaları için en elverişli zaman mayıs ile ekim ayları arasındaki dönemdir.",
+    "ulasim_notu": "Samsun-Sinop sahil kara yolu üzerinde konumlanan ilçeye Samsun il merkezinden kara yoluyla ve düzenli minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Sabahın erken saatlerinde balıkçı barınağındaki ağ temizleme ve tekne hareketliliğini gözlemlemek yerel kıyı yaşamını yakından yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Yakakent Samsun sahil",
+    "Çamgölü Yakakent",
+    "Yakakent balıkçı barınağı"
+  ]
+}

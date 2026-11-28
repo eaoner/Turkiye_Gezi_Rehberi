@@ -1,0 +1,64 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Bafra",
+  "ilce_slug": "bafra",
+  "ilce_qid": "Q49101057",
+  "spot": "Kızılırmak'ın Karadeniz'e döküldüğü verimli deltada binlerce yıllık höyükleri, kadim kaya mezarlarını ve zengin sulak alanları barındıran tarihi ilçe.",
+  "genel_bakis": "Bafra, Karadeniz Bölgesi'nin en geniş ve biyolojik açıdan en zengin sulak alan ekosistemlerinden biri olan Kızılırmak Deltası'nın kalbinde yer alır. Türkiye'nin en uzun akarsuyu olan Kızılırmak'ın taşıdığı alüvyonlarla şekillenen ova, binlerce yıldır kesintisiz tarımsal ve kentsel yaşama ev sahipliği yapmaktadır. İlçenin geçmişi, Erken Tunç Çağı'na kadar uzanan İkiztepe Höyüğü kazılarıyla aydınlanmakta; madencilik ve tekstil izleri bölgenin Anadolu arkeolojisindeki özgün yerini kanıtlamaktadır.\n\nHelenistik ve Roma dönemlerinde ticaret güzergâhı üzerinde stratejik bir kale yerleşimi olan Asarkale ve çevresindeki kaya mezarları, Bafra'nın kadim vadilerini süsleyen anıtsal izlerdir. İlçe merkezinde yer alan Çetinkaya Köprüsü ve geleneksel mimari doku, Osmanlı'dan Cumhuriyet'e uzanan imar faaliyetlerini yansıtır. Günümüzde kuş göç yolları üzerindeki konumu, verimli pirinç ve tütün tarlaları ve geleneksel fırın kültürüyle Bafra, zengin bir coğrafi kimlik sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kızılırmak Deltası Kuş Cenneti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak'ın denize kavuştuğu noktada oluşan lagünler, sazlıklar ve subasar ormanlarıyla yüzlerce kuş türünün üreme ve göç durağı olan uluslararası öneme sahip sulak alan ekosistemidir.",
+      "gorsel_arama_terimi": "Kızılırmak Deltası",
+      "wikidata_qid": "Q21888204"
+    },
+    {
+      "ad": "İkiztepe Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Erken Tunç Çağı ve Geç Kalkolitik döneme tarihlenen, Anadolu'da gelişmiş maden işleme teknikleri ve arkeolojik buluntularıyla tanınan çok katmanlı tarih öncesi yerleşim alanıdır.",
+      "gorsel_arama_terimi": "İkiztepe Höyüğü",
+      "wikidata_qid": "Q1626343"
+    },
+    {
+      "ad": "Asarkale ve Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kızılırmak Vadisi boyunca yükselen dik sarp kayalıklar üzerine Helenistik dönemde inşa edilmiş savunma kalesi ve kayaya oyulmuş anıtsal mezar odalarıdır.",
+      "gorsel_arama_terimi": "Bafra Asarkale",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Çetinkaya Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kızılırmak üzerine 1937 yılında inşa edilen, çok kemerli betonarme yapısıyla Cumhuriyet dönemi mühendislik mirasını simgeleyen ve yerel halk türkülerine konu olan tarihi köprüdür.",
+      "gorsel_arama_terimi": "Bafra Çetinkaya Köprüsü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bafra Pidesi",
+      "aciklama": "İnce açılmış çıtır mayalı hamurun dana kıyma ve soğan harcıyla doldurulup odun fırınında pişirilmesi ve üzerine tereyağı sürülmesiyle hazırlanan coğrafi işaretli kapalı pide."
+    },
+    {
+      "ad": "Bafra Nokulu",
+      "aciklama": "Mayalı hamurun ceviz, kuru üzüm ve şekerli iç harç ile rulo yapılıp fırınlanmasıyla hazırlanan geleneksel bayram çöreği."
+    },
+    {
+      "ad": "Bafra Kaymaklı Lokumu",
+      "aciklama": "Manda sütünün yoğun kaymağıyla yoğrulan ve hafif yapısıyla öne çıkan geleneksel yöre lokumu."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kuş göçlerinin ve deltadaki canlanmanın yoğunlaştığı ilkbahar ile doğanın renk değiştirdiği sonbahar ayları ziyaret için en elverişli dönemdir.",
+    "ulasim_notu": "Samsun il merkezine yaklaşık elli kilometre mesafede bulunan ilçeye Karadeniz sahil yolu üzerinden karayolu ve düzenli toplu taşıma araçlarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Kızılırmak Deltası ziyaretinde sulak alan ekosistemini ve yaban hayatını korumak için belirlenen seyir kuleleri ile ahşap yürüyüş yollarının dışına çıkılmamalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kızılırmak Deltası",
+    "İkiztepe Höyüğü",
+    "Bafra Asarkale",
+    "Bafra Çetinkaya Köprüsü"
+  ]
+}

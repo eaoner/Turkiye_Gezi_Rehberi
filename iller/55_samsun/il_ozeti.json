@@ -1,0 +1,83 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "il_slug": "samsun",
+  "il_qid": "Q483040",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Karadeniz'in Geniş Kıyıları ve Kadim Vadileri",
+  "kapak_alt_baslik": "Kızılırmak ve Yeşilırmak deltalarından Şahinkaya Kanyonu'na uzanan tarihi ve coğrafi miras",
+  "kapak_gorsel_sorgulari": [
+    "Bandırma Vapuru Samsun",
+    "Onur Anıtı Samsun",
+    "Şahinkaya Kanyonu",
+    "Kızılırmak Deltası"
+  ],
+  "editoryal_giris": "Karadeniz kıyı şeridinin en geniş delta ovalarına ev sahipliği yapan Samsun, iki büyük akarsuyun denize kavuştuğu bereketli topraklar üzerinde kuruludur. Şehir, binlerce yıllık liman kenti kimliğini Neolitik döneme uzanan Tekkeköy Mağaraları ve Bronz Çağı yerleşimi İkiztepe Höyüğü gibi köklü arkeolojik alanlarla taşır. Mustafa Kemal Atatürk'ün 19 Mayıs 1919'da şehre adım atmasıyla Millî Mücadele'nin başlangıç noktası haline gelen kent, hem cumhuriyet tarihi açısından simgesel bir merkez hem de Orta Karadeniz havzasının ekonomik ve kültürel kavşağı konumundadır.\n\nKızılırmak Deltası Kuş Cenneti ve güneyde heybetli sarp kayalıklarıyla uzanan Şahinkaya Kanyonu, şehrin zengin coğrafi yapısını gözler önüne serer. Çarşamba Ovası'nın tarımsal bereketi, Ladik Gölü'nün flora zenginliği ve Vezirköprü'nün anıtsal vadi hatları, Samsun'u kıyı şeridinden iç kesimlere uzanan çok katmanlı bir rota haline getirir. Tarihi ahşap camilerden antik kaya mezarlarına kadar uzanan kültürel miras, kentin doğal peyzajıyla bütünleşerek dengeli bir gezi rotası sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Kuzeyde Karadeniz kıyıları ile güneyde Canik Dağları arasında uzanan ilde ılıman Karadeniz iklimi hakimdir; iç vadilerde karasal etkiler hissedilir.",
+    "en_iyi_mevsim": "Mayıs ve ekim ayları arası kıyı ve deltaları gezmek için uygun nem ve sıcaklık koşulları sunar.",
+    "ulasim_mantigi": "Havalimanı ve ana karayolu ağları ile kıyı hattında ulaşım rahattır; kanyon ve dağlık alanlara özel araç veya minibüs hatlarıyla ulaşılır.",
+    "one_cikan_kimlik": [
+      "Millî Mücadele Başlangıç Kenti",
+      "Kızılırmak Deltası Sulak Alanları",
+      "Şahinkaya Kanyonu ve Vadileri",
+      "Kadim Höyükler ve Ahşap Mimari"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Şehir Merkezi ve Tarihi Hafıza",
+      "duraklar": [
+        "Onur Anıtı",
+        "Gazi Müzesi",
+        "Bandırma Vapuru ve Millî Mücadele Parkı",
+        "Amisos Tepesi Tümülüsleri"
+      ],
+      "aciklama": "Güne Atatürk Parkı'ndaki anıt ile başlanıp Gazi Müzesi ve sahil şeridindeki Bandırma Vapuru gezilir. Öğleden sonra Amisos Tepesi'nden Karadeniz kıyı şeridi izlenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Bafra Ovası ve Doğa Mirası",
+      "duraklar": [
+        "İkiztepe Höyüğü",
+        "Kızılırmak Deltası Kuş Cenneti",
+        "Asarkale ve Kaya Mezarları"
+      ],
+      "aciklama": "Bafra istikametine geçilerek arkeolojik höyük sahası incelenir, ardından biyolojik çeşitliliğe sahip delta sulak alanları ve vadi yamaçlarındaki kaya mezarları görülür."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kanyonlar ve Ahşap Mimari",
+      "duraklar": [
+        "Şahinkaya Kanyonu Tabiat Parkı",
+        "Tekkeköy Mağaraları Arkeoloji Vadisi",
+        "Göğceli Camii"
+      ],
+      "aciklama": "Vezirköprü'de dik yamaçlı kanyon hattı ziyaret edilir, dönüş güzergahında Paleolitik mağaralar ve çivi kullanılmadan inşa edilen tarihi ahşap cami incelenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Bafra Pidesi",
+      "aciklama": "İnce, çıtır hamur içerisine kıymalı harç konularak taş fırında pişirilen ve tereyağı ile lezzetlendirilen kapalı pide türü."
+    },
+    {
+      "ad": "Terme Pidesi",
+      "aciklama": "Yumuşak dokulu hamuru ve zengin iç harcıyla fırınlanan geleneksel açık veya kapalı pide çeşidi."
+    },
+    {
+      "ad": "Kaz Tiridi",
+      "aciklama": "Haşlanan kaz eti suyuyla ıslatılan yufkaların üzerine et parçaları ve bulgur pilavı yerleştirilerek hazırlanan yöresel kış yemeği."
+    },
+    {
+      "ad": "Nokul",
+      "aciklama": "Ceviz, kuru üzüm ve haşhaş gibi malzemelerle hazırlanan, mayalı hamurdan rulo şeklinde sarılan geleneksel hamur işi."
+    },
+    {
+      "ad": "Fasulye Turşusu Kavurması",
+      "aciklama": "Salamura taze fasulye turşusunun soğan ve tereyağı eşliğinde tavada sotelenmesiyle yapılan bölgeye özgü meze."
+    }
+  ],
+  "editoryal_not": "Kızılırmak Deltası'nda gözlem yaparken doğa koruma kurallarına özen gösterilmeli, Şahinkaya Kanyonu tekne turları ve kanyon gezileri için rüzgar durumuna göre plan yapılmalıdır."
+}

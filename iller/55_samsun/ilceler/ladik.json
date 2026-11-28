@@ -1,0 +1,59 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Ladik",
+  "ilce_slug": "ladik",
+  "ilce_qid": "Q1863975",
+  "spot": "Akdağ eteklerinde uzanan Ladik Gölü, yüzen adacıkları ve yayla dokusuyla Samsun'un güneyindeki dağlık coğrafyayı temsil eder.",
+  "genel_bakis": "Samsun'un güney kesiminde yer alan Ladik, Akdağ'ın kuzey yamaçları ile verimli Ladik Ovası arasına kurulmuş kadim bir yerleşim merkezidir. İlçe, Karadeniz ardı dağ kuşağının getirdiği yüksek rakımlı iklimi ve zengin tatlı su ekosistemiyle öne çıkar. Yüzen adacıklarıyla ünlü Ladik Gölü, zengin su kuşu popülasyonu ve sucul bitki çeşitliliğiyle bölgenin en önemli sulak alanlarından birini meydana getirir.\n\nİlçenin güneyini kuşatan Akdağ kütlesi, kış aylarında kar sporlarına elverişli pistler sunarken yaz aylarında serin yayla düzlükleriyle doğa yürüyüşü rotalarına zemin hazırlar. Tarihsel süreçte ahşap mimarisi, ambar yapıları ve kaplıca kültürüyle şekillenen Ladik, geleneksel yaşam pratiklerini ve özgün lezzet mirasını koruyan sakin bir kırsal kimlik sergiler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ladik Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Üzerinde serbestçe hareket eden torf ve sazlık kökenli yüzen adalarıyla bilinen tektonik göl, zengin tatlı su balığı ve su kuşu türlerine ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Ladik Gölü",
+      "wikidata_qid": "Q6504285"
+    },
+    {
+      "ad": "Akdağ Kayak Merkezi ve Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin güneyinde yükselen zirvelerde kış sporları imkanı sunan tesisler ile yazın serin havasıyla öne çıkan geniş yayla düzlüklerini kapsar.",
+      "gorsel_arama_terimi": "Akdağ Ladik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ambarköy Açık Hava Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Bölgenin geleneksel ahşap mimarisini yansıtan tarihi tahıl ambarları, su değirmeni ve köy fırınının bir araya getirildiği tematik açık hava sergisidir.",
+      "gorsel_arama_terimi": "Ladik Ambarköy",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ladik Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan kesme taş kaideli tarihi saat kulesi, Osmanlı son dönemi sivil mimarlık mirasını günümüze taşır.",
+      "gorsel_arama_terimi": "Ladik Saat Kulesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kaz Tiridi",
+      "aciklama": "Kış aylarında semiren kaz etinin suyuyla ıslatılan yufkaların bulgur pilavı ve tiftiklenmiş kaz etiyle servis edildiği geleneksel kış yemeğidir."
+    },
+    {
+      "ad": "Turna Balığı Kızartması",
+      "aciklama": "Ladik Gölü'nden avlanan tatlı su turna balığının mısır ununa bulanarak tavada pişirilmesiyle hazırlanan yöresel tat."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Göl çevresi ve yaylalar için mayıs ile eylül ayları; kış sporları için ise kar yağışının yoğunlaştığı ocak ve şubat ayları tavsiye edilir.",
+    "ulasim_notu": "Samsun il merkezine yaklaşık 80 kilometre uzaklıktaki ilçeye, Samsun-Ankara karayolu üzerinden Havza güzergahı takip edilerek ulaşılır.",
+    "kulturel_ipucu": "Ambarköy'deki çivisiz geçme ahşap ambarların yapım tekniğini ve Ladik Gölü'ndeki yüzen adaların hareket yapısını yerinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Ladik Gölü",
+    "Akdağ Ladik",
+    "Ladik Ambarköy"
+  ]
+}

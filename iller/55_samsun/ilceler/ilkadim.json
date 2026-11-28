@@ -1,0 +1,64 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "İlkadım",
+  "ilce_slug": "ilkadim",
+  "ilce_qid": "Q3906369",
+  "spot": "Millî Mücadele'nin başlangıç noktası olan İlkadım, simgesel anıtları, köklü tarihi müzeleri ve Karadeniz sahil şeridiyle kentin tarihi merkezidir.",
+  "genel_bakis": "İlkadım, Mustafa Kemal Atatürk ve silah arkadaşlarının 19 Mayıs 1919 tarihinde Samsun'a ayak basarak Millî Mücadele meşalesini yaktığı tarihi kıyı bölgesini içine alır. İlçenin adı doğrudan bu tarihi başlangıçtan gelmektedir. Cumhuriyet meydanından sahil kordonuna uzanan kent dokusu, bağımsızlık mücadelesinin izlerini günümüze taşıyan birçok anıtsal yapı ve müzeyi barındırır.\n\nİlçe aynı zamanda kentin ticari ve kültürel hayatının kalbini oluşturur. Tarihi Saathane Meydanı, geleneksel çarşılar ve kıyı boyunca uzanan yürüyüş parkurları bölgenin kentsel dokusunu tamamlar. Karadeniz'in serin esintisini karşılayan meydanlar ve parklar, ziyaretçilerine köklü geçmişi modern kent hayatıyla bir arada hissettirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Onur Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Avusturyalı heykeltıraş Heinrich Krippel tarafından yapılan ve Atatürk Parkı'nda yer alan anıt, şaha kalkmış at üzerindeki figürüyle Millî Mücadele'nin ve Samsun'un en tanınan simgesidir.",
+      "gorsel_arama_terimi": "Samsun Onur Anıtı",
+      "wikidata_qid": "Q2398460"
+    },
+    {
+      "ad": "Gazi Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Mustafa Kemal Atatürk'ün Samsun'a ilk gelişinde kaldığı tarihi Mantika Palas binasının düzenlenmesiyle kurulan müzede, döneme ait eşyalar ve tarihi belgeler sergilenir.",
+      "gorsel_arama_terimi": "Samsun Gazi Müzesi",
+      "wikidata_qid": "Q5529062"
+    },
+    {
+      "ad": "Saathane Meydanı ve Saat Kulesi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Sultan II. Abdülhamid'in tahta çıkışının anısına inşa edilen tarihi saat kulesinin merkezinde yer aldığı meydan, Osmanlı dönemi taş yapıları ve çarşısıyla kentin kadim ticaret merkezidir.",
+      "gorsel_arama_terimi": "Samsun Saathane Meydanı Saat Kulesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Büyük Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Batu Hanedanlığı'ndan Hıdır Bey tarafından yaptırılan ve geçirdiği yangın sonrası 1884'te Sultan Abdülaziz'in annesi Pertevniyal Valide Sultan adına sarı kesme taş ile yeniden inşa edilen anıtsal ibadethanedir.",
+      "gorsel_arama_terimi": "Samsun Büyük Camii",
+      "wikidata_qid": "Q17479213"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Samsun Pidesi",
+      "aciklama": "Mayalı hamurun ince açılarak tereyağlı kıymalı ya da peynirli harçla doldurulup taş fırınlarda pişirilmesiyle hazırlanan tescilli lezzet."
+    },
+    {
+      "ad": "Nokul",
+      "aciklama": "Fındıklı, cevizli ve kuru üzümlü iç harcın mayalı hamura sarılıp fırınlanmasıyla yapılan geleneksel Karadeniz hamur işi."
+    },
+    {
+      "ad": "Fasulye Turşusu Kavurması",
+      "aciklama": "Yaz aylarında kurulan taze fasulye turşusunun soğan ve tereyağında sotelenmesiyle hazırlanan yöresel sıcak tat."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları ılıman Karadeniz ikliminde açık hava gezileri için en elverişli dönemdir.",
+    "ulasim_notu": "İlçe merkezine hafif raylı sistem (tramvay), şehir içi dolmuşlar ve yürüyüş yolları ile kolayca ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Cumhuriyet Meydanı, Saathane Meydanı ve kıyı parkuru arasındaki mesafe yürüyerek rahatlıkla keşfedilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Samsun Onur Anıtı",
+    "Samsun Gazi Müzesi",
+    "Samsun Saathane Meydanı",
+    "Samsun Büyük Camii"
+  ]
+}

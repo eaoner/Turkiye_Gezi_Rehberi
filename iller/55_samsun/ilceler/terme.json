@@ -1,0 +1,52 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Terme",
+  "ilce_slug": "terme",
+  "ilce_qid": "Q49109474",
+  "spot": "Karadeniz kıyısındaki verimli deltası, Amazon efsaneleri ve geniş kumsallarıyla tanınan sahil ilçesi.",
+  "genel_bakis": "Terme, Samsun'un doğusunda, Terme Çayı'nın Karadeniz'e döküldüğü verimli taşkın ovası üzerinde yer alır. Antik dönemde Thermodon adıyla anılan nehrin kıyılarında savaşçı Amazon kadınlarının yaşadığına inanılan mitolojik geçmişi, ilçenin en belirgin kültürel kimliğini oluşturur. Tarih boyunca Hitit, Pers, Roma, Bizans ve Osmanlı medeniyetlerinin izlerini taşıyan ilçe, geniş tarım arazileri, fındık bahçeleri ve Karadeniz kıyı kuşağıyla tipik bir kıyı yerleşimidir.\n\nİlçe coğrafyası, zengin su kaynakları, kıyı gölleri ve taşkın ormanı niteliğindeki subasar ekosistemleriyle dikkat çeker. Özellikle Gölyazı lagünleri ve çevresindeki sulak alanlar, göçmen kuşların önemli mola noktaları arasındadır. Kıyı boyunca uzanan geniş kumsallar, nehir ağızları ve zengin tabiat örtüsü, sakin ve dingin bir Karadeniz atmosferi sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gölyazı ve Akgöl Sulak Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Terme kıyı şeridinde yer alan kıyı lagünü ve çevresindeki subasar orman kuşağı, sazlıklar ve göçmen kuş türlerine ev sahipliği yapar. Sakin doğası ve sulak alan ekosistemiyle öne çıkar.",
+      "gorsel_arama_terimi": "Terme Gölyazı Akgöl Samsun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pazar Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Terme ilçe merkezinde yer alan tarihi cami, ahşap işçiliği ve geleneksel Karadeniz mimari detaylarını yansıtan yapısıyla ilçenin önemli sivil-dini miras örnekleri arasındadır.",
+      "gorsel_arama_terimi": "Terme Pazar Camii Samsun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Terme Sahili ve Miliç Kumsalı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin doğu kıyısında çam korulukları ile denizin birleştiği geniş kumsal şerididir. Kıyı yürüyüşleri ve doğa gözlemi için tercih edilen geniş sahil bandına sahiptir.",
+      "gorsel_arama_terimi": "Terme Miliç Sahili Samsun",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Terme Pidesi",
+      "aciklama": "İnce açılmış mayalı hamur arasına kıymalı veya çökelekli harç konularak taş fırında gevrek şekilde pişirilen ve üzerine tereyağı sürülerek servis edilen coğrafi işaretli pide çeşididir."
+    },
+    {
+      "ad": "Terme Pirinci",
+      "aciklama": "Terme Çayı taşkın ovasının verimli alüvyonlu topraklarında geleneksel yöntemlerle yetiştirilen, iri taneli ve pilavlık lezzetiyle bilinen pirinç türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası hem sulak alan yürüyüşleri hem de kıyı kuşağının doğasını gözlemlemek için en uygun dönemdir.",
+    "ulasim_notu": "Samsun-Ordu Karadeniz sahil yolu güzergahında bulunan ilçeye kara yolu ve şehirlerarası otobüs hatlarıyla kolayca ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede antik Thermodon efsanelerinden beslenen Amazon figürlerine ve yerel el işi ahşap kültürüne rastlamak mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Terme Çayı Samsun",
+    "Terme Miliç sahili",
+    "Gölyazı lagünü Terme"
+  ]
+}

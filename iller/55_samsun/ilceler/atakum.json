@@ -1,0 +1,56 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Atakum",
+  "ilce_slug": "atakum",
+  "ilce_qid": "Q4812671",
+  "spot": "Karadeniz kıyısı boyunca uzanan kumsalları, geniş sahil kordonu ve açık hava yaşam alanlarıyla Samsun'un çağdaş kıyı yerleşimi.",
+  "genel_bakis": "Atakum, Samsun kent merkezinin batısında Karadeniz kıyı şeridi boyunca uzanan modern bir yerleşim alanıdır. Kilometrelerce devam eden kesintisiz kumsalları, geniş yürüyüş ve bisiklet parkurları ile yeşil rekreasyon koridorları ilçenin kentsel çehresini belirler. Düz kıyı topografyası ve denizle kurduğu doğrudan bağ, ilçeyi bölgenin önemli kıyı merkezlerinden biri haline getirmiştir.\n\nİlçe sınırları içindeki sahil şeridi, Karadeniz ikliminin getirdiği nemli hava ile deniz esintisinin buluştuğu geniş bir dinlenme sahasıdır. Kentsel donatılarla bütünleşen kıyı kordonu, iskele yapıları ve doğal plajlar, yıl boyunca yürüyüş rotaları ve açık hava etkinlikleri için dengeli bir çevre sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Atakum Sahili ve Kordonu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Karadeniz boyunca uzanan geniş kumsalı, kesintisiz yürüyüş ve bisiklet yollarıyla ilçenin en belirgin kıyı yaşam alanıdır. Ahşap iskeleler ve dinlenme noktaları deniz manzarasını takip eden bir rota oluşturur.",
+      "gorsel_arama_terimi": "Atakum sahil kordonu Samsun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Atakum İskelesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kıyı kordonundan Karadeniz'e doğru uzanan ahşap ve betonarme platform, gün batımı saatlerinde açık deniz manzarasını seyretme imkanı veren popüler bir duraktır.",
+      "gorsel_arama_terimi": "Atakum iskelesi Samsun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çakırlar Korusu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin batı sınırlarına yakın konumda yer alan subasar orman kalıntısı niteliğindeki yeşil alan, ahşap yürüyüş platformları ve sık ağaç dokusuyla kıyı gerisinde doğal bir mola noktası sunar.",
+      "gorsel_arama_terimi": "Çakırlar Korusu Samsun Atakum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Samsun Pidesi",
+      "aciklama": "Mayalı hamurun ince açılarak tereyağı, kıyma veya peynirli harçla taş fırında pişirilmesiyle hazırlanan, bölge genelinde yaygın geleneksel unlu lezzet."
+    },
+    {
+      "ad": "Nokul",
+      "aciklama": "Ceviz, kuru üzüm ve baharat karışımının mayalı hamur arasına sarılarak dilimlenmesiyle fırınlanan köklü bir Karadeniz hamur işi."
+    },
+    {
+      "ad": "Fasulye Turşusu Kavurması",
+      "aciklama": "Tuzlu suda fermente edilmiş taze fasulye turşusunun bol soğan ve mısırözü yağıyla tavada kavrulmasıyla servis edilen yöresel sıcak yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, sahil yürüyüşleri ve açık hava etkinlikleri için en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "Samsun kent merkezinden hafif raylı sistem (tramvay) ve kıyı hattı boyunca işleyen toplu taşıma araçlarıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Sahil kordonundaki kesintisiz bisiklet ve yaya parkurlarını akşamüstü saatlerinde kullanmak deniz melteminden faydalanmayı sağlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Atakum sahil kordonu Samsun",
+    "Atakum plajı Karadeniz",
+    "Çakırlar Korusu Samsun"
+  ]
+}

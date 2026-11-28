@@ -1,0 +1,63 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Alaçam",
+  "ilce_slug": "alacam",
+  "ilce_qid": "Q1947471",
+  "spot": "Karadeniz kıyısında ahşap konak mimarisi, zengin tütün geçmişi ve yeşil yaylalarıyla öne çıkan sahil ilçesi.",
+  "genel_bakis": "Karadeniz kıyısında verimli topraklar üzerine kurulu Alaçam, doğusunda Bafra, batısında Yakakent ve güneyinde Vezirköprü ile çevrilidir. Canik Dağları'nın denize uzanan eteklerinde yer alan ilçe, antik çağlardan itibaren önemli bir yerleşim noktası olmuştur. Osmanlı döneminde özellikle tütün tarımı ve deniz ticareti sayesinde gelişen ilçe merkezinde, Geç Osmanlı ve Erken Cumhuriyet dönemine ait iki katlı ahşap sivil mimarlık örnekleri yerel kimliği belirler.\n\nİlçenin iç kesimlerinde yükselen ormanlık alanlar ve yaylalar, Karadeniz'in temiz havasını ve serin su kaynaklarını ziyaretçilere sunar. Kıyı şeridinde uzanan kumsalları, vadilerden süzülen akarsuları ve geleneksel yayla şenlikleriyle Alaçam, bölgenin sakin ve özgün yaşam kültürünü koruyan durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Alaçam Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geç Osmanlı ve Erken Cumhuriyet döneminde tütün ticaretinin yoğun olduğu yıllarda inşa edilen geleneksel konaklar, ahşap karkas yapıları, süslemeli saçakları ve cumba mimarisiyle ilçenin tarihi kimliğini sergiler.",
+      "gorsel_arama_terimi": "Tarihi Alaçam Evleri Samsun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Geyikkoşan Sahili",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede yer alan sahil şeridi, geniş kumsalı ve çam koruluğuyla bilinir. Her yıl mayıs ayında düzenlenen geleneksel Hıdırellez ve Geyikkoşan güreş etkinliklerine de ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Alaçam Geyikkoşan Sahili",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sivrikese Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ahşap çatkılı yapım tekniği ve geleneksel Karadeniz taş-ahşap işçiliğiyle dikkat çeken tarihi cami, bölgenin kırsal mimarlık mirasını günümüze taşır.",
+      "gorsel_arama_terimi": "Sivrikese Camii Alaçam",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dürtmen Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Alaçam'ın güneyinde yükselen ve ilçenin en yüksek noktalarından biri olan tepe, çevredeki yaylaları, gürgen ve çam ormanlarını geniş bir açıyla gören doğal seyir noktasıdır.",
+      "gorsel_arama_terimi": "Dürtmen Tepesi Alaçam Samsun",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Alaçam Nokulu",
+      "aciklama": "Mayalı hamurun ceviz, fındık veya kuru üzüm ile harmanlanarak rulo şeklinde sarılması ve fırınlanmasıyla hazırlanan geleneksel hamur tatlısı."
+    },
+    {
+      "ad": "Yufka Tatlısı",
+      "aciklama": "İnce açılmış yufkaların tereyağı ve ceviz katmanlarıyla tepsiye dizilip kızartıldıktan sonra şerbetlenmesiyle hazırlanan bayram lezzeti."
+    },
+    {
+      "ad": "Keşkek",
+      "aciklama": "Dövülmüş buğdayın et suyu ve tereyağı ile büyük kazanlarda uzun süre dövülerek pişirildiği, törensel gelenekleri yansıtan yöresel yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı alanları ve yayla rotaları için mayıs ile eylül ayları arasındaki dönem en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "Samsun-Sinop sahil yolu üzerinde yer alan ilçeye Samsun il merkezinden karayolu bağlantısıyla rahatça ulaşım sağlanır.",
+    "kulturel_ipucu": "Hıdırellez döneminde düzenlenen geleneksel Geyikkoşan güreşleri asırlık bir güreş ve toplanma geleneğini yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Tarihi Alaçam Evleri",
+    "Alaçam Geyikkoşan",
+    "Alaçam Samsun sahil"
+  ]
+}

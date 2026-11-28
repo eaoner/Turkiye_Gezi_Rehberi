@@ -1,0 +1,52 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Kavak",
+  "ilce_slug": "kavak",
+  "ilce_qid": "Q49105369",
+  "spot": "Orta Karadeniz iç kesiminde yer alan Kavak, ahşap çandı mimarisi camileri, tarihî menzil hanı ve kaz tiridi geleneğiyle öne çıkan bir yerleşimdir.",
+  "genel_bakis": "Kavak, Samsun'un güneyinde, Canik Dağları silsilesinin iç yamaçlarında yer alan ve Karadeniz kıyısını İç Anadolu düzlüklerine bağlayan tarihî geçit güzergâhında konumlanmış bir ilçedir. Engebeli coğrafi yapısı, meşe ve kayın ormanlarıyla örtülü tepeleri ve tarıma elverişli vadi tabanlarıyla karakterize edilen ilçe, antik çağlardan itibaren yerleşim görmüştür. Karadeniz iklimi ile karasal iklim arasında geçiş niteliği taşıyan iklimi sayesinde bölge genelinde yayla atmosferi hâkimdir.\n\nİlçenin somut kültürel mirasını çivi kullanılmadan inşa edilen geleneksel ahşap çandı camileri, Osmanlı dönemine tarihlenen menzil yapıları ve taş kemer köprüler oluşturur. Kırsal yaşamın ve kadim mutfak kültürünün sürdürüldüğü Kavak'ta, kış aylarında pişirilen kaz tiridi geleneği yöre folklorunda ve toplumsal buluşmalarda merkezî bir yer tutar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bekdemir Çandı Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bekdemir Köyü'nde bulunan cami, 1877 yılında tamamen ahşap kütüklerin birbirine geçirilmesiyle uygulanan çandı tekniğiyle çivi kullanılmadan inşa edilmiştir. Kök boyalı ahşap süslemeleri ve oyma motifleri dönemin kırsal zanaat ustalığını yansıtır.",
+      "gorsel_arama_terimi": "Kavak Bekdemir Camii Samsun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çakallı Taşhan ve Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tarihî İpek Yolu güzergâhında menzil hanı olarak hizmet veren yapı topluluğu, Osmanlı devri kervan ticaretinin önemli duraklarındandır. Kesme taştan inşa edilmiş kemerli köprüsü ve sağlam taş duvarlı hanı mimari bütünlük oluşturur.",
+      "gorsel_arama_terimi": "Çakallı Taşhan Samsun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kavak Göletleri ve Çam Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe çevresinde yer alan Güven Göleti ve çevresindeki çam ile meşe korulukları, bölgenin tipik iç Karadeniz kırsal coğrafyasını sergileyen yürüyüş ve mola güzergâhları sunar.",
+      "gorsel_arama_terimi": "Kavak Samsun doğa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kaz Tiridi",
+      "aciklama": "Bölgede kış aylarında yetiştirilen kazların eti, haşlama suyuyla ıslatılan yufkalar ve bulgur pilavı eşliğinde servis edilen köklü bir kış yemeğidir."
+    },
+    {
+      "ad": "Çakallı Menemeni",
+      "aciklama": "Kabuksuz domates, tereyağı ve bol kaşar peynirinin yumurta sarısıyla özdeşleşene kadar ağır ateşte ezilerek pişirilmesiyle yapılan yöresel kahvaltı lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arası doğa gezileri için, aralık ve şubat ayları arası ise kaz tiridi geleneğini deneyimlemek için uygundur.",
+    "ulasim_notu": "Samsun il merkezine yaklaşık 50 kilometre mesafede olup Samsun-Ankara karayolu üzerinden minibüs veya şahsi araçla rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "Köy yerleşimlerinde bulunan tarihî ahşap camileri ziyaret ederken ahşap zemin ve süslemelerin korunmasına özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kavak Bekdemir Camii Samsun",
+    "Çakallı Taşhan Samsun",
+    "Kavak Samsun manzara"
+  ]
+}

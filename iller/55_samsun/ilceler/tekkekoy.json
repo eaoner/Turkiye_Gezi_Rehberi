@@ -1,0 +1,56 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Tekkeköy",
+  "ilce_slug": "tekkekoy",
+  "ilce_qid": "Q2530261",
+  "spot": "Karadeniz kıyısında Paleolitik çağlara uzanan mağara yerleşimleri, zengin arkeolojik mirası ve verimli kıyı ovalarıyla öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Tekkeköy, Samsun kent merkezinin doğusunda, Karadeniz sahil şeridi ile Canik Dağları'nın kuzey etekleri arasında konumlanır. Bölgedeki insan yerleşiminin kökleri Eski Taş Çağı'na kadar uzanmakta olup Karadeniz Bölgesi'nin en eski iskân alanlarından biri kabul edilir. Fındıcak ve Deliklitaş vadilerinin kesiştiği yamaçlarda yer alan doğal sığınaklar, tarih öncesi devirlerden itibaren kesintisiz bir yaşam döngüsüne ev sahipliği yapmıştır.\n\nİlçe, arkeolojik vadisinin sunduğu derin tarihsel katmanların yanı sıra bereketli kıyı toprakları, demir yolu mirası ve geleneksel Karadeniz kültürüyle dikkat çeker. Hem prehistorik dönem kalıntıları hem de Osmanlı'dan Cumhuriyet'e uzanan mimari dokusuyla ilçe, bölge tarihini keşfetmek isteyenler için önemli bir durak niteliği taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tekkeköy Mağaraları Arkeoloji Vadisi",
+      "kategori": "Antik Kent",
+      "aciklama": "Paleolitik, Mezolitik ve Tunç çağlarına ait katmanların bulunduğu vadi, Karadeniz'deki en eski yerleşim alanlarından biridir. Vadide kat kat yükselen doğal mağaralar, yürüyüş parkurları ve dönemin günlük yaşamını yansıtan açık hava heykelleri yer alır.",
+      "gorsel_arama_terimi": "Tekkekoy Caves Samsun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tekkeköy Arkeoloji Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Arkeoloji vadisinin girişinde yer alan tarihi ahşap konakta hizmet veren müze, mağara kazılarında ortaya çıkarılan buluntuların replikalarını ve taş devri yaşamına dair etnografik canlandırmaları sergiler.",
+      "gorsel_arama_terimi": "Tekkekoy Arkeoloji Evi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Tekkeköy Gar Binası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Samsun-Çarşamba demiryolu hattı üzerinde inşa edilmiş tescilli tarihi istasyon binası, dönemin taş ve ahşap mimari özelliklerini koruyan endüstri mirası yapılarındandır.",
+      "gorsel_arama_terimi": "Tekkekoy Tren Gari Samsun",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Samsun Pidesi",
+      "aciklama": "Mayalı hamurun ince açılarak kıymalı, peynirli ya da kuşbaşılı harçla fırınlanması ve üzerine tereyağı sürülmesiyle hazırlanan tescilli hamur işi."
+    },
+    {
+      "ad": "Kaz Tiridi",
+      "aciklama": "Haşlanan kaz etinin suyuyla ıslatılan yufkaların bulgur pilavı ve didiklenmiş etle kat kat sunulduğu geleneksel kış yemeği."
+    },
+    {
+      "ad": "Fasulye Turşusu Kavurması",
+      "aciklama": "Salamura taze fasulye turşusunun bol soğan ve mısırözü yağı ile tavada sotelenmesiyle yapılan tipik Karadeniz lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeoloji vadisi ve açık hava rotalarını rahatça gezebilmek için ilkbahar sonu ve sonbahar ayları en elverişli dönemdir.",
+    "ulasim_notu": "Samsun kent merkezinden hafif raylı sistem (tramvay) ve düzenli minibüs seferleriyle ilçeye doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Mağaralar vadisindeki engebeli yürüyüş patikalarını rahat gezebilmek için zemin tutuşu yüksek ayakkabılar tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tekkekoy Caves Samsun",
+    "Tekkekoy Magaralari",
+    "Tekkekoy Arkeoloji Vadisi"
+  ]
+}

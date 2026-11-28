@@ -1,0 +1,52 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Havza",
+  "ilce_slug": "havza",
+  "ilce_qid": "Q49104079",
+  "spot": "Millî Mücadele hazırlıklarının ilk karargâhına ev sahipliği yapan Havza, bin yılı aşan şifalı kaplıcaları ve köklü kültürel mirasıyla öne çıkar.",
+  "genel_bakis": "Samsun'un güneyinde İç Anadolu geçiş kuşağında konumlanan Havza, antik çağlardan bu yana termal su kaynaklarıyla bilinen köklü bir yerleşimdir. İlçe, 19 Mayıs 1919 sonrasında Mustafa Kemal Paşa'nın gelişi ve Havza Genelgesi'nin yayımlanmasıyla Millî Mücadele tarihindeki belirleyici merkezlerden biri haline gelmiştir. Bu dönemin hatıralarını taşıyan tarihi yapılar, ilçenin kentsel kimliğinin temel taşını oluşturur.\n\nDağlık alanlarla çevrili verimli vadisinde tarım ve hayvancılık kültürünü sürdüren Havza, kaplıca turizmi ve zengin mutfak mirasıyla dengeli bir gezi rotası sunar. Karadeniz sahil kuşağını iç bölgelere bağlayan ana ulaşım hattında yer alması, ilçeyi hem tarih hem de termal dinlenme odaklı seyahatler için önemli bir uğrak noktası kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Havza Atatürk Evi Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Mustafa Kemal Paşa'nın 1919 yılında Havza'ya gelişinde çalışma merkezi olarak kullandığı ve ilk genelgeyi kaleme aldığı tarihi yapıdır. Döneme ait eşyalar, telgraf odası ve Millî Mücadele arşiv belgeleri sergilenmektedir.",
+      "gorsel_arama_terimi": "Havza Atatürk Evi Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Havza Kaplıcaları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma döneminden bu yana kullanılan ve Selçuklu ile Osmanlı devirlerinde kubbeli hamam mimarisiyle yeniden inşa edilen tarihi şifalı su kaynaklarıdır.",
+      "gorsel_arama_terimi": "Havza Kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yörgüç Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken Osmanlı döneminde 15. yüzyılda Yörgüç Paşa tarafından inşa ettirilen, kesme taş işçiliği ve sade mimari özellikleriyle dikkat çeken tarihi ibadethanedir.",
+      "gorsel_arama_terimi": "Havza Yörgüç Paşa Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kaz Tiridi",
+      "aciklama": "Kış aylarında pişirilen kaz etinin suyuyla ıslatılan yufkaların üzerine didiklenmiş et ve bulgur pilavı konularak hazırlanan geleneksel yemektir."
+    },
+    {
+      "ad": "Havza Keşkeği",
+      "aciklama": "Dövülmüş buğday ve etin bakır kazanlarda uzun süre tahta tokmakla dövülerek pişirilmesiyle yapılan, üzerine tereyağı gezdirilen tören yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Termal kaynaklar için kış ve sonbahar dönemleri, tarihi yapıları gezmek için ise ilkbahar ayları en dengeli zamandır.",
+    "ulasim_notu": "Samsun il merkezine yaklaşık 85 kilometre mesafede olup D795 kara yolu üzerinden düzenli otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Havza Genelgesi'nin imzalandığı salonu incelerken dönemin telgraf haberleşme cihazlarına ve arşiv metinlerine dikkat edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Havza Atatürk Evi",
+    "Havza Kaplıcaları",
+    "Havza Yörgüç Paşa Camii"
+  ]
+}

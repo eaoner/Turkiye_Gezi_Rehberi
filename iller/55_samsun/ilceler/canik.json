@@ -1,0 +1,55 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Canik",
+  "ilce_slug": "canik",
+  "ilce_qid": "Q2634212",
+  "spot": "Karadeniz kıyısından Canik Dağları'nın yeşil yamaçlarına uzanan ilçe, doğa yürüyüşü rotaları, yaylaları ve panoramik şehir manzaralarıyla öne çıkar.",
+  "genel_bakis": "Canik, Samsun kent merkezinin doğusunda yer alan, kuzeyde Karadeniz kıyı şeridi ile güneyde verimli Canik Dağları etekleri arasında konumlanan köklü bir yerleşim alanıdır. Tarih boyunca kıyı ticareti ile iç kesimler arasındaki geçiş noktasında bulunan ilçe, Mert Irmağı vadisi boyunca uzanan doğal koridorları ve engebeli coğrafyasıyla kentin gelişiminde belirleyici rol oynamıştır.\n\nİlçe sınırları, kıyı düzlüklerinden güneye doğru hızla yükselen ormanlık alanlar, yaylalar ve vadi tabanları ile zengin bir tabiat dokusu sunar. Meşe Orman Parkı ve Gölalan Şelalesi gibi doğal rotalar, şehir merkezine yakın konumuyla doğa sporları ve yürüyüş meraklıları için önemli dinlenme noktaları oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gölalan Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gölalan Mahallesi yakınlarında yer alan şelale, kayalık vadi içerisinden dökülen suları ve çevresini saran gürgen ağaçlarıyla doğa yürüyüşü ve fotoğrafçılık için elverişli bir güzergahtır.",
+      "gorsel_arama_terimi": "Samsun Gölalan Şelalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Meşe Orman Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Canik sırtlarında geniş bir meşe koruluğu içinde kurulan alan, ahşap yürüyüş yolları, seyir noktaları ve zengin bitki örtüsüyle kentin yeşil dokusunu yansıtır.",
+      "gorsel_arama_terimi": "Canik Meşe Orman Parkı Samsun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Toptepe Tümülüsleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik Çağ'dan kalan mezar anıtlarının bulunduğu tepe, hem arkeolojik kalıntıları barındırır hem de Karadeniz ve Samsun kıyı şeridine hakim geniş bir seyir imkanı sunar.",
+      "gorsel_arama_terimi": "Toptepe Tümülüsü Samsun",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Samsun Pidesi",
+      "aciklama": "Kıymalı veya peynirli harçla hazırlanan, ince ve gevrek hamuruyla fırınlanan geleneksel kapalı Karadeniz pidesidir."
+    },
+    {
+      "ad": "Fasulye Turşusu Kavurması",
+      "aciklama": "Salamura taze fasulyelerin soğan ve mısırözü yağıyla tavada sotelenmesiyle hazırlanan yöreye özgü bir yemektir."
+    },
+    {
+      "ad": "Nokul",
+      "aciklama": "Ceviz, kuru üzüm ve mayalı hamurun rulo şeklinde sarılıp fırınlanmasıyla yapılan geleneksel bir hamur tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Ormanlık alanlar ve yayla rotalarında yürüyüş yapmak için mayıs ve ekim ayları arası dönem hava şartları bakımından en elverişli zamandır.",
+    "ulasim_notu": "İlçe merkezi Samsun şehir merkezine bitişiktir; kıyı kesiminden iç vadilere ve yaylalara minibüs veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "İç kesimlerdeki orman köylerinde sürdürülen ahşap mimari ve yayla gelenekleri bölgenin yerel kırsal kültürünü yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Samsun Gölalan Şelalesi",
+    "Canik Meşe Orman Parkı Samsun"
+  ]
+}

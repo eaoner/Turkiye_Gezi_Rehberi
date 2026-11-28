@@ -1,0 +1,56 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Asarcık",
+  "ilce_slug": "asarcik",
+  "ilce_qid": "Q2262525",
+  "spot": "Orta Karadeniz'in iç kesimlerinde yükselen Asarcık, çantı tekniğiyle inşa edilmiş asırlık ahşap camileri ve yayla geleneğiyle öne çıkar.",
+  "genel_bakis": "Orta Karadeniz'in engebeli iç kesimlerinde, denizden yaklaşık 800 metre yükseklikte kurulan Asarcık, Samsun'un geleneksel ahşap mimarisini en berrak biçimde koruyan ilçelerindendir. Canik Dağları'nın vadileri arasında serpiştirilmiş köyleri, kente özgü yayla iklimi ve meşe ile gürgen ormanlarıyla çevrili coğrafyası, yerleşimin sakin ve pastoral kimliğini belirler. Kırsal mimarinin en seçkin örnekleri sayılan ve tek bir çivi dahi kullanılmadan kütüklerin birbirine geçirilmesiyle yapılan çantı tipi camiler, ilçe tarihinin ve marangozluk zanaatının sessiz tanıkları olarak öne çıkar.\n\nTarih boyunca sahil şeridi ile İç Anadolu arasındaki geçiş havzasında yer alan ilçe, yerel geleneklerini, hayvancılık kültürünü ve zengin hamur işi mutfağını bugüne taşımıştır. Yayla yolları, eski su değirmenleri ve yüzyıllık mezar taşlarıyla çevrili cami avluları, Asarcık'ı Karadeniz'in sivil ve dini ahşap mimarisini araştıranlar için önemli bir rota haline getirir. Bölgenin sakin köy dokusu, kentin bozulmamış kırsal atmosferini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gökgöl Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Akyazı Mahallesi sınırlarında yer alan ve 18. yüzyılın ikinci yarısında inşa edilen ahşap cami, geleneksel çantı mimarisinin seçkin örneklerindendir. Çivi kullanılmadan kütüklerin geçirilmesiyle yapılan iki katlı yapı, yonca formundaki mahfili, geometrik işlemeli ahşap kapısı ve haziresindeki Osmanlı dönemi mezar taşlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Asarcık Gökgöl Camii Samsun",
+      "wikidata_qid": "Q127643119"
+    },
+    {
+      "ad": "Koşaca Köyü Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Koşaca Mahallesi'nde yüksek taş kaideler üzerine kurulan yapı, bölgenin yığma ahşap işçiliğini yansıtan özgün bir ibadethanedir. İç mekanda yer alan ahşap tavan işlemeleri ve geleneksel hat sanatının motifleri, dönemin kırsal zanaatkarlık anlayışını belgeler.",
+      "gorsel_arama_terimi": "Koşaca Köyü Camii Asarcık Samsun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Biçincik Orman Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Asarcık ilçe merkezine yakın konumda bulunan orman parkı, meşe ve çam ağaçlarının oluşturduğu yeşil dokusuyla öne çıkar. Yürüyüş parkurları ve geniş açık dinlenme alanlarıyla bölgenin doğal yapısını deneyimlemek isteyenler için sakin bir mola noktası sunar.",
+      "gorsel_arama_terimi": "Biçincik Orman Parkı Asarcık Samsun",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kaz Tiridi",
+      "aciklama": "Kış aylarında fırında veya tencerede uzun süre pişirilen kaz etinin, kendi yağı ve suyuyla lezzetlendirilen özel açılmış yufkalar üzerine serilmesiyle hazırlanan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Keşkek",
+      "aciklama": "Dövme buğday ve etin odun ateşinde büyük kazanlarda helmeleşene kadar tokmaklarla dövülmesiyle yapılan, tereyağlı sosla sunulan köklü bir ziyafet yemeğidir."
+    },
+    {
+      "ad": "Metaz",
+      "aciklama": "İnce açılan hamurun içerisine patatesli ya da baharatlı kıymalı harç konularak suda haşlanan ve üzerine tereyağlı sos gezdirilerek servis edilen yöresel bir hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım nedeniyle ilkbahar sonu ve sonbahar başı arasındaki dönem ilçeyi gezmek için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Samsun il merkezine yaklaşık 44 kilometre uzaklıkta olan ilçeye Kavak hattı üzerinden asfalt il yolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçedeki asırlık ahşap çantı camileri gezerken ahşap tavan ve kapı oymalarını yakından incelemek bölgenin el sanatı mirasını kavramak açısından önemlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Asarcık Gökgöl Camii Samsun",
+    "Koşaca Köyü Camii Asarcık",
+    "Asarcık ahşap cami Samsun"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Ayvacık",
+  "ilce_slug": "ayvacik",
+  "ilce_qid": "Q49101017",
+  "spot": "Suat Uğurlu ve Hasan Uğurlu baraj göllerinin çevrelediği Ayvacık, Yeşilırmak vadisindeki orman dokusu ve ahşap mimari mirasıyla öne çıkar.",
+  "genel_bakis": "Ayvacık, Samsun'un güneydoğusunda, Canik Dağları'nın eteklerinde ve Yeşilırmak havzasında kurulmuş bir yerleşimdir. İlçe coğrafyası, 1970'li ve 1980'li yıllarda Yeşilırmak üzerinde inşa edilen Suat Uğurlu ve Hasan Uğurlu baraj gölleriyle çevrilerek geniş su havzaları ve dik yamaçlı vadilerle şekillenmiştir. İlçenin büyük bölümünü kaplayan gürgen, meşe ve kayın ormanları, vadi tabanındaki göl yüzeyleriyle bütünleşerek kendine özgü bir ekosistem oluşturur.\n\nİlçenin kırsal mahallelerinde geleneksel Karadeniz ahşap mimarisinin çivi kullanılmadan inşa edilen kütük cami örnekleri varlığını sürdürür. Tarım ve fındık üretimine dayalı kırsal yaşamın sürdüğü ilçe, su havzaları çevresindeki yürüyüş güzergahları ve dik yamaçlı kanyon oluşumlarıyla bölgenin doğa odaklı rotaları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Suat Uğurlu Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yeşilırmak üzerinde kurulu baraj gölü, ilçe merkezinin hemen kıyısında uzanır. Vadi boyunca kıvrılan su yüzeyi ve çevresindeki orman örtüsü, yürüyüş ve seyir için geniş bir alan sunar.",
+      "gorsel_arama_terimi": "Suat Uğurlu Barajı",
+      "wikidata_qid": "Q838965"
+    },
+    {
+      "ad": "Hasan Uğurlu Barajı ve Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yeşilırmak üzerindeki hidroelektrik tesisinin oluşturduğu derin baraj gölü, sarp kayalık yamaçlar ve vadi oluşumlarıyla çevrilidir. Kanyon boyunca dik yamaçlar ve gür orman dokusu uzanır.",
+      "gorsel_arama_terimi": "Hasan Uğurlu Barajı",
+      "wikidata_qid": "Q686252"
+    },
+    {
+      "ad": "Orhangazi Ahşap Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel çantı tekniğiyle tamamen ahşap kütüklerin birbirine geçirilmesi yöntemiyle inşa edilmiş tarihi ibadethanedir. İç mekanındaki ahşap oyma işçilikleri ve bindirme çatısı özgünlüğünü korur.",
+      "gorsel_arama_terimi": "Ayvacık Samsun ahşap cami",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Fasulye Turşusu Kavurması",
+      "aciklama": "Salamura taze fasulyelerin soğan ve mısırözü veya tereyağı eşliğinde tavada sotelenmesiyle hazırlanan geleneksel yöre yemeğidir."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Yörede yetiştirilen mısırların taş değirmende öğütülmesiyle elde edilen unla hazırlanan, fırında pişirilen kırsal sofraların temel ekmeğidir."
+    },
+    {
+      "ad": "Yaban Mersini Reçeli",
+      "aciklama": "Canik Dağları eteklerindeki ormanlık alanlardan toplanan likapa veya yaban mersini meyvelerinden hazırlanan geleneksel tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları su seviyesinin yüksekliği ve orman örtüsündeki renk değişimi açısından uygundur.",
+    "ulasim_notu": "Samsun il merkezine yaklaşık 60 kilometre mesafededir; Çarşamba ilçesi üzerinden asfalt karayolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Kırsal mahallelerde ahşap ambar ve serender mimarisinin günümüze ulaşan yapısal örnekleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Suat Uğurlu Barajı",
+    "Hasan Uğurlu Barajı",
+    "Ayvacık Samsun"
+  ]
+}

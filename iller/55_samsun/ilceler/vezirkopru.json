@@ -1,0 +1,64 @@
+{
+  "plaka": "55",
+  "il_adi": "Samsun",
+  "ilce_adi": "Vezirköprü",
+  "ilce_slug": "vezirkopru",
+  "ilce_qid": "Q1819387",
+  "spot": "Kızılırmak'ın derin kanyonları, köklü Osmanlı külliyeleri ve Hitit izleriyle harmanlanan Vezirköprü, zengin bir tarihi mirasa ev sahipliği yapar.",
+  "genel_bakis": "Samsun'un güneybatısında yer alan Vezirköprü, Antik Çağ'dan bu yana kesintisiz iskân görmüş kadim bir yerleşim merkezidir. Hititlerin kutsal şehri Nerik'in kalıntılarına ev sahipliği yapan ilçe, asıl mimari ve idari gelişimini Osmanlı döneminde Köprülü ailesinin sadrazamlık yıllarında yaşamıştır. Tarihi sokaklarındaki ahşap konaklar, anıtsal camiler, bedesten ve kütüphaneler ilçenin geçmişteki kültürel ve ticari ağırlığını günümüze taşır.\n\nİlçenin batısında uzanan Şahinkaya Kanyonu, Kızılırmak üzerindeki Altınkaya Baraj Gölü ile birleşerek görkemli sarp kayalıklar oluşturur. Coğrafi yapısı, kanyon ekosistemi ve yaylalarıyla zengin bir doğa sunan ilçe; semaver zanaatı, yassı semaver üretimi ve geleneksel dokuma kültürüyle de Karadeniz'in iç kesimlerindeki özgün kültürel kimliğini muhafaza eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şahinkaya Kanyonu Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak üzerinde Altınkaya Baraj Gölü havzasında yükselen devasa kanyon, sarp kireçtaşı yarları ve su yollarıyla bölgenin en etkileyici doğal oluşumları arasında yer alır.",
+      "gorsel_arama_terimi": "Şahinkaya Kanyonu",
+      "wikidata_qid": "Q21527029"
+    },
+    {
+      "ad": "Köprülü Mehmet Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "17. yüzyılda Sadrazam Köprülü Mehmet Paşa tarafından inşa ettirilen külliye niteliğindeki cami, klasik Osmanlı mimarisinin taş işçiliğini ve ahşap süslemelerini yansıtır.",
+      "gorsel_arama_terimi": "Köprülü Mehmet Paşa Camii Vezirköprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Vezirköprü Bedesteni ve Taşhan",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Köprülüler döneminde ticaret yollarının güvenliği ve ticari hayatın canlılığı amacıyla kesme taştan inşa edilen bedesten ve bitişiğindeki han, özgün mimari planını korur.",
+      "gorsel_arama_terimi": "Vezirköprü Bedesteni",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Oymaağaç Höyüğü (Nerik)",
+      "kategori": "Antik Kent",
+      "aciklama": "Hititlerin kutsal fırtına tanrısı kenti olarak bilinen Nerik ile özdeşleştirilen höyük, çivi yazılı tabletler ve anıtsal sur kalıntılarıyla bölgenin en eski yerleşim katmanlarını sunar.",
+      "gorsel_arama_terimi": "Oymaağaç Höyüğü Vezirköprü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Vezirköprü Katığı",
+      "aciklama": "Yöreye özgü mayalama ve süzme teknikleriyle üretilen, yoğun kıvamı ve hafif ekşimsi lezzetiyle bilinen geleneksel bir süt ürünüdür."
+    },
+    {
+      "ad": "Kaz Tiridi",
+      "aciklama": "Kış aylarında pişirilen kaz etinin kendi suyunda ıslatılan yufkalar ve bulgur pilavı eşliğinde servis edildiği köklü bir ziyafet yemeğidir."
+    },
+    {
+      "ad": "Baklalı Sarma",
+      "aciklama": "Kuru bakla ve bulgur harcının asma yapraklarına sarılarak yavaş ateşte pişirilmesiyle hazırlanan özgün bir yöresel tencere yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kanyon gezileri ve tarihi sokak yürüyüşleri için ilkbahar sonu ile sonbahar ayları ılıman hava şartları açısından en elverişli dönemdir.",
+    "ulasim_notu": "Samsun il merkezine karayolu ile yaklaşık 115 kilometre mesafede bulunan ilçeye Havza veya Merzifon bağlantılı devlet yolları üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin geleneksel semaver ustalarının el yapımı yassı pirinç semaverleri, bölgenin asırlık metal işleme zanaatının yaşayan simgelerindendir."
+  },
+  "gorsel_arama_terimleri": [
+    "Şahinkaya Kanyonu",
+    "Vezirköprü tarihi evleri",
+    "Köprülü Mehmet Paşa Camii Vezirköprü",
+    "Vezirköprü Bedesteni"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "59",
+  "il_adi": "Tekirdağ",
+  "ilce_adi": "Saray",
+  "ilce_slug": "saray",
+  "ilce_qid": "Q1836514",
+  "spot": "Istranca Ormanları'nın Karadeniz kıyılarıyla buluştuğu Çamlıköy Kastro sahili, kadim su kemerleri ve dingin doğasıyla Tekirdağ'ın kuzeydoğu kapısı.",
+  "genel_bakis": "Tekirdağ'ın kuzeydoğusunda, Karadeniz kıyısına uzanan Saray, Yıldız Dağları'nın (Istrancalar) güneydoğu eteklerinde yer alır. Tarih boyunca Trak kabilelerinin yerleşimine sahne olan bölge, Roma ve Doğu Roma dönemlerinde başkent Konstantinopolis'in içme suyu ihtiyacını karşılayan devasa isale hatlarının ve su kemerlerinin geçtiği stratejik bir coğrafyadır. Ergene Havzası'nın orman dokusuyla birleştiği ilçe arazisi, meşe ve gürgen ormanlarıyla kaplı tepelerden oluşur.\n\nİlçenin Karadeniz sahil şeridinde yer alan Çamlıköy (Kastro), karaçam ormanlarının denizle ve Bahçeköy Deresi'nin lagün oluşturarak kıyıyla buluştuğu zengin bir ekosistem barındırır. Saray merkezinde yer alan Osmanlı mirası yapılar, çevredeki koruganlar, Güngörmez ve Ergene kaynakları boyunca uzanan yürüyüş patikaları, doğa sporları ve kültür meraklıları için sakin rotalar sunar. Geleneksel Trakya tarımı ve hayvancılığı, ilçenin sakin yaşam kültürünü şekillendirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çamlıköy Tabiat Parkı (Kastro)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karadeniz kıyısında, Bahçeköy Deresi'nin denize döküldüğü noktada yer alan tabiat parkı, Trakya'nın tek doğal karaçam ormanı ve zengin lagün ekosistemiyle öne çıkar.",
+      "gorsel_arama_terimi": "Kastro Çamlıköy Tekirdağ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Güngörmez Su Kemerleri ve Mağaraları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Güngörmez Köyü vadisinde yer alan Roma dönemi su iletim hattı kalıntıları ve çevresindeki doğal kaya sığınakları, antik mühendislik tarihini gözler önüne serer.",
+      "gorsel_arama_terimi": "Güngörmez su kemeri Saray Tekirdağ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ayaspaşa Camii ve Hamamı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Saray ilçe merkezinde yer alan ve 16. yüzyılda Sadrazam Ayas Mehmed Paşa tarafından yaptırılan külliye unsurları, klasik Osmanlı mimarisinin ilçedeki başlıca simgeleridir.",
+      "gorsel_arama_terimi": "Ayaspaşa Camii Saray Tekirdağ",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Saray manda yoğurdu ve peyniri",
+      "aciklama": "Istranca eteklerindeki sulak alanlarda ve dere yataklarında yetiştirilen mandaların sütünden elde edilen kıvamlı, yağlı yoğurt ve geleneksel peynir."
+    },
+    {
+      "ad": "Manda sütlü irmik tatlısı",
+      "aciklama": "Yöreye özgü yağlı manda sütüyle pişirilen, hafif şerbetli ve geleneksel kıvamlı bir Trakya süt tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları orman yürüyüşleri ve doğa gezileri için en dengeli dönemdir; yaz aylarında Çamlıköy sahili deniz havası almak isteyenleri çeker.",
+    "ulasim_notu": "Tekirdağ merkezden ve Çorlu'dan D567 ve D020 kara yolları üzerinden düzenli karayolu ulaşımı sağlanır; Çamlıköy kıyısına Saray ilçe merkezinden orman yoluyla ulaşılır.",
+    "kulturel_ipucu": "Roma su kemerleri kalıntılarını ve Güngörmez çevresini keşfederken ormanlık arazide yürüyüşe uygun arazi ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kastro Çamlıköy Tekirdağ",
+    "Ayaspaşa Camii Saray Tekirdağ",
+    "Güngörmez Saray Tekirdağ"
+  ]
+}

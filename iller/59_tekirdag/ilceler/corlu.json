@@ -1,0 +1,63 @@
+{
+  "plaka": "59",
+  "il_adi": "Tekirdağ",
+  "ilce_adi": "Çorlu",
+  "ilce_slug": "corlu",
+  "ilce_qid": "Q2834288",
+  "spot": "Ergene Havzası'nın merkezinde yer alan Çorlu, köklü Trak ve Osmanlı mirasını günümüzün dinamik Trakya kent dokusuyla buluşturur.",
+  "genel_bakis": "Ergene Havzası'nın verimli düzlüklerinde konumlanan Çorlu, tarih boyunca Balkanlar ile İstanbul arasındaki ana ticaret ve askeri intikal güzergahlarının kilit kavşak noktalarından biri olmuştur. Antik çağda Trak yerleşimlerine ev sahipliği yapan bölge, Roma ve Bizans devirlerinin ardından Osmanlı döneminde önemli bir menzil kenti kimliği kazanmıştır. 16. yüzyılda inşa edilen külliye yapıları, tarihi çeşmeler ve Osmanlı sivil mimari örnekleri, kentin yüzlerce yıllık geçmişini bugüne taşır.\n\nGünümüzde Tekirdağ'ın en büyük nüfus ve ticaret merkezi konumundaki ilçe, sanayi dinamizminin yanında zengin bir kültür mirasını da barındırır. Restore edilen tarihi konaklarda kurulan tematik müzeler, açık hava parkları ve canlı çarşı aksı, bölgenin tarihsel katmanlarını yansıtır. Çorlu, Ergene Ovası'nın geniş tarım arazileri ve çevresindeki kırsal yerleşimlerle birlikte Trakya kültürünün özgün bir temsilcisidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çorlu Süleymaniye Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kanuni Sultan Süleyman döneminde 1521 yılında inşa edilen cami, klasik Osmanlı mimarisinin Trakya'daki dikkate değer örneklerindendir. Kesme taş işçiliği ve sade kubbe planıyla ilçenin tarihi merkezini oluşturur.",
+      "gorsel_arama_terimi": "Çorlu Süleymaniye Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çorlu Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Doğu Roma döneminde kenti ve ana geçiş yollarını savunmak amacıyla kurulan kalıntı niteliğindeki sur parçaları, kentin Antik ve Orta Çağ savunma hattını belgeler.",
+      "gorsel_arama_terimi": "Çorlu Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çorlu Tarihi Belediye Binası",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "20. yüzyıl başlarında inşa edilen ve günümüzde kent belleği sergilerine ev sahipliği yapan tarihi taş yapı, geç dönem Osmanlı-Erken Cumhuriyet dönemi mimari özelliklerini sergiler.",
+      "gorsel_arama_terimi": "Çorlu Belediye Binası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gölbaşı Gençlik Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin güneybatısında yer alan gölet çevresindeki rekreasyon alanı, yürüyüş yolları ve yeşil dokusuyla Ergene düzlüklerinde açık hava dinlenme alanı sunar.",
+      "gorsel_arama_terimi": "Çorlu Gölbaşı Parkı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tekirdağ Köftesi",
+      "aciklama": "İnce çekilmiş dana ve kuzu kıymasının yoğrulup ızgarada pişirilmesiyle hazırlanan, bölgeye özgü acı biber salçası sosu eşliğinde servis edilen tescilli lezzet."
+    },
+    {
+      "ad": "Velimeşe Bozası",
+      "aciklama": "Çorlu ve yakın çevresinde geleneksel yöntemlerle darı, mısır ve buğday ununun fermente edilmesiyle üretilen, koyu kıvamlı geleneksel Trakya içeceği."
+    },
+    {
+      "ad": "Hayrabolu Tatlısı",
+      "aciklama": "Tuzsuz taze peynir hamurundan fırınlanıp şerbetle kaynatılarak hazırlanan, tahin ve ceviz eşliğinde sunulan geleneksel Trakya tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, Ergene düzlüklerindeki ılıman hava şartlarıyla tarihi yapıları ve açık alanları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İstanbul-Edirne TEM Otoyolu ve D-100 kara yolu üzerinde yer alan ilçeye kara yolu ve demir yolu seferleriyle kesintisiz erişim sağlanır.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında bölge köylerinden getirilen taze peynirler, tarhana ve yerel bağ ürünleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çorlu Süleymaniye Camii",
+    "Çorlu Tarihi Binalar",
+    "Çorlu Kalesi kalıntıları"
+  ]
+}

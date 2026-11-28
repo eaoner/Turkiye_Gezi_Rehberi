@@ -1,0 +1,60 @@
+{
+  "plaka": "59",
+  "il_adi": "Tekirdağ",
+  "ilce_adi": "Hayrabolu",
+  "ilce_slug": "hayrabolu",
+  "ilce_qid": "Q2924221",
+  "spot": "Ergene Havzası'nın verimli topraklarında yükselen Hayrabolu; köklü Osmanlı anıtları, tarihi köprüleri ve asırlık tatlı geleneğiyle Trakya içlerinin dingin tarihini yansıtır.",
+  "genel_bakis": "Hayrabolu, Tekirdağ'ın iç kesimlerinde Ergene Havzası'nın bereketli tarım arazileri üzerine kurulmuş kadim bir Trakya yerleşimidir. Antik dönemde Chariopolis adıyla anılan ilçe, Osmanlı döneminde Rumeli fetihlerinin önemli menzillerinden biri haline gelmiştir. İçinden geçen Hayrabolu Deresi ve çevresindeki dalgalı düzlükler, bölgenin tarih boyunca hem stratejik bir geçiş noktası hem de zengin bir tarım merkezi olmasını sağlamıştır.\n\nİlçe merkezi; Çorlulu Ali Paşa Camii, Güzelce Hasan Bey Camii ve tarihi köprüler gibi klasik Osmanlı mimarisinin zarafetini taşıyan anıtsal yapılara ev sahipliği yapar. Geleneksel üretimin ve tarımsal zenginliğin simgesi olan Hayrabolu, asırlık geçmişe sahip meşhur peynir tatlısı ve kırsal dokusuyla ziyaretçilerine Trakya'nın sakin ve köklü kültürel mirasını yakından tanıma fırsatı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çorlulu Ali Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı Sadrazamı Çorlulu Ali Paşa tarafından 18. yüzyıl başında inşa ettirilen yapı, kesme taş işçiliği ve klasik mimari detaylarıyla ilçenin en görkemli ibadethanelerindendir.",
+      "gorsel_arama_terimi": "Çorlulu Ali Paşa Camii Hayrabolu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Güzelce Hasan Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fatih Sultan Mehmet'in damadı Güzelce Hasan Bey adına 15. yüzyıl sonlarında yaptırılan cami, kubbe mimarisi ve tarihi haziresiyle erken dönem Osmanlı mirasını temsil eder.",
+      "gorsel_arama_terimi": "Güzelce Hasan Bey Camii Hayrabolu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hayrabolu Tarihi Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hayrabolu Deresi üzerinde kesme taştan inşa edilmiş çok kemerli Osmanlı köprüsü, yüzyıllar boyunca kervan ve ordu yollarının geçiş güzergahı olarak hizmet vermiştir.",
+      "gorsel_arama_terimi": "Hayrabolu Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hayrabolu Göleti Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda yer alan gölet ve çevresi, Trakya bozkırının açık manzaralarını sunan ve kuş gözlemi yapılan sakin bir doğal alandır.",
+      "gorsel_arama_terimi": "Hayrabolu Göleti",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hayrabolu Tatlısı",
+      "aciklama": "Bölgenin taze tuzsuz peyniri, irmik ve un karışımıyla fırınlanıp şerbetlenen, geleneksel olarak manda kaymağı ve tahin eşliğinde servis edilen tescilli tatlıdır."
+    },
+    {
+      "ad": "Hayrabolu Peyniri",
+      "aciklama": "Yörenin zengin meralarında otlayan koyun ve inek sütlerinden geleneksel usullerle üretilen, sert ve yağlı kıvamdaki beyaz peynirdir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve erken sonbahar ayları; tarım arazilerinin yeşillendiği ve iklimin ılıman olduğu en uygun zamandır.",
+    "ulasim_notu": "Tekirdağ il merkezine yaklaşık 50 kilometre mesafede yer alır; il merkezi ve komşu ilçelerden düzenli karayolu seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki geleneksel çarşı dokusu ve anıt yapılar yürüyerek rahatlıkla keşfedilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çorlulu Ali Paşa Camii Hayrabolu",
+    "Güzelce Hasan Bey Camii Hayrabolu",
+    "Hayrabolu Köprüsü",
+    "Hayrabolu Tatlısı"
+  ]
+}

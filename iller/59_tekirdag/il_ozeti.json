@@ -1,0 +1,89 @@
+{
+  "plaka": "59",
+  "il_adi": "Tekirdağ",
+  "il_slug": "tekirdag",
+  "il_qid": "Q129387",
+  "bolge": "Marmara",
+  "kapak_baslik": "Marmara'nın Kıyısında Bağlar ve Yamaçlar",
+  "kapak_alt_baslik": "Ganos Dağları'nın dik yamaçlarından Marmara Denizi'ne uzanan kıyı şeridi, asırlık bağ kültürü ve zengin Osmanlı mirası.",
+  "kapak_gorsel_sorgulari": [
+    "Rustem Pasha Mosque Tekirdag",
+    "Ucmakdere Tekirdag",
+    "Rakoczi Museum Tekirdag",
+    "Hora Lighthouse Sarkoy"
+  ],
+  "editoryal_giris": "Marmara Denizi'nin kuzeybatı kıyısında uzanan Tekirdağ, Trakya'nın verimli tarım toprakları ile Ganos Dağları'nın denize dik inen engebeli sırtlarının buluştuğu coğrafi bir kavşaktır. Antik Çağ'da Trak krallıklarının yerleşim alanı olan bölge, Bizans ve Osmanlı dönemlerinde hem deniz yolu hem de kara ulaşımındaki kilit iskelesiyle önemini korumuştur. Şehir merkezinde Mimar Sinan'ın imzasını taşıyan Rüstem Paşa Külliyesi ve Macar bağımsızlık hareketinin lideri II. Ferenc Rákóczi'nin sürgün yıllarını geçirdiği konak, kentin köklü tarihsel birikimini yansıtan başlıca anıtsal yapılardır.\n\nKıyı hattı boyunca uzanan bağ terasları, Şarköy ve Mürefte kıyılarından Uçmakdere'nin sarp yamaçlarına kadar uzanan zengin bir doğa peyzajı oluşturur. Kuzeyde Istranca ormanlarına komşu olan Saray ve Çamlıköy hattı, Karadeniz ikliminin serinliğini güneydeki Akdeniz mikroiklimine bağlar. Zengin deniz ürünleri, coğrafi işaretli lezzetleri ve asırlık kırsal yaşam geleneğiyle Tekirdağ, hem sakin kıyı rotaları hem de derin kültür mirası arayanlar için özgün bir Trakya güzergahıdır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Marmara kıyısında Akdeniz geçiş iklimi, kuzey kesimlerinde ise Karadeniz ve karasal iklim etkileri görülür. Ganos Dağları kıyıya paralel yükselir.",
+    "en_iyi_mevsim": "İlkbahar sonu ve sonbahar ayları; bağ bozumu dönemi olan eylül ve ekim özellikle elverişlidir.",
+    "ulasim_mantigi": "İstanbul'a D100 ve TEM otoyoluyla doğrudan bağlıdır. Kıyı kasabaları ve dağ köyleri arasındaki virajlı sahil yollarında özel araç kullanımı uygundur.",
+    "one_cikan_kimlik": [
+      "Ganos Dağları ve kıyı terasları",
+      "Rüstem Paşa Külliyesi ve Mimar Sinan mirası",
+      "Rakoczi Evi ve Macar tarihi bağı",
+      "Marmara bağcılık ve zeytincilik geleneği"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Kıyı Hafızası",
+      "duraklar": [
+        "Rüstem Paşa Külliyesi",
+        "Rakoczi Müzesi",
+        "Namık Kemal Evi",
+        "Tekirdağ Arkeoloji ve Etnografya Müzesi"
+      ],
+      "aciklama": "Güne Süleymanpaşa merkezindeki Mimar Sinan yapıtı Rüstem Paşa Camii ve külliyesiyle başlanır. Ardından Macar Prensi Rákóczi'nin yaşadığı müze ev ve Namık Kemal'in hatırasını yaşatan konak ziyaret edilir, gün kıyı kordonundaki arkeoloji müzesiyle tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Ganos Dağları ve Sahil Yolu",
+      "duraklar": [
+        "Kumbağ",
+        "Uçmakdere",
+        "Gaziköy",
+        "Hoşköy Hora Feneri",
+        "Mürefte"
+      ],
+      "aciklama": "Kumbağ'dan başlayarak Marmara'ya dik inen Ganos Dağları eteklerindeki virajlı sahil yolu izlenir. Eski bir Rum yerleşimi olan Uçmakdere'de anıt çınarlar ve ahşap mimari görülür; ardından tarihi Hora Feneri ve Mürefte kıyıları gezilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Antik Kıyılar ve Doğa Geçişi",
+      "duraklar": [
+        "Perinthos Antik Kenti",
+        "Çamlıköy Kastro Tabiat Parkı",
+        "Güneşkaya Kanyonu"
+      ],
+      "aciklama": "Marmaraereğlisi'nde yer alan akropol surları ve antik tiyatro kalıntılarıyla bilinen Perinthos Antik Kenti incelenir. Kuzeye doğru yönelerek Saray ilçesindeki karaçam ormanları ile Karadeniz kıyısının birleştiği Çamlıköy Tabiat Parkı'na geçilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Tekirdağ Köftesi",
+      "aciklama": "Bölgede yetişen dana ve kuzu etlerinin dengeli harmanlanıp dinlendirilmesiyle hazırlanan, yanında acı biber salçasıyla sunulan tescilli lezzet."
+    },
+    {
+      "ad": "Hayrabolu Tatlısı",
+      "aciklama": "Tuzsuz taze koyun veya inek peyniriyle hazırlanan, fırınlanıp şerbetlendikten sonra kaymak ve tahin eşliğinde servis edilen yöresel tatlı."
+    },
+    {
+      "ad": "Tekirdağ Peynir Helvası",
+      "aciklama": "Taze tuzsuz peynir, un, irmik ve şekerin bakır kazanlarda kavrulmasıyla üretilen, fırınlanmış veya sıcak tüketilen geleneksel tatlı."
+    },
+    {
+      "ad": "Cizleme",
+      "aciklama": "Mayalı akışkan hamurun sac üzerinde pişirilmesiyle hazırlanan, kırsal kahvaltı sofralarının temel unsuru olan Trakya akıtması."
+    },
+    {
+      "ad": "Kuzu Kapama",
+      "aciklama": "Trakya kıvırcık kuzusunun eti ve taze soğanla pirinç tabanında fırınlanarak ağır ateşte pişirilen geleneksel kutlama yemeği."
+    },
+    {
+      "ad": "Velimeşe Bozası",
+      "aciklama": "Mısır, buğday unu ve suyun mayalandırılmasıyla üretilen, kıvamı ve hafif mayhoş aromasıyla bilinen coğrafi işaretli kış içeceği."
+    }
+  ],
+  "editoryal_not": "Kumbağ ile Şarköy arasındaki sahil yolu oldukça dar ve virajlıdır; bu rotada sürüş yaparken dikkatli olunmalıdır. Ganos Dağları yamaçları sonbahar aylarında sert rüzgarlar alabileceğinden giyim tercihlerinde hazırlıklı olunması önerilir."
+}

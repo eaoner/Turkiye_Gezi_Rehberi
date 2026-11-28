@@ -1,0 +1,52 @@
+{
+  "plaka": "59",
+  "il_adi": "Tekirdağ",
+  "ilce_adi": "Muratlı",
+  "ilce_slug": "muratli",
+  "ilce_qid": "Q2581023",
+  "spot": "Ergene Havzası'nın bereketli tarım topraklarında yer alan Muratlı, tarihi demiryolu mirası ve Trakya'nın sakin kırsal dokusuyla öne çıkar.",
+  "genel_bakis": "Tekirdağ il merkezinin kuzeyinde konumlanan Muratlı, geniş tarım arazileri ve Ergene Nehri kollarıyla çevrili bir Trakya yerleşimidir. Tarih boyunca göç yolları üzerinde bulunan ilçe, özellikle 19. yüzyılın son çeyreğinde Rumeli Demiryolu hattının buradan geçmesiyle bölgesel bir lojistik ve ticaret odağına dönüşmüştür. Cumhuriyet döneminde Atatürk'ün ziyareti ve Balkan göçmenlerinin iskanıyla modern bir kimlik kazanan ilçe, günümüzde sanayi ve tarımı bir arada barındıran dengeli bir yapıya sahiptir.\n\nİlçenin çehresini şekillendiren tarihi tren garı yerleşkesi, taş köprüleri ve çevresindeki ayçiçeği ile buğday tarlaları, ziyaretçilere dingin bir kırsal seyahat deneyimi sunar. Yerel yaşamın merkezinde yer alan parklar ve mesire alanları, bölgenin kültürel geçmişini yansıtan göçmen gelenekleriyle birleşerek Muratlı'yı Trakya rotalarında dinlendirici bir mola noktası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Muratlı Tren Garı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyıl sonlarında Şark Demiryolları kapsamında inşa edilen tarihi gar binası, dönemin mimari özelliklerini yansıtan taş işçiliği ve demiryolu mirasıyla ilçenin simgesidir.",
+      "gorsel_arama_terimi": "Muratlı Tren Garı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnanlı Çeşmesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İnanlı Mahallesi sınırlarında yer alan tarihi Osmanlı su yapısı, yörenin geleneksel taş işçiliğini ve su mimarisini günümüze taşır.",
+      "gorsel_arama_terimi": "Muratlı İnanlı Çeşmesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeşilsırt Deresi ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan dere kenarındaki koruluk alan, söğüt ağaçları altında Trakya düzlüklerinde yürüyüş ve doğa dinlenmesi imkanı sunar.",
+      "gorsel_arama_terimi": "Muratlı Yeşilsırt",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tekirdağ Köftesi",
+      "aciklama": "Bölgede yetiştirilen dana ve kuzu etlerinin dengeli harmanıyla hazırlanan, yanında acı biber salçası ile sunulan coğrafi işaretli lezzet."
+    },
+    {
+      "ad": "Kaçamak",
+      "aciklama": "Balkan göçmen kültürünün mirası olan, mısır ununun kaynar suda karıştırılarak pişirilmesi ve üzerine tereyağlı sos ile peynir dökülmesiyle yapılan geleneksel yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı; tarlaların yeşillendiği veya ayçiçeklerinin açtığı ılıman dönemler uygundur.",
+    "ulasim_notu": "Tekirdağ merkezden düzenli karayolu seferleriyle ulaşılabileceği gibi İstanbul-Edirne demiryolu hattı üzerinden trenle de erişim sağlanır.",
+    "kulturel_ipucu": "Balkan göçmen kültürünün etkisiyle şekillenen köy kahvelerinde taze demleme çay içebilir, yöresel hamur işleri hakkında bilgi alabilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Muratlı Tren Garı",
+    "Muratlı Tekirdağ",
+    "Muratlı İnanlı"
+  ]
+}

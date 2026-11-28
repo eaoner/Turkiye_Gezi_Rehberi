@@ -1,0 +1,64 @@
+{
+  "plaka": "59",
+  "il_adi": "Tekirdağ",
+  "ilce_adi": "Süleymanpaşa",
+  "ilce_slug": "suleymanpasa",
+  "ilce_qid": "Q16897309",
+  "spot": "Marmara kıyısında Osmanlı mimarisi, Macar bağımsızlık tarihi ve zengin Trakya lezzetlerini buluşturan Tekirdağ'ın merkez ilçesi.",
+  "genel_bakis": "Süleymanpaşa, Tekirdağ ilinin merkezi konumunda olup Marmara Denizi'nin kuzey kıyısında uzanmaktadır. Tarih boyunca antik Trak yerleşimlerinden Bizans ve Osmanlı dönemlerine uzanan köklü bir geçmişe ev sahipliği yapan ilçe, deniz ticareti ve tarımsal üretimin kesiştiği önemli bir liman kenti kimliği taşımaktadır. Mimar Sinan'ın imzasını taşıyan anıtsal yapılar, geleneksel ahşap konaklar ve deniz kıyısındaki kentsel doku ilçenin karakteristik silüetini şekillendirir.\n\nİlçe, Macaristan'ın bağımsızlık mücadelesinin sembol isimlerinden II. Rákóczi Ferenc'in sürgün yıllarını geçirdiği yer olması dolayısıyla Türk-Macar ilişkilerinde müstesna bir yere sahiptir. Sahil bandı boyunca uzanan yürüyüş güzergahları, müzeleri ve bereketli Trakya topraklarının sunduğu köklü mutfak kültürüyle Süleymanpaşa, bölgenin hem kültürel hem de idari kalbi niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Rüstem Paşa Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sadrazam Damat Rüstem Paşa adına Mimar Sinan tarafından 16. yüzyılda inşa edilen külliye; cami, medrese, bedesten ve kervansaray birimlerinden oluşur. Osmanlı klasik dönem mimarisinin Trakya'daki en önemli örneklerindendir.",
+      "gorsel_arama_terimi": "Rustem Pasha Mosque Tekirdag",
+      "wikidata_qid": "Q7383617"
+    },
+    {
+      "ad": "Rakoczi Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Macaristan'ın bağımsızlık önderi II. Rákóczi Ferenc'in 18. yüzyılda yaşadığı tarihi konaktır. Macar hükümeti tarafından müzeye dönüştürülen yapıda döneme ait eşyalar, el yazmaları ve anıtsal objeler sergilenmektedir.",
+      "gorsel_arama_terimi": "Rakoczi Museum Tekirdag",
+      "wikidata_qid": "Q3656461"
+    },
+    {
+      "ad": "Namık Kemal Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Vatan şairi Namık Kemal'in anısını yaşatmak amacıyla inşa edilen geleneksel Tekirdağ konağı mimarisindeki müzedir. Şairin eserleri, belgeleri ve 19. yüzyıl Osmanlı kentsel yaşamını yansıtan etnografik unsurlar yer alır.",
+      "gorsel_arama_terimi": "Namik Kemal House Tekirdag",
+      "wikidata_qid": "Q6961730"
+    },
+    {
+      "ad": "Tekirdağ Arkeoloji ve Etnografya Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Erken Tunç Çağı'ndan Helenistik, Roma ve Osmanlı dönemlerine uzanan geniş bir arkeolojik koleksiyona sahiptir. Eski vali konağı binasında hizmet veren müzede Trak dönemine ait mezar stelleri ve krallık buluntuları dikkat çeker.",
+      "gorsel_arama_terimi": "Tekirdag Museum",
+      "wikidata_qid": "Q12812075"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tekirdağ Köftesi",
+      "aciklama": "Bölgeye özgü dana eti ve özel baharat karışımıyla hazırlanan, yanında geleneksel acı biber salçası ile servis edilen tescilli yöresel tat."
+    },
+    {
+      "ad": "Peynir Helvası",
+      "aciklama": "Tuzsuz taze peynir, irmik, şeker ve yumurta sarısının özenle fırınlanması veya pişirilmesiyle yapılan Tekirdağ'ın köklü tatlısı."
+    },
+    {
+      "ad": "Hayrabolu Tatlısı",
+      "aciklama": "Tuzsuz taze peynir ve un harcından hazırlanıp fırınlanan, şerbetlendikten sonra tahin ve cevizle sunulan geleneksel Trakya tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Marmara ikliminin yumuşak hissedildiği mayıs ile ekim ayları arasındaki dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "İstanbul yönünden D110 ve TEM otoyolu üzerinden karayoluyla, Tekirdağ Limanı ve şehirlerarası otobüs hatlarıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Rüstem Paşa Bedesteni çevresindeki tarihi çarşı dokusunu ve deniz kıyısındaki Barış ve Özgürlük Parkı güzergahını yürüyerek keşfedebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Rustem Pasha Mosque Tekirdag",
+    "Rakoczi Museum Tekirdag",
+    "Namik Kemal House Tekirdag",
+    "Tekirdag Museum"
+  ]
+}

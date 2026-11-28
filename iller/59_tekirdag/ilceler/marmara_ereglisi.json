@@ -1,0 +1,52 @@
+{
+  "plaka": "59",
+  "il_adi": "Tekirdağ",
+  "ilce_adi": "Marmara Ereğlisi",
+  "ilce_slug": "marmara_ereglisi",
+  "ilce_qid": "Q2025428",
+  "spot": "Marmara Denizi'ne uzanan burun üzerinde kurulu Perinthos Antik Kenti'nin mirasını, açık hava müzesini ve kıyı jeolojisini barındıran tarihi liman yerleşimi.",
+  "genel_bakis": "Marmara Ereğlisi, Tekirdağ'ın doğusunda Marmara Denizi'ne doğru uzanan üçgen biçimli bir yarımada üzerinde yer alır. Antik Çağ'da Sisamlı (Samos) denizciler tarafından Perinthos adıyla kurulan yerleşim, Roma ve Doğu Roma dönemlerinde Trakya eyaletinin idari ve ticari merkezlerinden biri olarak öne çıkmıştır. Tarihi yarımadanın her köşesinde mermer sütun kaideleri, lahit parçaları ve yazıtlar göze çarpar.\n\nİlçe günümüzde köklü liman geçmişinin izlerini taşıyan açık hava arkeoloji alanı, falezli kıyı şeridi ve deniz manzaralı yürüyüş güzergahlarıyla öne çıkar. Geniş tarım arazileri ile deniz topoğrafyasının buluştuğu ilçe, Trakya'nın sahil bandındaki en eski kentsel yerleşim katmanlarını bünyesinde barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Perinthos Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Marmara Denizi kıyısında MÖ 6. yüzyılda kurulan antik kentin akropolü, tiyatrosu, bazilikası ve sur kalıntıları yarımada topoğrafyasına yayılır. Roma döneminde Trakya eyaletinin başkentliğini üstlenen kent, anıtsal taş işçiliğinin izlerini sergiler.",
+      "gorsel_arama_terimi": "Perinthos",
+      "wikidata_qid": "Q1229341"
+    },
+    {
+      "ad": "Marmara Ereğlisi Açık Hava Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Perinthos kazılarında ve ilçe genelindeki hafriyatlarda ortaya çıkarılan Roma ile Bizans dönemlerine ait mermer lahitler, steller, adak yazıtları ve mimari sütun başlıkları açık alanda tematik olarak sergilenir.",
+      "gorsel_arama_terimi": "Marmara Ereğlisi açık hava müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ereğli Kıyı Falezleri ve Deniz Feneri",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yarımadanın uç noktasına konumlanan tarihi deniz feneri ve kıyı boyunca yükselen falezler, Marmara Denizi'nin panoramik siluetini sunar. Kıyı şeridi hem jeolojik aşınma formlarını hem de günbatımı rotalarını barındırır.",
+      "gorsel_arama_terimi": "Marmara Ereğlisi fener",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tekirdağ Köftesi",
+      "aciklama": "Dana ve kuzu eti harcının mayalanıp dinlendirilmesiyle hazırlanan, ızgarada pişirilerek acı biber salçası eşliğinde servis edilen tescilli yöresel tat."
+    },
+    {
+      "ad": "Peynir Helvası",
+      "aciklama": "Tuzsuz taze koyun veya inek peyniri, un, irmik ve şekerle fırınlanarak ya da tencerede kavrularak hazırlanan geleneksel Trakya tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik kalıntıları ve kıyı hattını rahat gezebilmek için ilkbahar ve sonbahar ayları en elverişli zaman dilimidir.",
+    "ulasim_notu": "İstanbul-Tekirdağ D110 kara yolu üzerinden toplu taşıma araçları ve şehirler arası otobüslerle doğrudan ulaşılabilir.",
+    "kulturel_ipucu": "Açık hava müzesindeki steller üzerinde yer alan antik Grekçe ve Latince yazıtları incelemek için sabah saatleri tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Perinthos",
+    "Marmaraereğlisi",
+    "Marmara Ereğlisi açık hava müzesi"
+  ]
+}

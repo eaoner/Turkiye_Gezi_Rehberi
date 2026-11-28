@@ -1,0 +1,52 @@
+{
+  "plaka": "59",
+  "il_adi": "Tekirdağ",
+  "ilce_adi": "Ergene",
+  "ilce_slug": "ergene",
+  "ilce_qid": "Q49103334",
+  "spot": "Ergene Nehri havzasında verimli tarım toprakları ve coğrafi işaretli Velimeşe bozası ile öne çıkan Trakya ilçesi.",
+  "genel_bakis": "Ergene, Marmara Bölgesi'nin Ergene Havzası üzerinde, Çorlu'dan ayrılarak ilçe statüsü kazanmış merkezi bir Trakya yerleşimidir. Adını Meriç Nehri'nin en önemli kollarından biri olan Ergene Nehri'nden alan ilçe, düz ve hafif dalgalı tarım arazileriyle çevrilidir. Tarihsel süreç boyunca Balkanlar ile İstanbul arasındaki ana geçiş güzergâhında yer alması, bölgenin iskân yapısını ve ticari hareketliliğini doğrudan şekillendirmiştir.\n\nİlçede tarımsal üretim geleneği ve yerel kültür unsurları kuvvetli biçimde korunmaktadır. Özellikle Velimeşe yerleşimiyle özdeşleşen ve geleneksel yöntemlerle darı unundan üretilen boza kültürü, yörenin en belirgin somut olmayan kültürel mirasıdır. Çorlu Deresi kıyıları, Marmaracık mevkisindeki mesire alanları ve geniş ayçiçeği ile buğday tarlaları, ilçenin tipik Trakya kırsal dokusunu yansıtan özgün peyzajını oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ergene Nehri ve Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Istranca Dağları'ndan doğup Meriç ile birleşen nehrin ilçe sınırlarından geçen bölümü ve etrafındaki geniş tarımsal taşkın ovaları, Trakya'nın hidrolojik omurgasını oluşturur.",
+      "gorsel_arama_terimi": "Ergene Nehri",
+      "wikidata_qid": "Q81855"
+    },
+    {
+      "ad": "Velimeşe Tarihi Yerleşimi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Trakya göçmen kültürünü barındıran yerleşim, dar sokak dokusu ve asırlık boza üretim mirasıyla ilçenin kültürel kimliğini temsil eder.",
+      "gorsel_arama_terimi": "Velimeşe Ergene",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Marmaracık Göleti ve Koruluğu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan gölet ve çevresindeki koruluk alan, su kenarı yürüyüş rotaları ve açık hava rekreasyon imkânı sunar.",
+      "gorsel_arama_terimi": "Marmaracık Göleti",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Velimeşe Bozası",
+      "aciklama": "Darı unu, su ve şeker kullanılarak mayalandırılan, hafif ekşi-tatlı kıvamıyla coğrafi işaret tesciline sahip geleneksel kış içeceği."
+    },
+    {
+      "ad": "Tekirdağ Cizlemesi",
+      "aciklama": "Maya, un ve süt ile hazırlanan akışkan hamurun sac üzerinde pişirilmesiyle yapılan Trakya tipi akıtma lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Ayçiçeği tarlalarının sarıya büründüğü yaz başı ile boza üretiminin canlandığı sonbahar ve kış ayları.",
+    "ulasim_notu": "D100 karayolu ve TEM otoyolu bağlantılarıyla Tekirdağ merkez ile Çorlu üzerinden kara yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Velimeşe'de üretilen geleneksel tescilli bozayı taze sarı leblebi eşliğinde yerinde tatmak köklü bir ritüeldir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ergene Nehri",
+    "Velimeşe",
+    "Marmaracık Ergene"
+  ]
+}

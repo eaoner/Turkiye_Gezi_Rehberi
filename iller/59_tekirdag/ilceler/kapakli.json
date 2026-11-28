@@ -1,0 +1,52 @@
+{
+  "plaka": "59",
+  "il_adi": "Tekirdağ",
+  "ilce_adi": "Kapaklı",
+  "ilce_slug": "kapakli",
+  "ilce_qid": "Q49105242",
+  "spot": "Ergene Havzası'nın kuzeydoğusunda yer alan Kapaklı, meşe ormanları, gölet alanları ve zengin göçmen mutfak kültürüyle tanınır.",
+  "genel_bakis": "Kapaklı, Ergene Havzası ile Istranca Dağları'nın güney yamaçları arasında uzanan hafif dalgalı plato üzerinde yer alır. 1877-1878 Osmanlı-Rus Savaşı'nın ardından Balkanlar'dan göç eden aileler tarafından kurulan yerleşim, adını su kaynağının üzerindeki kapaklı kuyudan almıştır. Uzun yıllar tarım ve hayvancılıkla geçinen ilçe, Cumhuriyet döneminde sanayi koridorunun gelişmesiyle büyümüş, buna karşın kuzey kesimindeki meşe ve gürgen ormanları doğal karakterini korumuştur.\n\nİlçe coğrafyası, orman içi yürüyüş rotaları ve sulak alanlarıyla Trakya'nın sakin dinlenme noktalarından biridir. Kazak Gölü ve Pınarça Deresi vadisi, çevre illerden gelen doğaseverler için temiz hava ve yürüyüş olanakları sunar. Balkan muhacirlerinin taşıdığı geleneksel yaşam tarzı, yöresel hamur işleri ve süt ürünleri etrafında şekillenen mutfak kültüründe canlılığını sürdürür.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kazak Gölü Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin kuzeyinde yer alan yapay gölet çevresindeki sazlıklar, yürüyüş yolları ve meşe ağaçlarıyla kaplı dinlenme sahasıdır.",
+      "gorsel_arama_terimi": "Kazak Gölü Kapaklı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pınarça Çamlığı ve Mesire Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Pınarça Mahallesi civarında uzanan çam ve meşe korusu, zengin bitki örtüsü ve açık hava gezinti parkurlarıyla öne çıkan doğal alandır.",
+      "gorsel_arama_terimi": "Pınarça Kapaklı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Kapaklı Su Kaynağı Mevkii",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçeye adını veren ve Osmanlı döneminde göçmen yerleşimciler tarafından taş kapakla korumaya alınan tarihi kuyu ve çeşme havzasıdır.",
+      "gorsel_arama_terimi": "Kapaklı Tekirdağ",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Cizleme (Akıtma)",
+      "aciklama": "Balkan göçmenleri tarafından sac veya tavada mayalı hamurdan ince dökülerek pişirilen, tereyağı veya peynir eşliğinde tüketilen geleneksel hamur işidir."
+    },
+    {
+      "ad": "Kapaklı Kaçamağı",
+      "aciklama": "Mısır ununun kaynar suda tahta kaşıkla yoğrularak pişirilmesi, üzerine eritilmiş tereyağı ve kavrulmuş kıyma veya tuzsuz taze peynir dökülmesiyle sunulan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kazak Gölü ve ormanlık alanlarda yürüyüş için mayıs, haziran ve eylül ayları son derece uygundur.",
+    "ulasim_notu": "Tekirdağ ve İstanbul istikametinden Çerkezköy bağlantılı bölünmüş kara yolu üzerinden kolayca erişilir.",
+    "kulturel_ipucu": "Balkan kökenli nüfusun yoğunluğu sebebiyle yörede süt ürünleri ve geleneksel fırıncılık kültürü oldukça gelişmiştir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kazak Gölü Kapaklı",
+    "Pınarça Tekirdağ",
+    "Kapaklı Ormanları"
+  ]
+}

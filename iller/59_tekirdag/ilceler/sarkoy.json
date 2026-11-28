@@ -1,0 +1,64 @@
+{
+  "plaka": "59",
+  "il_adi": "Tekirdağ",
+  "ilce_adi": "Şarköy",
+  "ilce_slug": "sarkoy",
+  "ilce_qid": "Q2193311",
+  "spot": "Marmara Denizi kıyısında uzanan uzun kumsalları, Ganos Dağları eteklerindeki bağ rotaları ve tarihi balıkçı yerleşimleriyle öne çıkan kıyı ilçesi.",
+  "genel_bakis": "Tekirdağ'ın güneybatısında Marmara Denizi boyunca uzanan Şarköy, kuzeyini kuşatan Ganos Dağları ile deniz arasında kalan korunaklı mikroklimalı yapısıyla dikkat çeker. Kıyı şeridi boyunca uzanan mavi bayraklı kumsalları, asırlık zeytinlikleri ve yamaçları kaplayan bağ alanları, ilçenin hem tarımsal hem de kıyı turizmindeki karakterini belirler.\n\nİlçe genelinde yer alan Hoşköy, Mürefte ve Eriklice gibi tarihi kıyı köyleri, geleneksel sivil mimarisi ve denizcilik geçmişiyle köklü bir kültürel mirası taşır. Şarköy aynı zamanda rüzgar sörfü ve doğa yürüyüşü gibi açık hava etkinlikleri için bölgenin önemli merkezleri arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hora Feneri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hoşköy sahilinde 1861 yılında Fransız mühendisler tarafından inşa edilen deniz feneri, döküm demir gövdesi ve Marmara Denizi'ne hakim konumuyla ilçenin simge tarihi yapıları arasındadır.",
+      "gorsel_arama_terimi": "Hora Feneri Sarkoy",
+      "wikidata_qid": "Q12809930"
+    },
+    {
+      "ad": "Mürefte Sahili",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel balıkçı limanı, asırlık çınar altı meydanları ve zeytinliklerle çevrili kıyı dokusuyla öne çıkan tarihi yerleşim alanıdır.",
+      "gorsel_arama_terimi": "Mürefte Tekirdağ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eriklice Köyü",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Marmara kıyısında zeytincilik geleneği, taş sokakları ve tarihi dokusunu koruyan sivil mimarlık örnekleriyle bilinen kıyı köyüdür.",
+      "gorsel_arama_terimi": "Eriklice Şarköy",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ganos Dağı Yamaçları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Şarköy'ün gerisinde yükselen dağ silsilesi, sunduğu Marmara manzarası, yürüyüş patikaları ve zengin bitki örtüsüyle önemli bir açık hava rotası oluşturur.",
+      "gorsel_arama_terimi": "Ganos Dağları Tekirdağ",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şarköy Zeytini ve Zeytinyağı",
+      "aciklama": "Ganos Dağları eteklerindeki mikroklimalı yamaçlarda yetişen zeytinlerden elde edilen, düşük asit oranına sahip yöresel zeytinyağı."
+    },
+    {
+      "ad": "Üzüm Pekmezi",
+      "aciklama": "İlçenin köklü bağcılık geleneği doğrultusunda yerel üzümlerden geleneksel kazan kaynatma yöntemiyle hazırlanan katkısız pekmez."
+    },
+    {
+      "ad": "Tekirdağ Peynir Helvası",
+      "aciklama": "Tuzsuz taze peynir, irmik ve un ile pişirilen, yörenin meşhur geleneksel tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı ve deniz odaklı geziler için haziran-eylül dönemi, doğa yürüyüşleri ve bağ bozumunu deneyimlemek için ise eylül ve ekim ayları uygundur.",
+    "ulasim_notu": "Tekirdağ merkezden sahil yolu (D555 ve sahil güzergahı) veya Malkara üzerinden kara yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Kıyı hattındaki köylerde sabah erken saatlerde balıkçıların limana dönüşünü izlemek ve zeytin hasadı döneminde yerel üreticilerin çalışmalarını gözlemlemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Hora Feneri",
+    "Şarköy Tekirdağ",
+    "Mürefte",
+    "Ganos Dağları"
+  ]
+}

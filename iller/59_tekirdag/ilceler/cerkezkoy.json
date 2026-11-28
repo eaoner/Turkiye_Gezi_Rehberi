@@ -1,0 +1,52 @@
+{
+  "plaka": "59",
+  "il_adi": "Tekirdağ",
+  "ilce_adi": "Çerkezköy",
+  "ilce_slug": "cerkezkoy",
+  "ilce_qid": "Q2678987",
+  "spot": "Ergene Havzası'nın sanayi ve ulaşım kavşağında yer alan Çerkezköy, tarihi demiryolu mirası ve ormanlık dinlenme alanlarıyla öne çıkar.",
+  "genel_bakis": "Ergene Havzası'nın doğusunda konumlanan Çerkezköy, 1877-1878 Osmanlı-Rus Savaşı sonrasında bölgeye yerleştirilen Çerkes muhacirler tarafından kurulmuş tarihi bir yerleşimdir. 19. yüzyılın son çeyreğinde Rumeli Demiryolu hattının buradan geçmesi, ilçenin ticari ve lojistik gelişiminde dönüm noktası olmuştur. Cumhuriyet döneminde hızla sanayileşen ilçe, günümüzde Trakya'nın en dinamik üretim merkezlerinden biri konumundadır.\n\nİlçe arazisi hafif dalgalı düzlükler ve meşe ormanlarıyla kaplı yeşil alanlardan oluşur. Sanayi kimliğinin yanı sıra tarihi Çerkezköy Tren Garı ve çevresindeki mesire alanları, bölgenin geçmişten bugüne uzanan kültürel sürekliliğini yansıtır. İstanbul ve Edirne demiryolu koridorunda bulunması, ilçeyi Trakya rotasında önemli bir geçiş noktası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Çerkezköy Tren Garı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şark Demiryolları (Chemins de fer Orientaux) projesi kapsamında 1870'li yıllarda inşa edilen tarihi gar binası, dönemin tipik Rumeli demiryolu mimarisini ve taş işçiliğini yansıtır.",
+      "gorsel_arama_terimi": "Çerkezköy Tren Garı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuşbahçe Doğal Yaşam ve Orman Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin batısında yer alan meşe ve gürgen ormanlarıyla çevrili mesire sahası, yürüyüş parkurları ve geniş dinlenme alanlarıyla bölgenin en bilinen yeşil durağıdır.",
+      "gorsel_arama_terimi": "Kuşbahçe mesire alanı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılpınar Tarihi Su Kuyusu ve Yerleşimi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Bölgenin erken göç dönemlerine tanıklık eden Kızılpınar mevkii, eski mahalle dokusu ve geleneksel köy çeşmeleriyle kırsal mirasın izlerini barındırır.",
+      "gorsel_arama_terimi": "Kızılpınar Çerkezköy",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çerkes Tavuğu",
+      "aciklama": "Haşlanmış tavuk eti, ceviz içi, sarımsak ve bayat ekmek içinin zeytinyağı veya tereyağında kızdırılmış pul biberle harmanlanmasıyla hazırlanan köklü bir lezzettir."
+    },
+    {
+      "ad": "Tekirdağ Peynir Helvası",
+      "aciklama": "Tuzsuz taze koyun veya inek peynirinin irmik, un ve şekerle ağır ateşte pişirilmesiyle yapılan, yöre genelinde fırınlanmış olarak da tüketilen tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Ormanlık alanlar ve açık hava yürüyüşleri için en elverişli dönem ilkbahar ve sonbahar aylarıdır.",
+    "ulasim_notu": "İstanbul-Edirne tren hattı ve D-100 kara yolu bağlantısıyla ulaşım son derece rahattır.",
+    "kulturel_ipucu": "İlçenin göçmen kökenli zengin demografik yapısı, mutfak kültüründeki hamur işi ve süt ürünleri çeşitliliğine doğrudan yansımıştır."
+  },
+  "gorsel_arama_terimleri": [
+    "Çerkezköy Tren Garı",
+    "Çerkezköy Demiryolu",
+    "Kuşbahçe Mesire Alanı"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "59",
+  "il_adi": "Tekirdağ",
+  "ilce_adi": "Malkara",
+  "ilce_slug": "malkara",
+  "ilce_qid": "Q2227273",
+  "spot": "Trakya'nın dalgalı tepeleri arasında köklü geçmişi, bereketli tarım havzası ve süt ürünleri geleneğiyle öne çıkan sakin bir durak.",
+  "genel_bakis": "Tekirdağ'ın batısında yer alan Malkara, verimli tarım toprakları ve antik çağlara uzanan geçmişiyle Trakya coğrafyasının karakteristik merkezlerindendir. Tarih boyunca Trak kabilelerinden Roma ve Bizans uygarlıklarına, ardından Osmanlı İmparatorluğu'na ev sahipliği yapan ilçe, İstanbul ile Balkanlar arasındaki stratejik ulaşım ağının önemli noktalarından biri olmuştur.\n\nİç kısımlarda uzanan tepelik arazisi, meşe koruları ve göletleriyle dingin bir kır peyzajı sergileyen yöre; geleneksel peynircilik zanaatı, köklü hayvancılık kültürü ve asırlık çeşmeleriyle ziyaretçilerine sakin bir rota vadeder. İlçe merkezindeki taş yapılar ve kırsal köylerdeki geleneksel mimari izler, Trakya'nın yerel mirasını keşfetmek isteyenler için değer taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Eski Kaşar Mandıraları ve Kültür Rotası",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Malkara'nın süt ve süt ürünleri mirasını yansıtan geleneksel mandıra kültürü, ilçenin kırsal dokusunda yüzyıllardır süregelen peynircilik ustalığını sergiler.",
+      "gorsel_arama_terimi": "Malkara peynir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çavuşköy Göleti Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede konumlanan gölet, meşe ağaçlarıyla çevrili su kıyısında doğa yürüyüşü ve kır dinlenmesi imkanı sunan ferah bir açık alandır.",
+      "gorsel_arama_terimi": "Malkara gölet",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gazi Ömer Bey Camii ve Tarihi Alanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde Malkara'nın imarında önemli payı olan akıncı beylerinden Gazi Ömer Bey anısına inşa edilen tarihi cami, klasik dönem mimari izlerini taşır.",
+      "gorsel_arama_terimi": "Gazi Ömer Bey Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Malkara Eski Kaşarı",
+      "aciklama": "Yörenin meralarında beslenen koyun ve inek sütlerinden mevsiminde üretilip dinlendirilen, sert dokulu ve coğrafi işaret tescilli geleneksel peynir."
+    },
+    {
+      "ad": "Malkara Köftesi",
+      "aciklama": "Bölge hayvanlarının doğal etlerinden katkısız hazırlanan, kendine has baharat dengesi ve ızgara pişirme yöntemiyle öne çıkan lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve erken sonbahar ayları, Trakya kırsalının serin havasında doğa yürüyüşleri ve yerel kültür keşifleri için en elverişli dönemdir.",
+    "ulasim_notu": "Tekirdağ il merkezine yaklaşık 55 kilometre mesafede bulunan ilçeye D110 karayolu üzerinden düzenli otobüs ve minibüs seferleriyle ulaşılır.",
+    "kulturel_ipucu": "Haftalık kurulan yerel üretici pazarında köylerden getirilen doğal süt ürünleri, bal ve ev yapımı erişteleri incelemek geleneksel yaşamı tanıma fırsatı sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Malkara Tekirdağ",
+    "Gazi Ömer Bey Camii Malkara",
+    "Tekirdağ Malkara manzara"
+  ]
+}

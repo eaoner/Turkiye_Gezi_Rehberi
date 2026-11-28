@@ -1,0 +1,64 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Yenişehir",
+  "ilce_slug": "yenisehir",
+  "ilce_qid": "Q15995630",
+  "spot": "Akdeniz kıyısında uzanan geniş sahil bandı, modern kültür merkezleri, üniversite yerleşkesi ve yeşil yürüyüş rotalarıyla kentin çağdaş yaşam odağı.",
+  "genel_bakis": "Yenişehir, Mersin'in modern kent dokusunu ve Akdeniz ile bütünleşen sahil şeridini simgeleyen merkezi ilçelerinden biridir. Toros Dağları'nın güney eteklerinden Akdeniz kıyılarına doğru uzanan ilçe, geniş bulvarları, çağdaş mimarisi ve sahil boyunca kesintisiz devam eden yeşil kuşaklarıyla öne çıkar. Mersin Üniversitesi ana yerleşkesine ve kentin en önemli kültür yapılarına ev sahipliği yapması, bölgeye dinamik ve canlı bir kültürel kimlik kazandırmaktadır.\n\nİlçe genelinde sahil şeridi boyunca uzanan Atatürk Parkı uzantısı, Kültür Park ve marinanın çevresi, yürüyüş yolları ve bisiklet parkurlarıyla açık hava etkinliklerinin merkezidir. Yenişehir; çağdaş sanat galerileri, arkeoloji müzesi ve anıtsal ibadet yapılarıyla tarihsel kökleri modern Akdeniz yaşamıyla buluşturan dengeli bir şehir deneyimi sunmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mersin Arkeoloji Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Yumuktepe Höyüğü kazılarından çıkarılan Neolitik dönem eserlerinden Roma ve Bizans devirlerine uzanan zengin koleksiyonlara ev sahipliği yapan çağdaş müze yapısıdır.",
+      "gorsel_arama_terimi": "Mersin Arkeoloji Müzesi",
+      "wikidata_qid": "Q6026365"
+    },
+    {
+      "ad": "Mersin Kültür Park Sahil Şeridi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yenişehir kıyısı boyunca palmiyeler arasında uzanan, geniş yürüyüş yolları, açık hava heykel alanları ve deniz manzaralı dinlenme noktaları barındıran sahil parkıdır.",
+      "gorsel_arama_terimi": "Mersin Sahil Parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mersin Deniz Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Türk denizcilik tarihine ışık tutan gemi modelleri, tarihi üniformalar, haritalar ve deniz muharebelerine ait anıtsal objelerin sergilendiği tematik kültür merkezidir.",
+      "gorsel_arama_terimi": "Mersin Deniz Müzesi",
+      "wikidata_qid": "Q6820610"
+    },
+    {
+      "ad": "Muğdat Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Klasik Osmanlı mimarisi üslubuyla inşa edilen ve altı minaresiyle Akdeniz kıyısında anıtsal bir silüet oluşturan kentin en büyük ibadet yapılarından biridir.",
+      "gorsel_arama_terimi": "Muğdat Camii Mersin",
+      "wikidata_qid": "Q6932400"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mersin Tantunisi",
+      "aciklama": "İnce kıyılmış dana etinin özel sac üzerinde pamuk yağı, toz biber ve su ilavesiyle kavrulup taze lavaş veya somun ekmek arasında sumaklı soğan ve maydanozla sunulduğu coğrafi işaretli lezzettir."
+    },
+    {
+      "ad": "Kerebiç",
+      "aciklama": "İrmik hamurunun ceviz veya fıstık içiyle doldurulup fırınlanması sonrası çöven otu kökünden elde edilen beyaz köpük helva eşliğinde servis edilen geleneksel tatlıdır."
+    },
+    {
+      "ad": "Cezerye",
+      "aciklama": "Karamelize edilen havuç püresinin şeker, ceviz, fındık veya Antep fıstığı ile harmanlanıp hindistan ceviziyle kaplanmasıyla hazırlanan yöresel tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman Akdeniz ikliminde sahil yürüyüşleri ve kültürel geziler için en elverişli dönemdir.",
+    "ulasim_notu": "İlçe içi ulaşım düzenli belediye otobüsleri ve minibüs hatlarıyla sağlanır; sahil bandı boyunca kesintisiz yaya ve bisiklet yolları bulunur.",
+    "kulturel_ipucu": "Sahil şeridindeki açık hava kültür etkinlikleri ve sergiler akşamüstü saatlerinde yoğunlaşır; yürüyüş rotaları gün batımıyla birlikte hareketlenir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mersin Arkeoloji Müzesi",
+    "Muğdat Camii Mersin",
+    "Mersin Deniz Müzesi",
+    "Mersin Kültür Park"
+  ]
+}

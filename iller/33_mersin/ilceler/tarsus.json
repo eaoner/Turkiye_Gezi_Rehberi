@@ -1,0 +1,71 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Tarsus",
+  "ilce_slug": "tarsus",
+  "ilce_qid": "Q2800095",
+  "spot": "Kilikya Ovası'nın binlerce yıllık kadim ticaret ve inanç kavşağı, Roma mirası ve Akdeniz mutfağı.",
+  "genel_bakis": "Tarsus, Çukurova'nın batı ucunda, Berdan Çayı'nın bereketli alüvyonlarıyla şekillenen kadim bir yerleşim merkezidir. Neolitik çağlardan bu yana kesintisiz iskân gören kent, Kilikya bölgesinin başkenti olarak Roma ve Doğu Roma dönemlerinde Akdeniz havzasının önde gelen felsefe, ticaret ve kültür merkezlerinden biri haline gelmiştir. Kleopatra Kapısı ve Roma antik yolu gibi günümüze ulaşan kalıntılar, kentin imparatorluk çağındaki stratejik gücünü yansıtır. Farklı inançların ve medeniyetlerin izlerini taşıyan tarihi doku, ilçenin kentsel kimliğini şekillendiren temel unsurdur.\n\nGözlükule Höyüğü'nden Danyal Peygamber Kabri'ne uzanan geniş tarihsel katmanlaşma, Osmanlı döneminde inşa edilen Kırkkaşık Bedesteni ve geleneksel Tarsus evleriyle zenginleşir. Akdeniz iklim kuşağında yer alan ilçe, Toroslar'dan ovaya inen vadileri ve zengin tarımsal üretimiyle öne çıkar. Geleneksel sokak dokusu, anıtsal taş yapıları ve kültürel birikimiyle Tarsus, bölgenin tarihsel ve coğrafi derinliğini bütüncül bir yapıda sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "St. Paul Kuyusu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hristiyanlık tarihinin önemli figürlerinden Aziz Pavlus'un doğduğu evin bahçesinde yer aldığı kabul edilen taş kuyu, kentin inanç turizmi mirasının merkezinde bulunur.",
+      "gorsel_arama_terimi": "St. Paul's Well Tarsus",
+      "wikidata_qid": "Q12811910"
+    },
+    {
+      "ad": "Kleopatra Kapısı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik Roma surlarından günümüze ulaşan tek kapı olan anıtsal kemerli yapı, kentin deniz yönündeki giriş kapısı olarak kullanılmıştır.",
+      "gorsel_arama_terimi": "Cleopatra's Gate Tarsus",
+      "wikidata_qid": "Q6815340"
+    },
+    {
+      "ad": "Eshab-ı Kehf Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yedi Uyurlar inancının Anadolu'daki en bilinen duraklarından biri olan doğal karstik mağara, üst kısımdaki Osmanlı dönemi mescidiyle bütünleşir.",
+      "gorsel_arama_terimi": "Eshab-ı Kehf Cave Tarsus",
+      "wikidata_qid": "Q6078703"
+    },
+    {
+      "ad": "Kırkkaşık Bedesteni",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ramazanoğulları döneminde Ulu Cami'ye gelir sağlamak amacıyla kesme taştan inşa edilen çok kubbeli kapalı çarşı, kentin geleneksel ticaret yapısını temsil eder.",
+      "gorsel_arama_terimi": "Kırkkaşık Bedesten Tarsus",
+      "wikidata_qid": "Q17094038"
+    },
+    {
+      "ad": "Tarsus Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Berdan Çayı'nın Roma İmparatoru Iustinianus döneminde taşkınları önlemek amacıyla yönünün değiştirilmesiyle oluşan şelale, çevresindeki kanyon vadisiyle doğal bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Tarsus Waterfall",
+      "wikidata_qid": "Q7686866"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tarsus Humusu",
+      "aciklama": "Haşlanmış nohut, tahin, limon ve sarımsak karışımının üzerine sıcak tereyağı ve kimyon gezdirilerek ılık sunulan yöresel lezzet."
+    },
+    {
+      "ad": "Cezerye",
+      "aciklama": "Karamelize havuç püresinin ceviz, fındık veya Antep fıstığı ile harmanlanıp Hindistan ceviziyle kaplanmasıyla hazırlanan geleneksel tatlı."
+    },
+    {
+      "ad": "Tarsus Kerebiçi",
+      "aciklama": "İrmik hamurunun ceviz veya fıstık içiyle doldurulup fırınlanması ve çöven otu kökünden elde edilen beyaz köpük helva eşliğinde servis edilmesiyle bilinir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki yüksek sıcaklık ve nem nedeniyle en uygun ziyaret dönemi ilkbahar (mart-mayıs) ve sonbahar (eylül-kasım) aylarıdır.",
+    "ulasim_notu": "Adana ve Mersin il merkezlerinden tren ve kara yolu ile kolayca ulaşılabilir; ilçe içi tarihi duraklar yürüme mesafesindedir.",
+    "kulturel_ipucu": "Tarihi Tarsus evlerinin yer aldığı sokak dokusunu yürüyerek keşfetmek ve çarşı bölgesindeki zanaatkârları gözlemlemek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kleopatra Kapısı Tarsus",
+    "St. Paul Kuyusu Tarsus",
+    "Tarsus Şelalesi",
+    "Kırkkaşık Bedesteni Tarsus"
+  ]
+}

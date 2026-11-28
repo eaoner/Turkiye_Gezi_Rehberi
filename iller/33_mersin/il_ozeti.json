@@ -1,0 +1,92 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "il_slug": "mersin",
+  "il_qid": "Q132637",
+  "bolge": "Akdeniz",
+  "kapak_baslik": "Toroslar'dan Akdeniz'e Kilikya Mirası",
+  "kapak_alt_baslik": "Antik limanlar, kanyonlar, kaleler ve narenciye bahçeleriyle örülü Doğu Akdeniz kıyısı",
+  "kapak_gorsel_sorgulari": [
+    "Kizkalesi Mersin castle sea",
+    "Mamure Castle Anamur",
+    "Kanlidivane ancient ruins Mersin",
+    "Alahan Monastery Mut Mersin"
+  ],
+  "editoryal_giris": "Toros Dağları'nın dik yamaçlarından Akdeniz'in berrak sularına uzanan Mersin, antik Kilikya coğrafyasının en köklü yerleşim kuşaklarından birini oluşturur. Tarih boyunca Doğu Akdeniz ticaret yollarının, liman kentlerinin ve dağ kalelerinin kavşak noktası olan bölge; Hitit, Roma, Bizans ve Karamanoğulları dönemlerinin mimari izlerini bir arada barındırır. Kıyı şeridi boyunca yükselen görkemli kaleler, sütunlu caddeler ve kanyon yamaçlarına oyulmuş kaya kabartmaları, kentin binlerce yıllık liman kültürünü ve stratejik önemini açıkça sergiler.\n\nİlin coğrafi yapısı, kireç taşı platolarının oluşturduğu derin kanyonlar, karstik çöküntüler ve zengin akarsu vadileriyle şekillenir. Silifke Ovası'ndan Çukurova'nın batı ucuna kadar uzanan bereketli tarım alanları, narenciye bahçeleri ve asırlık zeytinlikler kentin doğasını belirlerken, kıyı boyunca uzanan tarihi kalıntılar ile yüksek yaylaların serin iklimi Akdeniz yaşam kültürünün özgün bir sentezini sunar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Toros Dağları ile Akdeniz kıyısı arasında uzanan dağlık ve kıyı kuşağı. Yazları sıcak ve kurak, kışları ılık ve yağışlı tipik Akdeniz iklimi hakimdir.",
+    "en_iyi_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, sahil şeridi ve açık hava antik kent gezileri için en elverişli dönemdir.",
+    "ulasim_mantigi": "Adana ve Çukurova Havalimanı üzerinden otoyol ve demiryolu bağlantılarıyla ulaşılır. Kıyı boyunca uzanan D400 karayolu tüm sahil ilçelerini birbirine bağlar.",
+    "one_cikan_kimlik": [
+      "Kilikya Antik Kentleri ve Limanları",
+      "Kıyı Kaleleri ve Anıt Yapılar",
+      "Karstik Obruklar ve Kanyonlar",
+      "Narenciye Üretimi ve Akdeniz Mutfağı"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarsus ve Doğu Kıyısı Mirası",
+      "duraklar": [
+        "St. Paul Kuyusu",
+        "Kleopatra Kapısı",
+        "Nusrat Mayın Gemisi",
+        "Tarsus Şelalesi",
+        "Soli Pompeiopolis"
+      ],
+      "aciklama": "Tarihi Tarsus merkezindeki antik kapı ve mimari kalıntıları ziyaret ederek güne başlayıp ardından Mezitli sahilindeki Soli Pompeiopolis sütunlu caddesini inceleyin."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kilikya Kaleleri ve Karstik Obruklar",
+      "duraklar": [
+        "Kanlıdivane",
+        "Kızkalesi",
+        "Elaiussa Sebaste",
+        "Cennet ve Cehennem Obrukları",
+        "Astım Mağarası"
+      ],
+      "aciklama": "Erdemli ve Silifke hattında deniz kalesi Kızkalesi'nden Kanlıdivane ören yerine, ardından karstik çöküntü alanı olan Cennet ve Cehennem obruklarına uzanan tarihi ve doğal keşif rotası."
+    },
+    {
+      "gun": 3,
+      "baslik": "Göksu Vadisi ve Batı Kıyı Kaleleri",
+      "duraklar": [
+        "Uzuncaburç",
+        "Alahan Manastırı",
+        "Yerköprü Şelalesi",
+        "Mamure Kalesi",
+        "Anemurium Antik Kenti"
+      ],
+      "aciklama": "Mut ve Silifke dağ yamaçlarındaki anıtsal mabetleri ve Yerköprü Şelalesi'ni geçip kıyı boyunca ilerleyerek Anamur'un denize sıfır Mamure Kalesi ve Anemurium kalıntılarını keşfedin."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Tantuni",
+      "aciklama": "İnce kıyılmış dana etinin pamuk yağı, su ve toz biberle sac üzerinde kavrulup taze lavaş veya somun ekmek arasında sunulduğu geleneksel lezzet."
+    },
+    {
+      "ad": "Kerebiç",
+      "aciklama": "İrmik hamuru içerisine ceviz veya fıstık konularak fırınlanan, çöven otu kökünden elde edilen köpük helva ile servis edilen yöresel tatlı."
+    },
+    {
+      "ad": "Tarsus Humusu",
+      "aciklama": "Haşlanmış nohut, tahin, sarımsak ve kimyonun sıcak tereyağı ile harmanlanarak ılık servis edildiği köklü meze."
+    },
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, tahin, yer fıstığı, domates ve yeşilliklerin soğuk su ile sulandırılarak ya da sıkma şeklinde tüketildiği yöresel soğuk yemek."
+    },
+    {
+      "ad": "Cezerye",
+      "aciklama": "Karamelize havuç püresinin şeker, fındık veya ceviz ve çeşitli baharatlarla pişirilip hindistan cevizi ile kaplandığı geleneksel lokum türü."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen taze yufka ekmeğinin içerisine çökelek, soğan ve tereyağlı harç konularak rulo şeklinde sarılan pratik kahvaltılık."
+    }
+  ],
+  "editoryal_not": "Mersin kıyı şeridindeki açık hava antik yerleşimlerini gezerken yaz sıcaklarına karşı sabahın erken saatlerini tercih edin; kanyon ve obruk yürüyüşleri için kaymayan tabanlı ayakkabı edinin."
+}

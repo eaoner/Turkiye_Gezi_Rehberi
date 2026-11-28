@@ -1,0 +1,63 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Akdeniz",
+  "ilce_slug": "akdeniz",
+  "ilce_qid": "Q15995611",
+  "spot": "Akdeniz, Mersin Limanı'nın ticari canlılığını köklü demiryolu mirası, Atatürk Evi ve Latin İtalyan Katolik Kilisesi gibi anıtsal yapılarla harmanlayan merkezi bir ilçedir.",
+  "genel_bakis": "Mersin'in merkezini oluşturan Akdeniz ilçesi, kentin 19. yüzyılda küçük bir balıkçı köyünden Doğu Akdeniz'in en stratejik ticaret ve liman merkezlerinden birine dönüşümüne tanıklık etmiştir. Türkiye'nin en büyük konteyner limanlarından birine ev sahipliği yapan ilçe, deniz ticaretiyle gelişen çok kültürlü kent dokusunu günümüzde de korumaktadır. Tarihi taş yapılar, konsolosluk binaları, çan kuleleri ve minareler yan yana yükselerek ilçenin zengin geçmişini gözler önüne serer.\n\nİlçenin kentsel omurgasını oluşturan Uray ve İstiklal Caddeleri boyunca sıralanan tarihi konaklar, Atatürk Caddesi'nin sahil ferahlığı ve demiryolu mirası ilçeye özgün bir kimlik kazandırır. Kültür varlıkları, müzeleri ve canlı çarşılarıyla Akdeniz, Mersin'in hem ticari hem de kentsel tarihinin kalbidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mersin Atatürk Evi Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "1897 yılında dönemin saygın tüccarlarından Christman adına inşa edilen yapı, Mustafa Kemal Atatürk'ün Mersin ziyaretlerinde konakladığı tarihi bir konaktır. İki katlı kesme taş mimarisi, dönem mobilyaları ve Atatürk'ün kişisel eşyalarıyla Mersin kent tarihinin önemli simgelerindendir.",
+      "gorsel_arama_terimi": "Mersin Atatürk Evi",
+      "wikidata_qid": "Q12810842"
+    },
+    {
+      "ad": "Latin İtalyan Katolik Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyılın ortalarında inşa edilen ve Mersin Katedrali olarak da bilinen yapı, ilçenin kozmopolit ticaret geçmişini yansıtır. Neoklasik cephesi, yüksek tavanlı nef yapısı ve anıtsal çan kulesiyle Akdeniz'in tarihi kentsel dokusu içinde önemli bir mimari duraktır.",
+      "gorsel_arama_terimi": "Mersin Latin Katolik Kilisesi",
+      "wikidata_qid": "Q4409395"
+    },
+    {
+      "ad": "Mersin Garı ve Demiryolu Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Adana-Mersin demiryolu hattının 1886 yılında faaliyete geçmesiyle inşa edilen tarihi gar binası, kentin liman kenti kimliği kazanmasındaki en büyük etkendir. Gar sahasında yer alan açık hava müzesinde tarihi buharlı lokomotifler ve demiryolu ekipmanları sergilenmektedir.",
+      "gorsel_arama_terimi": "Mersin Garı",
+      "wikidata_qid": "Q6820641"
+    },
+    {
+      "ad": "Mersin Deniz Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Türk denizcilik tarihine ışık tutan müzede gemi modelleri, sancaklar, denizcilik teçhizatları ve Çanakkale ile Akdeniz deniz muharebelerine dair zengin bir koleksiyon sergilenir. Açık alanda sergilenen askeri toplar ve radar sistemleri dikkat çeker.",
+      "gorsel_arama_terimi": "Mersin Deniz Müzesi",
+      "wikidata_qid": "Q6820640"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tantuni",
+      "aciklama": "Kuşbaşı dana veya kuzu etinin haşlandıktan sonra özel sacda pamuk yağı, su ve toz biberle kavrulup sumaklı soğan ve maydanozla ince lavaşa sarılmasıyla hazırlanan tescilli lezzet."
+    },
+    {
+      "ad": "Cezerye",
+      "aciklama": "Karamelize edilen havuç püresinin şeker, ceviz veya fıstıkla yoğrulup dışının Hindistan ceviziyle kaplanmasıyla üretilen geleneksel tatlı."
+    },
+    {
+      "ad": "Kerebiç",
+      "aciklama": "İrmikli hamurun içine ceviz veya antep fıstığı doldurularak fırınlanan ve çöven otu kökünden hazırlanan beyaz köpük helvasıyla servis edilen tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki yüksek sıcaklık ve nem oranı nedeniyle Akdeniz ilçesi için en uygun gezi dönemi ilkbahar ve sonbahar aylarıdır.",
+    "ulasim_notu": "İlçe merkezine Adana ve Tarsus yönünden tren seferleriyle ulaşılabildiği gibi, şehir içi otobüs ve dolmuş hatlarıyla kolayca erişim sağlanır.",
+    "kulturel_ipucu": "Tarihi Uray Caddesi boyunca yürürken liman kenti mimarisinin izlerini sürebilir, taş konaklar arasındaki çarşıları keşfedebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Mersin Atatürk Evi",
+    "Mersin Latin Katolik Kilisesi",
+    "Mersin Garı"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Erdemli",
+  "ilce_slug": "erdemli",
+  "ilce_qid": "Q988315",
+  "spot": "Akdeniz kıyısında yükselen tarihi kaleleri, sarp kanyonlardaki kaya kabartmaları ve zengin narenciye bahçeleriyle öne çıkan kadim bir Kilikya yerleşimi.",
+  "genel_bakis": "Erdemli, Akdeniz kıyı şeridi boyunca uzanan verimli ovaları ve Toros Dağları'na doğru yükselen engebeli coğrafyasıyla Kilikya bölgesinin köklü geçmişini barındırır. Antik Çağ'dan itibaren önemli bir ticaret, zeytincilik ve liman merkezi olan ilçe, kıyı boyunca sıralanan antik yerleşimleri ve savunma yapılarıyla dikkat çeker. Yüzyıllar boyunca farklı medeniyetlerin izlerini harmanlayan bölge, günümüzde de zengin tarım arazileri ve tarihi dokusuyla önemini korumaktadır.\n\nİlçenin kıyı kesiminde deniz ticareti ve savunma amaçlı inşa edilen kaleler göze çarparken, iç kısımlara doğru uzanan vadilerde kaya mezarları ve anıtsal kabartmalar yer alır. Narenciye kokulu bahçelerin arasından geçen yollar, ziyaretçileri Roma ve Bizans dönemlerine ait mimari kalıntılara ve Toroslar'ın yüksek kesimlerindeki yayla kültürüne ulaştırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kızkalesi (Deniz Kalesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kıyıdan yaklaşık altı yüz metre açıkta küçük bir ada üzerine kurulu olan kale, Korykos Antik Kenti'nin deniz savunmasını sağlamak amacıyla inşa edilmiştir. Günümüze büyük ölçüde sağlam ulaşan surları, kuleleri ve avlusundaki şapel kalıntılarıyla Akdeniz'in simgesel Orta Çağ yapılarından biridir.",
+      "gorsel_arama_terimi": "Kızkalesi Mersin castle",
+      "wikidata_qid": "Q91278"
+    },
+    {
+      "ad": "Korykos Kara Kalesi",
+      "kategori": "Antik Kent",
+      "aciklama": "Deniz Kalesi'nin tam karşısında, anakarada yükselen savunma kompleksidir. Roma, Bizans ve Kilikya Ermeni Krallığı dönemlerinde kullanılan kalede çift sur duvarları, hendekler, sarnıçlar ve kilise kalıntıları yer alır.",
+      "gorsel_arama_terimi": "Corycus mainland castle Mersin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Adamkayalar Kabartmaları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şeytan Deresi Kanyonu'nun dik yamaçlarındaki kayalıklara oyulmuş kabartma figürler, Helenistik ve Roma dönemlerine tarihlenir. Ziyafet sahneleri, askerler ve dönemin soylularını betimleyen kabartmalar, sarp konumu ve işçiliğiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Adamkayalar Mersin reliefs",
+      "wikidata_qid": "Q6073100"
+    },
+    {
+      "ad": "Kayacı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Limonlu Çayı boyunca uzanan kanyon, dik kayalık yamaçları, çınar ağaçları ve zengin bitki örtüsüyle doğal bir koridor oluşturur. Toroslar'dan doğan akarsuyun oluşturduğu vadi tabanı, yürüyüş güzergahları ve dinlenme alanları barındırır.",
+      "gorsel_arama_terimi": "Limonlu Cayi Kayaci Vadisi Erdemli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen ince yufka ekmeğinin içerisine çökelek, peynir veya kavrulmuş soğan harcı konularak rulo halinde sarılan geleneksel bir hamur işidir."
+    },
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, tahin, yer fıstığı, kuru domates ve taze yeşilliklerin soğuk suyla yoğrulup kıvamlandırılmasıyla hazırlanan ferahlatıcı bir yöresel soğuk yemektir."
+    },
+    {
+      "ad": "Kerebiç",
+      "aciklama": "İrmik hamuru içerisine ceviz veya antep fıstığı konularak fırınlanan, çöven otu kökünden elde edilen beyaz köpük helva eşliğinde sunulan geleneksel bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları ılık hava koşulları sayesinde antik alanları ve kanyonları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Mersin-Antalya sahil karayolu (D400) ilçe merkezinden geçer; kıyı kalıntıları anayol üzerindedir, kanyon ve kabartmalara iç yollarla ulaşılır.",
+    "kulturel_ipucu": "Adamkayalar ve kanyon yürüyüşlerinde dik patikalar için kaymayan zeminli ayakkabılar tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kizkalesi Mersin castle",
+    "Adamkayalar Mersin",
+    "Corycus castle Mersin",
+    "Kayaci Vadisi Erdemli"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Bozyazı",
+  "ilce_slug": "bozyazi",
+  "ilce_qid": "Q896218",
+  "spot": "Akdeniz kıyısında Toros Dağları'nın eteklerine kurulan Bozyazı, antik liman kalıntıları, verimli muz bahçeleri ve el değmemiş koylarıyla öne çıkan sakin bir sahil ilçesidir.",
+  "genel_bakis": "Bozyazı, Mersin'in batı sahil şeridinde, Akdeniz ile Toros Dağları arasında uzanan dar ve verimli bir kıyı ovasında yer alır. İlçe merkezinde yükselen antik Nagidos yerleşimi ve kıyı boyunca uzanan kalıntılar, bölgenin antik çağlardan bu yana stratejik bir liman ve ticaret durağı olduğunu gösterir. Akdeniz'in ılıman iklimi sayesinde Türkiye'nin en önemli muz ve subtropikal meyve üretim merkezlerinden biri haline gelen ilçe, doğasını ve sakinliğini korumayı başarmıştır.\n\nİlçe coğrafyası, kıyı şeridindeki turkuaz koylar ile kuzeydeki dağlık yamaçların sunduğu yaylalar arasında belirgin bir tezat oluşturur. Bozyazı Çayı boyunca uzanan vadiler ve dik kayalık burunlar, doğa yürüyüşleri ve seyir molaları için elverişli güzergâhlar sunar. Akdeniz kıyı yolunun manzaralı etaplarından birine ev sahipliği yapan Bozyazı, hem antik Kilikya mirasını hem de geleneksel Akdeniz tarım ve yayla kültürünü bir arada barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Nagidos Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Bozyazı Çayı'nın denize döküldüğü noktadaki tepe üzerinde yer alan Nagidos, MÖ 5. yüzyıldan itibaren önemli bir koloni ve liman kenti olarak varlık göstermiştir. Akropol alanındaki sur izleri ve teraslar, antik Kilikya deniz ticaretinin izlerini taşır.",
+      "gorsel_arama_terimi": "Nagidos Bozyazı Mersin",
+      "wikidata_qid": "Q6958866"
+    },
+    {
+      "ad": "Softa Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinin doğusunda, kıyıya hâkim sarp bir tepe üzerine inşa edilmiş olan Orta Çağ tahkimatıdır. Roma ve Bizans dönemlerinde gözetleme amacıyla kullanılan kale, bozulmamış sur duvarları ve Akdeniz manzarasıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Softa Kalesi Bozyazı Mersin",
+      "wikidata_qid": "Q6026922"
+    },
+    {
+      "ad": "Bozyazı Çayı ve Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toroslar'dan doğup ilçe merkezinden denize dökülen Bozyazı Çayı, boyunca uzanan serin vadi ve narenciye bahçeleriyle ilçenin başlıca tatlı su kaynağıdır. Çevresindeki doğal yürüyüş güzergâhları dinlenme ve doğa gözlemi imkânı sunar.",
+      "gorsel_arama_terimi": "Bozyazı Çayı Mersin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Toslaklar Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bozyazı kıyılarında kayalık burunlar arasında korunaklı yapısıyla öne çıkan doğal bir kıyı girintisidir. Akdeniz'in berrak suları ile kıyı boyunca uzanan falez oluşumlarını bir arada sunan dingin bir kıyı alanıdır.",
+      "gorsel_arama_terimi": "Toslaklar Koyu Bozyazı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bozyazı Muzu",
+      "aciklama": "İlçenin mikroklima ikliminde yetişen, ince kabuğu, yoğun aroması ve tatlı yapısıyla bilinen tescilli yerli muzdur."
+    },
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, tahin, domates, taze yeşillikler ve yer fıstığı ezmesiyle yoğrularak soğuk suyla hazırlanan geleneksel bir Akdeniz yemeğidir."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen ince yufka ekmeğinin içine çökelek, kavrulmuş soğan ve tereyağı harcı konularak sarılan yöresel bir kahvaltılıktır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları ılıman hava sıcaklığı sayesinde açık hava gezileri ve yürüyüşler için en uygun dönemdir.",
+    "ulasim_notu": "D400 Akdeniz sahil yolu üzerinde bulunan ilçeye Mersin merkezden ve çevre ilçelerden kalkan otobüs ve minibüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "İlçede yaz aylarında yaylalara göç geleneği canlıdır; kıyı şeridinde ise muz hasadı ve sera tarımı yerel yaşamın merkezindedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Softa Kalesi Bozyazı",
+    "Nagidos Bozyazı Mersin",
+    "Bozyazı sahili Mersin"
+  ]
+}

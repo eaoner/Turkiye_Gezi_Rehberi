@@ -1,0 +1,64 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Anamur",
+  "ilce_slug": "anamur",
+  "ilce_qid": "Q485575",
+  "spot": "Akdeniz'in en güney ucunda yükselen Anamur, Toros Dağları ile deniz arasında korunan anıtsal kalesi, antik kenti ve muz bahçeleriyle öne çıkar.",
+  "genel_bakis": "Anamur, Anadolu yarımadasının güney sınırında, Akdeniz kıyısı boyunca uzanan köklü bir yerleşim merkezidir. İlçe, kuzeyinde yükselen sarp Toros Dağları ile güneyindeki Akdeniz arasında sıkışan dar kıyı şeridinde, kendine özgü mikroklima alanı oluşturur. Bu coğrafi yapı, antik çağlardan itibaren deniz ticaret yollarının denetimi açısından stratejik bir konuma sahip olmasını sağlamıştır. Tarih boyunca Kilikya bölgesinin mühim limanlarından biri sayılan yöre, Roma, Bizans, Anadolu Selçuklu ve Karamanoğulları dönemlerine ait savunma ve yerleşim miraslarını günümüze ulaştırmıştır.\n\nİlçenin kıyı kuşağında yer alan Mamure Kalesi ve Anemurium Antik Kenti, Akdeniz mimarlık tarihinin seçkin örnekleri arasında kabul edilir. Sahil hattından iç kesimlerdeki yaylalara doğru hızla değişen topoğrafya, Köşekbükü Mağarası gibi karstik oluşumları ve çam ormanlarıyla kaplı vadileri barındırır. Subtropikal iklim koşullarının sunduğu tarımsal zenginlik, Anamur muzu ve çileği gibi tescilli ürünlerin yanı sıra köklü Yörük kültürünün izlerini taşıyan geleneksel yaşam biçimini de beslemektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mamure Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Deniz kıyısında kayalık bir zemin üzerine inşa edilmiş olan kale, hendekle çevrili surları, 39 kulesi ve iç avlusuyla Türkiye'nin en iyi korunmuş Orta Çağ kalelerindendir. Roma temelleri üzerine Selçuklu ve Karamanoğulları tarafından genişletilmiştir.",
+      "gorsel_arama_terimi": "Mamure Kalesi",
+      "wikidata_qid": "Q920803"
+    },
+    {
+      "ad": "Anemurium Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Anadolu'nun en güney noktasındaki Anamur Burnu'nda kurulan antik liman kenti; tiyatro, odeon, hamamlar ve çok katlı anıtsal mezarlardan oluşan geniş nekropol alanıyla Roma ile Erken Bizans döneminin izlerini yansıtır.",
+      "gorsel_arama_terimi": "Anemurium",
+      "wikidata_qid": "Q529243"
+    },
+    {
+      "ad": "Köşekbükü Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ovabaşı Mahallesi sınırlarında yer alan karstik mağara, yüzlerce yıllık sarkıt ve dikit oluşumlarıyla bilinir. Yüksek nem ve sabit sıcaklık değerlerine sahip iç mekanıyla bölgenin önemli jeolojik oluşumlarındandır.",
+      "gorsel_arama_terimi": "Köşekbükü Mağarası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Anamur Burnu Deniz Feneri",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Türkiye ana karasının en güney ucunda sarp kayalıklar üzerine 1911 yılında inşa edilen deniz feneri, Akdeniz açıklarını ve kıyı topoğrafyasını panoramik açıyla izleme imkanı sunar.",
+      "gorsel_arama_terimi": "Anamur Deniz Feneri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Anamur Muzu",
+      "aciklama": "Bölgenin nemli mikroklimasında yetişen, ince kabuğu, yoğun aroması ve coğrafi işaret tesciliyle tanınan yerli muz çeşididir."
+    },
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, tahin, yer fıstığı, kuru domates ve taze yeşilliklerle hazırlanan, soğuk suyla sulandırılarak tüketilen ferahlatıcı yöresel lezzettir."
+    },
+    {
+      "ad": "Kapama Böreği",
+      "aciklama": "El açması yufkaların içerisine çökelek ve yabani otlar konularak sac üzerinde pişirilen geleneksel bir börek türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, Akdeniz kıyısındaki aşırı yaz sıcaklarından etkilenmeden tarihi ve doğal alanları gezmek için en elverişli dönemdir.",
+    "ulasim_notu": "İlçe, Mersin-Antalya sahil yolu (D400) üzerindedir. Gazipaşa-Alanya Havalimanı üzerinden kara yolu bağlantısıyla ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Yörede her cuma kurulan yerel pazarlarda dağ köylerinden getirilen taze narenciye, zeytin ürünleri ve Yörük dokumaları incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mamure Kalesi",
+    "Anemurium",
+    "Köşekbükü Mağarası",
+    "Anamur muz bahçeleri"
+  ]
+}

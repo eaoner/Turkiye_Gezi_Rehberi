@@ -1,0 +1,59 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Aydıncık",
+  "ilce_slug": "aydincik",
+  "ilce_qid": "Q3283977",
+  "spot": "Antik Kelenderis mirasını Akdeniz kıyısında yaşatan Aydıncık, Gilindire Mağarası ve el değmemiş koylarıyla öne çıkan bir sahil ilçesidir.",
+  "genel_bakis": "Aydıncık, antik çağdaki adıyla Kelenderis, Akdeniz kıyı şeridinde binlerce yıllık liman kenti geçmişini koruyan köklü bir yerleşimdir. Fenikelilerden Roma ve Osmanlı'ya uzanan tarihi katmanları, ilçe merkezinde yer alan antik tiyatro, liman hamamı ve anıtsal mezarlarda kendini gösterir. Sarp Toros dağlarının denize dik indiği bu coğrafya, yüzyıllar boyunca Akdeniz ile İç Anadolu arasındaki korunaklı deniz ticaret kapılarından biri olmuştur.\n\nİlçenin doğal varlıkları arasında jeolojik oluşumu ve gölüyle Gilindire Mağarası önemli bir yere sahiptir. Akdeniz maki bitki örtüsü ve dik yamaçlı koylarla çevrili kıyı şeridi, deniz kaplumbağalarının ve Akdeniz foklarının yaşam alanlarına ev sahipliği yapar. Sakin liman dokusu, narenciye bahçeleri ve seracılık faaliyetleriyle harmanlanan Aydıncık, kültürel mirası ile doğanın bütünleştiği özgün bir Akdeniz ilçesidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gilindire Mağarası (Aynalıgöl)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Buzul dönemi sonrasında sular altında kalan hidrolojik yapısı, sarkıt, dikit ve sütun oluşumlarıyla kaplı galerileri ile devasa bir dip gölüne sahip kıyı mağarasıdır.",
+      "gorsel_arama_terimi": "Gilindire Magarasi",
+      "wikidata_qid": "Q17045465"
+    },
+    {
+      "ad": "Kelenderis Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezinde yer alan antik liman kenti kalıntıları arasında sur duvarları, Roma dönemi hamamı, tiyatro basamakları ve meşhur liman mozaiği bulunur.",
+      "gorsel_arama_terimi": "Kelenderis",
+      "wikidata_qid": "Q6385507"
+    },
+    {
+      "ad": "Dörtayak Anıt Mezarı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma dönemine tarihlenen, kesme taştan inşa edilmiş dört paye üzerinde yükselen tonozlu ve piramidal çatılı anıtsal mezar yapısıdır.",
+      "gorsel_arama_terimi": "Dortayak Anit Mezari Aydincik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Soğuksu Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dağlardan süzülen tatlı ve soğuk su kaynaklarının denizle buluştuğu, çam ağaçlarıyla çevrili doğal bir kıyı girintisidir.",
+      "gorsel_arama_terimi": "Soguksu Koyu Aydincik",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, kavrulmuş yer fıstığı veya susam, domates ve yeşilliklerin soğuk su ile harmanlanmasıyla hazırlanan yöresel bir soğuk yemektir."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen taze yufka ekmeğinin içerisine çökelek, peynir ve kavrulmuş soğan harcı konularak rulo şeklinde sarılan geleneksel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, hem mağara ve antik kalıntı gezileri hem de kıyı rotaları için ılıman iklim koşulları sunar.",
+    "ulasim_notu": "Mersin ve Antalya'yı birbirine bağlayan D400 sahil kara yolu üzerinden özel araç veya şehirlerarası otobüs hatlarıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki kazı alanlarında yürürken liman mozaiği ve nekropol bölgesindeki zemin düzenlemelerine dikkat edilmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gilindire Magarasi",
+    "Kelenderis",
+    "Dortayak Aydincik"
+  ]
+}

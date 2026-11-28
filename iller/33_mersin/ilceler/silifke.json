@@ -1,0 +1,60 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Silifke",
+  "ilce_slug": "silifke",
+  "ilce_qid": "Q49109008",
+  "spot": "Göksu Nehri'nin Akdeniz'e kavuştuğu deltada yükselen Silifke, bin yıllık kaleleri, antik tapınakları ve karstik obruklarıyla kadim Kilikya mirasını yaşatır.",
+  "genel_bakis": "Toros Dağları'nın Akdeniz'e uzanan yamaçlarında konumlanan Silifke, ilk Çağ'dan itibaren Seleukos, Roma ve Bizans medeniyetlerinin stratejik yerleşimlerinden biri olmuştur. Göksu Nehri'nin hayat verdiği ilçe toprakları, ovayı çevreleyen sarp kireçtaşı kanyonları, verimli deltası ve tarihi kalıntılarıyla öne çıkar. Bölge, kıyı şeridinden dağ eteklerine kadar uzanan geniş coğrafyasında antik mimarinin ve Akdeniz doğasının izlerini taşır.\n\nİlçe genelinde yükselen anıtsal yapılar, jeolojik kırıklarla oluşan devasa karstik çöküntüler ve sulak alan ekosistemleri eşzamanlı olarak gözlemlenebilir. Akdeniz kıyılarından iç kesimlere bağlanan tarihi ticaret yollarının kavşağında yer alan Silifke, yüzyıllar boyunca ziraat, ticaret ve dini merkez kimliğini korumuştur. Verimli alüvyon tabakası tarımsal zenginliği beslerken, bölgenin kültürel dokusu geleneksel Akdeniz yaşamını kesintisiz yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Cennet ve Cehennem Obrukları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yeraltı sularının kireçtaşı tabakasını aşındırarak tavan çökmesi yaratması sonucu meydana gelen iki devasa karstik çöküntüdür. Cennet obruğunun tabanında Meryem Ana Kilisesi ve kaynak suyu bulunur.",
+      "gorsel_arama_terimi": "Cennet ve Cehennem Obrukları",
+      "wikidata_qid": "Q1053424"
+    },
+    {
+      "ad": "Silifke Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Silifke Ovası'na hakim yüksek bir tepe üzerinde Helenistik temeller üzerine inşa edilen ve Orta Çağ'da güçlendirilen sur yapısıdır. Hendeği, burçları ve sarnıçlarıyla dönem savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Silifke Kalesi",
+      "wikidata_qid": "Q2286161"
+    },
+    {
+      "ad": "Uzuncaburç (Olba / Diocaesarea)",
+      "kategori": "Antik Kent",
+      "aciklama": "Helenistik dönem Olba Krallığı'nın dini merkezi olan ören yeri, beş katlı gözetleme kulesi, Zeus Olbios Tapınağı, anıtsal sütunlu cadde ve tiyatrosuyla Kilikya bölgesinin en sağlam kalan yerleşimlerindendir.",
+      "gorsel_arama_terimi": "Uzuncaburç",
+      "wikidata_qid": "Q1237303"
+    },
+    {
+      "ad": "Göksu Deltası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Göksu Nehri'nin Akdeniz'e döküldüğü yerde oluşan alüvyon ovası, lagün gölleri ve kıyı kumullarıyla yüzlerce göçmen kuş türünün üreme ve kışlama alanıdır. Uluslararası Ramsar Sözleşmesi ile korunmaktadır.",
+      "gorsel_arama_terimi": "Göksu Deltası",
+      "wikidata_qid": "Q6576883"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Silifke Yoğurdu",
+      "aciklama": "Toros yaylalarında beslenen keçilerin sütünden geleneksel yöntemlerle mayalanan, kıvamı ve hafif mayhoş aromasıyla bilinen yöresel lezzettir."
+    },
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, tahin, yer fıstığı veya susam ile taze yeşilliklerin harmanlanmasıyla hazırlanan, soğuk sıkma veya sulu çorba formunda tüketilen ferahlatıcı Akdeniz yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve antik kent gezileri için ılıman hava şartlarının hakim olduğu ilkbahar ve sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "Mersin ve Antalya'yı birbirine bağlayan D400 sahil kara yolu üzerinden Silifke ilçe merkezine ve tarihi ören yerlerine düzenli karayolu bağlantısı bulunmaktadır.",
+    "kulturel_ipucu": "Dağlık Kilikya köylerinde sürdürülen geleneksel dokumacılık ve yaylacılık kültürü yörenin en belirgin etnografik özelliklerindendir."
+  },
+  "gorsel_arama_terimleri": [
+    "Cennet ve Cehennem Obrukları",
+    "Uzuncaburç",
+    "Silifke Kalesi",
+    "Göksu Deltası"
+  ]
+}

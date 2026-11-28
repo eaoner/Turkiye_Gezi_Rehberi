@@ -1,0 +1,57 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Mezitli",
+  "ilce_slug": "mezitli",
+  "ilce_qid": "Q1367930",
+  "spot": "Akdeniz kıyısında yükselen sütunlu caddesi, narenciye kokulu kırsalı ve köklü Kilikya mirasıyla Mezitli, tarihin denizle buluştuğu bir sahil ilçesidir.",
+  "genel_bakis": "Mezitli, Mersin'in batı sahil şeridinde yer alan ve antik çağlardan bu yana Akdeniz ticaretinin kilit noktalarından biri olmuş tarihi bir yerleşimdir. İlçe sınırları içerisindeki verimli alüvyon ovaları, narenciye bahçeleriyle bezenirken kuzeye doğru yükselen Toros Dağları'nın etekleri geleneksel Yörük kültürünün izlerini taşır. Antik Kilikya'nın en görkemli liman kentlerinden biri olan Soli Pompeiopolis, ilçenin kent dokusu içinde görkemli sütunlarıyla geçmişin anıtsal mirasını günümüze taşır.\n\nİlçe hem modern kıyı bandı yürüyüş parkurları hem de kırsal kesimdeki tarihi kale ve yayla yollarıyla zengin bir gezi rotası sunar. Fındıkpınarı gibi yaylalara uzanan vadiler doğal serinlik sağlarken, sahil boyunca uzanan geniş kumsallar Akdeniz ikliminin dinginliğini hissettirir. Mezitli, derin arkeolojik birikimi, narenciye üretimi ve canlı kültürel dokusuyla Mersin'in Akdeniz kıyısındaki önemli duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Soli Pompeiopolis Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "MÖ 700'lü yıllara uzanan geçmişiyle Kilikya'nın önemli liman kentlerinden olan Soli, Roma döneminde General Pompeius tarafından yeniden inşa edilmiştir. Korint başlıklı anıtsal sütunlu caddesi ve antik liman mendireği kalıntılarıyla kentin en dikkat çekici arkeolojik alanıdır.",
+      "gorsel_arama_terimi": "Soli Pompeiopolis Mersin",
+      "wikidata_qid": "Q2299105"
+    },
+    {
+      "ad": "Kuyuluk Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda yer alan tabiat parkı, kızılçam ormanları ve Akdeniz maki örtüsüyle çevrili sakin bir dinlenme alanıdır. Yürüyüş parkurları ve temiz havasıyla doğa içinde dinlenmek isteyenler için önemli bir mola noktasıdır.",
+      "gorsel_arama_terimi": "Kuyuluk Tabiat Parkı Mezitli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Fındıkpınarı Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mezitli'nin kuzeyindeki yayla yolu üzerinde sarp bir kayalık tepeye inşa edilmiş olan kale, Orta Çağ'da Kilikya dağ geçitlerini denetlemek amacıyla kullanılmıştır. Taş sur kalıntıları ve vadileri gören manzarasıyla bölgenin savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Fındıkpınarı Kalesi Mersin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tantuni",
+      "aciklama": "İnce kıyılmış dana etinin pamuk yağı ve toz biber eşliğinde sac üzerinde pişirilip lavaş arasına sarılmasıyla hazırlanan tescilli lezzet."
+    },
+    {
+      "ad": "Kerebiç",
+      "aciklama": "İrmik hamuru içerisine bol ceviz veya fıstık doldurularak fırınlanan, çöven otu kökünden elde edilen beyaz köpük helva ile sunulan geleneksel tatlı."
+    },
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, tahin, yer fıstığı, kuru domates ve taze yeşilliklerle yoğrularak soğuk su ilavesiyle çorba kıvamında veya sıkma köfte halinde tüketilen ferahlatıcı yöresel öğün."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları açık hava arkeoloji gezileri için en elverişli dönemdir; yaz aylarında yayla rotaları tercih edilebilir.",
+    "ulasim_notu": "Mersin merkezinden sahil boyunca düzenli işleyen toplu taşıma hatlarıyla veya D400 karayolu üzerinden özel araçla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Kadın üretici pazarları ve narenciye hasadı dönemleri ilçenin yerel tarımsal kültürünü yakından tanımak için zengin fırsatlar sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Soli Pompeiopolis",
+    "Soli Pompeiopolis sütunlu cadde",
+    "Kuyuluk Tabiat Parkı",
+    "Mezitli sahil parkı"
+  ]
+}

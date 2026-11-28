@@ -1,0 +1,56 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Çamlıyayla",
+  "ilce_slug": "camliyayla",
+  "ilce_qid": "Q14530265",
+  "spot": "Toros Dağları'nın eteklerinde asırlık sedir ve ardıç ormanlarıyla çevrili Çamlıyayla, köklü yayla kültürü ve Namrun Kalesi ile öne çıkar.",
+  "genel_bakis": "Toros Dağları'nın güney yamaçlarında yaklaşık bin dört yüz metre rakımda kurulan Çamlıyayla, tarih boyunca Kilikya bölgesini İç Anadolu'ya bağlayan stratejik geçit yollarını denetleyen önemli bir yerleşimdir. Tarihsel adı Namrun olan ilçe, sarp kayalıklar üzerine inşa edilmiş orta çağ kalesi, bol oksijenli dağ havası ve gür su kaynaklarıyla Akdeniz sahil kuşağının geleneksel yazlık sığınağı niteliğindedir.\n\nİğne yapraklı orman dokusu, kanyonları ve zengin bitki örtüsüyle doğa yürüyüşü meraklılarına elverişli parkurlar sunan yöre, aynı zamanda özgün el sanatları geleneğini korumaktadır. Ahşap mimarili yayla evleri, iğne oyası işlemeleri ve yerel lezzetleriyle Çamlıyayla, Akdeniz kıyısının sıcak ikliminden dağ coğrafyasının serin yayla atmosferine geçişi simgeler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Namrun Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim dik bir tepe üzerine kurulan kale, Orta Çağ Kilikya savunma hattının önemli bir parçasıdır. Sarp kayalıkların doğal korumasından yararlanılarak inşa edilen yapının surları, gözetleme kuleleri ve sarnıç kalıntıları ayaktadır.",
+      "gorsel_arama_terimi": "Namrun Kalesi",
+      "wikidata_qid": "Q701633"
+    },
+    {
+      "ad": "Cehennemdere Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bolkar Dağları'ndan beslenen Cehennemdere'nin derin kayalık vadileri aşındırmasıyla oluşan kanyon, dik kireçtaşı yamaçları, orman dokusu ve yaban hayatı varlığıyla doğa sporları ve yürüyüş rotaları açısından zengin bir coğrafyadır.",
+      "gorsel_arama_terimi": "Cehennemdere Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Papazın Bahçesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Asırlık çınar ağaçları, gür karstik pınarları ve ahşap köprüleriyle bilinen mesire ve doğa koruma alanıdır. Dağ yamaçlarından kaynayan soğuk suları ve vadi boyunca uzanan bitki örtüsüyle dingin bir dağ vadisi karakteri sergiler.",
+      "gorsel_arama_terimi": "Papazın Bahçesi Çamlıyayla",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karsambaç",
+      "aciklama": "Bolkar Dağları'nın kuytularından toplanan temiz kar tabakasının rendelenip üzerine üzüm pekmezi veya vişne şerbeti gezdirilerek hazırlandığı geleneksel yayla tatlısıdır."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen taze yufka ekmeğinin içerisine çökelek, tulum peyniri veya kavrulmuş soğan harcı sarılarak sıcak tüketilen geleneksel bir hamur işidir."
+    },
+    {
+      "ad": "Bandırma",
+      "aciklama": "İpe dizilmiş ceviz içlerinin kaynatılmış üzüm şırası ve nişasta karışımı olan paluzeye batırılıp güneşte kurutulmasıyla üretilen besleyici bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ ikliminin ılımanlaştığı ve yayla yaşamının canlı olduğu haziran ile eylül ayları arasındaki yaz dönemi ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Tarsus ilçe merkezinden ayrılan virajlı ve manzaralı dağ yolu takip edilerek yaklaşık bir saatlik kara yolu sürüşüyle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede yüzyıllardır kuşaktan kuşağa aktarılan ve coğrafi işaret tescili bulunan geleneksel Çamlıyayla iğne oyaları yerel kültürün simgesidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Namrun Kalesi",
+    "Cehennemdere Kanyonu",
+    "Papazın Bahçesi Çamlıyayla"
+  ]
+}

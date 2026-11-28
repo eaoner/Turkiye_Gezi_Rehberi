@@ -1,0 +1,63 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Toroslar",
+  "ilce_slug": "toroslar",
+  "ilce_qid": "Q49109572",
+  "spot": "Toroslar, Akdeniz kıyısından Toros Dağları'nın serin yaylalarına uzanan coğrafyası, binlerce yıllık Yumuktepe Höyüğü ve sarp kayalıklara kurulu Gözne Kalesi ile öne çıkan bir merkez ilçedir.",
+  "genel_bakis": "Mersin kent merkezinin kuzey kesimini oluşturan Toroslar ilçesi, Akdeniz kıyı düzlüğünden başlayarak Toros Dağları'nın yüksek zirvelerine kadar uzanan geniş ve engebeli bir topoğrafyaya sahiptir. Anadolu'nun en eski yerleşim alanlarından biri olan Yumuktepe Höyüğü'ne ev sahipliği yapan ilçe, Neolitik Çağ'dan itibaren kesintisiz devam eden zengin bir iskan tarihini barındırır. Antik ticaret ve kervan yollarının geçtiği bu stratejik koridor, tarih boyunca Kilikya bölgesinin dağlık kesimleriyle ovaları arasındaki geçişi denetleyen savunma kalelerine ve gözetleme kulelerine sahne olmuştur.\n\nİlçe, tarihi mirasının yanı sıra Mersin'in köklü Yörük ve yayla kültürünün de merkez üssü konumundadır. Yaz aylarında kıyı kesimindeki sıcak havadan kaçarak yüksek rakımlı yaylalara göç etme geleneği, Gözne, Soğucak ve Ayvagediği gibi yerleşimlerde canlılığını korur. Çam ve sedir ormanlarıyla çevrili vadiler, doğal pınarlar ve teraslı meyve bahçeleri, ilçenin Akdeniz kırsal dokusunu yansıtan karakteristik peyzajını oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yumuktepe Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Mersin'in bilinen en eski yerleşim yeri olan höyük, Neolitik Çağ'dan Orta Çağ'a uzanan katmanlarıyla dikkat çeker. Anadolu'da zeytincilik, tarım ve madenciliğin ilk izlerini barındıran stratejik bir arkeolojik alandır.",
+      "gorsel_arama_terimi": "Yumuktepe Höyüğü Mersin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gözne Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Toros Dağları eteklerinde sarp bir tepe üzerine inşa edilen kale, Kilikya bölgesindeki tarihi geçitleri denetlemek amacıyla kullanılmıştır. Dairesel ve dikdörtgen burçlarıyla Orta Çağ askeri mimarisinin sağlam bir örneğidir.",
+      "gorsel_arama_terimi": "Gözne Kalesi Mersin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gözne Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanları arasında yaklaşık 1000 metre rakımda yer alan yayla, Mersin'in geleneksel yazlık yayla yaşamını yansıtır. Serin havası, zengin su kaynakları ve vadi manzaralarıyla bölgenin önemli bir doğal dinlenme noktasıdır.",
+      "gorsel_arama_terimi": "Gözne Yaylası Mersin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Arslanköy Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toros Dağları'nın yüksek kesimlerinde yer alan yayla, zengin sedir ormanları, kireçtaşı kayalıkları ve elma bahçeleriyle çevrilidir. Dağ yürüyüşü ve doğa gözlemi için zengin bir kırsal coğrafya sunar.",
+      "gorsel_arama_terimi": "Arslanköy Mersin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sıkma ve Börek",
+      "aciklama": "Sac üzerinde pişirilen mayasız ince yufkanın içerisine çökelek, ezilmiş peynir veya patates harcı konularak rulo şeklinde sarılan geleneksel Yörük kahvaltılığı."
+    },
+    {
+      "ad": "Kerebiç",
+      "aciklama": "İrmik hamurunun içine ceviz veya antep fıstığı doldurulup pişirilmesiyle yapılan ve çöven otu kökünden elde edilen beyaz köpük helvasıyla sunulan geleneksel tatlı."
+    },
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, yer fıstığı veya susam ezmesi, tahin, domates ve taze yeşilliklerin soğuk su ile karıştırılmasıyla hazırlanan ferahlatıcı yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları arkeolojik ve tarihi alanları gezmek için uygundur; yaylaların serinliğinden yararlanmak için ise yaz ayları idealdir.",
+    "ulasim_notu": "İlçe merkezine Mersin şehir içi hatlarıyla kolayca ulaşılabilir; Gözne ve Arslanköy yaylalarına ilçe merkezinden kalkan minibüslerle ve asfalt yolla erişim mümkündür.",
+    "kulturel_ipucu": "Yayla sezonunda düzenlenen geleneksel Yörük buluşmalarına ve el dokuması yaygı kültürüne tanıklık edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gözne Kalesi Mersin",
+    "Yumuktepe Höyüğü",
+    "Gözne Yaylası Mersin"
+  ]
+}

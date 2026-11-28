@@ -1,0 +1,64 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Mut",
+  "ilce_slug": "mut",
+  "ilce_qid": "Q2000450",
+  "spot": "Göksu Nehri vadisinde yükselen Mut, bin yıllık taş anıtları, derin kanyonları ve zeytin ağaçlarıyla Akdeniz'in iç kesiminde zengin bir tarihsel miras barındırır.",
+  "genel_bakis": "Toros Dağları'nın eteklerinde, Göksu Nehri'nin bereketli vadisine kurulan Mut, antik Kilikya ile İç Anadolu arasındaki tarihsel geçiş güzergâhının kilit noktalarından biridir. Karasal ve Akdeniz iklimlerinin kesişim noktasında yer alan ilçe, binlerce yıllık zeytin ağaçları, kayısı bahçeleri ve engebeli kanyon coğrafyasıyla özgün bir peyzaj sergiler. Hititlerden Roma ve Bizans'a, Karamanoğulları Beyliği'nden Osmanlı'ya uzanan geçmişi, bölgede çok katmanlı bir mimari doku bırakmıştır.\n\nİlçenin silüetini belirleyen erken Hristiyanlık manastırları, sağlam burçlarıyla ayakta duran ortaçağ kaleleri ve dağ yamaçlarından dökülen traverten şelaleleri, Mut'u kültür ve doğa rotalarının önemli bir durağı kılar. Tarih boyunca korunaklı konumu sayesinde stratejik önemini muhafaza eden ilçe, geleneksel Taşeli platosu yaşam tarzını ve asırlık zeytincilik kültürünü günümüzde de sürdürmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Alahan Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Roma ve Erken Bizans dönemine tarihlenen manastır kompleksi, yaklaşık 1300 metre yükseklikteki dik yamaçta kuruludur. İki kilise, vaftizhane ve keşiş odalarından oluşan yapı, zengin taş kabartmalarıyla UNESCO Dünya Mirası Geçici Listesi'nde yer alır.",
+      "gorsel_arama_terimi": "Alahan Manastırı Mut Mersin",
+      "wikidata_qid": "Q1670987"
+    },
+    {
+      "ad": "Yerköprü Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ermenek Çayı üzerinde doğal bir traverten köprüsünün altından akan şelale, göl tabanına dökülen suları ve gür kanyon bitki örtüsüyle koruma altındaki bir tabiat anıtıdır.",
+      "gorsel_arama_terimi": "Yerköprü Şelalesi Mut Mersin",
+      "wikidata_qid": "Q4828604"
+    },
+    {
+      "ad": "Mut Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yükselen ve kökeni Roma devrine dayanan kale, Karamanoğulları ve Osmanlı dönemlerinde kapsamlı onarımlar görmüştür. Dört burcu ve iç kalesiyle günümüze sağlam ulaşmıştır.",
+      "gorsel_arama_terimi": "Mut Kalesi Mersin",
+      "wikidata_qid": "Q6943641"
+    },
+    {
+      "ad": "Lal Ağa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karamanoğlu Beyliği devrinde Lal Ağa tarafından yaptırılan kare planlı ve kubbeli tarihi cami, kesme taş mimarisi ve avlusundaki türbeleriyle ilçenin köklü beylik dönemi mirasını temsil eder.",
+      "gorsel_arama_terimi": "Lal Ağa Camii Mut Mersin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mut Zeytinyağı",
+      "aciklama": "İlçe mikroklimasında yetişen zeytinlerden soğuk sıkım yöntemiyle elde edilen, düşük asit oranı ve yoğun meyvemsi aromasıyla tescilli zeytinyağı."
+    },
+    {
+      "ad": "Batırık",
+      "aciklama": "İnce bulgur, tahin, domates, taze yeşillikler ve yer fıstığı ile hazırlanan, soğuk su ilavesiyle çorba kıvamında tüketilen ferahlatıcı yöresel lezzet."
+    },
+    {
+      "ad": "Mut Kayısısı",
+      "aciklama": "Toros vadisinin güneşli ikliminde erken olgunlaşan, yüksek şeker dengesi ve canlı rengiyle öne çıkan tescilli sofralık meyve."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, Toros vadisindeki açık hava manastır gezileri ve kanyon yürüyüşleri için en elverişli iklim şartlarını sunar.",
+    "ulasim_notu": "İlçe merkezi D715 Karaman-Mersin karayolu üzerindedir; çevre köy ve ören yerlerine dağ yollarından kara yolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi zeytin ağaçlarının bulunduğu kırsal bölgelerde Taşeli Yörük kültürünün dokuma ve ahşap işçiliği geleneklerine rastlanabilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Alahan Manastırı Mut Mersin",
+    "Yerköprü Şelalesi Mut Mersin",
+    "Mut Kalesi Mersin",
+    "Mut Göksu Vadisi"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "33",
+  "il_adi": "Mersin",
+  "ilce_adi": "Gülnar",
+  "ilce_slug": "gulnar",
+  "ilce_qid": "Q49103910",
+  "spot": "Taşeli Platosu'nun yüksek yamaçlarında kurulu Gülnar; derin kanyonları, antik kale kalıntıları, köklü Yörük kültürü ve serin yaylalarıyla Akdeniz dağ coğrafyasının özgün karakterini yansıtır.",
+  "genel_bakis": "Toros Dağları'nın Akdeniz'e uzanan engebeli ve kayalık basamaklarında, Taşeli Platosu üzerinde konumlanan Gülnar, kıyı şeridinin Akdeniz ikliminden karasal yayla iklimine geçiş kuşağında yer alır. İlçe coğrafyası; derin kanyon yarıkları, ardıç ve karaçam ormanları, karstik vadiler ve Göksu Nehri kollarının şekillendirdiği sert bir topoğrafyaya sahiptir. Tarih boyunca Dağlık Kilikya (Cilicia Trachea) bölgesinin stratejik geçiş hatlarını kontrol eden yerleşim, Luvi ve Hitit dönemlerinden itibaren Pers, Helenistik, Roma ve Bizans egemenliklerine sahne olmuştur.\n\nOrta Çağ'dan itibaren Toroslar'ı yurt edinen konar-göçer Yörük topluluklarının kültürünü koruyan ilçe, tarım ve hayvancılığa dayalı sakin bir yaşam düzenini sürdürür. Gülnar'ın yüksek rakımlı düzlükleri ve derin kanyonları; antik Kirshu kenti kalıntıları, geleneksel bağcılık ürünleri ve yaz aylarında hareketlenen yayla yaşamıyla ziyaretçilere Akdeniz'in dağlık mirasını keşfetme fırsatı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Meydancık Kalesi (Kirshu)",
+      "kategori": "Antik Kent",
+      "aciklama": "Gülnar ilçe merkezinin güneyinde, sarp bir tepe üzerinde yer alan antik Kirshu kenti, Luvi, Pers ve Helenistik dönemlere ait anıtsal sur kalıntıları, kabartmaları ve kaya mezarlarıyla Dağlık Kilikya'nın en önemli arkeolojik duraklarındandır.",
+      "gorsel_arama_terimi": "Meydancik Kalesi Mersin Gulnar",
+      "wikidata_qid": "Q1926306"
+    },
+    {
+      "ad": "Gezende Kanyonu ve Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ermenek Çayı üzerinde oluşan kanyon, dik kireçtaşı yarları ve turkuaz renkli durgun sularıyla Taşeli Platosu'nun en çarpıcı doğal oluşumları arasında bulunur. Doğa yürüyüşü ve manzara gözlemi için uygundur.",
+      "gorsel_arama_terimi": "Gezende Kanyonu Gulnar Mersin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şeyh Ömer Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şeyh Ömer Köyü sınırlarında bulunan ve sekizgen plan şemasıyla dikkat çeken türbe, yörenin Selçuklu ve Beylikler devrinden kalan önemli dini ve kültürel anıtları arasında yer alır.",
+      "gorsel_arama_terimi": "Seyh Omer Turbesi Gulnar Mersin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Güldürgü Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek kaya duvarları arasından akan serin su kaynakları ve zengin vadi bitki örtüsüyle Güldürgü Kanyonu, ilçe coğrafyasının el değmemiş vadilerini ve jeolojik yapısını yansıtır.",
+      "gorsel_arama_terimi": "Guldurgu Kanyonu Gulnar Mersin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gülnar Keşkeği",
+      "aciklama": "Aşurelik buğday ile etin büyük kazanlarda uzun süre dövülerek pişirilmesiyle hazırlanan, üzerine tereyağı gezdirilerek servis edilen geleneksel bir lezzettir."
+    },
+    {
+      "ad": "Gülnar Kuş Üzümü",
+      "aciklama": "Taşeli Platosu'nun mikroklima alanlarında yetiştirilen, küçük taneli, çekirdeksiz ve kurutularak tüketilen tescilli bağcılık ürünüdür."
+    },
+    {
+      "ad": "Yörük Sıkması",
+      "aciklama": "Sac üzerinde pişirilen ince yufka ekmeğinin içerisine yöresel çökelek, peynir veya soğanlı harç sarılarak hazırlanan geleneksel bir kahvaltı ve yol azığıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, yüksek rakımın serin havası ve kanyon yürüyüşleri açısından en elverişli zaman dilimidir.",
+    "ulasim_notu": "Mersin ve Silifke üzerinden Toroslar'a tırmanan virajlı ve manzaralı asfalt yollarla ulaşım sağlanır; dağlık arazi sürüş dikkat gerektirir.",
+    "kulturel_ipucu": "İlçenin köylerinde ve yaylalarında köklü Yörük dokuma kültürü ile geleneksel pekmez yapımı gelenekleri canlılığını korur."
+  },
+  "gorsel_arama_terimleri": [
+    "Meydancik Kalesi Mersin",
+    "Gezende Kanyonu Gulnar",
+    "Gulnar Mersin manzarasi"
+  ]
+}

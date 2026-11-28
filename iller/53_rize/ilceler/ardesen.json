@@ -1,0 +1,56 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "ilce_adi": "Ardeşen",
+  "ilce_slug": "ardesen",
+  "ilce_qid": "Q49100806",
+  "spot": "Fırtına Deresi'nin Karadeniz ile buluştuğu noktada konumlanan Ardeşen, zengin çay plantasyonları, tarihi kemer köprüleri ve Kaçkarlar'a uzanan vadileriyle öne çıkar.",
+  "genel_bakis": "Ardeşen, Doğu Karadeniz kıyı şeridinde Fırtına Havzası'nın denize açılan kapısı niteliğindedir. Sahil düzlüğünden başlayarak güneye doğru sarp dağ yamaçlarına yükselen ilçe coğrafyası, gür orman örtüsü ve dik yamaçlara kurulu çay bahçeleriyle biçimlenmiştir. Yıl boyu bol yağış alan ılıman iklimi, yörede kendine has ahşap mimarinin ve köklü vadi kültürünün korunmasını sağlamıştır.\n\nİlçenin iç kesimlerine doğru ilerleyen derin vadiler boyunca sıralanan geleneksel taş kemer köprüler, kırsal ahşap serenderler ve yayla yolları, Ardeşen'in kültürel ve coğrafi kimliğini yansıtır. Fırtına Deresi'nin debisi yüksek suları ve çevresindeki zengin flora, doğa sporları ve vadi yürüyüşleri için bölgenin önemli merkezlerinden birini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Fırtına Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ardeşen sınırlarından Karadeniz'e dökülen Fırtına Deresi boyunca uzanan vadi, zengin orman dokusu, debisi yüksek su akışı ve yamaçlardaki flora çeşitliliğiyle bilinir.",
+      "gorsel_arama_terimi": "Fırtına Deresi Ardeşen",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Timisvat Taş Kemer Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fırtına Deresi üzerinde kesme ve moloz taş işçiliğiyle inşa edilmiş olan tarihi kemer köprü, geleneksel Karadeniz taş köprü mimarisinin sağlam bir örneğidir.",
+      "gorsel_arama_terimi": "Timisvat Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Deremezra Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ardeşen'in güney dağlık kuşağında yer alan yayla, geleneksel ahşap taş karışımı yayla evleri, açık çayırları ve orman sınırındaki konumuyla vadi kültürünü korumaktadır.",
+      "gorsel_arama_terimi": "Deremezra Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Laz Böreği",
+      "aciklama": "İnce yufka katları arasına muhallebi kıvamında iç harç konularak fırınlanan ve şerbetle tatlandırılan geleneksel yöre tatlısıdır."
+    },
+    {
+      "ad": "Muhlama",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü lifli peynirin bakır tavada eritilerek pişirilmesiyle yapılan sıcak kahvaltı lezzetidir."
+    },
+    {
+      "ad": "Pepeçura",
+      "aciklama": "Siyah kokulu üzüm şırası, mısır unu ve suyun kaynatılmasıyla hazırlanan mor renkli ferahlatıcı Karadeniz tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve vadi keşifleri için yağışların nispeten dengelendiği mayıs ile ekim ayları arası en uygun dönemdir.",
+    "ulasim_notu": "İl merkezine yaklaşık 45 kilometre mesafede olan ilçeye Karadeniz Sahil Yolu üzerinden düzenli minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "İç vadilerde yer alan dik arazili çay bahçelerinde hasat imecesi ve serender mimarisinin kullanım şekilleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Fırtına Deresi Ardeşen",
+    "Timisvat Köprüsü Rize",
+    "Ardeşen çay bahçeleri"
+  ]
+}

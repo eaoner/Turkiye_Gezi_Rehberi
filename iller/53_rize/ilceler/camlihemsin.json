@@ -1,0 +1,64 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "ilce_adi": "Çamlıhemşin",
+  "ilce_slug": "camlihemsin",
+  "ilce_qid": "Q117148242",
+  "spot": "Fırtına Vadisi boyunca yükselen sarp yamaçları, asırlık taş kemer köprüleri, görkemli kaleleri ve Kaçkar eteklerindeki yayla kültürüyle öne çıkan dağlık Karadeniz ilçesi.",
+  "genel_bakis": "Fırtına Vadisi'nin derin coğrafyasında konumlanan Çamlıhemşin, Doğu Karadeniz Dağları'nın en dik vadilerinden birinde yer alır. İlçe merkezinden güneye doğru uzanan güzergâh, gür debili akarsuları, yoğun kızılağaç ve ladin ormanları ile sis bulutlarının sardığı sarp zirveleri bir araya getirir. Tarih boyunca Doğu Karadeniz kıyısını iç kesimlere bağlayan kritik kervan yollarını denetleyen ilçe, ahşap ve moloz taş mimarisiyle inşa edilmiş sivil konut dokusu ve taş kemer köprüleriyle belirgin bir kültürel kimlik sunar.\n\nKaçkar Dağları Millî Parkı sınırları içinde kalan geniş yayla ağı, bölgenin mevsimlik yaşam döngüsünü ve özgün dağ kültürünü günümüze taşır. Vadi boyunca kademeli olarak yükselen patikalar; kanyon tabanlarındaki gür orman örtüsünden buzul göllerine, dik kaya mahmuzlarına kurulu savunma yapılarından yüksek rakımlı geleneksel yayla yerleşimlerine kadar zengin bir jeomorfolojik ve ekolojik çeşitliliği barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zil Kale",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fırtına Deresi yatağından yaklaşık yüz metre yükseklikte sarp bir kaya kütlesi üzerine inşa edilen savunma kalesi; dış surlar, orta surlar ve baş kuleden oluşan mimarisiyle vadi kervan yolunu denetler.",
+      "gorsel_arama_terimi": "Zil Kale Rize",
+      "wikidata_qid": "Q8071879"
+    },
+    {
+      "ad": "Şenyuva Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çinçiva mevkisinde Fırtına Deresi üzerine tek gözlü ve yuvarlak kemerli moloz taş örgüsüyle inşa edilmiş, bölgenin en eski ve dengeli taş kemer köprü mimarisini yansıtan anıtsal köprüdür.",
+      "gorsel_arama_terimi": "Şenyuva Köprüsü Çamlıhemşin",
+      "wikidata_qid": "Q6043132"
+    },
+    {
+      "ad": "Palovit Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kaçkar Dağları Millî Parkı sahasında yer alan şelale, gür orman dokusu arasından yaklaşık on beş metre yükseklikten derin bir tabana dökülen yüksek debili su perdesiyle tanınır.",
+      "gorsel_arama_terimi": "Palovit Şelalesi Rize",
+      "wikidata_qid": "Q6058223"
+    },
+    {
+      "ad": "Pokut Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İki bin metrenin üzerindeki rakımda, sis denizi manzarası ve sırt hattına dizili geleneksel ahşap yayla mimarisiyle karakterize olan koruma altındaki yüksek dağ yerleşimidir.",
+      "gorsel_arama_terimi": "Pokut Yaylası Çamlıhemşin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Muhlama",
+      "aciklama": "Mısır unu, tereyağı ve yöresel tel peynirinin kısık ateşte ağır ağır kavrulup eritilmesiyle hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Laz Böreği",
+      "aciklama": "İnce yufka katları arasına muhallebi kıvamında özel iç harç konularak fırınlanan ve şerbetle buluşturulan tepsi tatlısı."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Haşlanmış taze karalahana yapraklarının mısır yarması, pirinç ve baharatlı harçla sarılarak kısık ateşte pişirildiği yöresel yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaylalar ve doğa yürüyüşleri için haziran ile eylül ayları arasındaki dönem, yağış dengesi ve ulaşım güvenliği açısından en elverişli zamandır.",
+    "ulasim_notu": "İlçe merkezinden üst yaylalara ve vadi içlerine giden güzergâhlarda yüksek tabanlı veya arazi tipi araçların tercih edilmesi gerekir.",
+    "kulturel_ipucu": "Vadi boyunca uzanan taş köprüler ve asırlık konaklar kültürel miras niteliğindedir; yayla patikalarında çevre temizliğine ve yerel yaşam ritmine özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Zil Kale Rize",
+    "Şenyuva Köprüsü Çamlıhemşin",
+    "Palovit Şelalesi Rize",
+    "Pokut Yaylası Çamlıhemşin"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "ilce_adi": "İkizdere",
+  "ilce_slug": "ikizdere",
+  "ilce_qid": "Q2571447",
+  "spot": "Kaçkar ve Soğanlı dağ silsilelerinin kesişiminde uzanan İkizdere, derin vadileri, yüksek rakımlı yaylaları ve köklü ahşap mimarisiyle öne çıkar.",
+  "genel_bakis": "Rize il merkezinin güneyinde yer alan İkizdere, Çamlık ve Cimil derelerinin ilçe merkezinde birleşerek İkizdere Çayı'nı oluşturmasıyla adını almıştır. Doğu Karadeniz Dağları'nın dik yamaçlarına kurulu olan ilçe, deniz seviyesinden başlayarak üç bin metreyi aşan zirvelere uzanan sarp bir topoğrafyaya sahiptir. Doğu Karadeniz'i İç Anadolu'ya bağlayan tarihi Ovit Geçidi güzergâhında yer alan yerleşim, asırlar boyunca yaylacılık ve transit ticaret yollarıyla şekillenmiştir.\n\nİlçe genelinde gür orman dokusu, buzul gölleri, zengin bitki örtüsü ve ahşap karkas mimariyle inşa edilmiş geleneksel Karadeniz evleri belirleyicidir. Yüksek irtifa yaylaları, kendine özgü mikroflorası ve asırlık petekçilik geleneğiyle bilinen İkizdere; Cimil Vadisi, Ovit Dağı ve Anzer Platosu gibi doğal alanlarıyla bölgenin karakteristik coğrafi yapısını temsil eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Anzer Yaylası (Ballıköy)",
+      "kategori": "Doğal Alan",
+      "aciklama": "İkizdere ilçe merkezine yaklaşık 35 kilometre mesafede, 2100 metreyi aşan rakımda konumlanan yayla, zengin endemik çiçek florası ve geleneksel taş kaideli ahşap yayla konutlarıyla bilinir.",
+      "gorsel_arama_terimi": "Anzer Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ovit Yaylası ve Geçidi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Rize ile İspir arasındaki dağ silsilesi üzerinde, 2640 metre rakımda yer alan Ovit Geçidi ve çevresindeki yayla alanı, buzul vadileri ve yüksek dağ bozkırlarıyla geniş bir coğrafi panorama sunar.",
+      "gorsel_arama_terimi": "Ovit Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cimil Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sarp yamaçlar boyunca uzanan derin kanyon yapısı, gür su kaynakları ve geleneksel ahşap yerleşim dokusuyla vadi, Doğu Karadeniz'in bozulmamış ekosistemlerinden birini barındırır.",
+      "gorsel_arama_terimi": "Cimil Vadisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şimşirli Köyü Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyıl ortalarında ahşap karkas tekniğiyle inşa edilen yapı, zengin ahşap oymacılığı, kök boyalı tavan süslemeleri ve bölgeye özgü taş kaidesiyle geleneksel mimariyi yansıtır.",
+      "gorsel_arama_terimi": "Şimşirli Köyü Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Anzer Balı",
+      "aciklama": "Anzer Yaylası'nın zengin endemik bitki örtüsünden Kafkas arı ırkı tarafından üretilen, coğrafi işaret tescilli çiçek balıdır."
+    },
+    {
+      "ad": "Cimil Kaymağı",
+      "aciklama": "Cimil Vadisi ve yaylalarında serbest otlayan yerli ırk sığırların sütünden geleneksel yöntemlerle elde edilen yoğun kıvamlı yayla kaymağıdır."
+    },
+    {
+      "ad": "Rize Muhlaması",
+      "aciklama": "Yöreye özgü mısır unu, tereyağı ve minci veya telli peynirin bakır tavada eritilerek pişirilmesiyle hazırlanan sıcak kahvaltılık lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaylaların kardan arındığı ve floranın canlandığı haziran ile eylül ayları arasındaki yaz dönemi bölge coğrafyasını gezmek için en uygun zamandır.",
+    "ulasim_notu": "Rize il merkezinden güneye doğru D925 karayolu takip edilerek ilçe merkezine ve vadilere asfalt yolla ulaşılır; yüksek yayla kollarında arazi aracı önerilir.",
+    "kulturel_ipucu": "Vadilerdeki dik yamaçlarda kurulu ahşap konutların mimari dokusuna ve yüksek irtifa yaylalarındaki geleneksel mera sınırlarına saygı gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "İkizdere Rize",
+    "Anzer Yaylası",
+    "Ovit Dağı Rize",
+    "Cimil Vadisi"
+  ]
+}

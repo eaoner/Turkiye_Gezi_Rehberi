@@ -1,0 +1,85 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "il_slug": "rize",
+  "il_qid": "Q483481",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Bulut Denizi, Çay Yamaçları ve Taş Kemerler",
+  "kapak_alt_baslik": "Kaçkar eteklerinde vadiler, anıtsal kaleler ve zengin yayla kültürü",
+  "kapak_gorsel_sorgulari": [
+    "Zil Kale Camlihemsin Rize",
+    "Senyuva Cinciva Koprusu Firtina Vadisi",
+    "Pokut Yaylasi Rize Kackar"
+  ],
+  "editoryal_giris": "Karadeniz kıyısından dik yamaçlarla yükselen Kaçkar Dağları'nın çevrelediği Rize, su ve orman ekosisteminin yarattığı özgün bir coğrafyaya sahiptir. Dik vadiler boyunca uzanan çay bahçeleri, sis çöken ladin ormanları ve asırlık taş kemer köprüler, kentin karakterini belirler. Fırtına Vadisi boyunca yükselen tarihi Zil Kale ve kıyı çizgisini koruyan savunma yapıları, bölgenin geçmişten bu yana stratejik bir geçit noktası olduğunu kanıtlar.\n\nYüksek kesimlerde yer alan yaylalar, özgün ahşap mimarisi ve geleneksel yaşam tarzıyla Doğu Karadeniz yaylacılık kültürünün en yalın örneklerini barındırır. İkizdere, Çamlıhemşin ve Fındıklı vadilerine yayılan konaklar ve anıtsal taş yapılar, coğrafyayla uyum içinde inşa edilen yerel mimarlık mirasını geleceğe taşımaktadır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Doğu Karadeniz kıyı şeridinden Kaçkar zirvelerine hızla yükselen dik ve engebeli arazi yapısına sahiptir. Yıl boyu yüksek yağış alan ılıman denizel iklim, yüksek kesimlerde yerini sert dağ iklimine bırakır.",
+    "en_iyi_mevsim": "Yayla rotaları ve dağ yürüyüşleri için haziran ile eylül ayları arası en uygun dönemdir.",
+    "ulasim_mantigi": "Kıyı hattında çift şeritli sahil yolu kullanılırken, vadi içleri ve yüksek yaylalara erişimde virajlı dağ yolları ve yüksek tabanlı araçlar tercih edilir.",
+    "one_cikan_kimlik": [
+      "Çay Tarımı ve Kültürü",
+      "Taş Kemer Köprüler",
+      "Kaçkar Yaylaları",
+      "Vadi Kaleleri"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kıyı Şeridi ve Tarihi Savunma Noktaları",
+      "duraklar": [
+        "Rize Kalesi",
+        "Atatürk Evi ve Etnografya Müzesi",
+        "Kız Kalesi"
+      ],
+      "aciklama": "Kent merkezindeki Rize Kalesi ve Etnografya Müzesi gezildikten sonra doğu istikametinde sahil şeridi takip edilerek Pazar ilçesindeki Kız Kalesi kalıntıları incelenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Fırtına Vadisi ve Tarihi Kaleler",
+      "duraklar": [
+        "Şenyuva Köprüsü",
+        "Zil Kale",
+        "Palovit Şelalesi"
+      ],
+      "aciklama": "Fırtına Deresi boyunca ilerlenerek Çamlıhemşin vadisinde yer alan Şenyuva Köprüsü, kayalık bir uçurum üzerine kurulu Zil Kale ve orman dokusundaki Palovit Şelalesi keşfedilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kaçkar Etekleri ve Yayla Mimarisi",
+      "duraklar": [
+        "Ayder Yaylası",
+        "Pokut Yaylası",
+        "Sal Yaylası"
+      ],
+      "aciklama": "Kaçkar Dağları Millî Parkı sahasında yer alan yaylalara çıkılarak geleneksel ahşap yayla evleri, bulut denizi manzaraları ve flora zenginliği yerinde gözlemlenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Muhlama",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü tel peynirinin bakır tavada kısık ateşte eritilmesiyle hazırlanan sıcak kahvaltılık lezzet."
+    },
+    {
+      "ad": "Rize Kavurması",
+      "aciklama": "Doğal ortamda yetişen hayvanların etinden kendi yağıyla ağır ateşte pişirilerek yapılan geleneksel et yemeği."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "İnce kıyılmış lahana yapraklarının pirinç, soğan ve baharat harcıyla sarılarak pişirildiği klasik Karadeniz yemeği."
+    },
+    {
+      "ad": "Laz Böreği",
+      "aciklama": "İnce yufka katları arasına muhallebi kıvamında iç harç konularak fırınlanan ve şerbetle buluşturulan tatlı."
+    },
+    {
+      "ad": "Pepeçura",
+      "aciklama": "Siyah kokulu üzüm şırası, mısır unu ve buğday nişastası ile pişirilen ferahlatıcı geleneksel tatlı."
+    },
+    {
+      "ad": "Hamsili Pilav",
+      "aciklama": "Fırın tepsisine dizilen taze hamsilerin arasına baharatlı ve kuş üzümlü pirinç harcı yerleştirilerek pişirilen deniz mahsulü pilavı."
+    }
+  ],
+  "editoryal_not": "Dik yamaçlar ve sisli hava koşulları nedeniyle yayla yollarında dikkatli sürüş gereklidir; ani hava değişimlerine karşı hazırlıklı olunması önerilir."
+}

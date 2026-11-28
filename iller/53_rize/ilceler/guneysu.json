@@ -1,0 +1,57 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "ilce_adi": "Güneysu",
+  "ilce_slug": "guneysu",
+  "ilce_qid": "Q1916684",
+  "spot": "Dik yamaçlara serili zümrüt çay bahçeleri, Kıbledağı zirvesindeki anıtsal camisi ve gür debili dereleriyle Doğu Karadeniz'in karakteristik vadilerinden biri.",
+  "genel_bakis": "Güneysu, Rize kent merkezinin güneydoğusunda, Karadeniz kıyı şeridinden iç kesimlere doğru yükselen engebeli vadi tabanında yer alır. Tarihsel adı Potamya olan ilçe, iki ana kol halinde akan akarsuların birleştiği zengin bir su havzasına kuruludur. Yörenin temel ekonomik ve kültürel dokusunu dik yamaçlar boyunca basamaklar halinde uzanan çay plantasyonları belirler. Ahşap ve taş işçiliğinin harmanlandığı geleneksel Doğu Karadeniz mimarisi, dağınık yerleşim dokusu içinde varlığını sürdürür.\n\nVadi boyunca yükselen dik sırtlar, deniz seviyesinden bin metrenin üzerindeki seyir noktalarına ve yayla geçitlerine ulaşır. Zirvesinde bölgenin geniş bir panoramasını sunan Kıbledağı, sis denizleriyle kaplanan sarp tepeleri ve gür orman dokusunu gözler önüne serer. Yıl boyu yüksek yağış alan ilçe coğrafyası; taşkın yatakları, asma köprüleri ve el değmemiş su kaynaklarıyla Doğu Karadeniz havzasının özgün doğasını temsil eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kıbledağı Hacı Hafız Yusuf Yılmaz Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kıbledağı'nın 1130 metre rakımlı zirvesine inşa edilen yapı, Osmanlı ahşap ve taş mimarisi üslubunu yansıtır. Zirve konumu sayesinde çevredeki derin vadileri, çay bahçelerini ve bulut denizlerini kapsayan geniş bir seyir imkanı sağlar.",
+      "gorsel_arama_terimi": "Kıbledağı Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Arapdüzü Doğa Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Güneysu Vadisi içerisinde yer alan alan; gür debili şelaleleri, asma köprüleri ve vadi boyunca uzanan ahşap yürüyüş parkurlarıyla tanınır. Karadeniz orman ekosistemini yakından inceleme ve dere kıyısında doğa yürüyüşü yapma fırsatı sunar.",
+      "gorsel_arama_terimi": "Arapdüzü Tabiat Parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Handüzü Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yaklaşık 1800 metre rakımda yer alan yayla, zengin alpin çayırları ve geleneksel yayla mimarisi örnekleriyle öne çıkar. Çevre dağ sıralarının ve Kaçkar eteklerinin izlenebildiği geniş bir vadi manzarasına sahiptir.",
+      "gorsel_arama_terimi": "Handüzü Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Rize Çayı",
+      "aciklama": "İlçenin dik yamaçlarında yetiştirilen ve elle hasat edilen körpe çay yapraklarından elde edilen, buruk aromalı geleneksel siyah çay."
+    },
+    {
+      "ad": "Pepeçura",
+      "aciklama": "Siyah kokulu üzüm şırası ve mısır ununun kaynatılmasıyla hazırlanan, kendine has mor renkli ve hafif ekşimsi geleneksel tatlı."
+    },
+    {
+      "ad": "Muhlama",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü lifli kolot peynirinin kısık ateşte eritilmesiyle yapılan sıcak kahvaltı lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, yeşeren çay filizlerini görmek ve açık havada yaylalara ulaşmak için en elverişli dönemdir.",
+    "ulasim_notu": "Rize il merkezinden güneydoğu yönüne ayrılan asfalt il yolu ile ilçeye ulaşılır; yüksek rakımlı yayla ve seyir tepeleri için arazi aracı önerilir.",
+    "kulturel_ipucu": "Dağınık yamaç yerleşimlerinde çay taşıma teleferik hatları ve asma tahta köprüler bölgedeki günlük yaşamın ayrılmaz parçalarıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kıbledağı Camii",
+    "Arapdüzü Şelalesi",
+    "Handüzü Yaylası",
+    "Güneysu Rize çay bahçeleri"
+  ]
+}

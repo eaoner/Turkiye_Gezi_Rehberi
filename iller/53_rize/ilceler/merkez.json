@@ -1,0 +1,67 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "ilce_adi": "Rize (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2282923",
+  "spot": "Karadeniz kıyısından yükselen dik yamaçlardaki çay bahçeleri, tarihi kalesi ve geleneksel mimari mirasıyla Rize'nin idari ve kültürel kalbi.",
+  "genel_bakis": "Rize il merkezi, Doğu Karadeniz Dağları'nın denize dik indiği dar kıyı şeridinde ve ardındaki dik yamaçlarda konumlanmıştır. Antik Çağ'dan bu yana liman ve yerleşim merkezi olarak varlığını sürdüren kent, yemyeşil çay tarım alanlarının çevrelediği kendine özgü topoğrafyasıyla dikkat çeker. Kıyı boyunca uzanan modern yerleşim dokusu, iç kesimlere ve yamaçlara doğru çıkıldığında yerini geleneksel Doğu Karadeniz mimarisinin ahşap ve taş ağırlıklı sivil yapılarına bırakır.\n\nİlçenin silüetine hâkim bir tepe üzerine inşa edilmiş olan Rize Kalesi, kentin geçmişteki stratejik önemini somutlaştırır. Çay Araştırma Enstitüsü'ne ait Ziraat Çay Bahçesi ve zengin etnografik mirası barındıran Atatürk Evi Müzesi, Rize'nin hem tarımsal kimliğini hem de yakın tarihini anlamak için önemli duraklardır. Sahil boyunca uzanan yürüyüş bantları ve yüksek noktalardan izlenen Karadeniz manzarası, ilçenin kentsel dokusunu doğayla bütünleştirmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Rize Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kentin güneybatısındaki hâkim bir tepede yer alan iç ve aşağı kale bölümlerinden oluşan tarihi tahkimat, Karadeniz ve kent manzarasını panoramik açıdan sunar.",
+      "gorsel_arama_terimi": "Rize Kalesi",
+      "wikidata_qid": "Q2884218"
+    },
+    {
+      "ad": "Rize Müzesi (Sarı Ev)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Geleneksel Karadeniz sivil mimarisini yansıtan 19. yüzyıl yapısı tarihi konak, bölgenin arkeolojik buluntuları ile etnografik kültür ögelerini sergiler.",
+      "gorsel_arama_terimi": "Rize Müzesi Sarı Ev",
+      "wikidata_qid": "Q6073104"
+    },
+    {
+      "ad": "Atatürk Evi ve Etnografya Müzesi (Mataracı Konağı)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Gazi Mustafa Kemal Paşa'nın 1924 yılındaki Rize ziyareti sırasında konakladığı tarihi ahşap konak, döneme ait eşyalar ve kültürel objelerle ziyarete açıktır.",
+      "gorsel_arama_terimi": "Rize Atatürk Evi Müzesi",
+      "wikidata_qid": "Q21524278"
+    },
+    {
+      "ad": "Ziraat Çay Bahçesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yamaç boyunca basamaklar halinde uzanan teraslanmış çay bahçeleri ve botanik çeşitliliğiyle kenti yüksekten gören geleneksel seyir ve dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Rize Ziraat Çay Bahçesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Rize Kavurması",
+      "aciklama": "Bölgeye özgü yöntemlerle dana etinin kendi yağı ve tuz dışında katkı kullanılmadan uzun süre bakır kazanlarda pişirilmesiyle hazırlanan geleneksel et ürünü."
+    },
+    {
+      "ad": "Muhlama",
+      "aciklama": "Mısır unu, yayık tereyağı ve yöresel teli peynirin kısık ateşte ağır ağır eritilip kıvam almasıyla hazırlanan kahvaltılık sıcak lezzet."
+    },
+    {
+      "ad": "Pepeçura",
+      "aciklama": "Siyah kokulu üzüm şırasının mısır unu ile kaynatılarak koyulaştırılmasıyla elde edilen geleneksel meyve peltesi tatlısı."
+    },
+    {
+      "ad": "Laz Böreği",
+      "aciklama": "İnce açılmış el yapımı yufkalar arasına özel vanilyalı ve karabiberli muhallebi konularak fırınlanan, üzerine ılık şerbet dökülen hamur tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı; mayıs ile ekim ayları arası çay hasadının görülebileceği ve yağışların nispeten dengelendiği en uygun dönemdir.",
+    "ulasim_notu": "Kıyı boyunca uzanan Karadeniz Sahil Yolu ana aksıdır; kente hava yoluyla ulaşımda Rize-Artvin Havalimanı doğrudan servis bağlantısı sağlar.",
+    "kulturel_ipucu": "Bölgenin temel geçim kaynağı olan çay hasadı mayıs ayından itibaren başlar; yamaçlardaki sepetli hasat kültürü kentin günlük ritmini oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Rize Kalesi",
+    "Rize genel görünüm çay bahçeleri",
+    "Rize Sarı Ev Müzesi"
+  ]
+}

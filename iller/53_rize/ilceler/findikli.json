@@ -1,0 +1,57 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "ilce_adi": "Fındıklı",
+  "ilce_slug": "findikli",
+  "ilce_qid": "Q2712698",
+  "spot": "Sümer ve Çağlayan vadilerinin arasında konumlanan Fındıklı; asırlık dolma taş konakları, tarihi kemer köprüleri ve zengin çay bahçeleriyle Doğu Karadeniz sivil mimarisinin özgün merkezlerindendir.",
+  "genel_bakis": "Fındıklı, Rize'nin doğu sınırında Karadeniz kıyısından Kaçkar eteklerine doğru uzanan Çağlayan (Abu) ve Sümer vadileri boyunca kurulmuştur. Sahil bandından iç kesimlere ilerledikçe dikleşen dağ silsileleri, gür orman dokusu ve her mevsim yüksek debiyle akan akarsularla çevrilidir. Yıl boyu süren bol yağışlı iklim yapısı, yörede çay ve fındık tarımının yaygınlaşmasını sağlarken doğal peyzajın ve biyolojik çeşitliliğin korunmasına zemin hazırlamıştır.\n\nİlçenin sivil mimari mirasını temsil eden geleneksel Laz konakları, taş zemin üzerine kestane ağacı ve dolma taş tekniğiyle inşa edilen görkemli yapılarıyla öne çıkar. Çağlayan Vadisi boyunca sıralanan bu tarihi konaklar, ahşap serenderler ve asırlık taş kemer köprüler, Fındıklı'nın köklü kırsal kültürünü ve doğayla uyumlu geleneksel yerleşim anlayışını günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çağlayan Vadisi Konakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Çağlayan Vadisi boyunca sıralanan, taş ve ahşap karkas dolgu sistemiyle inşa edilmiş asırlık geleneksel konaklar Doğu Karadeniz ahşap mimarisinin seçkin örnekleridir.",
+      "gorsel_arama_terimi": "Fındıklı Çağlayan konakları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çağlayan Taş Kemer Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çağlayan Deresi üzerinde moloz ve kesme taş kullanılarak tek gözlü ve sivri kemerli formda inşa edilmiş Osmanlı dönemi taş köprüsüdür.",
+      "gorsel_arama_terimi": "Fındıklı kemer köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sümer Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin iç kesimlerine doğru uzanan vadi, zengin flora örtüsü, berrak dağ suları ve yamaçları kaplayan çay bahçeleriyle yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Fındıklı Sümer Deresi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Laz Böreği",
+      "aciklama": "İnce açılmış yufka katları arasına muhallebi kıvamındaki özel harcın eklenip fırınlanması ve şerbetlenmesiyle hazırlanan geleneksel hamur tatlısıdır."
+    },
+    {
+      "ad": "Pepeçura",
+      "aciklama": "Bölgede yetişen siyah kokulu üzüm suyu ile mısır ununun kaynatılarak koyulaştırılmasıyla yapılan hafif ve meyvemsi yöre tatlısıdır."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Haşlanan taze karalahana yapraklarının mısır yarması, pirinç ve yöre otlarıyla hazırlanan harçla sarılarak pişirildiği klasik Karadeniz yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Vadi tabanlarındaki konakları gezmek ve doğa yürüyüşleri yapmak için yağışların azaldığı mayıs ile ekim ayları arası en uygun zamandır.",
+    "ulasim_notu": "İl merkezine 60 kilometre uzaklıkta yer alan ilçeye Karadeniz Sahil Yolu üzerinden düzenli çalışan toplu taşıma araçlarıyla ulaşılabilir.",
+    "kulturel_ipucu": "Çağlayan Vadisi'ndeki tarihi konakların bahçelerinde yer alan ahşap oymalı serenderlerin (nayla) havalandırma mimarisi incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Fındıklı Rize Çağlayan konakları",
+    "Fındıklı taş kemer köprü",
+    "Fındıklı Sümer Vadisi",
+    "Fındıklı serender"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "ilce_adi": "Kalkandere",
+  "ilce_slug": "kalkandere",
+  "ilce_qid": "Q2575554",
+  "spot": "Kalkandere, çay bahçeleriyle çevrili dik vadileri, çantı tekniğiyle inşa edilen ahşap camisi ve taş kemer köprüleriyle Karadeniz mimarisini yaşatır.",
+  "genel_bakis": "Kalkandere, Rize'nin iç kesimlerinde engebeli bir topografya üzerinde yer alan, geleneksel tarım kültürü ve sarp vadi dokusuyla şekillenmiş bir yerleşimdir. İlçe merkezi ve köyleri, dik yamaçlara basamaklar halinde yayılan çay tarlaları ve aralardan akan dağ dereleriyle çevrilidir. Coğrafi şartlar, yörede mimari çözümlerin taş kemer köprüler ve ahşap karkas yapılar ekseninde gelişmesini sağlamıştır.\n\nİlçenin somut kültürel mirasında, Doğu Karadeniz'e özgü çantı tekniğinin uygulandığı tescilli ahşap ibadethaneler ve akarsu geçitlerini birbirine bağlayan asırlık taş köprüler başı çeker. Çay tarımı günlük hayatın ve peyzajın merkezini oluştururken, vadi tabanları boyunca uzanan yürüyüş hatları ve geleneksel köy yerleşimleri bölgenin otantik Karadeniz karakterini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hüseyin Hoca Köyü Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1834 yılına tarihlenen yapı, Doğu Karadeniz ahşap işçiliğinin ve çivisiz çantı tekniğinin bölgedeki en yetkin örneklerindendir. Zengin lale ve hayat ağacı oyma motifleriyle bezeli mihrabı ve ahşap işçiliğiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Hüseyin Hoca Köyü Camii Rize",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kalkandere Merkez Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinden geçen akarsu üzerinde 19. yüzyılda inşa edilen köprü, kesme ve moloz taş örgülü tek yuvarlak kemerli gövdesiyle yörenin tarihi taş işçiliği geleneğini yansıtır.",
+      "gorsel_arama_terimi": "Kalkandere Merkez Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Vandri Şelalesi ve Köprüsü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Taşlıdere vadisi kollarından birinde yer alan alan, yüksek kayalıklardan dökülen şelalesi ve hemen yanında vadiyi aşan tarihi taş kemer köprüsüyle bütünlük oluşturur.",
+      "gorsel_arama_terimi": "Vandri Köprüsü Kalkandere",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Muhlama",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü tel peynirinin kısık ateşte harmanlanmasıyla hazırlanan geleneksel bir lezzettir."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Yöre tarlalarında yetiştirilen taze karalahana yapraklarının mısır yarması veya pirinçli harçla doldurulup tencerede pişirilmesiyle sunulur."
+    },
+    {
+      "ad": "Pepeçura",
+      "aciklama": "Siyah kokulu üzüm şırasının mısır unu ile kıvam alana kadar kaynatılmasıyla yapılan geleneksel bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, vadi yürüyüşleri ve çay hasadı dönemini gözlemlemek için en elverişli zaman aralığıdır.",
+    "ulasim_notu": "Rize il merkezinden güneye ayrılan kara yolu güzergahıyla ilçeye düzenli minibüs seferleri ve özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağ köylerinde çay tarımı dik yamaçlarda yapıldığından yerel üreticilerin arazi yapısına uyum sağlayan yöntemlerine saygı gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hüseyin Hoca Köyü Camii",
+    "Kalkandere Merkez Köprüsü",
+    "Vandri Köprüsü"
+  ]
+}

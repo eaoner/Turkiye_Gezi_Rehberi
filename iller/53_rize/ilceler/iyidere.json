@@ -1,0 +1,57 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "ilce_adi": "İyidere",
+  "ilce_slug": "iyidere",
+  "ilce_qid": "Q3245803",
+  "spot": "Rize'nin batı giriş kapısı konumundaki İyidere; Karadeniz sahil şeridi, yemyeşil çay yamaçları, tarihi taş kemer köprüleri ve pileki mağarasıyla öne çıkar.",
+  "genel_bakis": "Rize'nin Trabzon sınırında yer alan İyidere, Karadeniz kıyısından başlayıp güneye doğru vadiler boyunca yükselen engebeli bir topoğrafyaya sahiptir. Tarih boyunca kıyı taşımacılığı ve tarımsal üretim açısından önemli bir durak olan ilçe, tipik Doğu Karadeniz ikliminin etkisi altındadır. Yıl boyu bol yağış alan dik yamaçlar, ilçenin ana geçim kaynağını oluşturan verimli çay bahçeleri ve gür orman örtüsüyle kaplıdır.\n\nİlçenin iç kesimlerine uzanan vadilerde geleneksel taş işçiliğinin örnekleri olan kemer köprüler ve yöre insanının yüzyıllar boyunca mısır ekmeği pişirmek için kullandığı pileki taşının çıkarıldığı tarihi taş ocakları bulunur. Sahil kesimindeki yürüyüş hatları ve deniz manzarası, iç kısımlardaki kırsal sükunet ve dere yataklarıyla birleşerek ilçeyi kültürel ve coğrafi açıdan karakteristik bir Karadeniz durağı haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pileki Mağarası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yöreye özgü taş fırınlarda mısır ekmeği pişirmek amacıyla kullanılan dairesel pileki taşlarının yüzyıllar boyunca oyularak çıkarıldığı tarihi yer altı ocağıdır. İçerisinde geniş galeriler, kuyu ve su birikintileri yer alır.",
+      "gorsel_arama_terimi": "Pileki Mağarası İyidere",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İyidere Kemer Köprüleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İyidere Deresi ve bağlı kolları üzerine Osmanlı döneminde inşa edilen tek gözlü taş kemer köprüler, harçsız veya kireç harçlı moloz taş işçiliğiyle dönemin kırsal ulaşım mimarisini günümüze taşır.",
+      "gorsel_arama_terimi": "İyidere taş kemer köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yalıköy Sahili ve Babillon Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin kıyı bandında yer alan sahil şeridi, Karadeniz'in hırçın dalgalarını seyretmek ve kıyı boyunca uzanan kayalık burunları gözlemlemek için elverişli açık seyir alanları sunar.",
+      "gorsel_arama_terimi": "İyidere sahil Rize",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pileki Ekmeği",
+      "aciklama": "İyidere'deki taş ocaklarından çıkarılan pileki taşında yavaşça pişirilen, yöreye özgü kalın kabuklu ve aromatik geleneksel mısır ekmeği."
+    },
+    {
+      "ad": "Pepeçura",
+      "aciklama": "Siyah kokulu üzüm şırası, mısır unu ve nişastanın birlikte kaynatılmasıyla hazırlanan mor renkli ferahlatıcı Karadeniz tatlısı."
+    },
+    {
+      "ad": "Rize Muhlaması",
+      "aciklama": "Tuzsuz kolot peyniri, mısır unu ve yayık tereyağının bakır tavada homojen şekilde eritilmesiyle yapılan geleneksel sıcak lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, vadilerdeki yeşil dokuyu gözlemlemek ve açık havada rahat yürüyüş yapabilmek için en dengeli dönemdir.",
+    "ulasim_notu": "Karadeniz Sahil Yolu üzerinde bulunan ilçeye Trabzon ve Rize merkezden kalkan düzenli minibüs ve otobüs seferleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Pileki taşının çıkarılış ve oyuluş hikayesi ile geleneksel mısır ekmeği pişirme teknikleri hakkında köy sakinleriyle sohbet etmek zengin bir kültürel bakış açısı sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "İyidere Rize genel görünüm",
+    "Pileki Mağarası İyidere",
+    "İyidere taş kemer köprü",
+    "İyidere Karadeniz sahil"
+  ]
+}

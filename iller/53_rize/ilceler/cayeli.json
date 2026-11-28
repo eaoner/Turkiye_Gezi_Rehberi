@@ -1,0 +1,56 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "ilce_adi": "Çayeli",
+  "ilce_slug": "cayeli",
+  "ilce_qid": "Q117148419",
+  "spot": "Karadeniz kıyı şeridinden Kaçkar eteklerine uzanan dik yamaçları, geniş çay bahçeleri ve asırlık taş kemer köprüleriyle öne çıkan sahil ilçesi.",
+  "genel_bakis": "Doğu Karadeniz sahil şeridinde yer alan Çayeli, kıyı boyunca uzanan düzlüklerden başlayıp iç kesimlerde dik dağ yamaçlarına yükselen engebeli bir topoğrafyaya sahiptir. Tarih boyunca Mapavri adıyla anılan ve deniz ticaretiyle tarımın kesişim noktasında gelişen ilçe, cumhuriyet döneminde bölgenin temel geçim kaynağı haline gelen çay tarımının öncülerindendir. Dik yamaçlara teraslanan zümrüt yeşili çay tarlaları ve aralara serpiştirilmiş ahşap ile taş karışımı geleneksel Karadeniz konutları, ilçenin özgün peyzaj kimliğini oluşturur.\n\nİç kesimlere doğru ilerleyen vadiler boyunca akan akarsular üzerinde yer alan tarihi taş kemer köprüler, kırsal ahşap camiler ve yemyeşil yaylalar Çayeli'nin kültürel ve coğrafi derinliğini pekiştirir. Sabuncular ve Şairler derelerinin şekillendirdiği vadiler, Doğu Karadeniz'in yüksek nemli iklimi ve gür orman örtüsüyle bütünleşerek doğa yürüyüşleri ve kırsal mimari keşifleri için zengin bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kuspa Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim bir tepe üzerinde yükselen ve orta çağ dönemine tarihlenen gözetleme kalesi kalıntıları, Karadeniz kıyı şeridini ve vadi girişini panoramik olarak izleme olanağı tanır.",
+      "gorsel_arama_terimi": "Cayeli Kuspa Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağaran Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yaklaşık 12 kilometre mesafede bulunan şelale, dik bir kaya yüzeyinden dökülen yüksek debili suları ve çevresini saran gür orman dokusuyla vadinin en bilinen doğal odak noktasıdır.",
+      "gorsel_arama_terimi": "Agaran Selalesi Cayeli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çukurluhoca Tarihi Taş Kemer Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Vadi tabanındaki akarsu üzerine kesme ve moloz taş işçiliğiyle tek gözlü olarak inşa edilen köprü, geleneksel Doğu Karadeniz köprü mimarisinin sağlamlığını günümüze taşır.",
+      "gorsel_arama_terimi": "Cukurluhoca Koprusu Cayeli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çayeli Kuru Fasulyesi",
+      "aciklama": "Özel bakır tencerelerde fırınlanarak ağır ateşte pişirilen, yoğun tereyağı kıvamı ve yumuşak dokusuyla bilinen tescilli yöresel yemek."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Yörede taze toplanan karalahana yapraklarının mısır yarması, pirinç ve kıymalı harç ile sarılarak kısık ateşte pişirildiği geleneksel lezzet."
+    },
+    {
+      "ad": "Pepeçura",
+      "aciklama": "Bölgeye özgü kokulu siyah üzüm şırasının mısır unu ile kaynatılarak koyulaştırılmasıyla hazırlanan ekşi-tatlı meyve tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, yeşil çay hasadı dönemini görmek ve yayla yollarında rahat dolaşabilmek için en uygun zaman dilimidir.",
+    "ulasim_notu": "Rize il merkezine yaklaşık 18 kilometre uzaklıkta olup Karadeniz Sahil Yolu üzerinden kara yoluyla ya da Rize-Artvin Havalimanı üzerinden kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Dik arazilerde çay hasadı yapan bölge halkının kullandığı ilkel teleferik hatlarını vadiler boyunca görmek mümkündür; yöre mimarisi doğayla uyumludur."
+  },
+  "gorsel_arama_terimleri": [
+    "Agaran Selalesi Cayeli",
+    "Cayeli Rize cay bahceleri",
+    "Cukurluhoca Koprusu Cayeli"
+  ]
+}

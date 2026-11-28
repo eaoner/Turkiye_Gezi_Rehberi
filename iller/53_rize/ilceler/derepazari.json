@@ -1,0 +1,56 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "ilce_adi": "Derepazarı",
+  "ilce_slug": "derepazari",
+  "ilce_qid": "Q2681203",
+  "spot": "Karadeniz sahil şeridinde yemyeşil çay yamaçlarıyla çevrili, köklü dokuma geleneği ve tescilli pidesiyle öne çıkan sakin bir kıyı ilçesi.",
+  "genel_bakis": "Derepazarı, Rize il merkezinin batısında, Karadeniz kıyısı boyunca uzanan ve dik yamaçlara tırmanan vadilerle şekillenen bir kıyı ilçesidir. Tarih boyunca sahil yolu üzerindeki konumuyla ticaret ve pazar yeri hüviyeti taşıyan ilçe, günümüzde geniş çay bahçeleriyle kaplı yemyeşil bir topoğrafyaya sahiptir. Doğu Karadeniz'in tipik nemli iklimini taşıyan yerleşimde, kıyıdan iç kesimlere doğru yükselen engebeli araziler geleneksel kırsal mimarinin ahşap ve taş detaylarını barındırır.\n\nİlçenin kültürel kimliğinde çay tarımının yanı sıra yüzyıllardır sürdürülen Rize bezi dokumacılığı önemli bir yer tutar. Yöresel mimariyi yansıtan serenderler, su değirmenleri ve vadiler boyunca sıralanan köy yerleşimleri ilçenin özgün karakterini oluşturur. Kıyı boyunca uzanan yürüyüş alanları deniz havası sunarken, iç vadiler Karadeniz kırsalının sakinliğini deneyimleme imkânı tanır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Derepazarı Sahil Parkı ve Kordonu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Karadeniz kıyısı boyunca uzanan sahil kordonu, ilçe merkezinde deniz manzaralı yürüyüş güzergâhları ve dinlenme alanları barındırır.",
+      "gorsel_arama_terimi": "Derepazarı sahili Rize",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çakmakçılar Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel Rize sivil mimarisini yansıtan konak; kesme taş zemin katı, ahşap karkas üst katları ve bölgeye özgü dolgu tekniğiyle yapılmış mimari dokusuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Rize geleneksel konak ahşap",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Derepazarı Çay Bahçeleri ve Yamaç Terasları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kıyıdan vadilerin dik yamaçlarına doğru kademeli olarak yükselen çay plantasyonları, Doğu Karadeniz'e özgü karakteristik tarım peyzajını sergiler.",
+      "gorsel_arama_terimi": "Rize çay tarlaları yamaç",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Derepazarı Pidesi",
+      "aciklama": "Coğrafi işaret tesciline sahip olan, çıtır hamuru, özel yöresel peyniri veya kıymalı harcı ve üzerine eklenen tereyağı ile hazırlanan geleneksel Karadeniz pidesi."
+    },
+    {
+      "ad": "Pepeçura",
+      "aciklama": "Siyah kokulu üzüm şırası, mısır unu ve nişasta ile pişirilen, kıvamlı ve hafif ekşimsi aromaya sahip Doğu Karadeniz tatlısı."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Taş değirmende öğütülmüş yerel mısır unu ve suyla yoğrularak fırında ya da pilekide pişirilen yöresel ekmek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, yemyeşil çay bahçelerinin canlılığını görmek ve sahil bandını deneyimlemek için en elverişli dönemdir.",
+    "ulasim_notu": "Karadeniz Sahil Yolu üzerinde yer alan ilçeye Trabzon ve Rize yönünden düzenli çalışan toplu taşıma araçlarıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "İlçede yüzyıllardır dokunan feretiko (Rize bezi) el sanatının geleneksel tezgâhlardaki üretim süreçlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Derepazarı sahili Rize",
+    "Rize çay bahçeleri Derepazarı",
+    "Derepazarı geleneksel serender"
+  ]
+}

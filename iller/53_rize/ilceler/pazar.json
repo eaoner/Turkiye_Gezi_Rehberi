@@ -1,0 +1,56 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "ilce_adi": "Pazar",
+  "ilce_slug": "pazar",
+  "ilce_qid": "Q5490978",
+  "spot": "Karadeniz kıyısında yükselen tarihi Kız Kalesi, dik yamaçlara serili çay bahçeleri ve asırlık taş kemer köprüleriyle Doğu Karadeniz'in köklü sahil ilçesi.",
+  "genel_bakis": "Antik çağlarda Athena adıyla anılan ve Doğu Karadeniz sahil şeridinde önemli bir liman noktası işlevi gören Pazar, kıyı boyunca uzanan kayalık burunları ve iç kesimlere doğru yükselen engebeli vadileriyle tanınır. İlçe coğrafyası, Fırtına ve Hemşin havzalarına komşu konumuyla hem kıyı balıkçılığının hem de gür yeşilliklerle çevrili yamaçlarda sürdürülen çay tarımının şekillendirdiği zengin bir kırsal yaşam kültürünü barındırır.\n\nİlçenin simgesi haline gelen deniz içerisindeki kayalık burun üzerine kurulu Kız Kalesi, Ceneviz ve Trabzon İmparatorluğu dönemlerinden kalan izleriyle bölgenin savunma geçmişine ışık tutar. Kıyı şeridinden vadilerin derinliklerine uzanan güzergahlarda yer alan kesme taş köprüler, yemyeşil bitki örtüsü ve nemli Karadeniz iklimi, ilçenin özgün mimari ve kültürel karakterini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kız Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Deniz kıyısındaki küçük bir kayalık tepe üzerine inşa edilmiş olan yapı, gözetleme ve sahil savunması amacıyla kullanılmış olup ilçenin en belirgin tarihi anıtıdır.",
+      "gorsel_arama_terimi": "Pazar Kız Kalesi Rize",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cihat Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Pazar Vadisi boyunca iç kesimleri gözetlemek ve geçit güvenliğini sağlamak amacıyla yüksek bir tepeye inşa edilmiş tarihi savunma kalıntısıdır.",
+      "gorsel_arama_terimi": "Cihat Kalesi Pazar Rize",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dörtgözlü Köprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hemşin Deresi üzerinde kesme taştan inşa edilen geleneksel taş kemerli mimari örneklerinden biri olup vadideki ulaşım tarihine tanıklık eder.",
+      "gorsel_arama_terimi": "Dörtgözlü Köprü Pazar Rize",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Laz Böreği",
+      "aciklama": "İnce yufka katları arasına muhallebi konularak pişirilen ve üzerine şerbet ile karabiber serpilen geleneksel bir lezzettir."
+    },
+    {
+      "ad": "Pepeçura",
+      "aciklama": "Siyah kokulu üzüm şırası ve mısır ununun kaynatılmasıyla hazırlanan bölgeye özgü hafif bir tatlı çeşididir."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Karadeniz lahana yapraklarının mısır yarması, pirinç ve yöresel baharat harcıyla sarılmasıyla hazırlanan tencere yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, yemyeşil çay hasadı dönemine tanıklık etmek ve kıyı şeridini gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İlçe, Karadeniz Sahil Yolu üzerinde yer almakta olup Rize il merkezinden düzenli kara yolu seferleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Sahil boyunca uzanan çay tarım arazilerinde hasat zamanı imece kültürünün ve geleneksel kıyafetlerin yansımalarını gözlemlemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Pazar Kız Kalesi Rize",
+    "Kız Kalesi Pazar",
+    "Rize Pazar çay bahçeleri"
+  ]
+}

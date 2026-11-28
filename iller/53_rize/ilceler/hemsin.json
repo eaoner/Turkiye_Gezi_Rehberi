@@ -1,0 +1,55 @@
+{
+  "plaka": "53",
+  "il_adi": "Rize",
+  "ilce_adi": "Hemşin",
+  "ilce_slug": "hemsin",
+  "ilce_qid": "Q117148166",
+  "spot": "Hemşin Deresi vadisi boyunca uzanan çay yamaçları, kestane ormanları, tarihi taş kemer köprüleri ve özgün taş konak mimarisiyle Doğu Karadeniz'in korunaklı iç vadisi.",
+  "genel_bakis": "Hemşin, Rize kıyı şeridinin gerisinde, Hemşin Deresi yatağında dik vadiler arasına kurulmuş, organik çay tarımı ve zengin orman dokusuyla çevrili bir dağ ilçesidir. Denize kıyısı bulunmayan ilçe, geleneksel taş ve ahşap işçiliğinin harmanlandığı köşk tipi konakları, vadi tabanını aşan asırlık taş kemer köprüleri ve yüksek yaylalara bağlanan patikalarıyla Doğu Karadeniz kültür havzasının özgün bir temsilcisidir.\n\nEngebeli coğrafi yapısı nedeniyle yerleşimlerin vadi yamaçlarına dağınık şekilde dağıldığı ilçe genelinde zümrüt yeşili çay bahçeleri, fındık korulukları ve gür şelaleler hakimdir. Organik tarım havzası ilan edilen bölge, sakin yaşam ritmi, bozulmamış köy dokusu ve Kaçkar eteklerine doğru yükselen yayla rotalarıyla doğa gezginleri için önemli bir güzergah sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bilenköy Taş Kemer Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hemşin Deresi ve yan kolları üzerinde yer alan, bölgeye özgü kesme ve moloz taş işçiliğiyle inşa edilmiş asırlık tek gözlü kemer köprüdür. Karadeniz taş mimarisinin sağlamlık ve estetik dengesini yansıtan yapı, vadi içi yürüyüş rotaları üzerindedir.",
+      "gorsel_arama_terimi": "Hemşin taş kemer köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hemşin Tarihi Konakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Zemin katları taş dolgu, üst katları ahşap karkas ve çatkı tekniğiyle yapılmış, bölgenin gurbetçilik ve zanaat geçmişini simgeleyen geleneksel köşk tarzı sivil mimarlık örnekleridir. Vadinin dik yamaçlarına uyum sağlayacak biçimde geniş saçaklı ve sağlam temelli inşa edilmişlerdir.",
+      "gorsel_arama_terimi": "Hemşin tarihi evleri konak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hemşin Organik Çay Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye'nin ilk tescilli organik çay tarımı havzalarından biri olan vadi tabanı, dik yamaçlardaki basamaklı çay tarlaları ve orman örtüsüyle bütünleşen panoramik yürüyüş güzergahları sunar.",
+      "gorsel_arama_terimi": "Hemşin çay tarlaları vadi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hemşin Ketesi",
+      "aciklama": "Özel tereyağlı hamurun ince katlar halinde açılması ve yöreye özgü unlu iç harçla fırınlanmasıyla hazırlanan geleneksel bir hamur işidir."
+    },
+    {
+      "ad": "Minci (Hemşin Lor Peyniri)",
+      "aciklama": "Peynir altı suyunun kaynatılmasıyla elde edilen ve tereyağı ile kavrularak ya da taze haliyle mısır ekmeği eşliğinde tüketilen yöresel süt ürünüdür."
+    },
+    {
+      "ad": "Hemşin Balı",
+      "aciklama": "Vadinin zengin kestane ve orman gülü florasından elde edilen, keskin aroması ve koyu rengiyle bilinen doğal petek ve süzme bal çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğanın en canlı olduğu, çay hasadı ve yayla sezonunun kesiştiği mayıs ile ekim ayları arası ziyaret için en uygun dönemdir.",
+    "ulasim_notu": "Pazar sahil yolundan Hemşin güzergahına ayrılan 18 kilometrelik asfalt karayolu ile vadi içerisinden ilçeye kolaylıkla ulaşılır.",
+    "kulturel_ipucu": "Dağlık yamaçlardaki konakları ve köprüleri yürüyerek fotoğraflamak için kaymayan tabanlı ayakkabı ve yağmurluk bulundurulmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Hemşin Rize taş kemer köprü",
+    "Hemşin Rize çay bahçeleri doğa"
+  ]
+}

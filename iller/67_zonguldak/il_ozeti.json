@@ -1,0 +1,87 @@
+{
+  "plaka": "67",
+  "il_adi": "Zonguldak",
+  "il_slug": "zonguldak",
+  "il_qid": "Q219956",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Kara Taşın ve Derin Kıyıların Kenti",
+  "kapak_alt_baslik": "Endüstriyel mirasın hafızası, zengin mağara sistemleri ve Karadeniz'in sarp kıyı hattı",
+  "kapak_gorsel_sorgulari": [
+    "Gökgöl Mağarası Zonguldak",
+    "Filyos Kalesi Çaycuma",
+    "Cehennemağzı Mağarası Karadeniz Ereğli",
+    "Zonguldak Feneri liman"
+  ],
+  "editoryal_giris": "Batı Karadeniz'in dik yamaçlarla denize kavuştuğu engebeli kıyılarında konumlanan Zonguldak, Türkiye'nin sanayileşme serüveninde belirleyici rol üstlenmiş köklü bir madencilik ve liman merkezidir. Taş kömürü havzasının keşfiyle şekillenen kentsel doku; maden ocakları, kömür nakil hatları ve cumhuriyet dönemi endüstri mimarisiyle ülkenin en özgün emek hafızalarından birini barındırır. Şehir, sanayi mirasının yanı sıra binlerce yıllık yerleşim izlerini taşıyan antik limanları ve karstik yer şekilleriyle şekillenen mağara oluşumlarıyla dikkat çeker.\n\nKıyı şeridinde yer alan falezler, vadiler ve Karadeniz ardındaki sarp dağlar kente kendine has bir topoğrafya kazandırır. Filyos Vadisi boyunca uzanan antik Tieion kenti harabeleri, Ereğli'nin mitolojik geçmişe uzanan Cehennemağzı Mağaraları ve iç kesimlerdeki zengin orman dokusu, kentin yalnızca madenle sınırlı olmayan çok katmanlı geçmişini ortaya koyar. Dik yamaçlara tutunan mahalleleri ve hırçın deniziyle Zonguldak, doğa ile insan emeğinin iç içe geçtiği karakteristik bir Karadeniz coğrafyasıdır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Batı Karadeniz kıyısında dağlık ve engebeli araziler üzerinde yer alır. Her mevsim yağışlı Karadeniz iklimi hâkimdir; orman örtüsü ve karstik mağara ağları geniş yer kaplar.",
+    "en_iyi_mevsim": "Mayıs-ekim dönemi açık hava gezileri, kıyı şeridi ve kanyon yürüyüşleri için en uygun iklim şartlarını sunar.",
+    "ulasim_mantigi": "Karayolu bağlantılarının yanı sıra Ankara-Zonguldak demiryolu hattı ve Çaycuma'da bulunan Zonguldak Havalimanı üzerinden ulaşım sağlanır.",
+    "one_cikan_kimlik": [
+      "Taş Kömürü ve Madencilik Mirası",
+      "Karstik Mağaralar ve Kanyonlar",
+      "Antik Liman ve Kıyı Kaleleri",
+      "Geleneksel Ahşap ve Baston İşçiliği"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Endüstriyel Miras ve Şehir Merkezi",
+      "duraklar": [
+        "Türkiye Taşkömürü Kurumu Maden Müzesi",
+        "Gökgöl Mağarası",
+        "Harmankaya Şelaleleri",
+        "Fener Mahallesi ve Deniz Feneri"
+      ],
+      "aciklama": "Güne madencilik tarihini yansıtan Maden Müzesi ve eğitim ocağı ziyaretiyle başlayın. Ardından binlerce yıllık sarkıt ve dikitleriyle bilinen Gökgöl Mağarası'nı gezip Harmankaya Şelaleleri çevresinde doğa yürüyüşü yapın; günü Fener Mahallesi kıyısında tamamlayın."
+    },
+    {
+      "gun": 2,
+      "baslik": "Mitoloji ve Kıyı Tarihi: Karadeniz Ereğli",
+      "duraklar": [
+        "Cehennemağzı Mağaraları",
+        "Halil Paşa Konağı",
+        "Ereğli Kalesi Kalıntıları"
+      ],
+      "aciklama": "Karadeniz Ereğli'ye geçerek Herakles mitolojisine konu olan Cehennemağzı Mağaraları'nı ve kaya kilisesini inceleyin. İlçe merkezinde yer alan Halil Paşa Konağı'ndaki arkeolojik ve etnografik buluntuları görerek kıyı boyunca uzanan tarihi yerleşim dokusunu keşfedin."
+    },
+    {
+      "gun": 3,
+      "baslik": "Antik Kalıntılar ve Ahşap Kültürü",
+      "duraklar": [
+        "Filyos Antik Kenti ve Kalesi",
+        "Çaycuma Tarihi Köprüsü",
+        "Devrek Ahşap ve Baston Atölyeleri"
+      ],
+      "aciklama": "Çaycuma ilçesinde yer alan Tieion (Filyos) Antik Kenti ve sahil kalesinin kalıntılarını ziyaret edin. Ardından Filyos Vadisi boyunca güneye inerek Devrek ilçesindeki geleneksel kızılcık ağacından üretilen el yapımı baston atölyelerini ve zengin orman dokusunu tanıyın."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Devrek Beyaz Baklavası",
+      "aciklama": "Özel açılmış ince yufkaların cevizle kat kat dizilip açık renk kalacak şekilde pişirilmesiyle yapılan yöresel tatlı."
+    },
+    {
+      "ad": "Malay",
+      "aciklama": "Mısır ununun kaynar suda karıştırılarak koyulaştırılması, üzerine keş veya pekmez dökülerek tüketilen geleneksel bir yemektir."
+    },
+    {
+      "ad": "Cevizli Kömeç",
+      "aciklama": "Mayalı hamurun ceviz içiyle harmanlanıp tepside rulo şeklinde pişirilmesiyle hazırlanan yöreye has bir ekmek türü."
+    },
+    {
+      "ad": "Uğmaç Çorbası",
+      "aciklama": "Un, su ve tuzla hazırlanan ufak hamur tanelerinin süt ve et suyunda kaynatılmasıyla pişirilen besleyici çorba."
+    },
+    {
+      "ad": "Pumpum Çorbası",
+      "aciklama": "Mısır ununun et suyuyla kavrulup pişirilmesi ve üzerine tereyağlı kıyma gezdirilmesiyle servis edilen köklü bir çorba."
+    },
+    {
+      "ad": "Ereğli Osmanlı Çileği",
+      "aciklama": "Karadeniz Ereğli çevresinde yetiştirilen, açık pembe renkli ve kendine özgü aromaya sahip narin çilek türü."
+    }
+  ],
+  "editoryal_not": "Kentin topografyası oldukça engebeli olduğundan yürüyüşlerde rahat ayakkabılar tercih edilmelidir. Mağara içleri yıl boyu serin ve nemli bir havaya sahiptir."
+}

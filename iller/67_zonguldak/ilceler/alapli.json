@@ -1,0 +1,56 @@
+{
+  "plaka": "67",
+  "il_adi": "Zonguldak",
+  "ilce_adi": "Alaplı",
+  "ilce_slug": "alapli",
+  "ilce_qid": "Q118898913",
+  "spot": "Karadeniz kıyısında fındık bahçeleriyle çevrili Alaplı, binlerce yıllık anıt porsuk ağacı, zengin yaylaları ve dingin kıyı şeridiyle öne çıkar.",
+  "genel_bakis": "Alaplı, Zonguldak'ın batı kesiminde Karadeniz kıyısı ile yemyeşil tepelerin birleştiği bereketli topraklarda kuruludur. İlçe ekonomisinde ve peyzajında fındık tarımı belirleyici bir yer tutarken, iç kesimlere doğru yükselen dağlık alanlar gür orman varlığı ve yaylalarla kaplıdır. Alaplı Çayı'nın denize döküldüğü alüvyonlu vadi, tarih boyunca yerleşime uygun bir koridor oluşturmuştur.\n\nİlçenin doğal mirası arasında Gümeli beldesinde yer alan ve dünyanın en yaşlı porsuk ağaçlarından biri olarak tescillenen anıt ağaç özel bir konuma sahiptir. Bölù Yaylası ve çevresindeki zengin orman dokusu doğa yürüyüşleri için elverişli güzergahlar sunarken, sahil bandı Karadeniz'in tipik kıyı karakterini yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gümeli Porsuk Ağacı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gümeli Yaylası eteklerinde bulunan, dört bin yılı aşkın yaşıyla dünyanın en yaşlı porsuk ağaçlarından biri kabul edilen tabiat anıtı.",
+      "gorsel_arama_terimi": "Gümeli Porsuk Ağacı Alaplı",
+      "wikidata_qid": "Q25478440"
+    },
+    {
+      "ad": "Gümeli Bölù Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Zengin kayın, göknar ve porsuk ağaçlarıyla çevrili, dağlık yapısı ve temiz su kaynaklarıyla bilinen yayla alanı.",
+      "gorsel_arama_terimi": "Gümeli Yaylası Zonguldak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alaplı Sahil Parkı ve Kıyı Şeridi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Alaplı Çayı'nın Karadeniz'e kavuştuğu deltada uzanan, yürüyüş yolları ve Karadeniz manzarasını bir arada sunan sahil bandı.",
+      "gorsel_arama_terimi": "Alaplı Sahil Zonguldak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Alaplı Fındığı",
+      "aciklama": "İlçenin en temel tarımsal ürünü olan, dolgun iç yapısı ve yüksek yağ oranıyla tanınan yöresel fındık."
+    },
+    {
+      "ad": "Cevizli Kömeç",
+      "aciklama": "Mayalı ekmek hamurunun bol ceviz içiyle harmanlanıp tepsiye dizilerek fırınlanmasıyla hazırlanan geleneksel çörek."
+    },
+    {
+      "ad": "Malay",
+      "aciklama": "Mısır ununun kaynar suda karıştırılarak koyulaştırılması ve üzerine dövülmüş ceviz veya keş serpilmesiyle yapılan yöre aşı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman yürüyüşleri ve Gümeli anıt ağacı ziyareti için mayıs ile ekim ayları arasındaki dönem en uygun hava şartlarını sunar.",
+    "ulasim_notu": "İlçe merkezine D010 sahil karayolu üzerinden ulaşılır; Gümeli beldesi ve yayla yolları virajlı orman güzergahlarından oluşur.",
+    "kulturel_ipucu": "Ağustos ayında fındık hasadı dönemi başladığında ilçenin kırsal mahallelerinde ve köylerinde yoğun bir imece geleneği yaşanır."
+  },
+  "gorsel_arama_terimleri": [
+    "Gümeli Porsuk Ağacı Alaplı",
+    "Gümeli Yaylası Zonguldak",
+    "Alaplı Sahil Zonguldak"
+  ]
+}

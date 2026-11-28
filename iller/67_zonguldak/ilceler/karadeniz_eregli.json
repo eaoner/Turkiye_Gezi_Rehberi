@@ -1,0 +1,64 @@
+{
+  "plaka": "67",
+  "il_adi": "Zonguldak",
+  "ilce_adi": "Karadeniz Ereğli",
+  "ilce_slug": "karadeniz_eregli",
+  "ilce_qid": "Q1012887",
+  "spot": "Antik Herakleia Pontika mirası, mitolojik Cehennemağzı Mağaraları ve köklü denizcilik kültürüyle harmanlanan Karadeniz Ereğli, Batı Karadeniz kıyılarının en kadim liman yerleşimleri arasında yer alır.",
+  "genel_bakis": "Karadeniz Ereğli, antik çağda Megaralı ve Boiotialı kolonistlerce kurulan ve adını mitolojik kahraman Herakles'ten alan Herakleia Pontika'nın mirası üzerinde yükselir. Doğu Roma, Ceneviz ve Osmanlı dönemlerinde önemli bir askeri üs ve ticaret limanı işlevi gören ilçe, Cumhuriyet döneminde ağır sanayinin ve madenciliğin gelişmesiyle çağdaş bir kimlik kazanmıştır. Şehrin merkezine yayılan sahil kordonu, tarihi çınar ağaçları ve korunan sivil mimarlık örnekleri, ilçenin geçmişle bugünü bir arada yaşatan karakterini yansıtır.\n\nİlçenin doğal topoğrafyası, dik yamaçlar ile Karadeniz'in dalgalı kıyı çizgisinin birleştiği zengin bir coğrafi yapı sunar. Mitolojik anlatılara ev sahipliği yapan Cehennemağzı Mağaraları, kentin yer altı jeolojisi ve inanç tarihi açısından öne çıkan durakları arasındadır. Denizcilik mirasını simgeleyen Alemdar Gemisi ve Osmanlı dönemi konakları, ziyaretçilere Karadeniz kıyısındaki kadim yerleşim kültürünü anlama imkânı tanır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Cehennemağzı Mağaraları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Mitolojide Herakles'in Kerberos'u yeryüzüne çıkardığı yer olarak bilinen yan yana üç mağaradan oluşur. Kilise Mağarası erken Hristiyanlık döneminde gizli ibadet yeri olarak kullanılmış olup taban mozaikleri ve su sarnıçlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Cehennemağzı Mağarası",
+      "wikidata_qid": "Q12809077"
+    },
+    {
+      "ad": "Gazi Alemdar Müze Gemisi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Kurtuluş Savaşı sırasında Karadeniz'de önemli ikmal görevleri üstlenen ve destansı bir deniz harekâtına sahne olan Alemdar Gemisi'nin birebir kopyası olarak inşa edilmiştir. Sahil şeridinde yer alan müze, kentin denizcilik tarihini belgeler.",
+      "gorsel_arama_terimi": "Alemdar Gemisi Karadeniz Ereğli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Halil Paşa Konağı (Kdz. Ereğli Müzesi)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "19. yüzyıl sonlarında Osmanlı sivil mimarisi tarzında inşa edilen üç katlı tarihi konak, günümüzde ilçe müzesi olarak hizmet verir. Roma, Bizans ve Osmanlı dönemlerine ait taş ve etnografik eserler sergilenmektedir.",
+      "gorsel_arama_terimi": "Halil Paşa Konağı Ereğli",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Herakleia Pontika Surları ve Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik dönemden günümüze ulaşan kale kalıntıları ve sur duvarları, kentin savunma geçmişine tanıklık eder. Tepe noktasındaki konumu sayesinde Karadeniz'e ve limana hâkim bir görüş açısına sahiptir.",
+      "gorsel_arama_terimi": "Ereğli Kalesi Zonguldak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ereğli Osmanlı Çileği",
+      "aciklama": "Bölgeye özgü pembe renkli, yoğun aromalı ve narin yapılı yerel bir çilek türüdür; reçel ve likör yapımında değerlendirilir."
+    },
+    {
+      "ad": "Ereğli Pidesi",
+      "aciklama": "İnce açılmış mayalı hamur içerisine yöresel kıymalı veya çökelekli harç konularak taş fırınlarda odun ateşinde pişirilen geleneksel fırın lezzetidir."
+    },
+    {
+      "ad": "Malay",
+      "aciklama": "Mısır unu veya buğday ununun suyla pişirilerek bulamaç kıvamına getirilmesi, üzerine dövülmüş ceviz içi, keş peyniri veya tereyağı gezdirilmesiyle hazırlanan geleneksel yöre yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-ekim ayları arası kıyı şeridini yürümek ve tarihi yapıları gezmek için en elverişli dönemdir.",
+    "ulasim_notu": "Zonguldak il merkezine yaklaşık 45 km mesafede olup D010 sahil karayolu üzerinden düzenli otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Sahil boyunca uzanan asırlık çınar ağaçlarının gölgesinde yürüyüş yapmak ve Osmanlı çileğinin hasat dönemine denk gelen bahar aylarında yerel pazarları incelemek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Cehennemağzı Mağarası",
+    "Halil Paşa Konağı Ereğli",
+    "Gazi Alemdar Müze Gemisi",
+    "Ereğli Kalesi Zonguldak"
+  ]
+}

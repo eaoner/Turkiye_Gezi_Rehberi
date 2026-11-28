@@ -1,0 +1,56 @@
+{
+  "plaka": "67",
+  "il_adi": "Zonguldak",
+  "ilce_adi": "Kozlu",
+  "ilce_slug": "kozlu",
+  "ilce_qid": "Q49105606",
+  "spot": "Karadeniz kıyısındaki dik yamaçları, orman dokusuyla çevrili koyları ve madencilik hafızasıyla öne çıkan sahil ilçesi.",
+  "genel_bakis": "Zonguldak kent merkezinin batı komşusu olan Kozlu, Karadeniz boyunca uzanan engebeli kıyı topoğrafyası ve zengin kömür havzası geçmişiyle biçimlenmiş bir yerleşimdir. Uzun yıllar madencilik faaliyetlerinin merkez üslerinden biri konumunda bulunan ilçe, son dönemde kıyı düzenlemeleri ve doğa rotalarıyla öne çıkmaktadır. Dik dağların denize paralel uzandığı coğrafyada derin vadiler ve kayalık burunlar belirgin kıyı manzaraları oluşturur.\n\nİlçe sınırları içerisinde yer alan ormanlık alanlar ile vadi tabanları, Karadeniz ikliminin getirdiği zengin bitki örtüsünü barındırır. Değirmenağzı ve Ilıksu gibi mevkiler hem kıyı morfolojisi hem de orman içi su kaynaklarıyla yürüyüş güzergahları sunar. Taşkömürü havzasının kültürel mirası ile doğanın bütünleştiği Kozlu, sakin kıyı kasabası kimliğini korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Değirmenağzı Koyu ve Şelaleleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kozlu sahil yolundan ulaşılan Değirmenağzı Koyu, dik kayalıklar ve kestane ormanlarıyla çevrilidir. Vadinin iç kısımlarına doğru uzanan yürüyüş parkuru üzerinde irili ufaklı kademeli şelaleler ve doğal göletler yer alır.",
+      "gorsel_arama_terimi": "Değirmenağzı Koyu Kozlu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ilıksu Plajı ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Zonguldak-Ereğli karayolu üzerinde yer alan Ilıksu mevkii, kumsal kıyı şeridi ve içerisindeki ılık kaynak suyu çıkışıyla bilinir. Sahil bandı ardındaki ağaçlık alanlar dinlenme ve yürüyüş imkanı sunar.",
+      "gorsel_arama_terimi": "Ilıksu Plajı Kozlu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kozlu Sahil Kordonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezinin kıyı şeridi boyunca uzanan sahil kordonu, kesintisiz yürüyüş ve bisiklet parkurları ile Karadeniz dalgalarını izleme olanağı sağlar. Özellikle gün batımı saatlerinde açık deniz manzarasını seyreder.",
+      "gorsel_arama_terimi": "Kozlu sahil Zonguldak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Malay",
+      "aciklama": "Mısır unu veya buğday unu ile hazırlanan, üzerine kavrulmuş ceviz veya keş peyniri eklenerek sıcak servis edilen geleneksel bir un aşıdır."
+    },
+    {
+      "ad": "Uğmaç Çorbası",
+      "aciklama": "Un ve sütün ovularak küçük taneler haline getirilmesi ve tereyağlı nane sosu eşliğinde pişirilmesiyle yapılan yöresel kıvamlı çorbadır."
+    },
+    {
+      "ad": "Cevizli Kömeç",
+      "aciklama": "Mayalı hamurun arasına bol ceviz içi harcı serilerek fırınlanan, dilimlenerek tüketilen geleneksel Zonguldak çöreğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı şeridi ve vadi yürüyüşleri için en elverişli dönem mayıs ile ekim ayları arasıdır.",
+    "ulasim_notu": "Zonguldak il merkezine yaklaşık 5 kilometre mesafede olup karayolu ve toplu taşıma minibüsleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Bölgedeki eski maden ocaklarının izleri ve Cumhuriyet dönemi maden yerleşimi mimarisi ilçe merkezinde gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Değirmenağzı Koyu Kozlu",
+    "Ilıksu Plajı Kozlu",
+    "Kozlu sahil Zonguldak"
+  ]
+}

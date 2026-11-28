@@ -1,0 +1,64 @@
+{
+  "plaka": "67",
+  "il_adi": "Zonguldak",
+  "ilce_adi": "Çaycuma",
+  "ilce_slug": "caycuma",
+  "ilce_qid": "Q15961688",
+  "spot": "Filyos Çayı boyunca verimli ovada uzanan Çaycuma, antik Tieion kenti, sahil kalesi ve geleneksel manda yoğurdu kültürüyle öne çıkar.",
+  "genel_bakis": "Çaycuma, Batı Karadeniz Bölgesi'nde Filyos Çayı'nın Karadeniz'e döküldüğü geniş ve verimli vadi tabanında kuruludur. Antik Çağ'dan itibaren deniz ticareti ve nehir taşımacılığı açısından stratejik bir kavşak noktası niteliği taşıyan ilçe, kıyı şeridinde yer alan kadim yerleşim kalıntılarıyla zengin bir arkeolojik mirasa ev sahipliği yapar. Düzlük arazi yapısı ve tarıma elverişli toprakları, ilçeyi dağlık ve engebeli Zonguldak coğrafyası içinde farklı ve ayrışan bir konuma taşır.\n\nİlçe topraklarında yükselen Filyos (Tieion) Antik Kenti ve Filyos Kalesi, Karadeniz kıyısındaki kolonizasyon döneminden Roma ve Bizans çağlarına uzanan anıtsal izleri günümüze taşır. Akarsu taşkın ovaları, tarımsal üretim havzaları ve kıyı kumulları ilçenin tabiat yapısını şekillendirirken; Filyos Vadisi boyunca uzanan ulaşım koridoru hem demiryolu hem de bölge havalimanı altyapısıyla ilçeyi önemli bir lojistik merkez haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tieion (Filyos) Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Miletoslu kolonistlerce kurulan, Roma ve Bizans dönemlerinde gelişen, akropol kalıntıları, tapınak temelleri, su kemerleri ve tiyatro kalıntılarını barındıran kıyı kenti.",
+      "gorsel_arama_terimi": "Filyos Antik Kenti Çaycuma",
+      "wikidata_qid": "Q650630"
+    },
+    {
+      "ad": "Filyos Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik Tieion yerleşiminin tepe noktasında denize hakim konumda inşa edilmiş, Roma ve Orta Çağ sur duvarlarını koruyan tarihi savunma yapısı.",
+      "gorsel_arama_terimi": "Filyos Kalesi Çaycuma",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çaycuma Tarihi Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Filyos Çayı üzerinde inşa edilen, cumhuriyetin ilk dönem mühendislik ve karayolu köprü mimarisini yansıtan çok kemerli betonarme köprü.",
+      "gorsel_arama_terimi": "Çaycuma Tarihi Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çayır Köyü Su Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırları içindeki Çayır köyünde yer alan, içinden yer altı deresi akan ve çevresinde zengin bitki örtüsü bulunan karstik doğa alanı.",
+      "gorsel_arama_terimi": "Çayır Köyü Mağarası Çaycuma",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çaycuma Manda Yoğurdu",
+      "aciklama": "Filyos Vadisi'ndeki sulak meralarda beslenen mandaların sütünden geleneksel yöntemlerle mayalanan, kıvamlı ve yağlı yapısıyla meşhur yöresel yoğurt."
+    },
+    {
+      "ad": "Malay",
+      "aciklama": "Mısır ununun kaynar suda karıştırılarak koyulaştırılması, üzerine keş veya pekmez dökülerek sıcak tüketilen yöre aşı."
+    },
+    {
+      "ad": "Cevizli Kömeç",
+      "aciklama": "Mayalı hamurun bol ceviz içi ve sıvı yağ ile yoğrulup tepsiye rulo halinde dizilerek fırınlanmasıyla hazırlanan geleneksel çörek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik saha incelemeleri ve vadi gezileri için ilkbahar sonu ile sonbahar başı arasındaki ılıman dönem en uygundur.",
+    "ulasim_notu": "Zonguldak-Karabük demiryolu hattı ve karayolu bağlantılarının yanı sıra Zonguldak Havalimanı da ilçe sınırları içerisindedir.",
+    "kulturel_ipucu": "Filyos sahil kesimindeki antik kazı alanları ve kıyı surları açık hava yürüyüşleri için elverişli bir güzergah oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Filyos Kalesi Çaycuma",
+    "Tieion Antik Kenti Filyos",
+    "Filyos Sahili Çaycuma",
+    "Çaycuma Tarihi Köprüsü"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "67",
+  "il_adi": "Zonguldak",
+  "ilce_adi": "Zonguldak (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q14528487",
+  "spot": "Karadeniz kıyısındaki dik yamaçlara kurulan Zonguldak Merkez, Türkiye Taşkömürü Kurumu mirası, zengin sanayi tarihi ve görkemli karstik mağaralarıyla öne çıkar.",
+  "genel_bakis": "Zonguldak Merkez, dik yamaçların Karadeniz kıyısıyla buluştuğu engebeli bir topoğrafya üzerinde kuruludur. Türkiye'nin ağır sanayi ve madencilik tarihinde öncü bir yere sahip olan kent, taş kömürünün keşfiyle birlikte önemli bir sanayi ve liman kenti kimliği kazanmıştır. Sahil boyunca uzanan falezler, vadiler ve orman dokusu yerleşimin karakteristik çehresini belirler.\n\nMaden ocakları, kömür nakil hatları ve liman tesisleri kentin kentsel belleğini oluştururken; çevredeki kireç taşı oluşumları Gökgöl Mağarası gibi zengin karstik mağara sistemlerine ve Harmankaya Kanyonu gibi doğal koridorlara ev sahipliği yapar. Karadeniz ikliminin nemli yapısı ilçe genelinde gür orman örtüsü ve serin vadiler meydana getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Türkiye Taşkömürü Kurumu Maden Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Türkiye'nin ilk taş kömürü maden müzesi olup yer altı ve yer üstü madencilik mirasını, kömür kazı araçlarını, fenerleri ve simülasyon maden ocağını sergiler.",
+      "gorsel_arama_terimi": "Zonguldak Maden Müzesi",
+      "wikidata_qid": "Q28828198"
+    },
+    {
+      "ad": "Gökgöl Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Zonguldak-Ankara karayolu üzerinde yer alan, sarkıt, dikit ve traverten sütunlarıyla bezeli üç bin metreyi aşan toplam uzunluğa sahip mikroklima özellikli karstik mağara.",
+      "gorsel_arama_terimi": "Gökgöl Mağarası Zonguldak",
+      "wikidata_qid": "Q12809825"
+    },
+    {
+      "ad": "Harmankaya Şelaleleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Merkez ilçe sınırları içindeki kanyon vadisinde art arda sıralanan, gür orman dokusu ve patikalar eşliğinde ulaşılan basamaklı çağlayanlar topluluğu.",
+      "gorsel_arama_terimi": "Harmankaya Şelaleleri Zonguldak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kapuz Plajı ve Fener Sahili",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Falezlerin denizle buluştuğu sahil bandında yer alan, tarihi fener yerleşimi ve kentin kıyı topografyasını yansıtan doğal seyir noktası.",
+      "gorsel_arama_terimi": "Zonguldak Kapuz Plajı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pumpum Çorbası",
+      "aciklama": "Mısır unu, et suyu ve kıyma veya kavurma parçalarıyla kısık ateşte pişirilen, üzerine tereyağlı sos gezdirilen geleneksel çorba."
+    },
+    {
+      "ad": "Uğmaç Çorbası",
+      "aciklama": "Un ve sütün ovularak küçük hamur taneleri haline getirilmesi ve nane ile tereyağı eşliğinde kaynatılmasıyla hazırlanan yöresel çorba."
+    },
+    {
+      "ad": "Malay",
+      "aciklama": "Mısır ununun kaynar suda koyulaştırılmasıyla yapılan, üzerine ceviz, kavrulmuş soğan veya pekmez dökülerek tüketilen doyurucu yöre aşı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğal vadiler, kanyon yürüyüşleri ve sahil seyri için mayıs ile ekim ayları arasındaki dönem en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "Kentin eğimli yapısı nedeniyle şehir içi ulaşımda merdivenli yollar ve dik rampalar yaygındır; vadiler arası ulaşım karayoluyla sağlanır.",
+    "kulturel_ipucu": "Maden havzası kültürü kentin tüm sokak dokusuna yansımıştır; madencilik anıtları ve endüstri mirası yapıları incelenmeye değerdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Zonguldak Maden Müzesi",
+    "Gökgöl Mağarası Zonguldak",
+    "Harmankaya Şelaleleri Zonguldak",
+    "Zonguldak Limanı ve Fener"
+  ]
+}

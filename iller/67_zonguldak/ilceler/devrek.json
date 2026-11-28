@@ -1,0 +1,56 @@
+{
+  "plaka": "67",
+  "il_adi": "Zonguldak",
+  "ilce_adi": "Devrek",
+  "ilce_slug": "devrek",
+  "ilce_qid": "Q117468494",
+  "spot": "Zengin orman dokusu, asırlık kızılcık bastonu zanaatı ve geleneksel mutfak mirasıyla Batı Karadeniz'in köklü yerleşimi.",
+  "genel_bakis": "Devrek, Karadeniz Bölgesi'nin batısında, zengin orman örtüsü ve engebeli arazi yapısıyla çevrili vadide yer alır. Tarih boyunca orman varlığı ve tarımsal üretimiyle öne çıkan ilçe, el sanatları geleneğini günümüze taşımayı başaran önemli kültür durakları arasındadır. Kızılcık ağacından yontulan ve geleneksel motiflerle işlenen Devrek bastonu, yörenin simgesi niteliğindedir.\n\nİlçe coğrafyası gür gürgen, meşe ve çam ormanlarıyla kaplı tepelerden oluşur. Devrek Çayı vadisi boyunca uzanan yerleşim dokusu, yemyeşil doğası ve sakin kentsel yaşamıyla bölgenin iç kesimlerinde özgün bir kimlik sunar. Yöresel mimari izleri ve geleneksel mutfak kültürü, ziyaretçilere Karadeniz'in kırsal mirasını yakından tanıma olanağı sağlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Devrek Bastoncular Çarşısı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yüzyıllık ahşap işçiliği geleneğini sürdüren atölyelerin yer aldığı çarşıda, kızılcık ağacından yapılan dünyaca ünlü Devrek bastonlarının üretim ve sergileme aşamaları görülebilir.",
+      "gorsel_arama_terimi": "Devrek bastonu atölyesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Devrek Seyir Terası ve Şehir Ormanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine hâkim yamaçlarda yer alan ormanlık alan, vadi manzarasını izleme olanağı ve doğa yürüyüşü güzergâhları sunar.",
+      "gorsel_arama_terimi": "Devrek şehir ormanı manzarası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bastoncular Parkı ve Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçenin sembolü haline gelen bastonculuk sanatının geçmişten bugüne gelişimini, kullanılan kadim aletleri ve ustaların el emeği eserlerini bir arada tanıtan kültür durağıdır.",
+      "gorsel_arama_terimi": "Devrek baston anıtı parkı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Devrek Beyaz Baklavası",
+      "aciklama": "İnce açılmış yufkaların hafif ısıda uzun süre pişirilmesiyle açık rengini koruyan, ceviz içiyle hazırlanan tescilli geleneksel şerbetli tatlıdır."
+    },
+    {
+      "ad": "Cevizli Kömeç",
+      "aciklama": "Mayalı hamurun bol ceviz içiyle kat kat harmanlanıp fırında pişirilmesiyle hazırlanan yöreye özgü bir ekmek türüdür."
+    },
+    {
+      "ad": "Malay",
+      "aciklama": "Mısır ununun suda pişirilerek koyulaştırılması, ardından üzerine ceviz veya tereyağında kavrulmuş pekmez gezdirilerek sunulan geleneksel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman hava şartları ve ormanların sunduğu renk çeşitliliği eşliğinde yürüyüş yapmak için en elverişli dönemdir.",
+    "ulasim_notu": "Zonguldak il merkezine yaklaşık 55 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Baston atölyelerinde usta ellerden çıkan ince yontu işçiliğini ve fırınlama tekniklerini yerinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Devrek bastonu",
+    "Devrek Zonguldak manzara",
+    "Devrek doğası orman"
+  ]
+}

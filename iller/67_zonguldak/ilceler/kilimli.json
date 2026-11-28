@@ -1,0 +1,64 @@
+{
+  "plaka": "67",
+  "il_adi": "Zonguldak",
+  "ilce_adi": "Kilimli",
+  "ilce_slug": "kilimli",
+  "ilce_qid": "Q49105464",
+  "spot": "Karadeniz kıyısındaki dik falezler ve sakin koylarla çevrili Kilimli, köklü kömür havzası geçmişi, tarihi demiryolu hattı ve balıkçı barınağıyla öne çıkar.",
+  "genel_bakis": "Kilimli, Zonguldak kent merkezinin doğusunda, Karadeniz’in dik yamaçlarla kıyıya indiği engebeli sahil kuşağında yer alır. Türkiye taş kömürü havzasının en köklü üretim ve sevkiyat noktalarından biri olan ilçe, madencilik faaliyetleri, demiryolu ağı ve liman altyapısıyla biçimlenmiştir. Dik vadilerin arasına sokulan yerleşim dokusu, endüstriyel emek hafızasını ve kıyı balıkçılığı kültürünü bir arada barındırır.\n\nİlçenin kıyı şeridi boyunca uzanan Göbü ve Türkali kıyıları, Karadeniz’in dalgalarıyla şekillenen doğal plajlar ve falez manzaraları sunar. Çatalağzı ve Gelik vadilerinde hissedilen madencilik ve demiryolu mirası, yerel coğrafyanın ayrılmaz bir parçasıdır. Yeşil tepelerin denizle buluştuğu sahil hattı, sakin koyları ve zengin sanayi geçmişiyle Kilimli’ye özgün bir kimlik kazandırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kilimli Tarihi Tren İstasyonu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Irmak-Zonguldak demiryolu hattı üzerinde 1937 yılında hizmete açılan, kömür nakliyatı ve yolcu taşımacılığında kilit rol üstlenmiş cumhuriyet dönemi istasyon yapısı.",
+      "gorsel_arama_terimi": "Kilimli Tren İstasyonu",
+      "wikidata_qid": "Q124389157"
+    },
+    {
+      "ad": "Göbü Koyu ve Sahili",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dik yamaçlar ve gür orman örtüsü arasından denize açılan, doğal kumsalı ve falez manzaralarıyla dikkat çeken sakin kıyı şeridi.",
+      "gorsel_arama_terimi": "Göbü Plajı Kilimli Zonguldak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kilimli Balıkçı Limanı ve Sahil Şeridi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinde geleneksel kıyı balıkçılığının sürdüğü, mendireği ve Karadeniz dalgalarını izleme olanağı sunan sahil bandı.",
+      "gorsel_arama_terimi": "Kilimli Balıkçı Barınağı Zonguldak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Türkali Sahili ve Falezleri",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Demiryolu hattının kıyıya paralel uzandığı mevkide yer alan, kayalık burunları ve temiz kumsalıyla bilinen doğal dinlenme alanı.",
+      "gorsel_arama_terimi": "Türkali Koyu Kilimli Zonguldak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pumpum Çorbası",
+      "aciklama": "Mısır unu, et suyu ve kıyma veya kavurma parçalarıyla pişirilen, üzerine tereyağlı sos gezdirilen geleneksel Zonguldak çorbası."
+    },
+    {
+      "ad": "Malay",
+      "aciklama": "Kaynayan suya mısır unu eklenerek koyulaştırılan, tercihe göre ceviz, kavrulmuş soğan veya pekmez ilavesiyle sunulan yöre aşı."
+    },
+    {
+      "ad": "Cevizli Kömeç",
+      "aciklama": "Mayalı ekmek hamurunun bol ceviz içi ve sıvı yağ ile harmanlanarak fırında nar gibi kızartılmasıyla yapılan geleneksel çörek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı şeridinde deniz havası almak, Göbü koyunda vakit geçirmek ve yürüyüş yapmak için haziran ile eylül ayları arasındaki dönem uygundur.",
+    "ulasim_notu": "Zonguldak il merkezinden kalkan minibüs seferleri ve Zonguldak-Karabük bölgesel tren hattı ile ilçeye rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "Maden ocakları ve demiryolu hattı ilçenin gündelik hayatını derinden etkilemiştir; tren düdükleri ve balıkçı tekneleri ilçe ses peyzajının temel ögeleridir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kilimli Zonguldak kıyı",
+    "Göbü Plajı Kilimli",
+    "Kilimli Tren İstasyonu",
+    "Türkali Sahili Kilimli"
+  ]
+}

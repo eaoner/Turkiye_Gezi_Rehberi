@@ -1,0 +1,63 @@
+{
+  "plaka": "67",
+  "il_adi": "Zonguldak",
+  "ilce_adi": "Gökçebey",
+  "ilce_slug": "gokcebey",
+  "ilce_qid": "Q13649767",
+  "spot": "Filyos Irmağı havzasında yeşeren ormanları, kanyon patikaları ve kadim vadi kültürüyle Batı Karadeniz'in huzurlu durağı.",
+  "genel_bakis": "Zonguldak'ın iç kesimlerinde, Filyos Çayı ile Agas Deresi'nin birleştiği bereketli vadi tabanında yer alan Gökçebey, yemyeşil doğası ve sakin yaşam ritmiyle öne çıkan bir Karadeniz yerleşimidir. Tarihsel süreçte Tefen adıyla anılan bölge, 1930'lu yıllarda inşa edilen demir yolu hattı ile gelişmiş ve cumhuriyetin sanayileşen vadisindeki stratejik geçiş noktalarından biri haline gelmiştir. Çevresini kuşatan gür orman varlığı, kireç taşı kayaçların şekillendirdiği derin vadiler ve berrak su kaynakları ilçeye özgün bir coğrafi karakter kazandırır.\n\nİlçe toprakları, doğa yürüyüşü ve açık hava keşifleri açısından zengin rotalara ev sahipliği yapar. Süzek Kanyonu'nun sarp duvarları arasından dökülen şelaleler, asırlık orman dokusunu barındıran mesire alanları ve kırsal mimarinin ahşap izleri, ziyaretçilere dingin bir gezi tecrübesi vadeder. Tarımsal üretimin ve yerel zanaatların korunduğu ilçe, Batı Karadeniz'in sanayi mirasını kucaklayan coğrafyasında dingin doğasıyla ayrışır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Süzek Kanyonu ve Şelaleleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gökçebey ormanları içinde kireç taşı vadide uzanan kanyon, basamaklı ahşap yürüyüş parkurları ve ardı ardına dökülen doğal çağlayanlarıyla öne çıkan bir doğa rotasıdır.",
+      "gorsel_arama_terimi": "Süzek Kanyonu Gökçebey",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kantar Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hacımusa Köyü yakınlarındaki gür orman örtüsü arasından çağıldayan şelale, çevresindeki yürüyüş patikaları ve zengin bitki örtüsüyle dingin bir mola alanıdır.",
+      "gorsel_arama_terimi": "Kantar Şelalesi Gökçebey",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bostandüzü Orman İçi Dinlenme Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gürgen ve meşe ağaçlarının gölgelediği geniş ormanlık saha, Filyos Vadisi yamaçlarında doğa yürüyüşü ve açık havada vakit geçirmek için düzenlenmiş bir mesire yeridir.",
+      "gorsel_arama_terimi": "Bostandüzü Gökçebey Zonguldak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Gökçebey Tren Garı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1930'lu yıllarda inşa edilen Irmak-Karabük-Zonguldak demir yolu hattı üzerinde yer alan istasyon, erken cumhuriyet döneminin demir yolu mimarisini yansıtan işlevsel bir yapıdır.",
+      "gorsel_arama_terimi": "Gökçebey Tren İstasyonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Malay",
+      "aciklama": "Mısır ununun kaynar suda karıştırılarak koyu kıvama getirilmesi, üzerine pekmez veya keş peyniri eklenerek sunulan geleneksel bir köy yemeği."
+    },
+    {
+      "ad": "Pumpum Çorbası",
+      "aciklama": "Mısır ununun tereyağında kavrulup et suyuyla pişirilmesi ve üzerine tereyağlı kıyma gezdirilmesiyle servis edilen sıcak çorba."
+    },
+    {
+      "ad": "Cevizli Kömeç",
+      "aciklama": "Mayalı ekmek hamurunun dövülmüş ceviz içi ile rulo yapılıp fırında nar gibi kızartılmasıyla hazırlanan yöresel çörek türü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; kanyon yürüyüşleri, yeşilin ve sarının tonlarını barındıran orman gezileri için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "Zonguldak-Karabük kara yolu üzerinden kolayca ulaşılır. Ayrıca Zonguldak-Karabük bölgesel tren hattı ile ilçe merkezine demir yoluyla varılabilir.",
+    "kulturel_ipucu": "İlçenin eski adı olan Tefen terimi yöre halkı arasında hâlâ bilinir; vadi köylerinde geleneksel ahşap tahıl ambarları ve köy mimarisi görülebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Süzek Kanyonu Gökçebey",
+    "Gökçebey tren garı",
+    "Bostandüzü mesire alanı Zonguldak"
+  ]
+}

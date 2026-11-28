@@ -1,0 +1,60 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Orhangazi",
+  "ilce_slug": "orhangazi",
+  "ilce_qid": "Q49107350",
+  "spot": "İznik Gölü'nün batı kıyısında uzanan Orhangazi; verimli zeytinlikleri, kaplıca kaynakları ve çam ormanlarıyla çevrili vadileriyle Marmara'nın önemli bir doğa ve tarih durağıdır.",
+  "genel_bakis": "Bursa'nın kuzeydoğusunda, Samanlı Dağları ile Katırlı Dağları arasındaki bereketli ovada konumlanan Orhangazi, antik çağlardan bu yana stratejik bir geçiş güzergâhı olmuştur. İlçe, adını Osmanlı Devleti'nin ikinci hükümdarı Orhan Bey'den almış olup verimli tarım toprakları, bin yıllık zeytin ağaçları ve İznik Gölü kıyısındaki sulak alan ekosistemiyle öne çıkar.\n\nİlçenin doğu sınırını çizen İznik Gölü kıyıları, zengin su kuşu popülasyonuna ve sazlık alanlara ev sahipliği yapar. Keramet mevkisindeki doğal termal kaynaklar, Gürle Dağı eteklerindeki tarihi yerleşim izleri ve zeytin tarımına dayalı kırsal yaşam, Orhangazi'yi tarih ile doğanın kesiştiği dengeli bir rota haline getirmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İznik Gölü Orhangazi Kıyısı ve Çamlık Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gölün batı ucunda yer alan kıyı şeridi, sazlık ekosistemi ve geniş çam koruluklarıyla yürüyüş ile kuş gözlemi imkânı sunar.",
+      "gorsel_arama_terimi": "İznik Gölü Orhangazi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Keramet Ilıcası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Zeytinlikler arasında kaynayan kükürtlü doğal ılıca suyu, açık hava havuzunda yıl boyunca sabit sıcaklığını korur.",
+      "gorsel_arama_terimi": "Keramet Ilıcası Orhangazi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Gürle Köyü ve Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gürle Dağı eteklerinde yer alan köy, erken dönem Osmanlı mimarisi örneği olan camisi ve taş sokak dokusuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Gürle Köyü Orhangazi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ilıpınar Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Neolitik ve Kalkolitik çağlara uzanan arkeolojik kazı alanı, Marmara Bölgesi'nin en eski tarım yerleşimlerinden birine ışık tutmaktadır.",
+      "gorsel_arama_terimi": "Ilıpınar Höyüğü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gedelek Turşusu",
+      "aciklama": "Pınarbaşı kaynak suyu ve geleneksel yöntemlerle kurulan, tescilli ve gevrek yapısıyla bilinen meşhur turşu çeşitleri."
+    },
+    {
+      "ad": "Orhangazi Sofralık Zeytini",
+      "aciklama": "İznik Gölü mikroklamasında yetişen, ince kabuklu ve küçük çekirdekli koyu renkli sofralık salamura zeytin."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları göl kıyısı yürüyüşleri, zeytin hasadı tanıklığı ve ılıca ziyareti için en elverişli dönemdir.",
+    "ulasim_notu": "İstanbul-Bursa-İzmir Otoyolu ve D575 karayolu üzerinde yer alan ilçeye karayolu ve şehirlerarası otobüslerle kolayca ulaşılır.",
+    "kulturel_ipucu": "Gedelek köyündeki geleneksel turşu imalat kültürünü yerinde gözlemleyebilir, sonbaharda zeytin hasadı sürecini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "İznik Gölü Orhangazi",
+    "Keramet Ilıcası Orhangazi",
+    "Gürle Köyü Bursa",
+    "Ilıpınar Höyüğü"
+  ]
+}

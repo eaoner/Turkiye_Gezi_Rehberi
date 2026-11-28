@@ -1,0 +1,59 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Mustafakemalpaşa",
+  "ilce_slug": "mustafakemalpasa",
+  "ilce_qid": "Q719537",
+  "spot": "Mustafakemalpaşa, görkemli Suuçtu Şelalesi, verimli tarım ovaları, zengin termal kaynakları ve köklü tatlı geleneğiyle Güney Marmara'nın önemli kültür ve doğa duraklarından biridir.",
+  "genel_bakis": "Bursa'nın batısında yer alan Mustafakemalpaşa, antik çağda Kirmasti adıyla bilinen ve içinden geçen Kirmasti Çayı çevresinde şekillenen köklü bir yerleşim merkezidir. İlçe, Uludağ masifinin güneybatı eteklerindeki gür kayın ve meşe ormanlarından Uluabat Gölü havzasına uzanan bereketli tarım arazilerine kadar uzanan geniş bir coğrafyayı kapsar. Tarih boyunca Bitinya, Roma, Bizans ve Osmanlı medeniyetlerine ev sahipliği yapan bölge, hem stratejik ticaret geçitleri üzerinde bulunması hem de tarımsal zenginliği sayesinde kültürel canlılığını asırlar boyunca muhafaza etmiştir.\n\nİlçenin doğal coğrafyası kanyonlar, karstik su kaynakları ve orman içi derelerle örülüdür. Çataltepe mevkisindeki Suuçtu Şelalesi ve çevresi, Marmara Bölgesi'nin en nitelikli doğal yürüyüş güzergâhlarını oluşturur. Tümbüldek bölgesinde yüzeye çıkan zengin mineralli termal sular ise yörenin kadim şifa kültürünü yaşatır. Geleneksel peynir mayalama ve süt mamulleri zanaatıyla üretilen coğrafi işaretli Kemalpaşa tatlısı, ilçenin adını ülke geneline duyuran temel gastronomik değerlerin başında gelir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Suuçtu Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Muradiyesarnıç köyü yakınlarında yer alan ve yaklaşık otuz sekiz metre yükseklikten dökülen şelale, kayın ve meşe ormanlarıyla çevrili vadisiyle bölgenin öne çıkan doğal oluşumudur.",
+      "gorsel_arama_terimi": "Suuçtu Şelalesi Mustafakemalpaşa",
+      "wikidata_qid": "Q6073167"
+    },
+    {
+      "ad": "Tümbüldek Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Akarca köyü civarında vadi tabanından kaynayan, kalsiyum ve kükürt yönünden zengin termal kaynaklar antik devirlerden bu yana bölgenin şifa merkezi olarak bilinmektedir.",
+      "gorsel_arama_terimi": "Tümbüldek Kaplıcaları Mustafakemalpaşa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kirmasti Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezini ikiye bölen Kirmasti Çayı üzerine inşa edilen tarihi köprü, kentsel dokunun iki yakasını birbirine bağlayan ve ilçenin yerleşim kimliğini yansıtan mimari bir simgedir.",
+      "gorsel_arama_terimi": "Mustafakemalpaşa Kirmasti Çayı Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Lalaşahin Paşa Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı Devleti'nin ilk beylerbeyi unvanına sahip komutanlarından Lala Şahin Paşa adına on dördüncü yüzyılda inşa edilen anıt yapı, klasik beylikler dönemi taş işçiliğini sergiler.",
+      "gorsel_arama_terimi": "Lala Şahin Paşa Türbesi Mustafakemalpaşa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kemalpaşa Tatlısı",
+      "aciklama": "Tuzsuz taze koyun veya inek peynirinin irmik ve unla yoğrulup fırınlanmasıyla hazırlanan, kaynatılmış şerbetle buluşturulup tahinle sunulan coğrafi işaretli geleneksel tatlı."
+    },
+    {
+      "ad": "Süt Helvası",
+      "aciklama": "Kavrulmuş un, süt ve şekerin kıvam alıp fırın tepsisinde üst yüzeyi karamelize edilene kadar pişirilmesiyle yapılan hafif ve kadifemsi süt tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman örtüsünün renk değiştirdiği ve dere debilerinin yükseldiği ilkbahar ve sonbahar ayları keşif için ideal dönemdir.",
+    "ulasim_notu": "Bursa il merkezine yaklaşık seksen kilometre uzaklıktaki ilçeye İzmir karayolu üzerinden bölünmüş yollarla düzenli olarak ulaşılır.",
+    "kulturel_ipucu": "İlçenin haftalık pazar yerlerinde çevre köylerden getirilen taze koyun peynirleri ve süt mamulleri zengin bir zanaat geleneğini yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Suuçtu Şelalesi",
+    "Mustafakemalpaşa Suuçtu",
+    "Kirmasti Çayı Mustafakemalpaşa"
+  ]
+}

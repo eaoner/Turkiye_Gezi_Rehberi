@@ -1,0 +1,64 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Gemlik",
+  "ilce_slug": "gemlik",
+  "ilce_qid": "Q2392065",
+  "spot": "Marmara Denizi'nin korunaklı körfez kıyısında asırlık zeytinliklerle çevrili Gemlik, antik çağlardan günümüze uzanan deniz ticareti mirasını ve sakin sahil kasabası dokusunu yaşatır.",
+  "genel_bakis": "Marmara Denizi'nin güneydoğu kıyısında kendi adını taşıyan körfezin bitiminde kurulan Gemlik, antik dönemde Kios adıyla bilinen ve Argonotlar efsanesine kadar uzanan köklü bir liman yerleşimidir. Tarih boyunca Bitinya, Roma, Doğu Roma ve Osmanlı medeniyetlerinin stratejik deniz kapısı olan ilçe, özellikle tersaneleri ve verimli tarım havzasıyla öne çıkmıştır. Samanlı Dağları'nın denize kavuştuğu kıyı şeridi ile zeytin ağaçlarıyla kaplı yamaçlar, ilçenin belirgin coğrafi çehresini oluşturur.\n\nİlçenin tarihsel omurgasını kıyı yerleşimleri, zeytin üretimi kültürü ve deniz ticareti gelenekleri şekillendirir. Günümüzde ilçe merkezi sahil boyunca uzanan yürüyüş yolları, balıkçı barınakları ve körfezin sakin sularıyla dingin bir sahil kenti karakteri sunar. Körfez çevresinde sıralanan kıyı köyleri, cumhuriyet döneminin anıtsal izleri ve bereketli zeytin bahçeleri, bölgenin asırlardır korunan Akdeniz iklimi mikroklimasını gözler önüne serer.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Celal Bayar Evi ve Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Türkiye Cumhuriyeti'nin 3. Cumhurbaşkanı Celal Bayar'ın doğduğu ve büyüdüğü tarihi konak, dönemin sivil mimari özelliklerini yansıtır. Müzede cumhuriyetin kuruluş dönemine ait kişisel eşyalar, tarihi belgeler ve fotoğraflar sergilenir.",
+      "gorsel_arama_terimi": "Celal Bayar Evi Müzesi Gemlik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kurşunlu Sahili ve Kordonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Gemlik Körfezi boyunca uzanan Kurşunlu kıyı şeridi, deniz boyunca sıralanan yürüyüş yolları ve balıkçı tekneleriyle ilçenin belirgin kıyı dokusunu oluşturur. Körfez manzarasının izlendiği sahil, gün batımı seyri için tercih edilen bir gezi rotasıdır.",
+      "gorsel_arama_terimi": "Gemlik Kurşunlu sahili",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Umurbey Tarihi Köy Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Samanlı Dağları eteklerinde yer alan Umurbey, geleneksel ahşap karkas evleri, dar sokakları ve asırlık çınarlarıyla Osmanlı kırsal mimarisinin karakterini yansıtır. Meydanı çevreleyen tarihi yapılar ve zeytinlikler yörenin geleneksel yaşamını korur.",
+      "gorsel_arama_terimi": "Gemlik Umurbey",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kumsaz Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gemlik Körfezi'nin doğal kıyı uzantılarından olan koy, ince kumsal şeridi ve sığ deniziyle öne çıkar. Körfez rüzgarlarına kısmen korunaklı yapısıyla bölgenin doğal deniz kıyısı ekosistemini yansıtan bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Gemlik Kumsaz sahili",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gemlik Sofralık Zeytini",
+      "aciklama": "Coğrafi işaret tescilli Gemlik zeytini, ince kabuğu, küçük çekirdeği ve etli yapısıyla bilinir. Dalında doğal olarak olgunlaşıp kararan zeytinler geleneksel sele ve salamura yöntemleriyle tatlandırılarak hazırlanır."
+    },
+    {
+      "ad": "Gemlik Zeytinyağı",
+      "aciklama": "Körfezin ılıman mikroklimasında yetişen yağlık zeytinlerden soğuk sıkım yöntemiyle elde edilen zeytinyağı, düşük asit oranı ve meyvemsi aromasıyla yöre mutfağının temel lezzet kaynağını oluşturur."
+    },
+    {
+      "ad": "Körfez Balıkları",
+      "aciklama": "Marmara Denizi ve Gemlik Körfezi'nden mevsimine göre avlanan istavrit, tekir, mezgit ve lüfer gibi balıklar geleneksel pişirme yöntemleriyle taze olarak sunulur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbahar dönemi, zeytin hasadı zamanı ve ılıman körfez havası sayesinde kıyı yürüyüşleri için en uygun zamandır.",
+    "ulasim_notu": "Bursa merkezine yaklaşık 30 kilometre mesafede bulunan ilçeye O-5 otoyolu ve D-575 karayolu üzerinden karayoluyla kolayca erişilebilir.",
+    "kulturel_ipucu": "Sonbahar aylarında yamaçlardaki bahçelerde başlayan geleneksel zeytin hasadı süreci, yörenin asırlık tarım kültürünü gözlemlemek için elverişlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gemlik Korfezi",
+    "Celal Bayar Muzesi Gemlik",
+    "Gemlik Kursunlu",
+    "Umurbey Gemlik"
+  ]
+}

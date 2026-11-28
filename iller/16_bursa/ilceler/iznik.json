@@ -1,0 +1,60 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "İznik",
+  "ilce_slug": "iznik",
+  "ilce_qid": "Q1911918",
+  "spot": "Dört yanı kuşatan antik surları, göl kıyısındaki tarihi mirası ve dünyaca ünlü çini geleneğiyle açık hava müzesi niteliğindeki köklü yerleşim.",
+  "genel_bakis": "İznik, bereketli İznik Gölü havzasında antik çağlardan itibaren kesintisiz yerleşim görmüş, Bithynia, Roma, Doğu Roma, Selçuklu ve Osmanlı medeniyetlerine başkentlik ile idari merkezlik yapmış kadim bir kenttir. Hristiyanlık tarihi açısından büyük önem taşıyan Birinci ve Yedinci Ekümenik Konsillerin toplandığı yerleşim, dört ana yöne açılan anıtsal kapıları ve kilometrelerce uzanan sur sistemiyle Roma ve Doğu Roma şehircilik planını günümüze kadar korumuştur.\n\nErken Osmanlı döneminde önemli bir ilim ve kültür merkezine dönüşen kent, 14. yüzyıldan itibaren mimari süsleme ve seramik sanatının zirvesini temsil eden İznik çinileriyle küresel bir şöhret kazanmıştır. Kent merkezindeki camiler, medreseler, türbeler ve kıyı boyunca uzanan zeytinlikler, zengin bir tarihi ve coğrafi dokuyu bir arada sunmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İznik Ayasofya Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kentin merkezindeki kavşakta yer alan ve 787 yılında 7. Ekümenik Konsil'e ev sahipliği yapan yapı, Doğu Roma bazilika planının ve Osmanlı döneminde Orhan Gazi tarafından camiye dönüştürülüşünün izlerini taşır.",
+      "gorsel_arama_terimi": "İznik Ayasofya Camii",
+      "wikidata_qid": "Q12813134"
+    },
+    {
+      "ad": "İznik Yeşil Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sadrazam Çandarlı Halil Hayrettin Paşa tarafından 14. yüzyılın sonunda inşa ettirilen yapı, firuze, yeşil ve mor renkli sırlı tuğlalarla bezeli minaresiyle erken dönem Osmanlı mimarisinin başyapıtlarındandır.",
+      "gorsel_arama_terimi": "İznik Yeşil Camii",
+      "wikidata_qid": "Q2348574"
+    },
+    {
+      "ad": "İznik Surları ve Lefke Kapısı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma ve Doğu Roma dönemlerinde kenti çevrelemek amacıyla inşa edilen, yaklaşık beş kilometre uzunluğundaki savunma hattı; Lefke Kapı, İstanbul Kapı ve heybetli kuleleriyle kentin antik silüetini oluşturur.",
+      "gorsel_arama_terimi": "İznik Lefke Kapısı",
+      "wikidata_qid": "Q28195484"
+    },
+    {
+      "ad": "İznik Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Marmara Bölgesi'nin en büyük doğal tatlı su gölü olan havza, etrafını saran zeytinlikler, sucul ekosistem ve kıyı şeridindeki arkeolojik kalıntılarla önemli bir doğal yaşam alanıdır.",
+      "gorsel_arama_terimi": "İznik Gölü",
+      "wikidata_qid": "Q604313"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yayın Balığı Buğulama",
+      "aciklama": "İznik Gölü'nden elde edilen tatlı su balıklarının sebze ve taze otlarla fırınlanmasıyla hazırlanan yöresel sulu yemek."
+    },
+    {
+      "ad": "İznik Sofralık Zeytini",
+      "aciklama": "Göl çevresindeki zeytinliklerde yetişen, ince kabuklu ve etli yapısıyla coğrafi tescile sahip kaliteli sofralık zeytin."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hem açık havada sur ve anıt yürüyüşleri hem de göl çevresindeki serin havanın tadını çıkarmak için en uygun zaman dilimidir.",
+    "ulasim_notu": "Bursa merkez ve Yalova terminallerinden kalkan düzenli minibüs ve otobüs seferleriyle ya da karayolu üzerinden göl kıyısı rotası takip edilerek ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi çini fırınları kazı alanını ve geleneksel atölyeleri ziyaret ederek çini çamurunun şekillenme ve fırınlanma aşamalarını gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "İznik Ayasofya Camii",
+    "İznik Yeşil Camii",
+    "İznik Lefke Kapısı",
+    "İznik Gölü"
+  ]
+}

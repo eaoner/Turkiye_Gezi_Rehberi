@@ -1,0 +1,51 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Büyükorhan",
+  "ilce_slug": "buyukorhan",
+  "ilce_qid": "Q2473756",
+  "spot": "Bursa'nın güney dağ kuşağında yer alan Büyükorhan, çam ormanlarıyla çevrili vadileri, kaya tırmanışına uygun sarp yükseltileri ve geleneksel yayla kültürüyle öne çıkan bir yerleşimdir.",
+  "genel_bakis": "Bursa'nın dağ yöresi olarak adlandırılan güney kesiminde konumlanan Büyükorhan, engebeli plato yüzeyleri ve çam ormanlarıyla kaplı coğrafyasıyla kentin yoğun sanayi ve kent dokusundan bütünüyle ayrışır. Geçmişte Orhaneli ilçesine bağlı bir bucakken ilçe statüsü kazanan bölge, Yörük ve Türkmen yerleşim geleneğini günümüze kadar korumuştur. Çevresindeki derin vadiler, karstik kaya oluşumları ve yayla meraları, ilçenin genel kırsal karakterini belirler.\n\nİlçe toprakları boyunca akan Cuma Deresi ve civarındaki akarsu kolları, tarım ve hayvancılıkla geçinen kırsal toplulukların can damarıdır. Doğal kaya kütleleri ve bozulmamış meşe-çam ormanları yürüyüş, dağcılık ve kampçılık meraklıları için sakin rotalar sunar. Tarihi ahşap ambarları, dokumacılık birikimi ve geleneksel köy mimarisiyle Büyükorhan, sakin bir doğa ve kültür keşfi vadeder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Görek Kaya Tırmanış Bahçesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Görek Deresi vadisi boyunca yükselen andezit ve kireçtaşı kayalıklar, farklı zorluk derecelerinde geleneksel ve spor tırmanış rotaları barındırır. Vadi tabanındaki su hattı ve zengin bitki örtüsü doğa yürüyüşleri için uygun bir zemin oluşturur.",
+      "gorsel_arama_terimi": "Büyükorhan Görek kayalıkları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cuma Deresi ve Kınık Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin batısından geçen dere yatağı ve Kınık köyü çevresindeki kanyon vadi, dik kaya duvarları ve sığ menderesleriyle dikkat çeker. Kanyon güzergahı mevsimlik bitki örtüsü ve flora zenginliği açısından kırsal rota niteliği taşır.",
+      "gorsel_arama_terimi": "Büyükorhan Cuma Deresi kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dereağzı Mesire Alanı ve Çam Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karaçam ve meşe ormanlarının su kaynaklarıyla buluştuğu alan, dağ yürüyüşü ve açık hava molası için tercih edilen doğal duraklardandır. Orman içi patikalar çevre köyler arasındaki tarihi patika ağını takip eder.",
+      "gorsel_arama_terimi": "Büyükorhan Dereağzı mevkii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dağ Yöresi Güveci",
+      "aciklama": "Kırsal kesimde yetiştirilen kuzu veya oğlak etinin toprak kaplarda domates, biber ve sarımsak ile odun fırınında yavaş yavaş pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Köy Tarhanası",
+      "aciklama": "Yaz aylarında elde edilen yoğurt, un, kırmızı biber ve yöreye has nane ile mayalanıp güneşte kurutulan geleneksel kış çorbalığıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-ekim ayları arası; kış dönemi yoğun kar ve buzlanma görülebildiğinden ilkbahar sonu ve sonbahar başı en elverişli zaman dilimidir.",
+    "ulasim_notu": "Bursa merkezden Orhaneli güzergahı üzerinden dağ yolu takip edilerek yaklaşık bir buçuk saatte ulaşılır; virajlı dağ geçitlerinde dikkatli sürüş önerilir.",
+    "kulturel_ipucu": "İlçenin köylerinde yüzyıllardır sürdürülen yün çorap ve kilim dokuma kültürü ile Yörük geleneklerine dair motifler halen yaşatılmaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Büyükorhan vadisi Bursa",
+    "Büyükorhan dağ manzarası"
+  ]
+}

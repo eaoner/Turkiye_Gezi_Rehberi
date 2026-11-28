@@ -1,0 +1,60 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Karacabey",
+  "ilce_slug": "karacabey",
+  "ilce_qid": "Q49105251",
+  "spot": "Marmara Denizi kıyısından Uluabat Gölü havzasına uzanan Karacabey; geniş longoz ormanları, zengin biyolojik çeşitliliği ve köklü tarım kültürüyle öne çıkar.",
+  "genel_bakis": "Antik dönemde Miletopolis yerleşimiyle tarih sahnesine çıkan Karacabey, Bizans ve Osmanlı dönemlerinde önemli bir menzil ve tarım merkezi olarak varlığını sürdürmüştür. Osmanlı kumandanlarından Dayı Karaca Bey'in imar faaliyetleriyle şekillenen ilçe, verimli ovası ve Marmara Denizi ile buluşan kıyı şeridiyle özgün bir coğrafi karaktere sahiptir.\n\nSusurluk Çayı'nın Marmara Denizi'ne döküldüğü deltada yer alan Karacabey Longozu, Türkiye'nin sayılı taşkın ormanı ekosistemlerinden birine ev sahipliği yapar. Uluabat Gölü'nün batı kıyılarıyla birleşen bu zengin ekolojik koridor, göçmen su kuşlarının uğrak noktası olup bölgenin geleneksel at yetiştiriciliği ve hayvancılık mirasıyla bütünleşir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karacabey Longoz Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kocaçay Deltası üzerinde su basar dişbudak, kızılağaç ve söğüt topluluklarından oluşan longoz; lagün gölleri, nilüfer tarlaları ve yüzlerce kuş türünün beslenme alanıdır.",
+      "gorsel_arama_terimi": "Karacabey Longozu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Uluabat Gölü Karacabey Kıyıları ve Eskikaraağaç",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ramsar alanı statüsündeki sığ tektonik gölün sazlıkları, balıkçılık gelenekleri ve leylek köyü olarak bilinen kıyı yerleşimleriyle ekolojik bir gözlem noktasıdır.",
+      "gorsel_arama_terimi": "Uluabat Golu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karacabey Kümbet Camii ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde Dayı Karaca Bey adına inşa ettirilen külliye yapıları, dönemin erken taş işçiliğini ve klasik kubbe mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Karacabey Kümbet Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Issız Han",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Uluabat Gölü kıyısında 14. yüzyıl sonlarında inşa edilen ve kervan yollarının emniyetini sağlayan tipik bir erken dönem Osmanlı menzil hanıdır.",
+      "gorsel_arama_terimi": "Issız Han Bursa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karacabey Soğanı",
+      "aciklama": "İlçenin alüvyal topraklarında yetişen, uzun raf ömrü ve kendine has rayihasıyla bilinen tescilli yemeklik soğan türüdür."
+    },
+    {
+      "ad": "Mihaliç Peyniri",
+      "aciklama": "Geçmişte Mihaliç olarak anılan Karacabey yöresine özgü, tam yağlı koyun veya inek sütünden üretilen gözenekli ve tuzlu sert peynir çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, hem longoz ormanlarındaki su seviyesi hem de kuş göçlerinin izlenmesi açısından en uygun dönemdir.",
+    "ulasim_notu": "Bursa-Balıkesir D200 karayolu üzerinden karayoluyla doğrudan ulaşım mümkündür; delta ve ormanlık alanlara yerel hatlarla geçilir.",
+    "kulturel_ipucu": "Osmanlı'dan bu yana sürdürülen at yetiştiriciliği geleneği ve balıkçı köylerindeki dalyan kültürü ilçenin yerel belleğinde canlı tutulur."
+  },
+  "gorsel_arama_terimleri": [
+    "Karacabey Longozu",
+    "Uluabat Golu",
+    "Issız Han",
+    "Kocaçay Deltası"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Harmancık",
+  "ilce_slug": "harmancik",
+  "ilce_qid": "Q49104043",
+  "spot": "Bursa'nın güneyinde çam ormanları, kanyon vadileri ve yayla havasıyla çevrili Harmancık; sakin doğası ve köklü Yörük kültürüyle dağ yöresinin huzurlu yüzünü yansıtır.",
+  "genel_bakis": "Harmancık, Bursa il merkezinin güneyinde, Kütahya ve Balıkesir sınırına komşu dağlık ve ormanlık bir coğrafyada konumlanır. Tarih boyunca Dağ Yöresi olarak anılan bölgenin güney kapısını oluşturan ilçe, ortalama 700 metreye yaklaşan rakımı ve çam ormanlarıyla kaplı engebeli arazisiyle belirginleşir. Osmanlı döneminde Yörük boylarının yerleşimine sahne olan Harmancık, geleneksel ahşap kırsal mimarisini ve sakin kasaba dokusunu günümüze kadar muhafaza etmiştir.\n\nİlçe toprakları boyunca uzanan vadi tabanları, akarsu yatakları ve orman içi mesire alanları, doğa yürüyüşü ve açık hava keşifleri için doğal bir sığınak sunar. Harmancık Eko Turizm Alanı ve Ilıcaksu çevresi, ilçe genelindeki flora ve fauna zenginliğini gözlemlemek için elverişli noktalardır. Tarım ve hayvancılığın hâkim olduğu yerel yaşam, bölgeye özgü fırın lezzetleri ve dağ etli güveç gibi sade ancak köklü lezzet gelenekleriyle tamamlanır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Harmancık Eko Turizm Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın çam ormanı içerisinde yer alan alan, ahşap yürüme parkurları ve doğal peyzajıyla doğa yürüyüşleri için ilçenin en düzenli duraklarından biridir.",
+      "gorsel_arama_terimi": "Harmancık Bursa orman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ilıcaksu Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Doğal su kaynakları ve vadi yatağı boyunca uzanan söğüt ve çam ağaçlarıyla çevrili alan, dinlenme ve yürüyüş rotaları sunan doğal bir dinlenme noktasıdır.",
+      "gorsel_arama_terimi": "Harmancık Ilıcaksu deresi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Harmancık Çarşı Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde geleneksel kırsal mimari izlerini taşıyan yapı, çevresindeki çarşı dokusuyla birlikte Harmancık'ın tarihsel merkezini temsil eder.",
+      "gorsel_arama_terimi": "Harmancık Merkez Camii Bursa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dağ Güveci",
+      "aciklama": "Yörede yetiştirilen kuzu ve oğlak etlerinin toprak kaplarda ağır ateşte sebzelerle pişirilmesiyle hazırlanan geleneksel fırın yemeği."
+    },
+    {
+      "ad": "Oklava Çekmesi",
+      "aciklama": "Yufkanın ince açılıp oklavayla büzülmesi ve üzerine ceviz serpilerek fırınlanmasıyla yapılan geleneksel dağ yöresi tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, çam ormanlarında yürüyüş ve yayla havasının keyfini çıkarmak için en uygun zaman dilimidir.",
+    "ulasim_notu": "Bursa merkezden Orhaneli güzergâhı üzerinden karayoluyla yaklaşık bir buçuk saatte ulaşılabilir; yollar virajlı ve dağlıktır.",
+    "kulturel_ipucu": "İlçede kurulan haftalık halk pazarında dağ köylerinden getirilen taze otlar, köy ekmekleri ve doğal süt ürünleri bulunabilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Harmancık Bursa orman",
+    "Harmancık Ilıcaksu doğa",
+    "Harmancık dağ manzarası"
+  ]
+}

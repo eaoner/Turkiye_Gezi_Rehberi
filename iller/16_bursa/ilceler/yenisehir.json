@@ -1,0 +1,59 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Yenişehir",
+  "ilce_slug": "yenisehir",
+  "ilce_qid": "Q1817979",
+  "spot": "Osmanlı Devleti'nin ilk başkentlerinden biri olan Yenişehir, verimli ovası ve erken dönem mimari mirasıyla öne çıkar.",
+  "genel_bakis": "Yenişehir, Osmanlı Beyliği'nin kuruluş yıllarında Osman Gazi tarafından fethedilerek beylik merkezi yapılan ve düzenli bir ordugâh kenti olarak kurulan tarihi bir yerleşimdir. İpek Yolu güzergâhında yer alan ilçe, asırlar boyunca tarımsal zenginliği ve stratejik konumu sayesinde önemini korumuştur.\n\nGeniş ve bereketli Yenişehir Ovası ile çevrelenen ilçe, erken Osmanlı dönemine ait camileri, külliyeleri, kervansarayları ve geleneksel sivil mimari örnekleriyle dikkat çeker. Günümüzde de zengin tarım kültürü ve köklü tarihsel birikimi ilçenin karakteristik dokusunu belirler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şemaki Evi Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "18. yüzyılda İran'ın Şamahı kasabasından Yenişehir'e yerleşen Şemaki ailesi tarafından yaptırılan iki katlı ahşap konak, geleneksel Türk evi mimarisini ve kalem işi süslemelerini yansıtır.",
+      "gorsel_arama_terimi": "Yenişehir Şemaki Evi",
+      "wikidata_qid": "Q21527129"
+    },
+    {
+      "ad": "Sinan Paşa Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sadrazam Koca Sinan Paşa tarafından 16. yüzyılda Mimar Sinan ekolünde inşa ettirilen külliye; cami, medrese, kervansaray ve imaret bölümlerinden oluşan anıtsal bir yapıdır.",
+      "gorsel_arama_terimi": "Yenişehir Sinan Paşa Külliyesi",
+      "wikidata_qid": "Q114352136"
+    },
+    {
+      "ad": "Yenişehir Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kurtuluş Savaşı yıllarında zarar gördükten sonra 1936 yılında kesme taştan sekizgen planlı olarak yeniden inşa edilen kule, ilçe merkezinin simgesel yapılarındandır.",
+      "gorsel_arama_terimi": "Yenişehir Bursa Saat Kulesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çınarlı Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken Osmanlı döneminin yalın taş ve tuğla işçiliğini taşıyan cami, avlusundaki asırlık çınar ağacı ve huzurlu kentsel dokusuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Yenişehir Çınarlı Camii Bursa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yenişehir Biberi",
+      "aciklama": "Verimli ovada yetiştirilen, kendine has aroması, ince kabuğu ve etli dokusuyla bilinen tescilli sivri ve dolmalık biber çeşitleridir."
+    },
+    {
+      "ad": "Kıymalı Pide",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, ince açılmış mayalı hamur ve yöreye özgü harçla hazırlanan geleneksel lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ovanın verimli tarım döngüsünü ve anıtsal yapıları rahatça keşfetmek için en elverişli zamanlardır.",
+    "ulasim_notu": "Bursa merkezine yaklaşık elli kilometre mesafededir; Bursa-Bilecik karayolu üzerinden karayoluyla veya toplu taşıma araçlarıyla ulaşım mümkündür.",
+    "kulturel_ipucu": "İlçe merkezinde kurulan yöresel semt pazarında taze ova mahsulleri ile geleneksel el ürünlerini bir arada incelemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Yenişehir Şemaki Evi",
+    "Yenişehir Sinan Paşa Külliyesi",
+    "Yenişehir Saat Kulesi Bursa"
+  ]
+}

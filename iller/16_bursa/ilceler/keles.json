@@ -1,0 +1,51 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Keles",
+  "ilce_slug": "keles",
+  "ilce_qid": "Q2473777",
+  "spot": "Uludağ'ın güney eteklerinde çam ormanları, serin yaylaları ve köklü Yörük-Türkmen kültürüyle öne çıkan dağ ilçesi.",
+  "genel_bakis": "Bursa'nın güneyinde, Uludağ masifinin ardında yer alan Keles, zengin orman dokusu, yüksek platoları ve geleneksel kırsal yaşamıyla tanınır. Antik çağlardan itibaren yerleşim gören bölge, Osmanlı Devleti'nin kuruluş sürecinde Yörük ve Türkmen boylarının yaylak alanı olarak stratejik bir önem kazanmıştır. Günümüzde de canlılığını koruyan yayla kültürü, asırlık geleneklerin yaşatıldığı köyleri ve temiz dağ havasıyla doğaseverler için sakin bir kaçış noktasıdır.\n\nİlçenin coğrafi yapısı, derin vadiler ve gür çam ormanlarıyla kaplı tepelerden oluşur. Başta Kocayayla olmak üzere geniş otlaklar, yüzyıllardır bölge halkının toplanma, şenlik kurma ve göçerlik pratiklerini sürdürme sahası olmuştur. Geleneksel ahşap mimarinin izlerini barındıran yerleşimleri, yöresel dokuma kültürü ve doğal su kaynaklarıyla Keles, doğa yürüyüşleri ve kültür gezileri için özgün bir güzergah sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kocayayla",
+      "kategori": "Doğal Alan",
+      "aciklama": "Uludağ'ın güneyinde yaklaşık bin metre rakımda uzanan, geniş çayırları ve asırlık karaçam ormanlarıyla bilinen tarihi yayla alanıdır. Osmanlı döneminde otağ kurulan ve Türkmen toyuna ev sahipliği yapan bölge, geniş açık sahasıyla doğa yürüyüşleri için elverişlidir.",
+      "gorsel_arama_terimi": "Keles Kocayayla Bursa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gelemiç Kanyonu ve Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Gelemiç köyü çevresindeki dik kireçtaşı kayalıklar ve derin vadi oluşumunun yanı sıra geleneksel ahşap ve taş örgü köy konutlarıyla dikkat çeker. Dağcılık ve yürüyüş rotalarına bağlanan kanyon hattı zengin bir bitki örtüsüne sahiptir.",
+      "gorsel_arama_terimi": "Keles Gelemiç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Baraklı Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanlarıyla çevrili sulama göleti, sakin su yüzeyi ve çevresindeki yürüyüş patikalarıyla ilçe merkezine yakın mesafede yer alan dingin bir doğal alandır.",
+      "gorsel_arama_terimi": "Keles Baraklı Göleti",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keles Güveci",
+      "aciklama": "Dağ köylerinde yetişen kuzu etinin toprak güveç kaplarında ağır ateşte kendi yağı ve taze sebzelerle fırınlanmasıyla hazırlanan geleneksel et yemeği."
+    },
+    {
+      "ad": "Kocayayla Kirazı",
+      "aciklama": "Yüksek rakım ve serin dağ iklimi sayesinde geç olgunlaşan, iri taneli ve sert dokulu tescilli yayla meyvesi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, yayla etkinlikleri, yeşil bitki örtüsü ve serin iklim sayesinde ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Bursa merkezinden Orhaneli-Keles ayrımı üzerinden asfalt dağ yolu takip edilerek güneye doğru yaklaşık bir saatlik araç yolculuğuyla ulaşılır.",
+    "kulturel_ipucu": "İlçede sürdürülen Yörük dokuma kültürü, çulfallık adı verilen tezgahlarda dokunan heybe, kilim ve yerel kıyafetlerde görülebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Keles Kocayayla Bursa",
+    "Keles Gelemiç"
+  ]
+}

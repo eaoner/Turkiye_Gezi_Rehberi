@@ -1,0 +1,59 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Kestel",
+  "ilce_slug": "kestel",
+  "ilce_qid": "Q2607431",
+  "spot": "Uludağ'ın doğu yamaçlarında kadim Bizans kalesi, gürleyen şelaleleri ve bereketli meyve bahçeleriyle tarihin doğayla buluştuğu ilçe.",
+  "genel_bakis": "Bursa kent merkezinin doğusunda yer alan Kestel, verimli Bursa Ovası ile Uludağ'ın sarp kuzeydoğu etekleri arasında kurulmuştur. Antik Çağ'dan bu yana yerleşime sahne olan ilçe, Roma ve Bizans dönemlerinde doğu yönünden gelen yolları denetleyen stratejik bir kale yerleşimi olarak önem kazanmıştır. Doğu Roma sınır karakolu niteliğindeki Kastel kalesinden adını alan yerleşim, Osmanlı idaresine geçtikten sonra tarımsal niteliği ve dokuma geleneğiyle gelişimini sürdürmüştür.\n\nGünümüzde Kestel, bir yandan modern sanayi ve tarımsal üretimi bir arada barındırırken diğer yandan Uludağ eteklerinden doğan su kaynakları, gür ormanları ve kanyonlarıyla öne çıkar. Saitabat ve Küreklidere gibi şelaleler, vadi tabanları boyunca uzanan yürüyüş rotaları ve asırlık çınar ağaçları ilçenin doğal omurgasını meydana getirir. Kestel ve çevresi, kentin gürültüsünden uzaklaşarak dağ eteğindeki su ve orman dokusunu solumak isteyenler için dengeli bir coğrafya sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kestel Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Doğu Roma döneminde Bursa Ovası'nı doğudan gelebilecek akınlara karşı savunmak amacıyla inşa edilen kale, ilçeye adını veren tarihi çekirdeği oluşturur. Günümüze ulaşan sur duvarları ve burç kalıntıları, bölgenin savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Kestel Castle Bursa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Saitabat Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Uludağ'dan inen serin suların kayalık bir kanyon içerisinden dökülmesiyle oluşan Saitabat Şelalesi, çevresindeki gür çınar ağaçları ve dere boyu yürüyüş parkurlarıyla ilçenin en tanınmış doğal dinlenme noktasıdır.",
+      "gorsel_arama_terimi": "Saitabat Selalesi",
+      "wikidata_qid": "Q6073860"
+    },
+    {
+      "ad": "Küreklidere Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Uludağ eteklerinde sarp kayalıklar arasından yaklaşık seksen metre yükseklikten dökülen şelale, zengin bitki örtüsüyle çevrili derin bir vadide yer alır ve doğa yürüyüşü rotaları üzerinde bulunur.",
+      "gorsel_arama_terimi": "Küreklidere Şelalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Babagultan Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Baba Sultan köyünde bulunan ve Geyikli Baba zaviyesi olarak bilinen tarihi yapı topluluğu, erken Osmanlı döneminin önemli dervişlerinden Geyikli Baba adına inşa edilmiştir. Külliye, asırlık çınarlarıyla huzurlu bir ziyaret alanıdır.",
+      "gorsel_arama_terimi": "Babagultan Turbesi Bursa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kestel Ahududusu ve Böğürtleni",
+      "aciklama": "Uludağ eteklerindeki mikroklimal iklim koşullarında yetişen, aroması ve yüksek kalitesiyle bilinen taze veya reçel olarak değerlendirilen böğürtlen ve ahududular."
+    },
+    {
+      "ad": "Kestel Kestanesi",
+      "aciklama": "İlçenin dağ köylerinde yetişen, özellikle Bursa'nın meşhur kestane şekeri üretiminde kullanılan ince kabuklu ve lezzetli iri kestaneler."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, su debisinin yüksek olduğu şelalelerin ve yeşeren dağ yamaçlarının en elverişli koşullarda keşfedilebileceği dönemdir.",
+    "ulasim_notu": "Bursa şehir merkezinden hafif raylı sistem (Bursaray) veya ilçe minibüsleriyle doğu yönünde kolaylıkla ulaşım sağlanır; dağ köyleri ve şelaleler için karayolu bağlantısı mevcuttur.",
+    "kulturel_ipucu": "Dağ köylerinde kadınların el emeğiyle hazırladığı tarımsal ürünler ile dokuma ve el işi geleneklerine tanık olmak mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Saitabat Şelalesi",
+    "Küreklidere Şelalesi",
+    "Kestel Kalesi Bursa"
+  ]
+}

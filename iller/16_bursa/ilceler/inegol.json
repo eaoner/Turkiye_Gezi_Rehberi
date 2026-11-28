@@ -1,0 +1,60 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "İnegöl",
+  "ilce_slug": "inegol",
+  "ilce_qid": "Q2083281",
+  "spot": "Mobilya zanaatı, kaplıcaları ve köklü mutfak mirasıyla tanınan İnegöl; yemyeşil ormanları, kanyon vadileri ve tarihi yapılarıyla dikkat çeker.",
+  "genel_bakis": "Bursa'nın doğusunda verimli bir ova üzerine kurulan İnegöl, köklü geçmişi Osmanlı Beyliği'nin kuruluş dönemine uzanan önemli bir yerleşimdir. Uludağ'ın güneydoğu etekleri ile Domaniç Dağları arasında uzanan coğrafyası; orman dokusu, şifalı termal su kaynakları ve zengin tarım arazileriyle çevrilidir. Tarih boyunca doğu ile batı arasındaki ticaret kervanlarının geçiş güzergâhında yer alan ilçe, günümüzde geleneksel ahşap işleme kültürünü modern mobilya üretimiyle harmanlayan güçlü bir üretim merkezidir.\n\nİlçenin turizm potansiyeli yalnızca tarihi dokusu ve ahşap zanaatıyla sınırlı kalmaz; Oylat Havzası'ndaki doğal oluşumlar da bölgenin öne çıkan durakları arasındadır. Binlerce yıllık karstik süreçlerle meydana gelen mağarası, şelaleleri ve çam ormanlarıyla kaplı yürüyüş parkurları, doğa meraklıları için farklı rotalar sunar. Geleneksel mimarisini koruyan İshak Paşa Külliyesi ve köklü Balkan göçmen mutfağının izlerini taşıyan lezzetleri, ilçenin kültürel kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İshak Paşa Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fatih Sultan Mehmet ve II. Bayezid devri vezirlerinden İshak Paşa tarafından 15. yüzyılda yaptırılan külliye; cami, medrese ve türbeden oluşur. Ters T planlı camisi ve kesme taş işçiliğiyle dikkat çeken yapı, İnegöl kent merkezinin en köklü anıtsal miraslarındandır.",
+      "gorsel_arama_terimi": "İnegöl İshak Paşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Oylat Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hilmiye Köyü yakınlarında bulunan Oylat Mağarası, yüzlerce metrelik uzunluğu ve devasa galerileriyle Türkiye'nin en büyük mağaralarından biridir. İçerisinde milyonlarca yılda şekillenen sarkıtlar, dikitler ve sütunlar bulunur.",
+      "gorsel_arama_terimi": "Oylat Mağarası İnegöl",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Oylat Kaplıcaları ve Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Uludağ'ın eteklerinde dik bir vadide konumlanan Oylat, zengin mineralli kaynak suları ve gürgen ormanları arasındaki şelale parkuru ile bilinir. Vadi boyunca uzanan patikalar yürüyüş rotaları oluşturur.",
+      "gorsel_arama_terimi": "Oylat Şelalesi İnegöl",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnegöl Kent Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Tarihi belediye binasında hizmet veren müze, ilçenin tarih öncesi çağlardan cumhuriyet devrine uzanan serüvenini, tütüncülük ve ahşap işleme kültürünü belgeler ve etnografik objeler eşliğinde aktarır.",
+      "gorsel_arama_terimi": "İnegöl Kent Müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İnegöl Köftesi",
+      "aciklama": "Balkan göçmenlerinin ilçeye kazandırdığı ve coğrafi işaretle korunan köfte; dana ve kuzu eti kıymasının baharatsız, sadece soğan ve karbonatla yoğrulup dinlendirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Oylat Çileği",
+      "aciklama": "İnegöl'ün yüksek rakımlı dağ köylerinde yetiştirilen, kendine has aroması ve kokusuyla bilinen lezzetli bir yerel çilek türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve vadi rotaları için ilkbahar ile sonbahar ayları idealdir. Orman içi kaplıca bölgesi ise kış mevsiminde de tercih edilir.",
+    "ulasim_notu": "Bursa-Eskişehir karayolu üzerinde bulunan ilçeye otobüs ve minibüs hatlarıyla kesintisiz ulaşım sağlanır. Oylat bölgesi ilçe merkezine 27 kilometre mesafededir.",
+    "kulturel_ipucu": "İlçedeki mobilya çarşıları ve ahşap zanaat atölyeleri gezilebilir; Kent Müzesi'nde ahşap oymacılığı mirası incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "İnegöl İshak Paşa Camii",
+    "Oylat Mağarası",
+    "Oylat Şelalesi Bursa",
+    "İnegöl Kent Müzesi"
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "il_slug": "bursa",
+  "il_qid": "Q43690",
+  "bolge": "Marmara",
+  "kapak_baslik": "Ulu Çınarların ve İpek Yolu Mirasının Payitahtı",
+  "kapak_alt_baslik": "Osmanlı'nın ilk başkentinden Uludağ eteklerine uzanan köklü bir tarih ve doğa mozaiği",
+  "kapak_gorsel_sorgulari": [
+    "Bursa Ulu Camii",
+    "Koza Han avlu",
+    "Yeşil Türbe Bursa",
+    "Cumalıkızık sokakları"
+  ],
+  "editoryal_giris": "Marmara Bölgesi'nin güneyinde, görkemli Uludağ'ın eteklerinde kurulan Bursa, kadim medeniyetlerin izlerini taşıyan anıtsal yapıları ve zengin tabiatıyla öne çıkar. Erken Osmanlı dönemine başkentlik yaparak imparatorluğun mimari ve şehircilik temellerinin atıldığı kent; camileri, hanları, hamamları ve külliyeleriyle yaşayan bir açık hava müzesi niteliğindedir. Tarihi İpek Yolu'nun Anadolu'daki en önemli ticaret merkezlerinden biri olan Hanlar Bölgesi ile geleneksel sivil mimarinin korunmuş örneği Cumalıkızık köyü, kentin UNESCO Dünya Mirası Listesi'ndeki seçkin konumunu pekiştirir.\n\nKuzeyinde Marmara Denizi kıyıları ve zeytinliklerle çevrili gölleri, güneyinde ise dağ ekosistemiyle çevrelenen coğrafya, yıl boyunca farklı seyahat deneyimleri vadeder. Kıyı şeridinde Mudanya ve Tirilye'nin tarihi Rum mimarisi ve deniz havası karşılanırken, iç kesimlerde İznik ve Uluabat göllerinin sulak alan ekosistemleri kentin dingin çehresini oluşturur. Tarih boyunca şifalı kaplıcaları, ipek dokuma kültürü ve bereketli ovalarıyla tanınan kent, geçmişin zarafetini günümüze ulaştıran çok katmanlı kimliğini her köşesinde hissettirir.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Uludağ'ın kuzey etekleri ile Marmara Denizi arasında yer alan ilde Akdeniz ve Karadeniz geçiş iklimi egemendir; kıyılarda ılıman hava görülürken dağlık kesimlerde kışlar yoğun kar yağışlı geçer.",
+    "en_iyi_mevsim": "Tarihi yapılar ve yürüyüş rotaları için ilkbahar ile sonbahar ayları idealdir; kış turizmi için aralık-mart dönemi uygundur.",
+    "ulasim_mantigi": "İstanbul ve İzmir yönünden otoyol bağlantılarıyla kara yolu ulaşımı oldukça gelişmiştir; Mudanya üzerinden feribot seferleri ve raylı sistem hatları şehir içi ulaşımı kolaylaştırır.",
+    "one_cikan_kimlik": [
+      "Osmanlı Payitahtı ve UNESCO Dünya Mirası",
+      "İpek Ticareti ve Tarihi Hanlar Bölgesi",
+      "Uludağ Kış Sporları ve Doğa Turizmi",
+      "Şifalı Termal Kaynaklar ve Kaplıcalar",
+      "Geleneksel Sivil Mimari ve Zeytincilik"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Payitaht ve Hanlar Bölgesi",
+      "duraklar": [
+        "Ulu Camii",
+        "Koza Han",
+        "Yeşil Camii ve Yeşil Türbe",
+        "Tophane Saat Kulesi",
+        "Muradiye Külliyesi"
+      ],
+      "aciklama": "Günün ilk saatlerinde çok kubbeli erken dönem Osmanlı mimarisinin şaheseri Ulu Camii ve ipek ticaretinin merkezi Koza Han gezilir. Ardından çini süslemeleriyle ünlü Yeşil Külliyesi ile şehrin panoramik manzarasını sunan Tophane bölgesi incelenir; gün Muradiye Külliyesi'nin dingin atmosferinde tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Geleneksel Köy Dokusu ve Uludağ",
+      "duraklar": [
+        "Cumalıkızık Köyü",
+        "Uludağ Millî Parkı",
+        "Saitabat Şelalesi"
+      ],
+      "aciklama": "Sabah saatlerinde ahşap ve taş mimarisiyle zamana direnen UNESCO tescilli Cumalıkızık köyü sokakları adımlanır. Öğleden sonra teleferik hattıyla zengin orman dokusuna sahip Uludağ Millî Parkı'na çıkılarak doğa havası solunur; gün inişte Saitabat Şelalesi çevresinde noktalanır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Marmara Kıyıları ve Göl Ekosistemi",
+      "duraklar": [
+        "Mudanya Mütareke Evi",
+        "Tirilye Tarihi Evleri",
+        "Gölyazı Köyü ve Ağlayan Çınar"
+      ],
+      "aciklama": "Günün ilk durağında Mudanya Mütareke Evi ziyaret edilerek cumhuriyet tarihi anılır. Kıyı şeridi takip edilerek tarihi ahşap konakları ve taş kilisesiyle Tirilye keşfedilir; gün batımında ise Uluabat Gölü üzerindeki antik kökenli yarımada köyü Gölyazı ve asırlık çınar ağacı görülür."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "İskender Kebap",
+      "aciklama": "Pide üzerine ince dilimlenmiş kuzu eti, domates sosu, tereyağı ve tava yoğurdu eşliğinde sunulan kentin simge lezzetidir."
+    },
+    {
+      "ad": "Kestane Şekeri",
+      "aciklama": "Uludağ eteklerinde yetişen kestanelerin şeker şurubuyla özel kazanlarda kaynatılmasıyla üretilen geleneksel tatlıdır."
+    },
+    {
+      "ad": "İnegöl Köfte",
+      "aciklama": "Baharat kullanılmadan özel yoğurma tekniği ve dinlendirme süreciyle hazırlanan, bölgeye özgü meşhur ızgara köftedir."
+    },
+    {
+      "ad": "Pideli Köfte",
+      "aciklama": "Kızarmış pide parçaları üzerine dizilen köftelerin sıcak tereyağı ve domates sosu ile buluşturulduğu yöresel yemektir."
+    },
+    {
+      "ad": "Cantık",
+      "aciklama": "Mayalı hamurun fırınlanmasıyla yapılan, ortasında kıymalı veya kuşbaşılı harç barındıran kente has pide çeşididir."
+    },
+    {
+      "ad": "Tahinli Pide",
+      "aciklama": "Özel açılmış mayalı hamur üzerine bol tahin ve şeker dökülerek taş fırınlarda pişirilen geleneksel hamur işidir."
+    }
+  ],
+  "editoryal_not": "Bursa gezinizde Hanlar Bölgesi ve Muradiye Külliyesi'ni yürüyerek keşfetmeniz, teleferik ile Uludağ hattında hava koşullarını önceden kontrol etmeniz ve kıyı rotalarında Tirilye'nin dar taş sokaklarına rahat yürüyüş ayakkabılarıyla adım atmanız tavsiye edilir."
+}

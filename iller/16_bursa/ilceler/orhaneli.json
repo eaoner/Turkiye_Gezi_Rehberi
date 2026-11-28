@@ -1,0 +1,52 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Orhaneli",
+  "ilce_slug": "orhaneli",
+  "ilce_qid": "Q1948420",
+  "spot": "Uludağ'ın güney eteklerinde uzanan Orhaneli, derin kanyonları, çam ormanları ve köklü Yörük-Türkmen kültürüyle öne çıkar.",
+  "genel_bakis": "Bursa'nın dağ yöresinde konumlanan Orhaneli, antik çağlardan bu yana stratejik ve kırsal bir yerleşim kimliğini korumaktadır. Tarihi süreçte Beyce adıyla bilinen ve Osmanlı döneminde Orhan Gazi'nin adını alan ilçe, engebeli coğrafyasını saran orman varlığı ve akarsu vadileriyle şekillenmiştir. İlçe merkezini çevreleyen dağlık alanlar, kırsal yaşam tarzını ve geleneksel mimari unsurları günümüze taşır.\n\nİlçe coğrafyasının en belirgin unsurlarından biri olan Kocasu Çayı ve kolları, bölgede etkileyici vadiler ve doğal geçitler meydana getirmiştir. Çam ve meşe örtüsüyle kaplı yaylaları, termal kaynakları ve jeolojik oluşumları barındıran kanyon yapısı, Orhaneli'yi doğa sporları ve kırsal yürüyüş rotaları açısından Marmara Bölgesi'nin dikkate değer duraklarından biri yapmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sadağı Kanyonu Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kocasu Çayı'nın kollarından birinin açtığı derin vadide yer alan kanyon, sarp kayalık duvarları, zengin bitki örtüsü ve yürüyüş parkuruyla korunmuş bir ekosistem sunar. Roma dönemine uzanan kaya kitabesi ve kanyon boyu akan berrak su hatlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Sadağı Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Orhaneli Hamamı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken dönem Osmanlı mimarisinin sade taş ve tuğla işçiliğini sergileyen yapı, geleneksel kubbe ve halvet düzeniyle ilçe merkezindeki tarihi kimliği temsil eder.",
+      "gorsel_arama_terimi": "Orhaneli Hamamı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kocasu Çayı ve Rafting Parkuru",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe sınırlarından geçerek Marmara Denizi havzasına doğru akan Kocasu Çayı boyunca düzenlenen doğal nehir koridoru, su sporları ve vadi manzaraları sunar.",
+      "gorsel_arama_terimi": "Kocasu Çayı Bursa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Orhaneli Güveci",
+      "aciklama": "Karasal iklim ve yayla besiciliğiyle yetişen kuzu etinin, toprak çömleklerde sebzelerle fırınlanarak ağır ateşte pişirildiği geleneksel dağ yöresi yemeğidir."
+    },
+    {
+      "ad": "Dağ Yöresi Tarhana Çorbası",
+      "aciklama": "Bölgeye özgü ev yapımı kurutulmuş tarhana, tereyağı ve yöresel baharatlar eşliğinde hazırlanan besleyici çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları kanyon yürüyüşleri ve vadi rotaları için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "Bursa merkezinden güney yönündeki dağ yolu takip edilerek kara yolu ile Orhaneli ilçe merkezine ulaşılır.",
+    "kulturel_ipucu": "İlçede her yıl düzenlenen Yörük-Türkmen şenlikleri ve yerel pazarlar, el sanatları ile dokuma geleneğini yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sadağı Kanyonu",
+    "Orhaneli Bursa",
+    "Kocasu Çayı"
+  ]
+}

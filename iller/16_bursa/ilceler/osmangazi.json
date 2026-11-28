@@ -1,0 +1,68 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Osmangazi",
+  "ilce_slug": "osmangazi",
+  "ilce_qid": "Q49107396",
+  "spot": "Osmanlı Devleti'nin ilk başkentine ev sahipliği yapan Osmangazi, anıtsal camileri, tarihi hanları ve hanedan türbeleriyle kentin kalbini oluşturur.",
+  "genel_bakis": "Bursa'nın merkezi konumundaki Osmangazi, Osmanlı İmparatorluğu'nun kuruluş devrinden kalan zengin bir mimari mirası bünyesinde barındırır. Tophane yamaçlarından ovaya doğru uzanan yerleşim, kentin ticari ve idari çekirdeğini teşkil eder. Hanlar Bölgesi'ndeki taş avlular, ipek ticaretinin yüzyıllardır süregelen izlerini günümüze taşırken, erken dönem Osmanlı şehirciliğinin planlama anlayışı sokak dokusunda açıkça gözlemlenir.\n\nİlçe sınırlarında yer alan ulu yapılar, manevi odak noktaları ve sivil mimarlık örnekleri, kentin kültürel kimliğini belirler. Koza Han'ın revaklı galerileri, yirmi kubbeli anıtsal Ulu Camii ve Muradiye Külliyesi'nin sakin bahçesi, dönemin sanat anlayışını yansıtır. Tarihi merkez, hem asırlık zanaat kollarını hem de geleneksel mutfak kültürünü canlı tutarak yaşayan bir tarih alanı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bursa Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "I. Bayezid tarafından inşa ettirilen yapı, yirmi kubbesi ve ortasındaki şadırvanıyla erken dönem Osmanlı mimarisinin anıtsal örneklerindendir. İç mekan duvarlarını süsleyen hat sanatı levhaları ve ahşap kündekari minberi dikkat çeker.",
+      "gorsel_arama_terimi": "Bursa Grand Mosque interior",
+      "wikidata_qid": "Q2394749"
+    },
+    {
+      "ad": "Koza Han",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "II. Bayezid döneminde inşa edilen iki katlı han, geniş revaklı avlusu ve ortasındaki köşk mescidiyle Tarihi Hanlar Bölgesi'nin merkezinde yer alır. Geleneksel ipekli dokuma ticaretinin merkezi konumundadır.",
+      "gorsel_arama_terimi": "Koza Han courtyard Bursa",
+      "wikidata_qid": "Q6073801"
+    },
+    {
+      "ad": "Muradiye Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sultan II. Murad döneminde kurulan külliye, cami, medrese, hamam ve on iki hanedan türbesinden meydana gelir. Erken dönem Osmanlı çini sanatının nadide örneklerini barındıran bahçeli bir yapı topluluğudur.",
+      "gorsel_arama_terimi": "Muradiye Complex Bursa",
+      "wikidata_qid": "Q6937255"
+    },
+    {
+      "ad": "Tophane Saat Kulesi ve Parkı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Bursa Kalesi surları üzerinde yükselen altı katlı saat kulesi ve etrafındaki seyir terası, kenti kuşbakışı izleme olanağı tanır. Park alanında Osman Gazi ve Orhan Gazi türbeleri bulunur.",
+      "gorsel_arama_terimi": "Tophane Clock Tower Bursa",
+      "wikidata_qid": "Q6077364"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pideli Köfte",
+      "aciklama": "Tırnak pidelerin üzerine dizilen ızgara köftelerin domates sosu, tereyağı ve yoğurt eşliğinde sunulduğu geleneksel çarşı lezzetidir."
+    },
+    {
+      "ad": "Cantık",
+      "aciklama": "Mayalı hamurun yuvarlak açılarak kıymalı harç ile fırınlanmasıyla hazırlanan, Bursa Hanlar Bölgesi'ne özgü geleneksel bir pidedir."
+    },
+    {
+      "ad": "Tahinli Pide",
+      "aciklama": "Tahin ve toz şekerin mayalı hamur teknesi içinde fırınlanmasıyla yapılan, kentin sabah kahvaltı kültürüne yerleşmiş tatlı bir hamur işidir."
+    },
+    {
+      "ad": "Kestane Şekeri",
+      "aciklama": "Uludağ eteklerinde toplanan kestanelerin şerbet içinde haşlanarak şekerlendirilmesiyle üretilen tescilli yöresel tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, ılıman hava şartlarıyla Tarihi Hanlar Bölgesi ve anıtsal yapıları yürüyerek keşfetmek için en elverişli dönemdir.",
+    "ulasim_notu": "Kentin hafif raylı sistemi ve tramvay hatları ilçe merkezine doğrudan ulaşım sağlar; tarihi çekirdek içindeki duraklar yürüyüş mesafesindedir.",
+    "kulturel_ipucu": "Tarihi çarşılarda geleneksel ipek dokuma ve bıçakçılık zanaatlarının üretildiği atölyeler incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bursa Ulu Camii",
+    "Koza Han Bursa",
+    "Muradiye Külliyesi",
+    "Tophane Saat Kulesi Bursa"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Yıldırım",
+  "ilce_slug": "yildirim",
+  "ilce_qid": "Q2598734",
+  "spot": "Uludağ'ın eteklerinde Osmanlı erken dönem mimarisinin anıtsal külliyeleri ve geleneksel dokusunu koruyan tarihi yerleşimleriyle öne çıkan kültür ilçesi.",
+  "genel_bakis": "Yıldırım, Bursa'nın doğusunda Uludağ eteklerine yaslanan ve Osmanlı İmparatorluğu'nun kuruluş evresine tanıklık eden köklü bir yerleşim merkezidir. İlçe, erken dönem Osmanlı mimarisinin çini sanatı ve taş işçiliği açısından zirve noktalarını temsil eden anıtsal yapılarıyla tanınır. Yeşil Külliyesi ve Yıldırım Külliyesi gibi tarihî odaklar, kentin asırlar boyunca korunan silüetini ve manevi dokusunu şekillendirmiştir.\n\nİlçenin yamaçlarında yer alan Cumalıkızık köyü, taş döşeli dar sokakları ve ahşap karkas sivil mimari örnekleriyle UNESCO Dünya Mirası Listesi'nde yer almaktadır. Doğa ile geleneksel yaşam kültürünün iç içe geçtiği Yıldırım, hem tarih ve mimarlık meraklıları hem de kültürel mirası yerinde incelemek isteyen gezginler için kapsamlı bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yeşil Külliyesi ve Yeşil Türbe",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çelebi Mehmed tarafından 15. yüzyılda yaptırılan külliye; cami, türbe, medrese ve hamamdan oluşur. Yeşil Türbe'nin turkuaz ve yeşil renkli çinileri ile camideki mermer ve hat işçiliği erken Osmanlı sanatının en seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Yesil Turbe Bursa",
+      "wikidata_qid": "Q166547"
+    },
+    {
+      "ad": "Cumalıkızık Tarihi Köyü",
+      "kategori": "Kentsel Doku",
+      "aciklama": "UNESCO Dünya Mirası Listesi'nde yer alan 700 yıllık yerleşim, dar taş sokakları, moloz taş ve ahşap hatıllı evleri ile Osmanlı dönemi kırsal sivil mimarisini günümüze taşır.",
+      "gorsel_arama_terimi": "Cumalikizik kentsel doku evler",
+      "wikidata_qid": "Q1968856"
+    },
+    {
+      "ad": "Emir Sultan Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bursa'nın önemli inanç ve kültür merkezlerinden biri olan külliye, cami, türbe ve geniş avlusuyla asırlık çınar ağaçlarının gölgesinde Uludağ eteklerine hâkim bir konumdadır.",
+      "gorsel_arama_terimi": "Emir Sultan Camii Bursa",
+      "wikidata_qid": "Q2344715"
+    },
+    {
+      "ad": "Yıldırım Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sultan I. Bayezid tarafından inşa ettirilen külliye; cami, medrese, darüşşifa ve türbeden oluşur. Tipik ters T planlı erken Osmanlı anıt mimarisinin belirgin özelliklerini yansıtır.",
+      "gorsel_arama_terimi": "Yildirim Camii Bursa",
+      "wikidata_qid": "Q17479326"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pideli Köfte",
+      "aciklama": "Kızarmış pide parçaları üzerine ızgara köftelerin dizilmesi, domates sosu ve eritilmiş tereyağı gezdirilerek yoğurt eşliğinde sunulmasıyla hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Cantık",
+      "aciklama": "Mayalı yuvarlak hamurun ortasına kıymalı veya kuşbaşı etli harç konularak taş fırınlarda pişirilen Bursa'ya özgü küçük pide çeşidi."
+    },
+    {
+      "ad": "Tahinli Pide",
+      "aciklama": "Mayalı hamurun üzerine yoğun tahin ve şeker karışımı sürülerek fırınlanan, sabah kahvaltılarında yaygın tüketilen coğrafi işaretli hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava yürüyüşleri ve tarihi köylerin gezilmesi açısından en elverişli iklim şartlarını sağlar.",
+    "ulasim_notu": "Bursa merkezinden hafif raylı sistem (Bursaray) ve belediye otobüsleriyle Yeşil, Yıldırım ve Cumalıkızık yönüne düzenli seferler mevcuttur.",
+    "kulturel_ipucu": "Cumalıkızık'ın Arnavut kaldırımlı dik sokaklarını rahat gezebilmek için kaymayan tabanlı ayakkabılar tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yesil Turbe Bursa",
+    "Cumalikizik kentsel doku evler",
+    "Emir Sultan Camii Bursa"
+  ]
+}

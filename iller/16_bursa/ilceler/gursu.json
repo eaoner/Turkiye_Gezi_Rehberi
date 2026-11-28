@@ -1,0 +1,53 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Gürsu",
+  "ilce_slug": "gursu",
+  "ilce_qid": "Q2384475",
+  "spot": "Bursa Ovası'nın doğusunda verimli tarım arazileri, köklü sivil mimarlık mirası ve Katırlı Dağları eteklerindeki doğa sporları alanlarıyla öne çıkan ilçe.",
+  "genel_bakis": "Bursa kent merkezinin doğu sınırında konumlanan Gürsu, zengin alüvyonlu toprakları ve tarımsal üretimiyle tanınır. Osmanlı döneminde Cuma Pazarı adıyla anılan yerleşim, bereketli ovayı çevreleyen yamaçlar boyunca kurulan köyleri ve korunmuş sivil mimarlık örnekleriyle öne çıkar. Yüzyıllar boyunca ipek böcekçiliği ve meyvecilik geleneğini sürdüren ilçe, günümüzde tescilli deveci armudu üretimiyle bölgesel tarım ekonomisinde önemli bir yere sahiptir.\n\nİlçenin kuzeyini çevreleyen Katırlı Dağları'na doğru yükselen yamaçlar, orman dokusu, göletler ve panoramik Bursa Ovası manzaraları sunar. Tarihi köy yerleşimlerindeki taş ve ahşap karkas yapılar özgün kırsal dokuyu korurken, yüksek kesimlerdeki yaylalar ve yamaçlar yamaç paraşütü, dağ bisikleti ve doğa yürüyüşü gibi açık hava etkinlikleri için elverişli coğrafi koşullar barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gürsu Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Gürsu ilçe merkezinde yer alan tescilli yapılar, 19. yüzyıl sonu ve 20. yüzyıl başı geleneksel Bursa konut mimarisini yansıtır. Ahşap karkas arası kerpiç dolgulu sokak dokusu korunmuştur.",
+      "gorsel_arama_terimi": "Gürsu tarihi evler Bursa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dışkaya Seyir Tepesi ve Yamaç Paraşütü Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Katırlı Dağları yamaçlarında bulunan Dışkaya bölgesi, Bursa Ovası'na hakim yüksekliğiyle yamaç paraşütü kalkış pistine ve yürüyüş rotalarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Gürsu Dışkaya Bursa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ericek Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Katırlı Dağları eteklerinde çam ormanlarıyla çevrili yapay gölet havzası, doğa yürüyüşü, olta balıkçılığı ve açık hava dinlenme alanı olarak değerlendirilir.",
+      "gorsel_arama_terimi": "Ericek Göleti Gürsu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gürsu Deveci Armudu",
+      "aciklama": "Coğrafi işaret tesciline sahip deveci armudu; iri yapısı, sulu meyve eti ve kendine has aromasıyla ilçenin simge tarımsal ürünüdür."
+    },
+    {
+      "ad": "Gürsu Şeftalisi",
+      "aciklama": "Bursa Ovası'nın alüvyonlu topraklarında yetişen, yoğun aromalı ve etli sofralık meyvedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; bahçelerin çiçeklendiği veya hasat döneminin yaşandığı zamanlar açık hava gezileri için en verimli dönemdir.",
+    "ulasim_notu": "Bursa kent merkezinden hafif raylı sistem (Bursaray) veya Ankara yolu üzerinden kalkan toplu taşıma araçlarıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Tarihi köy yerleşimlerini gezerken geleneksel ahşap mimariyi ve meyve hasadı kültürünü yerinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Gürsu Bursa",
+    "Ericek Göleti Gürsu",
+    "Gürsu tarihi evleri",
+    "Dışkaya Gürsu"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Nilüfer",
+  "ilce_slug": "nilufer",
+  "ilce_qid": "Q49106944",
+  "spot": "Uluabat Gölü kıyısındaki kadim balıkçı köyü Gölyazı, antik yerleşimleri ve çağdaş kültür merkezleriyle harmanlanan modern kentsel yaşam.",
+  "genel_bakis": "Bursa'nın batı koridorunda konumlanan Nilüfer, adını kentin içinden geçerek Marmara Denizi'ne dökülen tarihi Nilüfer Çayı'ndan ve Orhan Gazi'nin eşi Nilüfer Hatun'dan alır. Bölge, tarihsel kökleri Misyalılara kadar uzanan antik kırsal yerleşimlerin yanı sıra kentin çağdaş sanat, kültür ve şehircilik vizyonunu temsil eden modern mahallelere ev sahipliği yapar.\n\nİlçe sınırlarında yer alan ve Ramsar Sözleşmesi ile korunan Uluabat Gölü kıyısındaki Gölyazı Yarımadası, suyla iç içe geçmiş geleneksel sivil mimarisi ve anıtsal ağaçlarıyla bölgenin en karakteristik dokusunu oluşturur. Ayrıca Misi Köyü'nün restore edilen Osmanlı dönemi ahşap evleri ve zengin arkeolojik geçmişe ışık tutan Aktopraklık Höyük Arkeoparkı, Nilüfer'i Bursa genelinde kültür ve doğa odaklı rotaların öncelikli duraklarından biri kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gölyazı ve Ağlayan Çınar",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Antik Apollonia ad Rhyndacum kenti üzerine kurulan Gölyazı, Uluabat Gölü kıyısında sur kalıntıları ve geleneksel taş zeminli sokaklarıyla öne çıkar. Yarımadanın girişinde yer alan asırlık Ağlayan Çınar, gövdesinden sızan su kaynakları ve heybetli gölgesiyle köyün anıtsal simgesidir.",
+      "gorsel_arama_terimi": "Gölyazı Ağlayan Çınar",
+      "wikidata_qid": "Q6077382"
+    },
+    {
+      "ad": "Misi Köyü (Gümüştepe)",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geçmişi antik döneme kadar inen Misi, Nilüfer Çayı kıyısında sıralanan geleneksel ahşap karkas evleri, restore edilen tarihi değirmeni ve ipekböcekçiliği geleneğini yaşatan etnografik müzeleriyle korunmuş bir kırsal yerleşimdir.",
+      "gorsel_arama_terimi": "Misi Köyü Bursa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aktopraklık Höyük Arkeoparkı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Neolitik ve Kalkolitik çağlara ait yerleşim katmanlarını barındıran açık hava müzesinde, binlerce yıl öncesinin köy modelleri ve geleneksel mimari yapım teknikleri özgün buluntular eşliğinde canlandırılmıştır.",
+      "gorsel_arama_terimi": "Aktopraklık Höyük Arkeopark",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Uluabat Gölü Kıyı Şeridi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ramsar alanı olarak tescillenen Uluabat Gölü, sazlık alanları, zengin su kuşu kolonileri ve nilüfer çiçekleriyle kaplı kıyı lagünleriyle biyolojik çeşitlilik açısından önemli bir sulak alandır.",
+      "gorsel_arama_terimi": "Uluabat Gölü",
+      "wikidata_qid": "Q1355404"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Turna ve Yayın Balığı",
+      "aciklama": "Uluabat Gölü'nden avlanan tatlı su balıkları, bölgeye özgü unlama ve mısır unu karışımıyla tavada kızartılarak servis edilen yerel lezzetlerdendir."
+    },
+    {
+      "ad": "Misi Pekmezi",
+      "aciklama": "Tarih boyunca bağcılık geleneğiyle bilinen Misi kırsalında, yöreye özgü üzümlerin geleneksel taş havuzlarda ezilip kaynatılmasıyla üretilen yoğun aromalı üzüm pekmezidir."
+    },
+    {
+      "ad": "Bursa Cantığı",
+      "aciklama": "Mayalı yuvarlak hamurun ortasına kıymalı veya kuşbaşılı harç konularak taş fırınlarda yüksek ateşte pişirilen, Nilüfer'de de yaygın olarak tüketilen geleneksel Bursa pidesidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları hem göl çevresinde kuş gözlemi hem de açık hava arkeoloji parkları ile kırsal yürüyüş rotaları için ılıman iklim koşulları sunar.",
+    "ulasim_notu": "İlçe merkezine BursaRay hafif raylı sistemiyle kolayca ulaşılabilir; Gölyazı ve Misi gibi kırsal yerleşimlere ise merkezden kalkan belediye otobüsleriyle aktarma sağlanır.",
+    "kulturel_ipucu": "Gölyazı'da geleneksel göl balıkçılığı yapan köy sakinlerini sabah saatlerinde ağ onarımı ve tekne hazırlıkları esnasında izlemek yerel kültürü yakından tanıma fırsatı verir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gölyazı Uluabat Gölü Bursa",
+    "Misi Köyü Bursa evleri",
+    "Aktopraklık Höyüğü Arkeopark",
+    "Uluabat Gölü Nilüfer Bursa"
+  ]
+}

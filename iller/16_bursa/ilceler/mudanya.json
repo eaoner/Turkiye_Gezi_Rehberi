@@ -1,0 +1,60 @@
+{
+  "plaka": "16",
+  "il_adi": "Bursa",
+  "ilce_adi": "Mudanya",
+  "ilce_slug": "mudanya",
+  "ilce_qid": "Q856171",
+  "spot": "Marmara Denizi kıyısında tarihi konakları, mütareke mirası ve zeytin bahçeleriyle öne çıkan sahil kenti.",
+  "genel_bakis": "Mudanya, Bursa'nın kuzeyinde Marmara Denizi kıyısında konumlanan köklü bir liman yerleşimidir. Antik çağdaki adı Myrleia olan ilçe, yüzyıllar boyunca zeytincilik, bağcılık ve deniz ticaretiyle gelişmiştir. Kurtuluş Savaşı'nı askeri safhadan diplomasi safhasına taşıyan 1922 tarihli Mudanya Mütarekesi'nin imzalandığı yer olması, kente cumhuriyet tarihimizde müstesna bir konum kazandırmıştır.\n\nİlçe genelinde ahşap sivil mimarlık örnekleriyle bezeli tarihi mahalleler, zeytin ağaçlarıyla kaplı yamaçlar ve sahil şeridi dikkat çeker. Tirilye gibi tarihi dokusunu koruyan kıyı mahalleleri, Bizans ve Osmanlı dönemlerine uzanan anıtsal dini yapıları, taş sokakları ve geleneksel liman kültürüyle Marmara Bölgesi'nin önemli kültürel durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mudanya Mütareke Evi Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Kurtuluş Savaşı'nı sonlandıran mütarekenin 11 Ekim 1922 tarihinde imzalandığı, 19. yüzyıl sonu Osmanlı sahil mimarisini yansıtan tarihi yalı yapısıdır. Döneme ait eşyalar ve tarihi belgeler sergilenir.",
+      "gorsel_arama_terimi": "Mudanya Mütareke Evi",
+      "wikidata_qid": "Q6093121"
+    },
+    {
+      "ad": "Tirilye Taş Mektep",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1909 yılında neoklasik tarzda inşa edilen görkemli taş yapı, bölgenin eğitim ve kültür tarihine tanıklık eden anıtsal simgelerinden biridir.",
+      "gorsel_arama_terimi": "Tirilye Taş Mektep",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Fatih Camii (Aya Todori Kilisesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tirilye'de 8. yüzyıldan kalan eski bir Bizans kilisesi olup fetihten sonra camiye dönüştürülmüştür. Kapalı yunan haçı plan şeması ve tuğla işçiliğiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Tirilye Fatih Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Girit Mahallesi (Eski Rum Mahallesi)",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Ahşap cumbalı konakları, dar sokakları ve sahil boyunca uzanan özgün mimari dokusuyla Osmanlı ve erken cumhuriyet döneminin ortak yaşam kültürünü yansıtır.",
+      "gorsel_arama_terimi": "Mudanya Girit Mahallesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gemlik Tipi Sofralık Mudanya Zeytini",
+      "aciklama": "İlçenin mikroklimasında yetişen, ince kabuklu, küçük çekirdekli ve etli yapısıyla bilinen coğrafi işaretli sofralık siyah zeytin türüdür."
+    },
+    {
+      "ad": "Tirilye Zeytinyağlı Ev Yemekleri",
+      "aciklama": "Yörede üretilen doğal zeytinyağı ile pişirilen yabani ot kavurmaları, enginar ve zeytinyağlı yaprak sarmasından oluşan kıyı mutfağı geleneğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları hem ılıman sahil havası hem de yürüyüş rotaları açısından en uygun dönemdir.",
+    "ulasim_notu": "Bursa merkezden kalkan belediye otobüsleri ve minibüslerle ya da İstanbul'dan deniz otobüsü seferleriyle doğrudan ulaşılabilir.",
+    "kulturel_ipucu": "Tarihi mahallelerdeki dar sokakları yürüyerek keşfetmek ve Tirilye'nin anıtsal mimari dokusunu gün ışığında incelemek tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mudanya Mütareke Evi",
+    "Tirilye evleri",
+    "Tirilye Taş Mektep",
+    "Mudanya sahil"
+  ]
+}

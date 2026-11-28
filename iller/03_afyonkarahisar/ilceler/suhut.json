@@ -1,0 +1,51 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Şuhut",
+  "ilce_slug": "suhut",
+  "ilce_qid": "Q2095388",
+  "spot": "Büyük Taarruz'un karargâh merkezi, verimli Şuhut Ovası ve tescilli keşkeğiyle öne çıkan tarihi Frigya yerleşimi.",
+  "genel_bakis": "Afyonkarahisar il merkezinin güneyinde yer alan Şuhut, tarih boyunca Synnada antik kenti adıyla Frigya Salutaris bölgesine başkentlik yapmış köklü bir geçmişe sahiptir. Verimli alüvyon ovası, su kaynakları ve stratejik konumu sayesinde antik çağlardan Roma, Bizans, Selçuklu ve Osmanlı dönemlerine uzanan kesintisiz bir yerleşim dokusu barındırır. İlçe sınırları, Milli Mücadele sürecinde kritik askeri hamlelere ve tarihi anlara sahne olmuş zengin bir kültürel mirasa ev sahipliği yapar.\n\nCumhuriyet tarihimizin dönüm noktalarından biri olan Büyük Taarruz öncesinde Atatürk ve silah arkadaşlarının karargâh kurduğu Şuhut, günümüzde bu tarihi tanıklığı koruyan müzesi, höyükleri, Roma döneminden kalan mermer lahitleri ve geleneksel fırın kültürüyle şekillenen tescilli keşkeğiyle tanınır. Tarım ve hayvancılığın merkezde yer aldığı ilçe, sade kırsal mimarisi ve dingin atmosferiyle kültür turlarının önemli duraklarındandır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şuhut Atatürk Evi (Hacı Veli Konağı)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Büyük Taarruz öncesinde 24-25 Ağustos 1922 gecelerinde Mustafa Kemal Paşa ve komuta kademesine karargâh olarak hizmet veren tarihi konak, dönemin eşyaları ve askeri planlarıyla müze olarak korunmaktadır.",
+      "gorsel_arama_terimi": "Şuhut Atatürk Evi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Synnada Antik Kenti Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Roma döneminde mermer ticareti ve adli merkez kimliğiyle öne çıkan tarihi Synnada kentine ait mimari bloklar, lahit parçaları ve yazıtlar ilçe merkezinde ve çevre köylerde gözlemlenebilmektedir.",
+      "gorsel_arama_terimi": "Synnada antik kenti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Binatepeler Höyüğü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şuhut Ovası'nda yer alan ve Erken Tunç Çağı'ndan Demir Çağı'na kadar uzanan katmanlarıyla bölgenin en eski yerleşim izlerini barındıran arkeolojik tescilli sit alanıdır.",
+      "gorsel_arama_terimi": "Şuhut Binatepeler",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şuhut Keşkeği",
+      "aciklama": "Coğrafi işaret tescilli Şuhut keşkeği, aşurelik buğday, nohut ve dana eti liflerinin toprak çömleklerde geleneksel mahalle fırınlarında gece boyu pişirilip dövülmesiyle hazırlanır."
+    },
+    {
+      "ad": "Ağzıaçık",
+      "aciklama": "Haşhaş ezmesi ve dana kıymalı iç harç ile hazırlanan, fırında çıtır kıvama gelene kadar pişirilen geleneksel bir börek çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, ova yürüyüşleri ve açık hava tarihi mekanlarını ziyaret etmek için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Afyonkarahisar il merkezine yaklaşık 29 kilometre mesafede bulunan ilçeye il merkezinden karayolu ile düzenli minibüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede her cuma kurulan semt pazarında yerel üreticilerin sunduğu kuru bakliyatlar, patates çeşitleri ve haşhaş ürünleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Şuhut Atatürk Evi",
+    "Şuhut Zafer Yolu"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "il_slug": "afyonkarahisar",
+  "il_qid": "Q45220",
+  "bolge": "Ege",
+  "kapak_baslik": "Karahisar Kalesinden Frig Vadisine Tarihin Kavşağı",
+  "kapak_alt_baslik": "Anadolu'nun kadim yollarının kesiştiği, mermer ocakları ve ahşap direkli mabetlerle bezeli köklü miras.",
+  "kapak_gorsel_sorgulari": [
+    "Afyonkarahisar Ulu Camii ahşap sütunlar",
+    "Karahisar Kalesi genel görünüm",
+    "Ayazini Kaya Kiliseleri Frig Vadisi",
+    "Kocatepe Anıtı Afyonkarahisar"
+  ],
+  "editoryal_giris": "Anadolu yarımadasının batıya uzanan kadim yollarının düğüm noktasında yer alan Afyonkarahisar, sarp volkanik bir kaya kütlesi üzerine kurulu heybetli kalesiyle binlerce yıllık bir tarihe tanıklık eder. Friglerden Romalılara, Selçuklulardan Osmanlılara uzanan bu derin geçmiş, kentin sokaklarında yükselen ahşap konaklar, anıtsal camiler ve kayalara oyulmuş kült alanlarıyla somutlaşır. UNESCO Dünya Mirası Listesi'nde yer alan Ulu Camii'nin zarif ahşap hipostil mimarisi, Anadolu Selçuklu ahşap işçiliğinin ulaştığı teknik ve sanatsal zirveyi günümüze taşır.\n\nİlin kuzey ve doğu hatlarına yayılan dağlık Frigya coğrafyası, tüf kayalara oyulmuş anıt mezarlar, kiliseler ve açık hava tapınaklarıyla adeta yaşayan bir açık hava müzesi niteliğindedir. Şifalı jeotermal kaynakların oluşturduğu termal zenginlik, zengin mermer damarları ve bereketli ovalar, kentin kadim kimliğini tamamlayan temel unsurlardır. Millî Mücadele'nin dönüm noktası Kocatepe'den yükselen bağımsızlık ruhu ise Afyonkarahisar'ı yalnızca bir kavşak noktası değil, aynı zamanda hafıza mekanı kılar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Ege ile İç Anadolu eşiğinde yer alan ilde sert karasal iklim egemendir; kışlar soğuk ve kar yağışlı, yazlar kurak geçer.",
+    "en_iyi_mevsim": "İlkbahar sonu ve sonbahar ayları kültür gezileri ve vadi yürüyüşleri için en elverişli dönemdir.",
+    "ulasim_mantigi": "İzmir, Ankara, İstanbul ve Antalya kara yollarının kesişim noktasında bulunan kente demir yolu ve kara yoluyla kolayca ulaşılır.",
+    "one_cikan_kimlik": [
+      "Frigya Kaya Yerleşimleri",
+      "Selçuklu Ahşap Mimarisi",
+      "Termal Kaynaklar",
+      "Mermer Havzası",
+      "Kocatepe Tarihi Mirası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Selçuklu Ahşap Mirası",
+      "duraklar": [
+        "Afyonkarahisar Ulu Camii",
+        "Karahisar Kalesi Etekleri",
+        "Gedik Ahmet Paşa Külliyesi",
+        "Sultan Dîvânî Mevlevîhâne Müzesi"
+      ],
+      "aciklama": "Günün ilk durağında kırk ahşap direği ve oymalı kirişleriyle UNESCO Mirası Ulu Camii incelenir. Ardından geleneksel konakların sıralandığı kale etekleri ve Selçuklu-Osmanlı külliyeleri ziyaret edilerek kentin manevi ve mimari mirası keşfedilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Dağlık Frigya ve Kaya Kiliseleri",
+      "duraklar": [
+        "Ayazini Kaya Kiliseleri",
+        "Avdalaz Kalesi",
+        "Aslantaş ve Yılantaş",
+        "İscehisar Peribacaları"
+      ],
+      "aciklama": "Kuzeye uzanan rotada volkanik tüf kayaların binlerce yıl boyunca oyulmasıyla meydana getirilen Frig anıtları, şapeller, mezar odaları ve peri bacaları yerinde incelenir. Tarih öncesi dönemin izleri adım adım takip edilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kocatepe ve Doğal Havzalar",
+      "duraklar": [
+        "Kocatepe Anıtı",
+        "Başkomutan Tarihi Millî Parkı",
+        "Eber Gölü",
+        "Akdağ Tabiat Parkı"
+      ],
+      "aciklama": "Büyük Taarruz'un sevk ve idare edildiği Kocatepe Anıtı ile başlayan güzergâh, sazlık adacıklarıyla sulak alan ekosistemini barındıran Eber Gölü ve kanyonları, yaban hayatıyla öne çıkan Akdağ Tabiat Parkı ile tamamlanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Afyon Sucuğu",
+      "aciklama": "Bölgeye özgü baharat karışımları ve geleneksel dinlendirme yöntemleriyle üretilen coğrafi işaretli kurutulmuş et ürünü."
+    },
+    {
+      "ad": "Manda Kaymağı",
+      "aciklama": "Bölgedeki sulak alanlarda yetiştirilen mandaların sütünden geleneksel usulle elde edilen kıvamlı ve lezzetli kaymak."
+    },
+    {
+      "ad": "Kaymaklı Ekmek Kadayıfı",
+      "aciklama": "Şerbetle pişirilen özel kadayıf hamurunun üzerine taze manda kaymağı eklenerek sunulan yöresel tatlı."
+    },
+    {
+      "ad": "Haşhaşlı Bükme",
+      "aciklama": "İnce açılmış mayalı hamur katlarının arasına dövülmüş haşhaş ezmesi sürülerek hazırlanan çıtır hamur işi."
+    },
+    {
+      "ad": "Afyon Keşkeği",
+      "aciklama": "Döğme buğday ve etin toprak çömleklerde uzun süre fırınlanıp dövülerek sakız kıvamına getirilmesiyle yapılan geleneksel yemek."
+    },
+    {
+      "ad": "Sakala Çarpan Çorbası",
+      "aciklama": "Yeşil mercimek ve ev yapımı eriştenin tereyağlı nane sosu eşliğinde pişirilmesiyle hazırlanan doyurucu çorba."
+    }
+  ],
+  "editoryal_not": "Afyonkarahisar gezinizde Frig Vadisi yürüyüşleri için bilek destekli sağlam ayakkabılar tercih edilmelidir. Ulu Camii'nin tavan işçiliğini ayrıntılı incelemek için sabah saatlerindeki doğal ışık ortamı değerlendirilebilir."
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Hocalar",
+  "ilce_slug": "hocalar",
+  "ilce_qid": "Q116633372",
+  "spot": "Ahır Dağı'nın eteklerinde geleneksel tarım dokusunu koruyan Hocalar, kanyonları, yayla düzlükleri ve derin vadileriyle keşfedilmeyi bekleyen sakin bir kırsal rotadır.",
+  "genel_bakis": "Afyonkarahisar'ın güneybatısında yer alan Hocalar, Ahır Dağı silsilesinin güney yamaçlarına kurulu dağlık ve engebeli bir topoğrafyaya sahiptir. Tarih boyunca Frigya, Roma ve Selçuklu hâkimiyetine giren bölge, derin kanyonları, meşe ormanları ve tarımsal vadileriyle geleneksel İç Ege yayla yaşamını kesintisiz biçimde sürdürmektedir. İlçe merkezinde yerleşik sakin yaşam tarzı, geçmişten gelen el sanatları ve dokuma kültürüyle harmanlanmıştır.\n\nİlçenin doğal coğrafyası, özellikle kanyon geçişleri ve dere yataklarıyla doğa yürüyüşü meraklıları için zengin güzergâhlar sunar. Çeçtepe Tümülüsü gibi antik yerleşim izleri ve yayla alanları, bozulmamış kırsal doku eşliğinde tarihin sessiz tanıklığını günümüze aktarır. Hocalar, şehir kalabalığından uzak, sakin doğası ve zengin kültürel gelenekleriyle bölgenin özgün duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çeçtepe Tümülüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe sınırları içerisinde yükselen Çeçtepe Tümülüsü, Helenistik ve Roma dönemlerine tarihlenen anıtsal mezar yapısıyla bölgenin kadim yerleşim tarihine ışık tutmaktadır.",
+      "gorsel_arama_terimi": "Çeçtepe Tümülüsü Afyonkarahisar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ahır Dağı Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Hocalar ilçe coğrafyasını çevreleyen Ahır Dağı yaylaları, meşe ve çam ormanlarıyla kaplı zengin florası ve temiz havasıyla doğa yürüyüşü rotalarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Ahır Dağı Afyonkarahisar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeşilhisar Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe coğrafyasındaki derin kaya yarıkları ve sarp vadi yamaçlarından oluşan kanyon, bozulmamış yaban hayatı ve etkileyici jeolojik katmanlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Yeşilhisar Kanyonu Hocalar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Haşhaşlı Katmer",
+      "aciklama": "Yörede yetiştirilen haşhaş tohumlarının ezilmesiyle hazırlanan iç harcın ince yufkalar arasına sürülüp sac üzerinde pişirildiği geleneksel hamur işidir."
+    },
+    {
+      "ad": "Hocalar Tarhanası",
+      "aciklama": "Süzme yoğurt, buğday unu ve yöresel baharatların harmanlanarak güneşte kurutulmasıyla elde edilen besleyici bir kışlık çorba aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık arazide yürüyüş ve doğa keşifleri için en elverişli zaman mayıs ile ekim ayları arasındaki dönemdir.",
+    "ulasim_notu": "Afyonkarahisar il merkezine yaklaşık yüz kilometre mesafede olup Sandıklı üzerinden kara yolu bağlantısıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yörede kadınların tezgâhlarda dokuduğu geleneksel kilim ve çul motifleri, İç Ege Yörük kültürünün incelikli sembollerini taşır."
+  },
+  "gorsel_arama_terimleri": [
+    "Hocalar Afyonkarahisar",
+    "Ahır Dağı Afyonkarahisar",
+    "Çeçtepe Afyonkarahisar"
+  ]
+}

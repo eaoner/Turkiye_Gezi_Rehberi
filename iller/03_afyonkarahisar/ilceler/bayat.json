@@ -1,0 +1,52 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Bayat",
+  "ilce_slug": "bayat",
+  "ilce_qid": "Q1910298",
+  "spot": "Kök boyalı geleneksel Bayat kilimleri, Köroğlu Beli geçidi ve Asar Kalesi kalıntılarıyla Yukarı Sakarya havzasının kadim yerleşimi.",
+  "genel_bakis": "Afyonkarahisar'ın kuzeydoğusunda, İç Anadolu ile Ege sınırında yer alan Bayat, adını Oğuzların Bozok koluna bağlı Bayat boyundan alır. Tarih boyunca doğu-batı kervan yollarının ve stratejik geçiş noktalarının kavşağında bulunan ilçe, Frig, Roma, Selçuklu ve Osmanlı dönemlerine tanıklık etmiştir. Yüksek rakımlı yaylaları, meşe ve ardıç topluluklarıyla çevrili engebeli coğrafyası, yerleşimin kendine has geleneksel üretim biçimlerini korumasına zemin hazırlamıştır.\n\nİlçenin kültürel kimliğinin en belirgin unsuru, kök boyalı yün ipliklerle dokunan tescilli Bayat kilimleridir. Doğal bitki köklerinden elde edilen renklerle ve asırlık motiflerle şekillenen bu dokuma geleneği, yörenin zanaat mirasını günümüze taşır. İlçe sınırlarında yer alan Asar Kalesi ve antik kaya yerleşimleri ise bölgenin binlerce yıllık kadim geçmişine ışık tutmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bayat Asar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim yüksek bir tepe üzerinde konumlanan savunma yapısıdır. Antik çağlardan itibaren gözetleme ve sığınma amacıyla kullanılan kalede sarnıç izleri ve kayaya oyulmuş basamaklar görülebilir.",
+      "gorsel_arama_terimi": "Bayat Asar Kalesi Afyonkarahisar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bayat Kilimi Dokuma Atölyeleri",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Tamamen yün iplik ve doğal kök boyalar kullanılarak tezgâhlarda dokunan coğrafi işaretli Bayat kilimlerinin geleneksel motiflerle üretildiği ve sergilendiği zanaat alanıdır.",
+      "gorsel_arama_terimi": "Bayat kilimi dokuma Afyonkarahisar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Köroğlu Beli ve Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Afyonkarahisar ile Ankara yolu üzerindeki doğal geçit noktasında yer alır. Köroğlu efsanelerine konu olan kayalık geçit, sarp topoğrafyası ve kaya mezarı kalıntılarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Köroğlu Beli Bayat Afyonkarahisar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bayat Katmeri",
+      "aciklama": "Haşhaş ezmesi ve tereyağı ile hazırlanan, sac üzerinde incecik açılarak kat kat pişirilen geleneksel hamur işi."
+    },
+    {
+      "ad": "Haşhaşlı Bükme",
+      "aciklama": "İç harcında mercimek ve kavrulmuş haşhaş ezmesi kullanılan, kıyır dokulu meşhur fırın böreği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, yayla havasının ılıman olduğu ve çevre yürüyüşlerinin rahatlıkla yapılabildiği en uygun dönemdir.",
+    "ulasim_notu": "Afyonkarahisar-Ankara karayolu üzerinden kolayca ulaşılabilen ilçeye, il merkezinden düzenli çalışan minibüslerle yaklaşık 45 dakikada varılabilir.",
+    "kulturel_ipucu": "Dokuma tezgâhlarında kullanılan kök boya reçeteleri ve geometrik motiflerin taşıdığı sembolik anlamlar hakkında ustalarından bilgi alınabilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bayat Afyonkarahisar Asar Kalesi",
+    "Bayat kilimi tezgahi Afyonkarahisar",
+    "Köroğlu Beli Afyonkarahisar"
+  ]
+}

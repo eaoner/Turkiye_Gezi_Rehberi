@@ -1,0 +1,56 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Dazkırı",
+  "ilce_slug": "dazkiri",
+  "ilce_qid": "Q116609269",
+  "spot": "Ege ve İç Anadolu geçiş kuşağında yer alan Dazkırı, geleneksel ipek halı dokuma kültürü ve Acıgöl kıyısındaki sulak alan ekosistemiyle öne çıkar.",
+  "genel_bakis": "Afyonkarahisar'ın güneybatı sınırında konumlanan Dazkırı, Ege Bölgesi ile İç Anadolu arasındaki coğrafi ve kültürel kavşak noktalarından biridir. İlçe, geniş tarım arazileri, tuzcul göl kıyıları ve köklü dokumacılık geçmişiyle kendine has bir kimlik barındırır. Tarih boyunca önemli ticaret ve kervan güzergahları üzerinde yer alan yerleşim, sakin kırsal yapısını ve el emeğine dayalı üretim geleneklerini korumayı başarmıştır.\n\nİlçenin en belirgin kültürel mirası, kuşaktan kuşağa aktarılan geleneksel ipek ve yün halı dokumacılığıdır. Yörenin doğal peyzajını ise güney sınırını kaplayan ve sodyum sülfat potansiyeliyle bilinen tektonik kökenli Acıgöl belirler. Göl havzası, özellikle göçmen kuş türleri için barınma alanı oluştururken zengin bozkır florası da ilçenin biyolojik çeşitliliğini destekler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Acıgöl Kuş Cenneti ve Sulak Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dazkırı sınırları boyunca uzanan Acıgöl, yüksek tuz ve mineral oranıyla özgün bir tektonik göldür. Flamingo ve turna başta olmak üzere pek çok su kuşu türünün üreme ve göç dönemlerinde mola verdiği alan, ekolojik fotoğrafçılık ve doğa gözlemi için önemli bir duraktır.",
+      "gorsel_arama_terimi": "Acıgöl Afyonkarahisar flamingo",
+      "wikidata_qid": "Q2346766"
+    },
+    {
+      "ad": "Dazkırı Halı Dokuma Atölyeleri",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçenin simgesi haline gelen saf ipek ve yün halıların tezgahlarda dokunduğu üretim alanlarıdır. İlmek sıklığı, motif zenginliği ve kök boya kullanımıyla bilinen geleneksel dokuma kültürü burada somut bir zanaat mirası olarak sürdürülür.",
+      "gorsel_arama_terimi": "Dazkırı halısı tezgâh",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarıkavak Değirmenözü Şelalesi ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeye bağlı Sarıkavak Köyü mevkisinde yer alan doğal su kaynağı ve şelale alanı, çevresindeki ağaçlık dokuyla bozkırın ortasında serin bir vaha sunar. Doğal yürüyüş rotaları ve dinlenme noktaları barındıran saha yöre halkının başlıca tabiat duraklarındandır.",
+      "gorsel_arama_terimi": "Dazkırı Sarıkavak Şelalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dazkırı Haşhaşlı Katmeri",
+      "aciklama": "İnce açılan yufkaların dövülmüş yerli sarı haşhaş ezmesi ile yağlanıp katlanarak sac üzerinde pişirildiği geleneksel bir hamur işidir."
+    },
+    {
+      "ad": "Karakovan Çam Balı",
+      "aciklama": "İlçenin dağlık ve ormanlık köylerinde geleneksel yöntemlerle kovanlarda üretilen, yöre florasının aromasını taşıyan doğal bal türüdür."
+    },
+    {
+      "ad": "Dazkırı Tarhana Çorbası",
+      "aciklama": "Yöreye özgü domates, biber, nane ve süzme yoğurt mayalanmasıyla hazırlanan, kış aylarında sıkça tüketilen besleyici geleneksel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Acıgöl'deki kuş varlığını gözlemlemek ve doğa yürüyüşleri yapmak için nisan, mayıs ile eylül, ekim ayları en elverişli dönemdir.",
+    "ulasim_notu": "İlçe, Afyonkarahisar-Denizli devlet kara yolu üzerinde yer alır; hem kara yolu hem de demir yolu bağlantısıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Halı tezgahlarında kullanılan geleneksel bitkisel kök boya teknikleri ve tezgâh ritimleri hakkında yerel dokumacılardan bilgi edinilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Acıgöl Afyonkarahisar",
+    "Dazkırı ipek halı",
+    "Sarıkavak Dazkırı"
+  ]
+}

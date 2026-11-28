@@ -1,0 +1,55 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Evciler",
+  "ilce_slug": "evciler",
+  "ilce_qid": "Q2716780",
+  "spot": "Büyük Menderes Havzası'nın doğu ucunda yer alan Evciler, verimli tarım arazileri, köklü dokuma geleneği ve sakin kırsal yaşamıyla öne çıkar.",
+  "genel_bakis": "Afyonkarahisar il merkezinin güneybatısında, Denizli sınırına komşu bir konumda bulunan Evciler, Ege Bölgesi ile İç Anadolu Bölgesi arasındaki geçiş kuşağında uzanır. Düz ve verimli bir ova tabanında yer alan ilçe, tarih boyunca tarımsal üretimi ve bereketli su kaynaklarıyla kırsal yerleşimlere ev sahipliği yapmıştır. Çevresindeki sulak alanlar ve Büyük Menderes Havzası'nın başlangıç kolları, yörenin karakteristik doğa yapısını şekillendirir.\n\nİlçede geleneksel köy hayatı, tarımsal üretim ve el dokumacılığı kültürel kimliğin merkezinde yer alır. Özellikle el tezgâhlarında üretilen kilimler, köklü bir zanaat mirasını temsil eder. Çevresindeki düzlükler, mevsimlik tarım desenleri ve kırsal mimari örnekleri, Ege içlerinin dingin atmosferini yansıtan sakin bir ziyaret rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Evciler İlçe Meydanı ve Tarihi Doku",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin merkezini oluşturan meydan ve çevresi, geleneksel kahvehaneleri, yöresel esnaf dükkanları ve sakin gündelik temposuyla İç Ege kırsal yaşamının tipik dokusunu yansıtır.",
+      "gorsel_arama_terimi": "Evciler Afyonkarahisar meydan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Evciler Ovası Tarımsal Peyzajı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Büyük Menderes Nehri'nin yukarı havzasında uzanan verimli ova, mevsimlere göre değişen tarla desenleri, sulama kanalları ve geniş ufuk çizgisiyle huzurlu bir kırsal seyir güzergahı sunar.",
+      "gorsel_arama_terimi": "Evciler Afyonkarahisar ova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kocagöl ve Sulak Alan Çevresi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırları yakınındaki sulak çayırlar ve gölet çevreleri, göç dönemlerinde su kuşlarına barınak sağlayan doğal yapısıyla sakin bir doğa gözlem alanıdır.",
+      "gorsel_arama_terimi": "Evciler sulak alan Afyonkarahisar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Haşhaşlı Bükme",
+      "aciklama": "Yöreye özgü sarı haşhaş ezmesi ile kat kat açılan ve taş fırınlarda pişirilen gevrek bir hamur işi türüdür."
+    },
+    {
+      "ad": "Evciler Tarhanası",
+      "aciklama": "Yaz aylarında yoğurt, domates, biber ve un ile yoğrularak güneşte kurutulan geleneksel kışlık çorba harcıdır."
+    },
+    {
+      "ad": "Keşkek",
+      "aciklama": "Dövülmüş buğday ve etin bakır kazanlarda uzun süre kaynatılarak lif lif özleşene dek tokmakla dövülmesiyle hazırlanır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Ovanın yeşillendiği ve hava sıcaklıklarının ılıman seyrettiği nisan-haziran ile eylül ayları ziyaret için en elverişli dönemlerdir.",
+    "ulasim_notu": "Dinar-Denizli karayolu güzergahından ayrılan asfalt bağlantı yolu ile özel araç veya düzenli çalışan ilçe minibüsleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Haftalık köy pazarının kurulduğu günlerde yerel üreticilerin taze ürünlerini ve geleneksel ev yapımı kışlık hazırlıklarını inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Evciler Afyonkarahisar",
+    "Evciler ovası Afyonkarahisar"
+  ]
+}

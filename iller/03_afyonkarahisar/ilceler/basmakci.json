@@ -1,0 +1,52 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Başmakçı",
+  "ilce_slug": "basmakci",
+  "ilce_qid": "Q116548197",
+  "spot": "Göller Yöresi ile İç Batı Anadolu geçişinde yer alan Başmakçı, Acıgöl kıyısındaki sulak alan ekosistemi ve köklü yumurta üretimi kültürüyle öne çıkan sakin bir yerleşimdir.",
+  "genel_bakis": "Afyonkarahisar'ın güneybatı ucunda, Denizli sınırına komşu konumda bulunan Başmakçı, tarihi boyunca konargöçer Türkmen aşiretlerinin yerleşim sahası olmuştur. İlçenin adı, geleneksel deri işlemeciliği ve ayakkabı üretimiyle uğraşan Türkmen oymaklarının zanaat mirasından gelmektedir. Verimli tarım arazileri ve geniş düzlükleriyle ilçe, modern dönemde Türkiye'nin önemli yumurta borsalarından biri konumuna erişmiştir.\n\nİlçenin doğal omurgasını güneybatısında uzanan tektonik kökenli Acıgöl oluşturur. Yüksek sodyum sülfat konsantrasyonuna sahip bu tuzlu su ekosistemi, flamingolar başta olmak üzere göçmen su kuşlarının uğrak noktasıdır. Bozkır düzlükleri, geleneksel köy mimarisi ve kırsal üretim alışkanlıkları, ilçeyi dingin bir rota durak noktası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Acıgöl ve Sulak Alan Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Başmakçı ile Denizli arasında uzanan kapalı havza gölü, yüksek tuzluluk oranı ve çevresindeki çamur düzlükleriyle göçmen su kuşlarına barınma alanı sağlar. Özellikle allı turna olarak bilinen flamingo sürüleri dönemsel olarak burada izlenebilir.",
+      "gorsel_arama_terimi": "Acigol flamingo Afyonkarahisar",
+      "wikidata_qid": "Q2120718"
+    },
+    {
+      "ad": "Başmakçı Tarihi Çarşı Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan yapı, kesme ve moloz taş işçiliği ile ahşap tavan düzenlemesini yansıtan geleneksel mimari ögelere sahiptir. Yerel ibadet ve toplanma kültürünün merkez noktasıdır.",
+      "gorsel_arama_terimi": "Basmakci camii Afyon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akkeçili ve Kırsal Yerleşimler Çevresi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel kerpiç ve taş mimarinin izlerini barındıran kırsal yerleşimler, tarımsal üretim döngüsü ve sade köy yaşantısını yakından gözlemleme olanağı sunar.",
+      "gorsel_arama_terimi": "Basmakci koy mimarisi Afyon",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Başmakçı Kırsal Hamur İşleri ve Haşhaşlı Katmer",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, yörede yetiştirilen haşhaş ezmesi ile hazırlanan kat kat gevrek hamur işidir."
+    },
+    {
+      "ad": "Yöresel Tarhana Çorbası",
+      "aciklama": "Bölgeye özgü süzme yoğurt, domates ve kırmızı biber harmanıyla mayalanıp güneşte kurutulan geleneksel kışlık çorbalıktır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kuş gözlemi ve ılıman hava şartları için nisan-mayıs ile eylül-ekim ayları tercih edilmelidir.",
+    "ulasim_notu": "Dinar üzerinden kara yolu bağlantısı sağlanır; Denizli ve Burdur sınırına yakın konumu sayesinde çevre ilçelerden kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Haftalık kurulan ilçe pazarında yerel üreticilerin sunduğu taze kırsal ürünleri inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Acigol Afyonkarahisar",
+    "Acigol flamingo",
+    "Basmakci Afyon"
+  ]
+}

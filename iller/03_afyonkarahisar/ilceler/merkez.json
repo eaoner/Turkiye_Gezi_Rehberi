@@ -1,0 +1,68 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Afyonkarahisar (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q1911729",
+  "spot": "Volkanik bir kaya kütlesi üzerine kurulu kadim kalesi, Selçuklu ahşap işçiliğinin anıtsal örneği Ulu Camii ve köklü Mevlevi geleneğiyle Afyonkarahisar Merkez, Anadolu'nun tarih ve lezzet kavşağıdır.",
+  "genel_bakis": "Afyonkarahisar Merkez, Anadolu iç batı platosunda jeopolitik ve ticari yolların kesişim noktasında yer alır. Şehrin siluetine damga vuran dik volkanik kaya kütlesi üzerindeki Karahisar Kalesi, Hitit devrinden bu yana kesintisiz bir savunma ve yerleşim odağı oluşturmuştur. Kale eteklerine yayılan tarihi mahalleler, Selçuklu ve Osmanlı dönemlerine ait anıtsal camiler, medreseler ve geleneksel sivil mimari örnekleriyle bezeli sokak dokusunu günümüze taşır.\n\nKentin kültürel kimliği, Konya'dan sonraki en önemli Mevlevilik merkezlerinden biri sayılan dergah geleneği ve zengin mutfak kültürüyle pekişir. UNESCO Dünya Mirası Listesi'nde yer alan ahşap direkli Ulu Camii'nin yanı sıra Gedik Ahmet Paşa Külliyesi gibi anıtsal yapılar, merkezin manevi ve mimari derinliğini yansıtır. Coğrafi işaretli zengin gastronomisi ve termal kaynaklarıyla Afyonkarahisar, geçmişin izlerini canlı tutan dinamik bir merkezdir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Afyonkarahisar Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyıl Selçuklu dönemine ait yapı, kırk ahşap direk üzerine oturan tavanı ve ince mukarnaslı ahşap sütun başlıklarıyla Anadolu ahşap hipostil cami mimarisinin en yetkin temsilcilerindendir.",
+      "gorsel_arama_terimi": "Afyonkarahisar Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karahisar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şehir merkezinde yükselen 226 metre yüksekliğindeki dik volkanik trakit kayalığı üzerinde yer alan kale, Hititler devrinde inşa edilmiş olup sarnıçları ve zirvedeki tarihi kalıntılarıyla kentin simgesidir.",
+      "gorsel_arama_terimi": "Afyonkarahisar Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gedik Ahmet Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1472 yılında Sadrazam Gedik Ahmet Paşa tarafından yaptırılan İmaret Külliyesi'nin ana yapısıdır. Ters T planlı Osmanlı erken dönem mimarisini, yivli minaresini ve taş işçiliğini barındırır.",
+      "gorsel_arama_terimi": "Gedik Ahmet Paşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sultan Dîvânî Mevlevîhâne Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "13. yüzyılda kurulan ve Mevlevilik tarihinde çelebilik makamından sonra en mühim merkezlerden biri olan dergah, tarihi semahanesi, derviş hücreleri ve türbe bölümüyle hizmet vermektedir.",
+      "gorsel_arama_terimi": "Afyon Mevlevihanesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Afyon Sucuğu",
+      "aciklama": "Bölgeye özgü baharat karışımları ve geleneksel fermantasyon yöntemiyle üretilen, coğrafi işaret tescilli et ürünüdür."
+    },
+    {
+      "ad": "Manda Kaymağı ve Kaymaklı Ekmek Kadayıfı",
+      "aciklama": "Manda sütünden geleneksel yöntemlerle elde edilen yoğun kıvamlı kaymak ile şerbetli ekmek kadayıfının birleşimidir."
+    },
+    {
+      "ad": "Haşhaşlı Bükme",
+      "aciklama": "İnce açılmış mayasız yufkaların ezilmiş haşhaş ve mercimek harcıyla kat kat sarılmasıyla pişirilen çıtır hamur işidir."
+    },
+    {
+      "ad": "Afyon Keşkeği",
+      "aciklama": "Aşurelik buğday ile lif lif ayrılmış dana veya koyun etinin çömleklerde uzun süre fırınlanıp dövülmesiyle hazırlanır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ve sonbahar (eylül-ekim) dönemi, yürüyüş ve kale tırmanışı için elverişli serin havayı sunar.",
+    "ulasim_notu": "Ankara, İzmir ve İstanbul kara yollarının kavşağında yer alan merkeze demir yolu ve kara yolu hatlarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Tarihi konakların çevrelediği bedesten ve çarşı bölgesinde haşhaş ezmesi ile geleneksel lokum yapımını inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Afyonkarahisar Ulu Camii",
+    "Afyonkarahisar Kalesi",
+    "Gedik Ahmet Paşa Camii",
+    "Afyon Mevlevihanesi"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Sinanpaşa",
+  "ilce_slug": "sinanpasa",
+  "ilce_qid": "Q116634390",
+  "spot": "Tarihi Sincanlı Ovası üzerine kurulan Sinanpaşa, Osmanlı menzil külliyeleri, Frig yerleşim izleri ve zengin yayla kültürüyle öne çıkar.",
+  "genel_bakis": "Eski adıyla Sincanlı olarak bilinen Sinanpaşa, İç Anadolu ile Ege Bölgesi arasındaki doğal geçiş kuşağında, geniş bir ova tabanında yer alır. İlçe tarihi, antik dönem Frig yerleşimlerinden Selçuklu ve Osmanlı menzil teşkilatına uzanan geniş bir zaman dilimini kapsar. Özellikle 16. yüzyılda inşa edilen Osmanlı vakıf eserleri, bölgenin ticaret ve ordu güzergâhları üzerindeki stratejik konumunu pekiştirmiştir.\n\nAhır Dağları eteklerinde yer alan yaylaları, göletleri ve tarıma elverişli geniş arazileri ilçenin karakteristik coğrafi yapısını oluşturur. Kurtuluş Savaşı döneminde Başkomutan Meydan Muharebesi'nin önemli askeri intikal ve ikmal hatlarına tanıklık eden Sinanpaşa, geleneksel Anadolu kasaba kimliğini, el dokumalarını ve köklü mutfak kültürünü günümüzde de sürdürmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sinan Paşa Külliyesi ve Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sadrazam Sinan Paşa tarafından 1525 yılında yaptırılan külliye; cami, medrese ve imaret bölümlerinden meydana gelen klasik Osmanlı menzil yapısıdır. Kesme taş işçiliği ve dönemin mimari oranlarını yansıtan kubbeli örtüsüyle ilçenin en önemli anıtsal mirasıdır.",
+      "gorsel_arama_terimi": "Sinanpasa Sinan Pasa Camii Afyonkarahisar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Boyalı Köyü Kaya Yerleşimi ve Kiliseleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırları içindeki volkanik tüf kayalıklara oyulmuş olan yerleşim alanı, Frig ve Bizans dönemlerine tarihlenen kaya odaları, sığınaklar ve tonozlu şapel kalıntıları barındırır.",
+      "gorsel_arama_terimi": "Sinanpasa Boyali Koyu Kaya Kilisesi Afyon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kureyşibaba Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kureyşler köyü yakınlarında bir tepe üzerinde konumlanan türbe, Selçuklu devri dervişlerinden Kureyş Baba adına inşa edilmiştir. Yığma taş mimarisi ve çevreleyen asırlık ardıç ağaçlarıyla korunan tarihi bir anıt mevkidir.",
+      "gorsel_arama_terimi": "Kureysibaba Turbesi Sinanpasa Afyon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Taşoluk Yaylası ve Göleti",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Ahır Dağı eteklerinde çam ormanlarıyla çevrili olan yayla ve su bendi alanı, dağ yürüyüş rotaları, açık hava fotoğrafçılığı ve temiz hava molaları için ideal bir doğal duraktır.",
+      "gorsel_arama_terimi": "Tasoluk Yaylasi Sinanpasa Afyonkarahisar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sinanpaşa Haşhaşlı Katmeri",
+      "aciklama": "Yöreye özgü sarı haşhaş ezmesi ile ince açılmış yufkaların sac üzerinde odun ateşinde pişirilmesiyle yapılan gevrek hamur işidir."
+    },
+    {
+      "ad": "Göce Tarhanası",
+      "aciklama": "Sinanpaşa köylerinde buğday yarması (göce) ve süzme yoğurt mayalanarak güneşte kurutulan, nane ve tereyağı ilavesiyle kaynatılan geleneksel çorbadır."
+    },
+    {
+      "ad": "Sincanlı Bükmesi",
+      "aciklama": "Haşlanmış mercimek veya patates harcıyla doldurulan, haşhaş yağıyla kat kat açılan fırınlanmış börektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; yaylaların yeşerdiği ve ova sıcaklığının yürüyüşe imkân tanıdığı dönemlerdir.",
+    "ulasim_notu": "Afyonkarahisar il merkezine yaklaşık 33 kilometre mesafede bulunan ilçeye D300 kara yolu üzerinden toplu taşıma veya özel araçla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Tarihi menzil külliyesini incelerken çevredeki geleneksel dokuma motiflerini ve pazar günleri kurulan yerel üretici tezgâhlarını gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Sinan Pasa Camii Sinanpasa Afyon",
+    "Sinanpasa Boyali Koyu Kaya Kilisesi",
+    "Tasoluk Goleti Sinanpasa",
+    "Sinanpasa ovasi Afyonkarahisar"
+  ]
+}

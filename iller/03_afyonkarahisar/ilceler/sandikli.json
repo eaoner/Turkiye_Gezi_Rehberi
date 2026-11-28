@@ -1,0 +1,63 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Sandıklı",
+  "ilce_slug": "sandikli",
+  "ilce_qid": "Q2423834",
+  "spot": "Şifalı jeotermal kaynakları, köklü leblebicilik geleneği ve Akdağ'ın zengin yaban hayatıyla öne çıkan Sandıklı, Ege ile İç Anadolu kavşağında dingin bir duraktır.",
+  "genel_bakis": "Sandıklı, Afyonkarahisar havzasının güneybatısında, zengin jeotermal kaynakları ve verimli tarım arazileriyle şekillenen köklü bir yerleşimdir. Antik çağlardan bu yana termal sularıyla bilinen ilçe, Hüdai Kaplıcaları ve zengin mineralli çamur banyolarıyla Türkiye'nin önde gelen sağlık turizmi merkezleri arasında yer alır. Karasal iklim ile Ege geçiş ikliminin kesiştiği coğrafyası, ilçeye hem zengin bir biyolojik çeşitlilik hem de özgün bir tarımsal kimlik kazandırmıştır.\n\nİlçenin güneyini kuşatan Akdağ kütlesi, Tokalı Kanyonu ve yaylalarıyla doğaseverler için eşsiz yürüyüş rotaları sunarken, ilçe merkezi geleneksel zanaatların izlerini yaşatır. Özellikle asırlardır sürdürülen leblebi imalatı ve bakırcılık kültürü, Sandıklı çarşısının kimliğini belirleyen unsurlardandır. Anadolu Selçuklu ve Osmanlı dönemlerine uzanan tarihi dokusu, ilçeyi hem şifa arayanların hem de sakin rota meraklılarının uğrak noktası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hüdai Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek mineral değerine sahip suları ve geleneksel şifalı çamur banyolarıyla ünlü jeotermal sahadır. Antik dönemden bu yana kullanılan kaynaklar ilçenin kaplıca kültürünün merkezidir.",
+      "gorsel_arama_terimi": "Sandıklı Hüdai Kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akdağ Tabiat Parkı ve Tokalı Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızıl geyiklerin doğal yaşam alanı olan park; derin kanyon yarıkları, çam ormanları, yayla göletleri ve zengin yaban hayatıyla ilçenin en önemli doğa koruma bölgesidir.",
+      "gorsel_arama_terimi": "Akdağ Tabiat Parkı Sandıklı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sandıklı Kalesi ve Hisar Yerleşimi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Germiyanoğulları ve Selçuklu dönemlerinde onarım gören tarihi kale kalıntısı, ilçe merkezine hâkim bir tepede konumlanarak bölgenin savunma geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Sandıklı Kalesi Afyon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ulu Camii (Murad Camii)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "14. yüzyılın sonlarında Çelebi Murad döneminde inşa edilen yapı, klasik beylikler devri taş ve ahşap işçiliğinin Sandıklı'daki başlıca anıtsal temsilcisidir.",
+      "gorsel_arama_terimi": "Sandıklı Ulu Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sandıklı Leblebisi",
+      "aciklama": "Geleneksel ocaklarda nohutların özel tavlama ve kavurma süreçlerinden geçirilmesiyle üretilen, tazeliği ve gevreğiyle tanınan coğrafi tescilli lezzet."
+    },
+    {
+      "ad": "Haşhaşlı Katmer ve Bükme",
+      "aciklama": "Yörenin kaliteli haşhaş ezmesiyle ince açılan yufkaların fırınlanmasıyla hazırlanan çıtır hamur işleri."
+    },
+    {
+      "ad": "Patatesli Köy Ekmeği",
+      "aciklama": "Sandıklı'nın verimli topraklarında yetişen patateslerin un karışımına eklenmesiyle taş fırınlarda pişirilen, uzun süre tazeliğini koruyan ekmek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Termal kaynaklar için sonbahar ve kış ayları, Akdağ ve kanyon yürüyüşleri için ilkbahar ile yaz başı en elverişli dönemlerdir.",
+    "ulasim_notu": "Afyonkarahisar-Antalya kara yolu (D650) üzerinde yer alan ilçeye il merkezinden ve çevre illerden düzenli karayolu seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki tarihi leblebiciler arastasını gezerek geleneksel kavurma yöntemlerini yerinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Sandıklı Hüdai Kaplıcaları",
+    "Akdağ Tabiat Parkı Sandıklı",
+    "Sandıklı Kalesi Afyon"
+  ]
+}

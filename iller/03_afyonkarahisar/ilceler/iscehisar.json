@@ -1,0 +1,52 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "İscehisar",
+  "ilce_slug": "iscehisar",
+  "ilce_qid": "Q49110554",
+  "spot": "Antik Roma'dan günümüze uzanan beyaz mermer ocakları ve volkanik tüf oluşumlarıyla şekillenen İscehisar, Frig Vadisi'nin jeolojik mirasını barındırır.",
+  "genel_bakis": "Afyonkarahisar'ın kuzeydoğusunda konumlanan İscehisar, antik çağda Docimium adıyla anılan ve Roma İmparatorluğu'nun en prestijli yapılarında kullanılan menekşe damarlı beyaz mermerleriyle tanınır. Bölgedeki antik taş ocakları, Akdeniz havzası boyunca uzanan mimari anıtların hammaddesini sağlamış ve yerleşimin binlerce yıllık taş işçiliği geleneğini başlatmıştır. İç Anadolu ile Ege arasındaki geçiş coğrafyasında yer alan ilçe, bu köklü madencilik tarihinin yanı sıra Frig yerleşim izlerini ve jeolojik aşınma süreçlerini günümüze taşır.\n\nİlçenin doğal çehresini şekillendiren volkanik tüf araziler, Seydiler ve çevre köylerde belirginleşen peribacaları, kaya sığınakları ve antik yerleşim alanlarını ortaya çıkarmıştır. Rüzgâr ve su erozyonunun oluşturduğu jeolojik sütunlar, Friglerden Bizans dönemine uzanan süreçte oyularak şapel, barınak ve gözetleme noktası olarak değerlendirilmiştir. İscehisar, hem anıtsal taş ocakları hem de vadi tabanlarına yayılan kaya mimarisiyle açık hava müzesi niteliği sergiler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İscehisar Peribacaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Seydiler kasabası çevresinde yoğunlaşan volkanik tüf oluşumları, rüzgâr ve yağmur aşındırması sonucu sivri sütunlar ve şapkalı peribacaları biçimini almıştır. Bölgede doğal aşınmayla şekillenen bu jeolojik yapılar, tarih boyunca Frig ve Bizans toplulukları tarafından oyularak yaşam alanı, sığınak ve ibadet mekanı olarak kullanılmıştır.",
+      "gorsel_arama_terimi": "İscehisar Peribacaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dokimeion Antik Mermer Ocakları",
+      "kategori": "Antik Kent",
+      "aciklama": "Antik Docimium kenti sınırlarında yer alan Bacakale mevkisindeki ocaklar, Roma ve Bizans imparatorluklarının tapınak ve saraylarında kullanılan ünlü Synnadic mermerinin çıkarıldığı merkezdir. Menekşe damarlı beyaz mermerin ocak kesim basamakları ve taş çıkarma izleri sahada açıkça takip edilebilir.",
+      "gorsel_arama_terimi": "Dokimeion antik mermer ocakları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırkinler Kaya Yerleşimi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Seydiler civarında tüf kayaların dik yamaçlarına oyulmuş çok katlı kaya odaları, tonozlu mezar nişleri ve küçük şapellerden oluşan savunma amaçlı tarihi bir yerleşmedir. Bizans döneminde güvenlik ve inziva amacıyla genişletilen alan, Frig Vadisi kaya mimarisinin karakteristik örneklerindendir.",
+      "gorsel_arama_terimi": "Seydiler Kırkinler kayalığı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Haşhaşlı Bükme",
+      "aciklama": "İnce açılan yufkaların dövülmüş sarı haşhaş ezmesiyle katlanıp fırınlanmasıyla hazırlanan, gevrek dokulu geleneksel hamur işidir."
+    },
+    {
+      "ad": "Sakala Çarpan Çorbası",
+      "aciklama": "Yeşil mercimek ve ev yapımı kesme eriştenin nane ile tereyağlı sosta pişirilmesiyle yapılan yöresel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, açık arazideki kaya oluşumlarını ve ocak alanlarını yürüyerek gezmek için elverişlidir.",
+    "ulasim_notu": "Afyonkarahisar-Ankara karayolu üzerinde bulunan ilçeye il merkezinden kalkan araçlarla ve şahsi ulaşımla rahatlıkla varılabilir.",
+    "kulturel_ipucu": "Antik ocak alanlarında zemin engebeli ve kaygan olduğundan saha gezisinde bileği saran yürüyüş ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "İscehisar Peribacaları",
+    "Seydiler kaya yerleşimi",
+    "İscehisar mermer ocakları"
+  ]
+}

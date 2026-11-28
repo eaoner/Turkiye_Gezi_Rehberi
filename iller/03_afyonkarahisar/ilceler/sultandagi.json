@@ -1,0 +1,60 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Sultandağı",
+  "ilce_slug": "sultandagi",
+  "ilce_qid": "Q4344916",
+  "spot": "Sultan Dağları'nın eteklerinde, Eber Gölü manzarası ve Selçuklu mirası kervansarayıyla öne çıkan kadim bir Anadolu yerleşimi.",
+  "genel_bakis": "Afyonkarahisar'ın doğusunda, adını aldığı heybetli sıradağların kuzey yamaçlarına yaslanan Sultandağı, İç Anadolu ile Ege arasındaki tarihî geçiş kuşağında konumlanır. Antik devirlerden Selçuklu ve Osmanlı dönemlerine uzanan stratejik ticaret güzergâhında yer alan ilçe, bereketli tarım arazileri, dünyaca ünlü Napolyon kirazı bahçeleri ve sucul ekosistemiyle bilinen Eber Gölü havzasıyla zengin bir coğrafi kimliğe sahiptir.\n\nİlçe merkezinde yükselen Selçuklu eseri Sahipata Kervansarayı, bölgenin tarihî ipek ve kervan yollarındaki kilit rolünü anıtsal biçimde günümüze taşır. Yüksek rakımlı yaylaları, meyve bahçeleri, anıt ağaçları ve geleneksel taş mimari örnekleriyle Sultandağı; doğa yürüyüşleri, dağcılık ve kültürel miras keşifleri açısından İç Batı Anadolu'nun özgün durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sahipata Kervansarayı (İshaklı Hanı)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1249 yılında Selçuklu Veziri Sahipata Fahreddin Ali tarafından mimar Kölük bin Abdullah'a yaptırılan han; kapalı kışlık bölümü, revaklı avlusu ve anıtsal taç kapısıyla Selçuklu kervansaray mimarisinin yetkin örneklerindendir.",
+      "gorsel_arama_terimi": "Sultandagi Sahipata Kervansarayi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çarşı Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sahipata Külliyesi'nin bir parçası olarak inşa edilen ve Selçuklu ile Osmanlı dönemi onarımlarının izlerini taşıyan yapı, ahşap tavan işçiliği ve taş duvar dokusuyla ilçenin merkezindeki manevi odak noktasıdır.",
+      "gorsel_arama_terimi": "Sultandagi Carsi Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eber Gölü Sultandağı Kıyıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kamış adacıkları ve zengin kuş popülasyonuyla tanınan Eber Gölü'nün güney kıyıları, sazlık ekosistemi ve gün doğumu manzaralarıyla sulak alan gözlemi imkânı sunar.",
+      "gorsel_arama_terimi": "Eber Golu Sultandagi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Buzluk Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sultan Dağları'nın yüksek kesimlerinde yer alan mağara, karstik yapısı ve yaz aylarında dahi tabanında ile çeperlerinde buz sarkıtları barındıran mikro-klimatik özelliğiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Sultandagi Buzluk Magarasi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sultandağı Napolyon Kirazı",
+      "aciklama": "Bölgenin iklimi ve toprak yapısı sayesinde yüksek aromaya, koyu kırmızı renge ve iri tanelere sahip tescilli kiraz türüdür."
+    },
+    {
+      "ad": "Haşhaşlı Bükme",
+      "aciklama": "Afyonkarahisar yöresinin geleneksel dövülmüş sarı haşhaş ezmesiyle hazırlanan, kat kat açılmış çıtır fırın lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Meyve bahçelerinin canlandığı ilkbahar sonu ve kiraz hasadının yapıldığı yaz başı ile serin sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "Afyonkarahisar-Konya karayolu (D300) üzerinde yer alır; il merkezine yaklaşık 68 kilometre mesafede olup düzenli kara yolu seferleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki Sahipata Külliyesi çevresinde yürüyüş yaparken Selçuklu taş işçiliği ayrıntılarına ve geleneksel pazar kültürüne dikkat edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sultandagi Sahipata Kervansarayi",
+    "Eber Golu Afyonkarahisar",
+    "Sultan Daglari Afyon",
+    "Sultandagi kiraz bahceleri"
+  ]
+}

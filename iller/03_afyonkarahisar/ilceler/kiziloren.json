@@ -1,0 +1,60 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Kızılören",
+  "ilce_slug": "kiziloren",
+  "ilce_qid": "Q116632930",
+  "spot": "Kumalar Dağı eteklerinde yer alan Kızılören, anıt çınar ağacı, zengin kırsal florası ve geleneksel köy kültürüyle İç Batı Anadolu'nun dingin duraklarından biridir.",
+  "genel_bakis": "Afyonkarahisar'ın güneyinde, Sandıklı ile Dinar havzaları arasında konumlanan Kızılören, Kumalar Dağı silsilesinin batı eteklerinde kurulmuş yüksek rakımlı bir yerleşimdir. Tarihsel süreçte Karapınar mevkiindeki eski yerleşimden günümüzdeki vadisine taşınan ilçe, İç Anadolu ile Ege coğrafyası arasındaki kadim geçiş yollarının üzerinde bulunur. Nüfus ölçeği bakımından mütevazı bir yapı sergileyen ilçe, dingin gündelik yaşamı ve bozulmamış kırsal dokusuyla dikkat çeker.\n\nİlçenin coğrafi karakterini çevreleyen meşe ormanları, yüksek yaylalar ve step bitki örtüsü belirler. Dağlık yamaçlarda yetişen kırmızı şakayıklar ve zengin kır çiçekleri, doğa gözlemcileri için mevsimsel zenginlik sunar. Tarihi köy konağı mimarisi, asırlık ulu çınarın gölgesinde süren geleneksel köy hayatı ve taş sokaklar, Kızılören'in sakin kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kızılören Tarihi Anıt Çınar Ağacı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezindeki Ulu Cami avlusunda yer alan ve koruma altına alınan doğu çınarı, yaklaşık beş yüz elli yıllık geçmişiyle ilçenin canlı tarih tanığıdır.",
+      "gorsel_arama_terimi": "Kiziloren ulu cami cinar agaci Afyon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılören Ulu Cami ve Çevresi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde geleneksel taş işçiliği ve ahşap tavan unsurları barındıran ibadethane, avlusundaki anıt ağaçla birlikte sosyal hayatın toplanma odağını oluşturur.",
+      "gorsel_arama_terimi": "Kiziloren ulu camii Afyonkarahisar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gövez Yaylası ve Kızılören Göleti",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Kumalar Dağı eteklerinde temiz dağ havası ve çam ormanlarıyla çevrili yayla alanı, su bendi göletiyle birlikte doğa yürüyüşleri için ferah bir güzergah sunar.",
+      "gorsel_arama_terimi": "Kiziloren goleti yaylasi Afyon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gülyazı Kırmızı Şakayık Doğal Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gülyazı köyü kırsalındaki Kirse mevkiinde ilkbahar aylarında açan koruma altındaki kırmızı şakayıklar, bölgenin botanik değerini yansıtır.",
+      "gorsel_arama_terimi": "Afyon kirmizi sakayik cicegi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Patatesli Köy Ekmeği",
+      "aciklama": "Haşlanmış patates püresi ve ekşi maya ile yoğrularak köy fırınlarında pişirilen, uzun süre tazeliğini koruyan geleneksel somun ekmektir."
+    },
+    {
+      "ad": "Haşhaşlı Katmer ve Bükme",
+      "aciklama": "Yörede yetiştirilen sarı ve kara haşhaş tohumlarının ezilmesiyle hazırlanan, odun ateşinde sac üzerinde kat kat pişirilen unlu lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla çiçeklerinin açtığı ve şakayıkların gözlemlenebildiği mayıs ve haziran ayları ziyaret için en elverişli dönemdir.",
+    "ulasim_notu": "Afyonkarahisar-Antalya kara yolu üzerinden Sandıklı ve Dinar bağlantısıyla ilçe merkezine ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe meydanındaki asırlık ulu çınarın gölgesinde dinlenip geleneksel köy mimarisini yansıtan konakları yürüyerek inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kiziloren Afyonkarahisar",
+    "Kiziloren cinar agaci Afyon",
+    "Kumalar dagi Afyonkarahisar",
+    "Afyon sakayik cicegi"
+  ]
+}

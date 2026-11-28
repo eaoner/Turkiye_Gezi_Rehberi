@@ -1,0 +1,52 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Çobanlar",
+  "ilce_slug": "cobanlar",
+  "ilce_qid": "Q1948398",
+  "spot": "Akarçay Havzası'nın verimli alüvyon ovalarında kurulan Çobanlar, Tunç Çağı'na uzanan höyükleri, antik yerleşim izleri ve canlı kırsal üretim kültürüyle öne çıkar.",
+  "genel_bakis": "Afyonkarahisar'ın doğusunda, il merkezine yaklaşık yirmi beş kilometre mesafede konumlanan Çobanlar, İç Batı Anadolu'nun verimli tarım havzalarından birinde yer alır. İlçenin tarihi geçmişi, Akarçay kıyısı boyunca sıralanan höyük yerleşimleriyle Eski Tunç Çağı'na kadar uzanır. Bölge, antik dönemde Frigya ile Pisidya sınır hatlarının kesiştiği jeopolitik bir kavşak noktası olmuş, Roma ve Bizans dönemlerinde de kırsal yerleşim karakterini kesintisiz sürdürmüştür.\n\nİlçe sınırları dahilindeki Kocaöz çevresinde yer alan Anabura Antik Kenti izleri ve ilçe merkezindeki yeraltı galerileri, sahanın arkeolojik derinliğini yansıtır. Günümüzde geniş tarım arazileri, yerel atölyelerde üretilen özgün tarım taşıtları ve dingin köy dokusuyla Çobanlar, bozkırın kadim tarımsal sürekliliğini temsil eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Anabura Antik Kenti ve Çevresi",
+      "kategori": "Antik Kent",
+      "aciklama": "Kocaöz Beldesi sınırları içinde yer alan antik yerleşim, Roma ve Helenistik dönem kalıntılarını barındırır. Çevrede bulunan mimari bloklar ve heykeltıraşlık eserleri, antik sahanın kültürel önemini ortaya koyar.",
+      "gorsel_arama_terimi": "Anabura antik kenti Afyon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akarçay Havzası ve Höyük Alanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin verimli tarım arazilerini sulayan Akarçay boyunca Tunç Çağı'ndan itibaren iskân görmüş yükseltiler ve su ekosistemi yer alır. Doğal su yatağı, kırsal peyzajı şekillendiren temel unsurdur.",
+      "gorsel_arama_terimi": "Akarcay Afyon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kale Köyü Tümülüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe sınırları içindeki Kale Köyü mevkiinde yer alan tescilli arkeolojik alan, antik dönem mezar mimarisi ve höyük yerleşim katmanlarıyla bölgenin erken dönem geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Cobanlar Afyon tarihi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Haşhaşlı Katmer ve Bükme",
+      "aciklama": "Yörede yetiştirilen haşhaş tohumlarının ezilmesiyle hazırlanan, geleneksel sac veya fırınlarda nar gibi kızartılan kat kat hamur işidir."
+    },
+    {
+      "ad": "Göce Çorbası",
+      "aciklama": "Dövülmüş buğday yarmasının yoğurt, nane ve tereyağı sosu eşliğinde ağır ateşte kaynatılmasıyla pişirilen besleyici yöresel kış çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Akarçay çevresinde yürüyüş ve kırsal alan gezileri için ilkbahar ile sonbahar ayları en elverişli dönemdir.",
+    "ulasim_notu": "Afyonkarahisar il merkezinden doğu yönündeki kara yolu veya Konya yönü bağlantıları üzerinden kısa sürede ulaşılabilir.",
+    "kulturel_ipucu": "İlçeye özgü tarım mekaniği atölyelerini ve haftalık yerel köy pazarını gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Cobanlar Afyonkarahisar",
+    "Akarcay Afyon",
+    "Anabura Afyon"
+  ]
+}

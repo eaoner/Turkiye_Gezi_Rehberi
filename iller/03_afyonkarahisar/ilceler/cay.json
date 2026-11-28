@@ -1,0 +1,64 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Çay",
+  "ilce_slug": "cay",
+  "ilce_qid": "Q116548210",
+  "spot": "Sultan Dağları eteklerinde Selçuklu kervan mirası ve Eber Gölü sulak alanıyla buluşan tarihi geçit.",
+  "genel_bakis": "Afyonkarahisar'ın doğusunda, Sultan Dağları'nın kuzey yamaçları ile Eber Gölü çanağı arasında kurulan Çay, tarihin farklı dönemlerinde stratejik bir geçit noktası niteliği taşımıştır. Antik çağlardan itibaren İç Anadolu'yu Akdeniz ve Ege havzalarına bağlayan doğal güzergâh üzerinde konumlanan yerleşim, özellikle Anadolu Selçuklu döneminde inşa edilen anıtsal kervansaray ve medrese yapılarıyla kentsel kimliğini kazanmıştır.\n\nİlçenin güneyini kuşatan dağlık kütleler zengin su kaynakları ve yayla dokusu sunarken, kuzey düzlüklerinde uzanan Eber Gölü sazlıkları biyolojik çeşitlilik açısından önemli bir ekosistem barındırır. Tarımsal üretimi, köklü dokumacılık geçmişi ve Selçuklu taş işçiliğinin seçkin örneklerini barındıran mimari mirasıyla Çay, göl ve dağ peyzajının kesişiminde yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çay Kervansarayı (Taşhan)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyılda Anadolu Selçuklu vezirlerinden Ebubekir oğlu Mehmed tarafından yaptırılan kapalı kervansaray, kesme taş mimarisi ve tonozlu iç mekanıyla Selçuklu menzil anıtlarının tipik özelliklerini yansıtır.",
+      "gorsel_arama_terimi": "Çay Kervansarayı Taşhan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çay Medresesi (Taş Cami)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu mimarisinin kapalı avlulu medrese plan şemasını sergileyen yapı, taç kapısındaki taş süslemeleri ve kubbeli mekan kurgusuyla ilçenin merkezindeki en önemli anıtsal mirastır.",
+      "gorsel_arama_terimi": "Çay Medresesi Taş Cami",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eber Gölü Sazlıkları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sultan Dağları ile Emir Dağları arasındaki tektonik çöküntüde yer alan göl, yüzen adacıkları (kopak), sazlık habitatı ve göçmen su kuşlarına sağladığı üreme alanlarıyla zengin bir sulak alan ekosistemidir.",
+      "gorsel_arama_terimi": "Eber Gölü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kanlıgöl Parkı ve Tarihi Değirmen Çevresi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Sultan Dağları'ndan inen tatlı su kaynaklarının beslediği mesire alanı, ilçenin güneyindeki doğal peyzajı ve suyla şekillenen yerel değirmen kültürünü tanımak için ideal bir duraktır.",
+      "gorsel_arama_terimi": "Çay Sultan Dağları Kanlıgöl",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çay Vişnesi",
+      "aciklama": "Sultan Dağları'nın mikroklima etkisiyle yetişen, koyu kırmızı rengi ve dengeli mayhoş aromasıyla öne çıkan coğrafi işaret tescilli vişne çeşidi."
+    },
+    {
+      "ad": "Haşhaşlı Katmer",
+      "aciklama": "Geleneksel sac üzerinde pişirilen, ince açılmış mayalı hamurun arasına ezilmiş yerel sarı haşhaş sürülerek hazırlanan yöresel börek türü."
+    },
+    {
+      "ad": "Göce Köftesi",
+      "aciklama": "İnce çekilmiş buğday göcesi ve kıymanın yoğrulup haşlanmasıyla yapılan, üzerine yoğurt ve kızdırılmış tereyağlı sos dökülerek servis edilen sıcak yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi yapıları rahat yürüyüşle gezmek ve göl çevresinde gözlem yapmak için ilkbahar sonu ile erken sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "Afyonkarahisar-Konya karayolu güzergâhında yer alan ilçeye il merkezinden ve komşu ilçelerden düzenli karayolu seferleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Selçuklu dönemi Taşkülliye yapılarını incelerken antik devir devşirme taşlarının portal ve duvar örgüsündeki kullanım detaylarına dikkat ediniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Çay Kervansarayı Taşhan",
+    "Çay Medresesi Taş Cami",
+    "Eber Gölü",
+    "Sultan Dağları Çay Afyonkarahisar"
+  ]
+}

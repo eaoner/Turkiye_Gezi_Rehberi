@@ -1,0 +1,63 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Bolvadin",
+  "ilce_slug": "bolvadin",
+  "ilce_qid": "Q1915508",
+  "spot": "Eber Gölü kıyısındaki kadim yerleşimi, Selçuklu mirası Kırkgöz Köprüsü ve zengin etnografik hafızasıyla Bolvadin, İç Ege'nin tarihi kavşak noktalarından biridir.",
+  "genel_bakis": "Bolvadin, Akarçay havzasının bereketli düzlüklerinde, Eber Gölü'nün batı kıyısında konumlanan köklü bir yerleşim merkezidir. Antik çağlarda Polybotum adıyla anılan ilçe, Roma ve Bizans dönemlerinde önemli bir askeri ve idari üs vazifesi görmüş; Selçuklu ve Osmanlı devirlerinde ise doğuyu batıya bağlayan ana kervan yollarının vazgeçilmez bir menzil noktası haline gelmiştir. Bölgenin karakteristik mimari dokusu ve geniş meydanlı kentsel yerleşimi, asırlar boyu süregelen ticaret ve tarım kültürünün izlerini günümüze taşır.\n\nİlçenin coğrafi kimliğini Eber Gölü sulak alanı ile çevresindeki sazlık ekosistemi belirler. Tarihi köprüleri, Selçuklu mimarisinin taş işçiliğini yansıtan anıtsal camileri ve zengin yerel koleksiyonlara ev sahipliği yapan belediye müzesi, Bolvadin'i Afyonkarahisar'ın kültürel açıdan en özgün duraklarından biri yapar. Yüzyıllardır süregelen hasırcılık geleneği ve geleneksel hayvancılık faaliyetleri, ilçenin gündelik yaşamında ve zanaat kültüründe varlığını korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kırkgöz Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Akarçay üzerinde yer alan ve geçmişi Roma dönemine kadar uzanan anıtsal taş köprü, Selçuklu ve Osmanlı dönemlerinde kapsamlı onarımlar görmüştür. Mimar Sinan tarafından Kanuni Sultan Süleyman devrinde genişletilen yapı, etkileyici kemer dizisiyle bölgenin en önemli su mimarisi örneklerindendir.",
+      "gorsel_arama_terimi": "Kırkgöz Köprüsü Bolvadin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bolvadin Alaca Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu dönemi ahşap direkli cami mimarisinin çizgilerini taşıyan tarihi ibadethane, kesme taş duvarları ve geleneksel tavan işçiliğiyle dikkat çeker. Yüzyıllar boyunca ilçenin dini ve sosyal hayatının merkezinde yer almıştır.",
+      "gorsel_arama_terimi": "Bolvadin Alaca Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bolvadin Belediye Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçe merkezinde yer alan müzede, Roma, Bizans, Selçuklu ve Osmanlı dönemlerine ait taş ve pişmiş toprak eserlerin yanı sıra Bolvadin'in geleneksel zanaatlarını, tarım aletlerini ve gündelik eşyalarını tanıtan kapsamlı bir etnografya koleksiyonu sergilenir.",
+      "gorsel_arama_terimi": "Bolvadin Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eber Gölü Sazlıkları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bolvadin sınırlarında genişleyen Eber Gölü, tatlı su ekosistemi, yüzen saz adacıkları (kopak) ve zengin kuş popülasyonu ile öne çıkan önemli bir sulak alandır. Göl çevresi, geleneksel hasır kamışı hasadının yapıldığı doğal peyzajıyla bilinir.",
+      "gorsel_arama_terimi": "Eber Gölü Bolvadin",
+      "wikidata_qid": "Q1285908"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bolvadin Mantısı",
+      "aciklama": "İnce açılmış hamurun kıymalı harçla kapatılıp fırınlanması veya haşlanmasıyla hazırlanan, üzerine yoğurt ve eritilmiş tereyağı gezdirilerek sunulan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Haşhaşlı Katmer",
+      "aciklama": "Yöreye özgü ezilmiş haşhaş ezmesi ve tereyağı kullanılarak kat kat açılan, sacda veya fırında pişirilen kıtır dokulu geleneksel hamur işidir."
+    },
+    {
+      "ad": "Bolvadin Kaymağı",
+      "aciklama": "İlçenin sulak çayırlarında beslenen mandaların sütünden geleneksel yöntemlerle elde edilen, yoğun kıvamlı ve aromatik meşhur süt ürünüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Eber Gölü çevresindeki kuş hareketliliği ve açık hava gezileri için en elverişli zamanlar ilkbahar ile sonbahar aylarıdır.",
+    "ulasim_notu": "Afyonkarahisar il merkezine yaklaşık kırk sekiz kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ve düzenli seferlerle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki geleneksel çarşı kültüründe yerel kamış hasır işçiliği ve taş işçiliğinin izlerini gözlemlemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Kırkgöz Köprüsü Bolvadin",
+    "Eber Gölü",
+    "Bolvadin Alaca Camii"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Dinar",
+  "ilce_slug": "dinar",
+  "ilce_qid": "Q116609383",
+  "spot": "Büyük Menderes Nehri'nin doğduğu topraklarda kurulan Dinar, antik çağın ticaret ve mitoloji merkezi Apameia'nın mirasını taşır.",
+  "genel_bakis": "Afyonkarahisar'ın güneybatısında yer alan Dinar, İç Batı Anadolu ile Akdeniz havzası arasında köprü oluşturan stratejik konumuyla tarih boyunca önemli bir yerleşim sahası olmuştur. Antik dönemde Celaenae ve ardından Apameia adlarıyla anılan kent, Büyük İskender'in sefer güzergahında yer almış ve Hellenistik ile Roma dönemlerinde Anadolu'nun en işlek ticaret merkezlerinden biri haline gelmiştir. Mitolojide Marsyas ile Apollon arasındaki ilk müzik yarışmasına sahne olduğuna inanılan ilçe, kültürel kökleri derin bir geçmişi temsil eder.\n\nİlçenin bereketli toprakları, Suçıkan mevkisinden yeryüzüne çıkan kaynaklarla beslenen Büyük Menderes Nehri tarafından sulanır. Karasal iklim ile Akdeniz geçiş kuşağı karakterini yansıtan topoğrafyası, zengin tarım alanları ve dağlık yamaçlarla çevrilidir. Dinar, bünyesinde barındırdığı antik tiyatro kalıntıları, su kaynakları ve geleneksel dokusunu koruyan kırsal mimarisiyle İç Ege'nin önemli kültür durakları arasında bulunur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Apameia Antik Kenti ve Roma Tiyatrosu",
+      "kategori": "Antik Kent",
+      "aciklama": "Helenistik dönemde kurulan ve Roma döneminde Anadolu'nun ikinci büyük ticaret kenti haline gelen Apameia'dan günümüze kalan tiyatro ve stadyum kalıntıları, antik kentin geçmişteki görkemli ölçeğini yansıtır.",
+      "gorsel_arama_terimi": "Apameia Kibotos Afyonkarahisar",
+      "wikidata_qid": "Q617830"
+    },
+    {
+      "ad": "Suçıkan Parkı ve Su Kaynakları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Büyük Menderes Nehri'nin çıkış noktası olarak kabul edilen ve gürleyen kaynak sularıyla bilinen alan, mitolojideki Marsyas efsanesinin doğduğu coğrafi merkez olarak tarihi bir önem taşır.",
+      "gorsel_arama_terimi": "Dinar Suçıkan Afyonkarahisar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eldere Göleti ve Kuş Gözlem Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dinar sınırları içerisinde yer alan Eldere Göleti, sazlık alanları ve zengin su kuşu popülasyonuyla bölgenin sulak alan ekosistemini gözler önüne seren sakin bir dinlenme ve doğa gözlem alanıdır.",
+      "gorsel_arama_terimi": "Dinar Eldere Gölü Afyonkarahisar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dinar Pidesi",
+      "aciklama": "İnce açılmış mayalı hamur üzerine kıyma veya haşhaş ezmesi sürülerek taş fırınlarda odun ateşinde pişirilen yöresel pide türüdür."
+    },
+    {
+      "ad": "Haşhaşlı Katmer",
+      "aciklama": "Bölgede yetişen kaliteli haşhaş tohumlarının ezilmesiyle elde edilen macunun yufka katları arasına sürülüp tavada kızartılmasıyla hazırlanan hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve haziran ayları ile sonbaharın ilk yarısı, su kaynaklarının ve açık hava antik yerleşimlerinin gezilmesi için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "Afyonkarahisar, Denizli ve Isparta karayolları kavşağında yer alır; ayrıca ilçe merkezinden demiryolu hattı geçmektedir.",
+    "kulturel_ipucu": "Dinar, antik çağdan bu yana devam eden zengin müzik ve aşıklık geleneğiyle tanınır; kültürel gezilerde yerel müzik mirasına dair izleri incelemek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Apameia Kibotos",
+    "Dinar Suçıkan",
+    "Dinar Afyonkarahisar"
+  ]
+}

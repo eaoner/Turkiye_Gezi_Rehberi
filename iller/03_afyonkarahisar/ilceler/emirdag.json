@@ -1,0 +1,56 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "Emirdağ",
+  "ilce_slug": "emirdag",
+  "ilce_qid": "Q18433361",
+  "spot": "İç Anadolu ile Ege sınırında yükselen Emir Dağları'nın eteğinde, köklü Amorium Antik Kenti kalıntıları ve kadim yayla kültürüyle öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Afyonkarahisar'ın doğu sınırında konumlanan Emirdağ, İç Anadolu bozkırları ile Batı Anadolu geçiş kuşağının harmanlandığı stratejik bir coğrafyada yer alır. Doğusunda yükselen sarp Emir Dağları, yüzyıllar boyunca konar-göçer Türkmen aşiretlerinin yaylak sahası olmuş ve bölgenin zengin sözlü edebiyatı ile türkü geleneğine yön vermiştir. İlçe merkezi düzlük bir havzada gelişirken, verimli tarım alanları ve plato düzlükleri yerleşimin temel iktisadi omurgasını oluşturur.\n\nİlçenin tarihi mirası, özellikle Bizans döneminin en kritik garnizon kentlerinden biri sayılan Amorium ile belirginleşir. Antik dönemden günümüze ulaşan kale surları, bazilika kalıntıları ve aşağı şehir dokusu, bölgenin Geç Roma ve Orta Çağ'daki askeri ve ticari önemini açıkça belgeler. Günümüzde özgün gelenekleri, taş fırın kültürü ve kendine has dokuma mirasıyla Emirdağ, kültürel kimliğini kararlılıkla sürdürmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Amorium Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Hisarköy sınırlarında yer alan ve Geç Roma ile Bizans dönemlerinde Anadolu'nun en önemli savunma ve ticaret merkezlerinden biri olan antik yerleşim, sağlam sur temelleri, bazilikası ve aşağı şehir kalıntılarıyla tarih meraklılarına hitap eder.",
+      "gorsel_arama_terimi": "Amorium antik kenti Afyonkarahisar",
+      "wikidata_qid": "Q474149"
+    },
+    {
+      "ad": "Emir Dağları Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin doğusunu kuşatan Emir Dağları üzerindeki platolar, geleneksel yaylacılık pratiklerinin ve zengin endemik bozkır florasının korunduğu ferah doğal yürüyüş ve seyir alanları sunar.",
+      "gorsel_arama_terimi": "Emir Dağları Afyonkarahisar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çarşı Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde geleneksel taş işçiliği ve zarif ahşap unsurlarıyla dikkat çeken ibadethane, Emirdağ'ın Osmanlı son dönemi kentsel dokusunu yansıtır.",
+      "gorsel_arama_terimi": "Emirdağ Çarşı Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Emirdağ Güveci",
+      "aciklama": "Toprak güveç kaplarında taze kuzu eti, sarımsak, domates ve biberin taş fırınlarda uzun süre kendi suyunda ağır ağır pişirilmesiyle hazırlanan tescilli yöresel yemek."
+    },
+    {
+      "ad": "Emirdağ Katmeri",
+      "aciklama": "İnce açılan mayalı yufkaların haşhaş ezmesi veya dövülmüş ceviz içi ile yağlanıp sac üzerinde nar gibi kızartılmasıyla yapılan doyurucu geleneksel hamur işi."
+    },
+    {
+      "ad": "Dolgulu Köfte",
+      "aciklama": "İnce bulgurdan hazırlanan dış harcın içine kavrulmuş kıyma, iç yağı ve yöresel baharatların doldurulup haşlanmasıyla sunulan zahmetli bir lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bozkır ikliminin aşırı sıcak veya sert kış koşullarından uzak rahat bir gezi imkanı sağlar.",
+    "ulasim_notu": "Afyonkarahisar-Eskişehir ve Afyonkarahisar-Ankara bağlantı yollarına yakın konumuyla karayolu üzerinden rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "İlçenin yayla geleneği ve zengin ağıt-türkü mirası, halk kültürü araştırmacıları açısından değerli gözlem olanakları sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Amorium antik kenti Afyonkarahisar",
+    "Emirdağ Hisarköy Amorium",
+    "Emir Dağları Afyonkarahisar"
+  ]
+}

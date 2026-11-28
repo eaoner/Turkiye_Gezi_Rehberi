@@ -1,0 +1,64 @@
+{
+  "plaka": "03",
+  "il_adi": "Afyonkarahisar",
+  "ilce_adi": "İhsaniye",
+  "ilce_slug": "ihsaniye",
+  "ilce_qid": "Q116634166",
+  "spot": "Frig Vadisi'nin kaya anıtları, oyma kiliseleri ve Gazlıgöl'ün köklü jeotermal kaynaklarıyla harmanlanan tarihi bir coğrafya.",
+  "genel_bakis": "İhsaniye, Afyonkarahisar'ın kuzeyinde Frig uygarlığının en yoğun kaya yerleşimlerine ve anıtlarına ev sahipliği yapan kadim bir yerleşim alanıdır. Dağlık Frigya bölgesi sınırları içinde kalan ilçe toprakları; tüf kayalara oyulmuş mezar anıtları, tapınaklar ve şapellerle zengin bir arkeolojik açık hava mirası oluşturur. Ayazini köyü ve çevresinde kümelenen kaya mimarisi, Roma ve Bizans dönemlerinde de aralıksız kullanılarak katmanlı bir kültürel süreklilik kazanmıştır.\n\nİlçenin bir diğer karakteristik unsuru, antik çağlardan bu yana şifalı sularıyla bilinen Gazlıgöl havzasıdır. Volkanik zemin yapısının sunduğu zengin mineralli jeotermal kaynaklar, bölgeyi tarih boyunca sağlık ve dinlenme merkezi haline getirmiştir. Doğal vadiler, tüf kaya oluşumları ve binlerce yıllık Frig yolları, İhsaniye'yi kültürel keşifler ve doğa yürüyüşleri için önemli bir rota kılmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ayazini Kaya Kiliseleri ve Yerleşimi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tüf kayalara oyulmuş manastır kompleksi, kaya kiliseleri ve mezar odalarından oluşan geniş arkeolojik yerleşimdir. Bizans dönemine ait oyma kubbeli kilise mimarisi dikkat çekicidir.",
+      "gorsel_arama_terimi": "Ayazini kilisesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Avdalaz Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tüf kaya kütlesinin oyulmasıyla çok katlı bir savunma ve sığınma yapısı olarak biçimlendirilen kaya kalesidir. İçerisinde sarnıçlar, gözetleme pencereleri ve yerleşim odaları yer alır.",
+      "gorsel_arama_terimi": "Avdalaz Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aslantaş ve Yılantaş Kaya Anıtları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Frig kaya mezar sanatının anıtsal örnekleri arasında bulunan, dış cephesinde kabartma aslan figürleri barındıran M.Ö. yedinci yüzyıla tarihlenen anıtlardır.",
+      "gorsel_arama_terimi": "Aslantaş Frig",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gazlıgöl Jeotermal Sahası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Antik dönemden bu yana değerlendirilen, mineral zengini sıcak su çıkışlarıyla tanınan kaplıca ve jeotermal havzasıdır.",
+      "gorsel_arama_terimi": "Gazlıgöl Afyon",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Haşhaşlı Bükme",
+      "aciklama": "Mayalı yufkaların dövülmüş haşhaş ezmesi ile kat kat yağlanıp fırınlanmasıyla hazırlanan çıtır yöresel hamur işidir."
+    },
+    {
+      "ad": "Manda Kaymağı ve Ekmek Kadayıfı",
+      "aciklama": "Geleneksel yöntemle üretilen kıvamlı manda kaymağının şerbetli ekmek kadayıfı üzerine dilimlenerek sunulduğu tatlıdır."
+    },
+    {
+      "ad": "Afyon Keşkeği",
+      "aciklama": "Aşurelik buğday ile etin çömlekte uzun süre fırınlanıp dövülerek sakız kıvamına getirilmesiyle yapılan geleneksel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, tüf kaya anıtlarını ve vadileri yürüyerek keşfetmek için ideal iklim koşulları sunar.",
+    "ulasim_notu": "İlçe merkezine Afyonkarahisar il merkezinden düzenli kara yolu hatlarıyla ve demir yolu ile ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Frig Vadisi yürüyüş yollarındaki işaretli patikaları takip etmek ve tüf zeminlerde kaymayan tabanlı ayakkabılar tercih etmek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ayazini kilisesi",
+    "Avdalaz Kalesi",
+    "Aslantaş Frig",
+    "Gazlıgöl Afyon"
+  ]
+}

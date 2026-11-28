@@ -1,0 +1,56 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Arsin",
+  "ilce_slug": "arsin",
+  "ilce_qid": "Q2763719",
+  "spot": "Karadeniz kıyısından güneydeki yeşil tepelere uzanan Arsin, fındık bahçeleri, sahil yürüyüş kordonu ve tarihi köy yerleşimleriyle öne çıkar.",
+  "genel_bakis": "Trabzon'un doğusunda yer alan Arsin, Karadeniz kıyı şeridinden iç kesimlerdeki dik vadilere ve yaylalara uzanan engebeli bir topoğrafyaya sahiptir. Tarih boyunca kıyı ticareti ile kırsal tarım üretiminin birleştiği bir merkez olan ilçe, geçimini büyük ölçüde fındık tarımı ve çay yetiştiriciliğinden sağlar. Tipik Doğu Karadeniz coğrafyasını yansıtan dik yamaçlar, gür orman dokusu ve dere yatakları ilçenin genel peyzajını şekillendirir.\n\nİlçenin iç kesimlerinde geleneksel ahşap mimarinin izlerini taşıyan serenderler ve taş temelli köy evleri korunurken, kıyı kesimi geniş sahil parkı ve yürüyüş alanlarıyla düzenlenmiştir. Yanbolu Deresi vadisi boyunca uzanan kırsal yerleşimler, Karadeniz dağ köylerinin geleneksel yaşam tarzını ve tarımsal ritmini yakından gözlemleme olanağı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Arsin Sahil Parkı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Karadeniz kıyı şeridi boyunca uzanan sahil parkı; yürüyüş yolları, bisiklet parkurları, geniş yeşil alanları ve kıyı seyir noktalarıyla ilçenin ana açık hava rekreasyon merkezidir.",
+      "gorsel_arama_terimi": "Arsin sahil parkı Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yanbolu Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Arsin ile komşu vadiler arasında uzanan havza; gür orman örtüsü, vadi boyunca akan dere yatağı ve fındık bahçeleriyle çevrili kırsal yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Yanbolu deresi Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Santa Harabeleri Yolu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Arsin iç kesimlerinden güneye, Dumanlı sırtlarına doğru tırmanan güzergâh; Karadeniz dağ peyzajını, geleneksel yayla geçitlerini ve tarihi vadi yerleşimlerini izleme imkânı sağlar.",
+      "gorsel_arama_terimi": "Santa Harabeleri dağ yolu Trabzon",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Trabzon Fındığı",
+      "aciklama": "Arsin'in yamaçlarında yetiştirilen yüksek yağ oranına ve zengin aromaya sahip coğrafi tescilli fındık."
+    },
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü tel veren yayla peynirinin bakır tavada ağır ateşte kavrulmasıyla hazırlanan kahvaltılık lezzet."
+    },
+    {
+      "ad": "Karalahana Çorbası",
+      "aciklama": "İnce doğranmış karalahana, mısır yarması, barbunya ve tereyağlı iç yağıyla pişirilen geleneksel Karadeniz çorbası."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, yağışların azaldığı ve doğa yürüyüşlerinin rahat yapılabildiği en uygun zamandır.",
+    "ulasim_notu": "Trabzon il merkezine yaklaşık 20 kilometre mesafede bulunan ilçeye sahil yolu üzerinden dolmuş ve belediye otobüsleriyle kolayca ulaşılır.",
+    "kulturel_ipucu": "Ağustos ayındaki fındık hasadı dönemi kırsal mahallelerdeki imece kültürünü ve gündelik yaşam ritmini gözlemlemek için uygundur."
+  },
+  "gorsel_arama_terimleri": [
+    "Arsin Trabzon sahil",
+    "Yanbolu vadisi Trabzon",
+    "Trabzon fındık bahçeleri"
+  ]
+}

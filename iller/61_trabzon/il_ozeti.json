@@ -1,0 +1,86 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "il_slug": "trabzon",
+  "il_qid": "Q388995",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Karadeniz ile Dağların Kesiştiği Kadim Liman",
+  "kapak_alt_baslik": "Tarihi İpek Yolu limanından sarp yamaçlardaki manastırlara ve ladin ormanlarıyla çevrili yaylalara uzanan köklü Karadeniz mirası.",
+  "kapak_gorsel_sorgulari": [
+    "Sumela Monastery Trabzon",
+    "Hagia Sophia Trabzon",
+    "Uzungol Trabzon"
+  ],
+  "editoryal_giris": "Karadeniz kıyı şeridinin en köklü liman yerleşimlerinden biri olan Trabzon, sarp Doğu Karadeniz Dağları ile deniz arasında basamaklar halinde yükselen coğrafi yapısıyla binlerce yıllık bir ticaret ve kültür kavşağıdır. İpek Yolu'nun denizle buluştuğu stratejik konumu, kenti tarih boyunca farklı medeniyetlerin iz bıraktığı anıtsal yapılarla donatmıştır. Ortahisar surları, Bizans dönemi freskleriyle öne çıkan Ayasofya ve Altındere Vadisi'nin dik kayalıklarına inşa edilen Sümela Manastırı, bu çok katmanlı geçmişin en somut anıtları arasında yer alır.\n\nKıyıdan güneye ve iç kesimlere doğru ilerlendikçe derin vadiler, gür ladin ormanları ve yayla yerleşimleri kentin doğasını belirler. Uzungöl'ün heyelan set gölü ekosistemi, Çal Mağarası'nın yer altı su yolları ve Hıdırnebi gibi sisli sırtlarda kurulan yaylalar, bölgenin tipik iklim ve bitki örtüsü zenginliğini yansıtır. Taş ve ahşap işçiliğinin harmanlandığı sivil mimari örnekleri ile mısır, tereyağı ve hamsiye dayalı zengin mutfak kültürü, kentin özgün kimliğini tamamlar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Doğu Karadeniz kıyısında, dik yamaçlar ve derin vadilerle şekillenen engebeli bir araziye sahiptir. Her mevsim yağışlı, ılıman denizel Karadeniz iklimi görülür; yüksek kesimlerde kışlar karlı ve sisli geçer.",
+    "en_iyi_mevsim": "Doğa yürüyüşleri, yayla rotaları ve açık hava gezileri için en elverişli zaman mayıs ile ekim ayları arasıdır.",
+    "ulasim_mantigi": "Havalimanı ve sahil yolu kıyı erişimini kolaylaştırır; vadiler ve yaylalar arasındaki engebeli güzergâhlarda araziye uygun araçlar tercih edilmelidir.",
+    "one_cikan_kimlik": [
+      "Tarihi İpek Yolu Limanı",
+      "Kaya Manastırları ve Ortodoks Mirası",
+      "Yayla ve Orman Coğrafyası",
+      "Kemençe ve Horon Kültürü"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Şehir Merkezi ve Sahil Şeridi",
+      "duraklar": [
+        "Trabzon Ayasofya Camii",
+        "Atatürk Köşkü",
+        "Trabzon Kalesi",
+        "Ortamahalle Tarihi Evleri"
+      ],
+      "aciklama": "Güne freskleriyle dikkat çeken Ayasofya yapısını ve Soğuksu sırtlarındaki Atatürk Köşkü'nü ziyaret ederek başlanır; ardından Ortahisar surları ve Akçaabat Ortamahalle'deki geleneksel ahşap konaklar incelenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Altındere Vadisi ve Maçka Mirası",
+      "duraklar": [
+        "Altındere Vadisi Millî Parkı",
+        "Sümela Manastırı",
+        "Vazelon Manastırı"
+      ],
+      "aciklama": "Maçka yönüne ilerlenerek Altındere Vadisi Millî Parkı sınırları içinde sarp kayalıklara inşa edilen Sümela Manastırı'nın mimari ve taş işçiliği görülür; vadinin gür orman dokusu boyunca doğa yürüyüşü yapılır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Doğu Vadileri ve Dağ Gölleri",
+      "duraklar": [
+        "Uzungöl Tabiat Parkı",
+        "Sultan Murat Yaylası",
+        "Sürmene Kıyı Şeridi"
+      ],
+      "aciklama": "Solaklı Çayı Vadisi takip edilerek Çaykara üzerinden heyelan gölü Uzungöl'e ulaşılır; ardından yüksek rakımlı Sultan Murat Yaylası ve el işçiliği çakılarıyla bilinen Sürmene kıyı dokusu ziyaret edilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Akçaabat Köftesi",
+      "aciklama": "Dana eti, sarımsak ve bayat ekmek içiyle yoğrulup meşe kömürü ızgarasında pişirilen tescilli yöresel lezzet."
+    },
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, tuzlu kolot peyniri ve yayık tereyağının bakır tavada ağır ateşte eritilmesiyle hazırlanan geleneksel kahvaltı yemeği."
+    },
+    {
+      "ad": "Hamsiköy Sütlacı",
+      "aciklama": "Yüksek rakımlı yaylalarda otlayan ineklerin tam yağlı sütü, pirinç ve şekerle hazırlanıp fırınlanarak üzeri kızartılan tatlı."
+    },
+    {
+      "ad": "Vakfıkebir Ekmeği",
+      "aciklama": "Ekşi maya ve taş fırın tekniğiyle pişirilen, kalın kabuklu ve uzun süre tazeliğini koruyan büyük somun ekmek."
+    },
+    {
+      "ad": "Karalahana Çorbası",
+      "aciklama": "İnce kıyılmış karalahana, mısır yarması, barbunya ve tereyağı ile hazırlanan doyurucu yöresel çorba."
+    },
+    {
+      "ad": "Sürmene Pidesi",
+      "aciklama": "Mayalı hamurun yuvarlak açılarak yöresel tuzlu peynir ve bol tereyağı ile taş fırında pişirilmesiyle yapılan pide."
+    }
+  ],
+  "editoryal_not": "Yüksek yaylalara ve vadi kollarındaki tarihi manastırlara giderken anlık sis ve hava değişimlerine karşı hazırlıklı olunmalı, dağ yollarında mevsime uygun lastik ve donanım kullanılmalıdır."
+}

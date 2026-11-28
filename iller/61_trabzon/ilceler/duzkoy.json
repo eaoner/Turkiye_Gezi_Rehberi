@@ -1,0 +1,56 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Düzköy",
+  "ilce_slug": "duzkoy",
+  "ilce_qid": "Q2670825",
+  "spot": "Karstik mağara oluşumları, sarp kireçtaşı kayalıkları ve geniş yayla çayırlarıyla Doğu Karadeniz'in doğa rotası.",
+  "genel_bakis": "Düzköy, Trabzon il merkezinin güneybatısında, Akçaabat kıyı şeridinin gerisinde yükselen dağlık arazide yer alır. Karadeniz kıyısından iç kesimlere doğru dikleşen vadi tabanları boyunca kurulan ilçe, ladin ve köknar ormanlarıyla kaplı yamaçları, kalker kaya blokları ve zengin su kaynaklarıyla tipik bir yayla yerleşimi kimliği taşır. Bölgenin engebeli topoğrafyası, geleneksel tarım ve hayvancılık faaliyetlerini şekillendirirken yaylacılık kültürünün kuşaklar boyu canlı kalmasını sağlamıştır.\n\nİlçenin jeolojik yapısı karstik sistemlerin gelişmesine zemin hazırlamış, yer altı su yolları ve derin mağara galerileri meydana getirmiştir. Yüksek rakımlı platolarında yer alan yaylalar, sarp kaya tırmanış hatları ve yürüyüş parkurları, doğa meraklıları için farklı açık hava etkinliklerine olanak tanır. Ahşap mimarinin izlerini taşıyan köy yerleşimleri ve zengin bitki örtüsü, Düzköy'ü Trabzon'un doğa odaklı duraklarından biri yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çal Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek bir kireçtaşı kütlesinin içinde gelişen Çal Mağarası, içinden geçen akarsuyu, küçük şelalesi, sarkıt, dikit ve traverten oluşumlarıyla dünyanın en uzun ulaşılabilir mağara sistemleri arasında kabul edilir. Yürüyüş platformu boyunca ilerleyen güzergâh, yer altı karstik oluşumlarını yakından inceleme olanağı tanır.",
+      "gorsel_arama_terimi": "Çal Mağarası",
+      "wikidata_qid": "Q283733"
+    },
+    {
+      "ad": "Şahinkaya Kireçtaşı Kayalığı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Düzköy vadisine hâkim bir noktada sarp bir duvar gibi yükselen devasa kireçtaşı bloğu, heybetli manzarası ve dikey yapısıyla tanınır. Doğa sporcuları ve tırmanış meraklıları için geleneksel ve spor tırmanış rotalarına ev sahipliği yapan kaya kütlesi, çevre yaylaların izlenebildiği doğal bir seyir terası konumundadır.",
+      "gorsel_arama_terimi": "Düzköy Şahinkaya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hırsafa Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş çayırları ve ladin ormanlarıyla çevrili Hırsafa Yaylası, geleneksel yaylacılık yaşamının sürdürüldüğü ahşap yayla evleriyle dikkat çeker. İlkbahar ve yaz aylarında otlatma ve doğa yürüyüşü rotası olarak kullanılan yayla, sis denizleri ve yüksek dağ florasıyla bölgenin özgün kırsal dokusunu yansıtır.",
+      "gorsel_arama_terimi": "Düzköy yaylaları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü telli kolot peynirinin bakır tavada ağır ateşte kavrulup uzayan kıvama getirilmesiyle hazırlanan geleneksel Karadeniz kahvaltı yemeğidir."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Taze karalahana yapraklarının pirinç, soğan, kıyma ve baharat karışımıyla sarılarak tencerede kısık ateşte pişirildiği, genellikle yoğurt eşliğinde sunulan yöresel lezzettir."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "İnce çekilmiş yerli mısır ununun su ve tuzla yoğrulup taş fırınlarda veya sac üzerinde nar gibi kızarana kadar pişirilmesiyle yapılan geleneksel ekmektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası mağara yürüyüşleri, yayla rotaları ve doğa tırmanışları için en elverişli dönemdir. Kış mevsiminde yüksek kesimlerde yoğun kar örtüsü görülür.",
+    "ulasim_notu": "Trabzon il merkezinden Akçaabat sahil yolundan ayrılarak güneye yönelen asfalt il yolu takip edilerek ilçeye ve oradan Çal Mağarası güzergâhına ulaşılır.",
+    "kulturel_ipucu": "Yaz aylarında düzenlenen yayla şenliklerinde otantik kemençe melodileri ve horon halkaları eşliğinde asırlık yaylacılık gelenekleri yakından gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çal Mağarası",
+    "Düzköy Trabzon",
+    "Şahinkaya Trabzon"
+  ]
+}

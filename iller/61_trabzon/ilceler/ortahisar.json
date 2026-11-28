@@ -1,0 +1,64 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Ortahisar",
+  "ilce_slug": "ortahisar",
+  "ilce_qid": "Q25399089",
+  "spot": "Karadeniz'in köklü liman kenti Trabzon'un tarihi çekirdeğini oluşturan Ortahisar, Roma'dan Osmanlı'ya uzanan anıtsal yapıları ve köklü kültürel mirasıyla öne çıkar.",
+  "genel_bakis": "Ortahisar, Karadeniz sahil şeridinde Zağnos ve Tabakhane vadileri arasında yükselen sarp bir kaya kütlesi üzerinde kurulmuş, Trabzon'un binyıllık yönetsel ve kültürel merkezidir. Antik çağlardan itibaren stratejik liman konumu ve İpek Yolu güzergâhındaki ticari canlılığıyla şekillenen ilçe; Roma, Bizans, Komninos ve Osmanlı dönemlerinin mimari katmanlarını bünyesinde barındırır. Zağnos Köprüsü, Kanuni Sultan Süleyman'ın doğduğu tarihi mahalleler ve korunaklı sur sistemleri, bölgenin kadim kent kimliğini günümüze aktarır.\n\nİlçe sınırları içerisinde yer alan Trabzon Ayasofya Camii, Atatürk Köşkü ve Trabzon Kalesi gibi anıtsal simgeler, mimari mirasın özgün örnekleridir. Dik yamaçlara yaslanan geleneksel taş konaklar, asırlık çınarların gölgelediği meydanlar ve denizden esen nemli Karadeniz havası, Ortahisar'ın kent dokusunu belirler. Tarih boyunca Doğu Karadeniz havzasının kültür ve sanat odak noktası olan ilçe, geçmişle modern kentsel yaşamı dengeli biçimde harmanlamayı sürdürür.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Trabzon Ayasofya Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyılda Trabzon İmparatorluğu döneminde inşa edilen yapı; Bizans mimarisi, zengin taş kabartmaları ve zemin mozaikleriyle kentin en önemli anıtsal yapılarındandır. Geçirdiği onarımların ardından ibadete ve ziyarete açık tutulmaktadır.",
+      "gorsel_arama_terimi": "Hagia Sophia Trabzon",
+      "wikidata_qid": "Q611756"
+    },
+    {
+      "ad": "Trabzon Atatürk Köşkü",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Soğuksu sırtlarında 19. yüzyıl sonunda Avrupa sivil mimari üslubunda inşa edilen köşk, çam korusu içinde yer alır. Mustafa Kemal Atatürk'ün şehri ziyaretlerinde konakladığı ve vasiyetini yazdığı simgesel bir yapıdır.",
+      "gorsel_arama_terimi": "Ataturk Kosku Trabzon",
+      "wikidata_qid": "Q6095627"
+    },
+    {
+      "ad": "Trabzon Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kentin en yüksek tepelerinden sahile doğru kademeli uzanan Yukarı Hisar, Orta Hisar ve Aşağı Hisar surlarından oluşur. Roma döneminden Osmanlı'ya kadar kenti savunan tahkimat sistemi kentsel dokunun ana omurgasıdır.",
+      "gorsel_arama_terimi": "Trabzon Castle",
+      "wikidata_qid": "Q4118556"
+    },
+    {
+      "ad": "Gülbahar Hatun Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yavuz Sultan Selim'in annesi Gülbahar Hatun anısına 16. yüzyıl başında inşa edilen külliyenin ana yapısıdır. Erken dönem Osmanlı mimarisinin zaviye planlı cami geleneğini ve klasik taş işçiliğini yansıtır.",
+      "gorsel_arama_terimi": "Gulbahar Hatun Mosque Trabzon",
+      "wikidata_qid": "Q6101188"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü imansız peynir veya kolot peynirinin bakır tavada kısık ateşte ağır ağır kavrulup eritilmesiyle hazırlanan geleneksel lezzettir."
+    },
+    {
+      "ad": "Karalahana Çorbası",
+      "aciklama": "Bölgede bolca yetişen karalahana yapraklarının mısır yarması, barbunya fasulyesi, tereyağı ve acı biberle kaynatılmasıyla pişirilen doyurucu yöre çorbasıdır."
+    },
+    {
+      "ad": "Hamsi Tava",
+      "aciklama": "Taze Karadeniz hamsilerinin temizlenip mısır ununa bulanarak dairesel düzende kızgın tavada çift taraflı çevrilmesi yöntemiyle yapılan kış aylarının temel balık yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları aşırı yaz neminden uzak, mimari yapıları ve açık hava alanlarını incelemek için en elverişli dönemdir.",
+    "ulasim_notu": "Trabzon Havalimanı ve şehirlerarası otobüs terminaline komşu olan Ortahisar'da tarihi alanlar birbirine yürüme mesafesinde ve toplu taşıma hatları üzerindedir.",
+    "kulturel_ipucu": "Tarihi mahalle sokaklarında ve Zağnos Vadisi çevresinde dik rampalar bulunduğundan kaymayan rahat tabanlı yürüyüş ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hagia Sophia Trabzon",
+    "Trabzon Castle",
+    "Ataturk Kosku Trabzon",
+    "Gulbahar Hatun Mosque Trabzon"
+  ]
+}

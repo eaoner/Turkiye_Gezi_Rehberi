@@ -1,0 +1,56 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Yomra",
+  "ilce_slug": "yomra",
+  "ilce_qid": "Q2179932",
+  "spot": "Karadeniz kıyısından Kaşüstü vadilerine uzanan Yomra, verimli elma bahçeleri, derin mağarası ve serin yaylalarıyla sahil ile iç kesimler arasında geçiş sunar.",
+  "genel_bakis": "Trabzon kent merkezinin doğu komşusu olan Yomra, Karadeniz kıyı şeridinden güneydeki sarp dağ eteklerine kadar uzanan verimli vadileriyle tanınır. Sahil kesimindeki düzlükler yerini iç kısımlara doğru fındık bahçelerine, meyve bahçelerine ve orman örtüsüne bırakır. Yomra Deresi boyunca şekillenen yerleşim dokusu, asırlardır süregelen tarım geleneği ve özellikle yöreye özgü Yomra elması ile hafızalarda yer edinmiştir.\n\nİlçenin güney kesimleri zengin karstik oluşumları ve geleneksel yayla kültürünü barındırır. Çalköy Mağarası gibi yeraltı jeolojik yapıları, yaz aylarında canlanan yüksek rakımlı yaylalar ve sarp vadileri birbirine bağlayan taş köprü izleri ilçenin doğal zenginliğini oluşturur. Sahil kesiminde deniz esintisi hissedilirken üst kotlarda sisli ormanlar ve gür dereler bölge coğrafyasına eşlik eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çalköy Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yomra'nın Çalköy sınırlarında yer alan mağara; sarkıt, dikit ve yeraltı su geçitleriyle dikkat çeken önemli bir karstik jeolojik oluşumdur.",
+      "gorsel_arama_terimi": "Çalköy Mağarası Yomra",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yomra Deresi ve Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeyi baştan başa kat ederek Karadeniz'e dökülen Yomra Deresi çevresi; gür fındık bahçeleri, yamaç ormanları ve serin vadisiyle öne çıkar.",
+      "gorsel_arama_terimi": "Yomra Deresi Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Maden Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin güneyinde yüksek rakımda yer alan yayla, zengin bitki örtüsü ve geleneksel yaylacılık dokusuyla serin doğa rotaları sunar.",
+      "gorsel_arama_terimi": "Yomra Maden Yaylası Trabzon",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yomra Elması",
+      "aciklama": "İlçenin bereketli vadilerinde yetişen, kendine has kokusu, sert sulu yapısı ve tatlı-ekşi aromasıyla bilinen yöreye özgü elma çeşidi."
+    },
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü tel peynirinin kısık ateşte ağır ağır pişirilmesiyle hazırlanan geleneksel Karadeniz lezzeti."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Karadeniz'in taze karalahanalarının mısır yarması, pirinç ve yöresel baharat harcıyla sarılarak tencerede pişirildiği temel sofra aşı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve yayla rotaları için mayıs ile ekim ayları arasındaki dönem en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "Trabzon merkezinden Karadeniz sahil yolu güzergahıyla ilçeye karayolu üzerinden kesintisiz ve kısa sürede ulaşılabilir.",
+    "kulturel_ipucu": "İç vadilerde ve yayla yollarında geleneksel taş temelli ahşap ambar ve serender mimarisinin örnekleri gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yomra Trabzon",
+    "Çalköy Mağarası Yomra",
+    "Yomra vadisi Trabzon"
+  ]
+}

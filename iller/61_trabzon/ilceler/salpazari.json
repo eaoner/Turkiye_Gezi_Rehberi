@@ -1,0 +1,56 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Şalpazarı",
+  "ilce_slug": "salpazari",
+  "ilce_qid": "Q49110606",
+  "spot": "Trabzon'un güneybatısında Çepni Türkmen kültürünün, geleneksel dokuma sanatının ve sisli yayla coğrafyasının yaşatıldığı özgün bir ilçe.",
+  "genel_bakis": "Trabzon'un güneybatı kesiminde, Karadeniz kıyı dağlarının iç eteklerinde yer alan Şalpazarı, köklü Çepni Türkmen kültürü ve korunmuş folklorik mirasıyla öne çıkar. Yörede yüzyıllardır sürdürülen el dokumaları, rengarenk motiflerle bezeli geleneksel kıyafetler ve yaylacılık geleneği, ilçenin kültürel kimliğini şekillendiren başlıca unsurlardır. Dağlık ve dik yamaçlara kurulu yerleşim birimleri, zengin bitki örtüsü ve derin vadilerle çevrili coğrafi yapısıyla tipik Doğu Karadeniz tabiatını yansıtır.\n\nİlçe toprakları, Sis Dağı ve Kadırga gibi bölgenin en bilinen yaylalarına ev sahipliği yapar. Yaz aylarında düzenlenen köklü yayla şenlikleri, horon geleneğini ve halk ezgilerini günümüze taşır. Ağasar Vadisi boyunca uzanan kırsal doku, hem doğa yürüyüşleri hem de somut olmayan kültürel mirasın yerinde deneyimlenmesi açısından önemli değerler sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sis Dağı Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Trabzon ile Giresun sınırında yükselen, yaz aylarında geleneksel şenliklere sahne olan ve sis bulutları üzerindeki konumuyla tanınan geniş yayla alanı.",
+      "gorsel_arama_terimi": "Sis Dağı Yaylası Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kadırga Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Zirveye yakın açık namazgâhı, geniş çayırları ve asırlık yaylacılık kültürüyle bölgenin en hareketli ve tarihi toplanma merkezlerinden biri.",
+      "gorsel_arama_terimi": "Kadırga Yaylası Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağasar Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Şalpazarı'na hayat veren akarsu yatağı çevresinde gelişen, geleneksel ahşap mimariyi ve fındık bahçelerini barındıran derin vadi havzası.",
+      "gorsel_arama_terimi": "Ağasar Deresi Şalpazarı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ağasar Çöreği",
+      "aciklama": "Taş fırınlarda mısır unu veya buğday unu harmanıyla pişirilen, kendine has dokusuyla bilinen geleneksel çörek."
+    },
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce kıyılmış karalahana yapraklarının pirinç ve tereyağı ile kavrulmasıyla hazırlanan yöre klasiği sebze yemeği."
+    },
+    {
+      "ad": "Kuymak",
+      "aciklama": "Taze mısır unu, yayla tereyağı ve yöresel telli peynirin bakır tavada eritilerek buluştuğu zengin kahvaltı lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla yollarının açık olduğu ve kültürel etkinliklerin yoğunlaştığı haziran ile eylül ayları arasındaki yaz dönemi en elverişli zamandır.",
+    "ulasim_notu": "Trabzon sahil yolundan Vakfıkebir ayrımı üzerinden güneye doğru uzanan asfalt bağlantı yolu ile yaklaşık 40 dakikada ulaşılabilir.",
+    "kulturel_ipucu": "Ağasar yöresine özgü tezgâhlarda dokunan rengarenk Çepni motifli bel bağları ve yün çoraplar önemli kültürel hatıralardır."
+  },
+  "gorsel_arama_terimleri": [
+    "Sis Dağı Yaylası",
+    "Kadırga Yaylası",
+    "Ağasar Deresi"
+  ]
+}

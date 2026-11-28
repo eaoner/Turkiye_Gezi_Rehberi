@@ -1,0 +1,63 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Köprübaşı",
+  "ilce_slug": "koprubasi",
+  "ilce_qid": "Q49105710",
+  "spot": "Manahoz Deresi boyunca uzanan ladin ormanları, asırlık ahşap el sanatları geleneği ve sisli yayla rotalarıyla Doğu Karadeniz'in kadim zanaat merkezi.",
+  "genel_bakis": "Trabzon'un iç kesimlerinde, deniz seviyesinden hızla yükselen engebeli vadilerde konumlanan Köprübaşı, Manahoz Deresi'nin şekillendirdiği dik yamaçlar ve gür orman dokusuyla çevrilidir. Sürmene sahilinden güneye doğru uzanan tarihi ticaret ve kervan güzergâhı üzerinde yer alan ilçe, asırlar boyunca ahşap oymacılığı ve geleneksel el sanatlarıyla Karadeniz kültür havzasında kendine özgü bir kimlik kazanmıştır. Şimşir kaşık, beşik, yayık ve mutfak gereçleri üretimi yöre halkının gündelik yaşamını ve üretim kültürünü belirleyen en temel unsurlar arasında yer alır.\n\nİlçenin güneyine doğru yükselen coğrafya, Karadeniz Dağları'nın sisli zirveleriyle buluşan geniş yaylalara açılır. Ağaçbaşı Turba Bataklığı gibi nadir ekosistemlere ev sahipliği yapan Köprübaşı yaylaları, zengin biyolojik çeşitliliği, alpin çayırları ve ahşap yayla mimarisiyle doğa yürüyüşçüleri ve botanik meraklıları için önemli bir keşif alanıdır. Karasal iklim ile Doğu Karadeniz nemli ikliminin kesiştiği vadilerde geleneksel yaylacılık kültürü canlılığını korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ağaçbaşı Turba Bataklığı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek rakımlı plato üzerinde binlerce yıllık organik birikimle meydana gelen turba bataklığı, nesli tehlike altındaki pek çok endemik bitki ve sucul mikroorganizmaya ev sahipliği yapan ekolojik bir koruma alanıdır.",
+      "gorsel_arama_terimi": "Ağaçbaşı Yaylası Turbalığı Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kahvedüzü Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Geniş çayırları, ladin ve köknar ormanlarıyla çevrili manzarası ve geleneksel ahşap Karadeniz yayla evleriyle doğa yürüyüşleri ve seyir molaları için ideal bir açık hava rotası sunar.",
+      "gorsel_arama_terimi": "Kahvedüzü Yaylası Köprübaşı Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Harmantepe Şehitliği",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Birinci Dünya Savaşı yıllarında Doğu Karadeniz dağlarında gerçekleşen muharebelerde vatan savunması sırasında hayatını kaybeden askerlerin anısına yüksek sırtlar üzerinde inşa edilmiş anıtsal alandır.",
+      "gorsel_arama_terimi": "Harmantepe Şehitliği Köprübaşı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Manahoz Deresi Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeyi baştan başa kat ederek Karadeniz'e dökülen Manahoz Deresi boyunca uzanan vadi, zengin orman örtüsü, serin su yatakları ve vadi tabanındaki geleneksel değirmen kalıntılarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Manahoz Deresi Köprübaşı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Köprübaşı Şimşir Kaşık ve Ahşap Sanatı",
+      "aciklama": "Geleneksel mutfak kültürünün ayrılmaz parçası olan, şimşir ve kızılağaçtan el oymacılığıyla üretilen dayanıklı mutfak gereçleri ve yayık kapları."
+    },
+    {
+      "ad": "Kuymak (Mıhlama)",
+      "aciklama": "Yöreye has tereyağı, mısır unu ve minzi veya kolot peynirinin bakır tavada ağır ateşte eritilerek hazırlandığı geleneksel sıcak lezzet."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Taze karalahana yapraklarının mısır yarması, pirinç ve yöresel baharatlı harç ile incecik sarılarak güveçte pişirilmesiyle yapılan ana yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla geçişleri, kır çiçekleri ve doğa yürüyüşleri için haziran ile eylül ayları arasındaki yaz dönemi en elverişli zamandır.",
+    "ulasim_notu": "Trabzon merkezden ve Sürmene sahil yolundan ayrılan asfalt güzergâh üzerinden vadi boyunca iç kesimlere doğru minibüs ve şahsi araçlarla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki geleneksel ahşap atölyelerinde usta ellerden çıkan şimşir kaşık, beşik ve yayık yapım aşamalarını doğrudan gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Ağaçbaşı Yaylası Trabzon",
+    "Köprübaşı Trabzon ahşap kaşık",
+    "Harmantepe Köprübaşı Trabzon"
+  ]
+}

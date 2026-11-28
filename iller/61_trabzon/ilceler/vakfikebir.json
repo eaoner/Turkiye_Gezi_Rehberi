@@ -1,0 +1,52 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Vakfıkebir",
+  "ilce_slug": "vakfikebir",
+  "ilce_qid": "Q49109846",
+  "spot": "Karadeniz kıyısında taş fırın geleneğini yaşatan ve coğrafi işaretli ekmeğiyle tanınan tarihi sahil ilçesi.",
+  "genel_bakis": "Vakfıkebir, Karadeniz sahil şeridinde Trabzon'un batı kesiminde yer alan köklü bir yerleşimdir. Tarih boyunca deniz ticareti ve kıyı taşımacılığı açısından önemli bir durak olan ilçe, Osmanlı döneminde vakıf arazisi statüsü kazanmasıyla bugünkü adını almıştır. Doğusunda Çarşıbaşı, batısında Beşikdüzü, güneyinde ise Tonya ile komşu olan yerleşim, sahil düzlüğü ile arkasında yükselen yeşil tepelerin buluştuğu tipik Karadeniz coğrafyasına sahiptir.\n\nİlçe kültürel kimliğini büyük ölçüde asırlık taş fırıncılık ve yaylacılık geleneklerinden alır. Karadeniz sahil yolu üzerinde stratejik bir noktada bulunması, ilçeyi kıyı boyunca seyahat edenler için vazgeçilmez bir uğrak yeri haline getirir. Yüksek rakımlı yaylaları, vadileri ve kıyı şeridindeki yürüyüş alanlarıyla hem deniz hem de doğa kültürünü bir arada barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Vakfıkebir Sahil Parkı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Karadeniz kıyısı boyunca uzanan sahil parkı, yürüyüş yolları, dinlenme alanları ve açık hava meydanlarıyla ilçe sakinlerinin ve yolcuların bir araya geldiği merkezi bir kıyı alanıdır.",
+      "gorsel_arama_terimi": "Vakfikebir sahil",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Vakfıkebir Eski Cami",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve Osmanlı dönemi mimari özelliklerini yansıtan tarihi cami, taş işçiliği ve sade ahşap detaylarıyla bölgenin köklü geçmişine tanıklık eder.",
+      "gorsel_arama_terimi": "Vakfikebir Eski Cami",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karadağ Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güney kesiminde yüksek rakımda yer alan Karadağ Yaylası, çam ormanları, geniş meraları ve geleneksel yayla yerleşimleriyle doğa yürüyüşleri için uygun bir rotadır.",
+      "gorsel_arama_terimi": "Karadag Yaylasi Trabzon",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Vakfıkebir Ekmeği",
+      "aciklama": "Ekşi maya kullanılarak taş fırınlarda odun ateşinde pişirilen, kalın kabuğu ve gözenekli iç yapısıyla uzun süre tazeliğini koruyan coğrafi işaretli taş fırın ekmeğidir."
+    },
+    {
+      "ad": "Vakfıkebir Tereyağı",
+      "aciklama": "Yüksek yaylalarda otlayan ineklerin sütünden geleneksel yöntemlerle elde edilen, kendine has sarı rengi ve yoğun aromasıyla bilinen yayık tereyağıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla rotaları ve sahil aktiviteleri için en elverişli dönem mayıs ile ekim ayları arasıdır.",
+    "ulasim_notu": "Trabzon il merkezine yaklaşık 45 kilometre mesafede olup Karadeniz sahil yolu üzerinden dolmuş ve otobüslerle kolayca ulaşılır.",
+    "kulturel_ipucu": "Geleneksel taş fırın kültürünü yerinde görmek ve taze fırın ürünlerini tatmak için sabahın erken saatleri tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Vakfikebir",
+    "Vakfikebir ekmegi",
+    "Karadag Yaylasi Trabzon"
+  ]
+}

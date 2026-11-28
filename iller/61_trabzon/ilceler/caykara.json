@@ -1,0 +1,64 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Çaykara",
+  "ilce_slug": "caykara",
+  "ilce_qid": "Q17993047",
+  "spot": "Haldizen Deresi vadisinde yükselen Çaykara, dik yamaçlara tutunan ormanları, buzul gölleri ve yayla kültürüyle Doğu Karadeniz'in dağlık coğrafyasını simgeler.",
+  "genel_bakis": "Çaykara, Trabzon'un güneydoğusunda Soğanlı Dağları'nın dik yamaçları ile Solaklı Vadisi'nin derin kollarından biri boyunca uzanır. İlçe coğrafyası, vadi tabanından başlayarak üç bin metreye yaklaşan zirvelere doğru hızla yükselen basamaklı bir arazi yapısına sahiptir. Bu sarp topoğrafya, tarih boyunca ahşap mimarinin eğimli arazilere ustalıkla uyarlandığı dağ köylerinin ve geleneksel yayla yerleşimlerinin biçimlenmesini sağlamıştır.\n\nİlçenin yukarı kesimlerinde yer alan heyelan set gölleri, buzul gölleri ve geniş yaylalar, bölgenin ekolojik zenginliğinin merkezini oluşturur. Kestane, kızılağaç ve ladin ormanlarıyla çevrili vadiler, asırlık yayla göç yolları ve taş döşeli patikalarla birbirine bağlanır. Çaykara, yerel ahşap işçiliği, el tezgâhı dokumaları ve zengin yayla kültürüyle Karadeniz dağ yaşamının köklü geleneklerini korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Uzungöl Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Haldizen Deresi vadisinde yamaçlardan düşen kayaların dere yatağını kapatmasıyla oluşan heyelan set gölü ve çevresindeki ladin ormanları koruma altındadır. Göl çevresi yürüyüş yolları ve dağ manzaraları sunar.",
+      "gorsel_arama_terimi": "Uzungöl Trabzon",
+      "wikidata_qid": "Q17993047"
+    },
+    {
+      "ad": "Sultan Murat Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Osmanlı Padişahı IV. Murad'ın doğu seferi dönüşünde konakladığı tarihi yayla, Birinci Dünya Savaşı dönemine ait şehitliği ve geniş çayırlarıyla bölgenin en bilinen yüksek platosudur.",
+      "gorsel_arama_terimi": "Sultan Murat Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Haldizen Deresi ve Buzul Gölleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Uzungöl'ün yukarısındaki Soğanlı Dağları eteklerinde yer alan Balıklıgöl, Aygır Gölü ve Pirömer Gölleri buzul topoğrafyasının karstik oluşumlarını sergileyen dağ yürüyüş rotalarıdır.",
+      "gorsel_arama_terimi": "Haldizen Deresi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şerah Köyü Geleneksel Yerleşimi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Göl çevresindeki vadi yamaçlarına kurulu yerleşim, bölgeye özgü taş temel üzeri ahşap yığma mimari ve geleneksel ambar yapılarıyla Doğu Karadeniz kırsal mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Uzungöl Şerah",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü minzi ya da kolot peynirinin bakır tavada ağır ateşte eritilmesiyle hazırlanan sıcak bir yayla yemeğidir."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Bölge bahçelerinde yetişen taze karalahana yapraklarının pirinç, mısır yarması ve baharatlı kıyma harcıyla sarılıp pişirildiği geleneksel yemektir."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Taş değirmenlerde öğütülen yerel mısır ununun fırınlanmasıyla yapılan, sert kabuklu ve doyurucu geleneksel Karadeniz ekmeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yolları ve yüksek yaylaların ulaşıma tam açık olduğu, doğanın yeşerdiği haziran ile eylül ayları arasındaki dönem ziyaret için uygundur.",
+    "ulasim_notu": "Trabzon il merkezinden sahil yolu üzerinden Of ilçesine, oradan güneye yönelen Solaklı Vadisi güzergâhı takip edilerek kara yoluyla ulaşılır.",
+    "kulturel_ipucu": "Bölgedeki ahşap el sanatları atölyelerinde geleneksel kaşık, beşik ve yayık yapımı gibi el işçiliği örnekleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Uzungöl Trabzon",
+    "Sultan Murat Yaylası",
+    "Haldizen Deresi",
+    "Çaykara Trabzon"
+  ]
+}

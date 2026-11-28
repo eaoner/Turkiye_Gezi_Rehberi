@@ -1,0 +1,56 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Beşikdüzü",
+  "ilce_slug": "besikduzu",
+  "ilce_qid": "Q1973673",
+  "spot": "Trabzon'un batı sınırında Karadeniz kıyıları ile yeşil tepelerin buluştuğu Beşikdüzü, köklü eğitim mirası ve sahil yürüyüş rotalarıyla öne çıkar.",
+  "genel_bakis": "Beşikdüzü, Trabzon il merkezinin batısında, Karadeniz sahil şeridi boyunca uzanan ve güneydeki vadilere doğru kademeli olarak yükselen bir kıyı ilçesidir. Tarih boyunca Doğu Karadeniz kıyı taşımacılığı ve deniz ticareti açısından önemli bir durak olan ilçe, Cumhuriyet döneminde kurulan Köy Enstitüsü mirasıyla bölgenin kültür ve eğitim hayatında öncü bir rol üstlenmiştir. Verimli kıyı topraklarında geleneksel fındık tarımı ve kıyı balıkçılığı temel geçim kaynağını oluşturur.\n\nİlçe coğrafyası, kıyı şeridini izleyen düzlüklerin hemen ardından yükselen yemyeşil yamaçlar ve vadilerle karakterizedir. Beşikdağı etekleri kıyı manzarasını geniş bir açıdan izleme imkânı sunarken sahil kordonu deniz havası almak isteyenler için geniş yürüyüş yolları barındırır. Yayla yollarına açılan güzergâhları, sakin ilçe merkezi ve geleneksel Karadeniz yaşam kültürünü koruyan köyleriyle Beşikdüzü, Trabzon'un özgün kıyı yerleşimlerinden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Beşikdağı Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin güneyinde yükselen ve Karadeniz ile sahil şeridini yüksekten gören doğal seyir noktasıdır. Zengin bitki örtüsü ve yürüyüş patikaları barındırır.",
+      "gorsel_arama_terimi": "Beşikdağı Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Beşikdüzü Sahil Parkı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Karadeniz kıyısı boyunca uzanan, yürüyüş yolları, dalgakıranı ve dinlenme alanlarıyla ilçe sakinlerinin denizle buluştuğu geniş rekreasyon kıyı bandıdır.",
+      "gorsel_arama_terimi": "Beşikdüzü sahil",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Beşikdüzü Köy Enstitüsü Yerleşkesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Cumhuriyet dönemi eğitim hamlesinin Karadeniz'deki simgelerinden biri olan, günümüzde eğitim kurumlarına ev sahipliği yapan anıtsal nitelikteki yerleşkedir.",
+      "gorsel_arama_terimi": "Beşikdüzü Köy Enstitüsü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hamsili Ekmek",
+      "aciklama": "Taze hamsi, mısır unu, pazı veya taze soğan ile harmanlanarak sacda ya da fırında pişirilen geleneksel Karadeniz ekmeğidir."
+    },
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce doğranmış karalahananın pirinç, soğan ve tereyağı ile kendi buharında demlenerek pişirildiği hafif bir sebze yemeğidir."
+    },
+    {
+      "ad": "Isırgan Otu Çorbası",
+      "aciklama": "Taze ısırgan yapraklarının mısır unu ve sarımsak ile kaynatılıp tereyağında dağlanarak hazırlandığı şifalı yöresel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem sahil yürüyüşleri, yeşil yamaç gezileri ve çevre yayla ziyaretleri için en uygun hava koşullarını sunar.",
+    "ulasim_notu": "Trabzon il merkezine yaklaşık 45 kilometre mesafede yer alan ilçeye Karadeniz Sahil Yolu üzerinden kara yolu ve dolmuş seferleriyle rahatlıkla ulaşılır.",
+    "kulturel_ipucu": "İlçenin köklü eğitim geçmişi nedeniyle yerel halkla kültürel miras üzerine sohbet etmek ve haftalık yerel pazardan taze ürünleri incelemek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Beşikdüzü Trabzon",
+    "Beşikdağı Trabzon",
+    "Beşikdüzü sahil"
+  ]
+}

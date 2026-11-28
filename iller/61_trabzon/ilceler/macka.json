@@ -1,0 +1,60 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Maçka",
+  "ilce_slug": "macka",
+  "ilce_qid": "Q2144595",
+  "spot": "Altındere Vadisi'nin sarp kayalıklarına tutunan köklü manastırları, gür ladin ormanları ve kadim yayla kültürüyle Maçka, Doğu Karadeniz'in önemli kültür ve doğa duraklarındandır.",
+  "genel_bakis": "Trabzon'un güneyinde, Zigana Dağları'nın kuzey yamaçlarında yer alan Maçka, tarih boyunca Karadeniz kıyı şeridini Doğu ve İç Anadolu'ya bağlayan kadim İpek Yolu güzergâhında konumlanmıştır. Değirmendere ve Altındere vadilerinin derin yarıntılar oluşturduğu ilçe coğrafyası, gür orman örtüsü, dik vadi yamaçları ve yüksek irtifalı yaylalarla çevrilidir. Bu stratejik ve korunaklı topoğrafya, ilk çağlardan itibaren yerleşim görmesini sağlamış, özellikle Doğu Roma ve Trabzon İmparatorluğu dönemlerinde vadi boyunca manastır merkezli yoğun bir dini ve kültürel hayat gelişmiştir.\n\nİlçenin mimari ve kültürel çehresi, vadinin sarp kayalıklarına ustalıkla inşa edilen taş manastır yapıları, geleneksel ahşap yayla evleri ve zengin orman ekosistemiyle şekillenmiştir. Altındere Vadisi Millî Parkı ve Hamsiköy vadisi gibi alanlar hem biyolojik çeşitlilik hem de tarihsel miras bakımından ilçenin karakterini belirler. Yüksek rakımlı otlaklarda sürdürülen geleneksel hayvancılık kültürü, yöreye özgü süt ürünlerinin kalitesini artırarak köklü bir gastronomi mirası oluşturmuştur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sümela Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Altındere Vadisi'nde Karadağ'ın sarp kayalık yamacına oyulmuş olan yapı topluluğu; ana kaya kilisesi, şapeller, mutfak, keşiş odaları, kütüphane ve kutsal ayazma bölümlerinden meydana gelir. İç ve dış duvarları kaplayan freskler farklı dönemlere ait sahneleri barındırır.",
+      "gorsel_arama_terimi": "Sumela Monastery",
+      "wikidata_qid": "Q746347"
+    },
+    {
+      "ad": "Altındere Vadisi Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Doğu ladini, kestane ve gürgen ağaçlarından oluşan zengin orman dokusu, sarp kanyon duvarları ve vadiden akan dere yatağıyla koruma altına alınmış doğal alandır. Doğal yürüyüş patikaları ve vadi florası bölgenin ekolojik zenginliğini yansıtır.",
+      "gorsel_arama_terimi": "Altindere Valley National Park",
+      "wikidata_qid": "Q4736666"
+    },
+    {
+      "ad": "Vazelon Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Değirmendere Vadisi yamaçlarında çam ormanları arasına kurulmuş, bölgenin en eski manastır yerleşimlerinden biridir. Günümüze ulaşan yapı kalıntıları ve şapelinde yer alan freskler bölgedeki erken Hristiyanlık dönemine dair izler taşır.",
+      "gorsel_arama_terimi": "Vazelon Monastery",
+      "wikidata_qid": "Q4102554"
+    },
+    {
+      "ad": "Kuştul Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Esiroğlu beldesi Şimşirli Köyü sınırlarında sarp bir tepe üzerine inşa edilmiş tarihi manastırdır. Vadiye hâkim konumu ve taş duvar kalıntılarıyla bölgenin manastır geleneğinin önemli temsilcileri arasında yer alır.",
+      "gorsel_arama_terimi": "Kustul Monastery",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hamsiköy Sütlacı",
+      "aciklama": "Zigana yamaçlarındaki yaylalarda otlayan ineklerin tam yağlı sütü, pirinç ve şekerle ağır ateşte pişirildikten sonra fırınlanan, üzeri kavrulmuş fındıkla sunulan tescilli süt tatlısıdır."
+    },
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü telli peynirin bakır tavada homojen kıvama gelene kadar kavrulup uzatılmasıyla hazırlanan geleneksel Karadeniz kahvaltı yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası vadi florasının canlılığı, yayla geçişleri ve kültür turları açısından en verimli dönemdir.",
+    "ulasim_notu": "Trabzon il merkezinden güneye doğru uzanan E97 karayolu üzerinden vadi boyunca toplu taşıma veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağlık vadilerde hava koşulları gün içinde hızla değişebileceğinden uygun arazi yürüyüş ekipmanı bulundurulması önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sumela Monastery Trabzon",
+    "Altindere Valley National Park",
+    "Vazelon Monastery",
+    "Hamsikoy Trabzon"
+  ]
+}

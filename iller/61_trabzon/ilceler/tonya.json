@@ -1,0 +1,52 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Tonya",
+  "ilce_slug": "tonya",
+  "ilce_qid": "Q14496723",
+  "spot": "Trabzon'un iç kesimlerinde yükselen Tonya; zengin yayla kültürü, kendine özgü tereyağı ve yemyeşil vadileriyle Karadeniz doğasını yansıtır.",
+  "genel_bakis": "Tonya, Doğu Karadeniz Dağları'nın engebeli yamaçlarında, Fol Deresi Vadisi boyunca uzanan dağlık bir yerleşim merkezidir. Kıyı şeridinden içeriye doğru uzanan derin vadiler, zengin ladin ve kayın ormanlarıyla çevrilidir. Coğrafi yapısı gereği yaylacılık geleneğinin köklü şekilde sürdüğü ilçe, pastoral peyzajı ve geleneksel kırsal yaşam tarzıyla dikkat çeker.\n\nTarih boyunca hayvancılık ve yayla kültürü etrafında şekillenen ilçe, bilhassa süt ürünleri ve kendine has aromaya sahip coğrafi işaretli tereyağıyla tanınır. Yaz aylarında Kadıralak ve Erikbeli gibi yüksek rakımlı yaylalar şenliklere, yürüyüş rotalarına ve endemik bitki gözlemlerine ev sahipliği yapar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kadıralak Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek rakımlı konumu ve geniş çayırlıklarıyla bilinen yayla, ilkbahar aylarında açan mavi yıldız çiçekleriyle biyolojik çeşitlilik sunar. Yürüyüş ve doğa fotoğrafçılığı rotalarının merkezindedir.",
+      "gorsel_arama_terimi": "Kadıralak Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Canik Şelalesi ve Yürüyüş Yolu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan şelale, ahşap yürüyüş platformları ve gür orman örtüsüyle çevrili vadi tabanında serin bir dinlenme ve gözlem koridoru oluşturur.",
+      "gorsel_arama_terimi": "Canik Şelalesi Tonya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Erikbeli Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gümüşhane ve Giresun sınırlarına yakın platoda yer alan yayla, geniş otlakları ve geleneksel yayla mimarisine ait ahşap taş karışımı yerleşimleriyle öne çıkar.",
+      "gorsel_arama_terimi": "Erikbeli Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tonya Tereyağı",
+      "aciklama": "Yüksek rakımlı meralarda beslenen ineklerin sütünden geleneksel yöntemlerle elde edilen, sarı rengi ve aromasıyla tescilli coğrafi işaretli lezzettir."
+    },
+    {
+      "ad": "Tonya Kaşarı ve Kolot Peyniri",
+      "aciklama": "Mıhlama ve kuymak yapımında eriyebilen dokusuyla kullanılan, yöre sütlerinden üretilen yağlı geleneksel peynirlerdir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları yayla gezileri ile doğa yürüyüşleri için en uygun dönemdir.",
+    "ulasim_notu": "Vakfıkebir sahil yolundan güneye ayrılan kara yolu takip edilerek vadi boyunca ilçeye ulaşılır.",
+    "kulturel_ipucu": "Yaz aylarında düzenlenen yayla etkinlikleri ve pazarlarda geleneksel el sanatları ile ahşap ürünler incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kadıralak Yaylası",
+    "Canik Şelalesi Tonya",
+    "Tonya Trabzon manzara"
+  ]
+}

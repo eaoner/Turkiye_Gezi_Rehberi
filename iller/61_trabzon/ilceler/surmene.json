@@ -1,0 +1,53 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Sürmene",
+  "ilce_slug": "surmene",
+  "ilce_qid": "Q1893951",
+  "spot": "Karadeniz kıyısında asırlık bıçakçılık zanaatı, ahşap tekne yapım ustalığı ve sivil mimari mirasıyla öne çıkan tarihi sahil kenti.",
+  "genel_bakis": "Trabzon'un doğusunda yer alan Sürmene, dik Karadeniz dağlarının kıyı şeridiyle buluştuğu derin vadiler üzerine kuruludur. Antik Çağ'dan itibaren önemli bir liman ve yerleşim noktası olan ilçe, geçmişten günümüze demir işleme geleneği ve denizcilik kültürüyle tanınır. Karadeniz'in zorlu coğrafyasına uyum sağlayan Sürmene halkı, geleneksel el yapımı dövme bıçakları ve ahşap taka yapımındaki ustalığıyla kente güçlü bir zanaat kimliği kazandırmıştır.\n\nİlçenin iç kesimlerine doğru yükselen yamaçlar, gür çay bahçeleri ve fındıklıklarla kaplıdır. Vadi içlerinde yer alan geleneksel taş zeminli ahşap konaklar, Doğu Karadeniz sivil mimarisinin özgün örneklerini sunar. Denizden yaylalara kadar uzanan bu zengin kültürel ve coğrafi katman, Sürmene'yi bölgenin geleneksel yaşam tarzını ve zanaat hafızasını koruyan önemli merkezlerinden biri haline getirmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Memiş Ağa Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyılda Kastel mevkisinde inşa edilen konak, Doğu Karadeniz sivil mimarisinin en anıtsal örneklerindendir. Taş zemin kat üzerine ahşap karkas tekniğiyle yükselen yapı, zarif iç ahşap oymaları ve tavan süslemeleriyle bölgenin mimari ustalığını yansıtır.",
+      "gorsel_arama_terimi": "Memiş Ağa Konağı Sürmene",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çamburnu Doğa Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sarıçam ormanlarının denize kadar indiği ender kıyı ekosistemlerinden biridir. Kıyı boyunca uzanan dik kayalıklar ve sarıçam ağaçlarının dalga boyuyla birleştiği alan, Karadeniz sahil yolunda özgün bir doğal mola ve seyir noktası oluşturur.",
+      "gorsel_arama_terimi": "Çamburnu Sürmene Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dirlik Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Manahoz Deresi üzerinde vadi boyunca uzanan Osmanlı dönemi tek gözlü taş kemer köprüsüdür. Kesme taştan inşa edilen dayanıklı yapısı, dere sularının şiddetli akışına asırlardır meydan okuyan özgün bir mühendislik örneğidir.",
+      "gorsel_arama_terimi": "Sürmene tarihi kemer köprü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sürmene Pidesi",
+      "aciklama": "İlçenin tescilli lezzeti olan yuvarlak formdaki açık Karadeniz pidesidir. Fırından çıkınca ortasına yerel tereyağı ve yayla kolot peyniri eklenerek sıcak servis edilir."
+    },
+    {
+      "ad": "Hamsili Ekmek",
+      "aciklama": "Taze hamsi, mısır unu, pırasa, pazı ve nane harcının harmanlanmasıyla fırınlanan geleneksel bir kıyı lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları bölgenin orman ve yayla dokusunu incelemek için en elverişli dönemdir.",
+    "ulasim_notu": "Trabzon il merkezine yaklaşık 40 kilometre mesafede olup Karadeniz Sahil Yolu (D010) üzerinden kolayca ulaşılır.",
+    "kulturel_ipucu": "İlçe merkezindeki zanaatkâr atölyelerinde geleneksel sürmene bıçağının dövme ve çelik işleme aşamaları gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Memis Aga Konagi",
+    "Camburnu Trabzon",
+    "Surmene sahili",
+    "Surmene Manahoz deresi"
+  ]
+}

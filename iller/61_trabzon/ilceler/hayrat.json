@@ -1,0 +1,56 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Hayrat",
+  "ilce_slug": "hayrat",
+  "ilce_qid": "Q49104088",
+  "spot": "Of Vadisi'nin iç kesimlerinde yükselen Hayrat, yamaçlara serilen çay bahçeleri, gür akarsuları ve tarihi taş kemer köprüleriyle Doğu Karadeniz'in kırsal dokusunu yaşatır.",
+  "genel_bakis": "Trabzon'un doğusunda, deniz kıyısından içeriye uzanan vadiler boyunca konumlanan Hayrat, Baltacı Deresi havzası etrafında şekillenen engebeli bir topoğrafyaya sahiptir. Tarih boyunca kıyı şeridi ile Doğu Karadeniz Dağları'nın iç kesimleri arasında bir geçiş kuşağı oluşturan ilçe, dik yamaçlara kurulmuş yerleşimleri ve taraçalanmış tarım arazileriyle dikkat çeker. Yörenin temel ekonomik ve kültürel dinamiğini çay ve fındık tarımı belirlerken, sarp arazinin doğurduğu zorluklar asırlık ahşap ve taş mimari geleneklerle aşılmıştır.\n\nYüksek kesimlerinde yaylacılık kültürünün canlılığını koruduğu Hayrat, derin vadileri aşan kemer köprüleri, dik yamaçlardan dökülen şelaleleri ve zengin orman örtüsüyle öne çıkar. Bölge, kıyı şeridinin hareketliliğinden uzaklaşarak geleneksel Karadeniz vadi yerleşimlerini, ahşap serenderleri ve su değirmenlerini yerinde gözlemlemek isteyenler için sakin ve özgün bir coğrafya sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Baltacı Deresi Kemer Köprüleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hayrat vadisi boyunca akan Baltacı Deresi ve kolları üzerine inşa edilen Osmanlı dönemi tek gözlü taş kemer köprüler, yörenin geleneksel mimari mirasını yansıtır. Yontma ve moloz taş işçiliğiyle sarp vadi yamaçlarını birbirine bağlayan yapılar, tarihi yaya yollarının günümüze ulaşan somut tanıklarıdır.",
+      "gorsel_arama_terimi": "Hayrat taş kemer köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Baltacı Deresi Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Of ile Hayrat arasında derinleşen Baltacı Deresi Vadisi, dik yamaçları saran gür kızılağaç ve kestane ormanlarıyla çevrilidir. Akarsu boyunca uzanan vadi tabanı, serin suları ve vadi yamaçlarındaki küçük şelaleleriyle bölgenin karakteristik nehir peyzajını oluşturur.",
+      "gorsel_arama_terimi": "Hayrat Baltacı Deresi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hayrat Yaylaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin güneyinde, Doğu Karadeniz Dağları'nın yüksek sırtlarına doğru açılan yaylalar, yaz aylarında geleneksel hayvancılık faaliyetlerine ev sahipliği yapar. Sis denizinin kapladığı vadi yamaçlarını tepeden gören geniş çayırlıklar, geleneksel yayla mimarisinin örneklerini barındırır.",
+      "gorsel_arama_terimi": "Hayrat yaylaları Trabzon",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Trabzon Çayı",
+      "aciklama": "Hayrat'ın sisli ve eğimli yamaçlarında yetiştirilen çay yapraklarından elde edilen, buruk aroması ve berrak kırmızı rengiyle öne çıkan bölgeye özgü siyah çay."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Taş değirmenlerde öğütülen yerel mısır ununun fırınlanmasıyla hazırlanan, sert kabuklu ve yoğun dokulu geleneksel ekmek türü."
+    },
+    {
+      "ad": "Karalahana Çorbası",
+      "aciklama": "İnce kıyılmış taze karalahana yapraklarının mısır yarması, barbunya fasulye ve acı biberle birlikte ağır ateşte pişirildiği yöresel çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğanın canlandığı ve yaylaların açıldığı mayıs ile eylül ayları arasındaki dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Trabzon il merkezine yaklaşık 70 kilometre mesafede bulunan ilçeye Of sahil hattından güneye ayrılan D010 karayolu bağlantısıyla ulaşılır.",
+    "kulturel_ipucu": "Dağınık yerleşim dokusunda çay toplama dönemlerinde tarlalarda yardımlaşma geleneği olan imece kültürü yakından gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hayrat Trabzon",
+    "Baltacı Deresi Hayrat",
+    "Hayrat taş köprü Trabzon"
+  ]
+}

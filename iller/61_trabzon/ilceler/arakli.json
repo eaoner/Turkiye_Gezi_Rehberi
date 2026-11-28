@@ -1,0 +1,63 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Araklı",
+  "ilce_slug": "arakli",
+  "ilce_qid": "Q764830",
+  "spot": "Karadere Vadisi boyunca Karadeniz kıyısından Kaçkar yamaçlarına uzanan Araklı, tarihi kaleleri, yaylaları ve taş mimarisiyle öne çıkar.",
+  "genel_bakis": "Araklı, Doğu Karadeniz sahil şeridinde Karadere'nin denize döküldüğü vadide kurulmuş köklü bir yerleşimdir. Antik çağlardan itibaren sahil ile Bayburt ve Doğu Anadolu yaylalarını birbirine bağlayan tarihi kervan yolunun başlangıç noktalarından birini oluşturur. İlçe merkezi deniz seviyesinde düzlükte yer alırken güneye doğru uzanan vadi boyunca rakım hızla yükselir, yemyeşil fındık bahçeleri ile ladin ormanları yerini dik yamaçlara ve geniş yayla düzlüklerine bırakır.\n\nİlçenin iç kesimlerinde yükselen tarihi Canayer Kalesi ve vadiye hakim Kalecik Kalesi, bölgenin savunma ve gözetleme geçmişini yansıtır. Karadere Vadisi üzerindeki tarihi taş kemer köprüler, Pazarcık Yaylası ve Asmasu Şelalesi gibi doğal varlıklar hem doğa yürüyüşü rotaları hem de geleneksel yayla kültürü açısından zengin bir coğrafya sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kalecik Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Araklı sahilinde deniz kıyısındaki kayalık bir burun üzerinde yükselen kale, antik çağlardan itibaren kıyı güvenliğini ve doğal limanı denetlemek amacıyla kullanılmıştır.",
+      "gorsel_arama_terimi": "Araklı Kalecik Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Canayer Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karadere Vadisi'ne hakim sarp tepe üzerinde konumlanan kale kalıntısı, antik kervan yolunu denetleyen stratejik savunma hatlarından biridir.",
+      "gorsel_arama_terimi": "Araklı Canayer Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pazarcık Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Araklı'nın güney kesiminde yer alan yayla, zengin orman dokusu, temiz dağ suları ve geleneksel yaylacılık kültürüyle doğa yürüyüşleri için önemli bir merkezdir.",
+      "gorsel_arama_terimi": "Araklı Pazarcık Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Asmasu Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karadere Vadisi içindeki kayalık yamaçlardan dökülen şelale, gür su debisi ve çevresindeki zengin bitki örtüsüyle doğal bir durak noktasıdır.",
+      "gorsel_arama_terimi": "Araklı Asmasu Şelalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Araklı Aho Peyniri",
+      "aciklama": "Araklı yaylalarında otlayan ineklerin sütünden geleneksel yöntemlerle mayalanarak üretilen, gözenekli yapıya sahip aromatik yöresel peynir türüdür."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Yöre bağlarında yetiştirilen taze karalahana yapraklarının mısır yarması, pirinç ve kıyma harcıyla sarılarak ağır ateşte pişirildiği geleneksel yemek."
+    },
+    {
+      "ad": "Kuymak",
+      "aciklama": "Yöre mısır unu, tereyağı ve yayla tulum peynirinin bakır tavada ağır ağır kavrulup eritilmesiyle hazırlanan sıcak kahvaltı lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla ve vadileri gezmek için en elverişli zaman mayıs ile ekim ayları arasındaki dönemdir; kış aylarında yüksek kesimler yoğun kar alır.",
+    "ulasim_notu": "Trabzon il merkezine yaklaşık otuz kilometre mesafedeki ilçeye sahil devlet yolu üzerinden düzenli minibüs ve otobüs seferleriyle ulaşılır.",
+    "kulturel_ipucu": "Yaz aylarında düzenlenen yayla şenliklerinde kemençe eşliğinde oynanan horon geleneğini ve yayla göçü kültürünü gözlemlemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Araklı Kalecik Kalesi",
+    "Araklı Karadere Vadisi",
+    "Araklı Pazarcık Yaylası"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Of",
+  "ilce_slug": "of",
+  "ilce_qid": "Q2260832",
+  "spot": "Solaklı Vadisi'nin Karadeniz ile buluştuğu noktada yer alan Of, çay bahçeleriyle kaplı yamaçları, tarihi taş köprüleri ve köklü kültürel mirasıyla Doğu Karadeniz'in karakteristik kıyı yerleşimlerinden biridir.",
+  "genel_bakis": "Trabzon'un doğusunda, Rize sınırına komşu bir konumda bulunan Of, Solaklı Çayı ve Baltacı Deresi vadilerinin açıldığı verimli bir kıyı şeridinde yer alır. Tarih boyunca Doğu Karadeniz sahil yolu ile iç kesimler arasındaki geçiş noktalarından biri olan ilçe, tipik engebeli Karadeniz topoğrafyasına sahiptir. Derin vadiler boyunca uzanan dik yamaçlar zümrüt yeşili çay tarlaları ve fındık bahçeleriyle örtülüdür. Sahil düzlüğünden iç kesimlere doğru yükselen coğrafyası, zengin su kaynakları ve sisli dağ manzaralarıyla bölgenin özgün tabiatını yansıtır.\n\nİlçenin tarihi ve kültürel dokusu geleneksel Karadeniz mimarisinin ahşap ve taş işçiliği örnekleriyle şekillenmiştir. Vadiler boyunca inşa edilen tarihi kemer köprüler, kırsal mahallelerde korunan ahşap konaklar ve camiler yerel mirasın önemli unsurlarıdır. Yörede çay tarımına dayalı ekonomik yapı, geleneksel el sanatları ve zengin sözlü kültür günlük yaşamın ayrılmaz bir parçasıdır. Kıyıdan iç kesimlere doğru uzanan yayla yolları, Karadeniz kırsalının sakin ve üretken atmosferini yakından gözlemleme imkânı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çapsal Kemer Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Solaklı Vadisi güzergâhında yer alan köprü, yöreye özgü kesme ve moloz taş işçiliğiyle inşa edilmiştir. Tek kemerli yapısıyla akarsuyun iki yakasını birbirine bağlayan tarihi geçit, Karadeniz mimarisinin sağlamlığını yansıtır.",
+      "gorsel_arama_terimi": "Of taş kemer köprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Solaklı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Of ilçe merkezinden başlayarak güneye, Uzungöl ve Soğanlı Dağları istikametine uzanan geniş vadi, dik yamaçları kaplayan çay bahçeleri ve gür akarsu yatağı ile Karadeniz doğasını bütün ihtişamıyla gözler önüne serer.",
+      "gorsel_arama_terimi": "Solaklı Vadisi Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Of Sahil Parkı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Karadeniz kıyısı boyunca düzenlenen sahil alanı, yürüyüş parkurları, dinlenme alanları ve denize açılan geniş kıyı manzarasıyla hem ilçe sakinlerinin hem de seyahat edenlerin uğrak noktasıdır.",
+      "gorsel_arama_terimi": "Trabzon Of sahil",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Of Çayı",
+      "aciklama": "İlçenin dik ve sisli yamaçlarında yetiştirilen çay yapraklarından elde edilen, koyu rengi ve kendine has aromasıyla öne çıkan geleneksel siyah çay."
+    },
+    {
+      "ad": "Karalahana Diblesi",
+      "aciklama": "İnce doğranmış taze karalahana yapraklarının pirinç veya bulgur ile tereyağında kavrulmasıyla pişirilen yöresel sebze yemeği."
+    },
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, yayık tereyağı ve yöresel telli kolot peynirinin bakır tavada ağır ateşte kavrulup uzatılmasıyla hazırlanan Karadeniz lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğanın canlandığı ve yayla güzergâhlarının açık olduğu mayıs ile ekim ayları arası ziyaret için en uygun dönemdir.",
+    "ulasim_notu": "Trabzon il merkezine yaklaşık elli kilometre mesafededir; Karadeniz sahil yolu ve Solaklı Vadisi kara yolu bağlantılarıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "İç kesimlerdeki vadi köylerini gezerken ahşap serenderleri ve eğimli yamaçlardaki geleneksel çay hasadı yöntemlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Of Trabzon",
+    "Solaklı Deresi Of",
+    "Trabzon çay bahçeleri"
+  ]
+}

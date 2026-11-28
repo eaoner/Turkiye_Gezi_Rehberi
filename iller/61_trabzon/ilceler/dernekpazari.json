@@ -1,0 +1,56 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Dernekpazarı",
+  "ilce_slug": "dernekpazari",
+  "ilce_qid": "Q49102803",
+  "spot": "Solaklı Vadisi'nin dik yamaçlarında el sanatları geleneğini, asırlık taş kemer köprüleri ve Doğu Karadeniz'in gür orman dokusunu koruyan dağ yerleşimi.",
+  "genel_bakis": "Dernekpazarı, Trabzon'un doğu kesiminde Solaklı Deresi boyunca uzanan derin vadinin dik yamaçlarına kurulmuş sakin bir ilçedir. Of kıyılarından Çaykara ve Uzungöl havzasına uzanan tarihi ticaret ve göç güzergâhında yer alan ilçe, coğrafi yapısının getirdiği engebeli topoğrafyası, zengin dere ekosistemi ve ladin ile kestane ormanlarıyla çevrili yeşil dokusuyla öne çıkar. Geleneksel ahşap mimarinin izlerini taşıyan köy yerleşimleri, vadinin derinliklerine serpiştirilmiş olup bölgenin sarp doğasıyla bütünleşmiştir.\n\nİlçenin kültürel kimliğinde el dokuması kumaşlar, hasır sepetçilik ve ahşap oymacılığı köklü bir geçmişe sahiptir. Solaklı Vadisi'nin iki yakasını birbirine bağlayan tarihi taş kemer köprüler, Osmanlı dönemi taş ustalığını günümüze aktaran anıtsal yapılardır. Kırsal yaşamın ve tarım kültürünün çay ile fındık bahçeleri ekseninde sürdüğü Dernekpazarı, Doğu Karadeniz'in iç kesimlerine açılan doğal bir kapı niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Solaklı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Of ile Çaykara hattı arasında derin bir koridor oluşturan vadi, Solaklı Deresi boyunca uzanan zengin bitki örtüsü ve dik yamaçlarıyla ilçenin omurgasını oluşturur.",
+      "gorsel_arama_terimi": "Solakli Vadisi Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Taş Kemer Köprüler",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Solaklı Deresi ve vadiye bağlanan yan kollar üzerinde kesme taş işçiliğiyle harçsız veya kireç harçlı olarak inşa edilen kemer köprüler, bölgenin tarihi ulaşım mirasıdır.",
+      "gorsel_arama_terimi": "Dernekpazari tas kopru Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Holenik Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin yüksek dağ kuşağında yer alan yayla, geleneksel taş ve ahşap yayla evleri ile geniş çayır alanlarıyla Karadeniz kırsal mimarisinin yaylacılık kültürünü yaşatır.",
+      "gorsel_arama_terimi": "Holenik Yaylasi Trabzon",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kuymak",
+      "aciklama": "Yerli mısır unu, yayık tereyağı ve bölgeye özgü kolot peynirinin bakır tavada ağır ateşte eritilerek hazırlanmasıyla yapılan yöresel lezzet."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "Bölgenin zengin sebze tarımında temel ürün olan taze karalahana yapraklarının pirinç, mısır yarması ve baharatlı harçla sarılmasıyla pişirilen geleneksel tencere yemeği."
+    },
+    {
+      "ad": "Mısır Ekmeği",
+      "aciklama": "Geleneksel su değirmenlerinde öğütülmüş sarı mısır unundan taş fırınlarda veya saç üzerinde pişirilen, kıvamlı ve tok dokulu Karadeniz ekmeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, yağışların nispeten dengelendiği ve vadi doğasının en canlı gözlemlendiği en uygun zamandır.",
+    "ulasim_notu": "Trabzon il merkezinden sahil yolu takip edilerek Of üzerinden Solaklı Vadisi güzergâhındaki D915 karayolu ile ilçeye yaklaşık bir saatte ulaşılır.",
+    "kulturel_ipucu": "İlçede sürdürülen ahşap kaşık ve hasır sepet gibi geleneksel zanaat ürünlerini mahalli pazarlarda incelemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Dernekpazari Trabzon",
+    "Solakli Vadisi Trabzon",
+    "Solakli Deresi Dernekpazari"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Akçaabat",
+  "ilce_slug": "akcaabat",
+  "ilce_qid": "Q2610839",
+  "spot": "Karadeniz kıyısında köklü denizcilik geçmişi, korunmuş Osmanlı dönemi sivil mimarisi ve geleneksel mutfak kültürüyle öne çıkan sahil ilçesi.",
+  "genel_bakis": "Karadeniz sahil şeridinde Trabzon kent merkezinin batısında uzanan Akçaabat, antik çağlardan bu yana stratejik bir liman ve ticaret yerleşimi kimliği taşır. Tarihsel süreçte Pulathane adıyla da anılan ilçe, denizle doğrudan bütünleşen kıyı şeridi ile güneye doğru hızla yükselen engebeli vadiler ve yaylalar arasında basamaklar halinde kurulmuştur. Dik yamaçlara uyum sağlayan geleneksel yerleşim dokusu, Karadeniz ikliminin getirdiği gür bitki örtüsü ve deniz ticareti mirası kentsel kimliğin temel taşlarını oluşturur.\n\nİlçenin en özgün kültürel mirası, dik sokakları ve ahşap karkas taş dolgulu konaklarıyla günümüze ulaşan tarihi mahalleleridir. Osmanlı döneminden kalan konut mimarisi, taş döşeli dar sokakları ve asırlık çınarlarıyla Akçaabat, geçmişin gündelik yaşam biçimini hissettirir. Sahil boyunca uzanan yürüyüş yolları, kıyı balıkçılığı geleneği ve yayla kültürünü yaşatan doğal geçiş koridorları ilçenin turizm ve coğrafi zenginliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ortamahalle Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Arnavut kaldırımlı dik sokakları, beyaz badanalı kiremit çatılı Osmanlı dönemi konakları ve taş duvarlı bahçeleriyle koruma altına alınmış tarihi kentsel sit alanı.",
+      "gorsel_arama_terimi": "Akçaabat Ortamahalle tarihi evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ortamahalle St. Michael Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ortamahalle sırtlarında yer alan, kesme taş mimarisi ve zemin mozaikleriyle dikkat çeken Geç Bizans dönemi tarihi dini yapı.",
+      "gorsel_arama_terimi": "Akçaabat Ortamahalle St Michael Kilisesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sera Gölü Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "1950 yılındaki heyelan sonucu dere yatağının kapanmasıyla oluşan, orman örtüsüyle çevrili doğal set gölü ve yürüyüş alanı.",
+      "gorsel_arama_terimi": "Sera Gölü Trabzon Akçaabat",
+      "wikidata_qid": "Q7452668"
+    },
+    {
+      "ad": "Hıdırnebi Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güneyindeki yüksek platoda yer alan, çam ormanları, sis denizi manzaraları ve geleneksel yayla şenlikleriyle tanınan doğal açık alan.",
+      "gorsel_arama_terimi": "Hıdırnebi Yaylası Trabzon",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akçaabat Köftesi",
+      "aciklama": "Yöreye özgü dana eti, sarımsak ve ekmek içi ile yoğrulup meşe kömürü ızgarasında pişirilen coğrafi işaret tescilli lezzet."
+    },
+    {
+      "ad": "Trabzon Tereyağlı Kuymak",
+      "aciklama": "Mısır unu, kolot peyniri ve yöresel tereyağının kısık ateşte eritilerek hazırlandığı geleneksel sıcak kahvaltılık."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı; yayla gezileri ve tarihi mahalle yürüyüşleri için hava şartlarının en uygun olduğu dönemdir.",
+    "ulasim_notu": "Trabzon şehir merkezine 13 kilometre mesafede bulunan ilçeye sahil yolu üzerinden düzenli toplu taşıma araçlarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Ortamahalle'nin dik ve taş döşeli merdivenli sokaklarını yürürken rahat tabanlı yürüyüş ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Akçaabat Ortamahalle tarihi evleri",
+    "Sera Gölü Trabzon",
+    "Hıdırnebi Yaylası"
+  ]
+}

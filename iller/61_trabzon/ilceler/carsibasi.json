@@ -1,0 +1,56 @@
+{
+  "plaka": "61",
+  "il_adi": "Trabzon",
+  "ilce_adi": "Çarşıbaşı",
+  "ilce_slug": "carsibasi",
+  "ilce_qid": "Q2901047",
+  "spot": "Karadeniz kıyısında balıkçılık geleneği ve asırlık keşşan dokumasıyla öne çıkan, kıyı ile vadi köylerinin buluştuğu sahil ilçesi.",
+  "genel_bakis": "Çarşıbaşı, Trabzon'un batı sahil şeridinde, Akçaabat ile Vakfıkebir arasında uzanan köklü bir kıyı yerleşimidir. Tarih boyunca balıkçılık ve deniz ticaretinin canlı olduğu ilçe, fındık bahçeleriyle kaplı yamaçları ve kıyı boyunca uzanan limanlarıyla geleneksel Karadeniz yaşam kültürünü kesintisiz sürdürmektedir. Kıyı düzlüğünden güneye doğru yükselen vadiler, yerel zanaatların ve tarımsal üretimin doğayla iç içe geliştiği kırsal dokuyu şekillendirir.\n\nİlçenin en belirgin kültürel kimliğini asırlardır tezgahlarda üretilen keşşan dokuması oluşturur. Kırmızı, sarı ve siyah çizgili bu geleneksel örtü kumaşı, Karadeniz kadınlarının gündelik yaşamında ve yöre folklorunda önemli bir yere sahiptir. Balıkçı barınakları, kıyı boyunca uzanan fenerler ve vadilerdeki yayla yolları, ilçeyi hem deniz hem de kırsal miras açısından özgün bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yoroz Burnu ve Feneri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karadeniz kıyı hattında denizcilerin seyir güvenliğini sağlayan fener, Karadeniz sahil şeridinde manzaraya hakim konumu ve tarihi denizcilik mirasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Yoroz Feneri Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çarşıbaşı Balıkçı Barınağı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin temel geçim kaynağı olan kıyı balıkçılığının merkezi durumundaki liman, ağ tamir eden balıkçıları ve geleneksel tekneleriyle Karadeniz deniz kültürünü yansıtır.",
+      "gorsel_arama_terimi": "Çarşıbaşı limanı Trabzon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Geleneksel Keşşan Dokuma Atölyeleri",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Yöreye özgü sarı, kırmızı ve siyah desenli pamuklu keşşan kumaşının el tezgahlarında dokunduğu atölyeler, bölgenin somut olmayan kültürel mirasını yaşatır.",
+      "gorsel_arama_terimi": "Keşşan dokuma Çarşıbaşı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karadeniz Hamsi Tavası",
+      "aciklama": "Mısır ununa bulanarak kızgın tavada dairesel biçimde dizilerek pişirilen, ilçenin kıyı balıkçılığı geleneğini yansıtan temel kış yemeği."
+    },
+    {
+      "ad": "Keşan Tatlısı",
+      "aciklama": "Yörede fındık ve geleneksel şerbetle hazırlanan, kültürel günlerde sunulan yerel bir tatlı çeşidi."
+    },
+    {
+      "ad": "Karalahana Sarması",
+      "aciklama": "İnce kıyılmış mısır yarması, pirinç ve yöresel baharatlarla hazırlanan iç harcın haşlanmış karalahana yapraklarına sarılmasıyla yapılan yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları kıyı yürüyüşleri ve vadi köylerini keşfetmek için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Trabzon il merkezine yaklaşık 34 kilometre mesafede olup Karadeniz Sahil Yolu üzerinden düzenli minibüs ve otobüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Haftalık kurulan ilçe pazarında el dokuması keşşan kumaşları ve vadilerde üretilen taze köy ürünleri bir arada incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yoroz Feneri Trabzon",
+    "Çarşıbaşı Trabzon sahil",
+    "Keşşan dokuma tezgâhı"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "14",
+  "il_adi": "Bolu",
+  "ilce_adi": "Yeniçağa",
+  "ilce_slug": "yenicaga",
+  "ilce_qid": "Q4456549",
+  "spot": "Yeniçağa Gölü ve zengin sulak alan ekosistemiyle öne çıkan ilçe, kadim İpek Yolu güzergâhında sakin bir mola noktası sunar.",
+  "genel_bakis": "Bolu'nun doğusunda, Bolu Dağı ile Gerede arasındaki bereketli çöküntü havzasında yer alan Yeniçağa, tarih boyunca doğu ile batıyı bağlayan ana kervan yollarının üzerinde konumlanmıştır. Evliya Çelebi'nin Seyahatnâme'sinde de andığı ilçe, geçmişte kervansarayları, köklü aşçılık geleneği ve pazar kültürüyle dikkat çeken önemli bir menzil yerleşimi kimliği taşımıştır. Günümüzde ise modern karayolu ağının kavşağında yer alırken geleneksel kasaba dokusunu muhafaza etmeyi başarmıştır.\n\nİlçenin en belirleyici coğrafi unsuru, merkezine bitişik konumdaki tektonik kökenli Yeniçağa Gölü ve çevresindeki geniş torf alanlarıdır. Kuş göç yolları üzerinde kritik bir sulak alan olan bu havza, biyolojik çeşitliliği ve dingin pastoral peyzajıyla doğa gözlemcilerine kucak açar. Hem sucul hayatı hem de zengin orman dokusuyla ilçe, bölgenin ekolojik dengesinde vazgeçilmez bir yere sahiptir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yeniçağa Gölü ve Sulak Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tektonik çanakta oluşan tatlı su gölü, sazlıkları ve geniş turbalık alanlarıyla onlarca su kuşu türünün üreme ve göç dönemindeki ana barınma sahasıdır. Doğa yürüyüşü ve kuş gözlemi için önemli bir duraktır.",
+      "gorsel_arama_terimi": "Yenicaga Golu Bolu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeniçağa Kuş Gözlem Kulesi ve Yürüyüş Yolu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Göl kıyısı boyunca uzanan ahşap yürüyüş platformu ve seyir kulesi, sulak alan florası ile balıkçıl, leylek ve ördek türlerini doğal yaşamlarını bozmadan izleme imkânı sağlar.",
+      "gorsel_arama_terimi": "Yenicaga Golu kus gozlem",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeniçağa Tarihi Hamamı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminden intikal eden klasik kubbeli taş hamam, kervan yolu menzil yapılarının ilçe merkezindeki temsilcilerindendir ve geleneksel Horasan harçlı mimarisini korumaktadır.",
+      "gorsel_arama_terimi": "Yenicaga tarihi hamam",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keşli Cevizli Erişte",
+      "aciklama": "Geleneksel yöntemle kurutulmuş süzme yoğurt peyniri keş ve dövülmüş dağ cevizinin tereyağında kavrularak el açması erişteyle buluşturulduğu yöresel yemek."
+    },
+    {
+      "ad": "Kızılcık Tarhanası",
+      "aciklama": "Dağlardan toplanan yaban kızılcığı püresi ve un mayalanmasıyla hazırlanan, ekşimsi aroması ve kendine has pembe rengiyle şifa kaynağı sayılan kış çorbası."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları göçmen kuşların geçiş dönemine denk geldiği ve doğanın renk değiştirdiği en uygun ziyaret zamanıdır.",
+    "ulasim_notu": "Ankara-İstanbul D-100 karayolu ve Anadolu Otoyolu doğrudan ilçe merkezinin yakınından geçer; Bolu merkezden düzenli minibüs seferleri bulunur.",
+    "kulturel_ipucu": "Göl kıyısındaki sulak alan koruma bölgesinde kuşların kuluçka dengesini gözeterek sessizliği korumak ve işaretli güzergâhlarda kalmak önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yenicaga Golu",
+    "Yenicaga Bolu",
+    "Yenicaga kusu"
+  ]
+}

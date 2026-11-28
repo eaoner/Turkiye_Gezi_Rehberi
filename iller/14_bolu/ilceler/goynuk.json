@@ -1,0 +1,71 @@
+{
+  "plaka": "14",
+  "il_adi": "Bolu",
+  "ilce_adi": "Göynük",
+  "ilce_slug": "goynuk",
+  "ilce_qid": "Q2664051",
+  "spot": "Osmanlı ahşap mimarisini koruyan sokakları, anıtsal Zafer Kulesi ve dingin gölleriyle tarihin durağanlaştığı İpek Yolu kasabası.",
+  "genel_bakis": "Bolu'nun güneybatısında engebeli tepelerin arasına kurulan Göynük, geleneksel sivil mimarisi ve korunmuş kent dokusuyla tipik bir Osmanlı yerleşimidir. Yamaçlara kademeli olarak yayılan ahşap karkaslı konaklar, kırma çatılı yapıları ve dar sokaklarıyla tarihî İpek Yolu üzerindeki ticaret ve kültür mirasını günümüze taşır. İlçe merkezindeki koruma altındaki yüzlerce tescilli yapı, vadi tabanına hâkim topoğrafyayla bütünleşerek özgün bir silüet oluşturur.\n\nİlçe, mimari mirasının yanı sıra Akşemseddin Türbesi gibi manevi durakları, Kurtuluş Savaşı dönemini simgeleyen Zafer Kulesi ve çevresindeki tabiat varlıklarıyla öne çıkar. Çubuk Gölü ve Sünnet Gölü gibi vadiler içine gizlenmiş heyelan set gölleri, zengin çam ormanlarıyla çevrelenmiş dingin yürüyüş güzergâhları sunar. Sakin şehir unvanına sahip olan Göynük, geleneksel el sanatları ve köklü gastronomi kültürüyle dengeli bir keşif sahasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zafer Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim dik bir tepe üzerinde 1923 yılında dönemin kaymakamı Hurşit Bey tarafından Kurtuluş Savaşı anısına inşa ettirilen ahşap kule, kentin simgesel anıtıdır.",
+      "gorsel_arama_terimi": "Göynük Zafer Kulesi",
+      "wikidata_qid": "Q28842797"
+    },
+    {
+      "ad": "Akşemseddin Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fatih Sultan Mehmed'in hocası ve tıp bilgini Akşemseddin adına 1464 yılında Gazi Süleyman Paşa Camii'nin avlusuna kesme taştan inşa edilmiş, dönemin taş işçiliğini yansıtan türbedir.",
+      "gorsel_arama_terimi": "Akşemseddin Türbesi Göynük",
+      "wikidata_qid": "Q12808399"
+    },
+    {
+      "ad": "Gazi Süleyman Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Orhan Gazi'nin oğlu Gazi Süleyman Paşa tarafından 1331-1335 yılları arasında ahşap sütunlu ve tek kubbeli olarak yaptırılan, erken Osmanlı dönemi karakterini koruyan anıtsal ibadethanedir.",
+      "gorsel_arama_terimi": "Gazi Süleyman Paşa Camii Göynük",
+      "wikidata_qid": "Q108865660"
+    },
+    {
+      "ad": "Çubuk Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kayabaşı Tepesi'nden inen heyelan kütlesinin vadiyi kapatmasıyla oluşan, etrafı sık çam ormanlarıyla kaplı doğal set gölü ve kıyısındaki geleneksel değirmen yapılarıdır.",
+      "gorsel_arama_terimi": "Çubuk Gölü Göynük",
+      "wikidata_qid": "Q6043135"
+    },
+    {
+      "ad": "Sünnet Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Erenler Tepesi ve Korudağ arasındaki derin vadide heyelan sonucu şekillenen göl, zengin flora varlığı, sazlık alanları ve çevresindeki yürüyüş patikalarıyla tanınır.",
+      "gorsel_arama_terimi": "Sünnet Gölü Bolu",
+      "wikidata_qid": "Q6041077"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Göynük Uğut Tatlısı",
+      "aciklama": "Yalnızca çimlendirilmiş buğday taneleri ve suyun saatlerce ağır ateşte kaynatılmasıyla üretilen, ilave şeker içermeyen köklü bir tatlıdır."
+    },
+    {
+      "ad": "Göynük Saray Helvası",
+      "aciklama": "Kavrulmuş un, tereyağı ve şekerin yoğrularak lifli dokusu korunarak hazırlanan geleneksel bir helva çeşididir."
+    },
+    {
+      "ad": "Göynük Güveci",
+      "aciklama": "Toprak güveç kaplarında taze kuzu eti ve yerel sebzelerin odun fırınında uzun süre kendi buharında pişirilmesiyle hazırlanan geleneksel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; göller çevresindeki bitki örtüsünün renk geçişleri ile açık hava tarihi sokak yürüyüşleri için en uygun iklim koşullarını sunar.",
+    "ulasim_notu": "Bolu merkezden D160 kara yolu üzerinden veya Sakarya Taraklı güzergâhından asfalt bağlantı yollarıyla ilçeye kara yolu vasıtasıyla erişim sağlanır.",
+    "kulturel_ipucu": "Tarihi sokak dokusu arnavutkaldırımı ve dik basamaklı merdivenlerden oluştuğu için ilçe merkezinde tabanı kaymayan yürüyüş ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Göynük Zafer Kulesi",
+    "Akşemseddin Türbesi Göynük",
+    "Çubuk Gölü Göynük",
+    "Göynük tarihi evleri"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "14",
+  "il_adi": "Bolu",
+  "ilce_adi": "Mengen",
+  "ilce_slug": "mengen",
+  "ilce_qid": "Q1881719",
+  "spot": "Osmanlı saray mutfağına uzanan aşçılık geleneği, gür orman dokusu ve dingin yaylalarıyla gastronomi mirasının merkezidir.",
+  "genel_bakis": "Bolu'nun kuzeydoğusunda engebeli ve yoğun ormanlık arazide kurulan Mengen, tarihsel olarak saray mutfaklarına ve usta aşçılara ev sahipliği yapmış köklü bir mutfak kültürüne sahiptir. Çam, meşe ve köknar ormanlarıyla çevrili coğrafyası, zengin su kaynakları ve geleneksel köy mimarisiyle doğa yürüyüşleri için elverişli bir zemin sunar.\n\nİlçe genelinde orman köyleri, dağ meraları ve Şirinyazı Göleti gibi sulak alanlar öne çıkar. Yıl boyunca düzenlenen aşçılık buluşmaları ve asırlık mutfak zanaatı, yörenin kültürel kimliğini şekillendirirken geleneksel ahşap konut dokusu Karadeniz geçiş kuşağının karakteristik yapısını korur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şirinyazı Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede, çam ve meşe ağaçlarıyla çevrili orman içi yapay gölet, doğa yürüyüşü ve kampçılık için uygun sakin bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Mengen Şirinyazı Göleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağalar Köyü Ahşap Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel çantı tekniğiyle çivi kullanılmadan inşa edilen tarihi ahşap cami, yörenin marangozluk mirasını ve kırsal mimarisini günümüze taşır.",
+      "gorsel_arama_terimi": "Mengen Ağalar Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gökçesu Beldesi ve Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Mengen Çayı havzasında yer alan belde ve çevresindeki dere vadileri, zengin bitki örtüsü ve orman içi patikalarıyla kırsal yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Mengen Gökçesu Vadisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mengen Pilavı",
+      "aciklama": "Kuzu eti, mantar, ceviz içi ve taze dereotu ile demlenerek pişirilen, yörenin en bilinen düğün ve ziyafet pilavıdır."
+    },
+    {
+      "ad": "Keşli Cevizli Erişte",
+      "aciklama": "Kurutulmuş süzme yoğurt olan keş peyniri rendesi, dövülmüş ceviz ve tereyağı ile harmanlanan geleneksel el açması eriştedir."
+    },
+    {
+      "ad": "Kaldırık Dolması",
+      "aciklama": "İlkbaharda orman altlarından toplanan hodan (kaldırık) yapraklarının mısır unu veya bulgurlu harçla sarılmasıyla hazırlanan yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman içi doğa aktiviteleri ve yürüyüş için mayıs-ekim ayları arası ile sonbahar yaprak dökümü dönemi en elverişli zamandır.",
+    "ulasim_notu": "Bolu merkezden D750 karayolu üzerinden kuzeye doğru ayrılan Mengen yoluyla ilçe merkezine düzenli minibüs ve karayolu seferleri ile ulaşılır.",
+    "kulturel_ipucu": "İlçenin aşçılık geleneğini yansıtan açık hava heykellerini ve geleneksel köy mimarisine ait ahşap ambarları inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Mengen Bolu",
+    "Mengen Şirinyazı Göleti",
+    "Mengen doğa manzarası"
+  ]
+}

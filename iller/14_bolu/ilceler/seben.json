@@ -1,0 +1,58 @@
+{
+  "plaka": "14",
+  "il_adi": "Bolu",
+  "ilce_adi": "Seben",
+  "ilce_slug": "seben",
+  "ilce_qid": "Q2671094",
+  "spot": "Bolu'nun güneyinde yer alan Seben; Friglerden günümüze uzanan kaya yerleşimleri, geniş Seben Gölü ve bereketli elma bahçeleriyle zengin bir kültür coğrafyası sunar.",
+  "genel_bakis": "Bolu il merkezinin yaklaşık elli kilometre güneyinde konumlanan Seben, Karadeniz Bölgesi ile İç Anadolu Bölgesi arasındaki geçiş kuşağında yer alır. Dağlık arazi yapısı, derin vadileri ve mikroklima özelliği taşıyan çanak yapısı sayesinde bölge tarih boyunca yerleşik hayat için önemli bir sığınak olmuştur. Erken dönem uygarlıklarından itibaren kullanılan vadilerde kayalara oyulmuş çok katlı yerleşimler, Seben'in kadim geçmişine tanıklık eden başlıca mimari unsurlar arasındadır.\n\nİlçenin verimli topraklarında meyvecilik köklü bir gelenek teşkil eder; özellikle aromatik kokusu ve dayanıklılığı ile bilinen Seben elması bu coğrafyanın sembollerindendir. Batı Karadeniz'in en büyük su kütlelerinden biri olan Seben Gölü çevresi, yayla dokusu ve zengin bitki örtüsüyle doğa yürüyüşleri için uygun rotalar sunar. Tarihî izler ile doğal zenginlikleri buluşturan ilçe, kültürel peyzajı ve geleneksel köy mimarisiyle sakin bir keşif ortamı oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Seben Kaya Evleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Alpagut, Muslar, Çeltikdere ve Yuva köyleri çevresinde sarp kayalıklara oyulmuş çok katlı odalar, şapeller ve geçitlerden oluşan tarihi kaya yerleşimleridir.",
+      "gorsel_arama_terimi": "Seben Kaya Evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Seben Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yapay bir sulama göleti olarak inşa edilen ve Batı Karadeniz'in en geniş su havzalarından biri hâline gelen göl, çevresindeki yaylalar ve çam ormanlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Seben Gölü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çeltikdere Bizans Kilisesi Kalıntısı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çeltikdere Vadisi içerisinde yer alan ve Orta Bizans dönemine tarihlendirilen yapı kalıntısı, bölgedeki erken Hristiyanlık dönemine dair önemli taş işçiliği izleri taşır.",
+      "gorsel_arama_terimi": "Seben Çeltikdere Kilisesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kınıkçı Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek kaya duvarları ve arasından geçen akarsuyuyla jeolojik zenginlik barındıran kanyon, kanyon yürüyüşü ve doğa gözlemi için önemli bir güzergâhtır.",
+      "gorsel_arama_terimi": "Seben Kınıkçı Kanyonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Seben Elması",
+      "aciklama": "İlçenin mikroklima ikliminde yetişen, sertliği, sulu dokusu ve aromasıyla ün yapmış geleneksel elma çeşididir."
+    },
+    {
+      "ad": "Keşli Cevizli Erişte",
+      "aciklama": "Kurutulmuş yoğurt ezmesi olan keş peyniri ve yöre cevizleriyle harmanlanarak hazırlanan geleneksel bir Bolu hamur aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları elma hasadı, berrak hava ve yürüyüş rotaları için en elverişli dönemdir.",
+    "ulasim_notu": "Bolu il merkezinden güneye ayrılan virajlı dağ yolu üzerinden kara yolu ile yaklaşık bir saatte ulaşım sağlanır.",
+    "kulturel_ipucu": "Eylül ve ekim aylarında vadi tabanlarındaki bahçelerde elma hasadı hareketliliği gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Seben Kaya Evleri",
+    "Seben Gölü Bolu"
+  ]
+}

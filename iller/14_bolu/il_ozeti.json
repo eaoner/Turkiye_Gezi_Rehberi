@@ -1,0 +1,86 @@
+{
+  "plaka": "14",
+  "il_adi": "Bolu",
+  "il_slug": "bolu",
+  "il_qid": "Q82089",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Göllerin, Kanyonların ve Ahşap Konakların Yurdu",
+  "kapak_alt_baslik": "Batı Karadeniz dağları arasında göller, yaylalar ve korunan Osmanlı mimarisi mirası",
+  "kapak_gorsel_sorgulari": [
+    "Yedigöller Milli Parkı",
+    "Gölcük Tabiat Parkı Bolu",
+    "Mudurnu tarihi evleri",
+    "Göynük Zafer Kulesi"
+  ],
+  "editoryal_giris": "Batı Karadeniz'in yeşil dağ silsileleri ile İç Anadolu düzlükleri arasında bir köprü oluşturan Bolu, yoğun göknar ve kayın ormanlarıyla örtülü topoğrafyası, krater ve heyelan set gölleriyle tanınan zengin bir coğrafyadır. Antik Claudiopolis mirası üzerine kurulu kent merkezi, Yıldırım Bayezid devrinden günümüze uzanan anıtsal vakıf yapılarıyla şekillenirken; Mudurnu ve Göynük gibi vadilere kurulu tarihi yerleşimler, Osmanlı sivil mimarisinin özgün ahşap konak dokusunu, arastalarını ve kentsel silüetlerini koruyarak günümüze ulaştırmıştır.\n\nYedigöller, Abant ve Gölcük gibi tabiat alanları dört mevsim değişen flora örtüsüyle Karadeniz orman ekosistemini gözler önüne sererken; Seben'in dik kaya yüzeylerine oyulmuş yerleşimleri ve Aladağ yaylaları, kentin derin kırsal geçmişini simgeler. Saray aşçılığı geleneğiyle bilinen Mengen mutfak mirası, keşli cevizli erişte ve ovmaç çorbası gibi yerel tatlarla birleşerek kente belirgin bir gastronomi kimliği kazandırır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Batı Karadeniz Bölümü'nde yer alan il, ormanlarla kaplı engebeli dağlar, tektonik ve heyelan set gölleri ile yüksek yaylalardan oluşur. Karadeniz ile İç Anadolu karasal iklimi arasında geçiş özelliği gösterir; kışlar soğuk ve kar yağışlı, yazlar serin geçer.",
+    "en_iyi_mevsim": "Ormanların ve göllerin renk geçişleri için mayıs-haziran ile eylül-ekim ayları idealdir. Kış manzaraları ve kış sporları için aralık-mart dönemi tercih edilir.",
+    "ulasim_mantigi": "Ankara ve İstanbul otoyol hattı üzerinde merkezi bir konumdadır. İlçe ve millî parklara kent merkezinden kalkan minibüsler ve karayolu bağlantılarıyla ulaşım sağlanır.",
+    "one_cikan_kimlik": [
+      "Göller ve Tabiat Parkları",
+      "Osmanlı Ahşap Mimarisi",
+      "Geleneksel Mutfak Kültürü",
+      "Yayla ve Orman Coğrafyası"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Kent Merkezi ve Göller Havzası",
+      "duraklar": [
+        "Yıldırım Bayezid Camii",
+        "Gölcük Tabiat Parkı",
+        "Abant Gölü Millî Parkı"
+      ],
+      "aciklama": "Güne Bolu kent merkezindeki Yıldırım Bayezid Camii ve tarihi çarşı çevresinde başlayıp ardından göknar ormanlarıyla çevrili Gölcük Tabiat Parkı'na geçilir. Günün ikinci yarısında heyelan set gölü niteliğindeki Abant Gölü Millî Parkı çevresindeki yürüyüş parkurları incelenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Tarihi İpek Yolu Yerleşimleri: Mudurnu ve Göynük",
+      "duraklar": [
+        "Armutçular Konağı",
+        "Mudurnu Tarihi Evleri",
+        "Akşemseddin Türbesi",
+        "Göynük Zafer Kulesi"
+      ],
+      "aciklama": "Mudurnu vadisinde yer alan geleneksel ahşap mimarili Armutçular Konağı ve tarihi sokaklar adımlandıktan sonra Göynük'e geçilir. Gazi Süleyman Paşa Külliyesi, Akşemseddin Türbesi ve yamaçta kente bakan Zafer Kulesi ziyaret edilir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kuzey Vadileri ve Orman Gölleri",
+      "duraklar": [
+        "Yedigöller Millî Parkı",
+        "Mengen"
+      ],
+      "aciklama": "Kayın, gürgen ve meşe ormanları arasında basamaklı set göllerinden oluşan Yedigöller Millî Parkı'ndaki Büyükgöl, Seringöl ve Deringöl çevresi gezilir. Ardından aşçılık geleneğiyle bilinen Mengen ilçesi ziyaret edilerek bölgenin geleneksel mutfak kültürü deneyimlenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Keşli Cevizli Erişte",
+      "aciklama": "Kurutulmuş sert süzme yoğurt olan keş peynirinin rendelenip tereyağında kavrulmuş cevizle el yapımı erişte üzerine eklenmesiyle hazırlanan geleneksel hamur aşı."
+    },
+    {
+      "ad": "Mengen Pilavı",
+      "aciklama": "Mengenli aşçıların pirinci kuzu eti, kültür mantarı, dereotu, taze soğan ve ceviz içiyle ağır ateşte demlendirerek pişirdiği özgün bir pilav."
+    },
+    {
+      "ad": "Ovmaç Çorbası",
+      "aciklama": "Un, su ve tuz ile ovalanarak minik hamur taneleri haline getirilen malzemenin soğanlı, salçalı ve tereyağlı et suyunda pişirilmesiyle yapılan sıcak başlangıç."
+    },
+    {
+      "ad": "Bolu Köftesi",
+      "aciklama": "Bölge meralarında beslenen dana ve kuzu kıymasının soğan, ekmek içi ve yöre baharatlarıyla yoğrulup meşe kömürü ateşinde ızgara edilmesiyle hazırlanan et yemeği."
+    },
+    {
+      "ad": "Kızılcık Tarhanası",
+      "aciklama": "Olgun yaban kızılcıklarının püresiyle unun yoğrulup kurutulmasıyla elde edilen ekşimsi aromalı ve pembe renkli geleneksel kış çorbası."
+    },
+    {
+      "ad": "Saray Helvası",
+      "aciklama": "Kavrulmuş un, tereyağı ve pudra şekerinin lif lif dökülecek kıvama getirilip preslenmesiyle yapılan hafif ve geleneksel bir tatlı."
+    }
+  ],
+  "editoryal_not": "Bolu ve çevre ilçelerindeki orman yollarında mevsimsel sis ve yağış koşulları dikkate alınmalıdır. Yedigöller ve Abant güzergahlarında doğa koruma kurallarına uyulması, tarihi Mudurnu ve Göynük sokaklarında ise taş zeminlere uygun yürüyüş ayakkabıları tercih edilmesi tavsiye edilir."
+}

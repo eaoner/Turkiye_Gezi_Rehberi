@@ -1,0 +1,64 @@
+{
+  "plaka": "14",
+  "il_adi": "Bolu",
+  "ilce_adi": "Dörtdivan",
+  "ilce_slug": "dortdivan",
+  "ilce_qid": "Q116909460",
+  "spot": "Köroğlu destanının tarihi köklerine ev sahipliği yapan Dörtdivan, çam ormanlarıyla çevrili yaylaları ve geleneksel kırsal mimarisiyle Bolu'nun doğu kesiminde sakin bir keşif rotası sunar.",
+  "genel_bakis": "Bolu il merkezinin doğusunda, Köroğlu Dağları'nın kuzey eteklerindeki bereketli düzlüklerde kurulu olan Dörtdivan, köklü bir geçmişe sahiptir. Tarihi kayıtlarda ve 16. yüzyıl Osmanlı tahrir defterlerinde halk kahramanı Köroğlu'nun ata yurdu olarak geçen ilçe, adını geçmişte bölgede yer alan idari ve toplumsal teşkilatlanma birimlerinden alır. Yüksek kesimlerdeki gür sarıçam ve köknar ormanları, geniş otlakları ve geleneksel ahşap dokusunu koruyan köy yerleşimleri ilçenin temel coğrafi karakterini belirler.\n\nİlçe toprakları doğa yürüyüşleri, kampçılık ve yayla rotaları açısından zengin alternatiflere sahiptir. Gölet çevresinde kurulu Göl Yaylası başta olmak üzere çok sayıda yayla, yaz aylarında geleneksel yaylacılık kültürünün canlı tutulduğu yaşam alanlarıdır. Tipik Batı Karadeniz yayla mimarisine tanıklık edilen Dörtdivan; tertemiz su kaynakları, temiz havası ve kültürel mirasıyla dingin bir seyahat rotası oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Göl Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin en bilinen yaylalarından biri olan Göl Yaylası, ortasında yer alan doğal göleti ve etrafını saran çam ormanlarıyla doğa yürüyüşü ve kamp için ideal bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Dörtdivan Göl Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aşağısayık Köyü ve Köroğlu Evi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Halk kahramanı Köroğlu'nun doğup büyüdüğü yerleşim olarak kabul edilen Aşağısayık Köyü, geleneksel ahşap mimariye sahip yapı kalıntıları ve Köroğlu efsanesine dair anlatılarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Dörtdivan Aşağısayık Köyü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mursallar Kalesi (Asar Tepesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yağbaşlar Köyü Mursallar Mahallesi sınırlarında bulunan ve vadiye hâkim tepe üzerinde yer alan savunma amaçlı tarihi hisar kalıntısı, bölgenin antik dönemdeki yerleşim dokusuna ışık tutar.",
+      "gorsel_arama_terimi": "Dörtdivan Mursallar Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ayvadibi Şifalı Suyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dörtdivan kırsalında ormanlık dokunun içerisinden çıkan doğal mineralli su kaynağı, serin doğası ve çevre düzenlemesiyle yöre halkının sıkça ziyaret ettiği duraklardandır.",
+      "gorsel_arama_terimi": "Dörtdivan Ayvadibi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keşli Cevizli Erişte",
+      "aciklama": "Kurutulmuş sert süzme yoğurt olan keş peynirinin tereyağında kavrulup dövülmüş cevizle birlikte ev yapımı erişteye eklenmesiyle hazırlanan doyurucu bir yöre yemeğidir."
+    },
+    {
+      "ad": "Dörtdivan Çam Balı",
+      "aciklama": "İlçenin yüksek rakımlı çam ve köknar ormanlarında üretilen, zengin aromaya ve şifalı bileşenlere sahip saf yayla balıdır."
+    },
+    {
+      "ad": "Kızılcık Tarhanası",
+      "aciklama": "Yabani dağ kızılcıklarının püre haline getirilip unla yoğrulmasıyla elde edilen, kendine has mayhoş tadı ve kırmızı rengiyle bilinen şifa kaynağı bir çorbalıktır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaylaların yeşillendiği ve hava koşullarının doğa yürüyüşlerine en uygun olduğu mayıs ile eylül ayları arasındaki dönem ziyaret için en elverişli zamandır.",
+    "ulasim_notu": "Ankara-İstanbul otoyolu ve D-100 karayolundan Yeniçağa veya Gerede kavşakları üzerinden ayrılan asfalt il yolu ile ilçeye kolayca ulaşım sağlanır.",
+    "kulturel_ipucu": "Yaz aylarında düzenlenen geleneksel yayla şenliklerinde Köroğlu anlatılarını ve köklü yaylacılık adetlerini yerinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Dörtdivan yaylaları",
+    "Dörtdivan Göl Yaylası",
+    "Dörtdivan Köroğlu",
+    "Bolu Dörtdivan manzarası"
+  ]
+}

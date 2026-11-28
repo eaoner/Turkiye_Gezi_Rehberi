@@ -1,0 +1,64 @@
+{
+  "plaka": "14",
+  "il_adi": "Bolu",
+  "ilce_adi": "Mudurnu",
+  "ilce_slug": "mudurnu",
+  "ilce_qid": "Q2734899",
+  "spot": "İpek Yolu üzerinde ahşap konakları, Osmanlı dönemi anıtsal eserleri ve köklü esnaf geleneğiyle öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Mudurnu, dik yamaçlar arasında uzanan vadide yer alan geleneksel Türk sivil mimarisi dokusuyla Batı Karadeniz'in en karakteristik yerleşimlerinden biridir. Tarihi İpek Yolu güzergâhında bulunan ilçe, yüzyıllardır kesintisiz süregelen Ahilik kültürü ve Esnaf Duası geleneğiyle somut olmayan kültürel mirasın yaşayan merkezleri arasında yer alır.\n\nİlçe merkezindeki Yıldırım Bayezid Camii ve Hamamı gibi erken dönem Osmanlı yapıları, Armutçular Konağı gibi tescilli ahşap konaklar ve tepedeki Saat Kulesi kentin silüetini belirler. Çevresindeki Sünnet Gölü Tabiat Parkı, çam ormanlarıyla kaplı vadiler ve jeotermal su kaynakları bölgenin doğal zenginliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mudurnu Yıldırım Bayezid Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken Osmanlı döneminde 1382 yılında Yıldırım Bayezid adına inşa edilen cami, sekizgen kasnak üzerine oturan geniş kubbesi ve dönemin mimari oranlarını yansıtan ferah iç mekanıyla kentin merkezindeki en önemli anıtsal yapıdır.",
+      "gorsel_arama_terimi": "Mudurnu Yıldırım Bayezid Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Armutçular Konağı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Mudurnu ahşap konut mimarisinin seçkin örneklerinden olan yapı; üç katlı karkas gövdesi, ahşap tavan işlemeleri ve dönemin yaşam kültürünü koruyan odalarıyla kentsel sit alanının simgelerindendir.",
+      "gorsel_arama_terimi": "Armutçular Konağı Mudurnu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mudurnu Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim yamaçta ahşap konstrüksiyonla yükselen tarihi kule, kentin geleneksel dokusunu tepeden gören konumuyla Mudurnu silüetinin ayrılmaz bir parçasıdır.",
+      "gorsel_arama_terimi": "Mudurnu Saat Kulesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sünnet Gölü Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Mudurnu ile Göynük arasında, heyelan set gölü karakteri taşıyan ve etrafı karaçam ormanlarıyla çevrili olan tabiat parkı; yürüyüş parkurları ve zengin bitki örtüsüyle öne çıkan bir doğal alandır.",
+      "gorsel_arama_terimi": "Sünnet Gölü Tabiat Parkı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Mudurnu Saray Helvası",
+      "aciklama": "Kavrulmuş un, tereyağı ve şekerin lif lif ayrılmasıyla hazırlanan geleneksel tatlı."
+    },
+    {
+      "ad": "Basma Helva",
+      "aciklama": "Ceviz içi ve nişasta ile pişirilerek tepsilere basılan yöreye özgü geleneksel lezzet."
+    },
+    {
+      "ad": "Mudurnu Kaşık Sapı",
+      "aciklama": "Elde kesilen hamurların haşlanıp üzerine keş peyniri ve tereyağlı ceviz dökülerek servis edilen yöresel erişte yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi sokak dokusunu ve Sünnet Gölü çevresini gezmek için mayıs ile ekim ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Bolu il merkezinden D160 kara yolu üzerinden yaklaşık 50 kilometrelik asfalt güzergâhla ulaşım sağlanır.",
+    "kulturel_ipucu": "Cuma günleri tarihi arastada yüzyıllardır sürdürülen Ahilik esnaf duası geleneği yerel kültürün önemli bir parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Mudurnu tarihi evler",
+    "Mudurnu Yıldırım Bayezid Camii",
+    "Armutçular Konağı Mudurnu",
+    "Sünnet Gölü Bolu"
+  ]
+}

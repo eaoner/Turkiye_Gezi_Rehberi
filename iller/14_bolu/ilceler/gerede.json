@@ -1,0 +1,63 @@
+{
+  "plaka": "14",
+  "il_adi": "Bolu",
+  "ilce_adi": "Gerede",
+  "ilce_slug": "gerede",
+  "ilce_qid": "Q49103672",
+  "spot": "Köroğlu Dağları eteklerinde çam ormanları, kayak pistleri ve asırlık deri işleme geleneğiyle öne çıkan kadim yayla kenti.",
+  "genel_bakis": "Bolu'nun doğusunda, Karadeniz ardı platolarında konumlanan Gerede, ortalama bin üç yüz metre rakımıyla bölgenin sert karasal iklim kuşağında yer alır. Antik dönemde Bitinya ile Paflagonya sınırında bir kavşak noktası olan ilçe, Selçuklu ve Osmanlı devirlerinde kervan yollarının vazgeçilmez bir menzili haline gelmiştir. Bu stratejik konum, Gerede'de köklü bir zanaat kültürünün ve bilhassa tabaklık (dericilik) ile bakırcılık geleneklerinin yüzyıllar boyunca canlı kalmasını sağlamıştır.\n\nİlçe arazisi, güneyinde uzanan geniş Köroğlu Dağ silsilesi ve zengin sarıçam ormanlarıyla çevrilidir. Yaz aylarında yüksek yayla düzlükleri serin ve açık hava rotaları sunarken, kışın Esentepe çevresinde ve yüksek kesimlerde yoğun kar örtüsü kayaklı koşu sporları için elverişli zemin oluşturur. Mimari dokusunda Osmanlı dönemi saat kulesi ve anıtsal camilerin izlerini taşıyan Gerede, zengin el sanatları ve orman coğrafyasıyla Batı Karadeniz'in özgün durakları arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gerede Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gerede ilçe merkezinde yer alan kule, 1882 yılında Sultan II. Abdülhamid döneminde kesme taş kullanılarak inşa edilmiştir. Kare prizma gövdeli yapı, ahşap köşk kısmı ve saatiyle ilçenin simgesel siluetini oluşturur.",
+      "gorsel_arama_terimi": "Gerede Saat Kulesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Esentepe Mesire Alanı ve Arkut Dağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin hemen kuzeyinde yer alan saha, asırlık çam ağaçları ve yüksek rakımlı pistleriyle tanınır. Kış aylarında uluslararası standartlara sahip kayaklı koşu ve kış sporları merkezi olarak işlev görür.",
+      "gorsel_arama_terimi": "Gerede Esentepe",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yıldırım Bayezid Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı Padişahı Yıldırım Bayezid devrinde 1388 yılında inşa ettirilen külliyenin ana yapısıdır. Depremler sonrasında aslına uygun olarak restore edilen cami, ilçenin köklü Osmanlı mirasını temsil eder.",
+      "gorsel_arama_terimi": "Gerede Yıldırım Bayezid Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Keçi Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gerede Vadisi'ne hâkim sarp bir tepe üzerinde yükselen kale, Orta Çağ savunma mimarisinin izlerini taşır. Moloz taş örgülü sur kalıntıları, ilçenin kadim savunma hatlarını belgeler.",
+      "gorsel_arama_terimi": "Gerede Keçi Kalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gerede Şakşak Helvası",
+      "aciklama": "Ceviz içi, un ve özel kıvamlı kaynatılmış şeker şerbetinin dövülerek harmanlanmasıyla hazırlanan, sert ve gevrek dokulu geleneksel helva türü."
+    },
+    {
+      "ad": "Kaz Tiridi",
+      "aciklama": "Kış aylarında kurutulup fırınlanan kaz etinin suyuyla ıslatılan yufkaların üzerine etlerin serpiştirilmesiyle sunulan zengin hamur yemeği."
+    },
+    {
+      "ad": "Kedi Batmaz",
+      "aciklama": "Mısır unu veya buğday unu hamurunun kaynar suda pişirilip üzerine keş peyniri ile eritilmiş tereyağı dökülerek servis edilen kırsal tat."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kış sporları ve kayaklı koşu için ocak ile mart arası; yayla ve serin doğa gezileri için haziran ile eylül ayları arası uygundur.",
+    "ulasim_notu": "Anadolu Otoyolu ve D-100 kara yolu üzerinde kurulu kavşak noktası olması sayesinde İstanbul ve Ankara yönünden karayolu ile kolayca erişilir.",
+    "kulturel_ipucu": "İlçede yüzyıllardır süregelen geleneksel tabaklık ve deri işleme zanaatının ürünleri çarşı içinde incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gerede Saat Kulesi",
+    "Gerede Esentepe",
+    "Gerede Keçi Kalesi"
+  ]
+}

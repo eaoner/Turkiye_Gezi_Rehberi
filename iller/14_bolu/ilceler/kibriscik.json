@@ -1,0 +1,64 @@
+{
+  "plaka": "14",
+  "il_adi": "Bolu",
+  "ilce_adi": "Kıbrıscık",
+  "ilce_slug": "kibriscik",
+  "ilce_qid": "Q116947587",
+  "spot": "Köroğlu Dağları'nın güney yamaçlarında yer alan Kıbrıscık, derin kanyonları, çam ormanlarıyla çevrili Karagöl'ü ve tescilli pirinciyle doğallığını koruyan bir dağ ilçesidir.",
+  "genel_bakis": "Bolu il merkezinin güneyinde, Köroğlu Dağları'nın sarp yamaçları ile İç Anadolu düzlükleri arasında bir geçiş kuşağında konumlanan Kıbrıscık, yüksek rakımı ve engebeli coğrafyasıyla bilinir. Çam ve köknar ormanlarıyla kaplı dik vadiler, derin kanyon yarıkları ve verimli yaylalar ilçenin karakteristik doğasını şekillendirir. Nüfus yoğunluğunun düşük olması ve modern şehirleşme baskısından uzak kalması sayesinde bölge, asırlık kırsal geleneklerini ve sakin yaşam temposunu günümüze taşımayı başarmıştır.\n\nİlçe arazisi boyunca uzanan dağ silsilesi, doğa sporları ve yayla yürüyüşleri için elverişli parkurlar sunar. Çeltikdere ve Uludere vadilerinde antik çağlara uzanan kaya oyma yerleşim izleri görülürken, yükseklerdeki gölet ve orman dokusu ekoturizm olanakları barındırır. Kıbrıscık, el değmemiş dağ manzaraları ve yöresel kültürüyle Bolu'nun keşfedilmeyi bekleyen özgün köşelerinden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karagöl Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Köroğlu Dağları yamaçlarında yoğun çam ve köknar ormanları arasında yer alan krater kökenli gölet, doğa yürüyüşü ve kampçılık için dingin bir mola noktası oluşturur.",
+      "gorsel_arama_terimi": "Kıbrıscık Karagöl Tabiat Parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çivril Kanyonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Uludere Deresi'nin kireçtaşı kayalıkları aşındırmasıyla meydana gelen derin vadi, dik kanyon duvarları ve zengin kaya oluşumlarıyla trekking tutkunları için önemli bir güzergâhtır.",
+      "gorsel_arama_terimi": "Kıbrıscık Çivril Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yazıca Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bin sekiz yüz metreyi aşan rakımı, geniş çayırları ve geleneksel ahşap mimarili yayla evleriyle bölgenin köklü hayvancılık ve yaylacılık kültürünü yansıtır.",
+      "gorsel_arama_terimi": "Kıbrıscık Yazıca Yaylası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kaleönü Kaya Mağaraları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çeltikdere Vadisi üzerindeki dik kaya yamaçlarına oyulmuş antik barınma ve gözetleme hücreleri, bölgenin erken dönem savunma ve yerleşim geçmişine tanıklık eder.",
+      "gorsel_arama_terimi": "Kıbrıscık Kaleönü Mağaraları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kıbrıscık Pirinci",
+      "aciklama": "Çeltikdere Vadisi'nin dağ sularıyla sulanan ve geleneksel yöntemlerle ekilen, pişerken hacimce çok büyüyen coğrafi işaretli çeltik türüdür."
+    },
+    {
+      "ad": "Kıbrıscık Göce Aşı",
+      "aciklama": "Dövülmüş buğday yarmasının kemikli et ve nohutla birlikte ağır ateşte uzun süre pişirilmesiyle yapılan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Malama",
+      "aciklama": "Kaynar suda unun kavrularak karıştırılması, ardından üzerine kızgın tereyağı ve keş peyniri dökülmesiyle servis edilen doyurucu bir lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaylaların yeşerdiği, kanyon sularının durulduğu ve dağ yürüyüşlerinin rahatça yapılabildiği mayıs ile ekim ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Bolu il merkezinden Seben yolu üzerinden güneye inen veya Beypazarı istikametinden bağlanan virajlı ancak manzaralı dağ yollarıyla ulaşılır.",
+    "kulturel_ipucu": "Sonbahar aylarında Çeltikdere Vadisi boyunca uzanan tarlalarda gerçekleştirilen geleneksel pirinç hasadına denk gelebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kıbrıscık Karagöl",
+    "Kıbrıscık manzarası",
+    "Kıbrıscık Çivril Kanyonu",
+    "Köroğlu Dağları Kıbrıscık"
+  ]
+}

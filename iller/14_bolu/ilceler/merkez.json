@@ -1,0 +1,63 @@
+{
+  "plaka": "14",
+  "il_adi": "Bolu",
+  "ilce_adi": "Bolu (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q2680945",
+  "spot": "Köroğlu Dağları ile çevrili Bolu Merkez, ulu camileri, zengin orman dokusu ve dingin gölleriyle Batı Karadeniz'in kadim bir kavşak noktasıdır.",
+  "genel_bakis": "Bolu Ovası üzerine kurulu olan Merkez ilçe, tarih boyunca Friglerden Roma ve Osmanlı'ya uzanan önemli ticaret ve kültür yollarının kesişim noktasında yer almıştır. Şehrin merkezinde yükselen Osmanlı dönemi anıtsal dini yapıları, geleneksel arasta kültürü ve çevresini kuşatan çam ormanları, kente kendine has dingin bir karakter kazandırır.\n\nİlçenin güneyinde yer alan Aladağ etekleri ve koruma altındaki göller, kentin doğal peyzajını tamamlayan başlıca unsurlardır. Yüksek oksijenli yaylaları, tipik Karadeniz florasını iç Anadolu geçiş iklimiyle buluşturan vadileri ve yüzyıllardır süregelen aşçılık geleneği, Bolu Merkez'i hem kültürel hem de doğa odaklı geziler için elverişli kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gölcük Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yapay bir gölet çevresinde yükselen köknar ve kayın ormanlarıyla tanınan tabiat parkı, yürüyüş parkurları ve karakteristik kıyı yapısıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Bolu Golcuk Tabiat Parki",
+      "wikidata_qid": "Q20473268"
+    },
+    {
+      "ad": "Yıldırım Bayezid Camii (Büyük Cami)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlk yapımı 1382 yılına dayanan ve Osmanlı klasik dönemi ile sonraki onarımların izlerini taşıyan anıtsal ibadethane, kentin tarihi kalbinde yer alır.",
+      "gorsel_arama_terimi": "Yildirim Bayezid Camii Bolu",
+      "wikidata_qid": "Q6073860"
+    },
+    {
+      "ad": "Bolu Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Bölgede yapılan arkeolojik kazılardan çıkarılan Neolitik, Helenistik, Roma ve Bizans dönemlerine ait eserler ile geleneksel etnografik ögeleri sergiler.",
+      "gorsel_arama_terimi": "Bolu Muzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aladağ Göleti ve Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Merkezin güneyinde yer alan geniş iğne yapraklı orman sahası, göleti ve yayla yerleşimleriyle kentin önemli açık hava rotalarındandır.",
+      "gorsel_arama_terimi": "Aladag Goleti Bolu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Keşli Cevizli Erişte",
+      "aciklama": "Kurutulmuş süzme yoğurttan yapılan sert keş peynirinin rendelenip dövülmüş ceviz içi ve tereyağıyla harmanlandığı geleneksel hamur aşıdır."
+    },
+    {
+      "ad": "Bolu Köftesi",
+      "aciklama": "Yörenin dana ve kuzu etlerinin az baharatla yoğrulup meşe kömürü ateşinde pişirildiği sade ve et odaklı lezzettir."
+    },
+    {
+      "ad": "Ovmaç Çorbası",
+      "aciklama": "Un, yumurta ve suyla hazırlanan küçük hamur parçacıklarının tereyağı, nane ve salçalı sıcak suda pişirilmesiyle yapılan yöresel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve orman dokusunu gözlemlemek için mayıs-ekim arası, kış manzaraları için aralık-şubat ayları uygundur.",
+    "ulasim_notu": "Anadolu Otoyolu ve D-100 karayolu üzerinden rahatça ulaşılabilir; gölet ve yayla alanlarına giden yollar asfalttır.",
+    "kulturel_ipucu": "Tarihi çarşı bölgesinde yer alan aktarlardan ve pazarlardan yöresel kurutulmuş keş ile fındık şekeri temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Golcuk Tabiat Parki Bolu",
+    "Yildirim Bayezid Camii Bolu",
+    "Bolu Aladaglar"
+  ]
+}

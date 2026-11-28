@@ -1,0 +1,64 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Menteşe",
+  "ilce_slug": "mentese",
+  "ilce_qid": "Q6817536",
+  "spot": "Asar Dağı eteklerinde yükselen karakteristik bacalı tarihi evleri, köklü arastası ve serin Karabağlar Yaylası ile Muğla'nın geleneksel merkezidir.",
+  "genel_bakis": "Menteşe, Muğla'nın idari merkezi olup Asar Dağı'nın eteklerinde kurulu köklü bir yerleşim alanıdır. Tarih boyunca Karia bölgesinin önemli duraklarından biri olmuş, Selçuklu ve Menteşe Beyliği dönemlerinden sonra Osmanlı idaresinde tipik sivil mimarisini kazanmıştır. Kendine özgü rüzgar kesici başlıklarıyla bilinen Muğla bacaları, beyaz badanalı kırma çatılı evleri ve dar taş sokakları ilçenin tarihi kimliğini şekillendirir.\n\nİlçe merkezinde geleneksel zanaatların sürdüğü tarihi Arasta Çarşısı, kentsel sit alanı niteliğindeki Saburhane Meydanı ve yaz aylarında serinlemek amacıyla göç edilen kuyu sistemleriyle ünlü Karabağlar Yaylası bulunur. Kıyı turizminin yoğun hareketliliğine tezat oluşturan Menteşe, zengin mutfak kültürü, ahşap işlemeli konakları ve dingin kentsel ritmiyle geçmişin izlerini bugüne taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Saburhane Meydanı ve Tarihi Muğla Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Türk ve Rum sivil mimarisini harmanlayan tarihi konakların, avlulu taş yapıların ve kendine has tasarımlı Muğla bacalarının bir arada korunduğu kentsel sit alanıdır.",
+      "gorsel_arama_terimi": "Muğla Saburhane evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Muğla Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Eski cezaevi yapısının dönüştürülmesiyle kurulan müzede, Turolian parkı faunasına ait dokuz milyon yıllık doğa tarihi fosilleri ve bölgeden çıkarılan arkeolojik eserler sergilenir.",
+      "gorsel_arama_terimi": "Muğla Müzesi",
+      "wikidata_qid": "Q6933544"
+    },
+    {
+      "ad": "Tarihi Arasta Çarşısı ve Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel demircilik ve semercilik gibi zanaatların devam ettiği, 19. yüzyıldan kalma kesme taş saat kulesiyle taçlanan Osmanlı dönemi ticaret merkezidir.",
+      "gorsel_arama_terimi": "Muğla Saat Kulesi Arasta",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karabağlar Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yurt adı verilen taş duvarlı bahçeleri, ulu çınar ağaçları ve soğuk su kuyularıyla ilçe halkının asırlardır yaz sıcağından korunmak için göç ettiği serin bir doğal alandır.",
+      "gorsel_arama_terimi": "Muğla Karabağlar Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Muğla Saraylısı",
+      "aciklama": "İnce açılmış yufkaların ceviz içiyle sarılıp kıvrılmasıyla hazırlanan, üzerine sıcak şerbet dökülen geleneksel bir düğün tatlısıdır."
+    },
+    {
+      "ad": "Börülce Ekşilemesi",
+      "aciklama": "Haşlanan taze börülcelerin sarımsak, zeytinyağı ve turunç ekşisiyle harmanlanmasıyla sunulan ferahlatıcı bir Ege mezesidir."
+    },
+    {
+      "ad": "Muğla Tarhanası",
+      "aciklama": "Bölgeye özgü dağ kekiği, süzme yoğurt ve göce karışımıyla güneşte kurutulan aromatik ve doyurucu bir kış çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları tarihi sokakları yürüyerek keşfetmek; yaz ayları ise Karabağlar Yaylası'nın serinliğini yaşamak için en uygun dönemdir.",
+    "ulasim_notu": "Muğla il merkezindeki otogardan kalkan şehir içi dolmuşlarla tarihi merkeze ve yayla hattına rahatça erişim sağlanır.",
+    "kulturel_ipucu": "Saburhane bölgesindeki arastayı gezerken açık avlulu geleneksel konakların kiremit bacalarındaki yağmur ve rüzgar kıran özel mimari detaylar dikkatle incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Muğla tarihi evleri bacaları",
+    "Muğla Saat Kulesi",
+    "Muğla Saburhane",
+    "Karabağlar Yaylası Muğla"
+  ]
+}

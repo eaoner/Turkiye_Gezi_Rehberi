@@ -1,0 +1,64 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Bodrum",
+  "ilce_slug": "bodrum",
+  "ilce_qid": "Q1960660",
+  "spot": "Ege ile Akdeniz'in kesiştiği yarımadada, antik Halikarnassos mirasını ve geleneksel Akdeniz mimarisini yaşatan tarihi liman kenti.",
+  "genel_bakis": "Ege ve Akdeniz sularının buluştuğu yarımadada konumlanan Bodrum, antik dönemde Karya bölgesinin önde gelen liman kenti Halikarnassos olarak kurulmuştur. MÖ dördüncü yüzyılda Kral Mausolos döneminde inşa edilen anıt mezar, antik çağın önemli yapıları arasında yer alarak kentin tarihi önemini pekiştirmiştir. Aziz Petrus Kalesi etrafında gelişen yerleşim dokusu, beyaz kireç sıvalı taş evleri, çivit mavisi pencereleri ve begonvillerle çevrili sokaklarıyla geleneksel Akdeniz mimarisinin özgün örneklerini korumaktadır.\n\nGünümüzde yarımada genelinde korunmuş yel değirmenleri, korunaklı doğal koylar ve zengin sualtı buluntuları kentin kültürel kimliğini tamamlar. Süngercilik ve geleneksel gulet üretimi geçmişiyle bilinen ilçe, sahil boyunca uzanan yürüyüş hatları ve tarihi liman bölgesiyle zengin bir kültürel rota sunmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bodrum Kalesi ve Sualtı Arkeoloji Müzesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "15. yüzyılda Hospitalier Şövalyeleri tarafından inşa edilen kale, Doğu Akdeniz'in en zengin batık ve amfora koleksiyonlarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Bodrum Castle",
+      "wikidata_qid": "Q889897"
+    },
+    {
+      "ad": "Halikarnas Mozolesi",
+      "kategori": "Antik Kent",
+      "aciklama": "Karya Satrapı Mausolos adına yapılan ve antik çağın yedi harikasından biri kabul edilen anıt mezarın açık hava kalıntılarıdır.",
+      "gorsel_arama_terimi": "Mausoleum at Halicarnassus",
+      "wikidata_qid": "Q4361"
+    },
+    {
+      "ad": "Bodrum Antik Tiyatrosu",
+      "kategori": "Antik Kent",
+      "aciklama": "Göktepe yamacında yer alan ve Mausolos döneminden kalan tiyatro, limana ve yarımadaya hakim konumuyla günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Bodrum Ancient Theatre",
+      "wikidata_qid": "Q16174697"
+    },
+    {
+      "ad": "Tarihi Yel Değirmenleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bodrum ve Gümbet koylarına bakan tepe sırtında 18. yüzyıldan itibaren inşa edilmiş taş un değirmenleri seyir noktası oluşturur.",
+      "gorsel_arama_terimi": "Bodrum windmills",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çökertme Kebabı",
+      "aciklama": "İnce kesilmiş patates kızartması üzerine yoğurt, marine edilmiş dana eti ve tereyağlı domates sosu ile hazırlanan geleneksel ana yemek."
+    },
+    {
+      "ad": "Kabak Çiçeği Dolması",
+      "aciklama": "Sabahın erken saatlerinde toplanan taze kabak çiçeklerinin pirinç, soğan ve Ege yeşillikleriyle doldurulup zeytinyağında pişirildiği soğuk lezzet."
+    },
+    {
+      "ad": "Börülce Ekşilemesi",
+      "aciklama": "Haşlanan taze börülcelerin sarımsak, sızma zeytinyağı ve turunç suyuyla harmanlanmasıyla sunulan yöresel salata."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kültür turları ve açık hava yürüyüşleri için hava koşullarının daha elverişli olduğu nisan-mayıs ile eylül-ekim ayları tercih edilebilir.",
+    "ulasim_notu": "Milas-Bodrum Havalimanı'ndan ve il merkezinden karayolu ile ulaşım sağlanır; yarımada içi beldelere minibüs hatları çalışır.",
+    "kulturel_ipucu": "Eski liman bölgesi ile tepe sırtlarındaki yerel dokuyu keşfetmek için taş döşeli sokaklarda yürüyüş yapılması önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bodrum Castle",
+    "Mausoleum at Halicarnassus",
+    "Bodrum Ancient Theatre",
+    "Bodrum windmills"
+  ]
+}

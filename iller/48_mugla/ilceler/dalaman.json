@@ -1,0 +1,64 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Dalaman",
+  "ilce_slug": "dalaman",
+  "ilce_qid": "Q1966353",
+  "spot": "Akdeniz ile Ege'nin kavuştuğu kıyılarda verimli alüvyon ovası, kükürtlü gölleri ve narenciye bahçeleriyle öne çıkan Dalaman, köklü tarihi ve zengin su kaynaklarıyla dikkat çeker.",
+  "genel_bakis": "Dalaman, verimli alüvyon ovası, Batı Toroslar'dan Akdeniz'e uzanan dağlık silsilesi ve Dalaman Çayı'nın şekillendirdiği coğrafyasıyla Güney Ege'nin stratejik kavşak noktalarından biridir. İlçe toprakları antik çağlardan itibaren Karia ve Likya uygarlıklarının kesişim sahasında yer almış, bereketli tarım arazileri ve korunaklı koylarıyla tarih boyunca kesintisiz bir yerleşim dokusu sunmuştur.\n\nİlçenin kıyı kesimlerinde yer alan lagün gölleri, zengin flora ve faunaya ev sahipliği yaparken çevresindeki orman dokusu doğa yürüyüşleri ve rafting gibi açık hava aktivitelerine elverişli zemin hazırlar. Tarımsal üretimde narenciye ve zeytinin ağırlıkta olduğu Dalaman, sivil mimari örnekleri ve kıyı peyzajıyla dingin bir Ege atmosferi barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dalaman Tren Garı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyıl sonunda Mısır Hıdivi Abbas Hilmi Paşa tarafından yaptırılan ve ray hattı bulunmayan ilginç mimari hikayesiyle tanınan tarihi yapı, günümüzde tarım işletmesi arazisi içinde korunmaktadır.",
+      "gorsel_arama_terimi": "Dalaman Tren Garı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kille Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanlarının kıyıyla buluştuğu korunaklı yapısı ve berrak deniziyle Dalaman kıyı şeridinin doğal peyzajını yansıtan sakin bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Kille Koyu Dalaman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarsala Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş çam ormanlarıyla çevrili korunaklı bir doğal liman niteliğindeki koy, deniz ulaşımı ve kıyı yürüyüşleri için bölgenin önde gelen doğal durakları arasındadır.",
+      "gorsel_arama_terimi": "Sarsala Koyu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kocagöl",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kükürtlü su kaynakları ve zengin sazlık ekosistemiyle göçmen kuşların mola noktası olan göl, çevresindeki sulak alan florasıyla ekolojik önem taşır.",
+      "gorsel_arama_terimi": "Kocagöl Dalaman",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Limonlu levrek",
+      "aciklama": "Kıyı dalyanlarından ve açık denizden temin edilen taze levreğin yöre narenciyeleri ve zeytinyağıyla fırınlanmasıyla hazırlanır."
+    },
+    {
+      "ad": "Zeytinyağlı börülce",
+      "aciklama": "Taze börülcelerin sarımsak, zeytinyağı ve taze sıkılmış turunç ekşisiyle harmanlanarak sunulduğu geleneksel bir Ege mezesidir."
+    },
+    {
+      "ad": "Sini köftesi",
+      "aciklama": "İnce bulgur, kıyma ve baharatların yoğrulup tepsiye yayılarak fırınlandığı yöresel bir tepsi yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları ılık havası, doğa yürüyüşleri ve rafting gibi açık hava aktiviteleri için en uygun dönemdir.",
+    "ulasim_notu": "İlçe merkezine karayolu bağlantılarının yanı sıra bölgedeki havalimanı üzerinden doğrudan havayolu ile ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Haftalık kurulan semt pazarlarında yöreye özgü turunçgiller, zeytin ürünleri ve taze dağ otları yakından incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Dalaman Tren Garı",
+    "Sarsala Koyu",
+    "Kille Koyu Dalaman",
+    "Dalaman Çayı"
+  ]
+}

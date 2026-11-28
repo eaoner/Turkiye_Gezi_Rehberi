@@ -1,0 +1,64 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Köyceğiz",
+  "ilce_slug": "koycegiz",
+  "ilce_qid": "Q2860284",
+  "spot": "Tatlı su gölü, narenciye bahçeleri, sığla ormanları ve Kaunos antik mirasıyla Akdeniz ile Ege'nin kesişim noktasında dingin bir ilçe.",
+  "genel_bakis": "Köyceğiz, Muğla'nın güneydoğusunda, kendi adını taşıyan gölün kuzey kıyısında kurulmuş tarihi ve doğal bir yerleşim merkezidir. İlçe toprakları, Sandras Dağı'nın eteklerinden Akdeniz'e uzanan verimli bir havzada yer alır. Bölgeye özgü endemik Anadolu sığla ağacı ormanları, zengin biyolojik çeşitlilik ve sulak alan ekosistemi ilçenin coğrafi karakterini belirler. Kaunos Antik Kenti'ne ve Dalyan Boğazı'na uzanan su yolları, binlerce yıllık ticari ve kültürel geçmişin izlerini taşır.\n\nİlçe merkezinde göl kordonu boyunca uzanan yürüyüş yolları, narenciye kokuları ve sakin kentsel doku öne çıkar. Köyceğiz Gölü'nün batı ve güney yakasında yer alan termal kaynaklar ile çamur banyoları, antik çağlardan bu yana şifa amaçlı kullanılan jeotermal zenginlikler barındırır. Yayla turizmi ve eko-turizm rotalarıyla birleşen kırsal yaşam, bölgeyi sakin ve korunmuş bir çekim merkezi haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Köyceğiz Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dalyan kanalı vasıtasıyla Akdeniz'e bağlanan tektonik kökenli tatlı ve acı su lagün gölüdür. Zengin su kuşları popülasyonuna ve su sporları parkurlarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Köyceğiz Gölü",
+      "wikidata_qid": "Q1796122"
+    },
+    {
+      "ad": "Kaunos Antik Kenti ve Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Karya ile Likya sınırında yer alan antik liman kenti kalıntıları, tiyatro, agora ve kayalara oyulmuş anıtsal tapınak cepheli mezarlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Kaunos Kaya Mezarları",
+      "wikidata_qid": "Q942691"
+    },
+    {
+      "ad": "Sultaniye Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Köyceğiz Gölü kıyısında yer alan, kalsiyum klorür ve kükürt içeren radyoaktif mineralli sıcak su kaynakları ve geleneksel çamur banyosu alanıdır.",
+      "gorsel_arama_terimi": "Sultaniye Kaplıcaları Köyceğiz",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağla Yaylası (Yayla Köyü)",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Sandras Dağı eteklerinde yaklaşık sekiz yüz metre rakımda bulunan, asırlık çınar ağaçları, soğuk su pınarları ve yürüyüş rotalarıyla ünlü yayla yerleşimidir.",
+      "gorsel_arama_terimi": "Ağla Yaylası Köyceğiz",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sığla Balı ve Çam Balı",
+      "aciklama": "Yöredeki çam ormanları ve endemik sığla ağaçlarından elde edilen, koyu kıvamlı ve kendine has aromaya sahip coğrafi tescilli çam balı çeşitleridir."
+    },
+    {
+      "ad": "Köyceğiz Narenciyesi",
+      "aciklama": "İlçenin mikroklima ikliminde yetişen sulu portakal, mandalina ve özellikle taze tüketilen narenciye reçelleriyle hazırlanan yöresel tatlar."
+    },
+    {
+      "ad": "Kefal ve Yayın Balığı Izgara",
+      "aciklama": "Köyceğiz Gölü ve Dalyan lagün sisteminde doğal olarak yetişen tatlı ve acı su balıklarının odun ateşinde pişirilmesiyle sunulan sade lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları hem göl çevresi gezileri hem de ılıman hava şartlarında doğa yürüyüşleri için en uygun dönemdir.",
+    "ulasim_notu": "Muğla-Fethiye karayolu (D400) üzerinde yer alan ilçeye Muğla merkezden ve Dalaman Havalimanı yönünden karayolu ile düzenli minibüs ve otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Pazartesi günleri kurulan Köyceğiz ilçe pazarında çevre köylerden getirilen taze sığla yağı, doğal narenciye ürünleri ve yerel otlar sergilenir."
+  },
+  "gorsel_arama_terimleri": [
+    "Köyceğiz Gölü",
+    "Kaunos Kaya Mezarları",
+    "Sultaniye Köyceğiz",
+    "Köyceğiz sığla ormanı"
+  ]
+}

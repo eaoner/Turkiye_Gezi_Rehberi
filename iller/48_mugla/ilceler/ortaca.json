@@ -1,0 +1,63 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Ortaca",
+  "ilce_slug": "ortaca",
+  "ilce_qid": "Q15963264",
+  "spot": "Dalyan Kanalı'nın labirent sazlıkları, Kaunos kaya mezarları ve İztuzu kumsalıyla Akdeniz kıyısında şekillenen su ve tarih kenti.",
+  "genel_bakis": "Ortaca, Muğla'nın güneydoğusunda, Köyceğiz Gölü ile Akdeniz'i birbirine bağlayan delta coğrafyasında yer alır. İlçe toprakları, verimli alüvyon ovaları ve narenciye bahçeleriyle çevrilidir. Antik çağlarda Karia ile Likya uygarlıklarının sınır hattını oluşturan bölge, binlerce yıllık liman kenti Kaunos'un kaya mezarlarına ve köklü su kültürüne ev sahipliği yapar.\n\nDalyan Deltası boyunca uzanan sazlık kanallar ve deniz kaplumbağalarının doğal yumurtlama alanı olan İztuzu kumsalı, ilçenin ekolojik yapısını belirler. Geleneksel balıkçılık dalyanları ve zengin flora fauna çeşitliliğiyle korunan sulak alan ekosistemi, Ortaca'yı Güney Ege'nin en karakteristik kıyı havzalarından biri kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kaunos Antik Kenti ve Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Dalyan Kanalı'nın batı yamacındaki sarp kayalıklara oyulmuş MÖ 4. yüzyıl tapınak cepheli kaya mezarları ve akropol kalıntıları, Karia ile Likya sınırındaki antik liman ticaretinin anıtsal izlerini yansıtır.",
+      "gorsel_arama_terimi": "Kaunos rock tombs Dalyan",
+      "wikidata_qid": "Q914214"
+    },
+    {
+      "ad": "İztuzu Kumsalı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dalyan Deltası ile Akdeniz arasında doğal bir set oluşturan yaklaşık beş kilometre uzunluğundaki kumsal, deniz kaplumbağalarının (Caretta caretta) Akdeniz'deki başlıca yumurtlama alanlarındandır.",
+      "gorsel_arama_terimi": "Iztuzu Beach Dalyan",
+      "wikidata_qid": "Q2306764"
+    },
+    {
+      "ad": "Dalyan Deltası ve Sazlık Kanalları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Köyceğiz Gölü'nün sularını Akdeniz'e taşıyan tatlı ve tuzlu suyun karıştığı labirent sazlık kanalları, zengin kuş popülasyonu ve geleneksel kefal dalyanlarıyla tanınır.",
+      "gorsel_arama_terimi": "Dalyan canal reed beds",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarıgerme Kumsalı ve Pisilis Kalıntıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş kumul sahası ve çam ormanlarıyla kaplı kıyı şeridinde, antik dönem Pisilis yerleşimine ait sur duvarları ve Roma dönemi yapı kalıntıları yer alır.",
+      "gorsel_arama_terimi": "Sarigerme beach",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dalyan Kefal Balığı ve Havyarı",
+      "aciklama": "Deltadaki doğal balık bentlerinde yetişen kefalden elde edilen, balmumuyla kaplanarak kurutulan geleneksel balık yumurtası ve ızgara kefal."
+    },
+    {
+      "ad": "Mavi Yengeç",
+      "aciklama": "Dalyan lagün sisteminin acı sularında doğal olarak yaşayan ve haşlanarak ya da mangalda pişirilen kabuklu deniz ürünü."
+    },
+    {
+      "ad": "Zeytinyağlı Deniz Börülcesi",
+      "aciklama": "Tuzlu kıyı sazlıklarında kendiliğinden yetişen deniz börülcesinin haşlanıp zeytinyağı ve sarımsaklı sosla harmanlanmasıyla sunulan soğuk meze."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-haziran ile eylül-ekim ayları, hem nem oranının düşük olması hem de delta kuş göçlerinin izlenebilmesi için en uygun dönemdir.",
+    "ulasim_notu": "Dalaman Havalimanı'na kara yoluyla yaklaşık 20 dakika mesafede olup Dalyan ve kumsal hattına nehir tekneleri ve dolmuşlarla ulaşım sağlanır.",
+    "kulturel_ipucu": "İztuzu sahilinde kaplumbağa yuvalama alanlarını koruma kurallarına uyulmalı ve sazlık kanallarda tekne hız limitlerine özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kaunos rock tombs",
+    "Iztuzu Beach",
+    "Dalyan canal"
+  ]
+}

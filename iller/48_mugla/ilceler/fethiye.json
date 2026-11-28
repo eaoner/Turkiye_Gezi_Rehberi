@@ -1,0 +1,64 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Fethiye",
+  "ilce_slug": "fethiye",
+  "ilce_qid": "Q207998",
+  "spot": "Akdeniz ile Ege'nin kesişim noktasında yer alan Fethiye, antik Telmessos kalıntıları, dik yamaçlı vadileri ve korunaklı lagünleriyle Likya kıyılarının önemli merkezlerindendir.",
+  "genel_bakis": "Antik çağda Likya Birliği'nin kehanet merkezi Telmessos adıyla anılan Fethiye, sarp Babadağ etekleri ile korunaklı bir körfezin kucaklaştığı coğrafyada konumlanır. Doğal bir liman işlevi gören yerleşim, binlerce yıllık geçmişi boyunca Helenistik, Roma, Bizans ve Osmanlı medeniyetlerinin izlerini katmanlar halinde muhafaza etmiştir. Kent dokusuna hâkim kayalıklarda yükselen kaya mezarları ve sur kalıntıları, modern yerleşimle iç içe geçmiş bir açık hava müzesi görünümü sunar.\n\nİlçenin kıyı şeridi boyunca uzanan lagünler, derin kanyonlar ve çam ormanlarıyla kaplı patikalar, Akdeniz havzasının zengin florasını barındırır. Tarihi Likya Yolu'nun başlangıç noktalarından birini oluşturan coğrafya, hem zengin biyolojik çeşitliliği hem de yamaç paraşütünden doğa yürüyüşüne uzanan açık hava olanaklarıyla bölgenin kültürel ve coğrafi kimliğini şekillendirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Amyntas Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Telmessos antik kentinden günümüze ulaşan ve kentin güneyindeki sarp kayalıklara oyulmuş İyon tarzı anıt mezardır. MÖ 4. yüzyıla tarihlenen yapı, Hermapias'ın oğlu Amyntas adına inşa edilmiş olup ilçenin simgelerindendir.",
+      "gorsel_arama_terimi": "Tomb of Amyntas Fethiye",
+      "wikidata_qid": "Q38280653"
+    },
+    {
+      "ad": "Kayaköy",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geçmişte Levissi adıyla bilinen ve yamaç boyunca basamaklar halinde yükselen taş evleri, şapelleri ve dar sokaklarıyla terk edilmiş tarihi bir Rum yerleşimidir. 1923 Türkiye-Yunanistan nüfus mübadelesi sonrasında boşaltılmıştır.",
+      "gorsel_arama_terimi": "Kayakoy ghost town",
+      "wikidata_qid": "Q1007693"
+    },
+    {
+      "ad": "Ölüdeniz Lagünü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Babadağ eteklerinde yer alan, dalgalardan arınmış durgun yapısı ve turkuaz sularıyla tanınan koruma altındaki lagün ve millî park alanıdır. Kıbrıs ve Akdeniz florasına ait kızılçam ormanlarıyla çevrilidir.",
+      "gorsel_arama_terimi": "Oludeniz lagoon Fethiye",
+      "wikidata_qid": "Q382098"
+    },
+    {
+      "ad": "Kelebekler Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Babadağ eteklerinde 350 metreye varan dik yamaçlarla çevrili kanyon ve doğal koydur. Kaplan kelebeği başta olmak üzere çok sayıda kelebek türüne ev sahipliği yapar ve vadi içinde bir şelale barındırır.",
+      "gorsel_arama_terimi": "Butterfly Valley Fethiye",
+      "wikidata_qid": "Q3180479"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Babadağ Keşkeği",
+      "aciklama": "Dövülmüş buğday ve etin büyük kazanlarda uzun süre tahta tokmaklarla dövülerek sakız kıvamına getirilmesiyle hazırlanan, üzerine kızdırılmış tereyağı dökülerek sunulan geleneksel kutlama yemeği."
+    },
+    {
+      "ad": "Çam Balı",
+      "aciklama": "İlçenin geniş kızılçam ormanlarında çam pamuklu koşnili salgılarından arıların ürettiği, yoğun aromalı ve geç kristalleşen coğrafi işaretli çam balı."
+    },
+    {
+      "ad": "Zeytinyağlı Ot Kavurması",
+      "aciklama": "Bölge dağlarından toplanan sille, radika, hindiba ve ısırgan gibi yabani otların yerel zeytinyağında soğanla sotelenmesi ve üzerine sarımsaklı süzme yoğurt eklenmesiyle yapılan hafif lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları (mayıs-haziran ile eylül-ekim), hem yürüyüş rotaları hem de deniz etkinlikleri için en elverişli dönemdir.",
+    "ulasim_notu": "Dalaman Havalimanı üzerinden karayoluyla yaklaşık kırk dakikada ulaşılabilir; ilçe içi ve çevre vadilere ulaşım minibüs seferleriyle sağlanır.",
+    "kulturel_ipucu": "Tarihi Likya Yolu yürüyüşü yaparken taş patikalardaki kırmızı-beyaz rota işaretlerini izlemek ve su kaynaklarının yerini önceden belirlemek gerekir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tomb of Amyntas Fethiye",
+    "Kayakoy Fethiye",
+    "Oludeniz lagoon Fethiye",
+    "Butterfly Valley Fethiye"
+  ]
+}

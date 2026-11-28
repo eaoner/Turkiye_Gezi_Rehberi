@@ -1,0 +1,64 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Yatağan",
+  "ilce_slug": "yatagan",
+  "ilce_qid": "Q177880",
+  "spot": "Stratonikeia'nın gladyatörler kenti mirası, Lagina Hekate Kutsal Alanı ve zeytinliklerle bezeli bereketli vadileriyle antik Karya'nın kalbi.",
+  "genel_bakis": "Muğla'nın iç kesiminde verimli ovaların ortasında konumlanan Yatağan, Karya medeniyetinden Osmanlı dönemine uzanan çok katmanlı geçmişiyle öne çıkar. Akdeniz ile Ege geçiş ikliminin hâkim olduğu ilçe toprakları, asırlık zeytin ağaçları ve zengin mermer yataklarıyla çevrilidir. Antik çağlarda mermer işçiliğinin merkezlerinden biri olan coğrafya, günümüzde de bu kadim geleneği taş ocakları ve zanaatkârlık kültürüyle sürdürmektedir.\n\nİlçe sınırları içerisinde yer alan Stratonikeia Antik Kenti ve Lagina Hekate Kutsal Alanı, arkeolojik değer açısından Anadolu'nun en dikkat çekici alanları arasındadır. Helenistik, Roma, Bizans, Beylikler ve Osmanlı dönemlerinin iç içe geçtiği yerleşim dokusu, ziyaretçilere kesintisiz bir tarihsel süreklilik sunar. Doğal karstik kaynak suları ve geleneksel köy mimarisiyle Yatağan, kültürel miras araştırmacıları ve tarih meraklıları için vazgeçilmez bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Stratonikeia Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Eskihisar Köyü ile iç içe geçmiş olan antik kent, dünyanın en büyük mermer kentlerinden biri olarak bilinir. Helenistik dönemden Osmanlı'ya kadar tüm devirlerin aynı alanda görülebildiği yerleşimde agora, tiyatro, gymnasion ve tarihi Osmanlı köy meydanı yer alır.",
+      "gorsel_arama_terimi": "Stratonikeia",
+      "wikidata_qid": "Q924518"
+    },
+    {
+      "ad": "Lagina Hekate Kutsal Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "Antik dönemin gizem ve ay tanrıçası Hekate adına inşa edilmiş en büyük kült merkezidir. Stratonikeia'ya kutsal bir yol ile bağlanan tapınak alanı, propylon yapısı ve anıtsal sunak kalıntılarıyla arkeolojik açıdan büyük öneme sahiptir.",
+      "gorsel_arama_terimi": "Lagina",
+      "wikidata_qid": "Q1799787"
+    },
+    {
+      "ad": "Osman Hamdi Bey Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Türk müzeciliğinin öncüsü Osman Hamdi Bey'in 1890'lı yıllarda Lagina kazılarını yürüttüğü sırada kaldığı ve restore edilerek kültür mirasına kazandırılan iki katlı tarihi konaktır.",
+      "gorsel_arama_terimi": "Osman Hamdi Bey Konağı Lagina",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Belen Kahvesi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Meşhur Ormancı Türküsü'ne konu olan tarihi olayların geçtiği Çaybükü Köyü'nde yer alan yapı, aslına uygun restore edilerek yöresel hafızayı yaşatan bir simge haline gelmiştir.",
+      "gorsel_arama_terimi": "Belen Kahvesi Yatağan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yatağan Keşkeği",
+      "aciklama": "Dövülmüş buğday ve etin odun ateşinde dev kazanlarda tokmaklarla dövülerek sakız kıvamına getirildiği, üzerine eritilmiş tereyağı ve kırmızı biber gezdirilerek servis edilen geleneksel tören aşı."
+    },
+    {
+      "ad": "Zeytinyağlı Börülce Ekşilemesi",
+      "aciklama": "Taze börülcelerin haşlandıktan sonra yörenin sızma zeytinyağı, ezilmiş sarımsak ve koruk veya turunç ekşisiyle harmanlanmasıyla hazırlanan ferahlatıcı yöresel meze."
+    },
+    {
+      "ad": "Çıntar Kavurması",
+      "aciklama": "Sonbahar yağmurlarının ardından çam ormanlarından toplanan çıntar mantarının taze soğan ve zeytinyağı ile harlı ateşte sotelenmesiyle yapılan lezzetli bir yöresel yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, açık hava antik kent gezileri ve ılıman iklim şartları açısından en elverişli zaman dilimidir.",
+    "ulasim_notu": "İlçe merkezi Muğla-Aydın ve Muğla-Milas kara yollarının kesişiminde yer alır; Muğla il merkezine düzenli çalışan minibüslerle yaklaşık 25 dakikada ulaşılabilir.",
+    "kulturel_ipucu": "Stratonikeia ören yerinde Osmanlı dönemi köy mimarisi ile antik mermer kalıntıların birbirine entegre oluşunu fotoğraflamak için sabah erken saatler tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Stratonikeia",
+    "Lagina",
+    "Stratonikeia antik kenti Muğla",
+    "Lagina Hekate tapınağı"
+  ]
+}

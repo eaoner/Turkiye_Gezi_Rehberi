@@ -1,0 +1,89 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "il_slug": "mugla",
+  "il_qid": "Q123934",
+  "bolge": "Ege",
+  "kapak_baslik": "Antik Karyadan Akdenize Uzanan Mavi Coğrafya",
+  "kapak_alt_baslik": "Binlerce yıllık liman kentleri, sarp kanyonlar, çam ormanları ve berrak koyların kesişim noktası",
+  "kapak_gorsel_sorgulari": [
+    "Bodrum Castle panoramic view",
+    "Kaunos rock tombs Dalyan",
+    "Oludeniz lagoon aerial",
+    "Knidos ancient city amphitheater"
+  ],
+  "editoryal_giris": "Ege ile Akdeniz havzalarının birleştiği güneybatı Anadolu kıyılarında konumlanan Muğla, dantel gibi işlenmiş koyları, dik dağ yamaçları ve binlerce yıllık uygarlık katmanlarıyla öne çıkar. Karia ve Likya medeniyetlerinin kadim toprakları üzerinde yükselen kent; Knidos'tan Kaunos'a, Letoon'dan Stratonikeia'ya uzanan anıtsal arkeolojik alanlarıyla zengin bir açık hava müzesi niteliğindedir. Bodrum Kalesi'nin görkemli silueti ve Dalyan kaya mezarlarının sarp kayalıklara kazınmış zarafeti, bölgenin denizci ve kültürel geçmişini günümüze taşır.\n\nİç kesimlerdeki yaylalar ve verimli havzalar, asırlık çam ormanlarıyla kaplı dağ silsileleriyle kıyı şeridinden ayrılır. Gökova Körfezi'nin berrak su kaynakları, Saklıkent Kanyonu'nun serin jeolojik koridorları ve zengin biyolojik çeşitliliğe ev sahipliği yapan sulak alanlar kentin coğrafi kimliğini tanımlar. Saburhane mahallesindeki kentsel mimari doku ve zeytin ağaçlarıyla çevrili vadiler, Muğla'nın deniz kıyısının ötesindeki köklü yaşam kültürünü yansıtır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Geniş kıyı girintilerine sahip dağlık kıyı şeridi ile iç havzalardan oluşur. Kıyılarda tipik Akdeniz iklimi, yüksek kesimlerde ise kışları daha serin geçen karasal geçiş iklimi hakimdir.",
+    "en_iyi_mevsim": "Arkeolojik alanlar ve doğa yürüyüşleri için nisan, mayıs, eylül ve ekim ayları en elverişli dönemdir.",
+    "ulasim_mantigi": "İl geneline Dalaman ve Milas-Bodrum havalimanları ile kara yolu bağlantıları üzerinden rahatça ulaşım sağlanır.",
+    "one_cikan_kimlik": [
+      "Antik Liman Kentleri",
+      "Karia ve Likya Mirası",
+      "Kıyı Coğrafyası ve Koylar",
+      "Çam Ormanları ve Doğa Parkları"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Karia Mirası ve Kıyı Kaleleri",
+      "duraklar": [
+        "Bodrum Kalesi",
+        "Halikarnas Mozolesi",
+        "Stratonikeia Antik Kenti",
+        "Menteşe Saburhane Evleri"
+      ],
+      "aciklama": "Güne yarımadanın simgesi Bodrum Kalesi ve Halikarnas kalıntılarıyla başlayıp iç kesimlerdeki mermer kenti Stratonikeia'ya ve Menteşe'nin geleneksel bacalı ahşap konaklarına uzanan tarih odaklı bir rota."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kaya Mezarları ve Sulak Alanlar",
+      "duraklar": [
+        "Köyceğiz Gölü",
+        "Kaunos Antik Kenti",
+        "Dalyan Kaya Mezarları",
+        "İztuzu"
+      ],
+      "aciklama": "Göl kıyısından başlayarak sazlık kanallar boyunca ilerleyen, sarp kayalıklara oyulmuş anıtsal Kaunos kaya mezarlarını ve zengin sulak alan ekosistemini kapsayan güzergah."
+    },
+    {
+      "gun": 3,
+      "baslik": "Likya Yolu ve Kanyon Vadileri",
+      "duraklar": [
+        "Kayaköy",
+        "Amyntas Kaya Mezarları",
+        "Ölüdeniz",
+        "Saklıkent Kanyonu"
+      ],
+      "aciklama": "Fethiye havzasındaki taş mimarili terkedilmiş köy yerleşiminden başlayıp sarp kaya anıtlarını, kıyı lagününü ve derin Saklıkent Kanyonu geçidini keşfeden doğa ve kültür rotası."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Çökertme Kebabı",
+      "aciklama": "Kibrit patates üzerine yerleştirilen marine dana eti dilimleri, domates sosu ve süzme yoğurt eşliğinde sunulan yöresel lezzet."
+    },
+    {
+      "ad": "Kabak Çiçeği Dolması",
+      "aciklama": "Sabahın erken saatlerinde toplanan taze kabak çiçeklerinin zeytinyağlı pirinç ve Ege otları harcıyla doldurulmasıyla pişirilir."
+    },
+    {
+      "ad": "Muğla Saraylısı",
+      "aciklama": "İnce açılmış yufkaların ceviz içiyle sarılıp rulo haline getirilmesi ve şerbetle buluşturulmasıyla hazırlanan geleneksel tatlı."
+    },
+    {
+      "ad": "Börülce Ekşilemesi",
+      "aciklama": "Haşlanan taze börülcelerin sarımsak, zeytinyağı ve koruk ya da limon ekşisiyle harmanlandığı hafif bir yöre salatası."
+    },
+    {
+      "ad": "Muğla Keşkeği",
+      "aciklama": "Dövülmüş buğday ile etin büyük kazanlarda uzun süre tokmakla dövülerek sakız kıvamına getirilmesiyle hazırlanan köklü tören yemeği."
+    },
+    {
+      "ad": "Çam Balı",
+      "aciklama": "Muğla'nın geniş kızılçam ormanlarında çam pamuklu koşnili sayesinde üretilen, koyu renkli ve yoğun kıvamlı coğrafi işaretli bal."
+    }
+  ],
+  "editoryal_not": "Geniş coğrafyası nedeniyle ilçeler arası mesafeler uzundur. Arkeolojik alanları sabahın erken saatlerinde gezmek ve Likya kıyılarında doğa yürüyüşü yaparken mevsime uygun donanım bulundurmak gezi verimini artırır."
+}

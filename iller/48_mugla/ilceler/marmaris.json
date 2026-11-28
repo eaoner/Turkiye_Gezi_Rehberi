@@ -1,0 +1,64 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Marmaris",
+  "ilce_slug": "marmaris",
+  "ilce_qid": "Q4285705",
+  "spot": "Akdeniz ile Ege'nin buluştuğu çam ormanlarıyla çevrili korunaklı bir doğal liman ve zengin bir denizcilik mirası.",
+  "genel_bakis": "Marmaris, Ege ve Akdeniz havzalarının kesişiminde, çam ormanlarıyla kaplı dağların denize dik indiği korunaklı bir körfezde yer alır. Antik çağda Physkos adıyla bilinen ve Karia bölgesinin önemli limanlarından biri sayılan yerleşim, Rodos Seferi sırasında Osmanlı donanmasının toplanma merkezi olarak öne çıkmıştır. Coğrafi konumu ve doğal liman yapısı, kenti tarih boyunca deniz ticaretinin ve askeri sevkiyatın stratejik üslerinden biri kılmıştır.\n\nGünümüzde Marmaris, korunan doğal koyları, sığla ve kızılçam korulukları ile Bozburun Yarımadası'na uzanan yürüyüş rotalarıyla Akdeniz coğrafyasının belirgin niteliklerini yansıtır. İçmeler, Turunç, Çamlı ve Selimiye yönüne uzanan kıyı şeridi; antik dönem taş işçiliği, ada ekosistemleri ve geleneksel ahşap tekne yapım kültürüyle birleşerek bölgeye çok yönlü bir kültürel ve coğrafi derinlik kazandırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Marmaris Kalesi ve Arkeoloji Müzesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kanuni Sultan Süleyman'ın 1522 yılındaki Rodos Seferi sırasında kapsamlı şekilde yenilenen kale, körfeze hâkim bir tepe üzerinde yükselir. İç mekânlarında Karia bölgesine ait amforalar, mezar buluntuları ve sikkeler sergilenmektedir.",
+      "gorsel_arama_terimi": "Marmaris Castle",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sedir Adası ve Kedrai Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Gökova Körfezi açıklarında yer alan ada, Karia uygarlığına ait sur duvarları, tiyatro kalıntıları ve jeolojik oluşumuyla tanınan özel kalker kumuyla önemli bir kültürel koruma sahasıdır.",
+      "gorsel_arama_terimi": "Sedir Island Marmaris",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Marmaris Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Endemik sığla ağaçları ve yoğun kızılçam ormanlarıyla kaplı millî park, kıyı ekosistemini yabani flora ve fauna zenginliğiyle harmanlayan koruma altındaki geniş bir doğal sahadır.",
+      "gorsel_arama_terimi": "Marmaris National Park",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hafsa Sultan Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1545 yılında Kanuni Sultan Süleyman'ın annesi Valide Hafsa Sultan adına inşa ettirilen yapı, tonozlu mekânları ve klasik Osmanlı taş mimarisiyle kale yamacında yer alır.",
+      "gorsel_arama_terimi": "Hafsa Sultan Caravanserai Marmaris",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Marmaris Çam Balı",
+      "aciklama": "Bölgenin yoğun kızılçam ormanlarında basra böceğinin salgısıyla elde edilen, kıvamı ve aromasıyla ünlü coğrafi işaretli salgı balı."
+    },
+    {
+      "ad": "Börülce Ekşilemesi",
+      "aciklama": "Haşlanmış taze veya kuru börülcenin yerel zeytinyağı, ezilmiş sarımsak ve koruk veya limon suyu ile harmanlanmasıyla hazırlanan geleneksel bir soğuk meze."
+    },
+    {
+      "ad": "Kabak Çiçeği Dolması",
+      "aciklama": "Sabahın erken saatlerinde toplanan taze kabak çiçeklerinin pirinç, soğan, nane ve yöresel zeytinyağı ile doldurulup kısık ateşte pişirildiği klasik bir Ege lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri, antik alan incelemeleri ve sakin bir seyahat deneyimi için ilkbahar ve sonbahar ayları en elverişli dönemdir.",
+    "ulasim_notu": "İlçe merkezine Muğla şehir merkezinden kara yoluyla yaklaşık bir saatte, Dalaman Havalimanı üzerinden ise karayolu transferiyle erişim sağlanır.",
+    "kulturel_ipucu": "Bozburun Yarımadası yönüne geçildiğinde ahşap gulet yapım atölyeleri ve taş mimarili kıyı köyleri denizcilik zanaatını gözlemleme imkânı sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Marmaris Castle",
+    "Sedir Island Marmaris",
+    "Marmaris National Park",
+    "Marmaris harbor"
+  ]
+}

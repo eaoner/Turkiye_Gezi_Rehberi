@@ -1,0 +1,64 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Kavaklıdere",
+  "ilce_slug": "kavaklidere",
+  "ilce_qid": "Q25399086",
+  "spot": "Menteşe Dağları'nın çam ormanlarıyla çevrili eteklerinde yükselen Kavaklıdere, yüzyıllardır süregelen geleneksel bakırcılık sanatı, mermer ocakları ve serin yaylalarıyla Muğla'nın zanaat kültürünü yaşatır.",
+  "genel_bakis": "Muğla'nın kuzeydoğusunda, Göktepe Dağı'nın eteklerinde kurulan Kavaklıdere, deniz seviyesinden yüksek dağlık konumu ve kestane ile çam ormanlarıyla çevrili coğrafyasıyla kentin sahil şeridinden ayrılan özgün bir yayla karakteri sergiler. İlçe tarih boyunca zengin yer altı kaynakları ve orman varlığıyla şekillenmiş, bilhassa geleneksel el dövmesi bakırcılık zanaatıyla bölgenin önde gelen üretim merkezlerinden biri haline gelmiştir. Kavaklıdere merkezindeki tarihi demirci ve bakırcı atölyelerinde çekiç sesleri gündelik yaşamın değişmez bir parçasını oluşturur.\n\nAkdeniz iklimi ile karasal iklim geçiş kuşağında yer alan yerleşim, yaz aylarında serinleyen vadileri, berrak su kaynakları ve kireç taşı oluşumlarıyla doğa tutkunlarına dingin rotalar vadeder. Doğal kaynakların yanı sıra Türkiye'nin en beyaz ve dayanıklı kristal yapılı mermer rezervlerine ev sahipliği yapan ilçe, hem antik dönemin taş ocakçılığı mirasını hem de geleneksel Anadolu esnaf kültürünü Menteşe yöresinin sakin dokusu içinde korumayı sürdürür.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bakırcılar Çarşısı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Kavaklıdere'nin merkezinde yer alan tarihi arasta, Osmanlı döneminden bu yana kesintisiz süregelen kalaycılık ve el dövmesi bakırcılık geleneğini barındırır. Çarşıdaki atölyelerde ustalar bakır levhaları geleneksel ocaklarda tavlayarak mutfak eşyalarına dönüştürür.",
+      "gorsel_arama_terimi": "Kavaklıdere Muğla Bakırcılar Çarşısı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yerküpe Mağarası ve Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Menteşe Mahallesi yakınlarında yer alan karstik oluşumlu Yerküpe Mağarası, içerisinden geçen yeraltı deresi, sarkıt ve dikitleriyle bilinir. Mağaranın üzerinde asırlık çınar ağaçlarının gölgelediği doğal çayırlık alan, bölgenin yayla kültürünü yansıtır.",
+      "gorsel_arama_terimi": "Yerküpe Mağarası Kavaklıdere",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göktepe Dağı ve Yangın Gözetleme Kulesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Batı Toroslar ile Menteşe Dağları kesişiminde yükselen Göktepe, zengin karaçam ormanları ve endemik bitki örtüsüyle çevrilidir. Zirveye yakın gözlem noktaları, Kavaklıdere vadisi ve Aydın Dağları silüetine uzanan geniş bir panorama sunar.",
+      "gorsel_arama_terimi": "Göktepe Dağı Kavaklıdere Muğla",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hyllarima Antik Kenti Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Kavaklıdere ilçe sınırları yakınındaki Derebağ mevkiinde kurulan Karia kenti Hyllarima, Helenistik ve Roma dönemlerine ait tiyatro basamakları, sur duvarları ve kaya mezarlarıyla dağlık Karia yerleşim düzenini belgeler.",
+      "gorsel_arama_terimi": "Hyllarima antik kenti",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kavaklıdere Cevizli Ekmeği",
+      "aciklama": "Yöreye özgü iri taneli yerli cevizlerin taş fırınlarda ekşi mayalı köy ekmeği hamuruna katılmasıyla pişirilen, uzun süre tazeliğini koruyan geleneksel bir ekmektir."
+    },
+    {
+      "ad": "Kestane Aşı",
+      "aciklama": "Göktepe ve Menteşe eteklerindeki yaşlı kestane ağaçlarından toplanan kestanelerin haşlanarak zeytinyağı ve yöresel otlarla buluşturulduğu kış aşıdır."
+    },
+    {
+      "ad": "Kavaklıdere Güveci",
+      "aciklama": "Yayla meralarında otlayan küçükbaş hayvan eti ile taze sarımsak ve domatesin toprak kaplarda odun ateşinde ağır ağır demlendirilmesiyle hazırlanan fırın yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık ve serin coğrafyası nedeniyle mayıs ile ekim ayları arası yayla gezileri ve açık hava yürüyüşleri için en verimli dönemdir.",
+    "ulasim_notu": "Muğla-Yatağan karayolu üzerinden ayrılan il yolu ile Kavaklıdere merkezine ve yayla yollarına karayoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe arastasındaki bakır ustalarının geleneksel çekiç dövme tekniklerini izleyebilir, asırlık çınarların altında dinlenebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kavaklıdere Muğla bakırcılar",
+    "Yerküpe Mağarası Muğla",
+    "Göktepe Kavaklıdere orman",
+    "Kavaklıdere mermer ocakları"
+  ]
+}

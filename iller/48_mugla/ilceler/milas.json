@@ -1,0 +1,71 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Milas",
+  "ilce_slug": "milas",
+  "ilce_qid": "Q1966485",
+  "spot": "Karia Uygarlığı'nın kadim başkentlerinden Milas; görkemli tapınakları, Menteşe Beyliği anıtları ve Bafa kıyısındaki tarihi dokusuyla öne çıkar.",
+  "genel_bakis": "Milas, antik çağda Mylasa adıyla bilinen ve Karia bölgesine başkentlik yapmış, zengin tarihi katmanlara sahip köklü bir yerleşimdir. İlçe sınırları içerisinde Karya satraplarından Roma dönemine, Bizans ve Menteşe Beyliği'nden Osmanlı'ya uzanan kesintisiz bir kültürel miras barınır. Düzlük ovaya hakim konumu, zeytin ağaçlarıyla çevrili kırsalı ve geleneksel bacalı Milas evleriyle bezeli sokakları, bölgenin tarih boyunca önemli bir idari ve ticari merkez olduğunu gösterir.\n\nİlçe, doğu kıyısında uzanan Bafa Gölü'nün eteklerinden verimli Karia vadilerine kadar uzanan geniş bir coğrafyayı kapsar. Beçin Kalesi, Labraunda Kutsal Alanı, Euromos Zeus Tapınağı ve İasos antik yerleşimi gibi anıtsal noktalar, Milas'ı arkeolojik açıdan Ege'nin en değerli merkezlerinden biri kılar. Aynı zamanda geleneksel el dokuması Milas halıları ve köklü zeytincilik kültürü, ilçenin yaşayan folklorik kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Beçin Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Menteşe Beyliği'nin başkenti olan Beçin, sarp bir tepe üzerinde yükselen kalesi, medresesi, hamamları ve türbeleriyle Anadolu beylikler döneminin en iyi korunmuş ören yerlerindendir.",
+      "gorsel_arama_terimi": "Becin Castle",
+      "wikidata_qid": "Q813735"
+    },
+    {
+      "ad": "Euromos Zeus Lepsynos Tapınağı",
+      "kategori": "Antik Kent",
+      "aciklama": "Zeytinlikler arasında yükselen tapınak, korint düzenindeki sütunları ve sağlam kalmış mimari ögeleriyle Anadolu'daki en etkileyici antik tapınak yapılarından biri kabul edilir.",
+      "gorsel_arama_terimi": "Euromos Temple of Zeus",
+      "wikidata_qid": "Q1374987"
+    },
+    {
+      "ad": "Labraunda Kutsal Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "Karia'nın en önemli kült merkezi olan Labraunda, dağ yamacında teraslar üzerine kurulu tapınağı, andron yapıları ve anıtsal mezarlarıyla antik dağ kutsal alanı geleneğini sergiler.",
+      "gorsel_arama_terimi": "Labraunda",
+      "wikidata_qid": "Q1753177"
+    },
+    {
+      "ad": "İasos Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Kıyıkışlacık koyunda yarımada üzerinde kurulu kent; antik tiyatrosu, agorası, surları ve balık pazarı kalıntılarıyla deniz kıyısındaki Karia yerleşim dokusunu yansıtır.",
+      "gorsel_arama_terimi": "Iasos",
+      "wikidata_qid": "Q1474938"
+    },
+    {
+      "ad": "Gümüşkesen Mezar Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma dönemine tarihlenen ve Halikarnas Mozolesi'nin mimari oranlarını yansıtan piramidal çatılı anıt mezar, antik mezar mimarisinin seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Gumuskesen Milas",
+      "wikidata_qid": "Q1554522"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Milas Tepsi Böreği",
+      "aciklama": "Elde açılan ince yufkaların zeytinyağı ve yöresel otlar veya kıymalı iç harçla buluşturulup fırınlanmasıyla hazırlanan coğrafi işaretli tescilli börek."
+    },
+    {
+      "ad": "Milas Zeytinyağlı Ot Kavurması",
+      "aciklama": "Turp otu, ısırgan, tilkişen ve şevketi bostan gibi yabani Ege otlarının yerel erken hasat zeytinyağında hafifçe sotelenmesiyle yapılan lezzet."
+    },
+    {
+      "ad": "Milas Kanlı Kavurması",
+      "aciklama": "Geleneksel tören ve bayram sofralarında hazırlanan, özel baharat dengesi ve ağır ateşte pişirme tekniğiyle bilinen et yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik alanları ve antik vadileri rahat dolaşabilmek için en uygun dönem ilkbahar ve sonbahar aylarıdır.",
+    "ulasim_notu": "Milas-Bodrum Havalimanı ilçe sınırları içerisindedir; çevre antik kentlere ve koylara ilçe merkezinden kalkan minibüslerle ya da şahsi araçla ulaşılır.",
+    "kulturel_ipucu": "Geleneksel Milas evlerinin kendine has bacalarını fotoğraflayabilir, köklü dokumacılık geleneğini yansıtan Milas halısı motiflerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Milas Becin Kalesi",
+    "Euromos Zeus Tapinagi",
+    "Labraunda Kutsal Alani",
+    "Iasos Antik Kenti"
+  ]
+}

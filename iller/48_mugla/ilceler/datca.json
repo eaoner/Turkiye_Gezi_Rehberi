@@ -1,0 +1,64 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Datça",
+  "ilce_slug": "datca",
+  "ilce_qid": "Q1838640",
+  "spot": "Ege ile Akdeniz'in kesiştiği yarımadada, Knidos Antik Kenti'nin kadim mirası, taş sokaklı Eski Datça dokusu ve rüzgârın şekillendirdiği büklerle bezeli sakin bir coğrafya.",
+  "genel_bakis": "Datça Yarımadası, batıda Knidos Antik Kenti ile Ege Denizi ve Akdeniz sularını ayıran stratejik konumuyla antik çağlardan bu yana Akdeniz deniz ticaretinin ve kültürünün merkezlerinden biri olmuştur. Dağlık omurgası, çam ormanları, zeytin ve badem ağaçlarıyla çevrili yarımada topoğrafyası, korunaklı koyları ve bükleri bünyesinde barındırır. Tarih boyunca Strabon'un da övgüyle bahsettiği temiz havası ve sürekli esen meltem rüzgârları, bölgenin iklimsel karakterini ve tarımsal zenginliğini belirler.\n\nGeleneksel taş mimarisiyle öne çıkan Eski Datça sokakları, begonvillerle sarılı taş evleri ve şair Can Yücel'in hatırasını taşıyan sivil mimari örnekleriyle ilçenin kültürel kimliğini oluşturur. Akdeniz kıyısında Palamutbükü ve Hayıtbükü gibi doğal liman niteliğindeki koylar ile batı ucundaki Knidos feneri, yarımadanın doğal ve arkeolojik dokusunu tamamlayan temel unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Knidos Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Yarımadanın Tekir Burnu mevkiinde yer alan Knidos, antik çağın bilim, sanat ve deniz ticaret merkezidir. İki limanı, amfitiyatrosu, tapınak terasları ve Deveboynu Feneri ile Akdeniz ve Ege'nin birleştiği noktada yükselir.",
+      "gorsel_arama_terimi": "Knidos ancient city Datça",
+      "wikidata_qid": "Q386121"
+    },
+    {
+      "ad": "Eski Datça Mahallesi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Özgün taş yapı geleneğini koruyan dar sokakları, begonvilli avluları ve şair Can Yücel'in yaşamış olduğu taş eviyle Datça'nın sivil mimari mirasını yansıtan tarihi yerleşim alanıdır.",
+      "gorsel_arama_terimi": "Eski Datca sokaklari",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Palamutbükü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Datça Yarımadası'nın Akdeniz'e bakan güney kıyısında uzanan, berrak çakıllı sahili, badem bahçeleri ve korunaklı koy yapısıyla yarımadanın öne çıkan doğal büklerinden biridir.",
+      "gorsel_arama_terimi": "Palamutbuku Datca",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Deveboynu Deniz Feneri",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Knidos Antik Kenti'nin uç kısmındaki sarp burunda 1931 yılında inşa edilen deniz feneri, Ege ile Akdeniz sularının buluştuğu noktada geniş bir deniz manzarası sunar.",
+      "gorsel_arama_terimi": "Deveboynu Feneri Knidos",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Datça Bademi ve Badem Ezmesi",
+      "aciklama": "İlçenin mikroklimasında yetişen nurlu ve akbadem türleri, taze çağla olarak veya kabuklu ve ezme tatlısı şeklinde tüketilen yöresel bir üründür."
+    },
+    {
+      "ad": "Damat Tatlısı",
+      "aciklama": "Geleneksel Datça düğünlerinde sunulan, ince açılmış hamurun badem ve şerbetle buluşturulmasıyla hazırlanan köklü bir yöresel hamur tatlısıdır."
+    },
+    {
+      "ad": "Kabak Çiçeği Dolması",
+      "aciklama": "Sabahın erken saatlerinde açan taze kabak çiçeklerinin zeytinyağlı ve pirinçli harçla doldurulup kısık ateşte pişirilmesiyle yapılan geleneksel Ege lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar aylarında badem ağaçlarının çiçek açması ve sonbaharda sakin hava koşulları yürüyüş ve antik kent gezileri için en elverişli dönemdir.",
+    "ulasim_notu": "Marmaris üzerinden virajlı yarımada karayoluyla veya Bodrum'dan düzenlenen feribot seferleriyle yarımadaya deniz yolu üzerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "Knidos ören yerini gezerken Tekir Burnu patikasından Deveboynu Feneri'ne yürümek iki denizin rüzgâr akımlarını hissetmek için önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Knidos Datça",
+    "Eski Datca taş evler",
+    "Deveboynu Feneri",
+    "Palamutbükü sahili"
+  ]
+}

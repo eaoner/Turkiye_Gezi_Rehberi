@@ -1,0 +1,64 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Seydikemer",
+  "ilce_slug": "seydikemer",
+  "ilce_qid": "Q6620651",
+  "spot": "Likya Uygarlığı'nın kadim yerleşimleri, derin kanyonları ve zengin yayla kültürüyle Seydikemer, Batı Akdeniz'in köklü tarihini ve zengin coğrafi mirasını barındırır.",
+  "genel_bakis": "Muğla'nın doğu ucunda yer alan Seydikemer, antik çağlardan bu yana Likya havzasının en önemli kavşak noktalarından biridir. 2012 yılında Fethiye'den ayrılarak ilçe statüsü kazanan bölge, Eşen Çayı'nın hayat verdiği bereketli vadi boyunca uzanır. Antik Likya Birliği'nin dinsel merkezi Letoon ve en güçlü altı kentinden biri sayılan Tlos gibi anıtsal arkeolojik alanlar ilçe sınırları içerisinde yükselir. Doğu Akdeniz ile Ege coğrafyasının kesişiminde yer alan ilçe, hem arkeolojik derinliği hem de sarp kanyonları ve zengin flora çeşitliliğiyle dikkat çeker.\n\nSeydikemer'in kırsal dokusunu, asırlardır sürdürülen yaylacılık ve Yörük kültürü gelenekleri belirler. Yaz aylarında Akdağ eteklerindeki yaylalara taşınan yaşam biçimi, geleneksel tarım ve zanaat pratiklerinin günümüze kadar aktarılmasını sağlamıştır. Saklıkent Kanyonu ve Gizlikent gibi karstik oluşumlar doğa yürüyüşleri için özgün rotalar sunarken, vadideki bereketli zeytinlikler ve nar bahçeleri bölgenin tarımsal kimliğini pekiştirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Letoon Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "UNESCO Dünya Mirası Listesi'nde yer alan Letoon, Antik Likya'nın dini federasyon merkezidir. Leto, Apollon ve Artemis adına adanmış üç tapınağın kalıntıları, Helenistik dönem tiyatrosu ve Likya dilinin çözülmesini sağlayan üç dilli yazıtıyla arkeolojik açıdan evrensel öneme sahiptir.",
+      "gorsel_arama_terimi": "Letoon",
+      "wikidata_qid": "Q737895"
+    },
+    {
+      "ad": "Tlos Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Likya Birliği'nin en önemli yerleşimlerinden biri olan Tlos; akropolü, kaya mezarları, stadyumu, anıtsal hamamı ve tiyatrosuyla görkemli bir arkeolojik sahadır. Mitolojide kanatlı at Pegasos ile Bellerophontes efsanesinin geçtiği yer olarak da bilinir.",
+      "gorsel_arama_terimi": "Tlos",
+      "wikidata_qid": "Q1474023"
+    },
+    {
+      "ad": "Saklıkent Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eşen Çayı'nın kollarından biri tarafından derin karstik kireçtaşı tabakalarının yarılmasıyla oluşan kanyon, yaklaşık 18 kilometre uzunluğu ve yüzlerce metreyi bulan dik duvarlarıyla Türkiye'nin en görkemli kanyon oluşumları arasındadır.",
+      "gorsel_arama_terimi": "Saklıkent Canyon",
+      "wikidata_qid": "Q4823293"
+    },
+    {
+      "ad": "Gizlikent Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Saklıkent Kanyonu'na yakın bir vadide, sık orman örtüsü ve gür akarsu yatağı boyunca yapılan yürüyüş parkurunun sonunda ulaşılan doğal şelale, zengin bitki örtüsü ve serin mikro-klimasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Gizlikent Şelalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sille Ekmeği ve Yörük Bazlaması",
+      "aciklama": "Geleneksel taş fırınlarda veya saç üzerinde meşe odunu ateşiyle pişirilen, mayalı hamurdan yapılan yöreye özgü doyurucu ekmek çeşitleridir."
+    },
+    {
+      "ad": "Keşkek",
+      "aciklama": "Aşurelik buğday ile etin büyük kazanlarda dövülerek sakız kıvamına gelene kadar pişirilmesi ve üzerine tereyağı gezdirilmesiyle hazırlanan geleneksel tören yemeğidir."
+    },
+    {
+      "ad": "Zeytinyağlı Ot Kavurması",
+      "aciklama": "Eşen Vadisi ve dağ eteklerinden toplanan sirken, hardal otu, tilkişen ve labada gibi yabani otların zeytinyağında soğanla sotelenmesiyle yapılan hafif lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik alanları gezmek için ilkbahar ve sonbahar ayları; kanyon yürüyüşleri için debinin uygun olduğu yaz başı ile erken sonbahar arası dönem idealdir.",
+    "ulasim_notu": "İlçe merkezi Fethiye-Kaş karayolu güzergahındadır. Tlos, Letoon ve Saklıkent gibi duraklara ilçe merkezinden ve çevre merkezlerden kalkan minibüslerle veya özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yaz aylarında düzenlenen geleneksel yayla şenlikleri ve güreşleri, Yörük göçer kültürünün müzik, halk oyunları ve zanaat pratiklerini gözlemlemek adına zengin içerik sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Tlos",
+    "Letoon",
+    "Saklıkent Canyon",
+    "Seydikemer"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "48",
+  "il_adi": "Muğla",
+  "ilce_adi": "Ula",
+  "ilce_slug": "ula",
+  "ilce_qid": "Q1803032",
+  "spot": "Gökova Körfezi'nin berrak su kaynakları, koruma altındaki sivil mimarlık mirası ve okaliptüs ağaçlarıyla çevrili tarihi yollarıyla Muğla'nın sakin kıyı ve yayla yerleşimi.",
+  "genel_bakis": "Ula, batı ucunda Gökova Körfezi'nin sulak alanları ve deniz kıyısıyla buluşan, doğu kesiminde ise geleneksel Ege dağ eteği yerleşim dokusunu koruyan bir ilçedir. İlçe merkezi, kendine özgü Ula evleri, ahşap işlemeli saçakları ve Muğla bacalarıyla harmanlanan mimarisiyle sivil mimarlık mirasının önemli temsilcileri arasındadır. Sakin şehir unvanına sahip Akyaka mahallesi ve kıyıyı besleyen berrak su kaynakları, yörenin hem doğal hem de kültürel sürekliliğini oluşturur.\n\nİlçe toprakları boyunca uzanan okaliptüs tüneli, Kadın Azmağı'nın soğuk tatlı suları ve antik Idima yerleşiminin kaya mezarları, coğrafyanın zengin katmanlarını gözler önüne serer. Yüksek dağ yamaçlarından kıyı düzlüğüne inen vadiler, çam ormanlarıyla kaplı yürüyüş parkurları ve geleneksel bisiklet kullanım kültürü, Ula'yı Ege'nin çevreye duyarlı ve dengeli yaşam alanlarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kadın Azmağı (Akyaka Azmak Deresi)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gökova Körfezi'ne dökülen yüksek debili doğal kaynak suyu olan Kadın Azmağı, su altı florası ve zengin yaban hayatıyla tanınır. Tabanındaki zengin su bitkileri ve berrak akıntısı, koruma altındaki doğal yaşam alanının temelini oluşturur.",
+      "gorsel_arama_terimi": "Akyaka Azmak Deresi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Geleneksel Ula Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Ula evleri, ahşap tavan işlemeleri, geniş saçakları ve silindirik Muğla bacalarıyla öne çıkan sivil mimarlık örnekleridir. Sokak dokusuyla bütünleşen avlulu yapılar, bölgenin marangozluk ustalığını yansıtır.",
+      "gorsel_arama_terimi": "Ula evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Idima Antik Kenti ve Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Karia dönemine tarihlenen Idima kenti, Kıran Dağı eteklerinde yükselen akropol surları ve vadi yamacına oyulmuş tapınak cepheli kaya mezarlarıyla günümüze ulaşan önemli bir arkeolojik yerleşimdir.",
+      "gorsel_arama_terimi": "Idima kaya mezarları",
+      "wikidata_qid": "Q60790757"
+    },
+    {
+      "ad": "Akyaka Orman Kampı Seyir Parkuru",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Gökova Körfezi'ni kuşbakışı gören çam ormanları içindeki patika ve seyir alanları, kıyı topoğrafyasını ve deniz manzarasını takip eden yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Akyaka orman kampı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ula Sarımsaklı Ekşili Köftesi",
+      "aciklama": "İnce bulgur ve kıyma ile hazırlanan köftelerin, zeytinyağı, sarımsak ve koruk ya da limon ekşisiyle hazırlanan hafif sosla pişirilmesiyle yapılan geleneksel bir yöre yemeğidir."
+    },
+    {
+      "ad": "Gökova Çam Balı",
+      "aciklama": "Gökova havzasındaki kızılçam ormanlarından elde edilen, koyu kıvamlı ve düşük şeker oranına sahip tescilli reçineli çam balıdır."
+    },
+    {
+      "ad": "Zeytinyağlı Kaya Koruğu",
+      "aciklama": "Körfez kayalıklarından toplanan kaya koruğu bitkisinin haşlanıp zeytinyağı, sarımsak ve limonla tatlandırılmasıyla hazırlanan soğuk bir mezedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları su debisi ve doğa yürüyüşleri için; sonbahar dönemi ise sakin hava ve açık gökyüzü koşulları açısından en elverişli zamanlardır.",
+    "ulasim_notu": "Muğla-Marmaris ana karayolu üzerinden kolayca erişilen ilçe merkezine ve Akyaka kıyılarına toplu taşıma araçlarıyla düzenli ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezinde gündelik yaşamın vazgeçilmez parçası olan geleneksel bisiklet kullanım kültürü, ara sokakları sakin bir tempoda keşfetme olanağı tanır."
+  },
+  "gorsel_arama_terimleri": [
+    "Akyaka Azmak Deresi",
+    "Ula Muğla evleri",
+    "Gökova Körfezi",
+    "Idima kaya mezarları"
+  ]
+}

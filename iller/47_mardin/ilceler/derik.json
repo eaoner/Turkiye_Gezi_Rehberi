@@ -1,0 +1,64 @@
+{
+  "plaka": "47",
+  "il_adi": "Mardin",
+  "ilce_adi": "Derik",
+  "ilce_slug": "derik",
+  "ilce_qid": "Q176086",
+  "spot": "Mazıdağı eteklerinde kadim zeytinlikleri, tarihi kiliseleri ve taş mimarisiyle öne çıkan Derik, binlerce yıllık Mezopotamya kültürünü yaşatıyor.",
+  "genel_bakis": "Mardin il merkezinin batısında yer alan Derik, volkanik Karacadağ ile verimli Mezopotamya Ovası'nın birleştiği zengin bir coğrafi eşikte konumlanır. Dağlık yamaçlara basamaklar halinde yaslanan yerleşim dokusu, bazalt ve kalker taşından inşa edilmiş geleneksel sivil mimari örnekleriyle dikkat çeker. Derik'in tarihi derinliği; antik çağlardan Roma, Bizans, Artuklu ve Osmanlı dönemlerine uzanan kesintisiz iskân izlerinde ve vadiler boyunca sıralanan kalıntılarda somutlaşır.\n\nİlçenin en belirleyici kültürel ve ekonomik kimliğini yüzyıllardır bölgede özenle yetiştirilen tescilli zeytin ağaçları oluşturur. Dağ eteklerindeki mikroklimal iklim yapısı sayesinde şekillenen zeytin bahçeleri, yerel bağlar ve asırlık su kaynakları, Derik'in doğal peyzajına özgün bir karakter kazandırır. Tarihi kiliseleri, taş kemerli sokakları ve geleneksel taş işçiliğiyle ilçe, Mardin'in çok katmanlı kültürel mirasının batıdaki en özgün duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Surp Kevork Ermeni Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde Kale Mahallesi'nde yer alan tarihi kilise, kesme taş mimarisi ve tonozlu iç mekanıyla Derik'in çok kültürlü geçmişini temsil eden önemli anıtsal yapılardandır.",
+      "gorsel_arama_terimi": "Derik Surp Kevork Kilisesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Derik Zeytin Bahçeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeyi çevreleyen dağ yamaçlarında ve vadilerde asırlardır varlığını sürdüren tescilli zeytinlikler, bölgenin tarımsal kimliğini ve doğal peyzajını yansıtan kadim alanlardır.",
+      "gorsel_arama_terimi": "Derik zeytin bahçeleri Mardin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Rabat Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Derik'in batısındaki Hisaraltı köyü yakınlarında sarp kayalıklar üzerine kurulu kale kalıntıları, antik dönemden Orta Çağ'a uzanan savunma mimarisini ve vadiye hâkim gözetleme noktalarını barındırır.",
+      "gorsel_arama_terimi": "Derik Rabat Kalesi Mardin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Grik Tepe ve Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe çevresindeki kalker ve bazalt kayalıklara oyulmuş antik mezar odaları ile höyük yerleşimleri, Roma ve Helenistik dönemlere uzanan erken dönem yerleşim izlerini gözler önüne serer.",
+      "gorsel_arama_terimi": "Derik kaya mezarları Mardin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Derik Halhalı Zeytini",
+      "aciklama": "Yöreye özgü kireçli topraklarda ve mikroklimal ortamda yetişen, yüksek yağ oranı ve aromatik lezzetiyle coğrafi işaret tescili almış özel bir zeytin çeşididir."
+    },
+    {
+      "ad": "Derik Zeytinyağı",
+      "aciklama": "Geleneksel soğuk sıkım yöntemleriyle elde edilen, düşük asit oranına ve yoğun meyvemsi aromaya sahip tescilli zeytinyağıdır."
+    },
+    {
+      "ad": "Derik Tava",
+      "aciklama": "Yörede yetişen kuzu eti, yerli biber, domates ve sarımsağın tepsiye dizilip taş fırınlarda odun ateşinde pişirilmesiyle hazırlanan geleneksel bir et yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile zeytin hasadının yapıldığı ekim ve kasım ayları, havanın serinliği ve doğanın renkleri açısından en verimli gezi dönemidir.",
+    "ulasim_notu": "Mardin il merkezine yaklaşık 75 kilometre uzaklıktaki ilçeye Mardin-Kızıltepe-Viranşehir güzergâhı üzerinden karayoluyla rahatlıkla ulaşılır.",
+    "kulturel_ipucu": "Sonbahar mevsiminde asırlık zeytinliklerde süren geleneksel hasat ve kırma zeytin hazırlama süreçlerini gözlemlemek yerel yaşam kültürünü yakından tanıma imkânı sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Derik Surp Kevork Kilisesi",
+    "Derik zeytin bahçeleri Mardin",
+    "Derik Rabat Kalesi Mardin",
+    "Derik genel görünüm Mardin"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "47",
+  "il_adi": "Mardin",
+  "ilce_adi": "Savur",
+  "ilce_slug": "savur",
+  "ilce_qid": "Q1004614",
+  "spot": "Savur Çayı vadisinde basamaklı geleneksel taş konakları, yemyeşil bahçeleri ve asırlık kalesiyle Mardin mimarisinin özgün bir yansıması.",
+  "genel_bakis": "Savur, sarp yamaçlara kademeli biçimde yerleşen taş mimarisi ve zengin vadi peyzajıyla Mardin genelindeki taş işçiliği geleneğinin en belirgin örneklerini barındırır. İlçe merkezine hâkim yüksek bir kaya kütlesi üzerine kurulu kalesi, vadi boyunca uzanan kavaklıklar ve meyve bahçeleriyle çevrelenen yerleşim, kendine has silüetiyle öne çıkar.\n\nİlçenin dar sokaklarında sıralanan çok katlı taş konaklar, eyvanlı yapıları ve kabaltılarıyla geleneksel yaşam kültürünü korur. Savur Çayı'nın sağladığı su kaynakları, bağcılık ve bahçecilik kültürünü besleyerek bölgenin tarihi dokusuna doğal bir arka plan kazandırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Savur Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine tepeden bakan yalçın bir kaya kütlesi üzerine inşa edilen kale, vadiyi ve tarihi yerleşimi bütünüyle gören stratejik bir noktadadır. Savunma amaçlı kullanılan kalıntıları ve geniş panoramik manzarasıyla ilçenin en belirgin simgesidir.",
+      "gorsel_arama_terimi": "Savur Kalesi Mardin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacı Abdullah Bey Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel Mardin taş işçiliğinin Savur'daki en görkemli sivil mimari örneklerinden biridir. Geniş avlusu, basamaklı eyvanları, taş oymacılığıyla bezeli pencereleri ve çok katlı anıtsal cephesiyle ilçenin tarihi dokusunu temsil eder.",
+      "gorsel_arama_terimi": "Hacı Abdullah Bey Konağı Savur",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Savur Tarihi Evleri ve Sokakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yamaca basamaklı şekilde yaslanan taş evler, birbirinin manzarasını ve ışığını kesmeyecek biçimde konumlanmıştır. Kabaltıları ve dar taş döşeli sokaklarıyla tipik Mezopotamya mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Savur Mardin taş evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Savur Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güneyinden akan dere yatağı etrafında uzanan vadi, asırlık kavak ağaçları, dere kenarı yeşillikleri ve meyve bahçeleriyle kurak çevre coğrafyasında ferah bir doğal dinlenme ve yürüyüş koridoru sunar.",
+      "gorsel_arama_terimi": "Savur Çayı Vadisi Mardin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İkbebet",
+      "aciklama": "İnce çekilmiş bulgur hamurunun kıyma, soğan ve yöresel baharatlarla doldurulduktan sonra suda haşlanmasıyla hazırlanan geleneksel bir içli köfte çeşididir."
+    },
+    {
+      "ad": "Sembusek",
+      "aciklama": "İnce açılmış hamur içerisine baharatlı kıyma ve soğan harcının konularak kapalı pide formunda fırında veya sac üzerinde pişirilmesiyle yapılan börektir."
+    },
+    {
+      "ad": "Harire Tatlısı",
+      "aciklama": "Savur bağlarından elde edilen taze üzüm şırası, un ve tarçının birlikte kıvam alana kadar kaynatılması ve üzerine ceviz serpilmesiyle yapılan hafif bir tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sıcaklıkların makul seviyelerde seyrettiği ve vadi doğasının canlandığı nisan-mayıs ile bağ bozumu mevsimine denk gelen eylül-ekim aylarıdır.",
+    "ulasim_notu": "Mardin il merkezine yaklaşık 47 kilometre mesafededir. İl merkezinden kalkan ilçe minibüsleri veya şahsi araçla kıvrımlı asfalt yol üzerinden rahatlıkla ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi sokak dokusu merdivenli ve yokuşlu olduğu için yürüyüşe uygun rahat ayakkabılar tercih edilmelidir; yerel taş konakların eyvan mimarisi incelenmeye değerdir."
+  },
+  "gorsel_arama_terimleri": [
+    "Savur Kalesi Mardin",
+    "Hacı Abdullah Bey Konağı Savur",
+    "Savur Mardin tarihi evler",
+    "Savur Çayı Vadisi"
+  ]
+}

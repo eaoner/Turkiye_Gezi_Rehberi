@@ -1,0 +1,63 @@
+{
+  "plaka": "47",
+  "il_adi": "Mardin",
+  "ilce_adi": "Kızıltepe",
+  "ilce_slug": "kiziltepe",
+  "ilce_qid": "Q2194160",
+  "spot": "Bereketli Mezopotamya Ovası'nın merkezinde yer alan Kızıltepe, Artuklu döneminden miras kalan anıtsal mimarisi, zengin tarım kültürü ve canlı ticari dokusuyla öne çıkar.",
+  "genel_bakis": "Mardin eşiğinin güneyinde, Mezopotamya Ovası'nın verimli toprakları üzerinde kurulan Kızıltepe, tarih boyunca kervan yollarının kavşağında yer almıştır. Antik çağlardan itibaren tarımsal üretimin ve ticaretin önemli merkezlerinden biri olan ilçe, Artuklu Beyliği devrinde altın çağını yaşamış ve mimari açıdan anıtsal eserlerle donatılmıştır. İpek Yolu güzergahındaki stratejik konumu, yerleşimi tarihsel süreçte dinamik bir kültürel çekim noktası haline getirmiştir.\n\nİlçe coğrafyası, geniş düzlükleri ve kuzeyinde yükselen dağ silsilesiyle zengin bir topoğrafik çeşitlilik sunar. Kuzey kesiminde saklanan Gurs Vadisi, akarsu boyunca sıralanan yemyeşil bahçeleri, tarihi su değirmenleri ve şelaleleriyle kurak ova iklimi içerisinde serin bir nefes alanı oluşturur. Tarihi Artuklu camisi, köprüleri ve köklü gastronomi gelenekleriyle Kızıltepe, Mardin havzasının kültürel dokusunu derinlemesine yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kızıltepe Ulu Camii (Dunaysır Ulu Camii)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Artuklu hükümdarı Yavlak Yuluq Arslan tarafından başlatılıp 13. yüzyıl başında Artuk Arslan döneminde tamamlanan cami, Artuklu taş işçiliğinin ve mimarisinin en yetkin anıtları arasındadır. Özellikle mihrap önü kubbesi ve taş kabartma süslemeleri dikkat çeker.",
+      "gorsel_arama_terimi": "Kızıltepe Ulu Camii Dunaysır",
+      "wikidata_qid": "Q12810410"
+    },
+    {
+      "ad": "Dunaysır Tarihi Taş Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Zergan Çayı üzerinde 13. yüzyılda Artuklular devrinde inşa edilen tarihi köprü, kesme taş mimarisi ve sivri kemerli açıklıklarıyla dönemin mühendislik birikimini ve kervan yolu geçiş güvenliğini simgeler.",
+      "gorsel_arama_terimi": "Dunaysır Taş Köprüsü Kızıltepe",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gurs Vadisi ve Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızıltepe'nin kuzeyinde uzanan vadi, sarp kayalıklar arasından akan deresi, şelaleleri, tarihi su değirmenleri ve meyve bahçeleriyle bölgenin öne çıkan doğal serinleme alanıdır.",
+      "gorsel_arama_terimi": "Gurs Vadisi Kızıltepe",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şahkulubey Kümbeti",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve Artuklu ile Akkoyunlu mimari geleneklerinin izlerini taşıyan tarihi kümbet, sekizgen gövde yapısı ve kesme taş işçiliğiyle dikkat çeken bir anıt mezardır.",
+      "gorsel_arama_terimi": "Şahkulubey Kümbeti Kızıltepe",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İkbebet",
+      "aciklama": "İnce bulgur kabuğunun kıyma, soğan ve baharat harcıyla doldurulup kaynar suda haşlanmasıyla hazırlanan geleneksel Mardin içli köftesidir."
+    },
+    {
+      "ad": "Sembusek",
+      "aciklama": "İnce açılmış hamur içerisine baharatlı kıyma ve ince kıyılmış soğan harcı konularak fırında pişirilen kapalı hamur lezzetidir."
+    },
+    {
+      "ad": "Kızıltepe Kırmızı Mercimeği",
+      "aciklama": "Bereketli Mezopotamya Ovası'nın killi topraklarında yetiştirilen, lezzeti ve yüksek besin değeriyle tanınan coğrafi işaretli tarımsal üründür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (mart-mayıs) ve sonbahar (eylül-kasım) ayları, Güneydoğu'nun kavurucu yaz sıcaklarına maruz kalmadan ilçeyi ve vadiyi gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Mardin il merkezine 20 kilometre mesafede bulunan ilçeye kara yolu ve Mardin Prof. Dr. Aziz Sancar Havalimanı üzerinden kolayca ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi Dunaysır Ulu Camii'nin taş işçiliğindeki detayları incelemek ve Gurs Vadisi'ndeki tarihi değirmen kalıntılarını görmek için sabahın erken saatleri tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kızıltepe Ulu Camii",
+    "Dunaysır Köprüsü",
+    "Gurs Vadisi"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "plaka": "47",
+  "il_adi": "Mardin",
+  "ilce_adi": "Dargeçit",
+  "ilce_slug": "dargecit",
+  "ilce_qid": "Q116169636",
+  "spot": "Dicle Nehri kıyısında 12 bin yıllık Neolitik mirası, geleneksel taş mimarisi ve baraj gölü manzarasıyla Dargeçit.",
+  "genel_bakis": "Mardin'in doğu ucunda Dicle Nehri kıyısında konumlanan Dargeçit, köklü tarihi ve kadim medeniyet kalıntılarıyla Yukarı Mezopotamya'nın önemli yerleşimlerindendir. Tarih boyunca Kerboran adıyla da anılan ilçe, engebeli coğrafyası, derin nehir kanyonları ve zengin yer altı su kaynaklarıyla şekillenmiştir. İlçede keşfedilen Boncuklu Tarla Neolitik yerleşimi, insanlık tarihinin avcı-toplayıcılıktan yerleşik hayata geçiş dönemine ışık tutarak bölgenin dünya arkeolojisindeki yerini pekiştirmiştir.\n\nGeleneksel Mardin taş işçiliğinin yalın örneklerini barındıran Dargeçit sokakları; camileri, tarihi kiliseleri ve dayanıklı taş konutlarıyla çok kültürlü bir geçmişi yansıtır. Ilısu Barajı'nın su tutmasıyla birlikte oluşan geniş su havzası, ilçenin doğal çehresine yeni bir boyut kazandırmıştır. Yöresel tarım ürünleri, zengin mutfak kültürü ve Dicle havzasının dingin ritmi, ilçeyi arkeoloji ve kültür rotalarının özgün bir durağı haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Boncuklu Tarla Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Ilısu Barajı havzasında yer alan ve günümüzden yaklaşık 12 bin yıl öncesine tarihlenen Çanak Çömleksiz Neolitik Dönem yerleşimidir. Yapılan kazılarda ortaya çıkarılan dikilitaşlar, kamusal yapılar, konut kalıntıları ve on binlerce taş ile kemikten yapılmış süs eşyası, insanlığın yerleşik hayata geçiş aşamasını somut biçimde gözler önüne serer.",
+      "gorsel_arama_terimi": "Boncuklu Tarla",
+      "wikidata_qid": "Q104823057"
+    },
+    {
+      "ad": "Mor Kuryakos Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan yapı, bölgenin köklü Süryani mimarlık mirasını yansıtan önemli bir ibadethanedir. Kesme taş işçiliği, sağlam taş kemerleri ve yalın iç mekan kurgusuyla dikkat çeken kilise, Dargeçit'in tarihsel çok kültürlü dokusunu temsil eder.",
+      "gorsel_arama_terimi": "Dargeçit Mor Kuryakos Kilisesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ilısu Baraj Gölü ve Dicle Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Dicle Nehri üzerinde kurulan gölet sahası, kireç taşı tepeler arasında geniş bir su yüzeyi ve vadi manzarası sunar. Nehir yatağını çevreleyen kanyon kıyıları, göçmen su kuşlarının uğrak noktası olup bölgenin değişen coğrafi silüetini gözlemleme imkanı verir.",
+      "gorsel_arama_terimi": "Ilısu Barajı Mardin Dicle",
+      "wikidata_qid": "Q1659316"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İkbebet",
+      "aciklama": "İnce bulgur kabuğunun kıyma, soğan ve yöresel baharat harcıyla doldurulup kaynar suda haşlanmasıyla hazırlanan geleneksel Mardin usulü içli köfte."
+    },
+    {
+      "ad": "Sembusek",
+      "aciklama": "İnce açılmış mayasız hamurun içine baharatlı kıyma ve soğan konularak yarım ay şeklinde kapatılıp taş fırında pişirilen kapalı pide."
+    },
+    {
+      "ad": "Dargeçit Üzümü ve Pestili",
+      "aciklama": "Yamaçlardaki bağlarda yetişen yerel üzümlerin kaynatılması ve kurutulmasıyla elde edilen katkısız geleneksel kışlık bağ tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ile sonbahar dönemi; sıcaklıkların dengelendiği ve Dicle Vadisi boyunca açık hava gezilerinin en rahat yapılabildiği zamanlardır.",
+    "ulasim_notu": "Mardin il merkezine yaklaşık 105 km, Midyat ilçesine ise 40 km uzaklıktadır. Midyat üzerinden asfalt kara yolu bağlantısıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Boncuklu Tarla aktif kazı ve araştırma sahası olduğundan, alandan çıkarılan simge buluntular Mardin Arkeoloji Müzesi'nde incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Boncuklu Tarla",
+    "Ilısu Barajı",
+    "Dargeçit Mardin",
+    "Dicle Nehri Mardin"
+  ]
+}

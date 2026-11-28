@@ -1,0 +1,57 @@
+{
+  "plaka": "47",
+  "il_adi": "Mardin",
+  "ilce_adi": "Ömerli",
+  "ilce_slug": "omerli",
+  "ilce_qid": "Q4722370",
+  "spot": "Mardin Eşiği tepelerinde bağcılık geleneğini yaşatan Ömerli, köklü taş mimarisi ve zengin kırsal mirasıyla öne çıkar.",
+  "genel_bakis": "Mardin il merkezinin doğusunda, Mazı Dağları'nın uzantısı olan engebeli kireçtaşı platosunda kurulan Ömerli, tarih boyunca Tur Abdin bölgesinin batı geçiş koridorlarından birini oluşturmuştur. Eski adı Mahsert veya Maserti olan ilçe, verimli kalkerli toprakları sayesinde asırlardır sürdürülen geleneksel bağcılık kültürü ve taş işçiliği geleneğiyle tanınır. Kırsal yerleşimlerde görülen taş evler, su sarnıçları ve bağ terasları, yörenin kadim üretim hafızasını yansıtır.\n\nİlçe coğrafyası, yüksek rakımın getirdiği serin yayla iklimi ve zengin meşe koruluklarıyla Mardin Ovası'nın kurak bozkırından belirgin şekilde ayrılır. Bölgedeki antik yerleşim izleri, kaya mezarları ve asırlık su değirmenleri, doğa yürüyüşçüleri ve tarih meraklıları için sakin keşif rotaları sunar. Kültürel zenginliğini üzüm hasadı ve geleneksel pekmez yapımı gibi ritüellerle harmanlayan Ömerli, dingin bir kırsal yaşam dokusuna sahiptir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ömerli Kaya Mezarları ve Mağaraları",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezine yakın yamaçlarda ve çevre köylerde kireçtaşı kayalıklara oyulmuş Roma ve Geç Antik Çağ mezar odaları, nişli sandukaları ve sarnıç kalıntılarıyla bölgenin eski yerleşim katmanlarını günümüze taşır.",
+      "gorsel_arama_terimi": "Omerli Mardin kaya mezarlari",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gedikbaşı Köyü Tarihi Doku ve Kalıntıları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel kesme taş konutları, asırlık taş çeşmeleri ve kırsal dokusuyla dikkat çeken yerleşim, bölgedeki geleneksel taş işçiliğinin ve dağlık köy yaşamının özgün detaylarını barındırır.",
+      "gorsel_arama_terimi": "Omerli Gedikbasi Koyu Mardin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ömerli Bağ ve Doğa Yürüyüş Rotaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Mazı Dağları yamaçları boyunca uzanan geleneksel üzüm bağları, meşe korulukları ve taş teraslar arasında uzanan patikalar, kırsal peyzajı ve sakin doğayı izleme imkanı sunar.",
+      "gorsel_arama_terimi": "Mardin Omerli baglari doga rotasi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ömerli Üzümü ve Mazrona Pekmezi",
+      "aciklama": "İlçenin kireçli topraklarında yetişen Mazrona ve Kerküş üzümlerinden geleneksel taş havuzlarda ezilerek kaynatılan, katkısız ve yoğun kıvamlı koyu renkli pekmez."
+    },
+    {
+      "ad": "Harire Tatlısı",
+      "aciklama": "Üzüm şırası, un ve tarçının bakır kazanlarda ağır ateşte pişirilip üzerine dövülmüş ceviz serpilerek soğuk servis edildiği kadim bir Mardin-Ömerli tatlısı."
+    },
+    {
+      "ad": "Sembusek",
+      "aciklama": "İnce açılmış mayalı hamur içerisine satır kıyması, soğan, maydanoz ve yöre baharatları konularak sacda veya fırında pişirilen yarım ay biçimindeki kapalı pide."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Eylül ve ekim aylarındaki bağ bozumu dönemi ile nisan-mayıs aylarındaki ılıman ilkbahar günleri gezi için en elverişli zamanlardır.",
+    "ulasim_notu": "Mardin il merkezine yaklaşık 25 kilometre mesafede yer alır; Mardin-Midyat karayolu üzerinden minibüsler veya özel araçla yarım saatte ulaşılabilir.",
+    "kulturel_ipucu": "Sonbahar aylarında köylerde kurulan geleneksel pekmez kaynatma kazanlarına ve pestil serim süreçlerine tanıklık etmek yöre kültürünü anlamak için değerlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Omerli Mardin",
+    "Mardin Omerli baglari",
+    "Omerli Mardin manzarasi",
+    "Mardin Omerli koyleri"
+  ]
+}

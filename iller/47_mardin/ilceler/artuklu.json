@@ -1,0 +1,75 @@
+{
+  "plaka": "47",
+  "il_adi": "Mardin",
+  "ilce_adi": "Artuklu",
+  "ilce_slug": "artuklu",
+  "ilce_qid": "Q2002518",
+  "spot": "Sarı kalker taşından konakları, kadim medreseleri ve Mezopotamya Ovası'na bakan dik yamaçlarıyla Artuklu, açık hava müzesi niteliğindeki kentsel dokusuyla öne çıkar.",
+  "genel_bakis": "Artuklu, Mardin'in tarihi çekirdeğini barındıran ve güneye doğru uzanan geniş Mezopotamya Ovası'na hakim bir dağ yamacında teraslar halinde yükselen kadim bir merkezdir. Hurrilerden başlayıp Artuklulara ve Osmanlılara uzanan zengin geçmişi, şehre özgü açık sarı renkli kalker taşının ince işçiliğiyle biçimlenen mimari dokuda somutlaşır. Birbirinin manzarasını ve güneşini kesmeyecek şekilde kademeli inşa edilen tarihi taş evler, dar sokaklar ve tonozlu geçitler olan abbara yapıları, ilçenin özgün kentsel morfolojisini meydana getirir.\n\nİlçe genelinde farklı inanç ve kültürlerin yüzyıllardır yan yana inşa ettiği anıtsal medreseler, camiler, manastırlar ve kiliseler yer alır. Taş işçiliğindeki süslemeler, eyvanlı avlular ve su mimarisinin zarif örnekleri, Artuklu'yu bölgenin en önemli kültürel miras havzalarından biri kılar. Yamaç boyunca sıralanan tarihi çarşılar ve zanaat atölyeleri, geleneksel yaşam kültürünün günümüzde de soluk almasını sağlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kasımiye Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Artuklular döneminde yapımına başlanıp Akkoyunlu Sultanı Kasım Bey tarafından tamamlanan iki katlı medrese, geniş avlusu, havuzu ve hayat felsefesini simgeleyen su mimarisiyle bilinir.",
+      "gorsel_arama_terimi": "Kasimiye Medresesi Mardin",
+      "wikidata_qid": "Q6077366"
+    },
+    {
+      "ad": "Zinciriye (Sultan İsa) Medresesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1385 yılında Artuklu Sultanı Melik Necmeddin İsa tarafından yaptırılan medrese, dilimli kubbeleri, anıtsal taçkapısı ve ovaya bakan seyir teraslarıyla dikkat çeken bir eğitim yapısıdır.",
+      "gorsel_arama_terimi": "Zinciriye Medresesi Mardin",
+      "wikidata_qid": "Q6026527"
+    },
+    {
+      "ad": "Mardin Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Artuklu mimarisinin en belirgin simgelerinden olan cami, yivli kubbesi ve üzerindeki geometrik bezemeler ile kitabeleri barındıran anıtsal minaresiyle şehrin siluetini belirler.",
+      "gorsel_arama_terimi": "Mardin Ulu Camii",
+      "wikidata_qid": "Q6073155"
+    },
+    {
+      "ad": "Deyrulzafaran Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinin doğusunda yer alan ve temelleri güneşe tapanların tapınağına kadar uzanan yapı, yüzyıllar boyu Süryani Ortodoks Patrikliği merkezi olarak hizmet vermiş kadim bir manastırdır.",
+      "gorsel_arama_terimi": "Deyrulzafaran Manastiri",
+      "wikidata_qid": "Q1206411"
+    },
+    {
+      "ad": "Dara Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Doğu Roma İmparatorluğu'nun doğu sınırını korumak amacıyla kurduğu askeri garnizon kenti olan Dara; devasa su sarnıçları, kaya mezarları ve sur kalıntılarıyla bölgenin en görkemli arkeolojik alanıdır.",
+      "gorsel_arama_terimi": "Dara Antik Kenti Mardin",
+      "wikidata_qid": "Q663529"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sembusek",
+      "aciklama": "İnce açılmış hamurun içerisine zırhla kıyılmış et, soğan, biber ve yöresel baharatların konularak fırında yarım ay şeklinde pişirilmesiyle hazırlanan kapalı lahmacun çeşidi."
+    },
+    {
+      "ad": "İkbebet",
+      "aciklama": "Dış harcı ince bulgur ve etle yoğrulan, içi baharatlı kıyma ve soğanla doldurulduktan sonra suda haşlanarak servis edilen geleneksel Mardin içli köftesi."
+    },
+    {
+      "ad": "Kaburga Dolması",
+      "aciklama": "Kuzu kaburgasının içerisine badem, pirinç ve özel baharat harmanı doldurulup dikilerek uzun süre kısık ateşte ve buharda pişirilmesiyle yapılan et yemeği."
+    },
+    {
+      "ad": "Harire Tatlısı",
+      "aciklama": "Mardin üzüm şırası, un, toz şeker ve tarçının birlikte kıvam alana dek kaynatılması ve üzerine dövülmüş ceviz serpilerek soğuk sunulmasıyla hazırlanan tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki yoğun sıcaklardan kaçınmak için bölgeyi gezmek adına en uygun zaman dilimi nisan, mayıs, eylül ve ekim aylarıdır.",
+    "ulasim_notu": "İlçe merkezine Mardin Havalimanı'ndan kalkan servis araçları veya şehir içi toplu taşıma hatlarıyla rahatça ulaşım sağlanır; tarihi çekirdek yaya gezilmelidir.",
+    "kulturel_ipucu": "Tarihi bölgenin dik yokuşlu merdivenli sokaklarında rahat yürüyüş ayakkabıları tercih edilmeli, taş işçiliği ve abbara geçitleri yürüyerek keşfedilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kasimiye Medresesi Mardin",
+    "Zinciriye Medresesi Mardin",
+    "Mardin Ulu Camii minaresi",
+    "Dara Antik Kenti su sarnici"
+  ]
+}

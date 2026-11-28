@@ -1,0 +1,92 @@
+{
+  "plaka": "47",
+  "il_adi": "Mardin",
+  "il_slug": "mardin",
+  "il_qid": "Q131293",
+  "bolge": "Güneydoğu Anadolu",
+  "kapak_baslik": "Taşın ve Zamanın Hafızası",
+  "kapak_alt_baslik": "Mezopotamya Ovası'na bakan kadim teraslar, manastırlar ve medreseler",
+  "kapak_gorsel_sorgulari": [
+    "Zinciriye Medresesi Mardin",
+    "Deyrulzafaran Manastırı",
+    "Dara Antik Kenti sarnıç",
+    "Midyat Konukevi taş işçiliği"
+  ],
+  "editoryal_giris": "Mezopotamya Ovası'nın kuzey sınırını çizen yalçın kireçtaşı tepeleri üzerine kademeli teraslar halinde kurulan Mardin, binlerce yıllık mimarlık hafızasını açık hava müzesi niteliğindeki kentsel siluetinde yaşatır. Sarı kalker taşının ince nakışlar gibi işlendiği geleneksel konaklar, dar sokakları birbirine bağlayan tonozlu abbaralar ve kubbeli medreseler, Artuklu ile Osmanlı dönemlerinin zanaat inceliğini kentin her köşesine yayar. Antik çağlardan itibaren farklı inanç ve kültürlerin kesişim noktası olan yerleşim dokusu, geçmiş ile bugünü bir arada sunan dingin bir ritim barındırır.\n\nİl sınırları boyunca uzanan Tur Abdin platosu, erken Hristiyanlık dönemine ait Mor Gabriel ve Deyrulzafaran gibi anıtsal manastırlarıyla özgün bir kültürel peyzaj oluşturur. Doğu Roma İmparatorluğu'nun doğu sınır tahkimatı olarak inşa edilen Dara Antik Kenti'nin anıtsal sarnıçları ve kaya mezarları, bölgenin askeri ve kentsel mühendislik seviyesini gözler önüne serer. Çöl benzeri geniş ovanın berrak ufkuyla bütünleşen taş teraslar, Mezopotamya coğrafyasının sunduğu kadim mirası derinlikli bir gözlem imkanıyla buluşturur.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Güneydoğu Toroslar'ın güney eteklerinde, Mezopotamya Ovası'na hâkim yüksek bir kireçtaşı kalker sırtında yer alır. Yazları sıcak ve kurak, kışları serin geçen karasal iklim karakteri egemendir.",
+    "en_iyi_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, sıcaklıkların ılıman seyrettiği en elverişli gezi dönemidir.",
+    "ulasim_mantigi": "Mardin Prof. Dr. Aziz Sancar Havalimanı Artuklu ve Kızıltepe arasında konumlanır. İl genelindeki Artuklu, Midyat ve Nusaybin akslarına bölünmüş karayolu ağıyla kolayca ulaşılır.",
+    "one_cikan_kimlik": [
+      "Taş Mimarisi ve Abbaralar",
+      "Tur Abdin Manastır Mirası",
+      "Mezopotamya Kültürel Havzası",
+      "Telkâri Gümüş Zanaatı"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Artuklu Taş Kenti ve Çevresi",
+      "duraklar": [
+        "Zinciriye Medresesi",
+        "Mardin Ulu Camii",
+        "Mor Behnam Kırklar Kilisesi",
+        "Kasımiye Medresesi",
+        "Deyrulzafaran Manastırı"
+      ],
+      "aciklama": "Güne Artuklu taş mimarisinin ve ova manzarasının izlendiği Zinciriye Medresesi ile başlanır. Tarihi çarşılar ve abbaralar geçilerek kentin simgelerinden Mardin Ulu Camii ile Mor Behnam Kilisesi ziyaret edilir. Öğleden sonra Kasımiye Medresesi'nin su mimarisi incelenir ve gün batımına doğru zeytin bahçeleri arasındaki Deyrulzafaran Manastırı görülür."
+    },
+    {
+      "gun": 2,
+      "baslik": "Dara ve İpek Yolu Hattı",
+      "duraklar": [
+        "Dara Antik Kenti",
+        "Dara Sarnıçları",
+        "Mor Yakup Kilisesi",
+        "Zeynel Abidin Camii",
+        "Beyazsu Vadisi"
+      ],
+      "aciklama": "Doğu Roma garnizon kenti Dara'nın nekropol alanı, surları ve devasa sarnıçları gezilir. Ardından Nusaybin'e geçilerek yan yana konumlanan Mor Yakup Kilisesi ve Zeynel Abidin Camii külliyesi incelenir. Günün son durağında kireçtaşı kanyonlar arasından süzülen Beyazsu Vadisi'nin doğal serinliği deneyimlenir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Tur Abdin ve Midyat Platosu",
+      "duraklar": [
+        "Midyat Konukevi",
+        "Eski Midyat Evleri",
+        "Mor Gabriel Manastırı",
+        "Savur Tarihi Evleri",
+        "Hacı Abdullah Bey Konağı"
+      ],
+      "aciklama": "Midyat'ın telkâri atölyeleri ve kesme taş konakları arasında yürünerek Mor Gabriel Manastırı'nın asırlık mozaikleri ve taş revakları incelenir. Öğleden sonra Savur Çayı Vadisi'ne geçilerek geleneksel bağ dokusu ve kentsel siluetiyle dikkat çeken Savur tarihi konakları keşfedilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Kaburga Dolması",
+      "aciklama": "Kuzu kaburgasının badem, pirinç ve özel baharat harcıyla doldurularak kısık ateşte uzun süre pişirilmesiyle hazırlanan geleneksel ziyafet yemeğidir."
+    },
+    {
+      "ad": "İkbebet",
+      "aciklama": "Dövülmüş et ve kıymalı iç harçla doldurulan ince bulgur köftelerinin suda haşlanmasıyla hazırlanan yöresel içli köftedir."
+    },
+    {
+      "ad": "Sembusek",
+      "aciklama": "İnce açılmış mayasız hamurun kıyma, soğan ve baharat harcıyla kapatılıp sacda veya fırında pişirildiği kapalı pide çeşididir."
+    },
+    {
+      "ad": "Alluciye",
+      "aciklama": "Kuzu etinin taze yeşil erik veya erik kurusuyla birlikte ağır ateşte pişirildiği ekşi ve aromatik bir et yemeğidir."
+    },
+    {
+      "ad": "Harire Tatlısı",
+      "aciklama": "Üzüm şırası, un ve tarçının kaynatılmasıyla hazırlanan, üzerine ceviz içi serpilerek servis edilen köklü bir pekmez tatlısıdır."
+    },
+    {
+      "ad": "Süryani Çöreği",
+      "aciklama": "Mahlep, rezene, tarçın gibi yedi çeşit baharat ve hurma dolgusuyla taş fırınlarda hazırlanan geleneksel çörek çeşididir."
+    }
+  ],
+  "editoryal_not": "Eski Mardin ve Midyat sokakları dik merdivenlerden ve eğimli taş zeminlerden oluştuğu için yürüyüşe uygun tabanlı ayakkabılar tercih edilmelidir. Manastır ve dini yapılara yapılacak ziyaretlerde yerel geleneklere ve ibadet düzenine saygı gösterilmesi önerilir."
+}

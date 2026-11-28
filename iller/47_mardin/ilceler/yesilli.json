@@ -1,0 +1,56 @@
+{
+  "plaka": "47",
+  "il_adi": "Mardin",
+  "ilce_adi": "Yeşilli",
+  "ilce_slug": "yesilli",
+  "ilce_qid": "Q116205236",
+  "spot": "Mardin Dağları eteklerinde uzanan yemyeşil vadileri, bereketli kiraz bahçeleri ve tarihi su kaynaklarıyla öne çıkan dingin bir Mezopotamya yerleşimi.",
+  "genel_bakis": "Mardin il merkezinin hemen kuzeydoğusunda, kalker sırtlarının arasında vadi tabanına kurulan Yeşilli, adını etrafını saran zengin bahçe tarımından ve gür akarsu kaynaklarından alır. Antik dönemden bu yana bağcılık ve meyvecilikle anılan ilçe, Güneydoğu Anadolu'nun kurak coğrafyası içinde serin su yolları ve yeşil dokusuyla belirgin bir mikroklima oluşturur. Bölgenin en bilinen tarımsal değeri olan Yeşilli kirazı, her ilkbahar ve yaz başında vadileri canlandırır.\n\nİlçe yerleşimi; geleneksel taş değirmen kalıntıları, asırlık pınarlar ve dik vadilere açılan patikalarla çevrilidir. Yakın çevredeki su değirmenleri ve dere yatakları, tarımsal mirasın yüzyıllardır nasıl korunduğunu belgeler. Mardin ile Tur Abdin platosu arasındaki geçiş noktasında bulunan Yeşilli, doğa yürüyüşleri ve yerel bahçe kültürünü gözlemlemek için bölgedeki önemli duraklardan biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yeşilli Vadisi ve Kiraz Bahçeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine can veren dere yatağı boyunca uzanan vadi, zengin su kaynakları ve meyve ağaçlarıyla çevrilidir. Bahar aylarında çiçeklenen kiraz ağaçları ve sonbaharda kızıla bürünen bitki örtüsü, vadi tabanında dinlendirici bir yürüyüş güzergahı sunar.",
+      "gorsel_arama_terimi": "Yeşilli Mardin vadi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Su Değirmenleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Vadi boyunca akan suyun enerjisiyle yüzyıllar boyunca un ve tahıl öğütmede kullanılan geleneksel taş su değirmenleri kalıntıları, ilçenin kadim kırsal üretim biçimlerine ve taş işçiliğine tanıklık eder.",
+      "gorsel_arama_terimi": "Yeşilli tarihi su değirmeni",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kavakpınar Su Kaynağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yeşilli'nin bahçe sulama kanallarını besleyen doğal kaynak sularının yüzeye çıktığı alan, asırlık çınar ve kavak ağaçlarının gölgesinde vadi peyzajını gözlemleme imkanı verir.",
+      "gorsel_arama_terimi": "Yeşilli Kavakpınar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yeşilli Kirazı",
+      "aciklama": "İlçenin mikroklimasında ve kireçli topraklarında yetişen, iri taneli, etli ve kendine has aromaya sahip tescilli kiraz türü."
+    },
+    {
+      "ad": "Sembusek",
+      "aciklama": "İnce açılmış mayasız hamurun içine baharatlı kıyma, kuru soğan ve maydanoz harcı konularak fırınlanan kapalı sac böreği."
+    },
+    {
+      "ad": "İkbebet",
+      "aciklama": "Dövülmüş et ve baharatlı kıyma ile doldurulan ince bulgur köftelerinin suda haşlanmasıyla hazırlanan geleneksel Mardin içli köftesi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kiraz bahçelerinin canlandığı ilkbahar sonu ve serin havanın sürdüğü sonbahar ayları vadi yürüyüşleri için en uygun zamandır.",
+    "ulasim_notu": "Mardin il merkezine yaklaşık 10 kilometre mesafede bulunan ilçeye şehir merkezinden düzenli çalışan minibüslerle veya özel araçla kısa sürede ulaşılır.",
+    "kulturel_ipucu": "Hasat döneminde yerel üreticilerin taze meyve tezgahlarını incelemek ve geleneksel sulama arklarını takip eden yürüyüş patikalarını adımlamak önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yeşilli Mardin vadi",
+    "Yeşilli kiraz bahçeleri",
+    "Yeşilli Mardin kırsal"
+  ]
+}

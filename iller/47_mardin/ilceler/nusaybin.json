@@ -1,0 +1,64 @@
+{
+  "plaka": "47",
+  "il_adi": "Mardin",
+  "ilce_adi": "Nusaybin",
+  "ilce_slug": "nusaybin",
+  "ilce_qid": "Q3267420",
+  "spot": "Tarihi İpek Yolu üzerinde yükselen Nusaybin; binlerce yıllık ilim mirası, erken Hristiyanlık anıtları ve yemyeşil Beyazsu Vadisi ile Mezopotamya ovasının kadim kapısıdır.",
+  "genel_bakis": "Nusaybin, Yukarı Mezopotamya havzasında çağlar boyunca farklı inanç, kültür ve medeniyetlerin kesişme noktası olmuş köklü bir yerleşim merkezidir. Antik Nisibis kenti olarak bilinen ilçe, Roma ve Pers imparatorlukları arasındaki sınır boyunda stratejik bir askeri üs olmasının yanı sıra felsefe ve teoloji çalışmalarının yürütüldüğü antik okullarıyla da Doğu dünyasının önemli ilim merkezleri arasında yer almıştır. Tarihi İpek Yolu güzergâhında kurulan pazar ve kervan hatları, asırlar boyunca ilçenin ticari canlılığını korumasını sağlamıştır.\n\nİlçe toprakları, hemen yanı başındaki kurak bozkırın ortasında serin su kaynakları barındıran Beyazsu Vadisi ve Bagok Dağı eteklerindeki anıtsal manastır yapılarıyla zengin bir kültürel peyzaj sunar. Zeynel Abidin Camii Külliyesi ile Mor Yakup Kilisesi'nin ortak bir avlu sınırında yan yana yükselmesi, Nusaybin'in çok katmanlı dini mirasını ve hoşgörü zeminini simgeler. Tarihi taş işçiliği ve canlı çarşı kültürü, ilçenin kendine özgü Doğu Akdeniz-Mezopotamya kimliğini bugüne taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mor Yakup Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken dönem Süryani mimarisinin en önemli örneklerinden biri olan mabet, 4. yüzyılda Nisibis Piskoposu Mor Yakup adına inşa edilmiştir. Vaftizhanesi, tonozlu mezar odası ve taş süslemeleriyle bölgenin en eski Hristiyan anıtlarındandır.",
+      "gorsel_arama_terimi": "Mor Yakup Kilisesi Nusaybin",
+      "wikidata_qid": "Q6909249"
+    },
+    {
+      "ad": "Zeynel Abidin Camii Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hz. Muhammed'in 13. kuşaktan torunu Zeynel Abidin ve kız kardeşi Zeynep'e atfedilen türbeleri barındıran külliye; cami, medrese ve hazire bölümlerinden oluşur. Mor Yakup Kilisesi ile sınır komşusu olan yapı, UNESCO Geçici Miras Listesi'ndedir.",
+      "gorsel_arama_terimi": "Zeynel Abidin Camii Nusaybin",
+      "wikidata_qid": "Q17479361"
+    },
+    {
+      "ad": "Beyazsu Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Midyat ve Nusaybin platosu arasındaki kireçtaşı kanyonundan gürül gürül kaynayan berrak pınarlar, kavurucu sıcaklarda Mezopotamya ovasına hayat verir. Söğüt ve çınar ağaçlarıyla çevrili dere yatağı, bölgenin en önemli su vahasıdır.",
+      "gorsel_arama_terimi": "Beyazsu Nusaybin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mor Evgin Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bagok Dağı'nın sarp yamaçlarında 4. yüzyılda kurulan manastır, Mezopotamya manastır geleneğinin öncülerindendir. Ovaya hakim sarp kayalıklara inşa edilen taş yapı, mimari konumu ve çan kulesiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Mor Evgin Manastırı",
+      "wikidata_qid": "Q6909187"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sembusek",
+      "aciklama": "İnce açılmış hamur içerisine kıyma, soğan, maydanoz ve yöresel baharatların harmanlanıp konulmasıyla yarım ay şeklinde kapatılan ve taş fırında pişirilen kapalı pide çeşididir."
+    },
+    {
+      "ad": "İkbebet",
+      "aciklama": "İnce bulgur kabuğunun kıyma, soğan ve yöreye özgü yenibahar gibi baharatlarla doldurularak suda haşlanmasıyla hazırlanan geleneksel Mardin-Nusaybin içli köftesidir."
+    },
+    {
+      "ad": "Süryani Çöreği",
+      "aciklama": "Mahlep ve çeşitli baharatlarla yoğrulan, üzerine hurma ezmesi veya badem eklenerek taş fırınlarda nar gibi kızartılan aromatik geleneksel bayram çöreğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları (nisan-mayıs) ve sonbahar dönemi (eylül-ekim), aşırı ova sıcaklarının kırıldığı ve tarihi dokunun rahatça gezilebildiği en elverişli zaman dilimidir.",
+    "ulasim_notu": "İlçe, Mardin il merkezine yaklaşık 55 kilometre mesafede olup D400 karayolu üzerinden düzenli minibüs ve karayolu seferleriyle kolayca ulaşılabilir konumdadır.",
+    "kulturel_ipucu": "Mor Yakup Kilisesi ile Zeynel Abidin Camii arasındaki ortak kültür koridorunda dini ibadet mekanlarının sessizlik ve kılık kıyafet kurallarına dikkat edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mor Yakup Kilisesi Nusaybin",
+    "Zeynel Abidin Camii Nusaybin",
+    "Beyazsu Vadisi Nusaybin",
+    "Mor Evgin Manastiri"
+  ]
+}

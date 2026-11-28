@@ -1,0 +1,64 @@
+{
+  "plaka": "47",
+  "il_adi": "Mardin",
+  "ilce_adi": "Midyat",
+  "ilce_slug": "midyat",
+  "ilce_qid": "Q2314602",
+  "spot": "Tur Abdin platosunun kalbinde, sarı kalker taşından konakları, kadim manastırları ve gümüş telkâri geleneğiyle yaşayan bir kültür kavşağı.",
+  "genel_bakis": "Midyat, Yukarı Mezopotamya havzası ile Tur Abdin Dağları'nın kesişiminde yer alan kadim bir yerleşim merkezidir. Yüzyıllar boyunca farklı inanç ve kültür topluluklarının bir arada yaşadığı ilçe, özgün taş işçiliğiyle biçimlenen mimari dokusunu günümüze kadar korumuştur. Kireç taşı ocaklarından çıkarılan katori taşının mahir ustalarca işlenmesiyle inşa edilen çok katlı konaklar, avlular ve tonozlu geçitler, kentsel dokunun ana karakterini belirler.\n\nİlçe ve çevresi, aynı zamanda Doğu Hristiyanlığı ve Süryani mirasının dünyadaki en köklü merkezleri arasında sayılan anıtsal manastırlara ev sahipliği yapar. Tarihi sokakları çevreleyen taş duvarlar, geleneksel zanaat kollarından telkâri sanatının ince gümüş işlemeciliği ve zengin mutfak kültürü, Midyat'ı bölgenin en özgün kültürel duraklarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mor Gabriel Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Temelleri MS 397 yılına uzanan ve dünyada faal durumdaki en eski Süryani Ortodoks manastırlarından biri olan yapı, Tur Abdin platosunun tepe noktasında kuruludur. Mozaikleri, tonozlu revakları ve anıtsal kuleleriyle erken dönem Hristiyan mimarisinin nadide örneklerindendir.",
+      "gorsel_arama_terimi": "Mor Gabriel Manastırı",
+      "wikidata_qid": "Q686235"
+    },
+    {
+      "ad": "Midyat Konukevi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eski Midyat'ın en yüksek noktasında yer alan geleneksel taş konak, ince taş oymacılığı, geniş eyvanları ve kenti bütünüyle gören teras katıyla sivil mimarlık mirasının en zarif temsilcilerindendir.",
+      "gorsel_arama_terimi": "Midyat Konukevi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mor Barsavmo Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki tarihi Süryani mahallesinde konumlanan kilise, yalın dış cephesi, kesme taş kemerleri ve çan kulesiyle kentsel siluetin önemli bir parçasını oluşturur.",
+      "gorsel_arama_terimi": "Mor Barsavmo Midyat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eski Midyat Sokakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Kireç taşından yüksek avlu duvarları, kabaltı adı verilen tonozlu alt geçitleri ve basamaklı dar sokaklarıyla motorlu taşıtlardan arınmış, iyi korunmuş bir tarihi doku sunar.",
+      "gorsel_arama_terimi": "Midyat tarihi evleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Süryani Çöreği",
+      "aciklama": "Mahlep, rezene ve karanfil gibi çeşitli baharatların harmanlanmasıyla hazırlanan, hurma dolgusuyla zenginleştirilen geleneksel bir fırın ürünüdür."
+    },
+    {
+      "ad": "Sembusek",
+      "aciklama": "İnce açılmış mayasız hamurun içine baharatlı kıyma, soğan ve maydanoz harcı konularak fırında pişirilen kapalı hamur işidir."
+    },
+    {
+      "ad": "İkbebet",
+      "aciklama": "Dış harcı ince çekilmiş bulgur ve dana kıymasıyla yoğrulan, içi baharatlı kıymayla doldurularak suda haşlanan yöresel içli köftedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, karasal iklimin aşırı sıcaklarından uzak yürüyüş ve keşif için en elverişli dönemdir.",
+    "ulasim_notu": "Mardin il merkezine yaklaşık 60 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ulaşım sağlanır; tarihi merkez yürüyerek keşfedilebilir.",
+    "kulturel_ipucu": "Tarihi çarşıda nesillerdir aktarılan gümüş telkâri zanaatının işlendiği atölyeleri inceleyebilir, taş sokaklarda sessiz saatleri tercih edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Mor Gabriel Manastırı",
+    "Midyat Konukevi",
+    "Midyat tarihi evleri",
+    "Mor Barsavmo Midyat"
+  ]
+}

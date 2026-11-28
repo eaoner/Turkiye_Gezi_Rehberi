@@ -1,0 +1,63 @@
+{
+  "plaka": "47",
+  "il_adi": "Mardin",
+  "ilce_adi": "Mazıdağı",
+  "ilce_slug": "mazidagi",
+  "ilce_qid": "Q116257412",
+  "spot": "Tarihi İpek Yolu ve Şam kervan güzergâhında yer alan Mazıdağı, sarp kayalıklar üzerine kurulu Dermetinan Kalesi ve kadim inanç mirasıyla öne çıkar.",
+  "genel_bakis": "Mazıdağı, Mardin il merkezinin kuzeybatısında, Mazı Dağları silsilesinin güney eteklerinde konumlanan köklü bir yerleşim merkezidir. Tarih boyunca Diyarbakır ile Mezopotamya ovalarını ve Şam vilayetini birbirine bağlayan antik ticaret hattının kilit geçit noktalarından birini oluşturmuştur. Bu geçmişi nedeniyle kaza merkezi uzun yıllar boyunca Şam kervan yolu durağı anlamında Şamrah olarak anılmıştır. İlçe coğrafyası, kalkerli plato düzlükleri, kayalık vadiler ve zengin yer altı maden yataklarıyla biçimlenmiştir.\n\nİlçenin somut kültürel mirası, sarp tepelere inşa edilen savunma kaleleri, kaya mezarları ve asırlık türbeler etrafında toplanır. Gümüşyuva mevkiindeki Dermetinan Kalesi, bölgedeki gümüş madenlerini ve vadi geçişlerini korumak amacıyla Roma ile Bizans dönemlerinden itibaren stratejik bir karakol olarak kullanılmıştır. Bölgedeki köylerde sürdürülen geleneksel taş işçiliği, bağcılık ve küçükbaş hayvancılık, yörenin kadim üretim kültürünü kesintisiz olarak günümüze taşımaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dermetinan Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gümüşyuva mevkisindeki sarp bir tepe üzerine inşa edilmiş olan kale, kervan yollarının ve antik gümüş madenlerinin güvenliğini sağlayan önemli bir askeri savunma üssüdür.",
+      "gorsel_arama_terimi": "Dermetinan Kalesi Mazıdağı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şamrah Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim yamaçlarda konumlanan ve antik dönem kervan hattını kontrol altında tutan tarihi istihkâm kalıntılarıdır.",
+      "gorsel_arama_terimi": "Mazıdağı Şamrah Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sultan Şeyhmus Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bölgenin manevi odak noktalarından biri kabul edilen külliye, cami ve medrese yapılarıyla birlikte köklü bir inanç ve ziyaret kültürünü barındırır.",
+      "gorsel_arama_terimi": "Sultan Şeyhmus Türbesi Mardin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zambırhan Mağaraları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kayalık vadi yamaçlarında yer alan ve antik dönemlerden bu yana yolcular ile yerel halk tarafından barınak ve sığınak olarak kullanılan doğal kaya kovuklarıdır.",
+      "gorsel_arama_terimi": "Mazıdağı mağaraları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sembusek",
+      "aciklama": "İnce açılmış mayalı hamurun içerisine baharatlı kıyma ve soğan harcı konularak fırında veya sac üzerinde pişirilen yarım ay biçimindeki geleneksel kapalı pide çeşididir."
+    },
+    {
+      "ad": "İkbebet",
+      "aciklama": "İnce çekilmiş bulgur ile yoğrulan dış harcın içine kuzu kıyması ve ceviz doldurularak suda haşlama usulüyle hazırlanan Mardin usulü içli köftedir."
+    },
+    {
+      "ad": "Harire Tatlısı",
+      "aciklama": "Yöreye özgü üzüm şırasının un ve tarçınla kıvam alana dek ağır ateşte kaynatılmasıyla yapılan, üzeri dövülmüş cevizle servis edilen geleneksel pekmez tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yaz aylarındaki şiddetli kara iklimi sıcaklıklarından kaçınmak için bölge nisan-mayıs veya eylül-ekim aylarında ziyaret edilmelidir.",
+    "ulasim_notu": "Mardin il merkezinden hareket eden minibüslerle veya Mardin-Diyarbakır karayolu bağlantısı kullanılarak ilçe merkezine kolaylıkla ulaşılabilir.",
+    "kulturel_ipucu": "Tarihi kale ve kırsal alanları gezerken engebeli araziler için sağlam tabanlı ayakkabılar tercih edilmeli, su ve rüzgâr önleyici ekipman bulundurulmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Dermetinan Kalesi Mazıdağı",
+    "Sultan Şeyhmus Türbesi",
+    "Mazıdağı Mardin manzarası"
+  ]
+}

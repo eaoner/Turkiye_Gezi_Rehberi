@@ -1,0 +1,56 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Horasan",
+  "ilce_slug": "horasan",
+  "ilce_qid": "Q374068",
+  "spot": "Aras Nehri kıyısında konumlanan Horasan, köklü tarihi ve Doğu Anadolu'nun önemli geçiş güzergahlarından biri olma özelliğiyle öne çıkar.",
+  "genel_bakis": "Erzurum'un doğusunda yer alan Horasan, Aras Nehri vadisi boyunca uzanan düzlükleri ve stratejik konumuyla tarih boyunca Kafkasya ve İran ticaret yollarının kesişim noktasında bulunmuştur. Bölge, Urartulardan Selçuklulara ve Osmanlı İmparatorluğu'na uzanan zengin bir geçmişe tanıklık etmiştir. Verimli tarım arazileri ve nehir havzası, ilçenin sosyoekonomik yapısını şekillendirirken kırsal dokusunu da korumasını sağlamıştır.\n\nİlçenin mimari ve kültürel mirası, nehir kıyısındaki tarihi yerleşim izleri, köprü kalıntıları ve geleneksel köy dokusuyla şekillenir. Karasal iklimin belirgin biçimde hissedildiği Horasan'da Aras Vadisi boyunca uzanan sulak alanlar ve bozkır coğrafyası, doğaseverler ve fotoğrafçılar için özgün manzaralar sunar. Bölge, Erzurum ile Kars ve Ağrı arasındaki karayolu ve demiryolu bağlantısıyla da ulaşım açısından kilit bir noktadadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aras Nehri Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin merkezinden ve ovalarından geçen Aras Nehri, oluşturduğu geniş vadi tabanı, sulak alanları ve zengin kuş popülasyonuyla bölgenin can damarı niteliğindedir.",
+      "gorsel_arama_terimi": "Aras River Horasan Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Horasan Saat Kulesi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezindeki meydanda yer alan ve yöresel taş işçiliğini yansıtan kule, Horasan'ın kentsel kimliğini simgeleyen önemli buluşma noktalarından biridir.",
+      "gorsel_arama_terimi": "Horasan Saat Kulesi Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacı Halil Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Horasan merkezinde yer alan tarihi cami, bölgenin geleneksel taş işçiliği ve sade mimari özelliklerini günümüze taşıyan önemli dini yapılardandır.",
+      "gorsel_arama_terimi": "Horasan Camii Erzurum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Erzurum Ketesi",
+      "aciklama": "Tereyağlı hamurun içine kavrulmuş un veya çökelek konularak tandırda pişirilen geleneksel hamur işidir."
+    },
+    {
+      "ad": "Civil Peyniri",
+      "aciklama": "Yağsız sütten üretilen, tel tel ayrılan yapısıyla bilinen ve yöre kahvaltılarında tüketilen tescilli bir peynirdir."
+    },
+    {
+      "ad": "Horasan Kavurması",
+      "aciklama": "Yörenin zengin meralarında otlayan hayvanların etinden geleneksel usullerle hazırlanan lezzetli bir kışlık kavurmadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve yaz ayları, vadi boyunca serin havanın ve doğanın yeşerdiği dönem olup ziyaret için uygundur.",
+    "ulasim_notu": "Erzurum-Kars ve Erzurum-Ağrı karayolu üzerinde yer alan ilçeye düzenli otobüs, minibüs ve tren seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "İlçe pazarında köylerden getirilen doğal süt ürünleri, kete ve yerel el sanatları ürünleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Horasan Erzurum",
+    "Aras River Erzurum",
+    "Horasan Erzurum landscape"
+  ]
+}

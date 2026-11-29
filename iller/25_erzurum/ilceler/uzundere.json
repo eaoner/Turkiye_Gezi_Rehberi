@@ -1,0 +1,64 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Uzundere",
+  "ilce_slug": "uzundere",
+  "ilce_qid": "Q1843445",
+  "spot": "Tortum Çayı vadisinde yükselen Öşkvank Manastırı, heybetli Tortum Şelalesi ve sakin göl manzaralarıyla Doğu Anadolu'nun doğa ve tarih kesişimi.",
+  "genel_bakis": "Erzurum'un kuzeyinde Çoruh Havzası sınırında yer alan Uzundere, Doğu Anadolu ile Karadeniz geçiş kuşağının belirgin vadilerinden birinde konumlanır. Karasal iklim ile vadi mikroklimasının buluştuğu ilçe toprakları, heyelan set gölleri, derin kanyonlar ve meyve bahçeleriyle çevrilidir. Sakin Şehir unvanına sahip olan yerleşim, doğal peyzajı ve korunan kırsal dokusuyla öne çıkar.\n\nİlçe tarih boyunca Tao-Klarceti bölgesinin önemli kültür merkezlerinden biri olmuş ve bünyesinde görkemli Orta Çağ mimari mirasları barındırmıştır. Çoruh Nehri'nin kollarından Tortum Çayı boyunca dizilen kaya oluşumları, sarp kayalıklar ve su kaynakları, bölgenin hem mimari hem de ekolojik açıdan zengin bir rota niteliği kazanmasını sağlamıştır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tortum Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tortum Gölü'nün kuzey ucundaki heyelan setinin taşmasıyla oluşan şelale, yaklaşık 48 metre yükseklikten dökülen sularıyla Türkiye'nin en yüksek çağlayanları arasında yer alır. Bahar aylarında debisi zirveye ulaşan şelale çevresinde izleme terasları ve basamaklı patikalar bulunur.",
+      "gorsel_arama_terimi": "Tortum Şelalesi",
+      "wikidata_qid": "Q2342939"
+    },
+    {
+      "ad": "Öşkvank Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çamlıyamaç Köyü sınırlarında 10. yüzyılda Gürcü Bagratlı Hanedanlığı döneminde inşa edilen anıtsal manastır kilisesi, taş kabartmaları, haç planlı kubbesi ve görkemli duvar işçiliğiyle Gürcü mimarisinin Doğu Anadolu'daki en mühim temsilcilerindendir.",
+      "gorsel_arama_terimi": "Oshki church Uzundere Erzurum",
+      "wikidata_qid": "Q1348421"
+    },
+    {
+      "ad": "Tortum Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "18. yüzyıl ortalarında Kemerlidağ'dan kopan kütlenin vadiyi tıkaması sonucu meydana gelen doğal heyelan set gölüdür. Çevresini kuşatan dik yamaçlar, su sporu rotaları ve kıyı şeridi boyunca uzanan seyir noktalarıyla ilçe coğrafyasının omurgasını oluşturur.",
+      "gorsel_arama_terimi": "Lake Tortum Erzurum",
+      "wikidata_qid": "Q1819307"
+    },
+    {
+      "ad": "Engüzekkapı Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tortum Çayı vadisine hâkim sarp bir kayalık burun üzerinde yükselen kale, antik çağlardan itibaren vadi geçidini denetleyen stratejik bir savunma noktası olmuştur. İç kale surları ve gözetleme kuleleriyle vadi manzarasını tepeden kuşatır.",
+      "gorsel_arama_terimi": "Uzundere Engüzekkapı Kalesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Cağ Kebabı",
+      "aciklama": "Önceden soğan, karabiber ve kaya tuzu ile terbiye edilen kuzu etlerinin yatık şişte odun ateşinde pişirilmesiyle hazırlanan yöresel kebap."
+    },
+    {
+      "ad": "Uzundere Dut Pekmezi",
+      "aciklama": "Vadi tabanında yetişen tatlı dutların geleneksel yöntemlerle kaynatılıp dinlendirilmesiyle elde edilen yoğun kıvamlı pekmez."
+    },
+    {
+      "ad": "Civil Peynir",
+      "aciklama": "Yağsız sütten üretilerek tel tel ayrılan lifli yapısıyla bilinen tescilli Erzurum peyniri."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arası debinin yüksek olduğu ilkbahar dönemi ile göl kıyısında doğa yürüyüşleri için en uygun zamandır.",
+    "ulasim_notu": "Erzurum merkezden Artvin karayolu (D950) takip edilerek kuzey yönünde yaklaşık bir saatlik kara yolu sürüşüyle ulaşılabilir.",
+    "kulturel_ipucu": "Tarihi köy yerleşimleri ve manastır kalıntıları ziyaret edilirken sarp yamaç patikalarında sağlam tabanlı ayakkabı tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tortum Waterfall Erzurum",
+    "Oshki Monastery Turkey",
+    "Tortum Lake Erzurum",
+    "Uzundere Erzurum"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "İspir",
+  "ilce_slug": "ispir",
+  "ilce_qid": "Q2068148",
+  "spot": "Çoruh Nehri'nin derin vadisinde Kaçkar eteklerine yaslanan İspir; sarp kalesi, buzul gölleri ve coğrafi işaretli kuru fasulyesiyle Doğu Karadeniz ile Doğu Anadolu geçiş kuşağının özgün rotalarındandır.",
+  "genel_bakis": "Erzurum'un kuzeybatısında yer alan İspir, Kaçkar Dağları'nın güney yamaçları ile Çoruh Nehri havzasının buluştuğu derin bir vadi tabanında kuruludur. İlçe, sarp coğrafi yapısı nedeniyle tarih boyunca Kafkasya ve Karadeniz kıyılarını Doğu Anadolu yaylalarına bağlayan stratejik bir geçiş güzergâhı olmuştur. Urartulardan Roma ve Bizans'a, Saltuklulardan Osmanlı'ya kadar pek çok medeniyetin izini taşıyan yerleşim, dik yamaçlara oyulmuş savunma yapıları ve zengin su kaynaklarıyla dikkat çeker.\n\nİspir'in güneyinde yükselen dağ silsileleri ve kuzeyindeki Kaçkar etekleri, dağcılık ve doğa yürüyüşü meraklıları için alpin çayırlarla çevrili buzul gölleri sunar. Çoruh Nehri'nin debisi su sporları açısından önemli bir potansiyel oluştururken, vadinin oluşturduğu mikroklima bölgeye özgü tarımsal üretimi besler. Çevresi sarp kanyonlar, tarihi gözetleme kuleleri ve geleneksel yayla yerleşimleriyle örülü olan İspir, doğa ve kültür mirasını bir arada barındıran sakin bir duraktır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İspir Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çoruh Nehri kenarındaki dik ve yalçın bir kaya kütlesi üzerine inşa edilen kale, ortaçağ savunma mimarisinin bölgedeki en belirgin örneklerindendir. İç kalede yer alan mescit ve su sarnıçları, yerleşimin askeri stratejik konumunu yansıtır.",
+      "gorsel_arama_terimi": "İspir Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İspir Yedigöller",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kaçkar Dağları'nın güney yamaçlarında, yaklaşık 3.000 metre rakımda yer alan krater ve buzul gölleri topluluğudur. Yaz aylarında dağ yürüyüşü rotalarıyla ulaşılan göller, endemik alpin bitki örtüsü ve berrak sularıyla öne çıkar.",
+      "gorsel_arama_terimi": "İspir Yedigöller",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çoruh Nehri Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçeyi baştan başa kat eden ve derin kanyonlar oluşturan vadi tabanı, akarsu sporları ve doğal peyzaj seyri için önemli bir rota sunar. Vadi boyunca uzanan yamaçlar, mikroklima etkisiyle zengin bir ekolojik çeşitlilik barındırır.",
+      "gorsel_arama_terimi": "Çoruh Nehri İspir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İspir Kuru Fasulyesi",
+      "aciklama": "Çoruh Vadisi'nin mikroklima alanlarında yetiştirilen, ince kabuklu ve çabuk pişen coğrafi işaretli bir kuru fasulye türüdür."
+    },
+    {
+      "ad": "Karakovan Balı",
+      "aciklama": "Kaçkar Dağları yamaçlarındaki zengin yayla florasından derlenen, yapay müdahale olmadan kütük kovanlarda üretilen aromatik baldır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla rotaları ve buzul gölleri için haziran-eylül dönemi uygundur. Vadi içi tarihi yapılar ilkbahar sonu ve sonbaharda rahatlıkla gezilebilir.",
+    "ulasim_notu": "Erzurum merkezden D050 karayolu üzerinden Ovit Tüneli ve İspir istikametine uzanan asfalt güzergâhla ulaşılır; yüksek rakımlı yayla yollarında arazi aracı önerilir.",
+    "kulturel_ipucu": "İlçe merkezindeki taş fırınlarda hazırlanan geleneksel ekmek çeşitlerini ve sonbahar hasadı döneminde temin edilen taze kurutulmuş bakliyatları inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "İspir Kalesi",
+    "İspir Yedigöller",
+    "Çoruh Nehri İspir"
+  ]
+}

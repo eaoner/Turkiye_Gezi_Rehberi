@@ -1,0 +1,56 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Olur",
+  "ilce_slug": "olur",
+  "ilce_qid": "Q2690744",
+  "spot": "Çoruh Havzası'nın dik yamaçlarında konumlanan Olur, zengin bitki örtüsü, kanyon vadileri ve Orta Çağ kaleleriyle Doğu Anadolu ile Karadeniz geçiş kuşağının özgün karakterini yansıtır.",
+  "genel_bakis": "Erzurum'un kuzeydoğu ucunda yer alan Olur, Karadeniz Bölgesi ile Doğu Anadolu Bölgesi arasındaki coğrafi geçiş kuşağında konumlanır. Oltu Çayı havzasına bağlanan derin vadileri ve dağlık topoğrafyası, ilçeye Erzurum merkezinden belirgin biçimde farklı, mikroklima özelliği taşıyan ılıman bir iklim kazandırır. Bu coğrafi yapı, vadi tabanlarında meyveciliğin gelişmesine olanak sağlarken yüksek kesimlerde zengin orman dokusunu ve yayla kültürünü beslemiştir.\n\nTarih boyunca Çoruh boyundaki ticaret ve savunma hatlarının denetim noktalarından biri olan Olur, Urartulardan Gürcü Bagratlı Krallığı'na, Saltuklulardan Osmanlı Devleti'ne uzanan çok katmanlı bir yerleşim geçmişine sahiptir. Sarp kayalıklar üzerine inşa edilmiş gözetleme kuleleri, tarihi kilise kalıntıları ve geleneksel köy mimarisi, yörenin stratejik konumunu ve zengin geçmişini açıkça gözler önüne serer.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Oğuzkent Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Oğuzkent köyü sınırlarında sarp bir tepe üzerine inşa edilmiş olan kale, Çoruh vadisine hakim gözetleme kuleleri ve sağlam taş sur kalıntılarıyla Orta Çağ savunma mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Olur Oğuzkent Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızlar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine yakın konumdaki yüksek kayalık kütle üzerine kurulu yapı, vadiyi bütünüyle gören stratejik konumu ve taş örgü duvar izleriyle bölgenin savunma ağını tamamlar.",
+      "gorsel_arama_terimi": "Olur Kızlar Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karakaban Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanları ve zengin alpin çayırlarla çevrili yayla, serin su kaynakları, geniş vadi manzaraları ve geleneksel yaylacılık faaliyetleriyle öne çıkan bir doğal alandır.",
+      "gorsel_arama_terimi": "Olur Karakaban Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karnavas Pekmezi",
+      "aciklama": "Olur'un mikroklima vadilerinde yetişen dutlardan geleneksel yöntemlerle kaynatılarak hazırlanan yoğun kıvamlı ve doğal bir pekmez türüdür."
+    },
+    {
+      "ad": "Hengel",
+      "aciklama": "Açılan hamurun kare şeklinde kesilip haşlanması, üzerine sarımsaklı süzme yoğurt ve kızdırılmış tereyağlı sos gezdirilmesiyle servis edilen geleneksel bir yemektir."
+    },
+    {
+      "ad": "Kuymak",
+      "aciklama": "Mısır unu, tereyağı ve yöreye özgü taze çeçil peynirinin kısık ateşte ağır ağır kavrulmasıyla hazırlanan kahvaltılık lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının açık olduğu, yaylaların canlandığı ve vadi yeşilliğinin belirginleştiği haziran ile eylül ayları arasındaki dönem ziyaret için en uygun zamandır.",
+    "ulasim_notu": "Erzurum merkezden Tortum ve Oltu güzergâhı üzerinden yaklaşık 160 kilometrelik karayolu ile ulaşılır; ilçe içi köy yollarında araziye uygun araçlar tercih edilmelidir.",
+    "kulturel_ipucu": "İlçede geleneksel el sanatları arasında ahşap işçiliği ve yün dokumacılığı varlığını sürdürmekte olup yöre halkı yayla mevsiminde imece kültürünü yaşatmaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Olur Erzurum",
+    "Karakaban Yaylası Erzurum",
+    "Olur vadisi Erzurum"
+  ]
+}

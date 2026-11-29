@@ -1,0 +1,63 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Karayazı",
+  "ilce_slug": "karayazi",
+  "ilce_qid": "Q2070028",
+  "spot": "Yaklaşık 2.450 metrelik ortalama rakımı, uçsuz bucaksız bozkır platosu ve kaya resimleriyle Doğu Anadolu'nun en yüksek yerleşimlerindendir.",
+  "genel_bakis": "Erzurum il merkezinin güneydoğusunda yer alan Karayazı, Doğu Anadolu Bölgesi'nin en yüksek ve en geniş plato düzlüklerinden birini oluşturur. Ortalama 2.450 metreyi bulan rakımıyla Türkiye'nin en yüksek ilçe merkezleri arasında bulunan bölge, sert karasal iklim koşullarının şekillendirdiği geniş meraları, soğuk su pınarları ve kadim göçebe hayvancılık kültürüyle öne çıkar. Çakmak Dağları'nın güney yamaçlarından Aras Nehri havzasına bağlanan coğrafya, yüzyıllar boyunca kervan yollarının ve yaylacılık faaliyetlerinin kesişim noktasında yer almıştır.\n\nİlçenin tarihsel geçmişi, Tunç Çağı'ndan Urartu ve erken Türk boylarına kadar uzanan zengin bir arkeolojik katmana sahiptir. Salyamaç bölgesindeki mağara duvarlarında yer alan piktogramlar ve petroglifler, Anadolu'daki erken dönem Türk kültür izlerinin en somut örneklerini barındırır. Çelikli Kalesi ve çevresindeki kaya mezarları ise yüksek vadilerin stratejik savunma noktaları olarak inşa edildiğini gösterir. Geniş bozkır habitatı ve geleneksel yayla kültürü, ilçeyi doğa ve kültür meraklıları için keşfedilmeye değer kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Cunni Mağarası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Salyamaç Köyü sınırlarında bulunan mağara, duvarlarına kazınmış Türk boy damgaları, atlı süvari figürleri ve Göktürk harflerini andıran yazıtlarıyla Türk kültür tarihi açısından önemli bir arkeolojik mirastır.",
+      "gorsel_arama_terimi": "Cunni Mağarası Karayazı Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çelikli Kalesi ve Kaya Mezarları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çelikli Köyü sırtlarında yer alan kale kalıntıları ve sarp kayalıklara oyulmuş mezar odaları, Urartu ve erken Orta Çağ dönemlerinin savunma ve yerleşim mimarisini günümüze taşır.",
+      "gorsel_arama_terimi": "Çelikli Kalesi Karayazı Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Söylemez Kümbetleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Söylemez Deresi vadisinde konumlanan ve 14. yüzyıl İlhanlı veya erken beylikler devrine tarihlendirilen kümbetler, kesme taş mimarisiyle bozkırın ortasında yükselen anıtsal mezar yapılarıdır.",
+      "gorsel_arama_terimi": "Söylemez Kümbeti Karayazı Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Köyceğiz Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Köyceğiz Köyü çevresinde geniş otlakların arasında yer alan gölet, zengin kuş popülasyonu ve bozkır sulak alan ekosistemiyle ilçenin en sakin dinlenme ve doğa gözlem alanıdır.",
+      "gorsel_arama_terimi": "Köyceğiz Göleti Karayazı Erzurum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karayazı Peyniri ve Civil Peynir",
+      "aciklama": "Yüksek rakımlı yaylalarda kekik ve dağ çiçekleriyle beslenen hayvanların sütünden geleneksel yöntemlerle üretilen yağlı tulum ve civil peynirler."
+    },
+    {
+      "ad": "Haşıl",
+      "aciklama": "İnce yarma buğdayın pişirilip ortasına eritilmiş tereyağı ve süzme yoğurt dökülerek servis edildiği doyurucu bir yayla yemeğidir."
+    },
+    {
+      "ad": "Yayla Balı",
+      "aciklama": "İlçenin iki bin metreyi aşan zengin endemik bozkır florasından elde edilen katkısız ve yoğun aromalı çiçek balıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve çetin kış şartları nedeniyle en uygun gezi dönemi haziran başından eylül sonuna kadar olan yaz aylarıdır.",
+    "ulasim_notu": "Erzurum merkezden Horasan-Köprüköy güzergâhı üzerinden asfalt karayolu ile yaklaşık 120 kilometrelik mesafeyle ulaşılır.",
+    "kulturel_ipucu": "Cunni Mağarası'ndaki petroglifleri ve kaya resimlerini incelerken duvarlardaki tarihi damgalara temas edilmemesi önem taşır."
+  },
+  "gorsel_arama_terimleri": [
+    "Karayazı Erzurum yaylası",
+    "Cunni Mağarası Karayazı",
+    "Söylemez Kümbeti Erzurum"
+  ]
+}

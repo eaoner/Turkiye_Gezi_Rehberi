@@ -1,0 +1,51 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Hınıs",
+  "ilce_slug": "hinis",
+  "ilce_qid": "Q1946099",
+  "spot": "Hınıs Kanyonu'nun sarp bazalt kayalıkları üzerine kurulan ilçe, köklü Akkoyunlu mirası ve zengin vadi coğrafyasıyla Erzurum'un güneyindeki önemli tarihi duraklardandır.",
+  "genel_bakis": "Erzurum'un güneyinde Bingöl ve Muş sınırlarına komşu olan Hınıs, köklü tarihi ve etkileyici jeolojik yapısıyla öne çıkar. Tarih boyunca Urartulardan Selçuklulara, Akkoyunlulardan Osmanlı İmparatorluğu'na uzanan pek çok medeniyete ev sahipliği yapan yerleşim, derin vadilerin ve yüksek yaylaların kesiştiği stratejik bir havzada yer alır. İlçe merkezini boydan boya yaran sarp kanyon vadisi, bölgenin yerleşim dokusunu ve savunma mimarisini doğrudan şekillendirmiştir.\n\nİlçe topraklarında yükselen Hınıs Kalesi kalıntıları ve kanyon yamacına inşa edilen tarihi Ulu Cami, geçmişin mimari zenginliğini günümüze taşır. Karasal iklimin hüküm sürdüğü yüksek rakımlı yaylalarda geleneksel hayvancılık kültürü asırlardır devam etmekte olup bu coğrafi yapı zengin mandıra ürünlerine ve kendine has mutfak mirasına zemin hazırlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hınıs Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hınıs Kanyonu'nun yamacında 1734 yılında inşa edilen cami, kesme taş mimarisi, sivri kemerli açıklıkları ve tek kubbeli ana harimiyle ilçenin en görkemli tarihi ibadethanesidir.",
+      "gorsel_arama_terimi": "Hinis Ulu Camii Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hınıs Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinden geçen Hınıs Çayı'nın bazalt platoyu aşındırmasıyla oluşan derin kanyon vadisi, yüksek kaya duvarları ve akarsu boyundaki doğal bitki örtüsüyle dikkat çeker.",
+      "gorsel_arama_terimi": "Hinis Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hınıs Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kanyonun sarp kayalık sırtında konumlanan ve geçmişi Orta Çağ dönemine uzanan kalıntı surlar, vadiye hâkim stratejik savunma dokusunu yansıtır.",
+      "gorsel_arama_terimi": "Hinis Kalesi Erzurum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hınıs Köftesi",
+      "aciklama": "Yöreye özgü kıyma, ince bulgur ve baharat harcının yoğrulup şekillendirilmesiyle hazırlanan geleneksel tencere köftesidir."
+    },
+    {
+      "ad": "Hınıs Fasulyesi",
+      "aciklama": "İlçenin mikroklima özellikleri taşıyan vadi tabanlarında yetiştirilen, ince kabuklu ve çabuk pişen meşhur kuru fasulyedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım sebebiyle kanyon yürüyüşleri ve tarihi alan gezileri için en uygun dönem haziran ile eylül ayları arasıdır.",
+    "ulasim_notu": "Erzurum il merkezinden güneye ayrılan kara yolu güzergâhı üzerinden düzenli ilçe servisleri ve özel araçlarla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçede yetiştirilen tescilli kuru fasulye ve yüksek yaylalardan elde edilen çiçek balı, yörenin en kıymetli geleneksel üretimlerindendir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hinis Kanyonu",
+    "Hinis Ulu Camii Erzurum"
+  ]
+}

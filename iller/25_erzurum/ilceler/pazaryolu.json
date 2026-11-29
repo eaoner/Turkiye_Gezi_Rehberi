@@ -1,0 +1,52 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Pazaryolu",
+  "ilce_slug": "pazaryolu",
+  "ilce_qid": "Q49107668",
+  "spot": "Çoruh Vadisi'nin kuzeybatı eşiğinde konumlanan Pazaryolu; sarp dağ yamaçlarına kurulu tarihi yerleşimleri, zengin yayla kültürü ve geleneksel meyve bahçeleriyle Karadeniz ile Doğu Anadolu geçiş kuşağının sakin bir durağıdır.",
+  "genel_bakis": "Erzurum'un kuzeybatı ucunda, Çoruh Nehri havzasının yukarı kesiminde yer alan Pazaryolu, Mescit Dağları ile Kaçkar silsilesinin güney uzantıları arasında kalan vadiler boyunca uzanır. Tarihi kayıtlarda 'Norgâh' adıyla da anılan ilçe, Karadeniz kıyıları ile Doğu Anadolu platosu arasındaki geçit yollarının üzerinde konumlanmıştır. Tarih boyunca Selçuklu, İlhanlı ve Osmanlı idarelerine sahne olan yöre, sarp topoğrafyası sebebiyle özgün kırsal mimarisini ve sakin yerleşim dokusunu korumuştur.\n\nİlçenin sarp vadileri ve yüksek rakımlı yaylaları, mikroklima etkisi sayesinde vadi tabanlarında ceviz, dut ve meyve yetiştiriciliğine, yüksek yamaçlarda ise arıcılık ve yaylacılık faaliyetlerine olanak tanır. Çoruh Vadisi'ne bakan seyir noktaları, geleneksel taş ve ahşap karkas evlerin bulunduğu yayla köyleri ve temiz dağ dereleri, doğa ile baş başa sakin rotalar arayanlar için özgün bir coğrafi panorama sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çoruh Vadisi Pazaryolu Rotası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe sınırlarını sulayan Çoruh Nehri'nin yatak oluşturduğu derin vadiler, yüksek yamaçlar ve doğal aşınma şekilleriyle sakin dağ manzaraları sunar. Vadi hattı boyunca yürüyüş rotaları ve temiz akarsu kıyıları yer alır.",
+      "gorsel_arama_terimi": "Çoruh Vadisi Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pazaryolu Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Mescit Dağları eteklerinde iki bin metreyi aşan rakımlarda yer alan yaylalar, yaz aylarında alpin florası ve geleneksel kırsal yaşam dokusuyla öne çıkar. Temiz su kaynakları ve zengin bitki örtüsü yaylacılık kültürünü yaşatır.",
+      "gorsel_arama_terimi": "Erzurum yaylaları dağ",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Norgâh Yerleşimi ve Kırsal Mimari",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin geleneksel yerleşim çekirdeğini oluşturan mahallelerinde yerel taş ve ahşap işçiliğiyle inşa edilmiş sivil mimari örnekleri dikkat çeker. Dağ yamacına teraslanmış yerleşim dokusu yörenin köklü geçmişini yansıtır.",
+      "gorsel_arama_terimi": "Pazaryolu Erzurum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pazaryolu Dut Pekmezi",
+      "aciklama": "Çoruh Vadisi'nin ılık taban alanlarında yetiştirilen dutların geleneksel yöntemlerle bakır kazanlarda kaynatılmasıyla üretilen doğal ve koyu kıvamlı bir pekmezdir."
+    },
+    {
+      "ad": "Yayla Çiçek Balı",
+      "aciklama": "Mescit Dağları ve Kaçkar yamaçlarındaki zengin yayla florası ile kekik türlerinden elde edilen açık renkli ve keskin aromalı doğal baldır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla rotaları, doğa gezileri ve meyve hasadı için en uygun dönem haziran ile eylül ayları arasıdır; kış mevsimi sert ve kar yağışlı geçer.",
+    "ulasim_notu": "Erzurum il merkezine yaklaşık 125 kilometre mesafede olup D050 karayolu üzerinden İspir bağlantısı ile ulaşım sağlanır; yayla yollarında yüksek tabanlı araçlar tercih edilmelidir.",
+    "kulturel_ipucu": "Sonbahar mevsiminde vadi tabanındaki meyve bahçelerinde yapılan dut kurutma ve geleneksel pekmez kaynatma süreçlerine tanıklık edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Pazaryolu Erzurum",
+    "Çoruh Vadisi Erzurum",
+    "Erzurum yaylaları dağ"
+  ]
+}

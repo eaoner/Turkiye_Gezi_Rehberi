@@ -1,0 +1,63 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Çat",
+  "ilce_slug": "cat",
+  "ilce_qid": "Q272652",
+  "spot": "Palandöken Dağları'nın güney yamaçlarında uzanan Çat; yüksek platoları, dağ göletleri ve asırlık taş çeşmeleriyle sakin bir Doğu Anadolu ilçesidir.",
+  "genel_bakis": "Erzurum'un güneybatısında, Bingöl sınırına komşu olan Çat, deniz seviyesinden yaklaşık 1.950 metre yükseklikte konumlanmış sert bir yayla coğrafyasına sahiptir. Tarih boyunca Erzurum Ovası ile Doğu Anadolu'nun iç kesimleri arasında doğal bir geçit işlevi üstlenen ilçe, volkanik tepeciklerle dalgalanan geniş platoları ve meralarıyla tipik bir hayvancılık merkezidir. Coğrafyanın sert karasal iklimi, yöredeki mimariden beslenme alışkanlıklarına kadar tüm geleneksel yaşamı şekillendirmiştir.\n\nİlçenin kırsal dokusunda, dere yatakları boyunca sıralanan mineral bakımından zengin termal kaynaklar ve Osmanlı döneminden günümüze intikal eden taş yapılar yer alır. Çat Barajı havzası ile yüksek rakımlı yayla basamakları, yaban hayatına ve Doğu Anadolu florasına ev sahipliği yapar. Yaz aylarında yemyeşil otlaklara dönüşen geniş arazileri, bölgenin kültürel ritmini ve yüzyıllardır süregelen yaylacılık mirasını canlı tutar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çat Barajı Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Palandöken Dağları eteklerindeki çanakta yer alan baraj gölü, çevresindeki dağ silsilelerinin yansımaları ve geniş su aynasıyla ilçenin en ferah doğal duraklarından biridir.",
+      "gorsel_arama_terimi": "Cat Baraji Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hölenk Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kaplıca Mahallesi sınırlarında bir dere yatağında kaynayan kükürtlü ve mineralli sular, traverten benzeri kireç çökelleri ve doğal kaya havuzlarıyla şekillenen el değmemiş bir termal alandır.",
+      "gorsel_arama_terimi": "Holenk Kaplicalari Cat",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çat Çarşı Çeşmesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve yaklaşık iki buçuk asırlık geçmişe sahip kitabeli Osmanlı çeşmesi, yöreye özgü kesme taş işçiliğinin sağlamlığını yansıtır.",
+      "gorsel_arama_terimi": "Cat Erzurum Carsi Cesmesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bardakçı Tarihi Çeşmesi ve Köy Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Bardakçı Mahallesi'nde bulunan 19. yüzyıl sonlarına ait tescilli taş çeşme ve çevresindeki kırsal yerleşim dokusu, geleneksel Erzurum köy hayatının izlerini barındırır.",
+      "gorsel_arama_terimi": "Bardakci Koyu Cat Erzurum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Civil Peyniri",
+      "aciklama": "Çat yaylalarında otlayan büyükbaş hayvanların yağsız sütünden üretilen tel tel ayrılan geleneksel Erzurum peyniridir."
+    },
+    {
+      "ad": "Erzurum Ketesi",
+      "aciklama": "Tereyağı ile unun kavrulmasıyla hazırlanan iç harcın mayalı hamur arasına sarılıp fırınlanmasıyla yapılan doyurucu bir hamur işidir."
+    },
+    {
+      "ad": "Ayran Aşı Çorbası",
+      "aciklama": "Süzme yoğurt, buğday yarması ve aşotu olarak bilinen taze kişniş yapraklarıyla hazırlanan sıcak veya soğuk tüketilen çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım ve kış koşulları sebebiyle bölgeyi gezmek için en elverişli zaman Haziran ile Eylül ayları arasıdır.",
+    "ulasim_notu": "Erzurum merkezden D950 karayolu takip edilerek yaklaşık elli dakikalık kara yolculuğuyla ilçeye ulaşılır.",
+    "kulturel_ipucu": "Karasal iklimin ve yayla hayatının gereği olarak dokunan yöresel yün çoraplar ve el işleri kırsal mahallelerde varlığını korur."
+  },
+  "gorsel_arama_terimleri": [
+    "Cat Baraji Erzurum",
+    "Cat Erzurum yaylalari",
+    "Holenk Kaplicalari Cat"
+  ]
+}

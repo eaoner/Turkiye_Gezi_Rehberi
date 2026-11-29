@@ -1,0 +1,57 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Köprüköy",
+  "ilce_slug": "koprukoy",
+  "ilce_qid": "Q1939571",
+  "spot": "Aras ile Hasankale çaylarının birleştiği havzada kurulan Köprüköy, tarihi Çobandede Köprüsü ve zengin şifalı kaplıca kaynaklarıyla Erzurum'un doğu geçit hattını oluşturur.",
+  "genel_bakis": "Erzurum Ovası'nın doğusunda, Pasinler Havzası ile Aras Vadisi'nin kesişim noktasında yer alan Köprüköy, yüzyıllar boyunca doğu-batı kervan yollarının en stratejik geçiş güzergâhlarından biri olmuştur. İlçe merkezine adını veren tarihi köprü, Bingöl Dağları ve Palandöken'den gelen suların Aras Nehri ile kucaklaştığı bereketli bir taşkın yatağında konumlanır. Karasal iklimin sert rüzgârları ve geniş bozkır örtüsü, bölgenin yalın ve güçlü doğa karakterini belirler.\n\nİlçe toprakları, yalnızca tarihi bir nehir geçidi olmakla kalmayıp jeotermal kuşak üzerinde bulunması sebebiyle mineral yüklü doğal su kaynaklarına ve çamur kaplıcalarına da ev sahipliği yapar. Tarım ve kadim yaylacılık geleneklerinin sürdüğü Köprüköy, Doğu Anadolu'nun taş mimari mirasını kervan yollarının dinginliğiyle günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çobandede Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyıl sonlarında İlhanlı veziri Emir Çoban Noyan döneminde Aras ve Hasankale çaylarının kavşağında inşa edilen köprü; siyah, kırmızı ve gri renkli yontma taş işçiliği ve yedi sivri kemerli görkemli yapısıyla bölgenin anıtsal simgesidir.",
+      "gorsel_arama_terimi": "Çobandede Köprüsü",
+      "wikidata_qid": "Q8077579"
+    },
+    {
+      "ad": "Deli Çermik Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Köprüköy ilçe merkezine yakın konumda yüzeye çıkan ve bikarbonat ile kükürt içeren doğal termal su kaynakları, tortul çamur havuzları ve mineral zenginliğiyle bilinen geleneksel bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Köprüköy Deli Çermik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aras Vadisi ve Nehir Boyu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Bingöl Dağları'ndan süzülerek Hazar Denizi'ne uzanan Aras Nehri'nin ilçe sınırları boyunca açtığı geniş vadi tabanı, sulak alan kuşlarına ve Doğu Anadolu bozkır peyzajına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Aras Nehri Erzurum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hasankale Ketesi",
+      "aciklama": "Tandır ateşinde tereyağı ve un kavurması iç harcıyla pişirilen, gevrek kabuklu geleneksel katmerli hamur işi."
+    },
+    {
+      "ad": "Civil Peynirli Lor Dolması",
+      "aciklama": "Haşlanmış pazı yapraklarına taze lor peyniri ve bulgur harcının sarılarak fırınlanmasıyla hazırlanan yöresel tat."
+    },
+    {
+      "ad": "Ayran Aşı Çorbası",
+      "aciklama": "Dövme buğday, süzme yoğurt ve yabani aşotu (yabani kişniş) birleşimiyle soğuk veya ılık tüketilen ferahlatıcı çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, vadideki akarsu debisinin dengelendiği ve bozkır yollarının açık olduğu en uygun ziyaret zamanıdır.",
+    "ulasim_notu": "Erzurum kent merkezine yaklaşık 55 kilometre mesafede bulunan ilçeye D100 karayolu üzerinden Pasinler yönü takip edilerek kolayca ulaşılır.",
+    "kulturel_ipucu": "Çobandede Köprüsü üzerindeki taş kemer geçişleri ve renkli taş kuşakları, fotoğraf meraklıları için gün batımı ışığında etkileyici açılar sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Çobandede Köprüsü",
+    "Cobandede Bridge Erzurum",
+    "Köprüköy Erzurum",
+    "Aras Nehri Erzurum"
+  ]
+}

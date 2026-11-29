@@ -1,0 +1,64 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Oltu",
+  "ilce_slug": "oltu",
+  "ilce_qid": "Q2546707",
+  "spot": "Oltu Çayı vadisinde yükselen köklü tarihi kalesi, siyah kehribar olarak bilinen kıymetli taşı ve tortul tepeleriyle Doğu Anadolu ile Karadeniz arasında uzanan karakteristik bir duraktır.",
+  "genel_bakis": "Erzurum'un kuzeydoğusunda, Çoruh Havzası'nın kollarından Oltu Çayı Vadisi boyunca kurulu olan Oltu, antik çağlardan itibaren Kafkasya ile Doğu Anadolu arasındaki geçit yollarını denetleyen stratejik bir merkezdir. Urartulardan Roma ve Bizans'a, Gürcü Bagratlı krallıklarından Selçuklu ve Osmanlı dönemlerine kadar uzanan zengin bir geçmişe sahiptir. Engebeli coğrafyası, vadi boyunca uzanan yeşil tarım alanları ve çevresindeki sarp tepelerle çevrelenir.\n\nİlçe, dünya çapında tanınan ve yöreye özgü yarı kıymetli bir linyit türü olan Oltu taşı işletmeciliğiyle köklü bir zanaat geleneğini yaşatır. Bunun yanı sıra Oltu Çayı ve kollarının oluşturduğu vadiler, rengarenk tortul katmanların oluşturduğu Gökkuşağı Tepeleri ve sarp kayalıklar üzerine kurulu görkemli savunma yapıları, ilçeyi bölgenin en özgün tarih ve kültür rotalarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Oltu Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde Oltu Çayı'nın kenarındaki dik ve sarp kayalık tepe üzerinde yükselen kale, antik temeller üzerine inşa edilerek Orta Çağ ve Osmanlı dönemlerinde kapsamlı biçimde onarılmıştır. İç kaledeki kuleler, sur duvarları ve mescit kalıntıları kentin panoramik manzarasına hakimdir.",
+      "gorsel_arama_terimi": "Oltu Castle",
+      "wikidata_qid": "Q6043132"
+    },
+    {
+      "ad": "Oltu Rus Kilisesi (Kırk Pencereli Kilise)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1877-1878 Osmanlı-Rus Savaşı sonrasındaki işgal döneminde inşa edilen yapı, haç planlı mimarisi, kubbe eteğindeki kemerli pencereleri ve düzgün kesme taş işçiliğiyle dikkat çeker. Yörede Kırk Pencereli Kilise olarak da anılan anıtsal bir yapıdır.",
+      "gorsel_arama_terimi": "Oltu Church",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Oltu Aslanpaşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "17. yüzyılın ikinci yarısında Çıldır Atabeki Arslan Paşa tarafından yaptırılan külliyenin ana yapısıdır. Kare planlı, kubbeli klasik Osmanlı mimarisi özelliklerini yansıtan caminin yanında banisine ait türbe ve medrese kalıntıları yer alır.",
+      "gorsel_arama_terimi": "Oltu Aslanpaşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Oltu Gökkuşağı Tepeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Oltu ve çevresindeki vadilerde milyonlarca yıllık tortul tabakaların, mineral zenginliğinin ve rüzgar erozyonunun etkisiyle oluşan tepelerdir. Kırmızı, sarı, kahverengi ve yeşil tonlarının oluşturduğu katmanlar özgün bir jeolojik peyzaj sergiler.",
+      "gorsel_arama_terimi": "Oltu Rainbow Hills",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Cağ Kebabı",
+      "aciklama": "Kuzu veya oğlak etinin soğan, tuz ve karabiberle terbiye edilip yatık şişe dizilerek odun ateşinde pişirilmesiyle hazırlanan ve cağ adı verilen küçük şişlerle kesilip lavaş üzerinde sunulan tescilli lezzettir."
+    },
+    {
+      "ad": "Lor Dolması",
+      "aciklama": "Pazı yapraklarına taze lor peyniri ve bulgur karışımı sarılarak tepsilere dizilen ve üzerine tereyağı ile kaymak dökülerek fırınlanan geleneksel bir yemektir."
+    },
+    {
+      "ad": "Erzurum Ketesi",
+      "aciklama": "Mayalı hamurun tereyağı ile katlanıp içine un ve yağdan kavrulan iç harç konularak fırında pişirilmesiyle hazırlanan yöresel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları vadideki renk geçişlerini ve tarihi mekanları keşfetmek için en elverişli dönemdir.",
+    "ulasim_notu": "Erzurum il merkezine yaklaşık 115 kilometre mesafede olup karayolu bağlantısı düzenli seferlerle sağlanmaktadır.",
+    "kulturel_ipucu": "İlçe merkezindeki geleneksel taş işleme atölyelerinde usta ellerce biçimlendirilen Oltu taşı tespih ve takı zanaatını yerinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Oltu Castle",
+    "Oltu Church",
+    "Oltu Aslanpaşa Camii",
+    "Oltu Rainbow Hills"
+  ]
+}

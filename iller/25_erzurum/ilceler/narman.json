@@ -1,0 +1,56 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Narman",
+  "ilce_slug": "narman",
+  "ilce_qid": "Q1872374",
+  "spot": "Kırmızı kumtaşı oluşumlarıyla şekillenen jeomorfolojik anıtları ve yayla geleneğiyle Doğu Anadolu havzasında kendine has bir coğrafi kimlik sunan Narman, doğa ve kültürün kesişiminde yer alır.",
+  "genel_bakis": "Erzurum'un kuzeydoğusunda engebeli bir plato üzerine kurulan Narman, Karadeniz Bölgesi ile Doğu Anadolu arasındaki geçiş ikliminin etkilerini taşır. İlçenin yerleşim geçmişi tarih boyunca kervan yollarının ve yaylacılık faaliyetlerinin kesiştiği vadilere dayanır. Çoruh Nehri havzasına bağlanan vadi kollarının şekillendirdiği topoğrafya, ilçenin hem geleneksel tarım ve hayvancılık düzenini hem de belirgin kültürel kimliğini meydana getirmiştir.\n\nİlçenin jeolojik yapısını tanımlayan en önemli unsur, rüzgâr ve yağmur erozyonunun milyonlarca yılda oyduğu demir oksit zengini kırmızı renkli jeolojik katmanlardır. Geniş yaylaları, sert iklim şartları ve kırsal mimarisiyle Narman, Doğu Anadolu'nun karakteristik dağ eteği yerleşim dokusunu yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Narman Peribacaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Demir oksit bakımından zengin tortul kayaçların rüzgâr ve yüzey sularıyla aşınması sonucu oluşan kırmızı renkli jeolojik sütunlar, vad boyunca etkileyici sütun ve kanyon formasyonları sergiler.",
+      "gorsel_arama_terimi": "Narman Peribacaları",
+      "wikidata_qid": "Q21630138"
+    },
+    {
+      "ad": "Narman Yaylaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçeyi çevreleyen dağ silsilesi üzerinde yer alan geniş otlaklar ve yayla yerleşimleri, yaz aylarında geleneksel hayvancılık kültürünün ve plato manzaralarının gözlemlendiği geniş açık alanlardır.",
+      "gorsel_arama_terimi": "Narman yaylası Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ethem Baba Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine yakın konumda bulunan ve yöre halkının manevi ziyaret noktalarından biri kabul edilen türbe, bölgedeki tasavvuf ve inanç tarihine tanıklık eden sade bir yapıdır.",
+      "gorsel_arama_terimi": "Narman Ethem Baba",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Narman Kırmızı Mercimek Aşı",
+      "aciklama": "Yöreye özgü bakliyatlar ve tereyağı eşliğinde pişirilen, soğuk kış günlerinde yaygın olarak tüketilen geleneksel bir bakliyat aşıdır."
+    },
+    {
+      "ad": "Erzurum Cağ Kebabı",
+      "aciklama": "Koyun ve kuzu etinin soğan, karabiber ve kaya tuzu ile terbiye edilip yatık şişte odun ateşinde pişirilmesiyle hazırlanan tescilli lezzet."
+    },
+    {
+      "ad": "Civil Peyniri",
+      "aciklama": "Yağsız sütten mayalanarak lif lif ayrılan tel yapısıyla üretilen ve yayla sofralarının vazgeçilmezi olan yöresel peynir türü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğal aşınım formasyonlarını ve yaylaları rahatça gezebilmek için yağışların azaldığı haziran ile eylül ayları arasındaki dönem en elverişli zamandır.",
+    "ulasim_notu": "Erzurum il merkezinden Oltu yönüne giden kara yolu üzerinden kuzeydoğu istikametine ayrılarak yaklaşık 90 kilometrelik asfalt yol ile ilçeye ulaşılır.",
+    "kulturel_ipucu": "Bölgede yayla kültürü ve âşıklık geleneği köklüdür; köy odası sohbetleri ve geleneksel sözlü anlatılar ilçenin sosyal hafızasını oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Narman Peribacaları",
+    "Narman Erzurum kanyon",
+    "Narman Kırmızı Periler"
+  ]
+}

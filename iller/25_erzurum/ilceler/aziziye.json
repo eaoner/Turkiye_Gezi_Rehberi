@@ -1,0 +1,56 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Aziziye",
+  "ilce_slug": "aziziye",
+  "ilce_qid": "Q2641900",
+  "spot": "Erzurum Ovası'nın batı ucunda yer alan Aziziye, tarihi kaplıca kaynakları ve zengin yayla kültürüyle öne çıkan köklü bir yerleşimdir.",
+  "genel_bakis": "Erzurum kent merkezinin hemen batısında konuşlanan Aziziye, eski adıyla Ilıca, Karasu Nehri havzasının sunduğu verimli ova düzlükleri ile kuzeydeki dağlık kütleler arasında uzanır. Bölgenin en belirgin coğrafi ve kültürel zenginliğini antik çağlardan bu yana şifa kaynağı olarak kullanılan termal su çıkışları oluşturur. İpek Yolu güzergâhında kilit bir konaklama noktası işlevi görmüş olan ilçe, geçmişten devraldığı yol üstü canlılığını günümüzde de sürdürmektedir.\n\nİlçenin kırsal kesimlerinde geleneksel tarım ve yaylacılık faaliyetleri sürdürülürken, yüksek rakımlı tepeler ve vadiler kendine özgü bir doğal peyzaj sunar. Karasal iklimin sert kış koşullarına karşın yer altından kaynayan zengin mineralli sıcak suları, ilçeyi Erzurum genelinde sağlık ve dinlenme amaçlı seyahatlerin başlıca duraklarından biri haline getirmiştir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ilıca Termal Tesisleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aziziye ilçe merkezinde bulunan ve geçmişi yüzyıllar öncesine dayanan kaplıca kaynakları, bikarbonat ve sodyum içeren şifalı sularıyla bölgenin en önemli termal dinlenme merkezidir.",
+      "gorsel_arama_terimi": "Erzurum Ilıca kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pulur Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe sınırları içindeki Pulur mevkisinde yer alan höyük, Karaz kültürüne ait Neolitik ve Tunç Çağı buluntularıyla bölgenin en eski yerleşim katmanlarına ışık tutar.",
+      "gorsel_arama_terimi": "Pulur Höyüğü Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ovacık Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin kuzeyindeki engebeli dağ yamaçlarında yer alan yayla, zengin dağ florası ve temiz havasıyla doğa yürüyüşleri için uygun bir açık hava parkurudur.",
+      "gorsel_arama_terimi": "Aziziye Erzurum yaylaları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kete",
+      "aciklama": "Tereyağı ile açılan mayalı hamurun arasına un kavurması konularak taş fırınlarda nar gibi pişirilen geleneksel Erzurum hamur işi."
+    },
+    {
+      "ad": "Su Böreği",
+      "aciklama": "İnce açılmış yufkaların sıcak suda haşlanıp civil peynir ve bol tereyağı ile harmanlanmasıyla hazırlanan zahmetli bir lezzet."
+    },
+    {
+      "ad": "Civil Peynir",
+      "aciklama": "Aziziye köylerinde geleneksel yöntemlerle sağılan yağsız inek sütünden üretilen, tel tel ayrılan ve lifli yapısıyla tanınan tuzlu peynir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem yaylaları ve tarihi mekanları keşfetmek için idealken, termal sular dört mevsim boyunca ziyaret edilebilir.",
+    "ulasim_notu": "Erzurum il merkezine yaklaşık 15 kilometre uzaklıkta bulunan ilçeye D100 karayolu üzerinden özel araç veya düzenli belediye toplu taşıma seferleriyle kolayca ulaşılır.",
+    "kulturel_ipucu": "Termal kültürün gündelik yaşamda önemli bir yer tuttuğu ilçede, sabah saatlerinde fırından yeni çıkmış sıcak kete eşliğinde kahvaltı yapmak yerel bir gelenektir."
+  },
+  "gorsel_arama_terimleri": [
+    "Erzurum Ilıca kaplıcaları",
+    "Aziziye Erzurum manzarası",
+    "Erzurum Ovası Aziziye"
+  ]
+}

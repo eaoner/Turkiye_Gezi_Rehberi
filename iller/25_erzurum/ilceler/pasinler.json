@@ -1,0 +1,56 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Pasinler",
+  "ilce_slug": "pasinler",
+  "ilce_qid": "Q2744950",
+  "spot": "Tarihi İpek Yolu güzergâhında yükselen Hasankale tahkimatı, şifalı termal kaynakları ve kadim Selçuklu mirasıyla Pasinler Ovası'nın merkezidir.",
+  "genel_bakis": "Erzurum kent merkezinin doğusunda, geniş bir ova düzlüğünde kurulan Pasinler, tarih boyunca Kafkasya ve İran'dan Anadolu içlerine uzanan ana ticaret ve askeri intikal yollarının kilit kontrol noktası olmuştur. Urartulardan itibaren yerleşime sahne olan ilçe, Selçuklu fethi sonrasında bölgenin Türkleşmesinde öncü bir rol üstlenmiş; 1048 yılındaki Pasinler Muharebesi ile Türklerin Anadolu'daki varlığının askeri ve siyasi temellerine tanıklık etmiştir. Hasankale adıyla da bilinen ilçe, yalçın kayalıklar üzerine inşa edilen görkemli kalesi ve zengin kaplıca kaynaklarıyla kimliğini yüzyıllardır korumaktadır.\n\nİlçenin verimli tarım havzası ve Aras Nehri'nin kollarından beslenen doğal su varlığı, yerel yaşamı ve üretimi asırlardır şekillendirmektedir. Erzurum yayla kültürünün tüm unsurlarını barındıran Pasinler; termal suları, Selçuklu ve Osmanlı dönemlerinden intikal eden taş köprüleri, hamamları ve medreseleriyle köklü bir geçmişi bugüne taşır. Bölge hem tarih meraklıları hem de kaplıca geleneğini deneyimlemek isteyenler için Erzurum çevresindeki başlıca duraklardan biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pasinler Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hasankale Çayı vadisine hâkim sarp bir kaya kütlesi üzerine inşa edilen kale, Urartu dönemine kadar uzanan temelleri ve İlhanlı ile Osmanlı devirlerinde geçirdiği onarımlarla heybetli surlarını günümüze ulaştırmıştır.",
+      "gorsel_arama_terimi": "Pasinler Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pasinler Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinde yer alan ve zengin mineral bileşimine sahip termal sular, Selçuklu döneminden bu yana şifa kaynağı olarak kullanılan tarihi hamam yapılarıyla birlikte geleneksel kaplıca kültürünü yaşatmaktadır.",
+      "gorsel_arama_terimi": "Pasinler kaplıcası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pasinler Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezindeki tarihi ibadethane, bölgenin geleneksel taş işçiliğini ve sade Anadolu mimarisini yansıtan ahşap sütunlu ve tavan işlemeli dokusuyla öne çıkar.",
+      "gorsel_arama_terimi": "Pasinler Ulu Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pasinler Köftesi",
+      "aciklama": "Pasinler Ovası'nın doğal yaylalarında beslenen hayvanların eti ve geleneksel baharat dengesiyle hazırlanan, közde pişirilen yöreye özgü köfte."
+    },
+    {
+      "ad": "Civil Peyniri",
+      "aciklama": "Yağsız sütten üretilen, lif lif ayrılan yapısıyla bilinen ve Erzurum genelinde kahvaltılardan hamur işlerine kadar geniş yer tutan tescilli peynir."
+    },
+    {
+      "ad": "Erzurum Ketesi",
+      "aciklama": "İnce açılmış mayalı hamurun arasına kavrulmuş unlu iç harç konularak tandırda veya fırında pişirilen geleneksel hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları ılıman iklimiyle ovayı ve tarihi alanları gezmek için en uygun dönemdir.",
+    "ulasim_notu": "Erzurum kent merkezine yaklaşık kırk kilometre mesafede bulunan ilçeye E80 karayolu üzerinden minibüs ve otobüslerle kolayca ulaşılır.",
+    "kulturel_ipucu": "İlçedeki asırlık kaplıca geleneğini yerel taş hamamlarda deneyimlemek yöre kültürünü yakından tanıma imkânı sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Pasinler Kalesi",
+    "Hasankale Erzurum",
+    "Pasinler kaplıcaları"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Tortum",
+  "ilce_slug": "tortum",
+  "ilce_qid": "Q49109576",
+  "spot": "Çoruh Havzası'nın dik vadileri boyunca uzanan Tortum, Orta Çağ mimari mirası ve dağlık topoğrafyasıyla Erzurum'un kuzey kapısıdır.",
+  "genel_bakis": "Erzurum il merkezinin kuzeyinde, Doğu Karadeniz Dağları ile Doğu Anadolu yaylalarının kesişim sahasında yer alan Tortum, derin kanyon vadileri ve sarp sıradağlarla çevrilidir. İlçe toprakları boyunca akan Tortum Çayı, vadi tabanlarında meyve bahçelerine ve mikroklima ceplerine hayat verirken yüksek kesimlerde geniş yayla bozkırları hakimdir. Bölge, tarih boyunca Kafkasya ve Karadeniz ticaret yollarının Karasu havzasına bağlandığı stratejik bir geçit koridoru işlevi görmüştür.\n\nİlçenin tarihi dokusunda Bagratlı ve Gürcü krallıkları dönemlerinden kalan anıtsal dini mimari örnekleri ile Osmanlı dönemi savunma ve yerleşim izleri öne çıkar. Özellikle Bağbaşı köyündeki tarihi manastır kompleksi, taş işçiliği ve kabartma bezemeleriyle bölgenin mimarlık tarihindeki yerini kanıtlar. Dağ köyleri boyunca korunan geleneksel taş ve ahşap karkas sivil mimari örnekleri, coğrafyanın sert koşullarına uyum sağlayan geleneksel yaşam kültürünü günümüze taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Haho (Bağbaşı) Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bağbaşı köyünde yer alan ve 10. yüzyıl sonlarında inşa edilen anıtsal Meryem Ana Manastırı kilisesidir. Haç planlı yapının dış cephelerindeki ince taş kabartmalar, aslan figürleri ve yüksek kubbe kasnağı bölge mimarisinin seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Haho Manastırı Tortum",
+      "wikidata_qid": "Q1569192"
+    },
+    {
+      "ad": "Tortum Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tortumkale köyü sırtlarında, vadiye hakim dik kayalıklar üzerine kurulu Orta Çağ savunma yapısıdır. Sarp konumuyla Tortum Çayı vadisi boyunca uzanan antik kervan geçişini kontrol altında tutmak amacıyla inşa edilmiştir.",
+      "gorsel_arama_terimi": "Tortum Kalesi Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tortum Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Mescit Dağları'ndan doğup kuzeye doğru uzanan derin kanyon yarıntısıdır. Vadi yatağı boyunca oluşan mikroklima sahası zengin meyve tarımına olanak tanırken jeolojik tabakalanmalar ve yürüyüş parkurları içerir.",
+      "gorsel_arama_terimi": "Tortum Çayı Vadisi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tortum Cağ Kebabı",
+      "aciklama": "Yayla otlarıyla beslenen kuzu etinin soğan, karabiber ve kaya tuzuyla dinlendirilip yatay şiş üzerinde odun ateşinde pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Tortum Dut Pekmezi ve Pestili",
+      "aciklama": "Vadi tabanındaki yerel dut ağaçlarından toplanan meyvelerin geleneksel kazanlarda kaynatılması ve güneşte kurutulmasıyla elde edilen katkısız lezzetlerdir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ yollarının açık ve akarsu debisinin yüksek olduğu mayıs sonundan ekim ayı başına kadar olan dönem inceleme için en uygundur.",
+    "ulasim_notu": "Erzurum il merkezinden Artvin yönüne devam eden D050 karayolu üzerinden kuzeye doğru ilerlenerek yaklaşık bir saatte ilçeye ulaşılır.",
+    "kulturel_ipucu": "Tarihi kiliseleri ve vadi köylerini gezerken yerel rehberlik sağlayan köy sakinlerinin aktardığı sözlü anlatılar mimari detayları kavramaya yardımcı olur."
+  },
+  "gorsel_arama_terimleri": [
+    "Haho Kilisesi Tortum",
+    "Tortum Kalesi",
+    "Tortum Çayı Vadisi"
+  ]
+}

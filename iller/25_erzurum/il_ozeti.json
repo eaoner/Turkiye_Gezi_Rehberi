@@ -1,0 +1,90 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "il_slug": "erzurum",
+  "il_qid": "Q376797",
+  "bolge": "Doğu Anadolu",
+  "kapak_baslik": "Anadolu'nun Yüksek Zirvesi ve Selçuklu Mirası",
+  "kapak_alt_baslik": "Palandöken eteklerinde Selçuklu anıtları, Çifte Minareli Medrese, tarihi tabyalar ve asırlık lezzet gelenekleri",
+  "kapak_gorsel_sorgulari": [
+    "Cifte Minareli Medrese Erzurum",
+    "Yakutiye Medresesi Erzurum",
+    "Erzurum Kalesi ve Saat Kulesi"
+  ],
+  "editoryal_giris": "Doğu Anadolu'nun yüksek platosunda, Palandöken Dağları'nın kuzey eteklerinde kurulan Erzurum, asırlar boyunca doğu ile batıyı birbirine bağlayan kervan yollarının en kritik kavşak noktalarından biri olmuştur. Roma ve Bizans devirlerinden günümüze ulaşan kale surlarının gölgesinde, Anadolu Selçuklu ve Saltuklu dönemlerinin taş işçiliğini yansıtan medreseler ve kümbetler kentin kimliğini belirler. Çifte Minareli Medrese'nin çinili bezemeleri, Yakutiye Medresesi'nin dengeli taş kabartmaları ve Üç Kümbetler'in anıtsal silueti, kentin köklü mimari birikimini açık hava müzesi niteliğinde sergiler.\n\nSert karasal iklimin biçimlendirdiği coğrafyada Erzurum, hem kış sporları hem de zengin doğal vadileriyle öne çıkar. Kent merkezini çevreleyen Aziziye ve Mecidiye tabyaları yakın tarihin stratejik savunma mirasını aktarırken, kentin kuzeyinde yer alan Tortum Şelalesi ve Narman Peribacaları bölgenin jeolojik çeşitliliğini gözler önüne serer. İpek Yolu üzerindeki tarihi Rüstem Paşa Bedesteni'nde işlenen Oltu taşı ve asırlardır korunan tandır kültürü, kentin kültürel dokusunu tamamlayan özgün unsurlardır.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Ortalama 1.900 metre rakımda kurulu yüksek plato coğrafyası. Kışları uzun, sert ve bol kar yağışlı; yazları kısa, serin ve kurak geçen sert karasal iklim hakimdir.",
+    "en_iyi_mevsim": "Kültür, tarih ve doğa gezileri için haziran-eylül arası; kış sporları ve karlı yayla manzaraları için aralık-mart ayları uygundur.",
+    "ulasim_mantigi": "Erzurum Havalimanı, Doğu Ekspresi demiryolu hattı ve şehirlerarası kara yolları ile doğrudan ulaşım sağlanır. İlçe hatları merkezi otogardan hareket eder.",
+    "one_cikan_kimlik": [
+      "Selçuklu Taş Mimarisi",
+      "Kış Sporları ve Dağ Turizmi",
+      "Milli Mücadele ve Tabya Mirası",
+      "Oltu Taşı Zanaatı"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Merkez ve Selçuklu Anıtları",
+      "duraklar": [
+        "Erzurum Kalesi ve Saat Kulesi",
+        "Çifte Minareli Medrese",
+        "Ulu Camii",
+        "Üç Kümbetler",
+        "Yakutiye Medresesi"
+      ],
+      "aciklama": "Günün ilk saatlerinde Erzurum Kalesi ve Saat Kulesi'nden kent panoraması izlenir. Ardından Selçuklu taş süsleme sanatının başyapıtı Çifte Minareli Medrese ve hemen bitişiğindeki Ulu Camii ziyaret edilir. Tarihi Saltuklu anıt mezarları olan Üç Kümbetler incelendikten sonra gün, kabartmalı taçkapısıyla dikkat çeken Yakutiye Medresesi ile tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Milli Mücadele, Tabyalar ve Taşhan",
+      "duraklar": [
+        "Erzurum Kongre Binası",
+        "Atatürk Evi",
+        "Rüstem Paşa Bedesteni",
+        "Aziziye Tabyaları",
+        "Mecidiye Tabyaları"
+      ],
+      "aciklama": "Cumhuriyetin kuruluş temelinin atıldığı Erzurum Kongre Binası ve Atatürk Evi ile güne başlanır. Ardından Osmanlı dönemi çarşı mimarisini yansıtan Rüstem Paşa Bedesteni'nde (Taşhan) geleneksel Oltu taşı işçiliği incelenir. Öğleden sonra Nene Hatun Tarihî Millî Parkı bünyesindeki Aziziye ve Mecidiye tabyaları ziyaret edilerek kentin savunma mirası görülür."
+    },
+    {
+      "gun": 3,
+      "baslik": "Doğa ve Jeolojik Oluşumlar",
+      "duraklar": [
+        "Tortum Gölü",
+        "Tortum Şelalesi",
+        "Öşkvank Kilisesi",
+        "Narman Peribacaları"
+      ],
+      "aciklama": "Kentin kuzey rotasında heyelan set gölü niteliğindeki Tortum Gölü ve yüksek debili Tortum Şelalesi incelenir. Uzundere sınırlarında yer alan tarihi Gürcü-Bagratlı mimarisi eseri Öşkvank Kilisesi ziyaret edildikten sonra Narman ilçesine geçilerek kırmızı kumtaşı aşınmasıyla oluşan Narman Peribacaları görülür."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Cağ Kebabı",
+      "aciklama": "Önceden soğan, tuz ve karabiberle terbiye edilmiş kuzu etinin yatık döner şeklinde odun ateşinde pişirilip şişlere (cağ) takılarak kesilmesiyle hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Kadayıf Dolması",
+      "aciklama": "Tel kadayıfın içerisine ceviz içi sarılarak rulo haline getirilmesi, yumurtaya bulanıp sıvı yağda kızartıldıktan sonra soğuk şerbete atılmasıyla yapılan tatlı."
+    },
+    {
+      "ad": "Ayran Aşı Çorbası",
+      "aciklama": "Süzme yoğurt, aşurelik buğday (dövme) ve haşlanmış nohut ile hazırlanan; üzerine taze veya kuru dağ aşotu (kişniş) yakılarak sıcak ya da ılık servis edilen yöresel çorba."
+    },
+    {
+      "ad": "Erzurum Su Böreği",
+      "aciklama": "Elle açılan ince yufkaların sıcak suda haşlanıp yağlandıktan sonra civil peynir ve bol maydanozlu harçla tepsiye kat kat döşenip ocak üzerinde nar gibi kızartılmasıyla yapılan börek."
+    },
+    {
+      "ad": "Civil Peynir",
+      "aciklama": "Yağsız sütten mayalanıp tel tel ayrılan lifli yapısıyla bilinen, özellikle böreklerde ve kahvaltılarda tüketilen geleneksel Erzurum peyniri."
+    },
+    {
+      "ad": "Erzurum Ketesi",
+      "aciklama": "Tereyağlı hamurun içine kavrulmuş unlu iç harç konularak tandırda veya fırında pişirilen, gevrek dokulu geleneksel hamur işi."
+    }
+  ],
+  "editoryal_not": "Kış aylarında Palandöken'de kar koşulları hakimken, Narman ve Tortum gibi çevre ilçelerdeki doğal rotaları keşfetmek için ilkbahar sonu ve yaz ayları elverişlidir. Tarihi bedestende Oltu taşı zanaatının inceliklerini yerinde gözlemleyebilirsiniz."
+}

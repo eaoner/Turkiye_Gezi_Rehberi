@@ -1,0 +1,56 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Palandöken",
+  "ilce_slug": "palandoken",
+  "ilce_qid": "Q1004488",
+  "spot": "Palandöken Dağları'nın kuzey eteklerinde yükselen ilçe, kış sporları merkezleri ve kentin güney kapısı niteliğindeki dağlık coğrafyasıyla tanınır.",
+  "genel_bakis": "Erzurum kent merkezinin güney kesimini kapsayan Palandöken, adını eteklerine kurulduğu heybetli sıradağlardan alır. Deniz seviyesinden yaklaşık iki bin metre yükseklikte kurulan yerleşim, kış aylarında kristal kar kalitesi ve uzanan kayak pistleriyle kış turizminin önemli merkezlerinden biridir. Dağlık topografyası, serin yayla iklimi ve şehir merkezine komşu konumuyla hem modern kentsel yaşamı hem de geleneksel Erzurum yayla kültürünü bir arada barındırır.\n\nİlçe sınırları boyunca uzanan dağ yamaçları, kışın kayak ve snowboard tutkunlarını ağırlarken bahar ve yaz aylarında doğa yürüyüşleri, dağcılık ve yayla rotaları için elverişli parkurlar sunar. Coğrafyanın sunduğu yüksek rakım, ilçenin mutfak kültüründen günlük yaşam ritmine kadar geniş bir alanda belirleyici bir rol oynar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Palandöken Kayak Merkezi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Palandöken Dağı yamaçlarında yer alan merkez, uzun kayak pistleri, yüksek irtifası ve toz kar yapısıyla kış sporları alanında uluslararası ölçekte tanınan parkurlara ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Palandöken ski resort",
+      "wikidata_qid": "Q2048126"
+    },
+    {
+      "ad": "Ejder Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Palandöken Dağları'nın 3.176 metre irtifadaki zirve noktası olan Ejder Tepesi, Erzurum Ovası'nı ve çevre dağ silsilelerini geniş açıdan gören panoramik bir seyir rotasıdır.",
+      "gorsel_arama_terimi": "Palandöken Ejder Tepesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Konaklı Kayak Merkezi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede yer alan Konaklı mevkisi, alp disiplini yarış parkurları ve geniş pist alanlarıyla kış sporları antrenman ve yarışma merkezidir.",
+      "gorsel_arama_terimi": "Konakli ski resort Erzurum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Erzurum Cağ Kebabı",
+      "aciklama": "Yatık şişte odun ateşinde pişirilen, özel baharat ve soğan terbiyeli kuzu etinin ince dilimler halinde kesilmesiyle hazırlanan geleneksel et yemeği."
+    },
+    {
+      "ad": "Kadayıf Dolması",
+      "aciklama": "Tel kadayıf içerisine ceviz içi sarılarak yumurtaya bulanıp kızartılan ve ardından şerbete batırılan Erzurum'a özgü tatlı."
+    },
+    {
+      "ad": "Civil Peynir",
+      "aciklama": "Erzurum yaylalarının sütüyle yapılan, yağsız, tel tel ayrılan dokusuyla bilinen tescilli geleneksel peynir çeşidi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Aralık ile nisan ayları arasındaki dönem kış sporları için; haziran ve eylül ayları arasındaki dönem ise doğa yürüyüşleri için uygundur.",
+    "ulasim_notu": "Erzurum şehir merkezinden ve havalimanından Palandöken kayak merkezine düzenli minibüs ve belediye otobüsleriyle kısa sürede ulaşım sağlanır.",
+    "kulturel_ipucu": "Kış sporları sonrası kıtlama şeker eşliğinde demli Erzurum çayı içmek ve semaver kültürünü deneyimlemek yöresel bir gelenektir."
+  },
+  "gorsel_arama_terimleri": [
+    "Palandöken Dağı Erzurum",
+    "Palandöken ski resort",
+    "Erzurum Palandöken kış manzarası"
+  ]
+}

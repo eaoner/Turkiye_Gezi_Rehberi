@@ -1,0 +1,56 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Karaçoban",
+  "ilce_slug": "karacoban",
+  "ilce_qid": "Q49105293",
+  "spot": "Erzurum'un güneydoğu sınırında yer alan Karaçoban, kadim Zernak Kalesi kalıntıları, Sarıveli Höyüğü ve Hınıs Çayı vadisiyle Doğu Anadolu bozkırının yalın kültürel mirasını taşır.",
+  "genel_bakis": "Erzurum'un güneydoğu sınırında, Muş ve Ağrı illeriyle komşu bir platoda konumlanan Karaçoban, köklü geçmişi Tunç ve Demir çağlarına uzanan sakin bir yerleşim alanıdır. Tarih boyunca Doğu Anadolu'nun önemli geçiş güzergâhları arasında yer almış bölge; Urartu, Bizans, Selçuklu ve Osmanlı dönemlerinin izlerini taşır. Hınıs Çayı havzasının getirdiği verimli tarım arazileri ve geniş otlaklar, yörede kadim bir kırsal yaşam kültürünün gelişmesini sağlamıştır.\n\nİlçenin doğal peyzajı, Doğu Anadolu bozkır ikliminin sert ve belirgin hatlarını yansıtan engebeli yaylalar ile nehir yataklarından oluşur. Kuşluca Mahallesi sırtlarında yükselen tarihi Zernak Kalesi ve arkeolojik potansiyeliyle öne çıkan Sarıveli Höyüğü, geçmiş asırların savunma ve iskân alışkanlıklarını günümüze aktarır. Geleneksel taş ve kerpiç mimarisi izlerini taşıyan köy yerleşimleri ile yaylacılık geleneği, Karaçoban'ı kültürel açıdan özgün bir coğrafi durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zernak Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kuşluca Mahallesi yakınlarındaki stratejik bir tepede yer alan Zernak Kalesi, temelleri Demir Çağı'na kadar uzanan kadim bir savunma yapısıdır. Malazgirt Ovası'na ve çevre geçitlere hakim bir noktaya kurulan kale, 12. yüzyılda Ahlatşahlar ve Saltuklular döneminde de tahkim edilmiştir. Günümüze temel kalıntıları ve taş örgü duvarları ulaşmış olan alan, bölgenin askeri geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Zernak Kalesi Karaçoban",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarıveli Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezine bağlı Sarıveli yerleşimi sınırlarında bulunan höyük, kökeni Erken Tunç Çağı ve Demir Çağı katmanlarına dayanan önemli bir arkeolojik sahadır. Yüzey buluntuları ve tabakalanma yapısı, Karaçoban ovasının binlerce yıldır kesintisiz yerleşim gördüğünü ortaya koyar.",
+      "gorsel_arama_terimi": "Sarıveli Höyüğü Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hınıs Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Murat Nehri'nin önemli kollarından biri olan ve ilçe halkı tarafından Haftrenk Çayı olarak da adlandırılan akarsu, Karaçoban topraklarını boydan boya sulayarak yeşil bir vadi koridoru oluşturur. Nehir yatağı çevresindeki söğütlük alanlar ve kıyı düzlükleri, bozkır ortasında vaha niteliğinde doğal bir mola noktası sunar.",
+      "gorsel_arama_terimi": "Hınıs Çayı Erzurum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Karaçoban Ketesi",
+      "aciklama": "Geleneksel tandırlarda kavrulmuş un ve tereyağı harcıyla hazırlanan, tok kıvamlı ve uzun süre tazeliğini koruyan yöresel bir hamur işidir."
+    },
+    {
+      "ad": "Haşıl",
+      "aciklama": "İnce yarma bulgurun haşlanıp ortasına tereyağı ve sarımsaklı süzme yoğurt dökülerek servis edildiği kadim bir kış yemeğidir."
+    },
+    {
+      "ad": "Civil Peyniri",
+      "aciklama": "Bölge yaylalarında otlayan büyükbaş hayvanların sütünden elde edilen yağsız, tel tel ayrılan geleneksel Doğu Anadolu peyniridir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sert karasal iklim koşullarının hâkim olduğu ilçeyi ziyaret etmek için en elverişli dönem, bozkırın yeşerdiği haziran ve eylül ayları arasıdır.",
+    "ulasim_notu": "Erzurum kent merkezine yaklaşık 180 kilometre mesafede yer alan ilçeye Hınıs ve Köprüköy güzergâhındaki kara yolu bağlantılarıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yörede geleneksel tandır ekmeği kültürü ve küçükbaş hayvancılığa bağlı yayla yaşamı asırlardır özgün yapısını korumaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Zernak Kalesi Erzurum",
+    "Hınıs Çayı Karaçoban",
+    "Karaçoban Erzurum manzarası"
+  ]
+}

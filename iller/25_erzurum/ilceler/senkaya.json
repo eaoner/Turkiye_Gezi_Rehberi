@@ -1,0 +1,63 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Şenkaya",
+  "ilce_slug": "senkaya",
+  "ilce_qid": "Q49110623",
+  "spot": "Allahuekber Dağları eteklerinde sarıçam ormanları, zengin yaylaları ve tarihi savunma yapılarıyla öne çıkan Şenkaya, Doğu Anadolu ile Karadeniz geçiş kuşağında yer alır.",
+  "genel_bakis": "Erzurum'un kuzeydoğu ucunda konumlanan Şenkaya, deniz seviyesinden yaklaşık 1.850 metre yükseklikte kurulmuş dağlık ve engebeli bir yerleşim merkezidir. Coğrafi olarak Karadeniz ardı iklim kuşağı ile Doğu Anadolu karasal ikliminin kesişim noktasında bulunması sebebiyle il genelinden farklı olarak geniş sarıçam orman örtüsüne ve gür otlaklara ev sahipliği yapar. İlçenin güney ve doğusunu kuşatan Allahuekber Dağları silsilesi, hem bölgenin sert topoğrafyasını belirler hem de yakın tarihin önemli savunma hatlarını barındırır.\n\nEski adı Oltu sancağına bağlı Otre olan yerleşim, Cumhuriyet döneminde Şenkaya adını alarak ilçe statüsüne kavuşmuştur. Bölgenin vadilerinde ve orman içi yaylalarında kış aylarında sert iklim koşulları egemen olurken yaz aylarında serin ve berrak bir doğa dokusu öne çıkar. Geleneksel hayvancılık faaliyetleri, yüksek rakımlı vadilerdeki kanyon oluşumları ve tarihi kalıntılar ilçenin özgün kültürel peyzajını meydana getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bardız Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gaziler Mahallesi sınırlarında konumlanan Bardız Kalesi, tarihi İpek Yolu ve Kafkas geçiş güzergâhını denetlemek amacıyla sarp bir kayalık tepe üzerine inşa edilmiştir. Orta Çağ savunma mimarisini yansıtan taş duvar kalıntıları ve burç izleri günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Bardız Kalesi Gaziler Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bardız Tarihi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gaziler yerleşiminde yer alan cami, yöresel kesme taş işçiliği ve geleneksel ahşap tavan konstrüksiyonuyla dönemin taşra mimarisini günümüze aktarır. Yapı, çevresindeki tarihi yerleşim dokusuyla bütünlük gösterir.",
+      "gorsel_arama_terimi": "Bardız Camii Şenkaya Gaziler Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Allahuekber Dağları Şenkaya Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güney kesimini kaplayan Allahuekber Dağları yamaçları, geniş sarıçam ormanları, alpin çayırları ve doğal su kaynaklarıyla çevrilidir. Yüksek rakımlı yayla dokusu dağ yürüyüşü ve doğa gözlemi için doğal bir ortam sunar.",
+      "gorsel_arama_terimi": "Allahuekber Dağları sarıçam ormanı Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kamhıs Kanyonu ve Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Şenkaya vadileri boyunca uzanan kanyon yapısı, dik kayalık yamaçları ve tabanından akan dere yatağıyla jeolojik aşınma süreçlerini gözler önüne serer. Yabani fauna ve doğal vadi bitki örtüsü için korunaklı bir alan oluşturur.",
+      "gorsel_arama_terimi": "Şenkaya vadisi doğa manzarası Erzurum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şenkaya Kuymak ve Haşılı",
+      "aciklama": "Yöreye has tereyağı ve un veya buğday yarmasıyla ağır ateşte hazırlanan geleneksel yayla yemekleridir."
+    },
+    {
+      "ad": "Sarıçam Yayla Balı",
+      "aciklama": "Allahuekber eteklerindeki zengin nektarlı yayla çiçekleri ve sarıçam florasından elde edilen saf koyu kıvamlı bal."
+    },
+    {
+      "ad": "Erzurum Civil Peyniri",
+      "aciklama": "Bölgedeki yüksek rakımlı yaylalarda sağılan yağsız inek sütünden tel tel ayrılacak biçimde üretilen salamura peynir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ ve yayla güzergâhlarını keşfetmek, orman içi yürüyüşler yapmak için en uygun dönem haziran sonu ile eylül başı arasındaki yaz aylarıdır.",
+    "ulasim_notu": "Erzurum kent merkezine yaklaşık 165 kilometre uzaklıkta yer alan ilçeye Oltu ve Tortum yönündeki karayolu ağı üzerinden kara yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Gaziler ve çevre köylerde sürdürülen geleneksel yaylacılık kültürü ile taş mimarili köy evleri yöre yaşantısının özgün unsurlarındandır."
+  },
+  "gorsel_arama_terimleri": [
+    "Bardız Kalesi Erzurum",
+    "Allahuekber Dağları manzarası",
+    "Şenkaya Gaziler Erzurum"
+  ]
+}

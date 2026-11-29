@@ -1,0 +1,63 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Aşkale",
+  "ilce_slug": "askale",
+  "ilce_qid": "Q49101039",
+  "spot": "Karasu Vadisi boyunca uzanan verimli toprakları, Kop Dağları eteklerindeki stratejik konumu ve köklü kervan yolu mirasıyla Aşkale, Erzurum ovalarının batı kapısıdır.",
+  "genel_bakis": "Aşkale, Doğu Anadolu Bölgesi'nde Erzurum Ovası'nın batı ucunda, Fırat Nehri'nin ana kollarından Karasu'nun suladığı geniş havzada kuruludur. Tarih boyunca Doğu Karadeniz kıyılarını İpek Yolu güzergâhı üzerinden iç bölgelere bağlayan Kop Geçidi'nin güney eteklerinde yer alan ilçe, stratejik coğrafyasıyla antik çağlardan bu yana mühim bir konaklama ve geçiş noktası niteliği taşımıştır. Bölgenin çevresini kuşatan Dumanlı ve Kop dağ silsileleri, sert karasal iklimin hâkim olduğu geniş meralar ve akarsu boyları ilçenin karakteristik tabiatını meydana getirir.\n\nİlçenin geçmişi İlk Tunç Çağı yerleşimlerine ve bölgedeki höyük kültürüne kadar uzanmaktadır. Karasu Vadisi boyunca uzanan tarım arazileri, geleneksel yaylacılık kültürü ve kış sporları altyapısıyla harmanlanan Aşkale; taş köprüleri, dağ geçitleri ve yakın tarihin izlerini taşıyan savunma hatlarıyla ziyaretçilerine Doğu Anadolu bozkırının yalın atmosferini sunar. Yüksek irtifaya sahip dağ etekleri ve akarsu boyları, doğaseverler ve kış aktiviteleriyle ilgilenenler için sakin ve özgün keşif güzergâhları barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kop Dağı Müdafaası Tarihî Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "I. Dünya Savaşı sırasında Doğu Cephesi'nin önemli savunma hatlarından birini oluşturan alan, hem tarihi siperleri ve anıtıyla hem de zengin dağ florası ve kelebek popülasyonuyla öne çıkan koruma altındaki bir tabiat sahasıdır.",
+      "gorsel_arama_terimi": "Kop Dağı Geçidi",
+      "wikidata_qid": "Q56280876"
+    },
+    {
+      "ad": "Karasu Nehri Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fırat Nehri'nin kaynak kollarından Karasu'nun ilçe boyunca şekillendirdiği geniş vadi tabanı, yüksek dağlar arasında uzanan söğütlükleri, su kuşları ve dingin akarsu manzaralarıyla huzurlu bir doğa yürüyüşü güzergâhıdır.",
+      "gorsel_arama_terimi": "Karasu Nehri Erzurum",
+      "wikidata_qid": "Q1728989"
+    },
+    {
+      "ad": "Kandilli Kayak Merkezi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Aşkale'nin Kandilli yerleşiminde yer alan ve uluslararası standartlara sahip olan spor sahası, kuzey disiplini kayaklı koşu ve biatlon pistleriyle kış aylarında spor meraklılarına elverişli rotalar sunar.",
+      "gorsel_arama_terimi": "Kandilli Kayak Merkezi Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cinis Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Aşkale Ovası'nın kadim tarımsal geçmişine ve İlk Tunç Çağı'ndan itibaren iskân gören Karaz kültürü izlerine ışık tutan önemli bir arkeolojik höyük alanıdır.",
+      "gorsel_arama_terimi": "Cinis Höyüğü Aşkale",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Erzurum Ketesi",
+      "aciklama": "İnce açılmış mayalı hamurun arasına tereyağında kavrulmuş un içliği konularak tandırda veya fırında nar gibi kızartılan doyurucu ve geleneksel bir hamur işidir."
+    },
+    {
+      "ad": "Civil Peyniri",
+      "aciklama": "Yağsız süt çökeleğinden tel tel ayrılarak hazırlanan, az tuzlu yapısıyla sofralarda ve kahvaltılarda sıklıkla tüketilen Erzurum yaylalarına özgü lifli peynirdir."
+    },
+    {
+      "ad": "Ayran Aşı Çorbası",
+      "aciklama": "Süzme yoğurt, buğday (döğme) ve taze aşotu (kişniş) ile pişirilen, sıcak veya soğuk olarak ikram edilen ferahlatıcı yöresel çorbadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Karasal iklim şartlarının yumuşadığı ve dağ florasının canlandığı haziran ile eylül ayları arasındaki dönem doğa gezileri; aralık ve mart ayları ise kış sporları için en elverişli zamandır.",
+    "ulasim_notu": "Erzurum il merkezine yaklaşık 53 kilometre uzaklıkta bulunan ilçeye D100 devlet karayolu, düzenli sefer yapan toplu taşıma araçları ve demiryolu hattı vasıtasıyla rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "Kop Dağı geçişinde yer alan şehitlik anıtını ziyaret ederken bölgenin yakın tarihine tanıklık eden savunma hatlarını inceleyebilir, köylerde asırlık tandır kültürünü gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kop Dağı",
+    "Kop Geçidi",
+    "Karasu Nehri Erzurum"
+  ]
+}

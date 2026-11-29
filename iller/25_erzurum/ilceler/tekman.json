@@ -1,0 +1,56 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Tekman",
+  "ilce_slug": "tekman",
+  "ilce_qid": "Q49109455",
+  "spot": "Bingöl Dağları'nın eteklerinde Aras Nehri'nin kaynak kollarına ev sahipliği yapan Tekman, yüksek irtifalı yaylaları ve sert coğrafyasıyla öne çıkar.",
+  "genel_bakis": "Erzurum'un güneyinde yer alan Tekman, Doğu Anadolu Bölgesi'nin en yüksek irtifalı ve sert iklimli yerleşimlerinden biridir. İlçenin kuzeyini Palandöken Dağları'nın güney yamaçları, güneyini ise Bingöl Dağları kuşatır. Aras Nehri'nin ana kollarından biri olan Tekman Çayı, ilçe toprakları boyunca derin vadiler açarak doğuya doğru ilerler. Bu akarsu ağı ve çevreleyen yüksek sıradağlar, ilçede yaylacılık ve geleneksel hayvancılık kültürünün asırlardır kesintisiz sürmesini sağlamıştır.\n\nİlçenin engebeli coğrafyasında yer alan derin vadiler, bozulmamış bozkır ekosistemleri ve volkanik kaya oluşumları, doğa yürüyüşleri ile kırsal gözlem rotaları için sakin bir zemin sunar. Tarih boyunca Erzurum ile Muş ve Bingöl havzaları arasındaki geçiş güzergâhında bulunan Tekman, sert kış şartlarına rağmen ilkbahar ve yaz aylarında canlanan zengin bitki örtüsü ve serin yaylalarıyla geleneksel yayla yaşamını kesintisiz yaşatmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bingöl Dağları ve Tekman Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güney sınırını çizen Bingöl Dağları silsilesi, geniş buzul gölleri, zengin flora çeşitliliği ve yaz aylarında geleneksel kıl çadırların kurulduğu yaylalarıyla önemli bir dağlık ekosistem oluşturur.",
+      "gorsel_arama_terimi": "Bingol Daglari Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aras Tekman Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bingöl Dağları'ndan doğup ilçe merkezinin yakınından geçen Tekman Çayı, oluşturduğu menderesler ve kanyon benzeri vadi tabanlarıyla ilçe coğrafyasının hidrolojik can damarıdır.",
+      "gorsel_arama_terimi": "Tekman Cayi Erzurum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tekman Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim kayalık bir tepe üzerinde yükselen kale kalıntıları, bölgedeki eski savunma ve gözetleme noktalarından biri olup çevredeki platoyu panoramik olarak izleme olanağı tanır.",
+      "gorsel_arama_terimi": "Tekman Erzurum manzarasi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tekman Yayla Balı",
+      "aciklama": "Bingöl Dağları eteklerindeki zengin çiçek florası ve endemik geven türleriyle beslenen arıların ürettiği, yoğun aromalı yüksek yayla balıdır."
+    },
+    {
+      "ad": "Civil Peyniri",
+      "aciklama": "Yörede yetiştirilen hayvanların sütünden elde edilen yağsız sütten yapılan, tel tel ayrılan geleneksel tescilli Erzurum peyniridir."
+    },
+    {
+      "ad": "Erzurum Ketesi",
+      "aciklama": "Tandırda veya fırında un, tereyağı ve kavrulmuş iç harçla kat kat hazırlanan geleneksel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sert kara iklimi nedeniyle yaylaların yeşerdiği ve ulaşımın en rahat sağlandığı temmuz ve ağustos ayları ziyaret için en uygun dönemdir.",
+    "ulasim_notu": "Erzurum kent merkezinden güneye ayrılan dağ yolu güzergâhı üzerinden karayoluyla yaklaşık 1,5 saatte ulaşılır; kış aylarında kar yağışı nedeniyle geçitlerde zincir gerekebilir.",
+    "kulturel_ipucu": "Yaz aylarında yaylalarda sürdürülen geleneksel koyun ve sığır yetiştiriciliği sırasında peynir ve süt ürünleri üretim aşamalarına tanıklık edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tekman Erzurum",
+    "Bingol Daglari yaylalari",
+    "Tekman Cayi vadisi"
+  ]
+}

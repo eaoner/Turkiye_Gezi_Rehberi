@@ -1,0 +1,71 @@
+{
+  "plaka": "25",
+  "il_adi": "Erzurum",
+  "ilce_adi": "Yakutiye",
+  "ilce_slug": "yakutiye",
+  "ilce_qid": "Q2577943",
+  "spot": "Erzurum'un tarihi kalbi Yakutiye, Selçuklu medreseleri, anıtsal kümbetleri ve heybetli kalesiyle Anadolu'nun kadim ilim ve kültür mirasını günümüze taşır.",
+  "genel_bakis": "Erzurum'un merkezini oluşturan Yakutiye, Doğu Anadolu Bölgesi'nin en köklü yerleşim ve kültür odaklarından biridir. Tarih boyunca İpek Yolu güzergâhında stratejik bir kavşak noktası niteliği taşıyan ilçe; Saltuklu, Anadolu Selçuklu, İlhanlı ve Osmanlı dönemlerinin seçkin taş işçiliğini barındırır. Şehrin simgesi haline gelmiş anıtsal yapılar, geniş meydanlar etrafında bir araya gelerek açık hava müzesi görünümünde bir tarihi doku sunar.\n\nİlçede geleneksel Erzurum mimarisine tanıklık eden taş yapılar, günümüzde de canlılığını koruyan çarşı kültürüyle bütünleşir. Oltu taşı işlemeciliğinin merkezi sayılan tarihi bedestenlerden asırlık medreselere kadar zengin bir kültürel gezi güzergâhı oluşturan Yakutiye, yöresel lezzetleri ve köklü kentsel kimliğiyle bölgenin en önemli kültür durağı konumundadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çifte Minareli Medrese",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyıl sonlarında Selçuklu sultanı I. Alâeddin Keykubad'ın kızı Hüdâvent Hatun tarafından yaptırılan şaheser, anıtsal taç kapısı, çini işlemeli minareleri ve revaklı avlusuyla Anadolu Selçuklu taş işçiliğinin doruk noktasını yansıtır.",
+      "gorsel_arama_terimi": "Çifte Minareli Medrese Erzurum",
+      "wikidata_qid": "Q12813134"
+    },
+    {
+      "ad": "Yakutiye Medresesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlhanlı Hükümdarı Sultan Olcaytu döneminde 1310 yılında Hoca Yakut Gazani tarafından inşa ettirilen medrese, kapalı avlulu planı, zengin geometrik ve bitkisel bezemeli taç kapısı ve kabartmalı minaresiyle öne çıkar. Günümüzde Türk-İslam Eserleri ve Etnografya Müzesi olarak hizmet verir.",
+      "gorsel_arama_terimi": "Yakutiye Medresesi Erzurum",
+      "wikidata_qid": "Q8047209"
+    },
+    {
+      "ad": "Erzurum Kalesi ve Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Roma döneminde iç kale olarak inşa edilen ve Saltuklular döneminde eklemelerle güçlendirilen kale, kente hâkim tepe üzerinde yükselir. Kale surları içerisindeki Tepsi Minare, Saltuklu döneminde gözetleme kulesi ve mescit minaresi olarak yapılmış, 19. yüzyılda saat eklenmesiyle Saat Kulesi işlevi kazanmıştır.",
+      "gorsel_arama_terimi": "Erzurum Kalesi Saat Kulesi",
+      "wikidata_qid": "Q6078330"
+    },
+    {
+      "ad": "Üç Kümbetler",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Anadolu'daki anıt mezar mimarisinin en özgün örneklerinden biri kabul edilen külliye, Saltuklu Devleti'nin kurucusu Emir Saltuk'a ait sekizgen gövdeli türbe ile 14. yüzyıla tarihlenen iki diğer kümbetti kapsar. Kesme taş işçiliği ve kabartma figürleriyle dikkat çeker.",
+      "gorsel_arama_terimi": "Üç Kümbetler Erzurum",
+      "wikidata_qid": "Q12812739"
+    },
+    {
+      "ad": "Rüstem Paşa Bedesteni",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Kanuni Sultan Süleyman'ın sadrazamı Rüstem Paşa tarafından 16. yüzyılda inşa ettirilen iki katlı tarihi han, kentin geleneksel ticaret merkezidir. Günümüzde Oltu taşı ustalarının atölye ve sergi dükkânlarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Rüstem Paşa Bedesteni Taşhan Erzurum",
+      "wikidata_qid": "Q7386762"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Cağ Kebabı",
+      "aciklama": "Özel baharatlar ve soğanla terbiye edilen kuzu etinin yatık şişe dizilerek odun ateşinde pişirilmesi ve cağ adı verilen küçük şişlerle kesilerek servis edilmesiyle hazırlanan tescilli lezzet."
+    },
+    {
+      "ad": "Kadayıf Dolması",
+      "aciklama": "Taze tel kadayıfın içerisine ceviz içi sarılarak rulo haline getirilmesi, yumurtaya bulanıp kızartıldıktan sonra soğuk şerbete atılmasıyla yapılan geleneksel tatlı."
+    },
+    {
+      "ad": "Erzurum Su Böreği",
+      "aciklama": "İnce açılmış hamur yufkalarının haşlanıp aralarına Erzurum civil peyniri ile maydanoz serpiştirilmesi ve tereyağı eşliğinde fırınlanmasıyla hazırlanan tepsi böreği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi yapıları ve açık alanları rahatça gezebilmek için mayıs ile ekim ayları arası en uygun dönemdir; kış ayları ise kar altındaki mimari dokuyu görmek isteyenler için elverişlidir.",
+    "ulasim_notu": "İlçe Erzurum şehir merkezinde yer aldığından havaalanı ve tren garından kalkan belediye otobüsleri veya minibüslerle doğrudan ulaşılabilir. Önemli tarihi duraklar birbirine yürüme mesafesindedir.",
+    "kulturel_ipucu": "Rüstem Paşa Bedesteni'nde yöreye özgü Oltu taşı işlemeciliğinin inceliklerini gözlemleyebilir, ustaların el işçiliği tespih ve takı üretim süreçlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Çifte Minareli Medrese Erzurum",
+    "Yakutiye Medresesi Erzurum",
+    "Erzurum Kalesi Saat Kulesi",
+    "Üç Kümbetler Erzurum"
+  ]
+}

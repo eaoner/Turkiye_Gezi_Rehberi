@@ -1,0 +1,51 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Doğanhisar",
+  "ilce_slug": "doganhisar",
+  "ilce_qid": "Q13574171",
+  "spot": "Sultan Dağları'nın doğu yamaçlarında kurulu Doğanhisar, zengin göletleri, mesire vadileri ve köklü el sanatları geleneğiyle öne çıkan bir dağ eteği yerleşimidir.",
+  "genel_bakis": "Doğanhisar, Konya'nın batısında, Sultan Dağları'nın eteklerinde vadiler boyunca uzanan dağlık ve ormanlık bir coğrafyada yer alır. Antik dönemden bu yana yerleşime sahne olan ilçe, Roma ve Bizans devirlerinde Meteorion adıyla anılmış, Selçuklu fethinin ardından Türkmen boylarının yerleştiği önemli bir zanaat ve tarım merkezi haline gelmiştir. Yüksek rakımı ve zengin yer altı su kaynakları sayesinde İç Anadolu bozkırının ortasında yeşil bir vaha karakteri taşır.\n\nİlçenin geleneksel üretim kültüründe çömlekçilik ve testi yapımı yüzyıllardır belirleyici bir rol üstlenmiştir. Dağ yamaçlarındaki yaylalar, Deştiğin ve Başköy gibi yerleşimlerin etrafındaki göletler ile meşe ve çam ormanları, doğa yürüyüşü ve açık hava keşifleri için elverişli güzergahlar sunar. Karasal iklim ile Akdeniz dağ kuşağı arasındaki geçiş hattında yer alan Doğanhisar, serin havası ve tarımsal dokusuyla dikkat çeker.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Deştiğin Göleti ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sultan Dağları eteklerinde çam ağaçlarıyla çevrili olan gölet havzası, yürüyüş parkurları ve temiz su kaynaklarıyla çevrelenmiş ferah bir dinlenme noktasıdır.",
+      "gorsel_arama_terimi": "Doğanhisar Deştiğin Göleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Doğanhisar Kent Meydanı ve Tarihi Çarşı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel mimari izlerini taşıyan dükkanların ve yerel zanaatkarların bulunduğu meydan, ilçenin ticari hafızasını ve günlük yaşam ritmini yansıtır.",
+      "gorsel_arama_terimi": "Doğanhisar meydan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılışık Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yüksek rakımlı ormanlık dokusu, soğuk su pınarları ve dağ manzaralarıyla bilinen alan, doğa gezileri ve manzara seyri için ideal bir duraktır.",
+      "gorsel_arama_terimi": "Doğanhisar Kızılışık yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Doğanhisar Testi Kebabı",
+      "aciklama": "Yörede üretilen toprak testilerin içine kuzu eti, sarımsak ve domates yerleştirilerek kor ateşte ağır ağır pişirilen geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Güpü Ekmeği",
+      "aciklama": "Geleneksel taş fırınlarda odun ateşinde pişirilen, kalın kabuklu ve uzun süre tazeliğini koruyan yöreye özgü bir ekmek çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ eteklerinde doğanın canlandığı ve havanın ferah olduğu mayıs ile ekim ayları arası ziyaret için en verimli dönemdir.",
+    "ulasim_notu": "Konya il merkezine yaklaşık 100 kilometre mesafede bulunan ilçeye Ilgın veya Beyşehir güzergahı üzerinden kara yoluyla ulaşılır.",
+    "kulturel_ipucu": "Yüzyıllık çömlekçilik geleneğini sürdüren yerel atölyelerde üretilen toprak güveç ve testileri inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Doğanhisar Konya",
+    "Doğanhisar Deştiğin Göleti"
+  ]
+}

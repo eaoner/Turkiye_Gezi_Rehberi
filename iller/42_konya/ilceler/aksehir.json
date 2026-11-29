@@ -1,0 +1,63 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Akşehir",
+  "ilce_slug": "aksehir",
+  "ilce_qid": "Q1958767",
+  "spot": "Sultan Dağları'nın eteklerinde Nasreddin Hoca mirası, köklü Selçuklu anıtları ve Millî Mücadele karargâhıyla yoğrulmuş kadim bir kültür kavşağı.",
+  "genel_bakis": "Sultan Dağları ile Akşehir Gölü havzası arasında uzanan Akşehir, Orta Anadolu'yu Ege ve Akdeniz'e bağlayan tarihî ticaret yollarının kilit noktalarından biridir. Helenistik ve Roma dönemlerindeki Philomelion yerleşiminin mirasını devralan kent, Selçuklu devrinde ilim ve tasavvuf merkezine dönüşmüştür. Mizah ve hikmet felsefesinin evrensel simgesi Nasreddin Hoca ile anılan ilçe; ulu camileri, medreseleri, türbeleri ve geleneksel sivil mimari dokusuyla zengin bir tarihî mirasa ev sahipliği yapar.\n\nİlçe aynı zamanda Kurtuluş Savaşı'nın dönüm noktalarından olan Büyük Taarruz hazırlıklarının yönetildiği Batı Cephesi Karargâhı'na ev sahipliği yaparak cumhuriyet tarihinde kritik bir rol üstlenmiştir. Yamaçlarından ovaya inen coğrafyası, kiraz bahçeleri, yerel dokuma kültürü ve asırlık kentsel dokusu Akşehir'i kültürel derinliği olan önemli bir gezi durağı haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Nasreddin Hoca Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Büyük halk bilgesi Nasreddin Hoca'nın ebedi istirahatgâhı olan türbe, karakteristik dilimli külahı ve tarihî sütunlarıyla ilçenin simgesidir.",
+      "gorsel_arama_terimi": "Nasreddin Hoca Türbesi Akşehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Batı Cephesi Karargâhı Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Büyük Taarruz planlarının hazırlandığı eski belediye binası, Kurtuluş Savaşı dönemine ait belge ve askerî eşyaların sergilendiği bir hafıza mekânıdır.",
+      "gorsel_arama_terimi": "Batı Cephesi Karargahı Müzesi Akşehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Taş Medrese (Sahip Ata Medresesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyıl Selçuklu veziri Sahip Ata Fahreddin Ali tarafından yaptırılan külliye, anıtsal taçkapısı ve taş işçiliğiyle Selçuklu mimarisinin seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Akşehir Taş Medrese",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Seyyid Mahmud Hayrani Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mevlânâ'nın çağdaşı ve dönemin önemli mutasavvıflarından Seyyid Mahmud Hayrani adına inşa edilmiş, ahşap işçiliği ve firuze çinileriyle bilinen tarihî türbe.",
+      "gorsel_arama_terimi": "Seyyid Mahmud Hayrani Türbesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akşehir Kirazı",
+      "aciklama": "Sultan Dağları'nın mikroklima etkisiyle yetişen, sert dokusu ve dengeli aromasıyla coğrafi işaret tesciline sahip iri taneli kiraz."
+    },
+    {
+      "ad": "Akşehir Peynirli Pidesi",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, yöreye özgü taze tuzsuz peynir ve incecik açılmış mayalı hamurla hazırlanan geleneksel lezzet."
+    },
+    {
+      "ad": "Akşehir Güveci",
+      "aciklama": "Toprak kaplarda dana veya kuzu eti ile domates, biber ve sarımsağın fırında ağır ateşte uzun süre pişirilmesiyle yapılan yöresel yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-haziran ayları kiraz bahçelerinin canlanması ve serin dağ havasıyla; eylül ve ekim ayları ise ılık sonbahar gezileri için en elverişli dönemdir.",
+    "ulasim_notu": "Konya ve Afyonkarahisar üzerinden geçen D300 kara yolu ile kolayca ulaşılabilir; ayrıca demir yolu hattı üzerinden bölgesel trenlerle erişim mümkündür.",
+    "kulturel_ipucu": "Tarihî sokaklarda yürürken geleneksel Akşehir evlerinin ahşap cumbalarını inceleyebilir, Nasreddin Hoca fıkralarının mekânsal izlerini takip edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Nasreddin Hoca Türbesi Akşehir",
+    "Akşehir Taş Medrese",
+    "Batı Cephesi Karargahı Akşehir"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "il_slug": "konya",
+  "il_qid": "Q81551",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Bozkırın Kalbinde Medeniyetlerin ve Bilgeliğin Başkenti",
+  "kapak_alt_baslik": "Neolitik çağın ilk izlerinden Selçuklu payitahtına uzanan kadim bir kültür mirası",
+  "kapak_gorsel_sorgulari": [
+    "Mevlana Museum Konya",
+    "Catalhoyuk excavation site",
+    "Esrefoglu Mosque Beysehir"
+  ],
+  "editoryal_giris": "Konya, Anadolu yarımadasının merkezinde binlerce yıllık yerleşim tarihine tanıklık eden, geniş bozkır platosu üzerine kurulu kadim bir medeniyet merkezidir. Çatalhöyük Neolitik Kenti ile insanlığın ilk planlı yerleşik köy düzenini, tarımsal üretimini ve toplumsal örgütlenmesini bugüne taşıyan coğrafya, tarih boyunca Hitit, Roma ve Bizans egemenliklerinin ardından Anadolu Selçuklu Devleti'nin başkenti konumuna yükselmiştir. Selçuklu mimarisinin anıtsal taş ve çini işçiliğiyle donatılan medreseleri, kervansarayları ve camileri, kentin kentsel silüetine belirgin bir karakter kazandırır.\n\nTasavvuf düşüncesinin öncülerinden Mevlâna Celâleddîn-i Rûmî'nin düşünsel mirası etrafında şekillenen kültürel doku, şehrin manevi ve felsefi kimliğini oluşturur. Beyşehir Gölü Havzası, Derebucak mağara sistemleri ve Meke Krater Gölü gibi jeolojik oluşumlar ise kentin doğal çeşitliliğini tanımlar. Bozkırın dinginliği ile zengin mimari mirası buluşturan Konya, Anadolu tarihinin sürekliliğini en yalın haliyle hissettiren odak noktalarından biridir.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Geniş İç Anadolu düzlüklerinde yer alan il, yarı kurak karasal iklim etkisi altındadır. Kışlar soğuk ve sert geçerken, yazlar sıcak ve kuraktır.",
+    "en_iyi_mevsim": "İlkbahar ayları (nisan-mayıs) ile sonbahar dönemi (eylül-ekim) ılıman sıcaklıklar sebebiyle bölgeyi gezmek için en uygun zamandır.",
+    "ulasim_mantigi": "Ankara, İstanbul ve Eskişehir'den yüksek hızlı tren bağlantısı mevcuttur. Havalimanı ve karayolu ağları ile tüm ilçelere kolaylıkla ulaşım sağlanır.",
+    "one_cikan_kimlik": [
+      "Selçuklu Başkenti",
+      "Çatalhöyük ve Neolitik Miras",
+      "Mevlevîlik Kültürü",
+      "Ahşap Direkli Camiler"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Şehir Merkezi ve Selçuklu Mirası",
+      "duraklar": [
+        "Mevlâna Müzesi ve Türbesi",
+        "Alaeddin Tepesi ve Camii",
+        "Karatay Medresesi",
+        "İnce Minareli Medrese"
+      ],
+      "aciklama": "Günün ilk bölümünde kentin simgesi Mevlâna Külliyesi incelenir. Ardından Selçuklu saray kalıntılarını barındıran Alaeddin Tepesi ve Camii ziyaret edilir. Çini Eserler Müzesi olarak hizmet veren Karatay Medresesi ile anıtsal taç kapısıyla ünlü İnce Minareli Medrese taş ve ahşap işçiliği detaylarıyla görülür."
+    },
+    {
+      "gun": 2,
+      "baslik": "Kadim Arkeoloji ve Tarihi Yerleşimler",
+      "duraklar": [
+        "Çatalhöyük Neolitik Kenti",
+        "Sille Tarihi Köyü",
+        "Aya Elenia Müzesi"
+      ],
+      "aciklama": "Sabah saatlerinde Çumra sınırlarında yer alan UNESCO Dünya Mirası Çatalhöyük kazı alanı ve kerpiç mimari örnekleri gezilir. Öğleden sonra Selçuklu ilçesindeki tarihi Sille köyüne geçilerek erken Hristiyanlık dönemine ait Aya Elenia Kilisesi ve geleneksel kaya oyma yapılar incelenir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Beyşehir Gölü ve Ahşap Hipostil Mimarisi",
+      "duraklar": [
+        "Beyşehir Eşrefoğlu Camii",
+        "Kubadabad Sarayı",
+        "Eflatunpınar Hitit Su Anıtı"
+      ],
+      "aciklama": "Beyşehir Gölü kıyısında yer alan ve UNESCO Dünya Mirası Listesi'nde bulunan ahşap sütunlu Eşrefoğlu Camii ziyaret edilir. Ardından Selçuklu hükümdarlık yerleşimi Kubadabad Sarayı kalıntıları ve Geç Hitit dönemine ait anıtsal Eflatunpınar Su Anıtı görülerek rota tamamlanır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Etliekmek",
+      "aciklama": "İnce açılmış mayasız hamur üzerine ince kıyılmış dana veya koyun eti, domates, biber ve baharat harcının yayılarak taş fırında gevrek şekilde pişirildiği geleneksel lezzet."
+    },
+    {
+      "ad": "Fırın Kebabı",
+      "aciklama": "Kuzu etinin kendi yağı ve suyuyla taş fırında bakır leğenler içinde uzun saatler boyunca ağır ateşte yumuşayana kadar pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Bamya Çorbası",
+      "aciklama": "İplere dizilerek kurutulmuş küçük çiçek bamyaların kuşbaşı kuzu eti, tereyağı ve limon suyuyla birlikte hafif ekşimsi tonda pişirildiği davet aşı."
+    },
+    {
+      "ad": "Tirit",
+      "aciklama": "Fırınlanmış bayat ekmek parçalarının et suyuyla ıslatılması, üzerine süzme yoğurt, ağır ateşte pişmiş et dilimleri, tereyağı ve sumak eklenerek sunulmasıyla oluşur."
+    },
+    {
+      "ad": "Sac Arası",
+      "aciklama": "İnce yufka arasına kaymak konularak iki sac arasında kor kömür üzerinde çevrilerek pişirilen ve üzerine ılık şerbet dökülen geleneksel tatlı."
+    }
+  ],
+  "editoryal_not": "Konya'nın geniş il sınırları nedeniyle Çatalhöyük ve Beyşehir gibi merkeze uzak noktaları planlarken özel araç veya yerel servislerin sefer düzenini dikkate almak, özellikle açık hava alanlarını öğle güneşinin etkisini yitirdiği saatlerde gezmek önerilir."
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Kulu",
+  "ilce_slug": "kulu",
+  "ilce_qid": "Q1948486",
+  "spot": "İç Anadolu bozkırının kuzey ucunda yer alan Kulu, zengin sulak alan ekosistemleri ve göçmen kuşların önemli duraklarıyla dikkat çeker.",
+  "genel_bakis": "Kulu, Konya il merkezinin kuzeydoğusunda, Ankara ve Aksaray sınırlarına komşu düz ve açık bozkır arazisinde konumlanır. Cihanbeyli Platosu üzerinde uzanan ilçe, tarih boyunca İç Anadolu kervan ve ticaret yollarının kesişim noktasında bulunmuştur. Bölge coğrafyası geniş tarım alanları, sığ gölleri ve kurak iklim kuşağına uyum sağlayan kendine özgü step bitki örtüsüyle şekillenir.\n\nİlçenin doğal mirasının temelini güneyindeki Tuz Gölü kıyıları ile önemli bir kuş cenneti olan Düden Gölü oluşturur. Flamingolar başta olmak üzere yüzlerce su kuşu türünün üreme ve mola sahası olan bu sulak alanlar, bozkırın ortasında biyolojik çeşitliliği barındırır. Tarımsal üretim ve zengin kırsal mutfak geleneği ilçe yaşamının ana eksenini meydana getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Düden Gölü ve Kuş Cenneti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kulu ilçe merkezinin hemen doğusunda yer alan kapalı ve sığ tektonik göl, flamingo kolonileri ve çok sayıda su kuşunun kuluçka alanıdır. Çevresindeki sazlıklar göç dönemlerinde kuş gözlemi için önemli bir sulak alan niteliği taşır.",
+      "gorsel_arama_terimi": "Düden Gölü Kulu",
+      "wikidata_qid": "Q23702581"
+    },
+    {
+      "ad": "Tuz Gölü Kulu Kıyıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye'nin ikinci büyük gölü olan Tuz Gölü'nün Kulu sınırlarında kalan batı kıyıları, geniş tuz düzlükleri ve uçsuz bucaksız beyaz ufuk çizgisiyle karakteristik bir bozkır manzarası sunar.",
+      "gorsel_arama_terimi": "Tuz Gölü Konya",
+      "wikidata_qid": "Q211728"
+    },
+    {
+      "ad": "Küçük Göl",
+      "kategori": "Doğal Alan",
+      "aciklama": "Düden Gölü'nün kuzeyinde yer alan ve tatlı su kaynaklarıyla beslenen bu küçük lagün alanı, mevsimsel olarak su kuşu türlerine barınma ve beslenme imkânı sağlar.",
+      "gorsel_arama_terimi": "Kulu Küçük Göl",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kulu Fırın Çöreği",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilen, mayalı hamurdan hazırlanan ve uzun süre tazeliğini koruyan geleneksel bir ekmek türüdür."
+    },
+    {
+      "ad": "Kulu Yufka Ekmeği ve Böreği",
+      "aciklama": "Bozkır un kültürüyle sac üzerinde incecik açılıp kurutulan yufkaların çökelek ve peynirle hazırlanıp pişirildiği yöresel börektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; özellikle göçmen kuşların gözlemlenebildiği mayıs ile eylül arası en elverişli zamandır.",
+    "ulasim_notu": "Ankara-Konya (D715) kara yolu üzerinde bulunan ilçeye Ankara ve Konya yönünden düzenli otobüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Düden Gölü çevresindeki sulak alanlarda hassas kuluçka dönemlerinde kuşları rahatsız etmemek için uzaktan gözlem yapılmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Düden Gölü Kulu",
+    "Tuz Gölü Konya",
+    "Kulu Konya"
+  ]
+}

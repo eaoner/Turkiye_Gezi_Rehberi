@@ -1,0 +1,52 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Halkapınar",
+  "ilce_slug": "halkapinar",
+  "ilce_qid": "Q3067447",
+  "spot": "Toros Dağları'nın kuzey eteklerinde bereketli su kaynakları ve binlerce yıllık Geç Hitit mirası İvriz Kaya Anıtı ile öne çıkan dingin bir coğrafya.",
+  "genel_bakis": "Halkapınar, Konya kapalı havzasının güneydoğu ucunda, Bolkar Dağları'nın kuzey yamaçlarına yaslanan dağlık ve vadilerle yarılmış bir yerleşimdir. İlçe toprakları, karstik kaynak sularının oluşturduğu İvriz Çayı vadisi boyunca uzanarak İç Anadolu bozkırının kurak iklimine karşın yeşil vaha görünümü sunar. Antik çağlardan itibaren Luvi ve Hitit topluluklarının kutsal saydığı su gözleri, bereket kültünün en somut anıtlarına ev sahipliği yapmıştır.\n\nİlçenin tarihsel çekirdeğini oluşturan İvriz ve çevresi, zengin meyve bahçeleri, ceviz ağaçları ve alabalık yetiştiriciliğine elverişli berrak sularıyla tanınır. Tarım ve hayvancılığa dayalı sakin köy yaşamı, geleneksel dokusunu koruyan taş ve kerpiç mimarili yerleşimlerle bütünleşir. Halkapınar, Anadolu'nun en erken tarım ve bereket kabartmalarını barındıran zengin arkeolojik mirasıyla doğa ve kültür meraklıları için özgün bir keşif durağıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İvriz Kaya Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Hitit dönemine (MÖ 8. yüzyıl) tarihlenen açık hava kaya kabartmasında Tuvana Kralı Varpalavas, bereket ve fırtına tanrısı Tarhunzas'a şükran sunarken tasvir edilir. Su kaynağının hemen yanı başında kayaya oyulmuş anıt, Anadolu'nun ilk tarım kabartmalarından biri kabul edilir.",
+      "gorsel_arama_terimi": "İvriz Kaya Anıtı",
+      "wikidata_qid": "Q1676159"
+    },
+    {
+      "ad": "İvriz Su Kaynağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bolkar Dağları'nın eteklerindeki karstik çatlaklardan fışkıran gür kaynak suları, İvriz Çayı'nı oluşturur. Asırlık çınar ağaçlarının gölgelediği vadi, çevresindeki yürüyüş patikaları ve berrak su yataklarıyla serin bir mola noktasıdır.",
+      "gorsel_arama_terimi": "İvriz Çayı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızlar Sarayı Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İvriz Kaya Anıtı'nın yukarısındaki dik kayalıklara oyulmuş Bizans dönemi kaya yerleşimidir. Manastır, şapel ve sığınma odalarından oluşan kompleks, vadinin savunma ve inziva amaçlı kullanımını belgeler.",
+      "gorsel_arama_terimi": "İvriz Kızlar Sarayı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Halkapınar Alabalığı",
+      "aciklama": "İvriz'in Bolkar Dağları'ndan gelen soğuk ve berrak kaynak sularında yetiştirilen alabalıklar, geleneksel toprak kaplarda veya ızgarada sade tereyağı ile pişirilir."
+    },
+    {
+      "ad": "Kuru Fasulye Yemeği",
+      "aciklama": "İlçenin yüksek rakımlı vadilerinde yetiştirilen ince kabuklu yerel fasulyeler, bakır tencerelerde ağır ateşte pişirilerek kendine has aromasıyla sofralara sunulur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arası, karların erimesiyle su debisinin yükseldiği ve vadi tabanının yeşillendiği en uygun dönemdir.",
+    "ulasim_notu": "Ereğli ilçe merkezine yaklaşık 17 kilometre mesafededir. Konya merkezden Ereğli karayolu üzerinden minibüs ve özel araçla rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "İvriz Kaya Anıtı'ndaki kral ve tanrı figürlerinin ellerinde tuttukları buğday başakları ile üzüm salkımları yörenin bin yıllık tarım hafızasını simgeler."
+  },
+  "gorsel_arama_terimleri": [
+    "İvriz Kaya Anıtı",
+    "İvriz Çayı",
+    "Halkapınar İvriz"
+  ]
+}

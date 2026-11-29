@@ -1,0 +1,51 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Yalıhüyük",
+  "ilce_slug": "yalihuyuk",
+  "ilce_qid": "Q2116467",
+  "spot": "Suğla Gölü havzasının kıyısında yer alan Yalıhüyük, sakin kırsal dokusu ve verimli tarım arazileriyle Konya'nın en küçük ilçelerindendir.",
+  "genel_bakis": "Yalıhüyük, Konya il merkezinin güneybatısında, Toros Dağları'nın kuzey etekleri ile Suğla Gölü çanağının buluştuğu verimli bir ovada konumlanır. Antik dönemlerden bu yana yerleşime sahne olan bölge, göl havzasının sunduğu tatlı su kaynakları ve alüvyal topraklar sayesinde tarım ve hayvancılıkla şekillenen köklü bir geçmişe sahiptir.\n\nİlçenin geleneksel mimarisini yansıtan taş ve kerpiç yapılar, geniş meyve bahçeleri ile çevrili huzurlu bir köy atmosferi sunar. Suğla havzasında mevsimsel olarak değişen sulak alan ekosistemi, göçmen kuşların geçiş dönemlerinde ilçeyi kırsal doğa gözlemi ve sakin yürüyüş rotaları için dingin bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Suğla Gölü Kıyı Şeridi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toros Dağları'ndan beslenen Suğla Gölü'nün Yalıhüyük kıyıları, sazlık alanları ve mevsimsel su hareketleriyle biyolojik çeşitliliğe ev sahipliği yapar. Kuş gözlemi ve kıyı yürüyüşleri için ideal bir açık alandır.",
+      "gorsel_arama_terimi": "Suğla Gölü Konya",
+      "wikidata_qid": "Q6577458"
+    },
+    {
+      "ad": "Yalıhüyük Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe merkezine yakın mesafede yer alan ve tarih öncesi dönemlerden beri yerleşim izleri barındıran arkeolojik yükseltidir. Bölgenin Neolitik ve Tunç Çağı geçmişine ışık tutan yüzey buluntularıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Yalıhüyük höyük Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göl Dağı ve Çevresi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yalıhüyük ile Suğla Ovası'na hâkim yüksek tepelerden oluşan bu yükselti, ilçe coğrafyasını ve havzayı panoramik açıdan izleme imkânı veren doğal yürüyüş güzergâhıdır.",
+      "gorsel_arama_terimi": "Suğla havzası Konya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Suğla Sazan Dolması",
+      "aciklama": "Suğla Gölü'nden çıkarılan tatlı su sazanlarının pirinç, baharat ve kuş üzümü harcıyla fırınlanmasıyla hazırlanan yöreye has bir yemektir."
+    },
+    {
+      "ad": "Yalıhüyük Tahinli Pidesi",
+      "aciklama": "Yöreye özgü taş değirmen tahini ile hazırlanan, odun fırınında pişirilen geleneksel tatlı hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, hem göl seviyesinin gözleme uygunluğu hem de ılıman hava şartları açısından en elverişli dönemdir.",
+    "ulasim_notu": "Konya il merkezine yaklaşık 120 kilometre mesafede olan ilçeye Seydişehir veya Bozkır karayolu üzerinden minibüs ve şahsi araçlarla ulaşılır.",
+    "kulturel_ipucu": "İlçe merkezindeki sokak dokusunu yürüyerek keşfederken geleneksel taş kuyu başları ve bahçe duvarlarındaki ahşap hatıl detaylarını inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Suğla Gölü Konya",
+    "Yalıhüyük Konya manzarası"
+  ]
+}

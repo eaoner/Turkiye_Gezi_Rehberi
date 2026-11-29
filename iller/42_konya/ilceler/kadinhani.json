@@ -1,0 +1,51 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Kadınhanı",
+  "ilce_slug": "kadinhani",
+  "ilce_qid": "Q2313597",
+  "spot": "Tarihi İpek Yolu güzergâhında yer alan Kadınhanı, Selçuklu mirası kervansarayı ve geleneksel fırıncılık kültürüyle öne çıkar.",
+  "genel_bakis": "Konya Ovası'nın batı eşiğinde kurulan Kadınhanı, tarih boyunca İç Anadolu'yu batıya bağlayan ana kervan yollarının kavşağında yer almıştır. Antik devirlerden beri iskân gören ilçe merkezi, Selçuklu döneminde inşa edilen abidevi kervansaray çevresinde gelişerek günümüzdeki kentsel kimliğini kazanmıştır. Tarıma dayalı iktisadi yapısı ve geleneksel İç Anadolu mimarisini yansıtan sokak dokusu, ilçeye sade bir bozkır karakteri kazandırmaktadır.\n\nİlçenin kültürel mirası, han ve zaviye yapılarından taşınan köklü bir vakıf geleneğine dayanır. Selçuklu taş işçiliğinin devşirme antik malzemeyle harmanlandığı tarihi yapılar, Kadınhanı'nın çok katmanlı geçmişini günümüze taşır. Verimli tahıl arazileriyle çevrili olan ilçe, geçmişten devraldığı fırıncılık ve hamur işi geleneklerini yerel gastronomi kültürünün merkezinde muhafaza etmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Raziye Hatun Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu döneminde 1223 yılında Raziye Devlet Hatun tarafından inşa ettirilen kervansaray, ilçeye adını veren anıtsal yapıdır. Kesme taş mimarisi ve devşirme taş malzeme kullanımıyla dikkat çeken kapalı kışlık han, İpek Yolu ticaret menzilinin önemli duraklarındandır.",
+      "gorsel_arama_terimi": "Raziye Hatun Kervansarayı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İbrahim Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde 18. yüzyıl başlarında inşa edilen cami, geleneksel ahşap direkli ve ahşap tavan işlemeli Osmanlı taşra cami mimarisinin nitelikli bir örneğini teşkil eder.",
+      "gorsel_arama_terimi": "Kadınhanı İbrahim Paşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tekke Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karamanoğulları döneminde 15. yüzyılda zaviye olarak tesis edilen yapı, haziresindeki tarihi mezar taşları ve dönem mimarisini yansıtan sade plan şemasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Kadınhanı Tekke Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kadınhanı Tahinli Pidesi",
+      "aciklama": "Mayalı hamurun bol yerel tahin ve tercihe göre ceviz ile harmanlanıp taş fırınlarda nar gibi kızartılmasıyla hazırlanan coğrafi işaret tescilli geleneksel pide."
+    },
+    {
+      "ad": "Kadınhanı Kömbesi",
+      "aciklama": "Geleneksel fırınlarda özel hamur katları ve süt kaymağı ile pişirilen, yörenin en kadim hamur işi lezzetlerinden biri."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Karasal iklimin yumuşadığı ve bozkır coğrafyasının rahatça gezilebildiği mayıs-haziran ile eylül-ekim ayları uygundur.",
+    "ulasim_notu": "Konya-Afyonkarahisar (D300) karayolu üzerinde bulunan ilçeye Konya merkez otogarından düzenli kalkan minibüslerle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki tarihi kervansarayın taş duvarlarındaki antik Roma ve Bizans dönemi devşirme yazıt bloklarını yakından inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kadınhanı Raziye Hatun Kervansarayı",
+    "Kadınhanı Taşhan"
+  ]
+}

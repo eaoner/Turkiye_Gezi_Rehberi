@@ -1,0 +1,51 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Ahırlı",
+  "ilce_slug": "ahirli",
+  "ilce_qid": "Q389815",
+  "spot": "Toros Dağları'nın kuzey yamaçlarında yer alan Ahırlı, Bartlı Yaylası, tarihi su kaynakları ve geleneksel yaylacılık kültürüyle öne çıkan sakin bir yerleşimdir.",
+  "genel_bakis": "Konya il merkezinin güneybatısında, Suğla Gölü havzası ile Toros Dağları arasında uzanan Ahırlı, zengin yayla kültürü ve geleneksel kırsal yaşam dokusuyla bilinir. Engebeli coğrafi yapısı nedeniyle tarih boyunca yaylacılık ve küçükbaş hayvancılık temel geçim kaynağı olmuş, Bozkır ve Seydişehir ile olan coğrafi yakınlığı yerel kültürel mirası zenginleştirmiştir.\n\nİlçe sınırları içerisinde yer alan yüksek rakımlı düzlükler, doğal su kaynakları ve tarihi çeşmeler bölgenin özgün karakterini oluşturur. Yaz aylarında serin havasıyla öne çıkan yaylalar ve geleneksel köy mimarisine ait taş yapılar, kırsal yaşamın izlerini günümüze aktarmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bartlı Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toros Dağları eteklerinde geniş çayırları ve soğuk su kaynaklarıyla bilinen yayla, ilçenin geleneksel yaylacılık kültürünün merkezidir.",
+      "gorsel_arama_terimi": "Bartlı Yaylası Ahırlı Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ahırlı Tarihi Merkez Çeşmesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan kesme taş mimarili geleneksel çeşme, asırlardır bölgenin doğal kaynak suyunu çevreye ulaştırmaktadır.",
+      "gorsel_arama_terimi": "Ahırlı tarihi meydan çeşmesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aliçerçi Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Doğal flora çeşitliliği ve ormanlık alanlara komşu konumuyla yörenin önemli doğal dinlenme ve yürüyüş alanlarından biridir.",
+      "gorsel_arama_terimi": "Aliçerçi yaylası Ahırlı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ahırlı Yayla Çorbası",
+      "aciklama": "Yöreye özgü süzme yoğurt, buğday yarması ve dağ nanesiyle hazırlanan ferahlatıcı geleneksel bir çorbadır."
+    },
+    {
+      "ad": "Kavurmalı Bulgur Pilavı",
+      "aciklama": "Yerel yayla hayvanlarının etiyle yapılan kavurmanın iri taneli köy bulguru ile harmanlandığı doyurucu bir yöre yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, yaylaların iklimi ve doğa yürüyüşleri için en uygun zamandır.",
+    "ulasim_notu": "Konya merkezinden Seydişehir ve Bozkır güzergâhı üzerinden karayolu ile ulaşım sağlanmaktadır.",
+    "kulturel_ipucu": "Yaz aylarında yaylacılık geleneklerini ve el dokuma kilim motiflerini yerinde incelemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Ahırlı Bartlı Yaylası",
+    "Konya Ahırlı manzarası"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Yunak",
+  "ilce_slug": "yunak",
+  "ilce_qid": "Q2901077",
+  "spot": "İç Anadolu düzlükleri ile dağlık eşikler arasında uzanan Yunak, kaya mezarları, tarihi camileri ve tarımsal kültürüyle öne çıkan sakin bir yerleşimdir.",
+  "genel_bakis": "Yunak, Konya il merkezinin kuzeybatısında, Afyonkarahisar ve Ankara sınırlarına komşu geniş bir coğrafyada konumlanır. Turgut Dağları'nın etekleri ile Cihanbeyli Platosu'nun batı uzantılarını buluşturan ilçe, tarih boyunca Frigler, Romalılar ve Bizanslılar tarafından iskân edilmiş köklü bir geçmişe sahiptir. Bölgedeki sarp kayalıklara oyulmuş mezarlar ve yerleşim izleri, antik dönemdeki stratejik yerleşim dokusunu yansıtır.\n\nSelçuklu ve Osmanlı devirlerinde kervan güzergâhları ve yayla yerleşimleriyle gelişimini sürdüren Yunak, günümüzde tarım ve hayvancılığa dayalı sakin kırsal yaşamını korur. Çarşı Camii gibi geleneksel taş yapıları, çevre köylerdeki kaya oyma sığınakları ve bozkır vadileri, ilçeyi İç Anadolu'nun özgün kültürel mirasını gözlemlemek isteyenler için keşfe değer bir rota haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yunak Çarşı Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan yapı, kesme taş işçiliği ve ahşap tavan süslemeleriyle bölgenin geleneksel taş mimarisini yansıtan en önemli anıtsal ibadet mekânıdır.",
+      "gorsel_arama_terimi": "Yunak Çarşı Camii Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Turgut Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Yunak sınırları içerisindeki Turgut mevkiinde dik kireçtaşı kayalıklarına oyulmuş olan mezar odaları ve nişler, Roma ve Bizans devirlerine ait kaya mimarisi örnekleridir.",
+      "gorsel_arama_terimi": "Yunak Turgut kaya mezarları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mursaloğlu Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe ovasında yükselen höyük alanı, yüzey araştırmalarında tespit edilen Tunç Çağı ve Demir Çağı seramik buluntularıyla bölgenin kadim iskân geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Yunak höyük Konya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yunak tirit yemeği",
+      "aciklama": "Kurutulmuş veya bayat tandır ekmeklerinin üzerine kuzu eti suyu, haşlanmış kuşbaşı et, yoğurt ve eritilmiş tereyağı dökülerek hazırlanan geleneksel bir tirit çeşididir."
+    },
+    {
+      "ad": "Topalak çorbası",
+      "aciklama": "İnce bulgur ve unun yoğrulup misket boyutunda yuvarlanmasıyla yapılan, nohut ve salçalı et suyuyla pişirilen doyurucu bir yöre aşıdır."
+    },
+    {
+      "ad": "Saç arası",
+      "aciklama": "İnce açılmış yufkaların kaymak ile buluşturulup sac üzerinde pişirilmesi ve şerbetle tatlandırılmasıyla sunulan köklü bir hamur tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, karasal iklimin hüküm sürdüğü bozkır coğrafyasında rahat bir gezi için en uygun dönemdir.",
+    "ulasim_notu": "Konya ve Akşehir yönünden kara yolu ile ulaşım sağlanır; çevre köylerdeki tarihi kalıntılara özel araçla gidilmesi önerilir.",
+    "kulturel_ipucu": "İlçe merkezinde kurulan haftalık pazar, yöresel unlu mamulleri ve kırsal zanaat kültürünü yakından tanımak adına iyi bir fırsattır."
+  },
+  "gorsel_arama_terimleri": [
+    "Yunak Konya",
+    "Turgut kaya mezarları Yunak",
+    "Yunak Çarşı Camii"
+  ]
+}

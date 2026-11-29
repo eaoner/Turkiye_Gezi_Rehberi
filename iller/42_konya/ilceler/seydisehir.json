@@ -1,0 +1,60 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Seydişehir",
+  "ilce_slug": "seydisehir",
+  "ilce_qid": "Q2192534",
+  "spot": "Toros Dağları'nın kuzey eteklerinde karstik mağaraları, tarihi kervan yolları ve köklü Selçuklu mirasıyla öne çıkan kadim ilçe.",
+  "genel_bakis": "Seydişehir, Konya Kapalı Havzası ile Akdeniz Bölgesi'ni birbirine bağlayan dağ geçitlerinin eşiğinde, Küpe Dağı eteklerinde kurulmuştur. Tarihsel kökleri Eşrefoğulları ve Selçuklu dönemlerine uzanan yerleşim, adını Horasan erenlerinden Seyyid Harun Veli'den almaktadır. İlçe, hem zengin karstik yer altı morfolojisi hem de İç Anadolu ile Akdeniz arasındaki doğal kervan ve göç güzergâhı olmasıyla stratejik bir konuma sahiptir.\n\nİlçenin coğrafi karakterini belirleyen Toros kireçtaşı formasyonları, bölgede derin vadiler, kanyonlar ve yer altı nehir sistemleri meydana getirmiştir. Seyyid Harun Veli Camii ve Türbesi gibi anıtsal kültürel yapılar ilçenin manevi omurgasını oluştururken, Tınaztepe ve çevresindeki doğal oluşumlar doğa ve jeoloji meraklıları için geniş keşif sahaları sunmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Seyyid Harun Veli Camii ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "14. yüzyılın başlarında Seyyid Harun Veli tarafından inşa ettirilen külliye, ahşap direkli Selçuklu ve Beylikler mimarisinin özelliklerini taşır. Yanındaki türbe ve hazire, ilçenin kuruluş dönemine ait kitabeleri ve taş işçiliğini barındırır.",
+      "gorsel_arama_terimi": "Seyyid Harun Veli Camii Seydişehir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tınaztepe Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toros Dağları'nın karstik yapısında gelişen ve kilometrelerce uzanan mağara sistemi; dev sarkıtları, dikitleri, traverten basamakları ve yer altı gölleriyle Akdeniz ile İç Anadolu arasındaki en önemli yer altı oluşumlarındandır.",
+      "gorsel_arama_terimi": "Tınaztepe Mağarası Seydişehir",
+      "wikidata_qid": "Q12812297"
+    },
+    {
+      "ad": "Kuğulu Park Tabiat Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Küpe Dağı eteklerindeki gür karstik su kaynaklarının beslediği doğal göletler, ulu kavak ve çınar ağaçları ile çevreleyen sulak alan ekosistemi, ilçenin en belirgin doğal dinlenme sahasıdır.",
+      "gorsel_arama_terimi": "Seydişehir Kuğulu Park",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Vasada Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Seydişehir'in kuzeydoğusundaki Bostandere mevkisinde yer alan Roma dönemi yerleşimidir. Kazılarda ortaya çıkarılan amfitiyatro kalıntıları, mozaikler ve antik kitabeler bölgenin Roma devrindeki idari ve ticari önemini yansıtır.",
+      "gorsel_arama_terimi": "Vasada Antik Kenti Seydişehir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Seydişehir Kebabı",
+      "aciklama": "Taş fırınlarda odun ateşinde uzun süre pişirilen kuzu etinin tırnak pide üzerinde servis edilmesiyle hazırlanan geleneksel fırın kebabı çeşididir."
+    },
+    {
+      "ad": "Seydişehir Leblebisi",
+      "aciklama": "Özel tavalarda odun ateşinde çifte kavrularak hazırlanan ve çıtırlığıyla bilinen tarihi leblebi çeşidi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-ekim ayları arası mağara gezileri, kanyon yürüyüşleri ve yayla rotaları için en uygun hava koşullarını sunar.",
+    "ulasim_notu": "Konya-Antalya karayolu (D695) üzerinde bulunan ilçeye Konya merkezden ve çevre illerden düzenli otobüs seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "Seyyid Harun Veli Külliyesi ziyaretinde yerel taş işçiliği örnekleri ve haziredeki tarihi mezar taşları dikkatle incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tınaztepe Mağarası Seydişehir",
+    "Seyyid Harun Veli Camii",
+    "Seydişehir Kuğulu Park",
+    "Vasada Antik Kenti"
+  ]
+}

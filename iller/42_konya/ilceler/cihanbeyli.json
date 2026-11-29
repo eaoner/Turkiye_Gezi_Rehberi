@@ -1,0 +1,52 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Cihanbeyli",
+  "ilce_slug": "cihanbeyli",
+  "ilce_qid": "Q10452864",
+  "spot": "Tuz Gölü ve Bolluk Gölü kıyılarındaki uçsuz bucaksız bozkır coğrafyası, zengin sulak alan ekosistemi ve kadim kervan rotaları.",
+  "genel_bakis": "Cihanbeyli, İç Anadolu Bölgesi'nin geniş düzlükleri üzerinde, Tuz Gölü havzasının batı yakasında konumlanan köklü bir yerleşim merkezidir. İlçe toprakları; bembeyaz tuz kabuklarıyla kaplı göl kıyıları, kapalı havza sulak alanları ve dalgalı bozkır arazileriyle kendine özgü bir jeolojik yapı sergiler. Tarih boyunca doğu ile batıyı birbirine bağlayan tarihi kervan güzergahlarının kavşağında yer alan ilçe, Selçuklu devrinden itibaren ticari ve stratejik önemini korumuştur.\n\nBölge coğrafyası, başta flamingolar olmak üzere çok sayıda göçmen kuş türüne ev sahipliği yapan Tuz Gölü ve Bolluk Gölü gibi biyolojik çeşitlilik açısından kritik sulak alanlarla çevrilidir. Geniş tarım arazileri, tuz çıkarma havzaları ve kırsal mimari dokusuyla öne çıkan Cihanbeyli, İç Anadolu bozkırının yalın dinginliğini ve göl ekosisteminin zengin doğal yaşamını gözlemlemek isteyenler için etkileyici bir keşif rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tuz Gölü Cihanbeyli Kıyıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye'nin ikinci büyük gölü olan Tuz Gölü'nün batı sahil şeridini oluşturan alan, yaz aylarında bembeyaz kristal tuz tabakasıyla kaplanır. Gün batımı saatlerinde yansıyan ışık kırılmaları ve göçmen kuş kolonileriyle dikkat çeken sahil bandı, bozkırın en çarpıcı doğal peyzajlarından birini oluşturur.",
+      "gorsel_arama_terimi": "Tuz Golu flamingo",
+      "wikidata_qid": "Q179858"
+    },
+    {
+      "ad": "Bolluk Gölü Sulak Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Cihanbeyli havzasında yer alan acı ve sodalı su yapısına sahip göl, nesli tehlike altındaki kuş türlerinin kuluçka ve beslenme sahasıdır. Çevresindeki tuzcul bozkır bitki örtüsü ve flamingo sürüleri sayesinde uluslararası ölçekte önemli bir sulak alan ekosistemi niteliği taşır.",
+      "gorsel_arama_terimi": "Bolluk Golu Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tersakan Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tuz Gölü havzasının güneybatısında uzanan mevsimlik göl aynası ve bataklık sahası, kılıçgaga ve angıt gibi sukuşları için mola noktasıdır. Su çekilme dönemlerinde ortaya çıkan tuz kabukları ve kıyı deltası zengin bir yaban hayatı çeşitliliği barındırır.",
+      "gorsel_arama_terimi": "Tersakan Golu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bozkır Tandır Ekmeği",
+      "aciklama": "Geleneksel toprak tandırlarda un, su ve ekşi maya ile yoğrulan sert buğday hamurunun meşe odunu közünde yavaşça pişirilmesiyle hazırlanan dayanıklı yöre ekmeğidir."
+    },
+    {
+      "ad": "Cihanbeyli Tiridi",
+      "aciklama": "Tandırda kurutulmuş ekmek parçalarının et suyuyla ıslatılarak üzerine haşlanmış kuzu eti, çırpılmış sarımsaklı süzme yoğurt ve kızdırılmış tereyağı dökülerek servis edilen klasik yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Sulak alanlardaki su seviyesinin dengede olduğu ve göçmen kuş popülasyonlarının izlenebildiği nisan, mayıs veya eylül ayları tavsiye edilir.",
+    "ulasim_notu": "Konya merkezden D715 Ankara-Konya karayolu takip edilerek kuzey yönünde yaklaşık 100 kilometrelik bölünmüş yol ile ilçeye ulaşım sağlanır.",
+    "kulturel_ipucu": "Tuz Gölü ve çevresindeki sulak alan tabanlarının yumuşak çamurlu ve kristalize tuz yapısı nedeniyle uygun tabanlı arazi ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tuz Golu",
+    "Bolluk Golu",
+    "Tersakan Golu"
+  ]
+}

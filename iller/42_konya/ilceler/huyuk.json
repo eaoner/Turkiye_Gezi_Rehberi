@@ -1,0 +1,52 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Hüyük",
+  "ilce_slug": "huyuk",
+  "ilce_qid": "Q49104560",
+  "spot": "Beyşehir Gölü havzasında yükselen kerpiç mimarisi, sanatçı yerleşkesi ve verimli çilek bahçeleriyle Hüyük, göl çevresinin özgün kültür rotalarından biridir.",
+  "genel_bakis": "Hüyük, Beyşehir Gölü'nün kuzeybatı kıyı kuşağında, Sultan Dağları ile Anamas eteklerinin kesişim noktasında yer alır. Tarih boyunca Hititlerden Roma ve Selçuklu dönemlerine uzanan kadim bir yerleşim dokusuna sahip olan ilçe, son yıllarda yerel kerpiç işçiliğini çağdaş sanatla buluşturan Sonsuz Şükran Köyü ile öne çıkmıştır. İlçenin verimli alüvyonlu topraklarında yürütülen geleneksel tarım, özellikle coğrafi işaretli Hüyük çileği üretimiyle bölgenin iktisadi ve kültürel ritmini şekillendirir.\n\nİlçe genelinde göl ekosisteminin yarattığı ılıman iklim koşulları hissedilir. Kıreli ve Çavuş gibi köklü yerleşimler, Selçuklu devrinden kalan taş ve ahşap işçilikli yapı kalıntılarıyla geçmişe tanıklık eder. Beyşehir Gölü Millî Parkı'nın kuzey kıyı şeridini kuşatan sazlıklar, kuş gözlemciliği ve doğa yürüyüşleri için zengin bir peyzaj sunarken, yörenin kerpiç mimari geleneği sürdürülebilir yaşam kültürünün somut bir örneği olarak varlığını korur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sonsuz Şükran Köyü",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Çavuş Mahallesi'nde sanatçılar ve akademisyenler tarafından kerpiç, taş ve ahşap kullanılarak inşa edilen tematik kültür köyüdür. Geleneksel Orta Anadolu sivil mimarisini yaşatan atölyeleri ve sokak dokusuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Sonsuz Şükran Köyü Çavuş Hüyük",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çavuş Cami",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bölgenin Selçuklu ve Beylikler devri mimari mirasını yansıtan tarihi ibadethane, ahşap hatıl detayları ve geleneksel taş işçiliğiyle Hüyük'ün köklü geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Hüyük Çavuş Köyü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Beyşehir Gölü Hüyük Kıyı Kuşağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Beyşehir Gölü'nün kuzey kıyılarında uzanan sulak alan ekosistemi; sazlık adacıkları, göçmen su kuşlarının uğrak noktaları ve Anamas Dağları silüetiyle göl kıyısı peyzajı oluşturur.",
+      "gorsel_arama_terimi": "Beyşehir Gölü Hüyük kıyısı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hüyük Çileği",
+      "aciklama": "Yüksek rakım, verimli toprak yapısı ve mikroklimal göl havası sayesinde kendine has yoğun aromaya ve parlak kırmızı renge kavuşan coğrafi işaret tescilli çilek çeşididir."
+    },
+    {
+      "ad": "Göveçli Bulgur Pilavı",
+      "aciklama": "Hüyük köylerinde geleneksel toprak kaplarda et suyu, yerel nohut ve tereyağı eşliğinde fırınlanarak ağır ateşte demlendirilen yöresel pilav."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı; özellikle çilek hasadının yapıldığı haziran ve temmuz ayları kültürel açıdan en hareketli dönemdir.",
+    "ulasim_notu": "Konya merkezden D330 kara yoluyla Beyşehir üzerinden veya Ilgın-Hüyük güzergahından asfalt bağlantı yollarıyla ilçeye kara yolu ile ulaşılır.",
+    "kulturel_ipucu": "Sonsuz Şükran Köyü'nde kerpiç mimarinin iç mekan iklimlendirme avantajlarını gözlemleyebilir, yerel tarım bahçelerindeki hasat dönemini takip edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Sonsuz Şükran Köyü Hüyük",
+    "Hüyük Beyşehir Gölü",
+    "Hüyük Çavuş Mahallesi"
+  ]
+}

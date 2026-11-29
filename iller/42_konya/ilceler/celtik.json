@@ -1,0 +1,52 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Çeltik",
+  "ilce_slug": "celtik",
+  "ilce_qid": "Q49110461",
+  "spot": "Konya'nın en kuzeybatı ucunda yer alan Çeltik, geniş tarım arazileri, köklü höyük yerleşimleri ve sakin bozkır coğrafyasıyla İç Anadolu'nun kırsal mirasını temsil eder.",
+  "genel_bakis": "Konya il merkezine yaklaşık 220 kilometre uzaklıkta bulunan Çeltik, kentin en kuzeybatı ucunda, Ankara ve Eskişehir sınırlarının kesiştiği noktada yer alır. Geniş bozkır düzlükleri üzerine kurulu ilçe, tarih boyunca İpek Yolu güzergâhı ve çevresindeki verimli topraklar nedeniyle yerleşime sahne olmuştur. İlçe merkezinde ve çevre köylerde yer alan antik höyükler, bölgenin Tunç Çağı ve Roma dönemlerinden itibaren kesintisiz iskân edildiğini ortaya koymaktadır.\n\nGünümüzde temel geçim kaynağı tarım ve hayvancılık olan Çeltik, tahıl ve şeker pancarı üretimiyle öne çıkar. Düz coğrafyası, geniş gökyüzü manzaraları ve geleneksel köy mimarisine ait kerpiç dokularıyla ilçe, İç Anadolu'nun karakteristik kırsal yaşam kültürünü ve dinginliğini muhafaza etmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gökpınar Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Çeltik sınırları içerisindeki Gökpınar mevkiinde yer alan höyük, yüzey buluntularıyla İlk Tunç Çağı, Demir Çağı ve Roma dönemlerine kadar uzanan tabakaları barındıran önemli bir arkeolojik alandır.",
+      "gorsel_arama_terimi": "Çeltik Konya höyük",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Honam Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Bölgenin zengin tarih öncesi geçmişini yansıtan yerleşimlerden biri olan Honam Höyüğü, antik dönem kervan ve göç yolları üzerindeki konumuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Konya Çeltik arkeolojik höyük",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İshakuşağı Yerleşimi ve Kırsal Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Bölgeye özgü geleneksel kerpiç mimari izleri ve geniş tarım arazileriyle çevrili yerleşim, Çeltik'in yüzyıllardır süregelen kırsal yaşam biçimini gözler önüne serer.",
+      "gorsel_arama_terimi": "Çeltik İshakuşağı Konya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çeltik Arabaşı Çorbası",
+      "aciklama": "Kış aylarında tavuk veya av eti suyuyla hazırlanan acılı çorba ve beraberinde çiğnenmeden yutulan özel kıvamlı hamuruyla servis edilen köklü geleneksel tat."
+    },
+    {
+      "ad": "Bozkır Sac Böreği",
+      "aciklama": "İnce açılmış yufka içerisine yöre peynirleri veya kavrulmuş kıyma konularak odun ateşindeki sac üzerinde pişirilen, tereyağı ile yağlanan hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve erken sonbahar ayları, bozkır ikliminin aşırı sıcak ve sert soğuklarından uzak bir gezi için en uygun dönemdir.",
+    "ulasim_notu": "İlçeye Konya merkezden veya Yunak üzerinden karayolu ile ulaşım sağlanır. Ankara ve Eskişehir kara yolu bağlantıları da erişim imkânı sunar.",
+    "kulturel_ipucu": "İlçe genelinde sürdürülen imece usulü kış hazırlıkları ve yöresel düğün gelenekleri İç Anadolu'nun köklü folklorik yapısını yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Konya Çeltik ovası",
+    "Gökpınar Höyüğü Çeltik",
+    "Çeltik Konya bozkır manzarası"
+  ]
+}

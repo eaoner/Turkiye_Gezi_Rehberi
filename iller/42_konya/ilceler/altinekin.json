@@ -1,0 +1,51 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Altınekin",
+  "ilce_slug": "altinekin",
+  "ilce_qid": "Q49100563",
+  "spot": "Konya Ovası'nın kuzeyinde uzanan Altınekin, Selçuklu mirası Zıvarık Hanı, köklü camileri ve zengin bozkır tarım kültürüyle dikkat çeken sakin bir İç Anadolu ilçesidir.",
+  "genel_bakis": "Eski adıyla Zıvarık olarak bilinen Altınekin, Konya Ovası'nın kuzeydoğu kesiminde, tarımsal üretimin kalbinde yer alır. Tarih boyunca İpek Yolu güzergâhında önemli bir kervan menzili olan ilçe, Selçuklu devrinden kalan anıtsal kervansarayı ve asırlık camileriyle tarihi kimliğini korumaktadır. Düz ve geniş bozkır platosuna yayılan yerleşim dokusu, İç Anadolu'nun karakteristik kırsal mimarisini yansıtır.\n\nİlçenin bereketli topraklarında buğday, arpa, ayçiçeği ve şeker pancarı tarımı geleneksel yöntemlerle sürdürülürken, yerel yaşam biçimi yüzyıllardır süregelen ova geleneklerini muhafaza etmektedir. Altınekin, kervan yollarının izlerini taşıyan mimari mirası, kendine özgü düğün ve imece adetleri ile bozkırın sükûnetini arayan gezginlere sade ve özgün bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zıvarık Hanı (Altınekin Kervansarayı)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Konya-Aksaray kervan yolu üzerinde Selçuklu döneminde inşa edilmiş olan yapı, kesme taş mimarisi ve tonozlu kapalı mekanıyla Anadolu kervansaray mimarisinin tipik özelliklerini sergiler.",
+      "gorsel_arama_terimi": "Zıvarık Hanı Altınekin Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Altınekin Merkez Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve geçmişten günümüze ibadete açık olan cami, geleneksel ahşap tavan işçiliği ve taş duvar örgüsüyle yörenin mimari mirasını yansıtır.",
+      "gorsel_arama_terimi": "Altınekin Ulu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ölmez Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "Altınekin sınırları içinde yer alan ve Tunç Çağı ile Demir Çağı'na tarihlenen yerleşim izleri barındıran höyük, Konya Ovası'nın erken dönem iskân tarihine ışık tutar.",
+      "gorsel_arama_terimi": "Ölmez Höyük Konya Altınekin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Konya Etliekmeği",
+      "aciklama": "İnce açılmış mayasız hamur üzerine kıyma, domates, biber ve baharat harcının yayılarak taş fırında odun ateşinde pişirildiği tescilli lezzet."
+    },
+    {
+      "ad": "Ova Çullaması",
+      "aciklama": "Bölgede yetişen buğday unu, tereyağı ve kavurma etle hazırlanan, geçmişten günümüze düğün ve hasat sofralarında ikram edilen geleneksel hamur yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bozkır ikliminin yumuşak olduğu dönemde ziyaret için en elverişli zamandır.",
+    "ulasim_notu": "Konya il merkezine yaklaşık 65 kilometre mesafede bulunan ilçeye Konya-Ankara karayolu üzerinden minibüs ve özel araçla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Yörede hasat döneminde düzenlenen imece faaliyetleri ve geleneksel köy odası sohbetleri yerel kültürel dokuyu yakından tanıma fırsatı sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Zıvarık Hanı Altınekin",
+    "Altınekin bozkır ovası"
+  ]
+}

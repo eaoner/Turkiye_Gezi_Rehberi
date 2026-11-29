@@ -1,0 +1,59 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Derebucak",
+  "ilce_slug": "derebucak",
+  "ilce_qid": "Q2671048",
+  "spot": "Batı Toroslar ile Beyşehir havzası arasında yükselen Derebucak, karstik mağara sistemleri, kanyon vadileri ve sedir ormanlarıyla şekillenen dağlık coğrafyasıyla öne çıkar.",
+  "genel_bakis": "Konya'nın güneybatı sınırında yer alan Derebucak, Akdeniz Bölgesi ile İç Anadolu Bölgesi arasındaki geçiş kuşağında konumlanır. Batı Toroslar'ın eteklerinde uzanan engebeli arazi yapısı, kireç taşı formasyonları ve yoğun karstik erimelerle zengin bir yeraltı hidrolojisi barındırır. İlçe toprakları geniş sedir, göknar ve karaçam ormanlarıyla kaplı olup orman köyleri ile plato yaylaları geleneksel yaylacılık kültürünü yaşatır.\n\nİlçe sınırları içindeki Çamlık Mağaraları sistemi, Türkiye'nin önemli karstik yeraltı drenaj ağlarından birini oluşturur. Körükini ve Suluin gibi mağaralar arasından geçen Uzunsu Deresi, derin vadiler ve kanyonlar oyarak bölgeye özgü dağlık peyzajı biçimlendirmiştir. Hem doğa yürüyüşü ve mağara araştırmaları hem de Toroslar'ın asırlık yayla dokusunu incelemek isteyenler için sakin ve özgün bir rota niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Derebucak Çamlık Mağaraları Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Batı Toroslar'ın karstik yapısında gelişen ve çok sayıda mağara, düden ile kanyonu kapsayan koruma alanıdır. Balatini, Körükini ve Suluin mağaraları sistemin ana kollarıdır.",
+      "gorsel_arama_terimi": "Derebucak Çamlık Mağaraları",
+      "wikidata_qid": "Q115918738"
+    },
+    {
+      "ad": "Körükini Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Uzunsu Deresi'nin yeraltına girdiği noktada oluşan mağara, devasa girişi ve içerisindeki su akışıyla karstik hidrolojinin dikkat çekici örneklerindendir.",
+      "gorsel_arama_terimi": "Körükini Mağarası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Balatini Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Farklı seviyelerdeki galerileri, sarkıt ve dikit oluşumlarıyla Çamlık sisteminin önemli yeraltı oluşumları arasında yer alır.",
+      "gorsel_arama_terimi": "Balatini Mağarası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Suluin Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Körükini Mağarası'ndan çıkan yeraltı suyunun devamında yer alan ve Değirmen Vadisi'ne açılan etkileyici bir karstik çıkış ağzıdır.",
+      "gorsel_arama_terimi": "Suluin Mağarası Derebucak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Toros Yayla Çöreği",
+      "aciklama": "Dağ köylerinde taş fırınlarda veya sac üzerinde mayalı hamurla pişirilen, tereyağı ile tatlandırılan geleneksel ekmek türüdür."
+    },
+    {
+      "ad": "Topalak Çorbası",
+      "aciklama": "İnce bulgur, un ve baharat karışımından yuvarlanan küçük köftelerin nohut ve et suyu ile kaynatılmasıyla hazırlanan doyurucu bir yöre çorbasıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem; mağara çevreleri ve yayla rotalarında doğa yürüyüşü için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "Konya il merkezine yaklaşık 140 kilometre uzaklıktadır. Beyşehir-Seydişehir karayolu üzerinden güneye ayrılan il yolu ile ulaşım sağlanır.",
+    "kulturel_ipucu": "Mağara çevrelerinde zemin kaygan ve su akışı değişken olduğundan sağlam tabanlı doğa yürüyüşü ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Derebucak Çamlık Mağaraları",
+    "Körükini Mağarası Derebucak",
+    "Balatini Mağarası Konya"
+  ]
+}

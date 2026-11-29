@@ -1,0 +1,64 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Karatay",
+  "ilce_slug": "karatay",
+  "ilce_qid": "Q13741536",
+  "spot": "Mevlâna Celâleddîn-i Rûmî'nin dergâhı, Selçuklu çini sanatı ve tarihî kervansaray rotalarıyla Konya'nın köklü manevi ve kültürel merkezidir.",
+  "genel_bakis": "Karatay, Anadolu Selçuklu Devleti'nin başkentliğini yapmış kadim Konya kent merkezinin doğu ve güney kesimini kapsayan, tarih boyunca ilim ve tasavvuf merkezi niteliğini korumuş bir yerleşimdir. Hz. Mevlâna'nın türbesinin yer aldığı külliye başta olmak üzere Selçuklu, Karamanoğulları ve Osmanlı dönemlerine ait çok sayıda cami, medrese, kervansaray ve türbeye ev sahipliği yapar. Düz bir ova coğrafyasına kurulan ilçe, hem tarihî çekirdeği hem de İpek Yolu üzerindeki menzil duraklarıyla zengin bir mimari mirası barındırır.\n\nİlçe genelinde Selçuklu taş işçiliği, ahşap oymacılığı ve özellikle çini mozaik geleneği önemli bir yer tutar. Zazadin Hanı gibi menzil yapıları ticaret tarihini aydınlatırken, Mevlâna Müzesi ve çevresindeki bedesten dokusu yüzyıllar boyunca süregelen çarşı kültürünü canlı tutmaktadır. Karatay, tarihî kentsel kimliğinin yanı sıra etliekmek ve fırın kebabı gibi Konya mutfak mirasının da geleneksel merkezlerinden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mevlâna Müzesi ve Dergâhı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Mevlevî dergâhı olarak kullanılan ve yeşil kubbesiyle tanınan tarihî külliye; Mevlâna Türbesi, derviş hücreleri, semahane ve Selçuklu devri el yazmaları koleksiyonunu bünyesinde barındırır.",
+      "gorsel_arama_terimi": "Mevlana Museum Konya",
+      "wikidata_qid": "Q11882195"
+    },
+    {
+      "ad": "Karatay Medresesi (Çini Eserler Müzesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1251 yılında Selçuklu Emiri Celaleddin Karatay tarafından yaptırılan medrese, anıtsal mermer taçkapısı ve kubbesindeki firuze ile lacivert çini mozaik süslemeleriyle ünlüdür.",
+      "gorsel_arama_terimi": "Karatay Madrasah Konya",
+      "wikidata_qid": "Q850325"
+    },
+    {
+      "ad": "Zazadin Hanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "13. yüzyılda Selçuklu veziri Sadeddin Köpek tarafından inşa ettirilen kervansaray, hem yazlık avlusu hem kapalı kışlık holüyle İpek Yolu üzerindeki en büyük menzil duraklarındandır.",
+      "gorsel_arama_terimi": "Zazadin Han",
+      "wikidata_qid": "Q2107127"
+    },
+    {
+      "ad": "Şems-i Tebrizî Camii ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mevlâna'nın fikir dünyasında derin izler bırakan Şems-i Tebrizî adına inşa edilen yapı, mescit ve türbe bölümlerinden oluşan manevi öneme sahip bir Selçuklu dönemi ziyaretgâhıdır.",
+      "gorsel_arama_terimi": "Sems-i Tebrizi Mosque",
+      "wikidata_qid": "Q6078656"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Etliekmek",
+      "aciklama": "İnce açılmış mayasız hamur üzerine ince kıyılmış dana eti, domates, biber ve maydanoz harcı serilerek odun ateşinde pişirilen Konya klasiği."
+    },
+    {
+      "ad": "Fırın Kebabı",
+      "aciklama": "Kuzu etinin taş fırında kendi yağıyla saatlerce ağır ağır pişirilmesiyle hazırlanan ve bakır tabakta pide üzerinde sunulan yöresel lezzet."
+    },
+    {
+      "ad": "Bamya Çorbası",
+      "aciklama": "Kurutulmuş çiçek bamyaların kuşbaşı kuzu eti ve limonlu et suyuyla ağır ateşte pişirilmesiyle yapılan geleneksel ziyafet çorbası."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, İç Anadolu'nun ılıman hava şartlarında yürüyerek keşfetmek için en elverişli dönemdir.",
+    "ulasim_notu": "Konya YHT Garı ve şehirlerarası otogardan tramvay veya belediye otobüsleriyle ilçe merkezindeki Mevlâna Meydanı'na doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Mevlâna Müzesi ve tarihî türbeleri ziyaret ederken ibadethane kurallarına ve sessizlik esasına dikkat edilmesi geleneksel bir nezaket gereğidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mevlana Museum Konya",
+    "Karatay Madrasah Konya",
+    "Zazadin Han",
+    "Sems-i Tebrizi Mosque"
+  ]
+}

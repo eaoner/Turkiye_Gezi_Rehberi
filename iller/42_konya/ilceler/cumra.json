@@ -1,0 +1,51 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Çumra",
+  "ilce_slug": "cumra",
+  "ilce_qid": "Q49110504",
+  "spot": "Konya Ovası'nın verimli topraklarında yer alan Çumra, Neolitik Çağ'ın en önemli yerleşimlerinden Çatalhöyük'e ev sahipliği yapar.",
+  "genel_bakis": "Konya Kapalı Havzası'nın güney kesiminde konumlanan Çumra, tarımsal üretimi ve köklü yerleşim tarihiyle öne çıkan bir ovadır. İlçe, insanlık tarihinin avcı-toplayıcı düzenden yerleşik hayata geçişine, ilk tarım ve şehircilik denemelerine tanıklık eden zengin arkeolojik mirasıyla tanınır. Verimli tarım arazileri, tarih boyunca bölgeyi önemli bir iskân sahası kılmıştır.\n\nİlçenin simgesi durumundaki Çatalhöyük Neolitik Kenti, kerpiç mimarisi, duvar resimleri ve toplumsal düzeni yansıtan buluntularıyla dünya ölçeğinde bir değer taşır. Çumra; geniş buğday ve şeker pancarı tarlaları, geleneksel ova kültürü ve insanlık tarihinin temel yapı taşlarını barındıran arkeolojik merkezleriyle İç Anadolu'nun dikkat çeken noktaları arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çatalhöyük Neolitik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "MÖ 7400 yıllarına uzanan yerleşim katmanlarıyla UNESCO Dünya Mirası Listesi'nde yer alan höyük, bitişik nizam kerpiç evleri ve damdan giriş mimarisiyle Neolitik dönemin kentsel düzenini sergiler.",
+      "gorsel_arama_terimi": "Catalhoyuk",
+      "wikidata_qid": "Q179743"
+    },
+    {
+      "ad": "Çatalhöyük Karşılama Merkezi ve Tanıtım Alanı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Ören yeri girişinde bulunan merkez; kazı buluntularının canlandırmalarını, Neolitik ev replikalarını ve yerleşimin gündelik hayatını aydınlatan bilgilendirme panolarını barındırır.",
+      "gorsel_arama_terimi": "Catalhoyuk museum",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sırçalı Höyük",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çumra ovasında yer alan ve ilk Tunç Çağı'ndan Demir Çağı'na kadar uzanan kültürel tabakaları barındıran arkeolojik tepe, bölgenin kesintisiz yerleşim tarihine ışık tutar.",
+      "gorsel_arama_terimi": "Cumra Konya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çumra Kavurması",
+      "aciklama": "Ova meralarında beslenen koyun ve dana etlerinin kendi yağında ağır ateşte pişirilmesiyle hazırlanan yöreye özgü geleneksel et yemeği."
+    },
+    {
+      "ad": "Sıkma",
+      "aciklama": "Sacda pişirilen ince yufka ekmeğinin içine kuru çökelek veya ovma peyniri ile tereyağı konularak sarılan pratik hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava kazı alanı yürüyüşleri için aşırı sıcakların ve don olaylarının yaşanmadığı nisan, mayıs veya eylül, ekim ayları en uygun zamandır.",
+    "ulasim_notu": "Konya il merkezine yaklaşık 45 kilometre mesafede bulunan ilçeye kara yolu ve banliyö tren seferleriyle düzenli olarak ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Çatalhöyük ziyareti sırasında Neolitik dönem ev modelini incelemek, o dönemdeki gündelik yaşamın mekânsal detaylarını anlamayı kolaylaştırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Catalhoyuk",
+    "Catalhoyuk excavation"
+  ]
+}

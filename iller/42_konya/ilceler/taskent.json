@@ -1,0 +1,52 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Taşkent",
+  "ilce_slug": "taskent",
+  "ilce_qid": "Q49109446",
+  "spot": "Toros Dağları'nın dik yamaçlarına kurulu Taşkent, derin kanyonları, gürleyen şelaleleri ve taş mimarisiyle kadim bir yayla yerleşimidir.",
+  "genel_bakis": "Konya'nın en güney ucunda, Akdeniz Bölgesi sınırındaki Orta Toroslar üzerinde konumlanan Taşkent, sarp dağ kütleleri ve derin vadilerle çevrili engebeli bir coğrafyaya sahiptir. Tarih boyunca Pirlerkondu adıyla anılan yerleşim, dik yamaçlara basamaklar halinde inşa edilen geleneksel taş ve ahşap hatıllı evleriyle özgün bir kentsel doku sunar. Yüksek rakımı ve Akdeniz geçiş iklimi sayesinde zengin bir bitki örtüsüne, sedir ve ardıç ormanlarına ev sahipliği yapar.\n\nİlçe toprakları, Göksu Nehri'nin kollarınca yarılan derin kanyonlar ve yüksekten dökülen doğal su kaynakları açısından oldukça zengindir. Başta Çetmi Şelalesi ve çevresindeki yaylalar olmak üzere doğa yürüyüşü rotalarıyla öne çıkan Taşkent, el değmemiş topoğrafyası ve asırlık meyve bahçeleriyle İç Anadolu bozkırından Akdeniz dağ kuşağına geçişin en belirgin tabiat alanlarından birini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çetmi Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Taşkent'in Çetmi Mahallesi yakınlarında yer alan şelale, gür su kaynaklarının kayalık yamaçlardan vadi tabanına döküldüğü etkileyici bir doğal alandır. Çevresindeki zengin bitki örtüsü ve yürüyüş patikalarıyla bölgenin önemli uğrak noktalarındandır.",
+      "gorsel_arama_terimi": "Çetmi Şelalesi Taşkent Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Taşkent Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Eski adıyla Pirlerkondu yerleşiminde, dik yamaçlara teraslar şeklinde sıralanan geleneksel sivil mimari örnekleridir. Taş temel üzerine ahşap hatıllı ve kerpiç dolgulu olarak inşa edilen yapılar, bölgenin kadim yerleşim kültürünü yansıtır.",
+      "gorsel_arama_terimi": "Taşkent Konya tarihi evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Avşar Barajı Çevresi ve Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Toros dağ silsilesi arasında vadi tabanını kaplayan baraj gölü ve çevresindeki dik kanyon yamaçları, zengin su kuşu varlığı ve dağ manzaraları eşliğinde doğa gözlemi imkanı sunar.",
+      "gorsel_arama_terimi": "Taşkent Avşar Barajı Konya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Taşkent Elması",
+      "aciklama": "Toros Dağları'nın temiz havası, sert yayla iklimi ve zengin toprak yapısında yetişen, ince kabuğu ve aromatik lezzetiyle bilinen yöresel meyvedir."
+    },
+    {
+      "ad": "Toros Yayla Balı",
+      "aciklama": "Yüksek rakımlı yaylalarda yetişen kekik, geven ve zengin kır çiçeklerinin nektarından üretilen saf ve yoğun aromalı süzme çiçek balıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ ikliminin yumuşadığı, şelalelerin coşkun aktığı ve yaylaların yeşerdiği mayıs ve eylül ayları arasındaki dönem gezi için en elverişli zamandır.",
+    "ulasim_notu": "Konya il merkezine yaklaşık 135 kilometre uzaklıktadır. Hadim güzergahı üzerinden Toros geçitlerini aşan virajlı dağ yollarıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Eski adı Pirlerkondu olan ilçenin dik sokaklarında yürüyüş yaparken geleneksel taş teras mimarisini ve dik yamaç bahçeciliğini yakından inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Taşkent Çetmi Şelalesi Konya",
+    "Taşkent Konya genel görünüm",
+    "Taşkent Pirlerkondu tarihi evler"
+  ]
+}

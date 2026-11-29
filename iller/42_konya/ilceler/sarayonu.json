@@ -1,0 +1,52 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Sarayönü",
+  "ilce_slug": "sarayonu",
+  "ilce_qid": "Q2073541",
+  "spot": "Konya Ovası'nın kuzeyinde yer alan Sarayönü, Roma ve Bizans devirlerine uzanan kadim yeraltı şehirleri, zengin höyükleri ve bozkır tarım geleneğiyle öne çıkan sakin bir yerleşimdir.",
+  "genel_bakis": "Konya kent merkezinin yaklaşık elli kilometre kuzeybatısında uzanan Sarayönü, geniş tarım arazileri ve köklü yerleşim tarihiyle İç Anadolu'nun karakteristik duraklarından biridir. İlçe toprakları Neolitik çağlardan itibaren kesintisiz iskân görmüş, Antik Çağ'da ve Doğu Roma döneminde stratejik bir ikmal ve savunma hattı işlevi üstlenmiştir. Bölgenin yumuşak tüf kayalık tabakası, ilk Hristiyanlık dönemlerinde sığınma ve barınma amaçlı çok katlı yeraltı yerleşimlerinin oyulmasına olanak tanımıştır.\n\nGünümüzde geleneksel tahıl üretimi ve bozkır kültürüyle anılan ilçe, Ladik Mahallesi civarında tespit edilen arkeolojik kalıntılar, mermer ocakları ve Roma su yolları izleriyle tarihi derinliğini hissettirir. Sarayönü Yeraltı Şehri başta olmak üzere koruma altına alınan galeriler, kentin tarımsal kimliğinin ardında saklanan mimari mirası gün yüzüne çıkarmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sarayönü Yeraltı Şehri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve tüf kayalıklara oyulan yeraltı kenti; sarnıçlar, yaşam odaları, havalandırma bacaları ve gizli bağlantı koridorlarıyla erken dönem savunma ve sığınma mimarisini gözler önüne serer.",
+      "gorsel_arama_terimi": "Sarayonu Yeralti Sehri Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ladik (Laodicea Combusta) Antik Kenti Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "Roma ve Bizans dönemlerinde önemli bir madencilik ve konaklama merkezi olan Laodicea Combusta'dan günümüze ulaşan kitabeli mermer bloklar, sütun kaideleri ve antik su yolu izleri açık havada incelenebilmektedir.",
+      "gorsel_arama_terimi": "Laodicea Combusta Konya Ladik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Konuklar Tarım İşletmesi ve Koruluğu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş bozkır dokusu içerisinde asırlık ağaç varlığı, düzenli tarım arazileri ve kuş gözlemine imkân veren gölet çevresiyle ilçenin dinlenme ve nefes alma duraklarından biridir.",
+      "gorsel_arama_terimi": "Konuklar Sarayonu Konya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sarayönü Tahinli Pidesi",
+      "aciklama": "Mayalı hamurun bol yerli susam tahini ve tereyağıyla harmanlanıp taş fırınlarda nar gibi pişirilmesiyle yapılan geleneksel bir fırın lezzetidir."
+    },
+    {
+      "ad": "Sarayönü Etli Sac Böreği",
+      "aciklama": "İnce açılan yufkaların içine yöresel baharatlar ve kıyma harcı konularak odun ateşindeki sac üzerinde çevrilerek pişirilen hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Bozkır karasal ikliminin yumuşadığı ve doğanın canlandığı nisan ile haziran başı arasındaki ilkbahar ayları seyahat için en elverişli dönemdir.",
+    "ulasim_notu": "Konya il merkezine yaklaşık 50 kilometre mesafede bulunan ilçeye Konya-Afyonkarahisar karayolu üzerinden minibüs veya özel araçla ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Halı ve kilim dokumacılığı geçmişi bulunan ilçede geleneksel motiflerin hikâyelerini ve yerel bozkır ağıtlarını mahalle sakinlerinden dinlemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Sarayonu Yeralti Sehri Konya",
+    "Laodicea Combusta Konya Ladik",
+    "Sarayonu Konya Cami"
+  ]
+}

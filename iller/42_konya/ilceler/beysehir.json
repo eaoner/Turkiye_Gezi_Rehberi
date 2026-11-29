@@ -1,0 +1,60 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Beyşehir",
+  "ilce_slug": "beysehir",
+  "ilce_qid": "Q1958793",
+  "spot": "Türkiye'nin en büyük tatlı su gölü kıyısında yükselen Eşrefoğlu Camii'nin anıtsal ahşap mimarisi, Kubadabad Sarayı kalıntıları ve Hitit mirası Eflatunpınar ile zenginleşen tarihi göl kenti.",
+  "genel_bakis": "Beyşehir, Akdeniz ile İç Anadolu geçiş kuşağında, adını taşıyan geniş göl havzasının doğu yakasında konumlanan köklü bir yerleşim merkezidir. Hititlerden Anadolu Selçuklularına ve Eşrefoğulları Beyliği'ne uzanan derin tarihi, coğrafyanın sunduğu bereketli su kaynakları ve stratejik geçit yollarıyla şekillenmiştir. Kent dokusunun merkezinde yer alan göl, adaları ve sulak alan ekosistemiyle ilçenin iklimsel ve kültürel kimliğini doğrudan belirler.\n\nİlçe, Anadolu ahşap hipostil cami mimarisinin en yetkin temsilcilerinden biri olan Eşrefoğlu Camii ve çevresindeki külliye yapılarıyla öne çıkar. Kıyı hattı boyunca uzanan Kubadabad Sarayı kalıntıları, Hitit taş işçiliğinin nadide örneği Eflatunpınar Su Anıtı ve göl ekosistemini koruyan millî park alanı, Beyşehir'i tarih ile doğanın bütünleştiği özgün bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Eşrefoğlu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Anadolu ahşap direkli cami mimarisinin en anıtsal örneği kabul edilen yapı, Selçuklu taş ve ahşap işçiliğinin zirvesini yansıtır. Sedir sütunları, kündekari minberi ve firuze çinili mihrabıyla UNESCO Dünya Mirası Listesi'nde yer alır.",
+      "gorsel_arama_terimi": "Eşrefoğlu Camii Beyşehir",
+      "wikidata_qid": "Q1134017"
+    },
+    {
+      "ad": "Beyşehir Gölü Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye'nin en büyük tatlı su gölü olan alan, irili ufaklı adaları, sazlıkları ve zengin su kuşu popülasyonuyla öne çıkar. Gün batımı manzarası ve kıyı bitki örtüsüyle doğal yaşam havzası oluşturur.",
+      "gorsel_arama_terimi": "Beyşehir Gölü",
+      "wikidata_qid": "Q853282"
+    },
+    {
+      "ad": "Eflatunpınar Hitit Su Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Hitit dönemine tarihlenen anıtsal taş kabartmalar, doğal su kaynağının çıktığı havuzun kenarına inşa edilmiştir. Tanrı ve tanrıça figürleri ile fırtına ve yeraltı su kültünü simgeleyen özgün kabartma kompozisyonu barındırır.",
+      "gorsel_arama_terimi": "Eflatunpınar Hitit Su Anıtı",
+      "wikidata_qid": "Q1301077"
+    },
+    {
+      "ad": "Kubadabad Sarayı Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gölün güneybatı kıyısında I. Alâeddin Keykubad tarafından inşa ettirilen Selçuklu av köşkü ve saray kompleksi kalıntılarıdır. Döneme ait figürlü duvar çinilerinin ve anıtsal köşk temellerinin bulunduğu önemli bir arkeolojik alandır.",
+      "gorsel_arama_terimi": "Kubadabad Sarayı",
+      "wikidata_qid": "Q3656360"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Beyşehir Tarhanası",
+      "aciklama": "Buğday yarması, süzme yoğurt ve nane ile yoğrulup güneşte kurutulan, ardından çorba olarak pişirilen geleneksel kışlık lezzet."
+    },
+    {
+      "ad": "Göl Levrek Dolması",
+      "aciklama": "Beyşehir Gölü'nden avlanan tatlı su levreğinin baharatlı pirinç harcıyla fırında pişirilmesiyle hazırlanan yöresel balık yemeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Göl çevresindeki doğa gezileri ve tarihi anıtların incelenmesi için ilkbahar sonu ile sonbahar ortası arası en uygun dönemdir.",
+    "ulasim_notu": "Konya il merkezine yaklaşık 90 kilometre mesafede bulunan ilçeye D330 karayolu üzerinden karayoluyla doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Eşrefoğlu Camii ziyaretinde ahşap tavan kirişleri ve kündekari işçilikli kapı detaylarının dikkatle incelenmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Eşrefoğlu Camii Beyşehir",
+    "Beyşehir Gölü",
+    "Eflatunpınar Hitit Su Anıtı",
+    "Kubadabad Sarayı"
+  ]
+}

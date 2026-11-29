@@ -1,0 +1,64 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Karapınar",
+  "ilce_slug": "karapinar",
+  "ilce_qid": "Q2140670",
+  "spot": "Volkanik maar gölleri, kumul tepeleri ve Osmanlı menzil külliyesiyle İç Anadolu'nun en çarpıcı jeolojik ve tarihi miras merkezlerinden biri.",
+  "genel_bakis": "Karapınar, Konya Kapalı Havzası'nın doğusunda volkanik kökenli yer şekilleri, obruk alanları ve rüzgâr erozyonuyla şekillenmiş kumullarıyla kendine özgü bir jeolojik peyzaj sunar. Meke Maar Gölü ve Acıgöl gibi volkanik patlama kraterleri, jeomorfolojik açıdan dünyanın sayılı jeosit alanları arasında yer alır. Karapınar çölleşme önleme sahası ise bozkır ekolojisinde rüzgâr erozyonuna karşı yürütülen en kapsamlı ağaçlandırma ve çevre koruma çalışmalarının simgesidir.\n\nİlçe, tarih boyunca İpek Yolu ve hac güzergâhı üzerinde stratejik bir menzil noktası işlevi görmüştür. II. Selim tarafından Mimar Sinan'a inşa ettirilen Sultan Selim Külliyesi; camisi, kervansarayı ve imaretiyle Osmanlı klasik devir mimarisinin ovadaki anıtsal mührüdür. Verimli tarım havzası ve yerel hayvancılık kültürü, Karapınar'ın mutfak geleneklerine ve sosyal yaşamına zengin bir derinlik kazandırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Meke Krater Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Birincil volkanik patlama kraterinin içinde yükselen ikinci bir cüruf konisi ve etrafındaki su çanağıyla oluşan çift katmanlı bir maar oluşumudur. Türkiye'nin tescilli jeolojik anıtlarından biridir.",
+      "gorsel_arama_terimi": "Meke Gölü Karapınar",
+      "wikidata_qid": "Q2168598"
+    },
+    {
+      "ad": "Acıgöl",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karapınar ilçe merkezinin kuzeydoğusunda yer alan, sülfat ve mineraller bakımından zengin derin bir volkanik maar gölüdür. Dik krater yamaçları ve halka biçimindeki yapısıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Acıgöl Karapınar",
+      "wikidata_qid": "Q4828114"
+    },
+    {
+      "ad": "Sultan Selim Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şehzade Selim (II. Selim) adına Mimar Sinan tarafından tasarlanan menzil külliyesidir. Kesme taş camisi, kubbeli kervansarayı, imareti ve hamamıyla menzil yerleşiminin merkezini oluşturur.",
+      "gorsel_arama_terimi": "Sultan Selim Külliyesi Karapınar",
+      "wikidata_qid": "Q6078696"
+    },
+    {
+      "ad": "Çıralı Obruğu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yeraltı kalker tabakalarının karstik erimesi sonucu meydana gelen dairesel bir çöküntü gölüdür. Dik kaya duvarları ve derin göl tabanıyla obruk platosunun tipik jeomorfolojisini sergiler.",
+      "gorsel_arama_terimi": "Çıralı Obruğu Karapınar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Etliekmek",
+      "aciklama": "İnce açılmış mayasız hamur üzerine bıçakarası kuzu eti, domates, biber ve maydanoz harcı serilerek odun ateşinde pişirilen geleneksel fırın lezzeti."
+    },
+    {
+      "ad": "Fırın Kebabı",
+      "aciklama": "Kuzu etinin yalnızca kendi yağı ve kaya tuzu ile bakır leğenlerde taş fırında uzun saatler pişirilmesiyle hazırlanan yumuşak et yemeği."
+    },
+    {
+      "ad": "Bamya Çorbası",
+      "aciklama": "Kurutulmuş çiçek bamyaların kuşbaşı kuzu eti ve limon suyu eşliğinde kısık ateşte kaynatılmasıyla pişirilen ekşili ziyafet çorbası."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, bozkır sıcaklarının ve kış ayazının yumuşadığı en elverişli gözlem dönemidir.",
+    "ulasim_notu": "Konya-Adana karayolu (D330) üzerinde yer alır; il merkezinden düzenli kara yolu seferleriyle ve çevre yollarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Maar gölleri ve karstik obrukların çevresindeki jeosit alanlarında yürürken zemin stabilitesine ve rüzgâr hareketlerine özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Meke Gölü",
+    "Acıgöl Karapınar",
+    "Sultan Selim Camii Karapınar",
+    "Karapınar kumulları"
+  ]
+}

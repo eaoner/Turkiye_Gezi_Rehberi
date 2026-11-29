@@ -1,0 +1,63 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Hadim",
+  "ilce_slug": "hadim",
+  "ilce_qid": "Q349498",
+  "spot": "Toros Dağları'nın sarp vadilerinde yer alan Hadim, Yerköprü Şelalesi'nin traverten oluşumları ve köklü ilim mirasıyla öne çıkar.",
+  "genel_bakis": "Hadim, Konya Havzası'nın güneyinde, Orta Toroslar'ın engebeli ve kayalık coğrafyasında kurulmuş dağlık bir ilçedir. Göksu Nehri ve kollarının derince yardığı kanyonlar, kireç taşı platoları ile Akdeniz geçiş ikliminin harmanlandığı verimli vadi tabanları ilçenin karakteristik peyzajını meydana getirir. Yüksek rakımı ve sarp dağ yamaçları, tarih boyunca bölgeye doğal bir savunma imkânı sunmuş ve özgün yerel mimarinin korunmasına zemin hazırlamıştır.\n\nİlçe, 18. yüzyılda yaşamış ünlü İslam bilgini Ebû Saîd Muhammed Hâdimî'nin kurduğu medrese ve ilim geleneğiyle Anadolu'nun önemli düşünce duraklarından biri haline gelmiştir. Dik yamaçlara teraslar halinde kurulan taş evler, geniş kiraz ve ceviz bahçeleri ile nehir tabanındaki traverten oluşumları Hadim'in coğrafi ve beşeri dokusunu tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yerköprü Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Göksu Nehri vadisinde doğal bir kireç taşı tünelinin üzerinde oluşan şelale, zengin kanyon florası ve traverten basamakları üzerinden akan berrak sularıyla bölgenin öne çıkan jeolojik anıtlarındandır.",
+      "gorsel_arama_terimi": "Yerköprü Şelalesi Hadim",
+      "wikidata_qid": "Q6074213"
+    },
+    {
+      "ad": "Hadimi Türbesi ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminin tanınmış bilginlerinden Hadimi Hazretleri'nin kabrini barındıran külliye, geleneksel taş işçiliği ve dönemin medrese kültürünü yansıtan dingin yapısıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Hadimi Türbesi Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Göksu Kanyonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Toros Dağları boyunca uzanan derin kanyon yarıntısı, sarp kireç taşı duvarları, dik patikaları ve vadi tabanındaki vaha görünümüyle dağcılık ve doğa yürüyüşü rotaları sunar.",
+      "gorsel_arama_terimi": "Göksu Kanyonu Hadim",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bolat Yaylası ve Ören Yeri",
+      "kategori": "Antik Kent",
+      "aciklama": "Hadim'in yüksek platolarında yer alan antik yerleşim izleri, Roma ve Bizans devirlerine ait kaya mezarları, mimari taş parçaları ve kadim yaylacılık geleneklerini bir arada barındırır.",
+      "gorsel_arama_terimi": "Hadim Bolat Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hadim Kirazı",
+      "aciklama": "Toroslar'ın yüksek rakımında, mikroklima etkisi altında yetişen; sert dokusu, yüksek aroması ve iri tanesiyle tanınan yöresel tescilli meyve."
+    },
+    {
+      "ad": "Göksu Pekmezi",
+      "aciklama": "Hadim vadi tabanlarında yetiştirilen geleneksel üzüm bağlarından elde edilen şıranın odun ateşinde koyulaştırılmasıyla hazırlanan koyu kıvamlı tatlı."
+    },
+    {
+      "ad": "Sıkma ve Börek",
+      "aciklama": "Yöreye özgü kuru çökelek ve tereyağının taze açılmış sac yufkası içerisine sarılmasıyla yapılan geleneksel Toros hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları vadilerin canlanması, kanyon geçişleri ve şelalenin su debisi açısından en elverişli dönemdir.",
+    "ulasim_notu": "Konya merkezden Karaman ve Taşkent yönündeki virajlı ve eğimli dağ yolları takip edilerek karayoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağ köylerinde yaygın olan asırlık arıcılık ve taş teraslarda sürdürülen bağcılık kültürü bölgenin kırsal kimliğinin temelini oluşturur."
+  },
+  "gorsel_arama_terimleri": [
+    "Yerköprü Şelalesi Hadim",
+    "Hadim Göksu Kanyonu",
+    "Hadim Konya genel görünüm"
+  ]
+}

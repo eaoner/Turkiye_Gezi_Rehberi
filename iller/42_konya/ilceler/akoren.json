@@ -1,0 +1,56 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Akören",
+  "ilce_slug": "akoren",
+  "ilce_qid": "Q2313013",
+  "spot": "Konya Kapalı Havzası'nın güneyinde Toros eteklerine uzanan Akören, antik kalıntıları, geleneksel bağ kültürü ve korunan kırsal dokusuyla öne çıkar.",
+  "genel_bakis": "Akören, Konya kent merkezinin güneyinde, İç Anadolu düzlüklerinin Orta Toroslar'ın kuzey yamaçlarıyla buluştuğu geçiş kuşağında yer alır. Tarihi kökleri antik dönemlere kadar uzanan yörede Helenistik, Roma ve Bizans yerleşimlerinin izlerine rastlanmaktadır. Bölge, Selçuklu ve Karamanoğulları dönemlerinden itibaren Türkmen aşiretlerinin yerleştiği önemli bir iskân sahası olmuş, köklü dokuma ve tarım geleneğiyle günümüze ulaşmıştır.\n\nİlçenin engebeli coğrafi yapısı; kuru tarım, bağcılık ve hayvancılık etrafında şekillenen dingin bir kırsal yaşam sunar. Tarihi kalıntılar barındıran ören yerleri, asırlık çınar ağaçları ve doğal su kaynaklarıyla çevrili vadiler, bölgenin sakin ve bozulmamış kültürel atmosferini yansıtır. Doğa yürüyüşleri ve yerel kültür araştırmaları için Akören, İç Anadolu'nun özgün duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Akören Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede yer alan gölet ve çevresi, bozkır coğrafyasında su kenarı peyzajı ve dinlenme alanı sunar.",
+      "gorsel_arama_terimi": "Akoren Goleti Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "May Baraj Gölü Havzası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Akören ile Çumra sınırları arasında bulunan baraj gölü çevresi, sulak alan florası ve çevresindeki tepelerin doğal manzarasıyla dikkat çeker.",
+      "gorsel_arama_terimi": "May Baraji Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Koca Çeşme ve Tarihi Mahalle Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel taş ve kerpiç işçiliğini barındıran eski ilçe merkezi yapıları ile mahalle meydanındaki asırlık kitabeli çeşmeler kırsal mimariyi temsil eder.",
+      "gorsel_arama_terimi": "Akoren tarihi evler Konya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akören Kuru Fasulyesi",
+      "aciklama": "Yörenin kireçli topraklarında ve su kaynakları çevresinde yetiştirilen, çabuk pişen ve kendine has kabuk yapısıyla bilinen lezzetli fasulye çeşididir."
+    },
+    {
+      "ad": "Konya Fırın Kebabı",
+      "aciklama": "Kuzu etinin meşe odunu közünde taş fırınlarda uzun saatler kendi yağıyla pişirilmesiyle hazırlanan geleneksel et yemeği."
+    },
+    {
+      "ad": "Akören Bağ Pekmezi",
+      "aciklama": "İlçenin asırlık bağlarından toplanan yerel üzümlerin geleneksel şırahanelerde kaynatılmasıyla elde edilen yoğun kıvamlı pekmez."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bozkır sıcağının hafiflediği ve bağ bozumu zamanlarının yaşandığı en uygun dönemdir.",
+    "ulasim_notu": "Konya kent merkezine yaklaşık 55 kilometre mesafede bulunan ilçeye D715 ve bağlantı yolları üzerinden düzenli minibüs ve karayolu seferleriyle ulaşılabilir.",
+    "kulturel_ipucu": "İlçede bağcılık ve geleneksel pekmez yapımı köklü bir gelenektir; yerel dokuma kültürü ve kilim örnekleri kırsal zanaat mirasını yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Akoren Konya",
+    "May Baraji Konya",
+    "Akoren Goleti Konya"
+  ]
+}

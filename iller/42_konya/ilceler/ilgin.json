@@ -1,0 +1,64 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Ilgın",
+  "ilce_slug": "ilgin",
+  "ilce_qid": "Q2196201",
+  "spot": "Tarih boyunca şifalı kaplıcaları ve kervan yolları üzerindeki anıtsal menzil külliyesiyle öne çıkan Ilgın, Selçuklu ve Osmanlı miraslarını bir arada sunar.",
+  "genel_bakis": "Konya Ovası'nın batı ucunda, Sultan Dağları'nın doğu eteklerinde kurulan Ilgın, antik dönemlerden bu yana jeotermal kaynakları ve stratejik konumuyla önemli bir yerleşim merkezidir. Roma ve Bizans dönemlerinde 'Tyriaion' adıyla anılan ilçe, Anadolu Selçuklu devrinde hükümdarların ve orduların konakladığı, kaplıcalarından istifade ettiği önemli bir menzil noktası haline gelmiştir. Selçuklu Sultanı I. Alâeddin Keykubad'ın yaptırdığı kaplıca tesisleri, ilçenin yüzyıllar boyunca süregelen termal kültürünün temel taşını oluşturur.\n\nOsmanlı döneminde doğu seferlerine çıkan orduların ve hac kervanlarının ana güzergâhında yer alan Ilgın, Sadrazam Lala Mustafa Paşa tarafından Mimar Sinan'a inşa ettirilen külliye ile kentsel kimliğini pekiştirmiştir. Günümüzde ilçe; tarihi kervansarayı, camisi, zengin kuş varlığına ev sahipliği yapan Çavuşçu Gölü ve bereketli tarım arazileriyle İç Anadolu'nun köklü geçmişini koruyan sakin yerleşimlerinden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Lala Mustafa Paşa Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1576-1584 yılları arasında Lala Mustafa Paşa tarafından Mimar Sinan'a inşa ettirilen anıtsal külliye; cami, kervansaray, arasta, medrese ve hamam bölümlerinden oluşur. Menzil külliyelerinin Anadolu'daki en yetkin örneklerindendir.",
+      "gorsel_arama_terimi": "Lala Mustafa Pasa Complex Ilgin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ilgın Tarihi Kaplıcaları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geçmişi Roma dönemine uzanan ve Selçuklu Sultanı I. Alâeddin Keykubad döneminde kubbeli yapılarla anıtsal hamamlara dönüştürülen Ilgın Kaplıcaları, kükürtlü ve mineralli sularıyla asırlardır şifa kaynağı kabul edilir.",
+      "gorsel_arama_terimi": "Ilgin Kaplicalari",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çavuşçu Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ilgın ilçe merkezinin kuzeyinde yer alan tektonik kökenli tatlı su gölü, sazlık alanları ve zengin su kuşu popülasyonuyla bölgenin en önemli sulak alan ekosistemlerinden biridir.",
+      "gorsel_arama_terimi": "Cavuscu Lake",
+      "wikidata_qid": "Q6073169"
+    },
+    {
+      "ad": "Handevi Kandevi Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ilgın'ın Tekke Mahallesi'nde yer alan türbe, Horasan erenlerinden olduğuna inanılan mutasavvıf Handevi Kandevi ve dervişlerine atfedilen, Selçuklu mimari izlerini yansıtan yalın bir anıt mezardır.",
+      "gorsel_arama_terimi": "Handevi Kandevi Turbesi Ilgin",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ilgın Tavası",
+      "aciklama": "Kuzu eti, sarımsak, arpacık soğan ve biberin güveç veya tepsilerde taş fırınlarda ağır ağır pişirilmesiyle hazırlanan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Haşhaşlı Börek",
+      "aciklama": "Yöreye özgü sarı haşhaş ezmesi ile mayalı hamurun kat kat açılıp fırınlanmasıyla yapılan kokulu ve kıtır bir hamur işidir."
+    },
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Taze koyun peyniri, un, tereyağı ve şekerin hafif ateşte kavrulmasıyla hazırlanan köklü bir Orta Anadolu tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, termal alanları gezmek ve Çavuşçu Gölü kıyısında kuş gözlemi yapmak için en uygun dönemdir.",
+    "ulasim_notu": "Konya-Afyonkarahisar D300 karayolu ve demiryolu hattı üzerinde bulunan Ilgın'a otobüs, tren ve özel araçla rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "Lala Mustafa Paşa Külliyesi'nin tonozlu arastasını incelerken Mimar Sinan'ın menzil mimarisindeki simetri ve işlevsellik anlayışına dikkat ediniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Lala Mustafa Pasa Camii Ilgin",
+    "Lala Mustafa Pasa Kervansarayi Ilgin",
+    "Cavuscu Golu",
+    "Ilgin Selcuklu Hamami"
+  ]
+}

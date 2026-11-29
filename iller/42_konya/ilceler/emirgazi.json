@@ -1,0 +1,51 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Emirgazi",
+  "ilce_slug": "emirgazi",
+  "ilce_qid": "Q2218549",
+  "spot": "Karacadağ eteklerinde uzanan Emirgazi, Geç Hitit devrinden kalan Luvi hiyeroglifli yazıtları, kadim höyükleri ve dingin bozkır dokusuyla Konya'nın doğusunda yer alır.",
+  "genel_bakis": "Konya Ovası'nın doğu kesiminde, volkanik Karacadağ kütlesinin güneydoğu eteklerine kurulan Emirgazi, geçmişi Tunç Çağı'na değin uzanan eski bir yerleşim sahasıdır. Yöre, tarih boyunca Hititlerden Friglere, Roma ve Bizans'tan Anadolu Selçuklu Devleti ile Osmanlı'ya kadar uzanan geniş bir zaman diliminde stratejik geçiş güzergâhı üzerinde yer almıştır. Özellikle ilçe sınırları dâhilinde tespit edilen ve Hitit İmparatorluğu sonrası döneme tarihlenen hiyeroglifli sunak yazıtları, alanın antik çağda taşıdığı dinî ve idari önemi belgelendirir.\n\nKarasal iklim şartlarının belirlediği bozkır coğrafyasında yer alan ilçe, sakin ve kırsal karakterini günümüzde de devam ettirir. Geniş tarım düzlükleri, volkanik yükseltiler ve etrafa yayılan arkeolojik höyük alanları, Anadolu'nun köklü geçmişini kırsal tabiat eşliğinde keşfetmek isteyen gezginler için özgün bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Emirgazi Hitit Hiyeroglif Yazıtları ve Sunak Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "Karacadağ yamaçlarında bulunan ve Geç Hitit dönemine tarihlenen bazalt bloklar üzerine Luvi hiyeroglifiyle işlenmiş kutsal kitabeler ile adak stelleri, yörenin kadim geçmişine ışık tutan başlıca arkeolojik kalıntılardır.",
+      "gorsel_arama_terimi": "Emirgazi Hitit yazıtı Luvi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karacadağ Volkanik Kütlesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin kuzeyini sınırlayan sönmüş volkan yükseltisi, lav akıntıları ve krater kalıntılarıyla İç Anadolu'nun karakteristik volkanik yer şekillerini gözlemleme olanağı tanır.",
+      "gorsel_arama_terimi": "Karacadağ Konya volkanik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kötü Dağ Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçe sınırları içindeki doğal yükselti üzerinde konumlanan ve erken çağlardan Demir Çağı sonuna uzanan yerleşim izleri barındıran tarihî savunma ve iskân tepesidir.",
+      "gorsel_arama_terimi": "Emirgazi höyük Konya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Emirgazi Tandır Ekmeği",
+      "aciklama": "Geleneksel toprak fırınlarda meşe odunu ateşiyle pişirilen, mayalı hamurdan yapılan ve gevrek kabuğuyla uzun süre tazeliğini koruyan yöre ekmeğidir."
+    },
+    {
+      "ad": "Konya Sıkması",
+      "aciklama": "Saç üzerinde taze pişirilen ince yufka ekmeğinin arasına küflü tulum peyniri veya çökelek ile tereyağı konularak rulo şeklinde sarılan geleneksel kahvaltılıktır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ile sonbaharın ilk ayları, bozkır sıcağının ve kış ayazının yumuşadığı en uygun ziyaret dönemidir.",
+    "ulasim_notu": "Konya il merkezine ve komşu Ereğli ilçesine kara yolu bağlantıları mevcuttur; hususi araçlarla veya minibüs hatlarıyla ulaşılabilir.",
+    "kulturel_ipucu": "Açık arazideki höyük ve yazıt alanlarını gezerken arazi şartlarına uygun yürüyüş ayakkabısı ve güneş koruyucu şapka tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karacadağ Konya",
+    "Emirgazi Hitit"
+  ]
+}

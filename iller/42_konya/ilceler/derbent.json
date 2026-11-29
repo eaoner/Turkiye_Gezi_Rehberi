@@ -1,0 +1,55 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Derbent",
+  "ilce_slug": "derbent",
+  "ilce_qid": "Q49102780",
+  "spot": "Aladağ'ın yamaçlarında yer alan Derbent, zengin yayla kültürü, temiz dağ havası ve doğal göletiyle Konya'nın batı koridorunda sakin bir duraktır.",
+  "genel_bakis": "Derbent, Konya il merkezinin batısında, Aladağ kütlesinin eteklerinde vadi tabanına kurulan tarihi ve dağlık bir yerleşimdir. İlçe adı, geçmişte stratejik geçit yollarını denetlemek ve korumak amacıyla kurulan karakol yapılarından gelmektedir. Engebeli coğrafyası, zengin orman dokusu ve serin iklimiyle Konya kapalı havzasının bozkır karakterinden ayrılan özgün bir yayla yapısı sunar.\n\nİlçe ekonomisi geleneksel olarak küçükbaş hayvancılık, tahıl tarımı ve son yıllarda gelişen meyveciliğe dayanır. Kış aylarında kar örtüsünün uzun süre korunduğu yüksek zirveleri dağcılık ve kış sporları potansiyeline zemin hazırlarken, yaz aylarında serin havası yayla turizmine olanak sağlar. Aladağ Göleti ve çevresindeki çam ormanları ilçenin doğa odaklı odak noktalarını oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aladağ Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan gölet, Aladağ'dan beslenen su kaynaklarıyla oluşmuş yapay su rezervuarıdır. Çevresini saran çam ormanları, su yüzeyine vuran dağ silüeti ve serin mikroklimal ortamıyla yürüyüş ve doğa dinlenmesi için tercih edilen temel bir duraktır.",
+      "gorsel_arama_terimi": "Derbent Aladağ Göleti Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aladağ Zirvesi ve Kayak Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yaklaşık 2380 metre yüksekliğe sahip Aladağ, Derbent coğrafyasının en belirgin kütlesidir. Kış mevsiminde yoğun kar tutuşu sunan yamaçları ve açık havalarda Konya Ovası ile Beyşehir Gölü havzasına uzanan panoramik seyir imkânı, doğa sporları ve dağ yürüyüşü açısından ilçenin en önemli coğrafi değeridir.",
+      "gorsel_arama_terimi": "Derbent Aladağ Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Derbent Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aladağ'ın yüksek sırtlarına dağılan yaylalar, geleneksel konar-göçer hayvancılık kültürünün izlerini taşır. Bahar aylarından itibaren zenginleşen endemik dağ florası, gür pınarları ve serin rüzgarlarıyla doğa yürüyüşü rotaları için uygun zemin sağlar.",
+      "gorsel_arama_terimi": "Derbent yaylaları Konya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Derbent Yayla Peyniri",
+      "aciklama": "Aladağ yamaçlarında kekik ve dağ otlarıyla beslenen koyun ile keçilerin sütünden hazırlanan, geleneksel yöntemlerle dinlendirilen sert yapılı aromatik peynir."
+    },
+    {
+      "ad": "Topalak Çorbası",
+      "aciklama": "İnce bulgur, un ve baharatlarla yuvarlanan küçük köftelerin nohut, et suyu ve tereyağlı naneli sosla kaynatılmasıyla hazırlanan doyurucu yöre çorbası."
+    },
+    {
+      "ad": "Derbent Su Böreği",
+      "aciklama": "Elde açılan yufkaların sıcak suda haşlandıktan sonra yayla tereyağı ve yöre peyniriyle kat kat tepsiye dizilip ocak üzerinde çevrilerek pişirilen hamur işi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşü ve yayla serinliği için haziran ve eylül ayları arası en uygun dönemdir; kış manzarası için ocak ve şubat ayları tercih edilir.",
+    "ulasim_notu": "Konya il merkezine yaklaşık 75 kilometre mesafededir. Beyşehir ve Ilgın bağlantılı asfalt dağ yolları üzerinden kara yoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Dağ köylerinde yaylacılık ve dokuma gelenekleri canlılığını korur; yayla pınarlarının çevresindeki geleneksel köy çeşmelerine rastlanır."
+  },
+  "gorsel_arama_terimleri": [
+    "Derbent Aladağ Göleti Konya",
+    "Derbent Aladağ Konya"
+  ]
+}

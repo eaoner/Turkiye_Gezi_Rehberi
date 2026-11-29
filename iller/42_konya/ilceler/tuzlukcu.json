@@ -1,0 +1,64 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Tuzlukçu",
+  "ilce_slug": "tuzlukcu",
+  "ilce_qid": "Q2789550",
+  "spot": "Akşehir ve Çavuşçu gölleri arasındaki verimli bozkır havzasında yer alan Tuzlukçu, höyükleri, geleneksel camileri ve bağcılık kültürüyle dikkat çeker.",
+  "genel_bakis": "Konya'nın kuzeybatı kesiminde konumlanan Tuzlukçu, doğusunda Ilgın, batısında Akşehir ve kuzeyinde Yunak ilçeleriyle çevrili dingin bir bozkır yerleşimidir. Tarih boyunca İç Anadolu'yu Batı Anadolu'ya bağlayan kervan yollarının yakınında yer alan ilçe, adını geçmişte çevre yerleşimlerin tuz ihtiyacını karşılayan ticaret güzergâhı üzerindeki konumundan almıştır. Geniş tarım arazileri, yerel bağları ve mera hayvancılığıyla öne çıkan ilçe merkezi, ilk yerleşim izlerini barındıran Höyük Tepesi etrafında şekillenmiştir.\n\nİlçenin kırsal dokusu, Selçuklu ve Osmanlı dönemlerinden intikal eden ahşap direkli köy camileri, taş mimarili çeşmeleri ve geleneksel kerpiç yapılarıyla zengin bir kültürel miras sunar. Yakın çevresindeki tatlı su kaynakları, mevsimsel sulak alanlar ve Akşehir Gölü havzasına bakan yamaçlar, göçmen kuşların geçiş güzergâhında yer alarak bölgeye özgü dingin bir kırsal peyzaj oluşturur. Yörede köklü bir geçmişe sahip olan bağcılık, üzüm pekmezi üretimi ve ipek halı dokuma geleneği ilçe kimliğinin temel unsurları arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tuzlukçu Höyük Tepesi",
+      "kategori": "Antik Kent",
+      "aciklama": "Yukarı Mahalle sınırlarında yükselen ve birinci derece arkeolojik sit alanı olarak korunan höyük, ilçedeki ilk yerleşim tabakalarını barındırır. Yüzey buluntuları Tunç Çağı'na kadar uzanan tepe, ilçe merkezinin geniş bozkır panoramasını seyretme imkânı sunar.",
+      "gorsel_arama_terimi": "Tuzlukcu Hoyuk Tepesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tuzlukçu Mezarlık Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tarihi mezarlık alanında yer alan ve tescilli kültür varlığı statüsündeki yapı, geçmişte Aşağı ve Yukarı Tuzlukçu köylerinin ortak ibadet mekânı olarak inşa edilmiştir. Kırsal mimarinin taş ve ahşap unsurlarını bir arada sergiler.",
+      "gorsel_arama_terimi": "Tuzlukcu Mezarlik Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Koraşı Köyü Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On dokuzuncu yüzyıl sonlarına tarihlenen cami; moloz taş duvarları, ahşap direkli tavan kurgusu ve geleneksel kalem işi süslemeleriyle yöreye özgü ahşap tavanlı cami mimarisinin korunmuş örneklerinden biridir.",
+      "gorsel_arama_terimi": "Korasi Koyu Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pazar Mahallesi Çeşmesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1932 yılı yapımı olan taş çeşme; kübik mimari formu, kitabeli cephesi ve inşaatında değerlendirilen devşirme antik taş bloklarıyla ilçe merkezindeki sivil mimarlık mirasını temsil eder.",
+      "gorsel_arama_terimi": "Tuzlukcu Pazar Mahallesi Cesmesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tuzlukçu Üzüm Pekmezi",
+      "aciklama": "İlçenin köklü bağcılık geleneğiyle yetiştirilen yerel üzümlerin geleneksel taş havuzlarda ezilip odun ateşinde kaynatılmasıyla üretilen koyu kıvamlı doğal pekmez."
+    },
+    {
+      "ad": "Konya Etliekmeği",
+      "aciklama": "İnce açılmış mayalı hamur üzerine kıyılmış dana eti, domates, biber ve maydanoz karışımı yayılarak taş fırında gevrek şekilde pişirilen meşhur pide."
+    },
+    {
+      "ad": "Sac Arası",
+      "aciklama": "İncecik açılan yufkaların içerisine kaymak konularak rulo yapılan ve geleneksel olarak iki sac arasında kor ateşte pişirildikten sonra şerbetlenen tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; bağ bozumu döneminde eylül ayı açık hava gezileri için en elverişli zamandır.",
+    "ulasim_notu": "Konya il merkezine yaklaşık 125 km, Akşehir ilçe merkezine 25 km mesafededir. Akşehir ve Ilgın üzerinden düzenli karayolu bağlantısı mevcuttur.",
+    "kulturel_ipucu": "İlçede bağcılık ve ipek dokumacılığı gelenekleri yaşatılmakta olup köylerdeki tarihi taş çeşmeler ve ahşap camiler kırsal mirasın önemli parçalarıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Tuzlukcu Hoyuk Tepesi",
+    "Tuzlukcu Mezarlik Camii",
+    "Korasi Koyu Camii",
+    "Tuzlukcu Pazar Mahallesi Cesmesi"
+  ]
+}

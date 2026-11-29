@@ -1,0 +1,63 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Bozkır",
+  "ilce_slug": "bozkir",
+  "ilce_qid": "Q2086324",
+  "spot": "Toros Dağları'nın kuzey yamaçlarında Çarşamba Çayı vadisi boyunca uzanan Bozkır, kadim İsaura yerleşimleri, ahşap direkli Selçuklu camileri ve asırlık tahin geleneğiyle öne çıkar.",
+  "genel_bakis": "Konya Havzası'nın güneyinde, Akdeniz Bölgesi ile İç Anadolu'nun kesişim hattında yer alan Bozkır, engebeli coğrafyasını Çarşamba Çayı'nın oluşturduğu verimli vadi tabanlarıyla harmanlar. Antik Çağ'da Dağlık İsauria sınırları içerisinde konumlanan bölge, Roma ve Bizans devirlerinde stratejik dağ geçitlerini denetleyen kale ve yerleşimlere ev sahipliği yapmıştır. Selçuklu ve Karamanoğulları dönemlerinde Türkleşen kaza, Osmanlı idaresinde de çevresindeki yaylalar ile Akdeniz sahilleri arasında ticaret kollarının geçtiği önemli bir menzil noktası işlevi görmüştür.\n\nİlçenin tarihî mimari mirası, Selçuklu ahşap işçiliğini yansıtan anıtsal camiler ve taş işçiliğiyle biçimlenmiş köy dokularında somutlaşır. Su kaynaklarının bolluğu sayesinde kurulan geleneksel değirmenler, ilçenin simgesi hâline gelen Bozkır tahininin asırlardır taş değirmenlerde üretilmesine imkân tanımıştır. Çarşamba Çayı boyunca sıralanan dinlenme alanları, dağlık vadiler ve bozulmamış köy yerleşimleri, doğa yürüyüşü ve kültür meraklıları için sakin bir rota sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Bozkır Büyük Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan yapı, ahşap direkli Selçuklu cami mimarisinin yöredeki önemli temsilcilerindendir. İç mekânında ahşap konsollar, tavan süslemeleri ve taş mihrap işçiliği dikkat çeker.",
+      "gorsel_arama_terimi": "Bozkır Merkez Camii Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zengibar Kalesi (Antik İsaura)",
+      "kategori": "Antik Kent",
+      "aciklama": "Toroslar'ın yüksek bir hâkim tepesinde kurulu olan antik İsaura yerleşimi, devasa kesme taş surları, anıtsal kapıları, kaya mezarları ve zafer takı kalıntılarıyla Dağlık İsauria bölgesinin en görkemli savunma merkezlerinden biridir.",
+      "gorsel_arama_terimi": "Isaura Zengibar Kalesi Bozkır",
+      "wikidata_qid": "Q6078759"
+    },
+    {
+      "ad": "Çarşamba Çayı ve Aygır Dibi Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çarşamba Çayı'nın doğduğu karstik kaynaklardan biri olan Aygır Dibi mevkii, gür su çıkışı, yüksek debili minik şelaleleri ve çınar ağaçlarıyla çevrili serin kanyon vadisiyle bölgenin en önemli doğal dinlenme sahasıdır.",
+      "gorsel_arama_terimi": "Aygır Dibi Şelalesi Bozkır",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hisarlık Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçeye bağlı Hisarlık mevkisinde sarp kireçtaşı kayalık yüzeylere oyulmuş Roma dönemi oda mezarları ve kabartmaları, bölgenin antik dönemdeki nekropol ve defin kültürünü belgeler.",
+      "gorsel_arama_terimi": "Bozkır kaya mezarları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bozkır Tahini",
+      "aciklama": "Yerli susamların odun ateşinde kavrulup su değirmenlerindeki taşlar arasında öğütülmesiyle elde edilen, kendine has koyu rengi ve yoğun aromasıyla coğrafi işaret tescili bulunan geleneksel lezzettir."
+    },
+    {
+      "ad": "Bozkır Etli Ekmeği",
+      "aciklama": "Yörenin kekikle beslenen yayla kuzularının eti ve yöresel unla hazırlanan ince hamurun odun fırınında pişirilmesiyle yapılan geleneksel fırın hamur işidir."
+    },
+    {
+      "ad": "Kömbesi",
+      "aciklama": "Özel harçla yoğrulan mayalı hamurun saç üzerinde veya taş ocaklarda yavaşça pişirilmesiyle hazırlanan bir çeşit geleneksel çörektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Toroslar'ın yayla serinliğini yaşamak ve antik kent yürüyüşlerini rahatça gerçekleştirmek için ilkbahar sonu ile sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "Konya il merkezine yaklaşık 120 kilometre mesafede bulunan ilçeye Konya Otogarı'ndan kalkan minibüslerle veya Seydişehir-Bozkır kara yolu üzerinden özel araçla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki geleneksel taş değirmenlerde odun ateşinde susam kavurma ve tahin çıkarma zanaatını yerinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Zengibar Kalesi Konya",
+    "Aygır Dibi Bozkır",
+    "Bozkır Çarşamba Çayı"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Ereğli",
+  "ilce_slug": "eregli",
+  "ilce_qid": "Q2308773",
+  "spot": "Toros Dağları'nın kuzey eteklerinde uzanan Ereğli, Karamanoğulları ve Osmanlı mirasını taşıyan anıtsal yapıları, verimli vaha kültürü ve siyah havuç üretimiyle öne çıkar.",
+  "genel_bakis": "Konya Kapalı Havzası'nın güneydoğu ucunda yer alan Ereğli, Bolkar Dağları'ndan inen zengin su kaynaklarının beslediği kadim bir vaha yerleşimidir. Antik dönemde Herakleia adıyla anılan yöre; Hitit, Frig, Roma, Bizans, Selçuklu, Karamanoğulları ve Osmanlı idareleri altında stratejik bir yol kavşağı ve ticaret merkezi kimliğini korumuştur. Tarih boyunca Toros geçitlerini İç Anadolu düzlüklerine bağlayan kilit bir mevkide bulunması, ilçeyi anıtsal kamu yapılarının yükseldiği görkemli bir merkez haline getirmiştir.\n\nİlçenin kentsel dokusu, Mimar Sinan imzasını taşıyan Rüstem Paşa Kervansarayı ve Karamanoğulları döneminden kalan ulu mabetlerle şekillenir. Düz ve verimli tarım topraklarında yetiştirilen siyah havuç, beyaz kiraz ve koyun sütünden elde edilen bez tulum peyniri, ilçenin zengin üretim hafızasını yansıtır. Tarihi sokakları, zengin arkeolojik mirası ve bozkırın kıyısında yeşeren asırlık bağ kültürüyle Ereğli, İç Anadolu'nun en köklü yerleşimlerinden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Rüstem Paşa Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kanuni Sultan Süleyman'ın veziriazamı Rüstem Paşa tarafından Mimar Sinan'a inşa ettirilen yapı, klasik Osmanlı menzil mimarisinin yetkin bir örneğidir. Kesme taş işçiliği ve tonozlu iç mekanıyla tüccarların ve orduların konaklama ihtiyacını karşılamıştır.",
+      "gorsel_arama_terimi": "Rüstem Paşa Kervansarayı Ereğli Konya",
+      "wikidata_qid": "Q65044944"
+    },
+    {
+      "ad": "Ereğli Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karamanoğlu Mehmed Bey tarafından yaptırılan cami, devrin taş işçiliğini ve sade ahşap unsurlarını yansıtan anıtsal bir ibadethanedir. Plan şeması ve sağlam taş duvar örgüsüyle ilçenin en eski ve saygın tarihi yapıları arasında yer alır.",
+      "gorsel_arama_terimi": "Ereğli Ulu Camii Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ereğli Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Neolitik çağdan Osmanlı dönemine kadar uzanan geniş bir zaman dilimine ait arkeolojik ve etnografik eserleri barındıran müzede, çevre höyüklerden çıkarılan pişmiş toprak kaplar, steller ve madeni buluntular kronolojik düzenle sergilenir.",
+      "gorsel_arama_terimi": "Ereğli Müzesi Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akgöl Sazlığı ve Sulak Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ereğli ile Karapınar sınırında uzanan sulak alan, tatlı su ekosistemi ve geniş sazlıklarıyla göçmen su kuşlarının İç Anadolu'daki önemli sığınak ve üreme sahalarından birini oluşturur.",
+      "gorsel_arama_terimi": "Akgöl sazlığı Ereğli",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ereğli Siyah Havucu ve Şalgamı",
+      "aciklama": "Yörenin kireçli ve mineralli topraklarında yetişen koyu mor renkli siyah havuç, geleneksel şalgam suyunun ana hammaddesini teşkil eder."
+    },
+    {
+      "ad": "Ereğli Koyun Yoğurdu",
+      "aciklama": "Bolkar eteklerinde otlayan koyunların sütünden mayalanan, koyu kıvamı, yoğun kaymağı ve kendine has rayihasıyla bilinen geleneksel süt ürünüdür."
+    },
+    {
+      "ad": "Ereğli Beyaz Kirazı",
+      "aciklama": "İlçenin mikroklima alanlarında yetiştirilen, açık sarı tonları, etli dokusu ve yüksek şeker oranıyla tanınan yöreye özgü kiraz türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; bağların canlandığı ve açık hava gezilerinin rahat yapılabildiği dönemlerdir.",
+    "ulasim_notu": "Konya merkezden D330 karayolu üzerinden karayolu veya Adana-Konya demiryolu hattı üzerindeki tren seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki tarihi bedesten ve kervansaray çevresinde geleneksel zanaat kollarını ve bakırcılık izlerini gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Rüstem Paşa Kervansarayı Ereğli Konya",
+    "Ereğli Ulu Camii Konya",
+    "Akgöl sazlığı Ereğli"
+  ]
+}

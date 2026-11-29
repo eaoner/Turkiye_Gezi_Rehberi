@@ -1,0 +1,63 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Güneysınır",
+  "ilce_slug": "guneysinir",
+  "ilce_qid": "Q3056013",
+  "spot": "Toros Dağları'nın kuzey yamaçlarında kadim bağcılık geleneği, asırlık anıt ağaçları ve derin arkeolojik katmanlarıyla öne çıkan sakin bir ilçe.",
+  "genel_bakis": "Güneysınır, İç Anadolu Bölgesi'nin güney ucunda, Konya Ovası ile Toros Dağları'nın kesiştiği engebeli plato ve vadi tabanlarında yer alır. Doğusunda Karaman, güneyinde Hadim ve Taşkent ile çevrili olan ilçe, tarih öncesi çağlardan bu yana stratejik bir geçit bölgesi niteliğindedir. İlk Tunç Çağı'ndan itibaren iskân gören Gaffur Höyüğü ve antik Kodylessos yerleşimiyle özdeşleşen Güdelesin Höyüğü, yörenin köklü geçmişini somutlaştırır. Karamanoğulları döneminden kalan mimari izler ve Osmanlı devri taş işçiliği, bölgenin kültürel kimliğini şekillendirmiştir.\n\nİlçenin kırsal yaşamı, dağ yamaçlarına kurulu bağlar ve köklü tarım kültürüyle bütünleşmiştir. Alanözü mevkisindeki asırlık anıt ardıç ağacı, bölgenin orman mirasını günümüze taşır. Bardas ve Kızılöz göletleri çevresindeki vadi oluşumları, meşe ve ardıç koruluklarıyla çevrili ferah yürüyüş hatları sunar. Toros yamaçlarında yetiştirilen ekşi kara üzümlerinden elde edilen geleneksel pekmez ve taş değirmen unundan yoğrulan mayalı ekmekler, Güneysınır'ın özgün gastronomi dokusunu yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Alanözü Anıt Ardıcı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Alanözü Mahallesi sınırlarında yer alan tescilli anıt ağaç, yaklaşık bin yıllık yaşı ve heybetli gövde çevresiyle yörenin simgelerindendir. Gövdesinin genişliğiyle dikkat çeken bu ulu ardıç, Toros ormanlarının kadim bitki örtüsü zenginliğini gözler önüne serer.",
+      "gorsel_arama_terimi": "Alanözü anıt ardıç ağacı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gürağaç Ak Türbe",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gürağaç Mahallesi'nin tarihi mezarlık alanında yer alan yapı, altıgen plan şeması, mezar mahzeni ve kesme taş mimarisiyle Karamanoğulları ile erken Osmanlı döneminin üslup özelliklerini yansıtır. Üzerindeki kitabesi ve haziresindeki taş sandukalarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Gürağaç Ak Türbe",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Güdelesin Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Güneybağ mevkisinde bulunan höyük, Kalkolitik dönemden Roma ve Bizans çağlarına kadar uzanan katmanlaşmaya sahiptir. Antik Kodylessos kentiyle ilişkilendirilen alan, yüzey buluntuları ve teraslı tepelik yapısıyla bölgenin arkeolojik önemini ortaya koyar.",
+      "gorsel_arama_terimi": "Güdelesin Höyüğü Kodylessos",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bardas Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumdaki gölet, etrafını saran ağaçlık yamaçlar ve durgun su yüzeyiyle sakin bir dinlenme rotasıdır. Vadi içindeki kıyı bandı, Toros dağlarının serin havasında doğa yürüyüşü ve açık hava gözlemi yapma imkânı sağlar.",
+      "gorsel_arama_terimi": "Bardas Göleti Güneysınır",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Güneysınır Üzüm Pekmezi",
+      "aciklama": "Dağ eteklerindeki yerel bağlardan derlenen üzümlerin yöreye özgü beyaz toprakla kestirilip kazanlarda kaynatılmasıyla üretilen, kıvamlı geleneksel pekmezdir."
+    },
+    {
+      "ad": "Ekşi Kara Kuru Üzümü",
+      "aciklama": "İlçenin ikliminde yetişen etli ve koyu renkli ekşi kara üzümlerinin hiçbir katkı maddesi kullanılmadan doğal ortamda kurutulmasıyla hazırlanan yöresel çerezdir."
+    },
+    {
+      "ad": "Taş Fırın Mayalı Ekmeği",
+      "aciklama": "Yörede yetiştirilen buğday ununun ekşi mayayla yoğrulup köy fırınlarında odun ateşinde pişirilmesiyle yapılan, uzun süre tazeliğini koruyan somun ekmektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ havasının ılıman olduğu ve bağ bozumunun başladığı mayıs ile ekim ayları arasındaki dönem gezi için en uygundur.",
+    "ulasim_notu": "Konya il merkezine yaklaşık 75 kilometre mesafede bulunan ilçeye Konya-Karaman kara yolu üzerinden güneye ayrılarak kara yoluyla ulaşılır.",
+    "kulturel_ipucu": "Sonbahar aylarında kırsal mahallelerde imece usulüyle sürdürülen bağ bozumu ve pekmez kaynatma geleneklerine tanıklık edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Güneysınır Ak Türbe",
+    "Alanözü anıt ardıç",
+    "Bardas Göleti Konya"
+  ]
+}

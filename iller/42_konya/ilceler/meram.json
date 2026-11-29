@@ -1,0 +1,64 @@
+{
+  "plaka": "42",
+  "il_adi": "Konya",
+  "ilce_adi": "Meram",
+  "ilce_slug": "meram",
+  "ilce_qid": "Q3055997",
+  "spot": "Tarihi köşkleri, Selçuklu mirası yapıları, asırlık çınar ağaçları ve yeşil bağ dokusuyla Konya'nın köklü yerleşim alanı.",
+  "genel_bakis": "Konya Ovası'nın batı eteklerinde, Meram Çayı boyunca uzanan ilçe; Selçuklu saray erkanının sayfiyesi ve dinlenme alanı olarak kentin kültür tarihinde müstesna bir yere sahiptir. Evliya Çelebi'nin Seyahatnâme'sinde övgüyle bahsettiği Meram bağları, akarsu kenarına kurulan değirmenleri ve ulu ağaçlarıyla geçmişten günümüze yeşil dokusunu muhafaza etmiştir.\n\nİlçe sınırları içerisinde Taş Cami (Abdürreşid Mescidi), Tavusbaba Türbesi ve Sahip Ata Külliyesi gibi Anadolu Selçuklu devrinden intikal eden çok sayıda anıtsal mimari abide yer alır. Günümüzde köklü bahçe kültürü ile kentsel hafızanın iç içe geçtiği Meram, Konya'nın kadim kültür mirasını keşfetmek isteyenler için önemli bir durak niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sahip Ata Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu veziri Sahip Ata Fahreddin Ali tarafından 13. yüzyılda Mimar Kölük bin Abdullah'a yaptırılan külliye; cami, türbe, hankah ve çifte hamamdan meydana gelir. Çini mozaikleri ve abidevi taçkapısıyla Selçuklu taş işçiliğinin seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Sahip Ata Külliyesi Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tavusbaba Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Meram bağlarının tepe noktasında yer alan ve Selçuklu devrinde yaşamış Şeyh Tavus Mehmed el-Hindî'ye atfedilen türbe, tonozlu kesme taş ve tuğla mimarisiyle ilçenin tarihi sayfiyelik kimliğini yansıtır.",
+      "gorsel_arama_terimi": "Tavusbaba Türbesi Meram Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Meram Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Meram Çayı üzerinde kesme taştan inşa edilmiş beş kemerli tarihi köprü, Selçuklu ve Osmanlı dönemlerinde bağlar ile şehir merkezi arasındaki bağlantıyı sağlayan simge yapılardandır.",
+      "gorsel_arama_terimi": "Meram Köprüsü Konya",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılören Hanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Konya-Beyşehir tarihi kervan yolu üzerinde, 13. yüzyılda Selçuklu döneminde inşa edilmiş kervansaraydır. Kesme taş mimarisi ve tonozlu kapalı mekanıyla Selçuklu ticaret ağının korunmuş örnekleri arasında bulunur.",
+      "gorsel_arama_terimi": "Kızılören Hanı Konya",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Konya Fırın Kebabı",
+      "aciklama": "Kuzu etinin meşe odunu ateşinde, bakır lengerler içerisinde kendi yağıyla saatlerce pişirilmesiyle hazırlanan geleneksel et yemeği."
+    },
+    {
+      "ad": "Bamya Çorbası",
+      "aciklama": "Kurutulmuş çiçek bamyaların küçük kuşbaşı dana veya kuzu eti ve limon suyuyla pişirilmesiyle yapılan, davet sofralarının geleneksel ara aşı."
+    },
+    {
+      "ad": "Sac Arası",
+      "aciklama": "İnce açılmış baklava yufkasının arasına kaymak konularak iki sac arasında köz ateşinde pişirilip şerbetlenen Konya tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Meram bağlarının ve yeşil dokunun canlılığını koruduğu mayıs ile ekim ayları arası ziyaret için en verimli dönemdir.",
+    "ulasim_notu": "Konya şehir merkezinden düzenli belediye otobüsleri ve dolmuş hatlarıyla Meram Son Durak ve çevresine kolaylıkla ulaşım sağlanır.",
+    "kulturel_ipucu": "Meram bağları bölgesinde gezerken Selçuklu devrinden kalan su değirmeni kalıntıları ve asırlık çınar ağaçları incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Meram Konya",
+    "Sahip Ata Külliyesi Konya",
+    "Tarihi Meram Köprüsü Konya",
+    "Tavusbaba Türbesi Meram"
+  ]
+}

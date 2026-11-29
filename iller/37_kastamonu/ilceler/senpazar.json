@@ -1,0 +1,52 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Şenpazar",
+  "ilce_slug": "senpazar",
+  "ilce_qid": "Q117252778",
+  "spot": "Küre Dağları'nın kuzey yamaçlarında yer alan Şenpazar, derin kanyonları, akarsu vadileri ve geleneksel ahşap mimarisiyle öne çıkar.",
+  "genel_bakis": "Kastamonu'nun Karadeniz ardı dağlık kuşağında konumlanan Şenpazar, Küre Dağları Milli Parkı'nın tampon bölgesinde yer alan engebeli bir coğrafyaya sahiptir. Tarih boyunca dağlık arazinin sağladığı doğal korunaklılık sayesinde kendine özgü kırsal dokusunu muhafaza eden ilçe, derin vadiler boyunca uzanan orman örtüsü ve karstik oluşumlarıyla dikkat çeker. Şenpazar Çayı çevresinde şekillenen yerleşim alanları, Karadeniz orman ekosisteminin zengin flora ve faunasını barındırır.\n\nİlçede ahşap kütük mimarisinin geleneksel yöntemlerle inşa edildiği köy yerleşimleri, tarım ve ormancılığa dayalı kadim bir yaşam kültürünü yansıtır. Dağ yamaçlarından akan derelerin oluşturduğu vadiler, doğa yürüyüşü rotaları ve kanyon geçişleri için elverişli doğal parkurlar sunar. Bölgenin nemli ve ılıman Karadeniz iklimi ile iç kesimlerin karasal etkileri arasında kalan geçiş koridoru, mevsime göre renk değiştiren zengin bitki örtüsünü besler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Poyracık Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Şenpazar Çayı'nı besleyen yan kollardan birinde yer alan Poyracık Şelalesi, dik kayalık yamaçlardan dökülen suları ve çevresini saran gürgen ve kayın ormanlarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Poyracık Şelalesi Şenpazar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızılcasu Tabiat Parkı Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Küre Dağları silsilesi içerisinde yer alan bu doğal alan, yaşlı göknar ve kayın ağaçları arasında uzanan yürüyüş yolları ve zengin orman dokusuyla tanınır.",
+      "gorsel_arama_terimi": "Kızılcasu Şenpazar Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Fabrika Deresi ve Vadisi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezine yakın konumda bulunan vadi boyu, su değirmenleri geçmişine tanıklık eden dere yatağı ve kayaç morfolojisiyle peyzaj niteliği taşır.",
+      "gorsel_arama_terimi": "Şenpazar Fabrika Deresi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kestane Balı",
+      "aciklama": "Şenpazar'ın sarp vadilerinde doğal olarak yetişen kestane ormanlarından elde edilen, koyu kıvamlı ve kendine has acımsı aroması olan bal çeşididir."
+    },
+    {
+      "ad": "Mantar Kavurması",
+      "aciklama": "Bölge ormanlarından mevsiminde toplanan kanlıca gibi yabani mantarların tereyağında soğanla sotelenerek hazırlandığı yöresel bir yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve vadi rotaları için orman örtüsünün canlandığı mayıs-ekim arası en uygun dönemdir.",
+    "ulasim_notu": "Kastamonu il merkezine yaklaşık 100 kilometre mesafede olup Cide ve Azdavay yönündeki virajlı dağ yollarından ulaşılır.",
+    "kulturel_ipucu": "Geleneksel ahşap çantı mimarisiyle inşa edilmiş tahıl ambarları ve köy evleri yörenin özgün yapı kültürünü yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Şenpazar Kastamonu",
+    "Poyracık Şelalesi",
+    "Kızılcasu Şenpazar"
+  ]
+}

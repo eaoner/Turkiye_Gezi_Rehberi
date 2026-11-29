@@ -1,0 +1,52 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Azdavay",
+  "ilce_slug": "azdavay",
+  "ilce_qid": "Q117231105",
+  "spot": "Küre Dağları'nın derin kanyonları, zengin orman dokusu ve yüzlerce yıllık geleneksel giyim kültürüyle Azdavay, Batı Karadeniz'in özgün coğrafyasını yansıtır.",
+  "genel_bakis": "Kastamonu il merkezinin kuzeybatısında yer alan Azdavay, Küre Dağları Millî Parkı'nın güney yamaçlarında engebeli ve ormanlık bir vadide kuruludur. Devrekani Çayı'nın kollarıyla yarılan ilçe arazisi; derin kanyonları, karstik mağaraları, yaylaları ve zengin biyolojik çeşitliliğiyle öne çıkar. Yörede yerleşim tarihi antik dönemlere kadar uzanmakla birlikte, bölge uzun yüzyıllar boyunca Candaroğulları Beyliği ve Osmanlı idaresinde geleneksel kırsal kimliğini korumuştur.\n\nİlçe, coğrafi yapısının sunduğu tabiat varlıklarının yanı sıra folklorik zenginliğiyle de dikkat çeker. Azdavay kadınlarının günümüzde de gündelik yaşamda giymeyi sürdürdüğü kuşak, önlük ve başörtüsünden oluşan yöresel giysi geleneği, somut olmayan kültürel mirasın yaşayan örneklerindendir. Çatak Kanyonu üzerindeki cam seyir terası, ahşap mimarili köy evleri ve el sanatları, ilçenin kültürel ve coğrafi profilini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çatak Kanyonu ve Cam Seyir Terası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Küre Dağları Millî Parkı sınırlarında yer alan kanyon, yüzlerce metrelik sarp kireçtaşı kayalıklarıyla uzanır. Kanyon uçurumuna inşa edilen cam teras, vadi tabanını ve çevredeki yaban hayatı alanını geniş bir açıdan izleme olanağı sunar.",
+      "gorsel_arama_terimi": "Çatak Kanyonu Azdavay",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aşıklar Köprüsü ve Devrekani Çayı Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinden geçen akarsu hattı boyunca uzanan yürüyüş yolu ve ahşap yaya köprüsü, su kenarındaki söğüt ve çınar ağaçları arasında sakin bir mola noktası oluşturur.",
+      "gorsel_arama_terimi": "Azdavay Aşıklar Köprüsü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Azdavay Köy Evleri ve Geleneksel Mimari",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Bölgenin yoğun orman varlığından yararlanılarak çivisiz çandı tekniği ve ahşap karkas sistemiyle inşa edilen geleneksel ambarlar ve konutlar, yerel mimarlık mirasını yansıtır.",
+      "gorsel_arama_terimi": "Azdavay geleneksel ahşap evleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Siyez Bulguru Pilavı",
+      "aciklama": "Bölgede yetiştirilen antik siyez buğdayından elde edilen bulgurun tereyağı, soğan ve et suyu ile ağır ateşte demlendirilmesiyle pişirilen geleneksel pilav."
+    },
+    {
+      "ad": "Azdavay Kestane Balı",
+      "aciklama": "Küre Dağları'nın kestane ve ıhlamur ormanlarında üretilen, koyu kıvamlı ve kendine has buruk aromaya sahip doğal bal."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; ormanların renk geçişleri, kanyon yürüyüşleri ve yayla gezileri için en elverişli hava koşullarını sunar.",
+    "ulasim_notu": "Kastamonu il merkezine yaklaşık 75 kilometre mesafededir. Dağlık arazi yapısı nedeniyle virajlı orman yollarında dikkatli sürüş önerilir.",
+    "kulturel_ipucu": "Azdavaylı kadınların giydiği parlak renkli kuşak ve işlemeli entarilerden oluşan yöresel giyim kültürü, Türkiye'nin tescilli folklorik değerleri arasındadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Çatak Kanyonu",
+    "Azdavay Küre Dağları",
+    "Azdavay geleneksel giyim"
+  ]
+}

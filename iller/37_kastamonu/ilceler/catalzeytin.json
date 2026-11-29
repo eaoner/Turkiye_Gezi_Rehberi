@@ -1,0 +1,56 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Çatalzeytin",
+  "ilce_slug": "catalzeytin",
+  "ilce_qid": "Q117252895",
+  "spot": "Kastamonu'nun doğu sahilinde Karadeniz ile Küre Dağları'nın kesiştiği Ginolu Koyu ve zengin kıyı ormanlarıyla öne çıkan sahil yerleşimi.",
+  "genel_bakis": "Çatalzeytin, Kastamonu'nun en doğu ucunda Sinop il sınırında yer alan, dik kıyı yamaçları ile Karadeniz'in buluştuğu sakin bir sahil ilçesidir. Antik dönemde Kinolis adıyla anılan yerleşim, deniz ticaretinde sığınak sağlayan doğal koyları ve verimli vadi tabanlarıyla yüzyıllar boyunca stratejik bir liman noktası işlevi görmüştür. İlçe arazisi, kıyı şeridinden itibaren hızla yükselen Küre Dağları silsilesiyle çevrelenmiş olup kestane, gürgen ve kayın ormanlarıyla kaplı zengin bir doğaya sahiptir.\n\nİlçenin en belirgin kültürel ve coğrafi simgesi, tarihî kale kalıntılarını barındıran Ginolu Koyu ve yarımadasıdır. Ahşap mimarili köy yerleşimleri, kanyon benzeri vadi tabanlarından denize dökülen dereleri ve asırlık fındık şekeri geleneğiyle Çatalzeytin, Karadeniz sahil kuşağının özgün yerel kimliğini koruyan durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ginolu Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ginolu Koyu'na hâkim dik bir burun üzerine inşa edilen kalenin tarihi antik döneme ve Ceneviz yerleşimlerine kadar uzanır. Karadeniz kıyı ticaretini korumak amacıyla kurulan yapı, denizden gelebilecek tehlikelere karşı stratejik bir gözetleme noktasıdır.",
+      "gorsel_arama_terimi": "Ginolu Kalesi Çatalzeytin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ginolu Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinin yaklaşık beş kilometre batısında yer alan koy, sarp burunlarla korunan doğal bir liman yapısına sahiptir. Kıyı boyunca uzanan kumsal ve berrak deniz suyu, bölgenin en bilinen kıyı duraklarından birini oluşturur.",
+      "gorsel_arama_terimi": "Ginolu Koyu Çatalzeytin",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çatalzeytin Kordonu ve Sahil Yürüyüş Yolu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçe merkezinde kıyı boyunca uzanan sahil şeridi, Karadeniz dalgalarını ve sahil peyzajını izlemek için uygun bir yürüyüş güzergâhı sunar. Kıyı parkları ve dalgakıran alanı yerel yaşamın nabzını tutar.",
+      "gorsel_arama_terimi": "Çatalzeytin sahil",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çatalzeytin Fındık Şekeri",
+      "aciklama": "Kavrulmuş yerli fındıkların bakır kazanlarda kaynatılan şeker şerbetiyle kaplanmasıyla hazırlanan, ilçeye özgü asırlık tescilli bir tatlıdır."
+    },
+    {
+      "ad": "Kestane Balı",
+      "aciklama": "Çatalzeytin'in yüksek yamaçlarındaki kestane ve orman gülü kuşağında geleneksel arıcılık yöntemleriyle üretilen koyu renkli ve keskin aromalı baldır."
+    },
+    {
+      "ad": "Kulaklı Makarna",
+      "aciklama": "Elde açılan yufkaların kareler halinde kesilip etli veya sade harçla haşlanması ve üzerine eritilmiş tereyağı dökülmesiyle sunulan yöresel hamur aşıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı aktiviteleri ve açık hava gezileri için haziran ile eylül ayları arasındaki dönem en uygun zamandır.",
+    "ulasim_notu": "Kastamonu merkezinden Abana ve Bozkurt üzerinden sahil yolu takip edilerek veya D010 karayolu üzerinden karayoluyla ulaşılır.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında çevre köylerden getirilen taze kestane, fındık şekeri ve orman ürünleri yerel üreticilerden temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ginolu Kalesi Çatalzeytin",
+    "Ginolu Koyu Kastamonu",
+    "Çatalzeytin sahil Kastamonu"
+  ]
+}

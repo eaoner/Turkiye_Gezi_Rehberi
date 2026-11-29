@@ -1,0 +1,63 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Devrekani",
+  "ilce_slug": "devrekani",
+  "ilce_qid": "Q117253542",
+  "spot": "Kastamonu'nun kuzeyinde yer alan Devrekani, verimli yayla ovaları, köklü höyük yerleşimleri ve doğal su havzalarıyla şekillenen sakin bir Karadeniz platosudur.",
+  "genel_bakis": "Devrekani, Karadeniz ardı dağ silsilesinin iç yamaçlarında, geniş ve bereketli bir ova tabanında kuruludur. Tunç Çağı'na uzanan arkeolojik buluntular, ilçenin tarih boyunca stratejik bir tarım ve yerleşim merkezi olarak öne çıktığını belgeler. Kınık Höyük kazılarıyla aydınlanan kadim geçmişi, bölgenin Hititler öncesi ve sonrası dönemlerde önemli bir durak olduğunu kanıtlar.\n\nİlçe coğrafyası, yüksek rakımlı yaylalar, çam ormanlarıyla çevrili su kaynakları ve geleneksel kırsal mimarisiyle kendine has bir karakter taşır. Kulaksızlar Baraj Gölü ve çevresindeki sulak alanlar doğa gözlemi için dingin rotalar sunarken, yerel zanaat dokusu ve tarımsal üretim geleneği Devrekani'yi Batı Karadeniz kültürünün otantik bir temsilcisi kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kınık Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "Devrekani Ovası'nda yer alan höyük, Tunç Çağı ve Demir Çağı tabakalarıyla bölgenin en eski yerleşim katmanlarını barındıran tescilli bir arkeolojik sit alanıdır.",
+      "gorsel_arama_terimi": "Devrekani Kınık Höyük Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kulaksızlar Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Devrekani Çayı üzerinde kurulu baraj gölü, çam ormanlarının çevrelediği su aynası ve çevresindeki kuş çeşitliliğiyle dingin bir doğal mola noktası oluşturur.",
+      "gorsel_arama_terimi": "Kulaksızlar Barajı Devrekani",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İsmail Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Candaroğulları Beyliği dönemine ait izler taşıyan ve yerel taş işçiliğiyle inşa edilen yapı, ilçenin merkezindeki manevi ve mimari odaklardan biridir.",
+      "gorsel_arama_terimi": "Devrekani İsmail Bey Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yaralıgöz Dağı ve Yaylaları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Devrekani ile Bozkurt sınırında yükselen dağ kütlesi, zengin iğne yapraklı ormanları, yüksek rakımlı yayla patikaları ve panoramik manzarasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Yaralıgöz Dağı Kastamonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Devrekani Cırık Tatlısı",
+      "aciklama": "Mayalanmış akışkan hamurun kızgın yağda altın sarısı olana dek pişirilip soğuk şerbetle buluşturulmasıyla hazırlanan yöresel tatlı."
+    },
+    {
+      "ad": "Banduma",
+      "aciklama": "Fırınlanmış yufkaların sıcak hindi veya tavuk suyuyla ıslatılıp bol ceviz içi ve eritilmiş tereyağı ile kat kat döşenmesiyle hazırlanan köklü bir ziyafet yemeğidir."
+    },
+    {
+      "ad": "Siyez Bulguru Pilavı",
+      "aciklama": "Bölgenin genetiği korunmuş kadim siyez buğdayından elde edilen bulgurun tereyağı, soğan ve et suyu ile ağır ateşte demlendirilerek pişirildiği besleyici pilav."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla havasının ferahlatıcı olduğu mayıs ile ekim ayları arasındaki dönem açık alan gezileri için en elverişli zamandır.",
+    "ulasim_notu": "Kastamonu il merkezine yaklaşık 30 kilometre mesafede olup karayolu bağlantısıyla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında köylülerin getirdiği doğal tereyağı, siyez ürünleri ve geleneksel dokumalar incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kulaksızlar Barajı Devrekani",
+    "Yaralıgöz Dağı Kastamonu",
+    "Devrekani Kınık Höyük"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Küre",
+  "ilce_slug": "kure",
+  "ilce_qid": "Q49105723",
+  "spot": "Kuzey Anadolu Dağları'nın gür ormanlarıyla çevrili Küre, binlerce yıllık bakır madenciliği mirası ve Selçuklu döneminden kalan anıtsal ahşap mimarisiyle öne çıkar.",
+  "genel_bakis": "Kastamonu'nun kuzeyinde, Küre Dağları silsilesinin dik yamaçlarında kurulu olan Küre, Antik Çağ'dan itibaren Anadolu'nun en önemli bakır rezervlerine ev sahipliği yapmıştır. Roma, Bizans, Candaroğulları ve Osmanlı dönemlerinde kesintisiz işletilen maden galerileri, kentin yerleşim dokusunu ve zanaat kültürünü doğrudan şekillendirmiştir. Orman deniziyle çevrili dağlık topografyası, ahşap karkaslı geleneksel evlerin ve tarihi dini yapıların günümüze kadar korunmasına imkân sağlamıştır.\n\nİlçe merkezinde Selçuklu ve beylikler devrinin sade taş ve ahşap işçiliğini yansıtan Hoca Akşemseddin Camii gibi tescilli yapılar yer alır. Doğa yürüyüşü rotaları, zengin orman dokusu ve Karadeniz ikliminin getirdiği nemli bitki örtüsü, Küre'yi hem madencilik tarihi meraklıları hem de dingin doğa rotalarını takip eden gezginler için özgün bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hoca Akşemseddin Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fatih Sultan Mehmet'in hocası Akşemseddin'in babası Şerefeddin Hamza adına 15. yüzyılda inşa edilen yapı, taş temelli ve ahşap tavan işçiliğiyle dikkat çeken önemli bir beylikler dönemi mirasıdır.",
+      "gorsel_arama_terimi": "Küre Hoca Akşemseddin Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Küre Bakır Madenleri Tarihi Sahası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik Çağ'dan günümüze aralıksız bakır cevheri çıkarılan maden havzası, Anadolu madencilik arkeolojisi ve endüstriyel miras açısından bölgenin simge noktalarından biridir.",
+      "gorsel_arama_terimi": "Küre bakır madeni",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Küre Dağları Orman Kuşağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçeyi saran kayın, gürgen ve köknar ağaçlarından oluşan yoğun orman örtüsü, vadi tabanları ve dağ patikaları boyunca zengin bir yaban hayatı ve floraya ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Küre Dağları ormanları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Siyez Bulguru Pilavı",
+      "aciklama": "Kastamonu havzasında yetiştirilen ve genetik yapısını koruyan siyez bulgurunun tereyağı ve et suyuyla ağır ateşte demlenmesiyle hazırlanır."
+    },
+    {
+      "ad": "Kastamonu Etli Ekmeği",
+      "aciklama": "İnce açılmış mayasız yufka hamuru arasına kıyma, soğan ve baharat harcı konularak sac üzerinde iki taraflı pişirilen geleneksel bir lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağ ikliminin ılımanlaştığı ve orman dokusunun canlı renklere büründüğü mayıs ile ekim ayları arasındaki dönem ziyaret için en uygundur.",
+    "ulasim_notu": "Kastamonu il merkezinden İnebolu yönüne uzanan D765 kara yolu üzerinden virajlı fakat manzaralı dağ geçitleri aşılarak ulaşılır.",
+    "kulturel_ipucu": "İlçede yüzyıllardır süregelen bakır işleme ve madencilik geleneğinin izlerini eski yerleşim sokaklarındaki taş işçiliğinde gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Küre Hoca Akşemseddin Camii",
+    "Küre Dağları ormanları",
+    "Küre Kastamonu genel görünüm"
+  ]
+}

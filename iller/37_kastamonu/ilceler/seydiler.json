@@ -1,0 +1,52 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Seydiler",
+  "ilce_slug": "seydiler",
+  "ilce_qid": "Q14333722",
+  "spot": "İstiklal Yolu'nun simge durağı olan Seydiler, Şehit Şerife Bacı'nın kahramanlık mirasını yaşatan anıtı ve verimli yayla coğrafyasıyla öne çıkar.",
+  "genel_bakis": "Kastamonu'nun orta kesiminde yer alan Seydiler, Devrekani Çayı havzasındaki düzlükler ve hafif engebeli plato yüzeyleri üzerinde kuruludur. İlçe, Millî Mücadele yıllarında İnebolu sahilinden Anadolu içlerine mühimmat taşıyan tarihi İstiklal Yolu'nun en çetin kış şartlarının yaşandığı kilit güzergâhlarından biri olmuştur. Kağnısıyla cephane taşırken çocuğu ve cephanesi üzerine kapanarak donarak şehit olan Şerife Bacı'nın anısı, ilçenin tarihsel ve kültürel kimliğinin temelini oluşturur.\n\nTarım ve hayvancılığın geleneksel yöntemlerle sürdürüldüğü Seydiler düzlüğü, geniş otlakları ve su kaynaklarıyla dingin bir kırsal peyzaj sunar. İlçe merkezi ve köylerinde yer alan ahşap karkaslı sivil mimari örnekleri, taş temelli geleneksel ambarlar ve Milli Mücadele rotasına ait tarihi izler, bölgeyi kültürel bellek meraklıları için kıymetli bir gezi noktası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şehit Şerife Bacı Anıtı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Kurtuluş Savaşı sırasında İnebolu'dan cepheye cephane taşırken fedakârlığıyla simgeleşen Şehit Şerife Bacı anısına ilçe meydanında dikilen etkileyici bir anıttır.",
+      "gorsel_arama_terimi": "Şehit Şerife Bacı Anıtı Seydiler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi İstiklal Yolu Güzergâhı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İnebolu Limanı'ndan Kastamonu ve Ankara'ya uzanan, cephanelerin kağnılarla taşındığı tescilli tarihi yürüyüş rotasının Seydiler geçişini kapsayan anıtsal hattır.",
+      "gorsel_arama_terimi": "İstiklal Yolu Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Seydiler Kırsal Yerleşim Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel ahşap bindirme mimariyle inşa edilmiş tahıl ambarları, samanlıklar ve fırınlarıyla geleneksel Karadeniz yayla köyü kültürünü koruyan yerleşim alanıdır.",
+      "gorsel_arama_terimi": "Seydiler Kastamonu geleneksel evleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Siyez Bulguru Pilavı",
+      "aciklama": "Bölgenin genetiği değişmemiş kadim buğdayından elde edilen siyez bulgurunun tereyağı ve soğanla ağır ateşte pişirilmesiyle yapılan yöresel yemektir."
+    },
+    {
+      "ad": "Kastamonu Etli Ekmeği",
+      "aciklama": "İnce açılmış yufka içerisine kıyma ve baharat harcı yerleştirilerek sacda pişirilen, piştikten sonra üzerine tereyağı sürülen geleneksel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yayla ikliminin yumuşadığı, tarlaların yeşillendiği ve yürüyüş rotalarının açık olduğu mayıs ile ekim ayları arası ziyaret için idealdir.",
+    "ulasim_notu": "Kastamonu merkezine yaklaşık 30 kilometre uzaklıktaki ilçeye, Kastamonu-İnebolu karayolu (D765) üzerinden minibüs veya özel araçla kolayca ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki anıtı ziyaret ederken Millî Mücadele kadın kahramanlarının kağnı kollarındaki tarihi rolüne dair bilgi panolarını inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Şehit Şerife Bacı Anıtı Seydiler",
+    "İstiklal Yolu Kastamonu",
+    "Seydiler Kastamonu"
+  ]
+}

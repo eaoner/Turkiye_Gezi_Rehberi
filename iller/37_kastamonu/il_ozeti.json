@@ -1,0 +1,88 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "il_slug": "kastamonu",
+  "il_qid": "Q483191",
+  "bolge": "Karadeniz",
+  "kapak_baslik": "Kanyonların, Ahşap Konakların ve Kadim Kültürün Şehri",
+  "kapak_alt_baslik": "Küre Dağları'nın derin kanyonlarından Candaroğulları mirası ahşap camilere uzanan Batı Karadeniz rotası.",
+  "kapak_gorsel_sorgulari": [
+    "Mahmut Bey Camii Kastamonu",
+    "Kastamonu Kalesi",
+    "Valla Kanyonu Pınarbaşı",
+    "Nasrullah Camii Kastamonu"
+  ],
+  "editoryal_giris": "Batı Karadeniz'in köklü kültür havzalarından biri olan Kastamonu, görkemli Küre Dağları ile Ilgaz Dağları arasında uzanan zengin coğrafyasıyla Anadolu'nun özgün kimliğini korumayı başarmış nadir şehirlerindendir. Tarih öncesi çağlardan antik Pompeiopolis kentine, Candaroğulları Beyliği'nden Millî Mücadele yıllarının fedakâr İnebolu sahil hattına uzanan tarihsel birikim, kentin her sokağında ve yapısında kendisini hissettirir. Geleneksel sivil mimarinin en seçkin örneklerini barındıran konakları, anıtsal taş köprüleri ve çivisiz ahşap geçme tekniğiyle dünya mirası listesine giren mabetleri, şehrin kültürel derinliğinin somut kanıtlarıdır.\n\nKastamonu, yalnızca mimari hafızasıyla değil, jeolojik oluşumları ve vahşi kanyonlarıyla da benzersiz bir doğal ekosistem sunar. Dünyanın en derin ve geçit vermez kanyonları arasında gösterilen Valla Kanyonu, ahşap yürüyüş parkuruyla tabiatla iç içe Horma Kanyonu ve Cide kıyılarının Karadeniz ile buluştuğu Gideros Koyu, kente adım atanlara doğanın en etkileyici manzaralarını açar. Tarihî çarşılarda süregelen geleneksel bakırcılık ve ahşap oymacılığı zanaatları, bereketli topraklardan sofralara taşınan siyez bulguru ve sarımsak gibi endemik lezzetlerle birleşerek şehri zengin bir keşif coğrafyasına dönüştürür.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Batı Karadeniz'de yer alan il, kuzeyde Karadeniz kıyı şeridi, ortada Küre Dağları ve güneyde Ilgaz Dağları ile çevrilidir. Kıyıda ılıman Karadeniz iklimi, iç kısımlarda ise karasal iklim etkilidir.",
+    "en_iyi_mevsim": "Mayıs ile ekim ayları arasındaki dönem, doğa yürüyüşleri, kanyon rotaları ve tarihi yapıları keşfetmek için en elverişli zamandır.",
+    "ulasim_mantigi": "İç Anadolu ve Marmara yönünden karayoluyla ulaşım sağlanır; dağlık arazi ve kanyon geçişleri için özel araç tercih edilmesi keşif kolaylığı sunar.",
+    "one_cikan_kimlik": [
+      "Küre Dağları ve Kanyonlar",
+      "Ahşap Camiler ve Osmanlı Konakları",
+      "Siyez ve Gastronomi Mirası",
+      "Millî Mücadele ve İstiklal Yolu"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihî Merkez ve Selçuklu Mirası",
+      "duraklar": [
+        "Kastamonu Kalesi",
+        "Nasrullah Camii ve Meydanı",
+        "Ev Kaya Mezarları",
+        "Kasaba Köyü Mahmut Bey Camii"
+      ],
+      "aciklama": "Günün ilk bölümünde kenti tepeden izleyen kale ve tarihi Nasrullah Meydanı gezilir. Ardından antik çağ kaya mezarları incelenip gün, UNESCO tescilli çivisiz ahşap mimarisiyle bilinen Mahmut Bey Camii ziyaretiyle tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Küre Dağları Kanyonlar Havzası",
+      "duraklar": [
+        "Horma Kanyonu",
+        "Ilıca Şelalesi",
+        "Valla Kanyonu Seyir Terası",
+        "Çatak Kanyonu"
+      ],
+      "aciklama": "Pınarbaşı ilçesindeki ahşap yürüyüş yoluyla Horma Kanyonu geçilerek Ilıca Şelalesi'ne ulaşılır. Günün devamında devasa kireçtaşı duvarlarıyla Valla Kanyonu seyir terası ve Azdavay sınırındaki Çatak Kanyonu manzarası izlenir."
+    },
+    {
+      "gun": 3,
+      "baslik": "Sahil Hattı ve Tarihî Limanlar",
+      "duraklar": [
+        "İnebolu Tarihi Evleri",
+        "Gideros Koyu",
+        "Pompeiopolis Antik Kenti"
+      ],
+      "aciklama": "İstiklal Yolu'nun denizle buluştuğu İnebolu sahil mimarisi ve aşı boyalı konaklar görülür; Cide'deki doğal liman Gideros Koyu'nda Karadeniz kıyısı solunur ve Taşköprü'deki Roma antik kenti kalıntılarıyla gezi sonlandırılır."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Kastamonu Usulü Etli Ekmek",
+      "aciklama": "İnce açılmış yufka içerisine kıyma, soğan ve baharat karışımının konularak sac üzerinde pişirilmesiyle hazırlanan geleneksel hamur işi."
+    },
+    {
+      "ad": "Banduma",
+      "aciklama": "Hindi ya da tavuk suyuna batırılan kuru yufkaların ceviz içi ve tereyağı eşliğinde tepside kat kat dizilmesiyle servis edilen tescilli lezzet."
+    },
+    {
+      "ad": "Siyez Bulguru Pilavı",
+      "aciklama": "On iki bin yıllık genetik yapısını koruyan ata tohumu siyez buğdayından elde edilen bulgurun tereyağı ve soğanla pişirilmesiyle yapılan pilav."
+    },
+    {
+      "ad": "Çekme Helva",
+      "aciklama": "Kavrulmuş un, tereyağı ve ağdalaşmış şeker şerbetinin lif lif olana kadar çekilip sıkıştırılmasıyla üretilen geleneksel tatlı."
+    },
+    {
+      "ad": "Taşköprü Kuyu Kebabı",
+      "aciklama": "Özel olarak hazırlanan derin kuyu fırınlarında çam odunu ateşi üzerinde saatlerce ağır ağır pişirilen et yemeği."
+    },
+    {
+      "ad": "Kastamonu Pastırması",
+      "aciklama": "Ilgaz Dağları'ndan gelen esintilerle açık havada kurutulan ve Taşköprü sarımsağı ile hazırlanan özel çemenle kaplanan kurutulmuş et."
+    }
+  ],
+  "editoryal_not": "Kastamonu'nun vadileri ve kanyon yolları engebeli dağ coğrafyasına yayılmıştır. Kanyon yürüyüşlerinde kaygan zeminlere uygun ayakkabı seçilmesi, yayla ve orman içi rotalarda mevsim şartlarına göre hazırlıklı olunması önerilir."
+}

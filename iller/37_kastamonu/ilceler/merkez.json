@@ -1,0 +1,75 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Kastamonu (Merkez)",
+  "ilce_slug": "merkez",
+  "ilce_qid": "Q1958465",
+  "spot": "Karaçomak Deresi vadisinde yükselen kalesi, ahşap konakları ve Candaroğulları mirası anıtsal yapılarıyla yaşayan bir Anadolu kenti.",
+  "genel_bakis": "Kastamonu il merkezi, Ilgaz Dağları'nın kuzey eteklerinde, Karaçomak Deresi vadisi boyunca uzanan köklü bir yerleşimdir. Antik çağlardan itibaren Paflagonya bölgesinin önemli kavşak noktalarından biri olan kent, Bizans döneminde Komnenos hanedanının kök saldığı bir kale yerleşimi olarak biçimlenmiştir. Selçuklu ve bilhassa Candaroğulları Beyliği döneminde ilim ve ticaret merkezi niteliği kazanan şehir, Osmanlı idaresinde sancak ve vilayet merkezi olarak geniş bir coğrafyayı yönetmiştir. Vadinin batı yamacındaki kayalık tepeye kurulan kale ve eteklerindeki sivil mimari doku, kentin tarihsel katmanlarını kesintisiz yansıtır.\n\nKent merkezinde Osmanlı ve Beylikler devrinden kalan çok sayıda cami, medrese, hamam ve kervansaray bir arada bulunur. Nasrullah Meydanı ve çevresindeki bedesten dokusu, kentin geleneksel ticaret hayatının asırlardır sürdüğü omurgayı oluşturur. Yüksek tavanlı, ahşap karkaslı ve geniş saçaklı Kastamonu konakları, topoğrafyaya uyumlu sokak dokusuyla sivil mimarinin seçkin örneklerini barındırır. İl merkezine bağlı Kasaba köyündeki çivisiz ahşap cami ise Türk-İslam mimarisinin ahşap işçiliğindeki zirve noktalarından biri olarak UNESCO Dünya Mirası Listesi'nde yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kastamonu Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karaçomak Vadisi'ne hâkim kayalık bir tepe üzerinde 12. yüzyılda Komnenoslar tarafından inşa edilen, Selçuklu ve Osmanlı dönemlerinde onarılan anıtsal kale. İç kale surları ve kentin panoramik manzarasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Kastamonu Kalesi",
+      "wikidata_qid": "Q6029583"
+    },
+    {
+      "ad": "Kasaba Köyü Mahmut Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1366 yılında Candaroğulları döneminde inşa edilen, çivi kullanılmadan bindirme tekniğiyle bir araya getirilen ahşap sütunları ve kök boyalı kalem işleriyle bezeli tavanıyla UNESCO Dünya Mirası Listesi'nde yer alan cami.",
+      "gorsel_arama_terimi": "Mahmut Bey Camii Kasaba",
+      "wikidata_qid": "Q17094002"
+    },
+    {
+      "ad": "Nasrullah Camii ve Meydanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1506 yılında Kadı Nasrullah tarafından yaptırılan çok kubbeli ulu cami planındaki yapı; geniş şadırvanı, köprüsü ve Milli Mücadele döneminde Mehmet Akif Ersoy'un vaaz verdiği tarihi atmosferiyle kentin merkezindedir.",
+      "gorsel_arama_terimi": "Nasrullah Camii Kastamonu",
+      "wikidata_qid": "Q17091469"
+    },
+    {
+      "ad": "Ev Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Kentin güneyindeki kayalıklara Paflagonya döneminde, M.Ö. 7. yüzyıl başlarında oyulmuş anıtsal kaya mezarları. Cephesindeki sütunlu düzenleme ve kabartmalar dönemin defin kültürünü yansıtır.",
+      "gorsel_arama_terimi": "Ev Kaya Mezarları Kastamonu",
+      "wikidata_qid": "Q6044703"
+    },
+    {
+      "ad": "Kastamonu Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sarayüstü Tepesi'nde 1885 yılında Vali Abdurrahman Paşa tarafından kesme taştan inşa ettirilen, Avrupa tarzı mimarisi ve kente tepeden bakan konumuyla tanınan simgesel kule.",
+      "gorsel_arama_terimi": "Kastamonu Saat Kulesi",
+      "wikidata_qid": "Q6081498"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kastamonu Etli Ekmeği",
+      "aciklama": "İnce açılmış mayasız yufka içerisine kıyma, soğan ve baharat harcı konularak saç üzerinde pişirilen ve tereyağı ile yağlanan geleneksel hamur işi."
+    },
+    {
+      "ad": "Banduma",
+      "aciklama": "Serme yufkaların hindi veya tavuk suyuna batırılıp ceviz içi ve didilmiş etle kat kat dizilerek tepside fırınlanmasıyla hazırlanan yöresel yemek."
+    },
+    {
+      "ad": "Çekme Helva",
+      "aciklama": "Un, tereyağı ve pudra şekerinin ağdalaştırılmış şekerle yoğrulup lif lif çekilerek küp biçiminde kesilmesiyle yapılan tarihi tatlı."
+    },
+    {
+      "ad": "Kastamonu Pastırması",
+      "aciklama": "Ilgaz rüzgârıyla kurutulan sığır etinin Taşköprü sarımsağı ve çemenle kaplanıp satırla incecik doğranmasıyla hazırlanan coğrafi işaretli et ürünü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs-ekim arası kentin tarihi sokaklarını ve çevre köylerini gezmek için en elverişli dönemdir; bahar aylarında doğa canlanırken sonbaharda dağ eteklerinde sararan yapraklar belirginleşir.",
+    "ulasim_notu": "Kastamonu Havalimanı kente hava yoluyla doğrudan ulaşım sağlar. Karayoluyla Karabük, Sinop ve Çankırı bağlantılı D765 ve D030 karayolları üzerinden düzenli otobüs seferleri bulunur.",
+    "kulturel_ipucu": "Nasrullah Meydanı çevresindeki tarihi Münire Medresesi el sanatları çarşısında yerel şimşir kaşıklar, dokumalar ve bakır işlemeciliği zanaatları incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kastamonu Kalesi",
+    "Nasrullah Camii Kastamonu",
+    "Mahmut Bey Camii Kasaba",
+    "Kastamonu Saat Kulesi"
+  ]
+}

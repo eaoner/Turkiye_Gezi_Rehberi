@@ -1,0 +1,59 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Cide",
+  "ilce_slug": "cide",
+  "ilce_qid": "Q2626226",
+  "spot": "Karadeniz kıyısındaki dik yamaçları, korunmuş doğal koyları ve kestane ormanlarıyla öne çıkan sahil ilçesi.",
+  "genel_bakis": "Kastamonu'nun kuzeybatısında yer alan Cide, Karadeniz boyunca uzanan geniş sahil şeridi ve Küre Dağları'nın denize dik inen yamaçlarıyla şekillenen dağlık bir coğrafyaya sahiptir. Tarih boyunca antik çağlardan itibaren denizcilik ve balıkçılık faaliyetlerine ev sahipliği yapan ilçe, Homeros'un İlyada destanında adı geçen kadim yerleşim izlerini taşır. Dik kıyı morfolojisi, ahşap tekne yapım ustalığı ve orman köyleri ilçenin karakterini oluşturur.\n\nİlçenin en belirgin doğal değeri, sert rüzgarlara kapalı doğal bir liman niteliği taşıyan Gideros Koyu ve çevresindeki kestane, kayın ve meşe ormanlarıdır. Kıyı hattındaki vadiler ile Loç Vadisi'nin uzantıları, zengin biyolojik çeşitlilik ve yürüyüş rotaları barındırır. Cide, kalabalıktan uzak sahil dokusu ve geleneksel Karadeniz mimarisini koruyan köyleriyle sakin bir gezi güzergahı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gideros Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Antik dönemden beri denizciler için doğal bir sığınak işlevi gören, Küre Dağları'nın yeşil yamaçlarıyla çevrili korunaklı bir koydur.",
+      "gorsel_arama_terimi": "Gideros Koyu",
+      "wikidata_qid": "Q12809715"
+    },
+    {
+      "ad": "Loç Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Devrekani Çayı'nın geçtiği, kanyon duvarları ve endemik bitki türleriyle bilinen, doğa yürüyüşlerine uygun vadi havzasıdır.",
+      "gorsel_arama_terimi": "Loç Vadisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Rıfat Ilgaz Kültür Merkezi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Cideli yazar Rıfat Ilgaz'ın doğduğu ve restore edilen tarihi ahşap konağında yazarın kişisel eşyaları ile eserlerinin sergilendiği kültür evidir.",
+      "gorsel_arama_terimi": "Rıfat Ilgaz Evi Cide",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Cide Sahil Kordonu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinde kesintisiz devam eden uzun sahil bandı, geleneksel balıkçı barınakları ve açık deniz manzarası sunan kıyı şerididir.",
+      "gorsel_arama_terimi": "Cide sahili",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Cide Cevizli Helvası",
+      "aciklama": "Yörede geleneksel yöntemlerle şeker, çöven suyu ve bol yerli ceviz içi kullanılarak hazırlanan lifli tatlı çeşididir."
+    },
+    {
+      "ad": "Etli Ekmek",
+      "aciklama": "İnce açılmış yufka içerisine kıyma ve baharat harcı konularak sac üzerinde pişirilen Kastamonu klasiği hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, sahil şeridini ve vadi rotalarını gezmek için en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "Kastamonu merkezden dağ yolları aşılarak veya Bartın-Sinop sahil karayolu üzerinden virajlı kıyı rotası takip edilerek ulaşılır.",
+    "kulturel_ipucu": "İlçenin köylerinde süregelen ahşap tekne yapım geleneği ve yerel dokuma ürünleri önemli kültürel miras unsurlarıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Gideros Koyu",
+    "Cide sahili",
+    "Loç Vadisi"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "İnebolu",
+  "ilce_slug": "inebolu",
+  "ilce_qid": "Q2523477",
+  "spot": "Kurtuluş Savaşı'nın lojistik kapısı ve İstiklal Madalyası sahibi liman kenti İnebolu, aşı boyalı tarihi konakları ve zengin denizcilik mirasıyla Karadeniz kıyısında yükselir.",
+  "genel_bakis": "Karadeniz kıyı şeridinde dik yamaçlar ile deniz arasına kurulu İnebolu, köklü denizcilik geleneği ve özgün mimari dokusuyla tanınır. İlçe merkezine karakterini kazandıran aşı boyalı geleneksel konaklar; dik yamaçlara uyumlu yerleşim planları, geniş saçakları ve bölgeye özgü arduvaz taşından yapılan çatı kaplamalarıyla Karadeniz ahşap sivil mimarisinin seçkin örneklerindendir. Sahil boyunca uzanan dar sokaklar, taş temelli yapılar ve asırlık çınarlar yerleşimin tarihsel kimliğini korur.\n\nİnebolu, Millî Mücadele yıllarında deniz yoluyla gelen mühimmatın Anadolu içlerine sevk edildiği İstiklal Yolu'nun denizdeki başlangıç noktası olarak Türkiye tarihinde istisnai bir yere sahiptir. Kahramanlık ve lojistik katkıları dolayısıyla Beyaz Şeritli İstiklal Madalyası ile ödüllendirilen ilçe, liman kenti kimliğini günümüzde de canlı tutar. Sahil şeridi ve hemen gerisinde yükselen dağlık coğrafya, Karadeniz ikliminin nemli ve ormanlık yapısını kıyı dokusuyla buluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi İnebolu Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İnebolu'nun yamaçlarında yer alan aşı boyalı ahşap konaklar, üç katlı yapıları, geniş saçakları ve Karadeniz iklimine karşı kullanılan yerel arduvaz taşı kaplı çatılarıyla bölgenin sivil mimari dokusunu oluşturur.",
+      "gorsel_arama_terimi": "İnebolu tarihi evleri aşı boyalı konaklar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnebolu Türk Ocağı Binası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Millî Mücadele döneminde lojistik koordinasyon ve dayanışma merkezi olarak kullanılan tarihi yapı, taş ve ahşap işçiliğiyle ilçenin tarihsel simgelerinden biridir.",
+      "gorsel_arama_terimi": "İnebolu Türk Ocağı binası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Geriş Tepesi ve Manastır Kalıntıları",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İnebolu ilçe merkezine hakim bir yükseltide bulunan tepe, hem Karadeniz kıyı şeridini kuşbakışı gören seyir noktası hem de Bizans dönemine uzanan manastır kalıntılarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "İnebolu Geriş Tepesi manastır kalıntıları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnebolu Limanı ve Mendirek",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İstiklal Yolu'nun denizdeki ana üssü olan liman, açıkta demirleyen gemilerden cephanenin denk kayıklarıyla kıyıya taşındığı tarihi hafızayı temsil eder.",
+      "gorsel_arama_terimi": "İnebolu limanı Karadeniz mendirek",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İnebolu Simidi",
+      "aciklama": "Pekmezli suya batırılıp susamsız olarak fırınlanan, gevrek yapısı ve sert kabuğuyla bilinen geleneksel bir unlu mamuldür."
+    },
+    {
+      "ad": "Kulak Hamuru",
+      "aciklama": "Elde açılan yufkaların muska veya kare şeklinde kesilip iç harçla haşlanması ve üzerine tereyağı ile ceviz dökülmesiyle servis edilen yerel bir mantı çeşididir."
+    },
+    {
+      "ad": "Kestane Balı",
+      "aciklama": "Küre Dağları'nın kuzey yamaçlarındaki kestane ormanlarından elde edilen, koyu kıvamlı ve kendine has hafif acımtırak aromaya sahip coğrafi tescilli bir baldır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, Karadeniz kıyısındaki yüksek nem oranının azaldığı ve doğanın en zengin renkleri sunduğu dönemlerdir.",
+    "ulasim_notu": "Kastamonu il merkezinden Küre Dağları aşılarak kuzeye uzanan kara yolu üzerinden ilçeye düzenli kara yolu seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Haftanın belirli günlerinde kurulan köylü pazarında çevre köylerden getirilen dağ mantarları, kestane ve yöresel süt ürünleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "İnebolu tarihi ahşap konaklar",
+    "İnebolu Türk Ocağı binası",
+    "İnebolu limanı ve mendirek",
+    "İnebolu Geriş Tepesi manzarası"
+  ]
+}

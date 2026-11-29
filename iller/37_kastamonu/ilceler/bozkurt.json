@@ -1,0 +1,59 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Bozkurt",
+  "ilce_slug": "bozkurt",
+  "ilce_qid": "Q49101394",
+  "spot": "Küre Dağları'nın dik yamaçları ile Karadeniz'in kıyı kuşağı arasında uzanan Bozkurt, ulu çınarları, orman içi yaylaları ve sahil köyleriyle tanınır.",
+  "genel_bakis": "Bozkurt, Batı Karadeniz kıyı şeridinde Ezine Çayı vadisi boyunca kurulmuş köklü bir yerleşimdir. İlçe toprakları, kıyıdan güneye doğru yükselen engebeli arazi yapısıyla Küre Dağları'nın kuzey yamaçlarına dayanır. Yoğun kestane, kayın ve köknar ormanlarıyla kaplı olan bu coğrafya, denize açılan dar kıyı şeridiyle hem balıkçılık hem de yayla yaşamının harmanlandığı kendine özgü bir kültürel doku barındırır.\n\nİlçenin tarihi dokusu, sahil boyunca uzanan İlişi gibi eski liman köyleri, vadilere serpilmiş geleneksel ahşap mimarili yapılar ve asırlık anıt ağaçlarla şekillenir. Karadeniz sahil yolu güzergahında kıyı ile orman kuşağını birbirine bağlayan Bozkurt, doğa yürüyüşü, kıyı kültürü ve zengin yerel mirası bir arada sunan durağan bir rota niteliği taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yaralıgöz Dağı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kastamonu ile Bozkurt arasındaki bağlantıyı sağlayan yüksek geçit hattında yükselen Yaralıgöz Dağı, sarp kalker kayalıkları, çam ve göknar ormanlarıyla çevrilidir. Dağcılık ve doğa yürüyüşü için önemli bir rotadır.",
+      "gorsel_arama_terimi": "Yaralıgöz Dağı Kastamonu",
+      "wikidata_qid": "Q34822160"
+    },
+    {
+      "ad": "Beldeğirmeni Anıt Çınarı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bozkurt'un sahil kesimindeki Beldeğirmeni Köyü'nde yer alan asırlık doğu çınarı, tescilli bir tabiat anıtıdır. Geniş gövde çevresi ve köklü geçmişiyle Karadeniz kıyı şeridinin simge doğal mirasları arasında yer alır.",
+      "gorsel_arama_terimi": "Beldeğirmeni köyü Bozkurt çınar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İlişi Sahili ve Kentsel Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geçmişte liman ve ticaret noktası olarak kullanılan İlişi Köyü, korunaklı kıyı koyu, geleneksel yalı mimarisi ve tarihi dokusuyla Bozkurt'un denize açılan başlıca kültürel yerleşimidir.",
+      "gorsel_arama_terimi": "İlişi Bozkurt Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mamatlar Yaylası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Bozkurt'un güneyindeki yüksek platolarda yer alan Mamatlar Yaylası, zengin meraları, soğuk su kaynakları ve geleneksel yaylacılık kültürüyle doğa yürüyüşçülerinin tercih ettiği alanlardandır.",
+      "gorsel_arama_terimi": "Mamatlar Yaylası Bozkurt",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kestane Balı",
+      "aciklama": "Bozkurt yamaçlarındaki doğal kestane ormanlarından elde edilen, koyu kehribar rengi ve keskin aromasıyla öne çıkan yöresel bal türüdür."
+    },
+    {
+      "ad": "Kastamonu Etli Ekmeği",
+      "aciklama": "İnce açılmış mayasız yufka içerisine kıyma, soğan ve baharat harcı konularak sac üzerinde pişirilen ve tereyağı sürülerek sunulan geleneksel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı kesimi ve doğa yürüyüşleri için haziran ile eylül ayları arasındaki yaz dönemi en elverişli zamandır.",
+    "ulasim_notu": "Kastamonu merkezden Devrekani ve Yaralıgöz Geçidi üzerinden inen karayolu veya sahil yolu hattıyla ulaşılır.",
+    "kulturel_ipucu": "Sahil köylerindeki geleneksel balıkçılık kültürü ile dağ yamaçlarındaki ormancılık ve arıcılık gelenekleri yakından incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yaralıgöz Dağı",
+    "Beldeğirmeni Bozkurt Kastamonu",
+    "İlişi Bozkurt Kastamonu"
+  ]
+}

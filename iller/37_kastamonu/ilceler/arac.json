@@ -1,0 +1,55 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Araç",
+  "ilce_slug": "arac",
+  "ilce_qid": "Q2909992",
+  "spot": "Ilgaz Dağları ile Küre Dağları arasında uzanan Araç, derin vadileri, yaylaları, asırlık ahşap konakları ve zengin orman dokusuyla Batı Karadeniz'in köklü yerleşimlerindendir.",
+  "genel_bakis": "Kastamonu'nun güneybatısında, Araç Çayı vadisi boyunca uzanan Araç, antik çağlardan bu yana stratejik bir geçit noktası niteliğindedir. Tarihi süreçte Paflagonya, Roma, Bizans, Candaroğulları ve Osmanlı idarelerinde önemli bir durak olan ilçe; vadinin iki yamacına yayılan sivil mimari örnekleri, tarihi köprüleri ve kaleleriyle zengin bir geçmişe sahiptir. Yerleşimin çevresini saran sarp dağ silsileleri, gür çam ve göknar ormanlarıyla kaplı geniş yaylalar kırsal kimliğin temelini oluşturur.\n\nYüksek dağ köylerinde günümüze kadar korunan geleneksel ahşap konut dokusu ve çantı ambarlar, yörenin orman kültürünü yansıtan önemli mimari miras ögeleridir. Araç Çayı havzasındaki tarım arazileri, yaylalar ve kanyon vadileri doğa yürüyüşü rotaları için zengin olanaklar sunar. Sakin kasaba yaşamı ve korunan tabiatıyla ilçe, Kastamonu ile Karabük arasındaki tarihi yol güzergahında özgün bir durak noktasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Araç Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim yüksek bir tepe üzerinde yer alan savunma yapısıdır. Antik dönemlerden itibaren gözetleme ve koruma amacıyla kullanılan kalede sur izleri ile geniş vadi manzarası izlenebilmektedir.",
+      "gorsel_arama_terimi": "Araç Kalesi Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gemi Kaya Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Paflagonya dönemine tarihlenen ve sarp kayalık yamaçlara oyulmuş mezar odalarından oluşan arkeolojik alandır. Kaya mimarisi ve cephe işçiliği bölgenin antik mezar kültürünü örnekler.",
+      "gorsel_arama_terimi": "Gemi Kaya Kastamonu Araç",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Fındıklı Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe sınırlarında Ilgaz Dağları silsilesinin eteklerinde yer alan, sık göknar ve sarıçam ormanlarıyla çevrili yayladır. Geniş çayırları ve doğal su kaynaklarıyla doğa yürüyüşü ve açık hava rekreasyonu için elverişlidir.",
+      "gorsel_arama_terimi": "Araç Fındıklı Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Araç Kül Çöreği",
+      "aciklama": "Mayalı hamurun köz ve odun külü altında ağır ağır pişirilmesiyle yapılan, yoğun aromalı ve tok kıvamlı geleneksel bir köy çöreğidir."
+    },
+    {
+      "ad": "Banduma",
+      "aciklama": "Kastamonu mutfağının simgesi olan, haşlanmış hindi veya tavuk suyuyla ıslatılan yufkaların ceviz ve tereyağı ile kat kat dizilmesiyle hazırlanan sıcak yemektir."
+    },
+    {
+      "ad": "Siyez Bulguru Pilavı",
+      "aciklama": "Bölgede yetiştirilen ata tohumu siyez bulgurunun tereyağı, soğan ve et suyuyla kısık ateşte pişirilmesiyle yapılan besleyici yöresel pilavdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dağlık ve ormanlık alanları gezmek için mayıs ile ekim ayları arasındaki dönem en uygun zamandır; kış aylarında ise yüksek kesimlerde yoğun kar yağışı görülür.",
+    "ulasim_notu": "Kastamonu il merkezine yaklaşık 45 kilometre mesafede olup Kastamonu-Karabük kara yolu üzerinden kolaylıkla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye bağlı orman köylerindeki ahşap çantı evler ve geleneksel ambarlar yöreye özgü çivisiz geçme mimari tekniğinin başarılı örnekleridir."
+  },
+  "gorsel_arama_terimleri": [
+    "Araç Kalesi Kastamonu",
+    "Araç Kastamonu yaylası"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Daday",
+  "ilce_slug": "daday",
+  "ilce_qid": "Q2674056",
+  "spot": "Kastamonu'nun batısında geniş vadiler, çam ormanları ve geleneksel ahşap konak dokusuyla öne çıkan Daday, köklü at yetiştiriciliği ve yayla kültürüyle tanınır.",
+  "genel_bakis": "Kastamonu il merkezinin batısında, Ilgaz ve Küre Dağları silsileleri arasında yer alan Daday, zengin orman dokusu ve yaylalarıyla Batı Karadeniz'in karakteristik iç kesim coğrafyasını temsil eder. Tarih boyunca Candaroğulları Beyliği ve Osmanlı döneminde önemli bir at yetiştiriciliği merkezi olan ilçe, sivil mimari mirasını yansıtan tarihi ahşap konakları ve korunan kırsal dokusuyla dikkat çeker.\n\nİlçenin dört bir yanını saran iğne yapraklı ormanlar ve Ballıdağ çevresindeki yüksek platolar, doğa yürüyüşü ve yayla turizmi açısından elverişli bir zemin sunar. Ballıdağ'ın temiz havası, Yumurtacı Göleti ve geleneksel ahşap cami mimarisiyle Daday, Karadeniz kırsalının sakinliğini ve tarihi birikimini bir arada yaşatır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ballıdağ Ormanları ve Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Daday sınırları içerisinde yükselen Ballıdağ, yoğun çam ve göknar ormanlarıyla kaplı geniş bir plato alanıdır. Yüksek oksijen oranı, zengin orman florası ve çevresindeki yaylalar doğa yürüyüşü ve açık hava rekreasyonu için önemli bir potansiyel barındırır.",
+      "gorsel_arama_terimi": "Daday Ballıdağ ormanları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Daday Konakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Batı Karadeniz sivil mimarisini yansıtan Daday konakları, zemin katı moloz taş, üst katları ahşap karkas ve çatkı arası kerpiç dolgulu yapısıyla öne çıkar. Geniş saçaklar ve ahşap işçilikli tavanlar dönemin konut kültürünü belgeler.",
+      "gorsel_arama_terimi": "Daday tarihi evleri ahşap konaklar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yumurtacı Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Daday ilçe merkezine yakın mesafede yer alan gölet, çevresini saran çam koruları ve dingin su yüzeyiyle sakin bir mola noktası sunar. Gölet etrafındaki yürüyüş parkurları bölgenin flora ve faunasını gözlemlemek için elverişlidir.",
+      "gorsel_arama_terimi": "Daday Yumurtacı Göleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Daday Tarihi Hükümet Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cumhuriyetin ilk yıllarında inşa edilen ve geleneksel mimari ögeleri bünyesinde barındıran taş-ahşap yapı, ilçe merkezindeki idari hafızanın en somut simgelerindendir.",
+      "gorsel_arama_terimi": "Daday Hükümet Konağı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Daday Etli Ekmeği",
+      "aciklama": "İnce açılmış mayasız yufka içerisine kıyma, soğan ve baharat karışımının yerleştirilip sac üzerinde pişirilmesi ve üzerine tereyağı sürülmesiyle hazırlanan yöresel bir hamur işidir."
+    },
+    {
+      "ad": "Siyez Bulguru Pilavı",
+      "aciklama": "Bölgenin genetik mirası olan antik siyez buğdayından elde edilen bulgurun tereyağı, et suyu ve kuru soğanla ağır ateşte demlenerek pişirildiği besleyici bir yemektir."
+    },
+    {
+      "ad": "Banduma",
+      "aciklama": "Dürüm şeklinde kesilen yufkaların sıcak hindi veya tavuk suyuna batırılıp tepsiye dizilmesi, aralarına tereyağında kavrulmuş ceviz içi ve tiftilmiş et serpiştirilmesiyle yapılır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları ormanlık alanların ve yaylaların serin ikliminde yürüyüş yapmak için en dengeli dönemdir.",
+    "ulasim_notu": "Kastamonu il merkezine yaklaşık 34 kilometre mesafede yer alır; il merkezinden düzenli kara yolu bağlantısıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe genelinde ahşap oymacılığı ve asırlık at yetiştiriciliği geleneği yerel kültürün temel taşları arasındadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Daday Ballıdağ Kastamonu",
+    "Daday konakları tarihi",
+    "Yumurtacı Göleti Daday",
+    "Daday yaylaları orman"
+  ]
+}

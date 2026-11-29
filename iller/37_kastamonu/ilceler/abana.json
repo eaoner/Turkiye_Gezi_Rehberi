@@ -1,0 +1,52 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Abana",
+  "ilce_slug": "abana",
+  "ilce_qid": "Q117230988",
+  "spot": "Karadeniz kıyısında yeşil orman örtüsü ile masmavi denizin buluştuğu Abana, tarihi yerleşimi ve doğal güzellikleriyle öne çıkar.",
+  "genel_bakis": "Kastamonu ilinin kuzeyinde, Karadeniz kıyı şeridinde yer alan Abana, binlerce yıllık geçmişe sahip bir yerleşim yeridir. Antik çağlardan itibaren farklı medeniyetlere ev sahipliği yapmış olan ilçe, Ezine Çayı'nın denize döküldüğü vadide konumlanır. Kıyı boyunca uzanan geniş kumsalları ve hemen arkasında yükselen gür orman örtüsü, ilçeye belirgin bir sahil kasabası hüviyeti kazandırır.\n\nİlçenin geleneksel mimarisinde Karadeniz ahşap yapı tarzı ve cumbalı konak örnekleri görülür. Balıkçılık, kestanecilik ve tarımsal üretim yerel hayatın temel unsurları arasındadır. Hacıveli Kanyonu ve sahil boyunca sıralanan kayalık burunlar, doğa tutkunlarına hem yürüyüş rotaları hem de zengin kıyı manzaraları sunarak keşif imkanı tanır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hacıveli Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Abana sınırları içinde yer alan Hacıveli Deresi'nin aşındırmasıyla oluşan kanyon, dik yamaçları, orman dokusu ve yürüyüş parkuruyla doğa gezileri için uygundur.",
+      "gorsel_arama_terimi": "Abana Hacıveli Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacıveli Koyu ve Tarihi Köşk",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Doğal bir koy yapısına sahip Hacıveli mevkisinde, geleneksel mimariyi yansıtan tarihi yapı kalıntıları ve kıyı manzarası bir arada izlenebilir.",
+      "gorsel_arama_terimi": "Abana Hacıveli Koyu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Harmason Kentsel Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin eski yerleşim alanlarından biri olan bölge, geleneksel ahşap evleri, tarihi camisi ve ulu çınar ağaçlarıyla yerel dokuyu yansıtır.",
+      "gorsel_arama_terimi": "Abana Harmason ahşap cami",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kastamonu Etli Ekmeği",
+      "aciklama": "İnce açılmış yufka içerisine kıyma ve soğan harcı konularak saç üzerinde pişirilen, tereyağı ile lezzetlendirilen geleneksel bir hamur işidir."
+    },
+    {
+      "ad": "Kestane Balı",
+      "aciklama": "Abana'nın zengin kestane ormanlarında üretilen, kendine has aroması ve koyu rengiyle bilinen doğal bal türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı aktiviteleri ve açık hava yürüyüşleri için en uygun dönem haziran ile eylül ayları arasındaki yaz mevsimidir.",
+    "ulasim_notu": "Kastamonu il merkezine yaklaşık 98 kilometre uzaklıkta olup, Küre Dağları üzerinden geçen asfalt karayoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Yörede dokumacılık ve ahşap işçiliği gibi zanaatların yanı sıra balıkçılık kültürü günlük hayatın önemli bir parçasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Abana sahili Kastamonu",
+    "Abana Hacıveli Kanyonu",
+    "Abana Harmason Cami"
+  ]
+}

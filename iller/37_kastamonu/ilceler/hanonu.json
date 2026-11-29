@@ -1,0 +1,63 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Hanönü",
+  "ilce_slug": "hanonu",
+  "ilce_qid": "Q117252744",
+  "spot": "Gökırmak Vadisi boyunca uzanan verimli toprakları, Candaroğulları mirası tarihi hanı ve çivisiz ahşap mimarisiyle Hanönü, kadim kervan yollarının izlerini taşır.",
+  "genel_bakis": "Kastamonu'nun doğusunda, Sinop sınırında konumlanan Hanönü, adını ilçe merkezinde yükselen Candaroğulları dönemi kervansarayından alır. Tarihi İpek Yolu güzergâhında stratejik bir menzil noktası olan yerleşim, Gökırmak'ın hayat verdiği alüvyal ova üzerinde bereketli tarım alanları ve ormanlık yükseltilerle çevrilidir. Antik çağlardan itibaren farklı uygarlıkların geçiş koridoru olan ilçe, geçmişte Gökçeağaç adıyla anılmış ve kervan ticaretinin önemli duraklarından biri olmuştur.\n\nİlçe genelinde geleneksel kırsal mimari doku varlığını sürdürürken, çivisiz çatma tekniğiyle inşa edilmiş ahşap köy camileri Karadeniz'in kadim marangozluk ustalığını yansıtır. Gökırmak Vadisi boyunca sıralanan kavaklıklar, çeltik ve sebze bahçeleri ile çevredeki orman örtüsü, sakin bir doğa ve kültür rotası sunar. Hanönü, Anadolu erenlerinden Şeyh Şaban-ı Veli'nin doğum yeri olmasıyla da manevi ve kültürel bir hafızayı barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Hanönü Hanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Candaroğulları Beyliği döneminde İsfendiyar Bey'in eşi Tatlu Hatun tarafından 1437 yılında yaptırılan kervansaray, moloz taş ve tuğla örgülü duvarları, tekne tonozlu örtü sistemi ve sağlam payeleriyle ilçenin simgesidir.",
+      "gorsel_arama_terimi": "Hanönü Hanı Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yukarı Küreçayı Köyü Ahşap Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On dokuzuncu yüzyılın ikinci yarısında inşa edilen cami, tek bir metal çivi kullanılmadan birbirine geçirilen kaliteli çam kütükleriyle geleneksel ahşap çatma mimarisinin yöredeki seçkin bir örneğidir.",
+      "gorsel_arama_terimi": "Yukarı Küreçayı Köyü Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gökırmak Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kastamonu'dan doğup Boyabat havzasına uzanan vadi, zengin alüvyal toprakları, akarsu kıyısı yürüyüş alanları, flora çeşitliliği ve dingin kırsal peyzajıyla öne çıkar.",
+      "gorsel_arama_terimi": "Gökırmak Vadisi Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çakırçay Köyü Tarihi Yerleşimi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Büyük mutasavvıf Şeyh Şaban-ı Veli'nin doğduğu topraklar olan köy ve mahallesi, geleneksel ahşap samanlıkları, taş temel üzerine kurulu köy evleri ve manevi mirasıyla ziyaret edilir.",
+      "gorsel_arama_terimi": "Hanönü Çakırçay Köyü",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kastamonu Etli Ekmeği",
+      "aciklama": "İnce açılan mayasız hamurun içine kıymalı ve soğanlı harç konularak saç üzerinde pişirilip tereyağı sürülerek sıcak sunulan geleneksel lezzettir."
+    },
+    {
+      "ad": "Siyez Bulguru Pilavı",
+      "aciklama": "Yörede yetiştirilen genetiği korunmuş kadim siyez buğdayından elde edilen bulgurun tereyağı, soğan ve et suyuyla ağır ateşte demlendirilmesiyle pişirilir."
+    },
+    {
+      "ad": "Banduma",
+      "aciklama": "Rulo katlanıp kesilen kuru yufkaların sıcak hindi veya tavuk suyuna batırılıp tepsiye dizilmesi, aralarına ceviz serpilip tereyağı gezdirilmesiyle hazırlanır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Gökırmak Vadisi'nin canlandığı, ılıman hava koşullarının doğa gezilerine imkân tanıdığı mayıs ile ekim ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Kastamonu il merkezine yaklaşık 68 kilometre mesafede bulunan ilçeye D030 karayolu üzerinden Taşköprü güzergâhı takip edilerek ulaşılır.",
+    "kulturel_ipucu": "İlçe pazarının kurulduğu günlerde Gökırmak çevresinde yetiştirilen doğal sebzeler ve yöreye has kuru bakliyat çeşitleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hanönü Hanı Kastamonu",
+    "Yukarı Küreçayı Köyü Camii",
+    "Gökırmak Vadisi Hanönü"
+  ]
+}

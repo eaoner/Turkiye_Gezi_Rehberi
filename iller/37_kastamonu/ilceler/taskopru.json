@@ -1,0 +1,63 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Taşköprü",
+  "ilce_slug": "taskopru",
+  "ilce_qid": "Q49109449",
+  "spot": "Gökırmak kıyısında yükselen tarihi taş köprüsü, antik Pompeiopolis kenti ve tescilli sarımsağıyla köklü bir Paflagonya mirası.",
+  "genel_bakis": "Kastamonu il merkezinin doğusunda yer alan Taşköprü, verimli Gökırmak Vadisi boyunca uzanan zengin tarım arazileri ve antik çağlara uzanan köklü geçmişiyle öne çıkar. Roma İmparatorluğu döneminde Paflagonya eyaletinin önemli merkezlerinden biri haline gelen ve Pompeius tarafından kurulan Pompeiopolis Antik Kenti, ilçenin arkeolojik önemini ortaya koyar. İlçe merkezi, Gökırmak üzerine inşa edilmiş yedi kemerli anıtsal taş köprünün etrafında şekillenmiştir.\n\nİlçenin kırsal dokusunda geleneksel tarım kültürü belirleyici bir rol oynar. Coğrafi işaret tesciline sahip Taşköprü sarımsağı, zengin kükürt oranı ve aromasıyla yalnızca Türkiye'de değil uluslararası alanda da tanınır. Geleneksel ahşap konak mimarisi, tarihi camileri, kaya mezarları ve kuyu kebabı geleneğiyle Taşköprü, Kastamonu'nun kültürel sürekliliğini başarıyla koruyan önemli yerleşimlerindendir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Taşköprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Gökırmak üzerinde 14. yüzyılda Candaroğulları Beyliği döneminde inşa edilen köprü, 68 metre uzunluğa ve 7 sivri kemer gözüne sahiptir. İlçeye adını veren kesme taş yapı, döneminin mühendislik başarısını yansıtır.",
+      "gorsel_arama_terimi": "Taşköprü Tarihi Taş Köprü Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pompeiopolis Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "MÖ 64 yılında Romalı general Pompeius tarafından kurulan ve Roma Paflagonya'sının başkenti olan antik kentte yürütülen kazılarda villa kalıntıları, mozaikler ve anıtsal sütunlar gün yüzüne çıkarılmıştır.",
+      "gorsel_arama_terimi": "Pompeiopolis Kastamonu",
+      "wikidata_qid": "Q1638202"
+    },
+    {
+      "ad": "Karakalar Kaya Mezarı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçeye bağlı Donalar (Karakalar) köyü yakınlarında sarp bir kayalığa oyulmuş Paflagonya dönemi kaya mezarıdır. Cephesinde yer alan kabartma figürler ve sütunlu mimarisiyle bölgenin arkaik mezar mimarisini sergiler.",
+      "gorsel_arama_terimi": "Donalar Kaya Mezarı Taşköprü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Taşköprü Kent Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçe merkezindeki tarihi yapıda hizmet veren müze, Taşköprü sarımsağının üretim aşamalarını, ilçenin geleneksel zanaatlarını ve Pompeiopolis kazılarından elde edilen buluntuları sergiler.",
+      "gorsel_arama_terimi": "Taşköprü Kent Müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Taşköprü Kuyu Kebabı",
+      "aciklama": "Tuğla veya taştan örülen özel derin kuyularda, çam çırası ateşinde saatlerce asılarak kendi buharında ve yağında pişirilen geleneksel kuzu eti kebabıdır."
+    },
+    {
+      "ad": "Taşköprü Sarımsağı",
+      "aciklama": "İlçenin mikroklimasında ve killi-tınlı topraklarında yetişen, yüksek kuru madde ve kükürt oranı sayesinde uzun süre bozulmadan saklanabilen dünyaca ünlü coğrafi işaretli sarımsaktır."
+    },
+    {
+      "ad": "Etli Ekmek",
+      "aciklama": "İnce açılmış yufka hamuru içerisine ince kıyılmış baharatlı kıyma ve soğan harcının konularak saç üzerinde pişirilip tereyağı ile yağlandığı yöresel hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik açık hava alanları ve kent dokusunu gezmek için en elverişli dönem mayıs-ekim ayları arasıdır.",
+    "ulasim_notu": "Kastamonu il merkezine yaklaşık 42 kilometre mesafede bulunan ilçeye D030 karayolu üzerinden karayoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Ağustos ayı sonu ile eylül ayı başı sarımsak hasadı dönemidir; bu süreçte ilçede tarımsal hareketlilik gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Taşköprü Tarihi Taş Köprü Kastamonu",
+    "Pompeiopolis Kastamonu",
+    "Donalar Kaya Mezarı Taşköprü"
+  ]
+}

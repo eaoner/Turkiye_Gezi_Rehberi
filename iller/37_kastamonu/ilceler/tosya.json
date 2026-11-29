@@ -1,0 +1,64 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Tosya",
+  "ilce_slug": "tosya",
+  "ilce_qid": "Q117272530",
+  "spot": "Ilgaz Dağı eteklerinde verimli Devrez Çayı vadisine kurulan Tosya, asırlık çeltik tarımı, ahşap el sanatları ve zengin dokumacılık mirasıyla öne çıkar.",
+  "genel_bakis": "Kastamonu'nun güney ucunda, İç Anadolu ile Karadeniz geçiş kuşağında yer alan Tosya, köklü geçmişi ve zengin tarım kültürüyle dikkat çeker. Devrez Çayı'nın suladığı alüvyonlu topraklarda yetiştirilen pirinç, ilçenin asırlardır süregelen ekonomik ve kültürel omurgasını oluşturur. Antik çağlardan itibaren önemli kervan yollarının kesişim noktasında bulunan ilçe, İpek Yolu üzerindeki stratejik konumunu uzun süre korumuştur.\n\nİlçenin geleneksel dokusunu Ilgaz Dağı'nın eteklerine yayılan çam ormanları, yüksek yaylalar ve zanaatkârlık kültürü tamamlar. Tarihi bağ evleri, ahşap kapı ve pencere oymacılığı ile Tosya çakısı gibi geleneksel el sanatları günümüzde de varlığını sürdürür. Doğal su kaynakları, yaylaları ve tarihi anıt ağaçlarıyla Tosya, Batı Karadeniz'in karakterini yansıtan özgün bir yerleşimdir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dipsizgöl Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ilgaz Dağları silsilesinde yer alan tabiat parkı, çam ormanlarıyla çevrili krater kökenli kraterik gölü, yürüyüş patikaları ve zengin bitki örtüsüyle bilinir.",
+      "gorsel_arama_terimi": "Tosya Dipsizgöl Tabiat Parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Abdurrahmanpaşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tosya merkezinde 1584 yılında inşa edilen cami, klasik Osmanlı dönemi taş işçiliği, ahşap minberi ve kubbe mimarisiyle ilçenin en önemli anıtsal yapısıdır.",
+      "gorsel_arama_terimi": "Tosya Abdurrahmanpaşa Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gavur Kayalıkları ve Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Devrez Vadisi'ne bakan dik yamaçlara oyulmuş Paflagonya ve Roma dönemlerine tarihlenen kaya mezarları ile kaya sığınakları arkeolojik kalıntılardan oluşur.",
+      "gorsel_arama_terimi": "Tosya kaya mezarları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeşilgöl ve Seki Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tosya'nın güney yamaçlarında yer alan yayla, zengin çam ve köknar ormanları ortasındaki küçük göleti ve serin yayla havasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Tosya Seki Yaylası Yeşilgöl",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tosya Pirinci ve Pilavı",
+      "aciklama": "Devrez Çayı vadisinde yetiştirilen Sarıkılçık pirincinden tereyağı ve et suyu ile demlendirilerek pişirilen yöresel pilav."
+    },
+    {
+      "ad": "Tosya Keşkeği",
+      "aciklama": "Aşurelik buğday ile etin çömlek kaplarda fırında uzun süre pişirilip tokmakla dövülerek hazırlandığı geleneksel lezzet."
+    },
+    {
+      "ad": "Üç Kulak Mantısı",
+      "aciklama": "İnce açılan hamurun üçgen şeklinde kıymayla kapatılıp haşlanması ve üzerine yoğurt ile tereyağlı sos dökülerek sunulması."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ile ekim ayları arasındaki dönem, yaylaların ve çeltik tarlalarının canlı manzarasını görmek için en uygun zamandır.",
+    "ulasim_notu": "D100 (E80) karayolu üzerinde bulunan ilçeye kara yoluyla Kastamonu, Çankırı ve Çorum üzerinden rahatlıkla ulaşılır.",
+    "kulturel_ipucu": "İlçe merkezindeki zanaatkârlar çarşısında geleneksel ahşap oymacılığı ve Tosya çakısı ustalarının çalışmalarını izleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Tosya Dipsizgöl Tabiat Parkı",
+    "Tosya Abdurrahmanpaşa Camii",
+    "Tosya pirinç tarlaları Devrez",
+    "Tosya tarihi evleri Kastamonu"
+  ]
+}

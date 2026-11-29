@@ -1,0 +1,52 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Doğanyurt",
+  "ilce_slug": "doganyurt",
+  "ilce_qid": "Q2861496",
+  "spot": "Küre Dağları'nın dik yamaçlarla Karadeniz'e kavuştuğu kıyıda yer alan Doğanyurt; el değmemiş koyları, kestane ormanları ve sakin balıkçı kasabası dokusuyla öne çıkar.",
+  "genel_bakis": "Kastamonu'nun Karadeniz kıyı kuşağında, Cide ile İnebolu arasında konumlanan Doğanyurt, tarih boyunca denizcilik ve balıkçılıkla iç içe yaşamış bir sahil yerleşimidir. Antik dönemde ve Osmanlı kaynaklarında Hoşalay ile Meset adlarıyla anılan ilçe, Küre Dağları'nın denize dik inen engebeli coğrafyası nedeniyle geniş tarım alanları yerine orman varlığı ve kıyı zenginliğiyle şekillenmiştir. Dik yamaçları saran gür kestane ve kayın ormanları, denizle birleştiği noktalarda falezler ve doğal koylar meydana getirir.\n\nİlçenin geleneksel mimari dokusunda, sarp arazinin gereği olarak yamaçlara serpiştirilmiş ahşap karkas Karadeniz evleri belirgindir. Karadeniz sahil yolu boyunca uzanan ilçe merkezi, korunaklı balıkçı barınağı ve sakin sahil bandıyla bölgenin dingin atmosferini yansıtır. Zengin flora örtüsü sayesinde arıcılığın yaygın olduğu Doğanyurt, bölgeye özgü kestane balı üretimi ve mevsim balıkçılığı kültürüyle Batı Karadeniz'in kırsal denizcilik mirasını korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Meset Kalesi ve Asar Tepe",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim yüksek bir tepe üzerinde konumlanan antik gözetleme noktasında sur temelleri ve taş kalıntılar yer alır. Pontus dönemine uzanan tarihi geçmişiyle ilçe kıyısını ve limanı denetleyen tepe, geniş bir Karadeniz seyir alanı sunar.",
+      "gorsel_arama_terimi": "Doganyurt Meset Kalesi Asar Tepe Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kayran Koyu ve Sahili",
+      "kategori": "Doğal Alan",
+      "aciklama": "Doğanyurt kıyı şeridinde yer alan koy, çakıllı doğal plajı ve arkasındaki yeşil orman dokusuyla ilçenin en dingin kıyı noktalarından biridir. Karadeniz'in dalga aşındırmasıyla şekillenen falezler ve berrak deniz yapısı dikkat çeker.",
+      "gorsel_arama_terimi": "Doganyurt Kayran koyu sahili Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Doğanyurt Balıkçı Barınağı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinin kıyıya açılan kalbi niteliğindeki barınak, geleneksel Karadeniz balıkçılığının günlük ritmini yansıtır. Mendirek hattı, kıyıya çekilen ahşap tekneler ve ağ tamir eden yöre sakinleriyle ilçenin yaşayan deniz kültürünü temsil eder.",
+      "gorsel_arama_terimi": "Doganyurt balikci barinagi liman Kastamonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Doğanyurt Kestane Balı",
+      "aciklama": "Küre Dağları'nın kıyıya bakan yamaçlarındaki kestane ormanlarından elde edilen, koyu rengi, hafif acımtırak tadı ve yoğun kıvamıyla öne çıkan coğrafi nitelikli bal çeşididir."
+    },
+    {
+      "ad": "Tava Hamsi ve Mevsim Balıkları",
+      "aciklama": "Doğanyurt kıyılarından avlanan taze balıkların mısır ununa bulanarak bakır tavada az yağda kızartılmasıyla hazırlanan geleneksel sahil lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri, kıyı gezileri ve açık hava keşifleri için en verimli dönem haziran ile eylül ayları arasındaki yaz mevsimidir.",
+    "ulasim_notu": "Kastamonu merkezine yaklaşık 120 kilometre mesafedeki ilçeye Cide veya İnebolu üzerinden virajlı kıyı kara yoluyla ulaşılır.",
+    "kulturel_ipucu": "İlçe merkezindeki balıkçı barınağında sabahın erken saatlerinde ağlarını toplayan balıkçıların günlük yaşamı izlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Doganyurt limani Kastamonu",
+    "Doganyurt Asar Tepe manzarasi",
+    "Doganyurt sahili Karadeniz"
+  ]
+}

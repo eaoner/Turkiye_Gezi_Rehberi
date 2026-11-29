@@ -1,0 +1,55 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Ağlı",
+  "ilce_slug": "agli",
+  "ilce_qid": "Q117230984",
+  "spot": "Küre Dağları'nın eteklerinde yükselen sarp kalesi, yemyeşil yaylaları ve asırlık ahşap mimarisiyle Ağlı, Batı Karadeniz'in huzurlu bir dağ kasabasıdır.",
+  "genel_bakis": "Kastamonu'nun kuzey kesiminde, Küre Dağları silsilesinin ormanlık vadileri arasında konumlanan Ağlı, sarp topoğrafyası ve zengin bitki örtüsüyle öne çıkar. Antik dönemlerden günümüze uzanan yerleşim izleri, sarp kayalıklar üzerine inşa edilmiş tahkimat kalıntıları ve geleneksel Karadeniz ahşap yapı kültürü ilçenin tarihi karakterini şekillendirir. Dağlık arazi yapısı yerleşimi korunaklı kılarken, ilçe merkezi çevresindeki yaylalar ve su havzaları bozulmamış bir kırsal peyzaj sunar.\n\nYüksek rakımın etkisiyle şekillenen serin yayla iklimi, zengin çam ve köknar ormanlarıyla birleşerek doğa yürüyüşleri ve açık hava keşifleri için elverişli bir zemin hazırlar. Geleneksel ahşap konut dokusu, asırlık çantı mimarisi örnekleri ve yaylacılık geleneği ilçenin kültürel kimliğini yaşatmaktadır. Sakin atmosferini koruyan ilçe, Küre Dağları havzasında doğa ve tarihle baş başa kalmak isteyenler için özgün bir güzergah niteliği taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ağlı Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin batısında sarp doğal kayalıklar üzerine inşa edilmiş tarihi savunma yapısıdır. İlk Çağ ve Doğu Roma dönemlerine uzanan geçmişiyle bilinen kalede moloz taş sur kalıntıları, kaya sarnıçları ve gözetleme noktaları yer alır.",
+      "gorsel_arama_terimi": "Ağlı Kalesi Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tunus Tepesi ve Fas Tarlası",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezine hakim bir konumda bulunan ve yöresel kültürde Tunus Tepesi olarak adlandırılan alan, geleneksel ahşap çantı mimarisiyle inşa edilmiş tarihi açık türbe kalıntısına ve geniş bir vadi manzarasına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Ağlı Tunus Tepesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağlı Yaylaları ve Çiftlik Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Küre Dağları'nın güney yamaçlarında uzanan, çam ve köknar ormanlarıyla çevrili yüksek rakımlı yayla sahasıdır. Temiz hava akımı, zengin flora ve yürüyüş patikaları sunar.",
+      "gorsel_arama_terimi": "Ağlı Kastamonu yayla",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ağlı Kavurması",
+      "aciklama": "Yüksek rakımlı yaylalarda kekik ve dağ otlarıyla beslenen hayvanların etinden geleneksel usullerle, kısık ateşte kendi yağıyla pişirilen yöresel kavurmadır."
+    },
+    {
+      "ad": "Kastamonu Etli Ekmeği",
+      "aciklama": "İnce açılmış mayasız yufka içerisine kıyma, soğan ve baharat harcı konularak saç veya taş fırında pişirilen, tereyağı ile yağlanarak sunulan geleneksel hamur işidir."
+    },
+    {
+      "ad": "Siyez Bulguru Pilavı",
+      "aciklama": "Yörenin atalık siyez buğdayından elde edilen bulgurun tereyağı, soğan ve et suyu ile ağır ateşte demlendirilmesiyle hazırlanan besleyici bir pilavdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yüksek rakım nedeniyle kış ayları sert ve kar yağışlı geçer; doğa yürüyüşleri ve yayla ziyaretleri için mayıs ayı sonundan ekim başına kadar olan dönem en uygun zamandır.",
+    "ulasim_notu": "Kastamonu il merkezine yaklaşık 50 kilometre mesafede bulunan ilçeye kara yolu bağlantısıyla ulaşım sağlanır; dağlık güzergahta virajlı yollara dikkat edilmelidir.",
+    "kulturel_ipucu": "İlçe genelinde ahşap çantı mimarisiyle yapılmış geleneksel ambarlar ve samanlıklar kırsal mimari mirasın özgün örnekleridir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ağlı Kalesi Kastamonu",
+    "Ağlı Kastamonu manzarası"
+  ]
+}

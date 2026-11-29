@@ -1,0 +1,56 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "İhsangazi",
+  "ilce_slug": "ihsangazi",
+  "ilce_qid": "Q117252761",
+  "spot": "Ilgaz Dağları'nın kuzey yamaçlarında kadim siyez buğdayının gen merkezine ev sahipliği yapan İhsangazi, yemyeşil yaylaları ve dingin kırsal mimarisiyle öne çıkar.",
+  "genel_bakis": "Kastamonu il merkezinin güneybatısında konumlanan İhsangazi, Ilgaz Dağları silsilesinin eteklerinde bereketli vadiler boyunca uzanır. Bölgenin en ayırt edici özelliği, geçmişi on bin yıl öncesine uzanan ve genetik yapısını koruyan tek taneli siyez buğdayının üretim merkezi olmasıdır. Tarımsal mirasın yanı sıra geniş orman örtüsü, vadi tabanları ve serin dağ havası, ilçeye Karadeniz ile İç Anadolu geçiş kuşağının kendine has doğasını kazandırır.\n\nİlçenin kırsal dokusunda ahşap çatkılı geleneksel konutlar, yayla yerleşimleri ve asırlık su değirmenleri geçmişin üretim biçimlerini günümüze taşır. Ilgaz silsilesine bağlanan patikalar ve yayla yolları, doğa yürüyüşü ve kır fotoğrafçılığı için elverişli güzergâhlar sunar. İhsangazi, sakin vadi manzaraları ve köklü tarım kültürüyle Kastamonu'nun özgün durakları arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Haraçoğlu Camii ve Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İhsangazi ilçe merkezinde yer alan yapı topluluğu, Osmanlı döneminden günümüze ulaşan dini ve kültürel mirasın en belirgin simgesidir. Yöresel mimari ögelerini taşıyan cami ve yanında yer alan türbe, bölgenin manevi tarihini yansıtır.",
+      "gorsel_arama_terimi": "Haraçoğlu Camii İhsangazi Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gökçebey Yaylası ve Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ilgaz eteklerine doğru yükselen çam ve göknar ormanlarıyla çevrili yayla, temiz dağ havası ve zengin bitki örtüsüyle dikkat çeker. İlkbahar ve yaz aylarında yöre halkının yaylacılık geleneğini sürdürdüğü geniş açıklıklara sahiptir.",
+      "gorsel_arama_terimi": "İhsangazi ormanları yaylası Kastamonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Su Değirmenleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe genelindeki dere yatakları üzerinde kurulu asırlık taş değirmenler, hasat edilen siyez buğdayının geleneksel yöntemlerle una ve bulgura dönüştürüldüğü yaşayan zanaat mekânlarıdır.",
+      "gorsel_arama_terimi": "İhsangazi su değirmeni Kastamonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Siyez Bulguru Pilavı",
+      "aciklama": "İhsangazi topraklarında yetişen kabuklu siyez buğdayından elde edilen iri taneli bulgurun tereyağı ve soğanla ağır ateşte demlendirilerek pişirildiği besleyici yöresel pilav."
+    },
+    {
+      "ad": "Siyez Ekmeği",
+      "aciklama": "Genetiği değişmemiş atalık siyez ununun ekşi maya ve odun ateşi fırınlarında pişirilmesiyle yapılan, yoğun aromalı ve tok yapılı geleneksel ekmek."
+    },
+    {
+      "ad": "Ecevit Çorbası",
+      "aciklama": "Süzme yoğurt, pirinç veya siyez bulguru ile taze nane ve tereyağlı sosun harmanlanmasıyla hazırlanan Kastamonu ve İhsangazi yöresine özgü çorba."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ile sonbahar başı arasındaki dönem; özellikle siyez tarlalarının sarardığı ve hasadın yapıldığı ağustos ile eylül ayları iklim açısından en uygun zamandır.",
+    "ulasim_notu": "Kastamonu il merkezine yaklaşık 35 kilometre mesafede olup il merkezinden kalkan minibüsler veya kara yolu bağlantısıyla rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "İlçeyi gezerken geleneksel taş değirmenlerde siyez buğdayının işlenme aşamalarını gözlemleyebilir, yerel pazarlarda işlenmemiş atalık tahıl ürünlerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "İhsangazi Kastamonu",
+    "İhsangazi siyez tarlası Kastamonu",
+    "Haraçoğlu Camii İhsangazi"
+  ]
+}

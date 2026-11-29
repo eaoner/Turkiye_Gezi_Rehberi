@@ -1,0 +1,64 @@
+{
+  "plaka": "37",
+  "il_adi": "Kastamonu",
+  "ilce_adi": "Pınarbaşı",
+  "ilce_slug": "pinarbasi",
+  "ilce_qid": "Q49107738",
+  "spot": "Küre Dağları'nın kalbinde yer alan Pınarbaşı; derin kanyonları, mağara sistemleri ve çağlayanlarıyla Batı Karadeniz'in seçkin karstik doğasını barındırır.",
+  "genel_bakis": "Kastamonu il merkezinin kuzeybatısında yer alan Pınarbaşı, Küre Dağları Millî Parkı sınırlarında uzanan karstik yapısıyla tanınır. İlçe coğrafyası, akarsuların kireç taşı katmanlarını milyonlarca yıl boyunca aşındırması sonucu biçimlenmiş derin vadiler, kanyon boğazları ve mağara ağlarıyla çevrilidir. Yoğun orman örtüsü, bölgenin serin iklimi ve zengin biyolojik çeşitliliğiyle birleşerek doğa yürüyüşleri için özgün bir coğrafya oluşturur.\n\nValla ve Horma gibi derin yarıklar, Ilıca Şelalesi ve Ilgarini Mağarası gibi jeolojik oluşumlar ilçenin başlıca doğal değerlerini meydana getirir. Kırsal kesiminde geleneksel ahşap mimarinin korunduğu köy yerleşimleri bulunur. Pınarbaşı, sarp tabiatı ve karstik yeryüzü şekilleriyle Karadeniz orman ekosisteminin bozulmamış örneklerini sergiler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Valla Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Devrekani Çayı'nın Küre Dağları'nı yarmasıyla oluşan kanyon, yüzlerce metreye ulaşan sarp kireç taşı duvarlarıyla Türkiye'nin en derin kanyon geçitleri arasında yer alır. Muratbaşı Köyü yakınlarındaki ahşap seyir terası, vadinin sarp profilini ve derin yarıklarını panoramik açıdan gözlemleme imkânı sunar.",
+      "gorsel_arama_terimi": "Valla Kanyonu",
+      "wikidata_qid": "Q6043236"
+    },
+    {
+      "ad": "Horma Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Zarı Çayı üzerinde uzanan kanyon, kireç taşı kayalıklarına çelik konstrüksiyonla monte edilmiş asma yürüyüş yoluyla geçilir. Ahşap yürüyüş parkuru, vadi boyunca uzanan dev kazanlarını ve dik kaya duvarlarını doğrudan izleme imkânı tanıyarak Ilıca Şelalesi'ne bağlanır.",
+      "gorsel_arama_terimi": "Horma Kanyonu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ilıca Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Horma Kanyonu'nun çıkış noktasında yer alan şelale, yaklaşık 14 metre yükseklikten dökülerek kayalık tabanda doğal bir gölet meydana getirir. Çevresindeki gür gürgen ve kayın ağaçlarıyla çevrili alan, karstik su kaynaklarının oluşturduğu serin bir duraktır.",
+      "gorsel_arama_terimi": "Ilıca Şelalesi",
+      "wikidata_qid": "Q21526017"
+    },
+    {
+      "ad": "Ilgarini Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yamanlar Köyü yakınlarındaki Küre Dağları orman kuşağında yer alan karstik mağara, yüzlerce metre derinliğe ve sarkıt-dikit oluşumlarına sahiptir. İç kesimlerinde Geç Roma ve Bizans dönemlerine tarihlenen dini ibadet ve barınma izleri taşıyan kalıntılar bulunur.",
+      "gorsel_arama_terimi": "Ilgarini Mağarası",
+      "wikidata_qid": "Q6045164"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Pınarbaşı Kara Çorba",
+      "aciklama": "İlçeye özgü yabani kızılcık veya dağ eriği ekşisiyle hazırlanan, içerisine dövülmüş buğday veya mercimek eklenen geleneksel ekşi bir yerel çorbadır."
+    },
+    {
+      "ad": "Banduma",
+      "aciklama": "Kastamonu genelinde olduğu gibi Pınarbaşı'nda da pişirilen yufkaların et suyuyla ıslatılıp ceviz içi ve hindi veya tavuk etiyle kat kat dizilmesiyle hazırlanan yöresel bir yemektir."
+    },
+    {
+      "ad": "Kestane Balı",
+      "aciklama": "Küre Dağları'nın kuzey yamaçlarındaki doğal kestane ormanlarından elde edilen, koyu kıvamlı ve hafif buruk aromaya sahip doğal baldır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları su debisi, yaprak renkleri ve yürüyüş parkurları açısından en verimli dönemdir; kış aylarında sarp yollar karlı olabilir.",
+    "ulasim_notu": "Kastamonu merkezden veya Azdavay üzerinden kara yoluyla ulaşılır. Kanyon yürüyüş yolları ve mağara patikaları için kaymayan tabanlı ayakkabı tercih edilmelidir.",
+    "kulturel_ipucu": "İlçe köylerinde ahşap mimarili serenderler ve çantı tarzı yapılar hâlâ korunmakta olup orman köylülerinin ahşap el sanatları geleneksel dokuyu yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Valla Kanyonu",
+    "Horma Kanyonu",
+    "Ilıca Şelalesi",
+    "Ilgarini Mağarası"
+  ]
+}

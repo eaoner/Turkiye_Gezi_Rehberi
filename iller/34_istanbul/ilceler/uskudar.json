@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Üsküdar",
+  "ilce_slug": "uskudar",
+  "ilce_qid": "Q49110521",
+  "spot": "İstanbul Boğazı'nın Anadolu yakasında yer alan Üsküdar; köklü külliyeleri, sarayları ve sahil şeridiyle kentin tarihsel kimliğini yansıtan önemli bir yerleşimdir.",
+  "genel_bakis": "İstanbul Boğazı'nın Anadolu kıyısında uzanan Üsküdar, antik çağlardan bu yana stratejik konumu ve liman kimliğiyle öne çıkan tarihi bir yerleşim merkezidir. Bizans döneminde Hrisopolis adıyla anılan bölge, Osmanlı idaresine geçtikten sonra başkentin önemli menzil duraklarından biri haline gelmiş; padişah hanımları ve sadrazamlar adına inşa edilen anıtsal camiler, külliyeler, çeşmeler ve tekkelerle donatılmıştır. Sahil hattından tepelere doğru yükselen sokak dokusu, asırlık çınarları ve geleneksel mahalle kültürüyle kentin geçmiş mirasını kesintisiz taşımaktadır.\n\nİlçenin mimari zenginliği, Mimar Sinan'ın imzasını taşıyan Mihrimah Sultan ve Şemsi Ahmed Paşa camileri gibi sahil yapılarıyla başlar; Çamlıca tepelerinin panoramik Boğaz manzarası ve Kuzguncuk gibi özgün sivil mimari dokusunu koruyan semtleriyle derinlik kazanır. Hem denizden hem karadan Boğaz geçişlerinin merkezinde bulunan Üsküdar, kültürel mirası ve anıtsal yapılarıyla İstanbul'un kentsel hafızasında belirleyici bir yere sahiptir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kız Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Salacak açıklarındaki küçük bir adacık üzerinde konumlanan yapı, antik dönemden günümüze uzanan gözetleme, savunma ve fener işlevleriyle Boğaz girişinin simgesel anıtlarındandır.",
+      "gorsel_arama_terimi": "Kız Kulesi Üsküdar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Beylerbeyi Sarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Boğaziçi kıyısında Sultan Abdülaziz döneminde inşa edilen saray, mermer işçiliği, Boğaz manzaralı bahçeleri ve neobarok mimari unsurlarıyla Osmanlı saray mimarisinin seçkin örneklerindendir.",
+      "gorsel_arama_terimi": "Beylerbeyi Sarayı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mihrimah Sultan Camii (İskele Camii)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Üsküdar meydanında Mimar Sinan tarafından inşa edilen külliye ve cami, yüksek kemerli revakları ve çift minaresiyle dönemin klasik Osmanlı mimarlık anlayışını yansıtır.",
+      "gorsel_arama_terimi": "Mihrimah Sultan Camii Üsküdar",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kuzguncuk Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Boğaz kıyısında yer alan semt; yan yana sıralanan ahşap köşkleri, cumbalı yapıları, çınar altı meydanı ve asırlık sokak dokusuyla çok kültürlü kentsel mirası korumaktadır.",
+      "gorsel_arama_terimi": "Kuzguncuk evleri Üsküdar",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Boğaz Palamutu ve Lüferi",
+      "aciklama": "İstanbul Boğazı'nın mevsimsel akıntılarında avlanan palamut ve lüfer, taze ızgara ve buğulama yöntemleriyle hazırlanan geleneksel Boğaziçi balık kültürü lezzetlerindendir."
+    },
+    {
+      "ad": "Saray Usulü Zeytinyağlı Enginar",
+      "aciklama": "Taze bakla ve garnitürlerle zeytinyağında ağır ateşte pişirilen enginar, tarihi Osmanlı mutfağından günümüze taşınan hafif ve köklü bir zeytinyağlı yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, Boğaz kıyısında ve korularda yürüyüş yapmak ile tarihi anıtları serin havada gezmek için son derece elverişlidir.",
+    "ulasim_notu": "Üsküdar meydanına Eminönü, Beşiktaş ve Karaköy'den şehir hatları vapurlarıyla doğrudan ulaşılabilir; ayrıca Marmaray ve metro hatları kesintisiz raylı ulaşım sağlar.",
+    "kulturel_ipucu": "Sahildeki klasik dönem camilerini ziyaret ederken avlu çeşmeleri ve hazirelerdeki taş işçiliklerini incelemek ilçe tarihini anlamaya yardımcı olur."
+  },
+  "gorsel_arama_terimleri": [
+    "Kız Kulesi Üsküdar",
+    "Beylerbeyi Sarayı Boğaz",
+    "Mihrimah Sultan Camii Üsküdar",
+    "Kuzguncuk ahşap evleri"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Bahçelievler",
+  "ilce_slug": "bahcelievler",
+  "ilce_qid": "Q788634",
+  "spot": "Osmanlı sivil mimarisinin nadide örneklerinden Siyavuşpaşa Kasrı, tarihi taş köprüleri ve modern kent parklarıyla Avrupa Yakası'nın merkezi ilçesi.",
+  "genel_bakis": "Bahçelievler, Osmanlı İmparatorluğu döneminde saray erkanının ve devlet ricalinin sayfiye, av ve çiftlik alanı olarak değerlendirdiği stratejik bir kentsel geçiş hattında kurulmuştur. On altıncı yüzyılda veziriazamlık yapan Siyavuş Paşa tarafından inşa ettirilen köşk, havuz ve su yapıları, yerleşimin erken dönem mimari kimliğini oluşturmuştur. Cumhuriyetin ilk yıllarında Bakırköy'e bağlı bir tarım ve bağcılık alanı hüviyetini sürdüren bölge, 1950'li yıllardan itibaren modern bahçeli konut projeleri ve kooperatifleşme hareketleriyle planlı bir yerleşime dönüşmüş, 1992 yılında müstakil ilçe statüsünü kazanmıştır.\n\nGünümüzde İstanbul'un Avrupa Yakası'ndaki en dinamik merkezlerinden biri olan ilçe, geçmişin anıtsal su yapılarından Çobançeşme ve Viranköprü gibi tarihi taş köprülerini barındırır. Geniş yeşil alanları, botanik parkları, kültür merkezleri ve köklü eğitim kurumlarıyla harmanlanan Bahçelievler, geleneksel mahalle dokusu ile çağdaş metropol yaşamını bir arada sürdüren önemli bir yerleşim merkezidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Siyavuşpaşa Kasrı (Havuzlu Köşk)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On altıncı yüzyılda Sadrazam Siyavuş Paşa tarafından Mimar Sinan ekolüyle inşa ettirildiği kabul edilen köşk, kesme taş mimarisi ve önündeki havuzuyla Osmanlı sivil mimarisinin ilçedeki en önemli anıtıdır.",
+      "gorsel_arama_terimi": "Siyavuspasa Kasri Bahcelievler",
+      "wikidata_qid": "Q6029742"
+    },
+    {
+      "ad": "Çobançeşme Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ayamama Deresi üzerinde Doğu Roma veya erken Osmanlı döneminde inşa edildiği bilinen, altı kemerli kesme taş yapısıyla tarihi kervan yollarının su geçişini sağlayan anıtsal köprüdür.",
+      "gorsel_arama_terimi": "Cobancesme Koprusu Istanbul",
+      "wikidata_qid": "Q109119944"
+    },
+    {
+      "ad": "Havutçu Murat Köprüsü (Viranköprü)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tavukçu Deresi üzerinde yer alan ve Osmanlı döneminde Edirne yolu güzergâhındaki askeri ve ticari ulaşımı sağlayan tarihi kesme taş kemerli köprü kalıntısıdır.",
+      "gorsel_arama_terimi": "Virankopru Bahcelievler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Milli Egemenlik Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinde geniş yeşil dokusu, yürüyüş parkurları, dinlenme alanları ve açık hava amfitiyatrosuyla kent sakinlerinin nefes aldığı en köklü rekreasyon alanıdır.",
+      "gorsel_arama_terimi": "Bahcelievler Milli Egemenlik Parki",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Balkan Muhacir Böreği",
+      "aciklama": "Bölgenin iskan döneminde Balkan göçmenlerinin getirdiği, ince el açması yufka ve lor peyniriyle fırınlanan çıtır tepsi böreği."
+    },
+    {
+      "ad": "Geleneksel Tulumba Tatlısı",
+      "aciklama": "Kızartılmış hamurun kıvamlı şeker şerbetiyle buluşturulmasıyla hazırlanan, dışı çıtır içi yumuşak geleneksel sokak tatlısı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Parkların ve açık hava tarihi kasır çevresinin keyifle gezilebileceği nisan, mayıs ve sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "M1A Yenikapı-Atatürk Havalimanı metro hattı, Metrobüs hattı ve Marmaray bağlantıları sayesinde ilçeye kolayca ulaşım sağlanır.",
+    "kulturel_ipucu": "Siyavuşpaşa Kasrı'nı incelerken köşkün taş işçiliğine ve çevresindeki peyzaj düzenlemesine dikkat edilmesi tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Siyavuspasa Kasri Bahcelievler",
+    "Cobancesme Koprusu Istanbul",
+    "Bahcelievler Milli Egemenlik Parki"
+  ]
+}

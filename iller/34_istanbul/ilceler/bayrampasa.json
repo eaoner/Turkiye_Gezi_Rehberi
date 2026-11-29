@@ -1,0 +1,56 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Bayrampaşa",
+  "ilce_slug": "bayrampasa",
+  "ilce_qid": "Q791567",
+  "spot": "Tarihi su yolları mirası, köklü Balkan göçmen kültürü ve kentsel dönüşümle şekillenen hareketli yapısıyla İstanbul'un merkezi noktalarından biri.",
+  "genel_bakis": "Tarihsel kökenleri Osmanlı dönemine uzanan Bayrampaşa, IV. Murad devri sadrazamlarından Bayram Paşa'nın burada kurduğu çiftlik ve köşk ile anılmaya başlamıştır. Yüzyıllar boyunca Tarihi Yarımada'nın sebze ve meyve ihtiyacını karşılayan geniş tarım arazilerine ve bağlara ev sahipliği yapan bölge, özellikle Osmanlı başkentinin hayati su dağıtım şebekesini oluşturan su kemerleri ve isale hatlarının geçtiği kilit bir coğrafyada konumlanmıştır.\n\nCumhuriyet döneminde Balkanlar'dan gelen yoğun göç dalgalarıyla nüfus ve toplumsal yapısı dönüşen ilçe, zengin bir Rumeli kültürel dokusu kazanmıştır. Geleneksel mutfak alışkanlıkları, köklü dayanışma kültürü ve sanayi yerleşimleriyle harmanlanan Bayrampaşa, günümüzde modern kültür alanları, parkları ve ulaşım ağlarıyla İstanbul'un metropol dokusunda önemli bir kavşak noktası niteliği taşır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ali Paşa Su Kemeri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mimar Sinan tarafından inşa edilen Halkalı Su Yolları sisteminin önemli halkalarından biridir. Osmanlı döneminde kentin su ihtiyacını karşılayan kargir kemer, dönemin hidrolik mimari mühendisliğini yansıtır.",
+      "gorsel_arama_terimi": "Ali Paşa Kemeri Bayrampaşa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ferhat Paşa Külliyesi ve Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Klasik Osmanlı mimarisinin izlerini taşıyan yapı topluluğu, 16. yüzyılın sonlarında Mimar Sinan tarafından inşa edilmiştir. Külliye, bölgedeki Osmanlı yerleşim çekirdeğinin önemli bir anıtıdır.",
+      "gorsel_arama_terimi": "Ferhat Paşa Camii Bayrampaşa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bayrampaşa Şehir Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin merkezinde yer alan geniş yeşil alan; yürüyüş yolları, yapay göletler, amfitiyatro ve dinlenme alanlarıyla kentsel yoğunluk içerisinde açık hava etkinlikleri sunar.",
+      "gorsel_arama_terimi": "Bayrampaşa Şehir Parkı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Boşnak Böreği",
+      "aciklama": "Balkan göçmenlerinin mutfak mirası olan börek; incecik açılan yufkaların kıymalı, patatesli veya ıspanaklı iç harçla sarılıp fırınlanmasıyla hazırlanır."
+    },
+    {
+      "ad": "Kuru Et",
+      "aciklama": "Geleneksel Rumeli usulüyle tuzlanıp meşe odunu dumanında yavaşça tütsülenerek dinlendirilen, yoğun aromalı kurutulmuş et lezzeti."
+    },
+    {
+      "ad": "Soka",
+      "aciklama": "Közlenmiş veya taze sarı göçmen biberlerinin kaymak ve süt ile fermente edilmesiyle hazırlanan Rumeli mezesi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri ve park gezileri için ilkbahar ile sonbahar ayları en elverişli dönemdir.",
+    "ulasim_notu": "M1A ve M1B metro hatları ile T4 tramvay hattı ilçe merkezine doğrudan ve hızlı raylı sistem erişimi sağlar.",
+    "kulturel_ipucu": "İlçede yoğun olarak yaşayan Balkan göçmenlerinin kültürel dernekleri ve geleneksel fırınları yerel kimliği yakından yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Ali Pasa Kemeri",
+    "Ferhat Pasa Camii Bayrampasa",
+    "Bayrampasa Sehir Parki"
+  ]
+}

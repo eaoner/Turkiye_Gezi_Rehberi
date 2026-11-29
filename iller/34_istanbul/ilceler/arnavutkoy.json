@@ -1,0 +1,52 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Arnavutköy",
+  "ilce_slug": "arnavutkoy",
+  "ilce_qid": "Q691764",
+  "spot": "Karadeniz kıyısındaki kadim liman köyleri, Terkos Gölü havzası ve gür meşe ormanlarıyla İstanbul'un kuzeybatı nefes borusu.",
+  "genel_bakis": "Arnavutköy, İstanbul'un Avrupa Yakası'nda Karadeniz kıyı şeridi boyunca uzanan geniş coğrafyası, su havzaları ve orman dokusuyla kentin en köklü kırsal sığınaklarından biridir. Tarih boyunca Roma ve Bizans su yollarının geçtiği, Osmanlı devrinde ise payitahtın odun kömürü ve avlak ihtiyacını karşılayan bu havza; günümüzde Terkos (Durusu) Gölü kıyısındaki balıkçı köyleri, Karaburun ve Yeniköy gibi sahil yerleşimleriyle sakin bir atmosfer sunar. Kuzeybatı rüzgârlarına açık geniş düzlükleri, mandacılık geleneği ve biyolojik çeşitliliğiyle öne çıkar.\n\nİlçe genelinde orman içi yürüyüş parkurları, tarihi su bendleri ve kıyı kumulları farklı doğal habitatları bir araya getirir. Osmanlı döneminde kurulan Terkos Su Pompa İstasyonu, bölgenin sanayi mirasını günümüze taşırken göl çevresindeki sazlıklar göçmen kuşlar için stratejik bir duraktır. Karadeniz'in serin havası eşliğinde doğa gözlemi yapmak ve geleneksel Trakya köy kültürünün izlerini sürmek isteyenler için Arnavutköy, kentsel kalabalıktan uzak dingin rotalar barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Terkos (Durusu) Gölü ve Tarihi Su Pompa İstasyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İstanbul'un en önemli tatlı su kaynaklarından biri olan Terkos Gölü, çevresindeki ormanlar ve göçmen kuş popülasyonuyla zengin bir biyolojik çeşitliliğe sahiptir. Göl kıyısında 19. yüzyıl sonunda inşa edilen tarihi terfi merkezi ve buhar makineli pompa istasyonu, kentin su mimarisi mirasının mühim bir parçasıdır.",
+      "gorsel_arama_terimi": "Lake Terkos Istanbul",
+      "wikidata_qid": "Q1638687"
+    },
+    {
+      "ad": "Karaburun Sahili ve Tarihi Fener",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Karadeniz kıyısında kayalık burun üzerinde yükselen tarihi deniz feneri, balıkçı barınağı ve rüzgârlı kumullarıyla Karadeniz'in hırçın doğasını yansıtan sahil yerleşimidir. Dalgakıran boyu yürüyüşler ve gün batımı seyri için tercih edilir.",
+      "gorsel_arama_terimi": "Karaburun Arnavutkoy Istanbul",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yeniköy Sahili ve Orman İçi Yürüyüş Yolları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karadeniz kıyısında meşe ve kayın ağaçlarıyla kaplı ormanların denizle buluştuğu Yeniköy, sakin kıyı bandı ve doğa yürüyüşü rotalarıyla öne çıkar. Çevre köyler arasındaki patikalar bisiklet ve yürüyüş için elverişlidir.",
+      "gorsel_arama_terimi": "Yenikoy Arnavutkoy",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Manda Yoğurdu ve Kaymağı",
+      "aciklama": "Arnavutköy ve Terkos havzasındaki sulak alanlarda sürdürülen mandacılık geleneğinin ürünü olan, yoğun kıvamlı ve geleneksel yöntemlerle mayalanan süt ürünleridir."
+    },
+    {
+      "ad": "Karadeniz ve Göl Balıkları",
+      "aciklama": "Karaburun açıklarından tutulan mevsimlik palamut, lüfer ve kalkan ile Terkos Gölü'nden elde edilen tatlı su levreği ve yayın balığı yöre mutfağının temelini oluşturur."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, göl çevresinde doğa yürüyüşü ve serin Karadeniz havasını deneyimlemek için en elverişli dönemdir.",
+    "ulasim_notu": "Kuzey Marmara Otoyolu bağlantıları ve M11 metro hattı istasyonlarından kalkan yerel hatlar veya şahsi araçlarla kıyı köylerine ulaşım sağlanır.",
+    "kulturel_ipucu": "Terkos kıyısındaki köylerde sabah erken saatlerde mandacılık faaliyetlerini ve balıkçı barınaklarının hareketliliğini gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Lake Terkos",
+    "Karaburun Arnavutkoy",
+    "Terkos Su Pompa Istasyonu"
+  ]
+}

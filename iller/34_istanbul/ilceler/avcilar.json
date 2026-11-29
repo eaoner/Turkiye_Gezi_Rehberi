@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Avcılar",
+  "ilce_slug": "avcilar",
+  "ilce_qid": "Q340148",
+  "spot": "Marmara Denizi ile Küçükçekmece Gölü arasında uzanan Avcılar, sahil şeridi, göl kıyısındaki arkeolojik mirası ve Atatürk Evi Müzesi ile öne çıkar.",
+  "genel_bakis": "Marmara Denizi'nin kuzey sahilinde ve Küçükçekmece Gölü'nün batı yakasında konumlanan Avcılar, Osmanlı döneminde kıyı balıkçılığı ve tarımla öne çıkan küçük bir yerleşimken Cumhuriyet devrinde sanayileşme ve üniversite yerleşkesinin kuruluşuyla hızla gelişmiştir. Kıyı şeridi boyunca uzanan geniş sahil parkları, yürüyüş yolları ve göl havzasındaki doğal dokusuyla ilçenin batı İstanbul coğrafyasındaki stratejik önemi günümüzde de sürmektedir.\n\nİlçe sınırları içerisinde yer alan Küçükçekmece Gölü kıyısındaki Bathonea Antik Liman Yerleşimi kalıntıları, bölgenin antik çağlardan bu yana stratejik bir suyolu durağı olduğunu gösterir. Sahil bandında Selanik'teki yapının aslına sadık kalınarak inşa edilen Atatürk Evi Müzesi ile Haluk Ündeğer Şehir Müzesi, ilçenin kültürel birikimini yansıtan başlıca ziyaret durakları arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Avcılar Atatürk Evi Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Gazi Mustafa Kemal Atatürk'ün Selanik'te doğduğu evin mimari planına birebir sadık kalınarak inşa edilen müze, döneme ait mobilyalar, belgeler ve tarihi canlandırmalarla zengin bir sergileme sunar.",
+      "gorsel_arama_terimi": "Avcılar Atatürk Evi Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bathonea Antik Liman Yerleşimi",
+      "kategori": "Antik Kent",
+      "aciklama": "Küçükçekmece Gölü havzasında yer alan kazı alanı, antik fener kalıntıları, liman mendirekleri, sarnıçlar ve erken dönem yapılara ait izleriyle bölgenin binlerce yıllık denizcilik geçmişini aydınlatır.",
+      "gorsel_arama_terimi": "Bathonea",
+      "wikidata_qid": "Q4869018"
+    },
+    {
+      "ad": "Avcılar Sahil Parkı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Marmara Denizi kıyısı boyunca kilometrelerce uzanan sahil şeridi, kesintisiz yürüyüş ve bisiklet parkurları, geniş yeşil dinlenme alanları ve açık deniz manzarasıyla kentsel dinlenme olanağı sağlar.",
+      "gorsel_arama_terimi": "Avcılar Sahil Parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Haluk Ündeğer Şehir Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Avcılar'ın balıkçı köyünden modern kente dönüşüm sürecini belgeleyen müzede geleneksel zanaat eşyaları, tarihi fotoğraflar ve bölgeye ait etnografik materyaller sergilenir.",
+      "gorsel_arama_terimi": "Avcılar Haluk Ündeğer Şehir Müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Marmara Tekir ve İstavrit Tavası",
+      "aciklama": "Marmara Denizi ile kıyı göllerinin birleştiği bölgede mevsiminde yakalanan taze kıyı balıklarının mısır unu ile harmanlanarak kızgın tavada pişirilmesiyle sunulan klasik deniz lezzeti."
+    },
+    {
+      "ad": "Balkan Göçmen Böreği (Dızmana)",
+      "aciklama": "Bölgeye yerleşen Rumeli ve Balkan göçmenlerinin mutfak mirasından günümüze taşınan, mayalı hamur toplarının üzerine yoğurtlu ve kaymaklı sos dökülerek fırınlanan geleneksel tepsi böreği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Marmara Denizi ve göl kıyısındaki açık hava yürüyüş yollarını rahatça gezebilmek için ilkbahar ve sonbahar ayları en elverişli dönemdir.",
+    "ulasim_notu": "İlçeye D-100 karayolu boyunca kesintisiz çalışan metrobüs hattı veya Marmaray aktarmalı otobüs seferleriyle doğrudan erişilebilir.",
+    "kulturel_ipucu": "Sahil boyunca uzanan açık alanlarda gün batımı yürüyüşü yapabilir, Küçükçekmece Gölü kıyısındaki arkeolojik kazı güzergâhını inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Bathonea",
+    "Avcılar Atatürk Evi Müzesi",
+    "Avcılar Sahil Parkı",
+    "Küçükçekmece Gölü"
+  ]
+}

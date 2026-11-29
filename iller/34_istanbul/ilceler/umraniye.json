@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Ümraniye",
+  "ilce_slug": "umraniye",
+  "ilce_qid": "Q334924",
+  "spot": "Anadolu Yakası'nın köklü yerleşimlerinden Ümraniye; geniş mesire alanları, Ihlamurkuyu orman dokusu ve Dudullu Tepesi seyir terasıyla öne çıkar.",
+  "genel_bakis": "İstanbul Anadolu Yakası'nın merkezinde konumlanan Ümraniye, tarih boyunca Boğaz kıyıları ile iç kesimler arasındaki bağlantı koridorunu oluşturmuştur. Osmanlı döneminde geniş ormanlık arazileri, mesire yerleri ve köyleriyle bilinen bölge, modern dönemde hızla gelişerek kentin en büyük yerleşim merkezlerinden biri haline gelmiştir. Geleneksel çarşı omurgası ve yeni nesil kültür merkezleri ilçenin sosyal yaşamını dengeler.\n\nİlçe sınırları içerisinde yer alan Dudullu Tepesi, Adalar ve Boğaz silüetine uzanan geniş bir panorama vadeder. Hekimbaşı Av Köşkü tarihi dokusu ile Trabzon Park ve mesire korulukları ise çam ağaçları altında kentsel dinlenme koridorları sağlar. Ümraniye, ulaşım akslarının kesişim noktasındaki konumu sayesinde Anadolu Yakası kültür duraklarına kolay erişim imkanı tanır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hekimbaşı Av Köşkü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sultan Abdülaziz döneminde hekimbaşı Salih Efendi için inşa edilen tarihi av köşkü, dönemin ahşap karkas sivil mimari özelliklerini ve av köşkü geleneğini yansıtan özgün bir anıtsal yapıdır.",
+      "gorsel_arama_terimi": "Hekimbaşı Av Köşkü Ümraniye",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Dudullu Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Anadolu Yakası'nın yüksek seyir noktalarından biri olan tepe; Marmara Denizi, Adalar ve kentin panoramik manzarasını izleme imkanı sunan doğal bir açık hava noktasıdır.",
+      "gorsel_arama_terimi": "Dudullu Tepesi Ümraniye",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ümraniye Millet Bahçesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş yürüyüş parkurları, korunan çam ağaçları, seyir köprüleri ve dinlenme cepleriyle ilçenin en ferah yeşil alanlarından birini oluşturan geniş tabiat parkıdır.",
+      "gorsel_arama_terimi": "Ümraniye Millet Bahçesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Alemdağ Caddesi Çarşısı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin kalbinde uzanan ve yayalaştırılmış kısımlarıyla öne çıkan tarihi cadde; dükkanları, geleneksel esnaf kültürü ve kentsel hareketliliğiyle Ümraniye'nin omurgasını oluşturur.",
+      "gorsel_arama_terimi": "Ümraniye Alemdağ Caddesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İstanbul Simidi",
+      "aciklama": "Bol susamlı ve yoğun pekmezle taş fırınlarda pişirilen, çıtır dış kabuğu ve dolgun hamuruyla kentin simge sokak lezzetidir."
+    },
+    {
+      "ad": "Saray Usulü Keşkül",
+      "aciklama": "Geleneksel saray mutfağında badem unu ve sütle pişirilen, kıvamıyla hafiflik sunan köklü bir sütlü tatlı türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri ve seyir tepesi gezileri için nisan-haziran ile eylül-ekim ayları en verimli dönemdir.",
+    "ulasim_notu": "Üsküdar-Çekmeköy metro hattı (M5) durakları ve çevre yolları bağlantıları sayesinde ilçeye erişim oldukça pratiktir.",
+    "kulturel_ipucu": "Alemdağ Caddesi boyunca yapılan kısa yürüyüşlerin ardından mesire korularında vakit geçirmek yerel yaşamı yakından tanıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Hekimbaşı Av Köşkü Ümraniye",
+    "Dudullu Tepesi Ümraniye",
+    "Ümraniye Millet Bahçesi",
+    "Ümraniye Alemdağ Caddesi"
+  ]
+}

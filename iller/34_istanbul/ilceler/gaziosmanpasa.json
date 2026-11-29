@@ -1,0 +1,52 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Gaziosmanpaşa",
+  "ilce_slug": "gaziosmanpasa",
+  "ilce_qid": "Q570826",
+  "spot": "Balkan göçleriyle şekillenen zengin kültürel dokusu ve modern kentsel yaşam alanlarıyla İstanbul'un dinamik merkezlerinden biri.",
+  "genel_bakis": "İstanbul'un Avrupa Yakası'nda yer alan Gaziosmanpaşa, 1950'li yıllardan itibaren Balkanlar'dan gelen göç dalgalarıyla iskân edilmiş ve adını Plevne Kahramanı Gazi Osman Paşa'dan almıştır. Önceleri 'Taşlıtarla' olarak anılan bölge, cumhuriyet dönemindeki planlı yerleşim hamleleri ve sanayileşme süreciyle hızla gelişerek kentin en yoğun nüfuslu yerleşimlerinden birine dönüşmüştür. İlçe, köklü göç mirasını korurken günümüzde geniş rekreasyon alanları, kültür merkezleri ve kentsel yenileme projeleriyle çağdaş bir çehre kazanmaktadır.\n\nTarihi Eyüpsultan ve Sultangazi ile komşu olan ilçe, geçmişte içinden geçen tarihi su yolları ve su kemerleri havzalarıyla İstanbul'un kentsel gelişim serüveninde kritik bir konuma sahiptir. Meydanı, camileri, spor tesisleri ve parklarıyla hareketli bir yerel yaşam sunan Gaziosmanpaşa, Balkan mutfak kültürünün izlerini taşıyan geleneksel lezzetleriyle de özgün karakterini sürdürmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gaziosmanpaşa Meydanı ve Gazi Osman Paşa Heykeli",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçenin kalbi sayılan meydanda Plevne Savunması komutanı Gazi Osman Paşa'nın anıt heykeli yer alır. Çevresindeki yayalaştırılmış caddeler, kamu binaları ve ticari hareketlilikle ilçenin en canlı sosyal buluşma noktasıdır.",
+      "gorsel_arama_terimi": "Gaziosmanpaşa Meydanı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gaziosmanpaşa Merkez Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cumhuriyet dönemi geleneksel Türk-İslam mimarisinden esinlenerek inşa edilen cami, yüksek kubbesi ve merkezi konumuyla ilçe silüetinin belirgin anıtsal simgeleri arasındadır.",
+      "gorsel_arama_terimi": "Gaziosmanpaşa Merkez Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sedat Balkanlı Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçede doğup büyüyen milli futbolcu Sedat Balkanlı anısına düzenlenen geniş yeşil alan, yürüyüş yolları ve spor alanlarıyla kent dokusu içinde ferah bir dinlenme durağı sunar.",
+      "gorsel_arama_terimi": "Sedat Balkanlı Parkı Gaziosmanpaşa",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Balkan Böreği",
+      "aciklama": "Bölgeye Balkan göçmenlerinin kazandırdığı, incecik açılmış el yapımı yufkalarla hazırlanan kıymalı, ıspanaklı ve peynirli geleneksel tepsi böreği."
+    },
+    {
+      "ad": "Balkan Köftesi",
+      "aciklama": "Özel baharat harcıyla yoğrulup dinlendirilen ve ızgarada pişirilerek taze biber sosları eşliğinde sunulan göçmen köftesi."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava yürüyüşleri ve ilçe merkezindeki meydan dokusunu keşfetmek için en uygun dönemlerdir.",
+    "ulasim_notu": "T4 Topkapı-Mescid-i Selam Tramvay Hattı ve M7 Yıldız-Mahmutbey Metro Hattı istasyonlarıyla İstanbul'un pek çok merkezinden doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin göçmen kökenli mahallelerinde geleneksel Balkan hamur işleri ve yerel tatlıların yapıldığı asırlık fırıncılık kültürü devam etmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gaziosmanpaşa Meydanı",
+    "Gaziosmanpaşa Merkez Camii",
+    "Gaziosmanpaşa İstanbul"
+  ]
+}

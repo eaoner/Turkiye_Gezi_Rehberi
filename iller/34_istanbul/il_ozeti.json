@@ -1,0 +1,88 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "il_slug": "istanbul",
+  "il_qid": "Q534799",
+  "bolge": "Marmara",
+  "kapak_baslik": "Kıtaların Kesişme Noktasında Bin Yıllık Başkent",
+  "kapak_alt_baslik": "Boğaziçi silüeti, anıtsal kubbeleri ve kadim mahalle dokusuyla iki kıtayı birbirine bağlayan dünya mirası.",
+  "kapak_gorsel_sorgulari": [
+    "Sultanahmet Camii",
+    "Galata Kulesi",
+    "Ortaköy Camii ve Boğaziçi Köprüsü",
+    "Ayasofya"
+  ],
+  "editoryal_giris": "İstanbul, Asya ile Avrupa'nın birbirine en çok yaklaştığı Boğaziçi'nin iki yakasında, Roma, Bizans ve Osmanlı medeniyetlerinin bıraktığı derin izlerle şekillenmiş anıtsal bir merkezdir. Haliç'in çevrelediği Tarihi Yarımada'da yükselen anıtsal yapılar, yüzyıllar boyunca imparatorlukların güç merkezini ve zengin kültürel birikimini temsil etmiştir. İki deniz arasındaki stratejik konumu ve liman geleneği, kente tarih boyunca canlı bir ticaret ve sanat hayatı kazandırmıştır.\n\nFarklı inançların ve toplulukların yüzyıllar boyu yan yana kurduğu yaşam alanları, her semtte kendine has bir mimari ve kentsel doku meydana getirmiştir. Saraylar, su kemerleri, hanlar, çarşılar ve kıyı köşkleri kentin silüetini zenginleştirirken; çağdaş yaşam, kadim surların ve deniz yollarının çizdiği bu tarihi coğrafyada kesintisiz biçimde sürmektedir.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Marmara Denizi ile Karadeniz'i birleştiren Boğaziçi kıyılarında ve engebeli tepeler üzerinde kuruludur; Akdeniz ve Karadeniz iklim özelliklerinin geçiş kuşağında yer alır.",
+    "en_iyi_mevsim": "Açık hava yürüyüşleri ve mimari geziler için ılıman hava şartlarının hâkim olduğu ilkbahar ve sonbahar ayları idealdir.",
+    "ulasim_mantigi": "Kentin iki yakası raylı sistem hatları, Marmaray, metrobüs ve kıtalararası sefer yapan şehir hatları vapurlarıyla birbirine entegre edilmiştir.",
+    "one_cikan_kimlik": [
+      "UNESCO Dünya Miras Alanları",
+      "Boğaziçi ve Deniz Ulaşımı Geleneği",
+      "İmparatorluk Başkenti Mimarisi",
+      "Kozmopolit Mahalle Dokusu"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Tarihi Yarımada ve İmparatorluk Mirası",
+      "duraklar": [
+        "Ayasofya-i Kebir Cami-i Şerifi",
+        "Topkapı Sarayı",
+        "Sultanahmet Meydanı",
+        "Yerebatan Sarnıcı",
+        "Kapalıçarşı"
+      ],
+      "aciklama": "Günün ilk bölümünde Bizans ve Osmanlı yönetim merkezleri olan anıtsal meydan ve saray yapıları incelenir. Öğleden sonra ise yüzyıllardır ticari hayatın kalbi olan tarihi çarşılar ve yeraltı su yapıları keşfedilir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Haliç Kıyıları, Galata ve Beyoğlu",
+      "duraklar": [
+        "Süleymaniye Camii",
+        "Mısır Çarşısı",
+        "Galata Kulesi",
+        "İstiklal Caddesi",
+        "Karaköy Rıhtımı"
+      ],
+      "aciklama": "Mimar Sinan'ın başyapıtlarından Süleymaniye Camii ve Eminönü aksından başlayan yürüyüş, Galata Köprüsü üzerinden kentin Levanten ve modernleşme dönemine tanıklık eden Beyoğlu sokaklarına bağlanır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Boğaziçi ve Anadolu Yakası",
+      "duraklar": [
+        "Dolmabahçe Sarayı",
+        "Ortaköy Meydanı",
+        "Üsküdar Mihrimah Sultan Camii",
+        "Kuzguncuk",
+        "Kadıköy Tarihi Çarşı"
+      ],
+      "aciklama": "Avrupa yakasındaki 19. yüzyıl saray ve kıyı yerleşimlerinden vapur ile Anadolu yakasına geçilerek Üsküdar'ın klasik dönem camileri, Kuzguncuk'un sivil mimarisi ve Kadıköy rıhtımı gezilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Sultanahmet Köftesi",
+      "aciklama": "Sade baharat dengesi ve geleneksel ızgara pişirme tekniğiyle Tarihi Yarımada'da gelişen köfte çeşidi."
+    },
+    {
+      "ad": "İstanbul Usulü Zeytinyağlı Dolma",
+      "aciklama": "Kuş üzümü, dolmalık fıstık ve tarçınlı iç harç ile hazırlanan klasik saray ve kent mutfağı zeytinyağlısı."
+    },
+    {
+      "ad": "Balık Ekmek",
+      "aciklama": "Eminönü ve Karaköy iskeleleriyle özdeşleşen, ızgarada pişmiş taze deniz balığının ekmek arası sunumu."
+    },
+    {
+      "ad": "Kanlıca Yoğurdu",
+      "aciklama": "Boğaziçi'nin Kanlıca semtinde pudra şekeri ilavesiyle servis edilen yoğun kıvamlı geleneksel yoğurt."
+    },
+    {
+      "ad": "Tarihi Yarımada Helvaları",
+      "aciklama": "Osmanlı tatlı kültüründen günümüze ulaşan tahin, un ve irmik bazlı klasik çarşı helvaları."
+    }
+  ],
+  "editoryal_not": "İstanbul'un çok katmanlı topoğrafyasını ve mimarisini kavramak için tepeler arasındaki geçişlerde toplu taşıma raylı sistemleri ile kıtalararası vapur hatlarını birlikte kullanmak en verimli yöntemdir."
+}

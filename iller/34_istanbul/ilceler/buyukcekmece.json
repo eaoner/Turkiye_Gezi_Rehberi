@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Büyükçekmece",
+  "ilce_slug": "buyukcekmece",
+  "ilce_qid": "Q840258",
+  "spot": "Marmara Denizi ile lagün gölünün buluştuğu noktada, Mimar Sinan'ın anıtsal köprüsü ve tarihi menzil külliyesiyle öne çıkan kıyı ilçesi.",
+  "genel_bakis": "Büyükçekmece, Marmara Denizi kıyısında yer alan lagün gölü çevresinde şekillenmiş köklü bir yerleşim merkezidir. Tarih boyunca İstanbul'u Trakya ve Avrupa'ya bağlayan ana kervan ile ordu yolu üzerinde stratejik bir menzil noktası vazifesi görmüştür. Bölgenin en belirleyici tarihi çekirdeğini, Osmanlı klasik döneminde göl ile denizin birleştiği dar boğaza inşa edilen anıtsal köprü ve çevresindeki menzil yapıları oluşturur.\n\nGünümüzde sahil boyunca uzanan yürüyüş rotaları, göl havzası ve korunan tarihi eserleriyle öne çıkan ilçe, kentsel dokusuyla kültür mirasını bir arada yaşatır. Özellikle Osmanlı menzil mimarisinin yetkin örnekleri olan kervansaray, mescit ve çeşmeler, ilçenin tarihsel kimliğini yansıtırken Marmara sahili de açık hava etkinlikleri ve dinlenme alanları sağlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kanuni Sultan Süleyman Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Büyükçekmece Gölü'nün denizle birleştiği noktada Mimar Sinan tarafından 1567 yılında inşa edilen 635 metre uzunluğundaki dört bölümlü taş köprüdür.",
+      "gorsel_arama_terimi": "Kanuni Sultan Süleyman Köprüsü Büyükçekmece",
+      "wikidata_qid": "Q651139"
+    },
+    {
+      "ad": "Kurşunlu Han",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kanuni Sultan Süleyman Köprüsü'nün batı ucunda yer alan ve Mimar Sinan eseri olan tarihi kervansaray, klasik Osmanlı menzil mimarisinin özgün örneklerindendir.",
+      "gorsel_arama_terimi": "Kurşunlu Han Büyükçekmece",
+      "wikidata_qid": "Q12810471"
+    },
+    {
+      "ad": "Sokullu Mehmet Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Köprübaşı menzil alanında bulunan ve yekpare taştan oyulmuş minaresiyle dikkat çeken 16. yüzyıl Osmanlı dönemi ibadethanesidir.",
+      "gorsel_arama_terimi": "Sokullu Mehmet Paşa Camii Büyükçekmece",
+      "wikidata_qid": "Q28825838"
+    },
+    {
+      "ad": "Büyükçekmece Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Marmara Denizi'nden bir kıyı kordonuyla ayrılan lagün kökenli göl, havzasındaki sulak alan ekosistemi ve göçmen kuş varlığıyla önemli bir doğal dinlenme rotasıdır.",
+      "gorsel_arama_terimi": "Büyükçekmece Gölü",
+      "wikidata_qid": "Q4872019"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Marmara Lüferi ve Mezgit",
+      "aciklama": "Marmara kıyılarından avlanan lüfer, tekir ve mezgit gibi mevsimlik dip ve göç balıklarının ızgara veya tava yöntemiyle pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Trakya Peynirleri ve Kaşar",
+      "aciklama": "Bölgenin Trakya hinterlandından sağlanan taze koyun ve inek sütüyle geleneksel mayalama yöntemleriyle üretilen olgunlaştırılmış beyaz peynir ve kaşar çeşitleridir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi köprü yürüyüşleri ve göl kenarı açık hava rotaları için ilkbahar ile sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "İstanbul merkezinden D100 kara yolu, metrobüs hattı ve ilçe yönüne sefer yapan toplu taşıma otobüsleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Tarihi köprü, kervansaray ve Sokullu Mehmet Paşa Camii aynı menzil yerleşkesinde bulunduğu için yürüyerek sırayla incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kanuni Sultan Süleyman Köprüsü Büyükçekmece",
+    "Kurşunlu Han Büyükçekmece",
+    "Büyükçekmece Gölü",
+    "Sokullu Mehmet Paşa Camii Büyükçekmece"
+  ]
+}

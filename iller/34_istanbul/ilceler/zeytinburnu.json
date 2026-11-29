@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Zeytinburnu",
+  "ilce_slug": "zeytinburnu",
+  "ilce_qid": "Q197095",
+  "spot": "Tarihi Theodosius kara surlarının gölgesinde köklü manevi merkezleri, asırlık tekkeleri ve zengin tıbbi bitki mirasını barındıran kültür kavşağı.",
+  "genel_bakis": "Zeytinburnu, Tarihi Yarımada'nın hemen batısında, Marmara Denizi ile Theodosius Surları arasında uzanan kadim bir yerleşim alanıdır. Bizans döneminden itibaren kentin batı kapılarına komşuluk eden ilçe; fetihten sonra kurulan Kazlıçeşme debbağhaneleri, asırlık mezarlıkları ve farklı inançların yan yana yaşadığı manevi odaklarıyla İstanbul'un çok katmanlı kimliğini yansıtır. Tarih boyunca sur dışı yerleşimlerinin, menzil noktalarının ve derviş tekkelerinin merkezi olan ilçe, geçmişle bugünü bağlayan güçlü bir kültürel dokuya sahiptir.\n\nGünümüzde ilçe; Merkezefendi Külliyesi, Yenikapı Mevlevihanesi, Seyyid Nizam Türbesi ve Balıklı Meryem Ana Rum Manastırı gibi anıtsal miras yapılarıyla öne çıkar. Türkiye'nin ilk tıbbi bitkiler bahçesine de ev sahipliği yapan bölge, köklü geleneksel tıp kültürü ile modern kent yaşamını buluşturur. Marmara sahil bandı ve korunan tarihi yapılar, Zeytinburnu'nu İstanbul'un kültürel keşif rotalarında vazgeçilmez bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yenikapı Mevlevihanesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "16. yüzyıl sonunda Malkoç Mehmed Efendi tarafından kurulan ve Osmanlı musikisi ile edebiyatına yön veren büyük sanatkârların yetiştiği anıtsal Mevlevi dergâhıdır.",
+      "gorsel_arama_terimi": "Yenikapı Mevlevihanesi",
+      "wikidata_qid": "Q8052345"
+    },
+    {
+      "ad": "Merkezefendi Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ünlü hekim ve mutasavvıf Merkez Efendi adına inşa edilen cami, türbe, hamam ve şifahane yapılarını kapsayan, asırlardır korunan manevi merkezdir.",
+      "gorsel_arama_terimi": "Merkez Efendi Camii Zeytinburnu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Balıklı Meryem Ana Rum Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Şifalı olduğuna inanılan Balıklı Ayazması ve avlusundaki mermer kitabeli patrik mezarlarıyla tanınan, Bizans dönemine uzanan tarihi manastır kompleksidir.",
+      "gorsel_arama_terimi": "Balıklı Meryem Ana Rum Manastırı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zeytinburnu Tıbbi Bitkiler Bahçesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geleneksel tıp mirasını yaşatmak amacıyla kurulan, yüzlerce şifalı bitki türünün korunduğu ve incelendiği tematik botanik alanıdır.",
+      "gorsel_arama_terimi": "Zeytinburnu Tıbbi Bitkiler Bahçesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Merkezefendi Mesir Macunu",
+      "aciklama": "Kırk bir çeşit baharat ve şifalı otun harmanlanmasıyla hazırlanan, kökleri Kanuni Sultan Süleyman dönemine ve Merkez Efendi hekimliğine uzanan geleneksel macun."
+    },
+    {
+      "ad": "Tarihi Merkezefendi Köftesi",
+      "aciklama": "Merkezefendi Tekkesi çevresindeki geleneksel ustalara özgü, katkısız kıyma ve baharat dengesiyle hazırlanan sade ve lezzetli köfte."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri, botanik bahçesi ziyareti ve sur boyu keşifleri için ilkbahar ile sonbahar ayları en elverişli dönemdir.",
+    "ulasim_notu": "Marmaray Kazlıçeşme ve Zeytinburnu istasyonları, T1 Kabataş-Bağcılar tramvayı ve metrobüs hattı ile kentin her noktasından kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Yenikapı Mevlevihanesi ile tarihi tekkeler ziyaret edilirken ibadet ve sükûnet adabına özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yenikapı Mevlevihanesi",
+    "Merkez Efendi Camii Zeytinburnu",
+    "Balıklı Rum Manastırı",
+    "Zeytinburnu Tıbbi Bitkiler Bahçesi"
+  ]
+}

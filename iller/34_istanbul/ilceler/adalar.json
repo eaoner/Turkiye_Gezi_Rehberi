@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Adalar",
+  "ilce_slug": "adalar",
+  "ilce_qid": "Q14814766",
+  "spot": "Marmara Denizi açıklarında çam ormanları, sivil mimari mirası ahşap köşkleri ve çok kültürlü tarihi dokusuyla öne çıkan adalar topluluğu.",
+  "genel_bakis": "Adalar, İstanbul'un güneydoğusunda Marmara Denizi sularında sıralanan Büyükada, Heybeliada, Burgazada, Kınalıada ve Sedef Adası başta olmak üzere dokuz adadan oluşan özgün bir yerleşim alanıdır. Bizans döneminde manastırları ve sürgün yerleriyle bilinen takımadalar, Osmanlı İmparatorluğu'nun son dönemlerinden itibaren farklı inanç ve kültürlerin bir arada yaşadığı sayfiye merkezine dönüşmüştür. Dik yokuşları süsleyen 19. yüzyıl sonu ve 20. yüzyıl başı Art Nouveau ile neoklasik üsluptaki ahşap köşkler, ilçenin mimari omurgasını oluşturur.\n\nMotorlu bireysel araç trafiğine kapalı olan Adalar'da ulaşım yaya yolları, bisikletler ve toplu taşıma araçlarıyla sağlanır. Çam koruları, dik falezleri ve deniz manzaralı sırtlarıyla ilçe; manastırları, kiliseleri, camileri ve edebiyat tarihimizin önemli isimlerine ev sahipliği yapmış konutlarıyla zengin bir kültürel birikim sunar. Günümüzde vapur hatlarıyla ana karaya bağlanan ilçe, doğa yürüyüşleri ve mimari turlar için kentin en karakteristik güzergahlarındandır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aya Yorgi Kilisesi ve Manastırı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Büyükada'nın en yüksek noktası olan Yücetepe'de konumlanan tarihi manastır kompleksi, kökeni 10. yüzyıla kadar uzanan köklü bir geçmişe sahiptir. Tepeye uzanan dik yokuşun sonunda yer alan kilise, Marmara Denizi ve İstanbul kıyılarına bakan geniş görüş açısıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Büyükada Aya Yorgi Kilisesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Büyükada Rum Yetimhanesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Büyükada Manastır Tepesi eteklerinde yer alan ve mimar Alexandre Vallaury tarafından tasarlanan anıtsal ahşap yapı, Avrupa'nın en büyük ahşap binaları arasında gösterilir. 19. yüzyıl sonunda ahşap karkas teknikle inşa edilen yapı, görkemli cephe düzeniyle adanın en belirgin simgelerindendir.",
+      "gorsel_arama_terimi": "Prinkipo Greek Orthodox Orphanage",
+      "wikidata_qid": "Q1530225"
+    },
+    {
+      "ad": "Heybeliada Ruhban Okulu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Heybeliada'nın Ümit Tepesi üzerinde bulunan tarihi eğitim yapısı, 1844 yılında kurulan Aya Triada Manastırı bünyesinde şekillenmiştir. Geniş avlusu, zengin kütüphanesi ve neoklasik mimari detaylarıyla ada silüetinde önemli bir yere sahiptir.",
+      "gorsel_arama_terimi": "Halki seminary",
+      "wikidata_qid": "Q1359346"
+    },
+    {
+      "ad": "Burgazada Sait Faik Abasıyanık Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Türk hikâyeciliğinin öncülerinden Sait Faik Abasıyanık'ın yaşamının önemli bir bölümünü geçirdiği tarihi köşk, yazarın anısını ve kişisel eşyalarını yaşatan bir müze evdir. Burgazada'nın sivil mimari dokusunu yansıtan yapı, dönemin ada yaşantısını somutlaştırır.",
+      "gorsel_arama_terimi": "Sait Faik Abasıyanık Müzesi",
+      "wikidata_qid": "Q16954620"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ada Lokumu",
+      "aciklama": "Pudra şekeri, fındık ve sakız aromasıyla geleneksel yöntemlerle hazırlanan, adaların sayfiye kültüründen günümüze ulaşan özgün tatlı çeşidi."
+    },
+    {
+      "ad": "Gül Reçeli",
+      "aciklama": "Ada köşklerinin bahçelerinde yetiştirilen kokulu pembe güllerin yapraklarından odun ateşinde kaynatılarak üretilen geleneksel reçel."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, ılıman hava ve sakin yürüyüş rotaları için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Kadıköy, Bostancı, Kabataş ve Eminönü iskelelerinden kalkan düzenli şehir hatları ve deniz otobüsleri seferleriyle adalara erişim sağlanır.",
+    "kulturel_ipucu": "Tarihi ahşap köşklerin bulunduğu sokaklarda bisikletle veya yaya olarak mimari ayrıntıları incelemek adanın geçmişine dair zengin ipuçları sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Büyükada Rum Yetimhanesi",
+    "Heybeliada Ruhban Okulu",
+    "Burgazada",
+    "Büyükada köşkleri"
+  ]
+}

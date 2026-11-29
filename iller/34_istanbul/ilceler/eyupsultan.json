@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Eyüpsultan",
+  "ilce_slug": "eyupsultan",
+  "ilce_qid": "Q49103426",
+  "spot": "Haliç kıyısından Karadeniz sahiline uzanan Eyüpsultan, asırlık manevi mirası, tarihi mezarlıkları, Pierre Loti Tepesi ve Osmanlı su kemerleriyle İstanbul'un kadim geçmişini yansıtır.",
+  "genel_bakis": "Haliç'in iç kıyılarından başlayarak kuzeyde Karadeniz sahiline kadar geniş bir coğrafyaya yayılan Eyüpsultan, İstanbul'un fethinden sonra kurulan ilk yerleşim bölgelerinden biridir. Osmanlı döneminde payitahtın manevi merkezi olarak kabul edilen ilçe, türbeleri, tekkeleri, medreseleri ve asırlık çınarlarıyla şekillenen köklü bir kentsel kimliğe sahiptir. Haliç yamaçlarına yayılan tarihi mezarlıklar ve anıt mezarlar, Osmanlı taş işçiliğinin ve hat sanatının açık hava müzesi niteliğindedir.\n\nİlçe, güneyindeki zengin tarihi mirasın yanı sıra kuzeye doğru uzanan Belgrad Ormanı sınırları, tarihi bentler ve Mimar Sinan eseri anıtsal su kemerleriyle önemli bir doğal ve mimari zenginlik barındırır. Haliç panoramasının izlendiği tepeler, Osmanlı devrinden kalan edebi hatıralar ve geleneksel imalat kültürünün izleri, Eyüpsultan'ı İstanbul'un en özgün tarihi ve kültürel duraklarından biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Eyüp Sultan Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Fatih Sultan Mehmet devrinde inşa edilen ve III. Selim döneminde yenilenen külliye; cami, türbe, imaret ve hazire alanıyla asırlardır İstanbul'un en önemli manevi merkezidir.",
+      "gorsel_arama_terimi": "Eyüp Sultan Mosque courtyard",
+      "wikidata_qid": "Q911739"
+    },
+    {
+      "ad": "Pierre Loti Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Haliç panoramasının izlendiği tepe, adını Fransız yazar Pierre Loti'den alır. Çınar ağaçları altındaki seyir terasları ve tarihi patikalarıyla kentin en köklü gezi noktalarındandır.",
+      "gorsel_arama_terimi": "Pierre Loti Hill view Golden Horn",
+      "wikidata_qid": "Q7192336"
+    },
+    {
+      "ad": "Mağlova Su Kemeri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kırkçeşme su yolunun en anıtsal parçası olan ve Mimar Sinan tarafından 16. yüzyılda inşa edilen iki katlı devasa taş kemer, dünya su mühendisliği tarihinin başyapıtlarındandır.",
+      "gorsel_arama_terimi": "Maglova Aqueduct Istanbul",
+      "wikidata_qid": "Q6732454"
+    },
+    {
+      "ad": "Göktürk Göleti Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Belgrad Ormanı kuşağında yer alan tabiat parkı, gürgen ve meşe ormanlarıyla çevrili göleti, yürüyüş patikaları ve dinlenme alanlarıyla ilçenin kuzeyindeki doğal zenginliği sergiler.",
+      "gorsel_arama_terimi": "Göktürk Göleti Tabiat Parkı",
+      "wikidata_qid": "Q21634563"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Eyüpsultan Güveci",
+      "aciklama": "Toprak kaplarda ağır ateşte kuzu eti, arpacık soğan ve mevsim sebzeleriyle pişirilen, Osmanlı saray mutfağı geleneğini sürdüren köklü bir et yemeğidir."
+    },
+    {
+      "ad": "Eyüp Halkası",
+      "aciklama": "Mahlep ve özel baharat harmanıyla hazırlanan, gevrek yapısı ve asırlık pişirme geleneğiyle ilçeyle özdeşleşmiş tarihi bir fırıncılık ürünüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Haliç kıyısındaki açık alanları, tarihi yokuşları ve orman yürüyüş parkurlarını rahatça gezebilmek için ilkbahar ve sonbahar ayları idealdir.",
+    "ulasim_notu": "Haliç hattında çalışan T5 tramvayı, teleferik hattı ve şehir hatları vapurlarıyla ilçenin merkezi noktalarına doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi mezarlıklar boyunca uzanan Cülus Yolu'nda yürürken lahit ve mezar taşlarındaki Osmanlı hat sanatı örnekleri ile taş işçiliği incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Eyüp Sultan Mosque courtyard",
+    "Pierre Loti Hill Golden Horn view",
+    "Maglova Aqueduct Mimar Sinan",
+    "Göktürk Göleti Tabiat Parkı"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Bakırköy",
+  "ilce_slug": "bakirkoy",
+  "ilce_qid": "Q752528",
+  "spot": "Marmara kıyısı boyunca uzanan köklü yerleşimi, Bizans mirası sarnıcı, deniz feneri ve yeşil alanlarıyla Avrupa Yakası'nın tarihi sahil ilçesi.",
+  "genel_bakis": "Tarih boyunca Hebdomon ve Makriköy adlarıyla anılan Bakırköy, Bizans döneminden bu yana İstanbul'un kıyı savunması, saray törenleri ve ordugah alanları için önemli merkezlerinden biri olmuştur. Marmara Denizi boyunca geniş bir sahil şeridine sahip olan yerleşim, Osmanlı döneminde sayfiye niteliği kazanmış, köşkler ve demiryolu hattıyla modern kentsel gelişimine yön vermiştir.\n\nGünümüzde sahil parkları, Florya Atatürk Deniz Köşkü, Yeşilköy feneri ve tarihi meydan dokusuyla öne çıkan ilçe; hem Cumhuriyet devri mimarlık mirasını hem de Fildamı Sarnıcı gibi Roma mühendisliği örneklerini bünyesinde barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Florya Atatürk Deniz Köşkü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mimar Seyfi Arkan tarafından tasarlanan ve 1935 yılında deniz tabanına dikilen kazıklar üzerine inşa edilen yapı, erken Cumhuriyet modernizminin simgelerindendir.",
+      "gorsel_arama_terimi": "Florya Atatürk Deniz Köşkü",
+      "wikidata_qid": "Q1430030"
+    },
+    {
+      "ad": "Yeşilköy Feneri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1856 yılında Kırım Savaşı sırasında Fransız mühendislerce inşa edilen taş kuleli fener, Marmara Denizi kıyısındaki tarihi denizcilik mirasını günümüze taşır.",
+      "gorsel_arama_terimi": "Yeşilköy Feneri",
+      "wikidata_qid": "Q12812678"
+    },
+    {
+      "ad": "Fildamı Sarnıcı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bizans döneminde 8. yüzyılda Hebdomon bölgesindeki imparatorluk ordugahının su ihtiyacını karşılamak için açık sarnıç olarak inşa edilen devasa taş yapı.",
+      "gorsel_arama_terimi": "Fildamı Sarnıcı",
+      "wikidata_qid": "Q3500249"
+    },
+    {
+      "ad": "Florya Sahil Parkı ve Atatürk Ormanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Marmara Denizi kıyısında geniş ağaçlık alanları, yürüyüş yolları ve açık hava dinlenme parkurlarıyla ilçenin öne çıkan yeşil kuşağıdır.",
+      "gorsel_arama_terimi": "Florya Atatürk Ormanı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Marmara Lüferi ve Çinekop",
+      "aciklama": "Bakırköy ve Yeşilköy kıyılarında geleneksel kıyı balıkçılığı ile avlanan, ızgara veya buğulama yöntemiyle pişirilen mevsimlik deniz ürünleri."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları sahil yürüyüşleri, açık hava tarihi mekan gezileri için en elverişli zamanlardır.",
+    "ulasim_notu": "Marmaray hattı (Bakırköy ve Yeşilköy durakları) ile sahil yolu üzerinden kalkan toplu taşıma hatlarıyla doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Yeşilköy kıyısındaki tarihi köşk ve konak dokusu ile sahil yürüyüş hattı boyunca uzanan taş mimari örnekleri dikkat çeker."
+  },
+  "gorsel_arama_terimleri": [
+    "Florya Atatürk Deniz Köşkü",
+    "Yeşilköy Feneri",
+    "Fildamı Sarnıcı",
+    "Bakırköy sahil"
+  ]
+}

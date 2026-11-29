@@ -1,0 +1,59 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Başakşehir",
+  "ilce_slug": "basaksehir",
+  "ilce_qid": "Q791607",
+  "spot": "Tarihi Yarımburgaz Mağarası'nın kadim izlerinden modern şehir planlamasına uzanan Başakşehir, geniş tabiat parkları ve anıtsal spor yapılarıyla öne çıkar.",
+  "genel_bakis": "İstanbul'un Avrupa Yakası'nda yer alan Başakşehir, antik çağlardan günümüze uzanan yerleşim tarihiyle kentin batı aksındaki önemli merkezlerinden biridir. İlçe sınırlarında bulunan Yarımburgaz Mağarası, Paleolitik döneme kadar inen geçmişiyle bölgedeki insan yerleşiminin en kadim tanıklarındandır. Osmanlı devrinde barut ihtiyacını karşılamak amacıyla kurulan Şamlar Baruthanesi ve su yapısı olarak inşa edilen tarihi bentler, ilçenin endüstriyel ve idari mirasını yansıtır.\n\nGünümüzde düzenli kentsel gelişimi, geniş yeşil koridorları ve tabiat parklarıyla dikkat çeken Başakşehir; Şamlar Tabiat Parkı ve Atatürk Olimpiyat Stadyumu gibi büyük ölçekli kamusal alanlara ev sahipliği yapar. Sazlıdere Havzası'nın oluşturduğu doğal vadi tabanları, modern bulvarlar ve gölet çevreleri hem dinlenme hem de açık hava etkinlikleri için ideal yürüyüş rotaları oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yarımburgaz Mağarası",
+      "kategori": "Antik Kent",
+      "aciklama": "Küçükçekmece Gölü'nün kuzeyinde yer alan ve geçmişi Paleolitik döneme dayanan doğal mağara sistemi, Türkiye'nin ve Avrupa kıtasının bilinen en eski yerleşim alanlarından biridir.",
+      "gorsel_arama_terimi": "Yarimburgaz Cave",
+      "wikidata_qid": "Q8049581"
+    },
+    {
+      "ad": "Şamlar Baruthanesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde III. Selim devrinde inşa edilen tarihi tesis, dönemin askeri sanayi mirasını yansıtan taş duvarları ve su bendine dayalı mimarisiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Samlar Baruthane",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şamlar Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fıstık çamı koruları, zengin orman örtüsü ve Sazlıdere kıyısına uzanan geniş açıklıklarıyla bölgenin önemli doğal dinlenme ve yürüyüş alanlarından biridir.",
+      "gorsel_arama_terimi": "Şamlar Tabiat Parkı",
+      "wikidata_qid": "Q17479237"
+    },
+    {
+      "ad": "Atatürk Olimpiyat Stadyumu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin İkitelli kesiminde yer alan devasa stadyum, uluslararası şampiyonluk finallerine ev sahipliği yapmış modern Türk spor mimarisinin anıtsal bir örneğidir.",
+      "gorsel_arama_terimi": "Atatürk Olympic Stadium",
+      "wikidata_qid": "Q212968"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İstanbul Simidi",
+      "aciklama": "Pekmezli sıcak suda haşlandıktan sonra bol susamla kaplanıp taş fırında gevrek biçimde pişirilen geleneksel sokak lezzeti."
+    },
+    {
+      "ad": "Osmanlı Saray Şerbeti",
+      "aciklama": "Karanfil, tarçın, nar çiçeği veya demirhindi gibi baharat ve kuru meyvelerin kaynatılmasıyla hazırlanan köklü içecek geleneği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava alanları, tabiat parkları ve gölet yürüyüşleri için ilkbahar ile sonbahar ayları en elverişli zaman dilimidir.",
+    "ulasim_notu": "M3 ve M9 metro hatları ile kentin merkezi noktalarından ilçeye raylı sistemle konforlu biçimde ulaşılabilir.",
+    "kulturel_ipucu": "Yarımburgaz Mağarası çevresindeki arkeolojik sit alanı ve Şamlar orman havzasında yürürken doğal dokunun korunmasına özen gösterilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Yarimburgaz Cave",
+    "Atatürk Olympic Stadium",
+    "Şamlar Tabiat Parkı"
+  ]
+}

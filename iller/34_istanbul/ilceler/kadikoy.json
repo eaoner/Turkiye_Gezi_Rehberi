@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Kadıköy",
+  "ilce_slug": "kadikoy",
+  "ilce_qid": "Q932886",
+  "spot": "Tarihi Haydarpaşa Garı'ndan Moda kıyılarına uzanan Kadıköy, kültürel mirası ve canlı kentsel dokusuyla Anadolu Yakası'nın köklü merkezidir.",
+  "genel_bakis": "Antik dönemde Kalkhedon adıyla kurulan Kadıköy, İstanbul Boğazı'nın Marmara Denizi ile birleştiği noktada tarih boyunca önemli bir yerleşim ve ticaret merkezi olmuştur. Osmanlı döneminde bağları, bahçeleri ve köşkleriyle tanınan bölge, 19. yüzyıldan itibaren vapur hatlarının ve demiryolunun kurulmasıyla hızla modernleşmiştir. Günümüzde Kadıköy Çarşısı, Moda semti ve rıhtım hattı, semtin zengin geçmişini çağdaş kültürel yaşamla harmanlayan odak noktaları arasındadır.\n\nSemtin mimari kimliğini neoklasik kamu binaları, Art Nouveau üslubundaki konaklar ve sahil boyu uzanan yeşil alanlar şekillendirir. Tarihi Haydarpaşa Garı'nın anıtsal silueti rıhtımı karşılarken, Moda Burnu ve Fenerbahçe Yarımadası deniz kıyısındaki yürüyüş güzergahlarını oluşturur. Çarşı içi yayalaştırılmış sokakları, sahafları, tiyatroları ve anıt ağaçlarıyla Kadıköy, geleneksel mahalle yaşamını koruyan dinamik bir kent karakteri sergiler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Haydarpaşa Garı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1908 yılında hizmete giren ve neorönesans üslupta inşa edilen tarihi gar binası, Kadıköy sahilinin en anıtsal simgelerindendir.",
+      "gorsel_arama_terimi": "Haydarpaşa Garı",
+      "wikidata_qid": "Q814963"
+    },
+    {
+      "ad": "Fenerbahçe Parkı ve Feneri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tarihi deniz feneri ve anıt ağaçlarla çevrili yarımada, Adalar ve Marmara Denizi manzarası sunan ferah bir kıyı dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Fenerbahçe Feneri",
+      "wikidata_qid": "Q1402242"
+    },
+    {
+      "ad": "Süreyya Operası",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Bahariye Caddesi üzerinde yer alan ve 1927 yılında Süreyya İlmen tarafından yaptırılan bina, art deco ve neoklasik mimarisiyle öne çıkar.",
+      "gorsel_arama_terimi": "Süreyya Operası",
+      "wikidata_qid": "Q2373007"
+    },
+    {
+      "ad": "Moda Sahili ve Tarihi İskele",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Mimar Vedat Tek imzasını taşıyan ulusal mimarlık dönemi eseri iskele ve kıyı parkuru, gün batımı seyri için tercih edilen bir gezi rotasıdır.",
+      "gorsel_arama_terimi": "Moda İskelesi",
+      "wikidata_qid": "Q17429188"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kadıköy Çarşı Simidi",
+      "aciklama": "Geleneksel taş fırınlarda pekmez ve bol susamla pişirilen, gevrek kabuklu İstanbul simidi."
+    },
+    {
+      "ad": "Tarihi Moda Dondurması",
+      "aciklama": "Meyve özleri ve taze sütle hazırlanan, semt kültürünün simgesi haline gelmiş geleneksel dondurma çeşitleri."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri ve vapur yolculukları için ilkbahar ile sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "Karaköy ve Eminönü'nden kalkan şehir hatları vapurları, Marmaray hattı ve M4 metro hattı ile rıhtıma kolayca ulaşılır.",
+    "kulturel_ipucu": "Kadıköy Çarşısı'nın ara sokaklarındaki sahafları gezebilir, Bahariye Caddesi boyunca nostaljik tramvay hattını takip edebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Haydarpaşa Garı",
+    "Moda İskelesi",
+    "Süreyya Operası",
+    "Fenerbahçe Feneri"
+  ]
+}

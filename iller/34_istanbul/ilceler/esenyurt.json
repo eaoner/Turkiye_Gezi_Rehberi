@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Esenyurt",
+  "ilce_slug": "esenyurt",
+  "ilce_qid": "Q268983",
+  "spot": "Marmara Bölgesi'nin hızla büyüyen yerleşimlerinden Esenyurt, geniş tematik parkları, termal kaynakları ve çikolata müzesiyle modern kent kültürünü yansıtır.",
+  "genel_bakis": "Esenyurt, İstanbul'un Avrupa Yakası'nda yer alan ve son çeyrek asırda köklü bir kentsel dönüşüm geçiren dinamik bir ilçedir. Tarihsel olarak 19. yüzyılda Ekrem Ömer Paşa çiftliği arazisinde kurulan yerleşim, Balkan göçmenlerinin iskanıyla köy statüsü kazanmış, sanayileşme dalgasıyla birlikte metropolün en kalabalık merkezlerinden birine dönüşmüştür. Küçükçekmece ile Büyükçekmece gölleri arasındaki hafif engebeli plato üzerinde konumlanan ilçe, ana ulaşım akslarının kesişim noktasında modern kentsel yaşam dinamiklerini barındırır.\n\nİlçe genelinde sanayi ve yoğun yerleşim dokusu hakim olsa da planlı rekreasyon alanları, kültür merkezleri ve yer altı şifalı sularına dayanan kaplıca tesisleri seyahat rotalarında öne çıkar. Farklı Anadolu kültürlerinden gelen nüfusun zenginleştirdiği sosyal yapı, Esenyurt'un kültürel zeminini oluşturur. Şehir içi dinlenme alanları, geniş yeşil koridorlara sahip tematik parklar ve tematik müzecilik anlayışı, ilçenin çağdaş çehresini keşfetmek isteyenler için dikkat çekici olanaklar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pelit Çikolata Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Tamamen çikolatadan inşa edilmiş tarihi anıtlar, heykeller ve sanat eserlerinin sergilendiği tematik müze alanıdır. Usta çikolata heykeltıraşlarının elinden çıkan minyatür yapılar ziyaretçileri ağırlar.",
+      "gorsel_arama_terimi": "Pelit Çikolata Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Recep Tayyip Erdoğan Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinde geniş yeşil dokusu, yürüyüş parkurları ve yapay göletiyle açık hava rekreasyon olanağı tanıyan kentsel kent parkıdır. Çevresindeki dinlenme teraslarıyla modern kent peyzajını yansıtır.",
+      "gorsel_arama_terimi": "Esenyurt Erdoğan Parkı gölet",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Esenyurt Termal Tesisleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçedeki doğal jeotermal kaynaklardan yararlanılarak kurulan kaplıca ve hidroterapi merkezidir. Mineral bakımından zengin yer altı termal suları kentsel şifa geleneğini yaşatır.",
+      "gorsel_arama_terimi": "Esenyurt Termal Tesisleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şehitler Parkı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Geniş yürüyüş yolları, açık hava spor alanları ve peyzaj düzenlemeleriyle ilçenin batı kesiminde ferah bir mola noktası oluşturan modern tematik dinlenme parkıdır.",
+      "gorsel_arama_terimi": "Esenyurt Şehitler Parkı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İstanbul Simidi",
+      "aciklama": "Bol susamlı, çıtır kabuklu ve geleneksel pekmezleme usulüyle taş tabanlı fırınlarda pişirilen sokak lezzeti simgesidir."
+    },
+    {
+      "ad": "Balkan Göçmen Böreği",
+      "aciklama": "İlçenin köklerinde yer alan göçmen kültürünün mirası olan ince açılmış yufka ve peynirli harçla fırınlanan tepsi böreğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları açık hava tematik parklarını ve kentsel mekanları rahatça gezmek için ideal iklim sunar.",
+    "ulasim_notu": "D-100 kara yolu ve TEM otoyolu bağlantılarının yanı sıra metrobüs hattı ve entegre otobüs seferleriyle kolayca ulaşılır.",
+    "kulturel_ipucu": "İlçe kültür merkezlerindeki sergi ve etkinlik takvimini önceden incelemek kentsel geziye derinlik katar."
+  },
+  "gorsel_arama_terimleri": [
+    "Pelit Çikolata Müzesi",
+    "Esenyurt Erdoğan Parkı gölet",
+    "Esenyurt Termal Tesisleri",
+    "Esenyurt Şehitler Parkı"
+  ]
+}

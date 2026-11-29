@@ -1,0 +1,59 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Silivri",
+  "ilce_slug": "silivri",
+  "ilce_qid": "Q1967926",
+  "spot": "Marmara Denizi kıyısında uzanan geniş sahil şeridi, Mimar Sinan'ın anıtsal köprüsü ve zengin tarımsal mirasıyla İstanbul'un batı kapısı.",
+  "genel_bakis": "İstanbul'un batı sınırında, Marmara Denizi boyunca uzanan Silivri, antik çağlardan bu yana Trakya ile başkent arasındaki ticari ve askeri ana güzergâhın merkezinde yer almıştır. Tarihte Selymbria adıyla anılan yerleşim, sur kalıntıları, klasik dönem liman izleri ve zengin tarım arazileriyle tarihsel kimliğini korumayı başarmıştır.\n\nİlçe, 45 kilometrelik sahil şeridi, verimli ova köyleri ve Osmanlı döneminden miras kalan anıtsal köprüleriyle dikkat çeker. Geleneksel manda yoğurdu üretimi ve kıyı yerleşimleriyle karakterize olan Silivri, metropol karmaşasından uzakta sakin kıyı atmosferi sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mimar Sinan Köprüsü (Silivri Köprüsü)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Klasik Osmanlı mimarisinin başyapıtlarından biri olan 32 gözlü taş köprü, 1568 yılında Mimar Sinan tarafından inşa edilmiştir. Boğluca Deresi üzerinde yer alan yapı, kervan ve sefer yollarının kilit geçiş noktasıdır.",
+      "gorsel_arama_terimi": "Silivri Mimar Sinan Köprüsü",
+      "wikidata_qid": "Q6078347"
+    },
+    {
+      "ad": "Silivri Kalesi ve Surları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Roma ve Bizans döneminde inşa edilen savunma surları, ilçenin tarihi tepesinde Marmara Denizi'ne hakim bir noktada yer alır. Surların kalan bölümleri antik Selymbria yerleşiminin sınırlarını yansıtır.",
+      "gorsel_arama_terimi": "Silivri Kalesi surları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hacı Pervane Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Silivri'nin eski yerleşim dokusunda bulunan ve Osmanlı dönemine tarihlenen yapı, kare planı ve kesme taş işçiliğiyle dikkat çeker. Çevresindeki haziresiyle ilçenin dini mimari mirasını temsil eder.",
+      "gorsel_arama_terimi": "Silivri Hacı Pervane Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Silivri Sahil Kordonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Marmara kıyısı boyunca uzanan yürüyüş yolları, mendirek ve balıkçı barınakları, ilçenin denizle buluştuğu ana eksendir. Geniş açıklıkları ve kıyı parklarıyla açık alan gezileri için uygundur.",
+      "gorsel_arama_terimi": "Silivri sahil kordonu",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Silivri Yoğurdu",
+      "aciklama": "Geleneksel olarak manda ve koyun sütünden mayalanan, koyu kıvamı ve kalın kaymağıyla bilinen asırlık süt ürünü."
+    },
+    {
+      "ad": "Marmara Tekir ve Mezgit Balığı",
+      "aciklama": "İlçenin kıyı balıkçıları tarafından günlük olarak tutulan, taze ve yerel deniz ürünleri."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları sahil yürüyüşleri, açık hava gezileri ve tarihi yapıları incelemek için en elverişli zamanlardır.",
+    "ulasim_notu": "D100 karayolu ve TEM otoyolu üzerinden özel araç veya şehirlerarası ve il içi otobüs hatlarıyla doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi Boğluca Deresi çevresindeki Mimar Sinan Köprüsü'nü gün batımına doğru incelemek mimari detayların ışığını yakalamak açısından önemlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Silivri Mimar Sinan Köprüsü",
+    "Silivri sahil",
+    "Silivri Kalesi surları"
+  ]
+}

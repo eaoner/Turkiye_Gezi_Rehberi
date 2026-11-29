@@ -1,0 +1,67 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Beykoz",
+  "ilce_slug": "beykoz",
+  "ilce_qid": "Q794351",
+  "spot": "İstanbul Boğazı'nın Karadeniz'e açılan kuzeydoğu yakasında, asırlık koruları, görkemli hisarları ve köklü cam sanatı mirasıyla öne çıkan sahil ilçesi.",
+  "genel_bakis": "İstanbul Boğazı'nın Anadolu yakasında yer alan Beykoz, kuzeyde Karadeniz kıyılarına kadar uzanan geniş orman varlığı, tarihi koruları ve Boğaz hattındaki geleneksel kıyı yerleşimleriyle kentin en yeşil ilçelerinden biridir. Antik çağlardan itibaren Karadeniz girişindeki stratejik konumu dolayısıyla deniz ticaretinin ve askeri savunmanın kilit noktalarından biri olan bölge, Bizans ve Osmanlı dönemlerinde önemli bir sayfiye, av ve balıkçılık merkezi hüviyeti taşımıştır. Boğaziçi kıyılarında yükselen yalılar, Osmanlı hanedanının inşa ettirdiği av köşkleri ve kasırlar, ilçenin köklü geçmişini günümüze taşır.\n\nİlçe aynı zamanda Osmanlı döneminde temelleri atılan cam ve billur üretim geleneğiyle zanaat tarihinde seçkin bir yere sahiptir. Çubuklu, Kanlıca ve Anadolu Kavağı gibi tarihi semtleri Boğaziçi'nin sivil mimari dokusunu yansıtırken, iç kesimlerdeki Riva Deresi ve Polonezköy çevresi zengin bir biyolojik çeşitliliğe ev sahipliği yapar. Hem Karadeniz'in hem de Boğaz'ın iklimsel etkilerini bir arada barındıran coğrafyası, zengin bitki örtüsü ve denizle bütünleşen tarihi dokusuyla Anadolu yakasının önemli kültür ve doğa durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Anadolu Hisarı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yıldırım Bayezid tarafından 1395 yılında Boğaz geçişini kontrol altında tutmak amacıyla inşa ettirilen hisar, Göksu Deresi'nin denizle birleştiği stratejik noktada yükselir. Osmanlı askeri mimarisinin Boğaziçi'ndeki ilk anıtsal savunma yapısıdır.",
+      "gorsel_arama_terimi": "Anadolu Hisarı",
+      "wikidata_qid": "Q484439"
+    },
+    {
+      "ad": "Beykoz Kundura Fabrikası",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Tanzimat döneminde Sümerbank Deri ve Kundura Fabrikası adıyla temelleri atılan, Osmanlı'dan Cumhuriyet'e uzanan dönemin en önemli sanayi tesislerinden biridir. Günümüzde korunmuş endüstriyel mimarisiyle kültür ve sanat merkezi olarak işlev görür.",
+      "gorsel_arama_terimi": "Beykoz Kundura Fabrikası",
+      "wikidata_qid": "Q6073868"
+    },
+    {
+      "ad": "Yoros Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Anadolu Kavağı tepesinde, Boğaz'ın Karadeniz'e kavuştuğu noktada yer alan Doğu Roma dönemi kalesidir. Karadeniz girişindeki gemi trafiğini kontrol etmek amacıyla kurulan yapı, geniş sur kalıntılarıyla etkileyici bir panoramaya sahiptir.",
+      "gorsel_arama_terimi": "Yoros Castle",
+      "wikidata_qid": "Q1617267"
+    },
+    {
+      "ad": "Hıdiv Kasrı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mısır'ın son hıdivi Abbas Hilmi Paşa tarafından 1907 yılında Çubuklu sırtlarında Art Nouveau üslubunda inşa ettirilen görkemli yapıdır. Asırlık ağaçlarla kaplı geniş bir koru içerisinde yer alır ve dairesel kulesiyle tanınır.",
+      "gorsel_arama_terimi": "Hidiv Kasri",
+      "wikidata_qid": "Q3622416"
+    },
+    {
+      "ad": "Polonezköy Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "19. yüzyılda Polonyalı göçmenler tarafından kurulan tarihi yerleşimin çevresindeki geniş tabiat parkıdır. Zengin meşe, gürgen ve kestane ormanları, yürüyüş parkurları ve geleneksel köy mimarisiyle ilçenin önemli doğal alanıdır.",
+      "gorsel_arama_terimi": "Polonezkoy Tabiat Parki",
+      "wikidata_qid": "Q6079979"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kanlıca Yoğurdu",
+      "aciklama": "Geleneksel yöntemlerle mayalanan, kıvamı ve lezzetiyle bilinen tarihi süt ürünü. İlçenin Kanlıca semtinde üzerine pudra şekeri serpilerek tüketilmesi köklü bir ritüeldir."
+    },
+    {
+      "ad": "Boğaz Palamutu ve Lüferi",
+      "aciklama": "Boğaziçi ve Karadeniz arasındaki göç rotası üzerinde yer alan kıyı yerleşimlerinde, mevsimine göre ızgara veya buğulama olarak hazırlanan taze balık geleneği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları; korulardaki yeşil dokunun ve sahil yürüyüşlerinin tadını çıkarmak için en elverişli dönemdir.",
+    "ulasim_notu": "Üsküdar ve Kadıköy'den kalkan otobüs hatlarının yanı sıra Boğaz boyunca sefer yapan şehir hatları vapurlarıyla deniz yoluyla ulaşım mümkündür.",
+    "kulturel_ipucu": "Beykoz Cam ve Billur Müzesi ziyaretiyle Osmanlı saray camcılığı ve Çeşm-i bülbül işçiliği geleneği yerinde incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Anadolu Hisari",
+    "Yoros Castle Istanbul",
+    "Hidiv Kasri Beykoz",
+    "Polonezkoy Istanbul"
+  ]
+}

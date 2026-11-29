@@ -1,0 +1,59 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Tuzla",
+  "ilce_slug": "tuzla",
+  "ilce_qid": "Q938548",
+  "spot": "Marmara Denizi kıyısında yer alan Tuzla, köklü denizcilik mirası, tarihi şifalı suları ve sahil yürüyüş hatlarıyla öne çıkan sakin bir kıyı ilçesidir.",
+  "genel_bakis": "İstanbul'un Anadolu Yakası'nın doğu sınırında konumlanan Tuzla, Bizans döneminden bu yana hem bir balıkçı yerleşimi hem de tuz üretim merkezi olarak anılmıştır. Osmanlı döneminde donanmanın ve kıyı ticaretinin mola duraklarından biri haline gelen ilçe, Cumhuriyet döneminde gerçekleşen mübadele ile birlikte Selanik ve çevresinden gelen nüfusa ev sahipliği yapmış, bu kültürel çeşitlilik mimari dokudan mutfak alışkanlıklarına kadar uzanan zengin bir miras bırakmıştır.\n\nGünümüzde geleneksel sahil kasabası çehresini koruyan kıyı şeridi, şifalı içmeleri ve tersanecilik kültürüyle Tuzla, kentin yoğun temposundan ayrışan bir karaktere sahiptir. Tarihi Rum mimarisinden izler taşıyan sokakları, Mercan Koyu kıyıları ve sahil boyunca uzanan yürüyüş parkurları, ilçenin denizle kurduğu doğrudan bağı canlı tutmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tuzla İçmeleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Evliya Çelebi'nin Seyahatnâme eserinde de yer verdiği tarihi şifalı mineralli su kaynakları, Bizans devrinden bu yana kullanılan doğal alanlardandır.",
+      "gorsel_arama_terimi": "Tuzla icmeleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tuzla Kent ve Mübadele Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Lozan Mübadelesi ile bölgeye yerleşen ailelerin hatıralarını, tarihi fotoğraflarını ve gündelik yaşam objelerini sergileyen anı merkezidir.",
+      "gorsel_arama_terimi": "Tuzla Kent ve Mubadele Muzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mercan Koyu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Tuzla Yarımadası'nın güneybatısında uzanan koy, sakin kıyı hattı, kayalık doğal yapısı ve Marmara Denizi manzarası sunan sahil bandıyla bilinir.",
+      "gorsel_arama_terimi": "Tuzla Mercan Koyu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tuzla Sahili Kentsel Kıyı Alanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Tarihi balıkçı barınakları, geniş sahil yürüyüş yolları ve Osmanlı son döneminden kalan kıyı yerleşimi izleriyle şekillenen açık kamusal alandır.",
+      "gorsel_arama_terimi": "Tuzla sahil",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tuzla Köftesi",
+      "aciklama": "Özel harç ve dinlendirilmiş etle hazırlanan, yanında ızgara biber ve piyazla servis edilen yöresel kıyı köftesidir."
+    },
+    {
+      "ad": "Marmara Mezgit ve Tekir Balığı",
+      "aciklama": "Tuzla kıyılarındaki geleneksel balıkçılık kültüründen gelen, mevsimine göre mısır unuyla tavada pişirilen taze yerel balıklardır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri ve sahil rotaları için nisan-haziran ile eylül-kasım ayları arası en uygun dönemdir.",
+    "ulasim_notu": "Marmaray hattı Tuzla ve İçmeler istasyonları üzerinden veya sahil yolu otobüsleriyle doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin mübadele geçmişini yansıtan sokak dokusunu incelemek ve sahil hattında sabah saatlerinde yürüyüş yapmak tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tuzla sahil",
+    "Tuzla Mercan",
+    "Tuzla icmeleri"
+  ]
+}

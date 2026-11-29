@@ -1,0 +1,51 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Güngören",
+  "ilce_slug": "gungoren",
+  "ilce_qid": "Q932166",
+  "spot": "Tarihi su yolları ve Osmanlı mirası Genç Osman Camii ile harmanlanan Güngören, tekstil odaklı ticaret dokusu ve dinamik kent yaşamıyla öne çıkar.",
+  "genel_bakis": "İstanbul'un Avrupa Yakası'nda yer alan Güngören, Osmanlı devrinde saray su yollarının geçtiği ve bağlarıyla tanınan bir yerleşimdir. Tarih boyunca Vidos adıyla da anılan ilçe, Cumhuriyet devrinde hızla gelişerek ticaret ve zanaat merkezlerinden birine dönüşmüştür. Tarihi su mimarisinin izlerini barındıran coğrafyası, kentin derin köklerini taşırken modern dönemde gelişen çarşıları ve meydanlarıyla canlı bir kentsel merkez kimliği kazanmıştır.\n\nİlçenin merkezinde yükselen klasik dönem Osmanlı eserleri, geçmiş ile bugün arasında sağlam bir köprü kurar. Tekstil imalatı ve toptan giyim ticaretinin Türkiye'deki en hareketli merkezlerinden biri sayılan Güngören, geniş sokakları, kültür merkezleri ve parklarıyla metropol hayatının hareketli ritmini dengeli bir mahalle kültürüyle bir arada sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Genç Osman Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sultan II. Osman adına 17. yüzyılın başlarında inşa ettirilen yapı, kesme taş mimarisi ve klasik Osmanlı dönemi oranlarıyla ilçenin en önemli tarihi simgesidir.",
+      "gorsel_arama_terimi": "Genç Osman Camii Güngören",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Su Terazisi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde Tarihi Yarımada'ya ve saraylara su taşıyan isale hatlarının basıncını ayarlamak amacıyla kurulan tarihi su yolu şebekesi kalıntısıdır.",
+      "gorsel_arama_terimi": "Güngören su terazisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Merter Tekstil Çarşısı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Uluslararası tekstil ve hazır giyim ticaretinin kalbi konumundaki semt, geniş toptancı sokakları ve hareketli ticari dokusuyla modern kent hayatını yansıtır.",
+      "gorsel_arama_terimi": "Merter Güngören",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tekirdağ Köftesi",
+      "aciklama": "İlçenin Rumeli ve Trakya göçmeni köklü nüfusunun getirdiği, kendine has baharat dengesi ve irmikli kıvamıyla sunulan ızgara lezzet."
+    },
+    {
+      "ad": "Rumeli Böreği",
+      "aciklama": "Güngören'in zengin göçmen mutfağını yansıtan, ince açılmış yufka katları arasına ıspanak veya peynir harcı konularak fırınlanan geleneksel tepsi böreği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri, çarşı gezileri ve tarihi yapı incelemeleri için ilkbahar ile sonbahar ayları idealdir.",
+    "ulasim_notu": "T1 Kabataş-Bağcılar tramvay hattı, M1A Yenikapı-Atatürk Havalimanı metro hattı ve metrobüs duraklarıyla ilçeye kolayca ulaşılır.",
+    "kulturel_ipucu": "Güngören çarşılarını gezerken yerel sokak simitçilerine uğrayabilir ve sabah saatlerinde fırından yeni çıkmış sıcak simitleri deneyimleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Genç Osman Camii Güngören",
+    "Merter Güngören"
+  ]
+}

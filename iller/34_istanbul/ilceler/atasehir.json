@@ -1,0 +1,59 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Ataşehir",
+  "ilce_slug": "atasehir",
+  "ilce_qid": "Q753882",
+  "spot": "Modern finans merkezleri, geniş yeşil parkları ve botanik zenginliğiyle Anadolu Yakası'nın çağdaş kentleşme simgesi.",
+  "genel_bakis": "İstanbul Anadolu Yakası'nın iç kesimlerinde yer alan Ataşehir, yakın tarihte kurulmuş olmasına karşın hızla gelişen iş, finans ve çağdaş yaşam merkezlerinden biridir. Kadıköy, Üsküdar ve Ümraniye sınırlarının kesiştiği alanda konumlanan ilçe, düzenli cadde planlaması, modern mimari projeleri ve geniş sosyal donatı alanlarıyla öne çıkar. Geçmişte küçük yerleşim çekirdekleri ve çiftlik arazileri barındıran bölge, günümüzde yüksek profilli finans kuruluşlarının ve kültür odaklarının buluşma noktasıdır.\n\nİlçe genelinde yükselen modern gökdelen siluetleri, planlı yeşil koridorlar ve tematik parklarla dengelenir. Doğa tutkunları için önemli bir vaha olan Nezahat Gökyiğit Botanik Bahçesi, otoyol kavşakları arasına kurulan zengin bitki koleksiyonlarıyla kentsel alanın çevreci boyutunu sergiler. Ayrıca sahnelenen etkinlikler, sergi salonları ve açık hava rekreasyon alanları, Ataşehir'i hem sakinleri hem de çevre ilçelerden gelenler için dinamik bir çekim merkezine dönüştürür.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Nezahat Gökyiğit Botanik Bahçesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Otoyol kavşakları arasında vaha niteliğinde kurulan alan, binlerce odunsu ve otsu bitki türüne ev sahipliği yapar. Tematik bahçeleri, kaya çatlakları florası ve arboretum bölümleriyle Türkiye'nin zengin biyoçeşitliliğini tanıtan önemli bir araştırma ve dinlenme sahasıdır.",
+      "gorsel_arama_terimi": "Nezahat Gökyiğit Botanik Bahçesi",
+      "wikidata_qid": "Q7021574"
+    },
+    {
+      "ad": "İstanbul Finans Merkezi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel mimari çizgilerden esinlenen çağdaş gökdelenleri, anıtsal meydanları ve rekreasyon alanlarıyla kentin ekonomik merkezini oluşturan geniş ölçekli yerleşkedir. Modern kentsel tasarımın özgün örnekleri arasında yer alır.",
+      "gorsel_arama_terimi": "Istanbul Finance Center",
+      "wikidata_qid": "Q12810052"
+    },
+    {
+      "ad": "Kayışdağı Ormanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İstanbul'un en yüksek tepelerinden birinin eteklerinde uzanan koru alanı, çam ağaçları ve zengin maki örtüsüyle kaplıdır. Temiz havası, yürüyüş parkurları ve geniş manzarasıyla doğa gezileri için tercih edilen ferah bir dinlenme noktasıdır.",
+      "gorsel_arama_terimi": "Kayisdagi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mimar Sinan Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Klasik Osmanlı mimarisinin anıtsal çizgilerini modern inşaat teknikleriyle harmanlayan yapı, altıgen plan şeması ve kubbe kompozisyonuyla dikkat çeker. Geniş avlusu ve mermer işçiliği ilçenin simgesel ibadet mekanları arasındadır.",
+      "gorsel_arama_terimi": "Mimar Sinan Mosque Ataşehir",
+      "wikidata_qid": "Q21526649"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İstanbul Simidi",
+      "aciklama": "Pekmezli sıcak suda haşlandıktan sonra bol susamla fırınlanan, dışı çıtır içi yumuşak kıvamıyla kentin vazgeçilmez sokak kültürü lezzetidir."
+    },
+    {
+      "ad": "Kayışdağı Suyu Menşeli Şerbetler",
+      "aciklama": "Tarihi Kayışdağı pınarlarından gelen kaynak suyuyla demlenen reyhan, demirhindi ve meyve şerbetleri bölgenin geleneksel içecek mirasını yaşatır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava parkları ve botanik bahçesini gezmek için ılıman hava şartları sunar.",
+    "ulasim_notu": "İlçeye metro hatları, metrobüs bağlantılı otobüs seferleri ve çevre yolu bağlantıları üzerinden rahatça ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Botanik bahçesinde yer alan endemik bitki parsellerini incelerken bilgilendirme panolarındaki karekodlar rehberlik sağlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Nezahat Gökyiğit Botanik Bahçesi",
+    "Istanbul Finance Center",
+    "Mimar Sinan Camii Ataşehir"
+  ]
+}

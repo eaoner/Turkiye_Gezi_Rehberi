@@ -1,0 +1,59 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Çatalca",
+  "ilce_slug": "catalca",
+  "ilce_qid": "Q1968049",
+  "spot": "Tarihi su kemerleri, kaya yerleşimleri ve Karadeniz kıyısındaki orman dokusuyla İstanbul'un en geniş coğrafi mirası.",
+  "genel_bakis": "İstanbul'un batı sınırında yer alan Çatalca, kentin yüzölçümü bakımından en büyük ilçesi olup zengin bir tarihi ve coğrafi çeşitliliği barındırır. Antik Çağ'dan itibaren Trak yerleşimlerine ev sahipliği yapan bölge, Roma ve Doğu Roma dönemlerinde başkentin su ihtiyacını karşılayan devasa isale hatlarının ve savunma sistemlerinin kilit noktası olmuştur. Anastasios Surları'nın uzandığı topraklar, ormanlık tepeleri ve Karadeniz kıyı şeridiyle kentin metropol kimliğinden tamamen ayrışan bir kırsal hafıza sunar.\n\nİlçe genelinde tarih öncesi kaya oyma yapı toplulukları, Osmanlı dönemi mimari eserleri ve geleneksel köy yerleşimleri bir arada yaşar. Yalıköy ve Ormanlı sahillerinden İnceğiz Kanyonu'na kadar uzanan vadi tabanları, Trakya tipi tarım ve hayvancılık kültürüyle şekillenmiştir. Çatalca, hem kültür mirası meraklıları hem de doğa yürüyüşü ve açık hava rotalarını takip edenler için özgün bir keşif coğrafyası niteliğindedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İnceğiz Mağaraları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Karasu Vadisi yamaçlarında kalker kayalara oyulmuş çok katlı manastır, kilise ve konut mekanlarından oluşan kompleks, bölgedeki en eski yerleşim izlerindendir.",
+      "gorsel_arama_terimi": "Incegiz caves",
+      "wikidata_qid": "Q6018788"
+    },
+    {
+      "ad": "Anastasios Surları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Doğu Roma İmparatoru I. Anastasios tarafından 6. yüzyılda kenti batıdan gelen akınlara karşı korumak amacıyla Karadeniz ile Marmara arasında inşa ettirilen savunma seddidir.",
+      "gorsel_arama_terimi": "Anastasian Wall",
+      "wikidata_qid": "Q486981"
+    },
+    {
+      "ad": "Ormanlı Plajı ve Kumulları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karadeniz kıyısında geniş kumsal şeridi, kıyı kumul ekosistemi ve arkasındaki meşe ormanlarıyla ilçenin bakir doğal kıyı dokusunu temsil eder.",
+      "gorsel_arama_terimi": "Ormanli Catalca",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ferhatpaşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sadrazam Ferhad Paşa adına 16. yüzyılın sonunda Mimar Sinan ekolüyle inşa edilen kesme taş örgülü, tek kubbeli klasik Osmanlı dönemi yapısıdır.",
+      "gorsel_arama_terimi": "Ferhatpasa Camii Catalca",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çatalca Manda Yoğurdu",
+      "aciklama": "Bölgedeki sulak alanlar ve orman köylerinde yetiştirilen mandaların sütünden geleneksel yöntemlerle mayalanan yoğun kıvamlı ve kaymaklı yoğurt."
+    },
+    {
+      "ad": "Köy Böreği ve Hamur İşleri",
+      "aciklama": "Trakya göçmen kültürünün mirası olan, elde açılan ince yufkalarla yerel peynir ve ot harçlarıyla fırınlanan geleneksel tepsi böreği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri, açık hava keşifleri ve kırsal dokuyu deneyimlemek için nisan ile haziran ve eylül ile kasım arası en elverişli dönemdir.",
+    "ulasim_notu": "İlçe merkezine D-100 ve Kuzey Marmara Otoyolu bağlantıları üzerinden karayolu ve toplu taşıma otobüs hatlarıyla ulaşılabilir; kıyı ve orman köyleri için şahsi araç önerilir.",
+    "kulturel_ipucu": "İnceğiz çevresindeki kaya basamaklarını gezerken kaygan zeminlere dikkat edilmeli, koruma altındaki tarihi kalıntılara zarar verilmemelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Incegiz caves",
+    "Anastasian Wall",
+    "Catalca"
+  ]
+}

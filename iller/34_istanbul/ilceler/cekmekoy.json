@@ -1,0 +1,52 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Çekmeköy",
+  "ilce_slug": "cekmekoy",
+  "ilce_qid": "Q49110456",
+  "spot": "Anadolu Yakası'nın kuzeydoğu hattında geniş orman dokusu, mesire alanları ve sakin yerleşim dokusuyla öne çıkan ilçe.",
+  "genel_bakis": "İstanbul'un Anadolu Yakası'nda yer alan Çekmeköy, Alemdağ ve Taşdelen ormanlarının çevrelediği geniş yeşil alanlarıyla metropolün doğayla buluştuğu stratejik noktalardan biridir. Tarih boyunca temiz havası ve kaynak sularıyla bilinen bölge, Osmanlı döneminde av köşkleri ve mesire yerleriyle ilgi görmüştür. Günümüzde modern yerleşim alanlarıyla geleneksel orman köylerini bir arada barındıran dengeli bir kentsel yapıya sahiptir.\n\nİlçe sınırları içerisinde uzanan Taşdelen Mesire Alanı ve çevresindeki yürüyüş parkurları, doğa yürüyüşü ve açık hava aktiviteleri için elverişli zemin sunar. Kuzey Marmara Otoyolu ve metro hatlarıyla kentin merkezi noktalarına bağlanan Çekmeköy, zengin meşe ve çam ormanlarıyla İstanbul'un önemli ekolojik koridorlarından biri konumundadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Taşdelen Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tarihi kaynak suları ve asırlık çam ile meşe ağaçlarıyla çevrili olan alan, doğa yürüyüşü ve açık hava dinlenmesi için elverişli geniş bir ormanlık sahadır.",
+      "gorsel_arama_terimi": "Tasdelen Cekmekoy orman",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alemdağ Ormanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İstanbul'un temiz hava koridorlarından birini oluşturan Alemdağ sırtları, zengin bitki örtüsü ve yürüyüş rotalarıyla açık havada vakit geçirmek isteyenlere hitap eder.",
+      "gorsel_arama_terimi": "Alemdag ormani Cekmekoy",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ömerli Barajı Kıyısı ve Doğa Parkuru",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin kuzey sınırında yer alan su havzası çevresindeki kıyı şeridi ve patikalar, kuş gözlemi ve sakin göl manzarası sunan doğal yürüyüş güzergahları barındırır.",
+      "gorsel_arama_terimi": "Omerli Baraji Cekmekoy",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Taşdelen Kaynak Suyu",
+      "aciklama": "Osmanlı döneminden bu yana bölgenin mineralli yapısıyla ün kazanmış tarihi menba suyu."
+    },
+    {
+      "ad": "Köy Ekmeği ve Hamur İşleri",
+      "aciklama": "İlçenin orman köylerinde geleneksel taş fırınlarda pişirilen ekşi mayalı köy ekmekleri."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Ormanlık parkurların ve açık alanların keyfini çıkarmak için ilkbahar ve sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "Üsküdar-Çekmeköy metro hattı (M5) ve ilçe merkezine bağlanan otobüs hatlarıyla toplu taşıma üzerinden rahatça erişilebilir.",
+    "kulturel_ipucu": "Orman köylerinde kurulan yerel pazar günlerinde çevre köylerde yetiştirilen taze tarım ürünleri ve doğal lezzetler temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tasdelen ormani Cekmekoy",
+    "Alemdag Ormani Cekmekoy",
+    "Omerli Baraji Istanbul"
+  ]
+}

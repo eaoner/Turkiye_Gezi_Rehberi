@@ -1,0 +1,59 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Küçükçekmece",
+  "ilce_slug": "kucukcekmece",
+  "ilce_qid": "Q639240",
+  "spot": "Marmara Denizi kıyısındaki lagün gölü, antik liman kalıntıları ve köklü geçiş yollarıyla şekillenen Küçükçekmece, prehistorik dönemlerden günümüze uzanan zengin bir yerleşim tarihine sahiptir.",
+  "genel_bakis": "Küçükçekmece, İstanbul'un batısında lagün kökenli Küçükçekmece Gölü çevresinde konumlanan, tarihi antik çağlara dayanan stratejik bir yerleşimdir. Yarımburgaz Mağarası'nda bulunan paleolitik izler, bölgenin İstanbul ve Trakya genelindeki en erken insan yerleşimlerinden biri olduğunu belgeler. Roma ve Doğu Roma dönemlerinde Via Egnatia yolu üzerinde kritik bir geçiş noktası olan ilçe, Rhegion antik kenti kalıntılarıyla tarihsel kimliğini korur.\n\nOsmanlı döneminde Mimar Sinan tarafından inşa edilen tarihi köprü, kervan ve sefer yollarının lagün üzerinden güvenle geçmesini sağlamıştır. Günümüzde göl havzası çevresindeki yürüyüş hatları, kültürel merkezler ve yeşil koridorlar, kentsel dinamizm ile arkeolojik mirası bir araya getirmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Küçükçekmece Köprüsü (Mimar Sinan Köprüsü)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Küçükçekmece Gölü'nün denizle birleştiği boğaz üzerinde yer alan ve 16. yüzyılda Mimar Sinan tarafından kagir olarak inşa edilen köprü, tarihi kervan yolunun önemli bir anıtsal geçiş noktasıdır.",
+      "gorsel_arama_terimi": "Küçükçekmece Köprüsü",
+      "wikidata_qid": "Q12810499"
+    },
+    {
+      "ad": "Yarımburgaz Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Küçükçekmece Gölü'nün kuzeyinde yer alan ve Alt Paleolitik döneme kadar inen insan yerleşimi kalıntılarıyla Türkiye'nin en eski arkeolojik mağaralarından biri olan koruma altındaki doğal oluşumdur.",
+      "gorsel_arama_terimi": "Yarımburgaz Mağarası",
+      "wikidata_qid": "Q1417329"
+    },
+    {
+      "ad": "Bathonea Antik Liman Yerleşimi",
+      "kategori": "Antik Kent",
+      "aciklama": "Küçükçekmece Gölü havzasında sürdürülen arkeolojik kazılarda ortaya çıkarılan antik liman yapıları, fener kalıntıları ve sarnıçlarıyla Doğu Roma dönemine ışık tutan kazı alanıdır.",
+      "gorsel_arama_terimi": "Bathonea",
+      "wikidata_qid": "Q11252084"
+    },
+    {
+      "ad": "Küçükçekmece Gölü Kıyı Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Lagün gölünün kıyısı boyunca uzanan yürüyüş ve bisiklet yolları, göçmen kuşların gözlemlenebildiği sulak alan çevresi ve açık dinlenme sahalarından oluşan sahil şerididir.",
+      "gorsel_arama_terimi": "Küçükçekmece Gölü",
+      "wikidata_qid": "Q2344799"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Marmara Tekir ve İstavrit Buğulama",
+      "aciklama": "Marmara Denizi ile lagün boğazının kesiştiği kıyılarda mevsimine göre tutulan taze balıkların defne yaprağı ve sebzeler eşliğinde fırınlanmasıyla hazırlanan geleneksel sahil yemeğidir."
+    },
+    {
+      "ad": "Trakya Usulü Akıtma",
+      "aciklama": "Bölgenin Trakya göçmen kültürünü yansıtan, sac veya tavada ince dökülerek pişirilen ve peynir eşliğinde tüketilen yöresel bir hamur lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, göl çevresinde açık hava yürüyüşleri ve arkeolojik alanları incelemek için en uygun hava koşullarını sunar.",
+    "ulasim_notu": "Marmaray hattının Küçükçekmece istasyonu ile banliyö treni ve metrobüs hatları üzerinden ilçeye doğrudan ve raylı sistemlerle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Lagün kıyısındaki tarihi Mimar Sinan Köprüsü'nden göl ve deniz birleşimini izlemek, kentin yüzyıllardır değişmeyen su yolu dokusunu anlamayı sağlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Küçükçekmece Köprüsü",
+    "Küçükçekmece Gölü",
+    "Yarımburgaz Mağarası"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Esenler",
+  "ilce_slug": "esenler",
+  "ilce_qid": "Q378714",
+  "spot": "Tarihi su yolları, taş kemerleri ve kentsel dönüşümle şekillenen sosyal yaşam alanlarıyla İstanbul'un kilit ulaşım merkezlerinden biri.",
+  "genel_bakis": "Esenler, Osmanlı döneminde Litros adıyla anılan bir Rum köyü geçmişine dayanır ve kentin su iletim ağında hayati bir rol üstlenmiştir. Mimar Sinan'ın imzasını taşıyan suyolları ve su kemerleri, bölgenin tarihsel altyapı mirasının temelini oluşturur. Cumhuriyet devrindeki mübadele sürecinde Balkan göçmenlerinin yerleştiği ilçe, yakın dönemde sanayi ve yoğun göç dalgalarıyla hızlı bir kentsel dönüşüm sürecine girmiştir.\n\nGünümüzde metro ve otoyol akslarının kesişim noktasında konumlanan Esenler, geniş şehir parkları, restore edilen tarihi fırını ve taş su kemerleriyle zengin bir kentsel doku sunar. Esenler Otogarı ile Türkiye'nin kara yolu ulaşımında kritik bir aktarma merkezi olan ilçe, geçmişin su mirasını modern kent yaşamının sosyal dinamiğiyle harmanlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Avas Kemeri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mimar Sinan tarafından Kanuni Sultan Süleyman döneminde inşa edilen tarihi su iletim kemeridir. Kırkçeşme su yolunun önemli halkalarından biri olarak yüzyıllar boyunca kente hayat taşımıştır.",
+      "gorsel_arama_terimi": "Avas Kemeri Esenler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Atışalanı Su Kemeri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Halkalı su yolları sistemi içerisinde yer alan kesme taş işçilikli tarihi su yapısıdır. Klasik Osmanlı dönemi su mimarisinin ilçe sınırlarındaki özgün taş örneklerindendir.",
+      "gorsel_arama_terimi": "Atışalanı Su Kemeri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Taş Fırın",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Eski Litros köyü döneminden kalan ve restorasyonla koruma altına alınan taş mimarili tarihi fırın yapısıdır. İlçenin erken yerleşim ve mimari kültürünün günümüze ulaşan somut izlerindendir.",
+      "gorsel_arama_terimi": "Esenler Tarihi Taş Fırın",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "15 Temmuz Şehitler Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eski askeri araziden dönüştürülen, yürüyüş parkurları ve yeşil dokusuyla öne çıkan geniş kentsel rekreasyon alanıdır. Bölgenin en büyük açık hava dinlenme mekanlarındandır.",
+      "gorsel_arama_terimi": "Esenler 15 Temmuz Şehitler Parkı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Balkan Göçmen Böreği",
+      "aciklama": "Mübadele döneminde Balkanlardan gelen göçmen ailelerin ilçeye taşıdığı, elde açılan ince yufkalarla hazırlanan geleneksel tepsi böreğidir."
+    },
+    {
+      "ad": "İstanbul Simidi",
+      "aciklama": "Gevrek kabuğu, bol susamı ve pekmezli lezzetiyle sabah kahvaltılarının vazgeçilmezi olan klasik sokak lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri ve park gezileri için ılıman havanın hakim olduğu ilkbahar ve sonbahar ayları en uygundur.",
+    "ulasim_notu": "M1A ve M1B metro hatları, metrobüs bağlantıları ve Esenler Otogarı ile şehrin her noktasından raylı sistemlerle rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Osmanlı su yolu mirasını anlamak için ilçedeki taş su kemerlerinin izini sürmek ve eski köy dokusunun kalıntılarını incelemek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Avas Kemeri",
+    "Atışalanı Su Kemeri",
+    "Esenler 15 Temmuz Şehitler Parkı"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Sarıyer",
+  "ilce_slug": "sariyer",
+  "ilce_qid": "Q857107",
+  "spot": "İstanbul Boğazı'nın Karadeniz'e açılan kuzey kapısı Sarıyer; köklü hisarları, asırlık koruları, sahil yalıları ve geniş orman dokusuyla kentin nefes alanıdır.",
+  "genel_bakis": "İstanbul Boğazı'nın Avrupa yakasındaki en kuzey ucunda yer alan Sarıyer, Marmara ve Karadeniz iklim kuşaklarının kesişim noktasında zengin bir coğrafi konuma sahiptir. Antik çağlardan bu yana Boğaz girişinin stratejik güvenliğini sağlayan ilçe, Osmanlı döneminde inşa edilen savunma kaleleri, sahil köyleri ve asırlık korularıyla şekillenmiştir. Rumeli Hisarı gibi anıtsal askeri mimarlık örnekleri, Emirgan Korusu gibi kentsel yeşil miras alanları ve Belgrad Ormanı'nın geniş su bendleri Sarıyer'in tarihsel kimliğini oluşturan temel ögelerdir.\n\nİlçenin sahil şeridi boyunca uzanan Yeniköy, Tarabya ve Büyükdere semtleri, geleneksel sivil mimarinin seçkin yalılarına ve yabancı sefaretlerin yazlık köşklerine ev sahipliği yapar. Karadeniz kıyısındaki Kilyos ve Rumeli Feneri hattı ise fırtınalı deniz coğrafyası, balıkçılık gelenekleri ve kumul ekosistemiyle Boğaz içi yerleşimlerinden ayrılır. Sarıyer, korunmuş orman varlığı, su kemerleri, anıt ağaçları ve köklü sahil kültürüyle İstanbul'un doğa ve tarih dengesini bir arada barındıran en önemli yerleşimlerindendir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Rumeli Hisarı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İstanbul'un fethi öncesinde Boğaz'ın kuzey kontrolünü sağlamak amacıyla inşa edilen anıtsal kale, üç büyük kulesi ve sur duvarlarıyla Boğaz kıyısındaki askeri mimarinin simgesidir.",
+      "gorsel_arama_terimi": "Rumeli Hisarı",
+      "wikidata_qid": "Q912752"
+    },
+    {
+      "ad": "Emirgan Korusu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Boğaziçi sırtlarında yer alan tarihi koru; asırlık anıt ağaçları, zengin bitki örtüsü ve bünyesinde barındırdığı Sarı, Beyaz ve Pembe köşkleriyle öne çıkan bir yeşil alandır.",
+      "gorsel_arama_terimi": "Emirgan Park",
+      "wikidata_qid": "Q2344799"
+    },
+    {
+      "ad": "Atatürk Arboretumu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Belgrad Ormanı sınırları içinde yer alan canlı ağaç müzesi, dünyanın dört bir yanından getirilen yüzlerce odunsu bitki taksonuna ve gölet ekosistemlerine ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Atatürk Arboretumu",
+      "wikidata_qid": "Q4812792"
+    },
+    {
+      "ad": "Rumeli Feneri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İstanbul Boğazı'nın Karadeniz ile buluştuğu uç noktada yer alan tarihi fener ve Ceneviz dönemine uzanan kalesi, açık deniz manzarası ve kıyı dokusuyla dikkat çeker.",
+      "gorsel_arama_terimi": "Rumeli Feneri",
+      "wikidata_qid": "Q4118335"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Sarıyer Böreği",
+      "aciklama": "İnce açılmış çıtır yufkanın kıyma, kuş üzümü ve çam fıstığıyla harmanlanmasıyla hazırlanan, ilçeyle özdeşleşmiş geleneksel hamur işi lezzeti."
+    },
+    {
+      "ad": "Boğaz Palamutu ve Lüferi",
+      "aciklama": "Karadeniz ile Marmara arasındaki göç yolu üzerinde yer alan Sarıyer kıyılarında mevsiminde avlanan ve ızgarada pişirilen taze Boğaz balıkları."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları koruların uyanışı ve lalelerin açışı için, sonbahar ise Belgrad Ormanı ve arboretumdaki yaprak dökümü manzaraları için en elverişli dönemdir.",
+    "ulasim_notu": "İlçeye Hacıosman metro istasyonundan kalkan otobüslerle veya Boğaz hattında sefer yapan şehir hatları vapurlarıyla sahil iskelelerinden ulaşım sağlanır.",
+    "kulturel_ipucu": "Sahil boyunca uzanan semtlerde yürüyüş yaparken ahşap yalı mimarisini inceleyebilir, Karadeniz yönündeki balıkçı köylerinin denizcilik kültürünü gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Rumeli Hisarı",
+    "Emirgan Park",
+    "Atatürk Arboretumu",
+    "Rumeli Feneri"
+  ]
+}

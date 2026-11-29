@@ -1,0 +1,52 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Kağıthane",
+  "ilce_slug": "kagithane",
+  "ilce_qid": "Q284489",
+  "spot": "Osmanlı döneminde mesire alanları ve Sadabad Sarayı ile anılan Kağıthane, günümüzde sanayi mirasını kültürel alanlarla buluşturan dinamik bir merkezdir.",
+  "genel_bakis": "Kağıthane, Haliç'e dökülen Kağıthane Deresi vadisi boyunca uzanan köklü bir geçmişe sahiptir. Bizans devrinden itibaren su kaynakları ve değirmenleriyle tanınan bölge, Osmanlı İmparatorluğu'nda özellikle Lale Devri ile birlikte görkemli köşkleri, kasırları ve mesire kültürüyle öne çıkmıştır. Sadabad Sarayı çevresinde kurulan havuzlar, bentler ve köşkler, dönemin saray erkanı ile halkın buluşma noktası olmuştur.\n\nCumhuriyet döneminde sanayileşme dalgasıyla çehresi değişen vadi, yüzyılın son çeyreğinde kapsamlı ıslah ve kentsel dönüşüm süreçlerinden geçmiştir. Tarihi kentsel dokusu, dere ıslahı sonrasında oluşturulan yürüyüş koridorları ve müzeye dönüştürülen endüstri mirası yapılarıyla yeniden tanımlanan ilçe, İstanbul'un geçmişiyle geleceğini aynı hat üzerinde birbirine bağlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sadabad Parkı ve Tarihi Su Bentleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Lale Devri'nden günümüze ulaşan bent kalıntıları, köprüler ve dere yatağı çevresindeki düzenlemeler, Osmanlı mesire geleneğinin izlerini somut biçimde yansıtır.",
+      "gorsel_arama_terimi": "Sadabad Parkı Kağıthane",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Daye Hatun Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "II. Bayezid'in sütannesi Daye Hatun adına inşa ettirilen yapı, klasik Osmanlı kârgir mimarisi ve haziresiyle ilçenin en eski ibadethanelerinden biridir.",
+      "gorsel_arama_terimi": "Daye Hatun Camii Kağıthane",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kağıthane Açık Hava Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Sadabad bölgesinde yapılan kazılarda ortaya çıkarılan kitabeler, mezar taşları ve mimari taş parçalarının derlendiği açık hava sergi alanıdır.",
+      "gorsel_arama_terimi": "Kağıthane Açık Hava Müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tarihi Kağıthane Helvası",
+      "aciklama": "Osmanlı mesire şenliklerinde kaynatılan kazanlarda taze taze dağıtılan geleneksel un ve irmik helvası mirasıdır."
+    },
+    {
+      "ad": "İstanbul Boğaz ve Haliç Simidi",
+      "aciklama": "Taş fırınlarda pekmezlenip susamla kavrularak pişirilen gevrek dokulu simit kültürüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Dere boyundaki açık alanların ve tarihi kalıntıların rahatça gezilebilmesi için ilkbahar ve sonbahar ayları uygundur.",
+    "ulasim_notu": "İlçeye M7 ve M11 metro hatlarının yanı sıra Kağıthane merkezinden geçen otobüs ve minibüs hatlarıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Kağıthane Deresi boyunca uzanan açık alanları gezerken Lale Devri minyatürleri ve su bentleri mimarisi incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Sadabad Kağıthane",
+    "Kağıthane Deresi",
+    "Daye Hatun Camii Kağıthane"
+  ]
+}

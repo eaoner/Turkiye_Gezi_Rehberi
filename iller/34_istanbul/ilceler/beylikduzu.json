@@ -1,0 +1,59 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Beylikdüzü",
+  "ilce_slug": "beylikduzu",
+  "ilce_qid": "Q49101303",
+  "spot": "Marmara Denizi kıyısında uzanan geniş sahil şeridi, planlı yerleşim dokusu ve vadi boyunca yeşillenen yaşam parkıyla öne çıkan çağdaş bir sahil ilçesi.",
+  "genel_bakis": "İstanbul'un batı kesiminde, Çatalca Yarımadası'nın güney yamaçlarında yer alan Beylikdüzü, güneyinde Marmara Denizi ve batısında Büyükçekmece Koyu ile çevrilidir. Antik çağlardan itibaren tarımsal niteliğiyle bilinen ve Osmanlı döneminde saray mensuplarının av sahası olarak kullandığı bölge, yakın tarihe kadar Anarşa ve daha sonra Kavaklı adlarıyla anılmıştır. 1990'lı yıllardan itibaren planlı kentsel dönüşüm ve altyapı hamleleriyle hızla gelişen ilçe, geniş caddeleri, düzenli meydanları ve kesintisiz sahil şeridiyle çağdaş bir yaşam alanına dönüşmüştür.\n\nİlçenin en belirleyici coğrafi unsuru, kuzeyden güneye uzanarak Marmara Denizi kıyısına bağlanan vadi tabanıdır. Bu hat üzerinde şekillenen Yaşam Vadisi, kentin yeşil dokusunu deniz havasıyla buluşturur. Kıyı boyunca uzanan Gürpınar sahili ve modern yat limanı, deniz turizmi ile su sporları meraklılarını bir araya getirirken; ilçenin iç kesimlerindeki kültür merkezleri ve cumhuriyet mirasını yaşatan tematik sergiler, bölgenin kültürel kimliğini tamamlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Beylikdüzü Yaşam Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinden sahil kıyısına doğru geniş bir hat boyunca uzanan Yaşam Vadisi; göletleri, botanik bahçeleri, yürüyüş parkurları ve Japon bahçesi düzenlemesiyle kentsel doku içerisinde ferah bir yeşil koridor sunar.",
+      "gorsel_arama_terimi": "Beylikdüzü Yaşam Vadisi park",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "West Istanbul Marina",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Marmara Denizi kıyısında yer alan modern yat limanı, geniş dalgakıranı, sahil yürüyüş kordonu ve deniz araçları yanaşma alanlarıyla ilçenin denizcilik kültürünü yansıtan önemli bir kıyı durağıdır.",
+      "gorsel_arama_terimi": "West Istanbul Marina Beylikdüzü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gürpınar Sahili",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Marmara Denizi boyunca kilometrelerce uzanan sahil şeridi, bisiklet yolları, kıyı parkları ve adalar manzarası eşliğinde açık hava rekreasyon imkanı tanır.",
+      "gorsel_arama_terimi": "Gürpınar sahili Beylikdüzü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Atatürk Kültür ve Sanat Merkezi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Cumhuriyet Caddesi üzerinde konumlanan merkez; tiyatro salonları, sanat galerileri ve zengin kütüphanesiyle ilçenin kültürel buluşma noktası işlevini görür.",
+      "gorsel_arama_terimi": "Beylikdüzü Atatürk Kültür Sanat Merkezi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Marmara Dip ve Kıyı Balıkları",
+      "aciklama": "Marmara Denizi ve Büyükçekmece Koyu kıyılarında mevsimine göre avlanan istavrit, mezgit, çinekop ve lüfer, taze kıyı mahsulü kültürünün başında gelir."
+    },
+    {
+      "ad": "Kavaklı Çileği",
+      "aciklama": "Bölgenin kentsel dönüşüm öncesindeki bağ ve bahçe geçmişini temsil eden, aromatik kokusu ve tadıyla bilinen geleneksel yaz meyvesidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kıyı şeridinde açık hava aktiviteleri ve sahil yürüyüşleri için nisan-ekim ayları arası en elverişli dönemdir.",
+    "ulasim_notu": "D-100 kara yolu aksındaki metrobüs hattı ve ilçeyi sahile bağlayan belediye otobüs hatlarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Sahil boyunca uzanan kesintisiz bisiklet ve yürüyüş yollarında gün batımı saatleri oldukça keyifli bir seyir imkanı sağlar."
+  },
+  "gorsel_arama_terimleri": [
+    "Beylikdüzü Yaşam Vadisi park",
+    "West Istanbul Marina",
+    "Gürpınar sahili"
+  ]
+}

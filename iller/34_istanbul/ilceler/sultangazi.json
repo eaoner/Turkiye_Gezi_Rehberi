@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Sultangazi",
+  "ilce_slug": "sultangazi",
+  "ilce_qid": "Q268747",
+  "spot": "Mimar Sinan'ın anıtsal su kemerleri, geniş orman varlığı ve taş ocakları mirasıyla Sultangazi, İstanbul'un su ve doğa koridorunu oluşturur.",
+  "genel_bakis": "İstanbul'un Avrupa Yakası'nda yer alan Sultangazi, doğusunda Eyüpsultan, batısında Başakşehir ve güneyinde Gaziosmanpaşa ile komşudur. İlçe, Osmanlı döneminde kentin su ihtiyacını karşılamak üzere inşa edilen Kırkçeşme Su Yolu Sistemi'nin en görkemli su kemerlerine ev sahipliği yapar. Alibey Barajı havzası ve kuzeye doğru uzanan ormanlık alanlar, bölgeye zengin bir doğal peyzaj kazandırır.\n\nCumhuriyet döneminde uzun yıllar maden ve taş ocaklarıyla tanınan Sultangazi, son yıllarda kent ormanları, yeşil rekreasyon alanları ve tarihi su yapıları restorasyonlarıyla öne çıkan bir cazibe merkezine dönüşmüştür. Tarihi su mimarisi mirası ile geniş meşe ve çam ormanlarının kesiştiği ilçe, kentsel hareketlilik içinde sakin açık hava rotaları arayanlar için özgün bir keşif noktasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mağlova Su Kemeri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mimar Sinan tarafından 16. yüzyılda Kırkçeşme Su Yolu Sistemi kapsamında inşa edilen kemer, dünya su mimarisinin şaheserleri arasında kabul edilir. Alibey Deresi vadisi üzerinde yükselen iki katlı yapı, anıtsal kemer dizileriyle dikkat çeker.",
+      "gorsel_arama_terimi": "Maglova Aqueduct",
+      "wikidata_qid": "Q6576856"
+    },
+    {
+      "ad": "Güzelce (Gözlüce) Su Kemeri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cebeciköy yakınlarında bulunan ve Mimar Sinan imzasını taşıyan bir diğer anıtsal su yapısıdır. Kesme taş işçiliği ve zarif kemer mimarisiyle Osmanlı su mühendisliğinin ulaştığı teknik düzeyi yansıtır.",
+      "gorsel_arama_terimi": "Guzelce Aqueduct Istanbul",
+      "wikidata_qid": "Q16960133"
+    },
+    {
+      "ad": "Sultangazi Şehir Ormanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Alibey Barajı kıyısında geniş bir alana yayılan ormanlık alan, seyir kuleleri, yürüyüş yolları ve zengin flora dokusuyla ilçenin en büyük açık hava rekreasyon merkezidir.",
+      "gorsel_arama_terimi": "Sultangazi Sehir Ormani",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mimar Sinan Kent Ormanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gölet manzarası ve ağaçlık parkurlarıyla öne çıkan kent ormanı, doğa yürüyüşü ve açık hava etkinlikleri için geniş bir yeşil koridor sunar.",
+      "gorsel_arama_terimi": "Mimar Sinan Kent Ormani Sultangazi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Geleneksel Balkan Böreği",
+      "aciklama": "Bölgeye yerleşen Rumeli ve Balkan göçmenlerinin mutfak kültürünü yansıtan, ince el açması yufkalarla hazırlanan ıspanaklı ve peynirli tepsi böreğidir."
+    },
+    {
+      "ad": "Taş Fırın Pidesi",
+      "aciklama": "Anadolu'nun farklı yörelerinden göç alan ilçede yaygınlaşan, kara fırınlarda odun ateşinde pişirilen kıymalı ve peynirli açık pidedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Su kemerlerinin silüetini fotoğraflamak ve orman parkurlarında yürüyüş yapmak için ilkbahar ile sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "T4 Topkapı-Mescid-i Selam tramvay hattı ve ilçe merkezine bağlanan İETT otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Alibey Havzası'ndaki tarihi su kemerlerini incelerken Mimar Sinan'ın rüzgar ve su basıncını hafifleten kemerli paye tasarımına dikkat edilmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Maglova Aqueduct Istanbul",
+    "Guzelce Aqueduct Cebecikoy",
+    "Sultangazi Sehir Ormani",
+    "Alibey Deresi Su Kemeri"
+  ]
+}

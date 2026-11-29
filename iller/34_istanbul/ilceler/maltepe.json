@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Maltepe",
+  "ilce_slug": "maltepe",
+  "ilce_qid": "Q739547",
+  "spot": "Marmara Denizi kıyısında uzanan geniş sahil parkı, tarihi Beşçeşmeler Meydanı ve Bakireler Anıtı ile öne çıkan Anadolu Yakası ilçesi.",
+  "genel_bakis": "Maltepe, İstanbul'un Anadolu Yakası'nda Marmara Denizi kıyısı boyunca uzanan ve Prens Adaları'na bakan geniş sahil şeridiyle dikkat çeken köklü bir yerleşim alanıdır. Tarihsel kökleri Bizans dönemindeki Bryas yerleşimine kadar uzanan ilçe, Osmanlı döneminde Üsküdar ve Gebze hattındaki önemli konaklama noktalarından biri olmuştur. Kıyı şeridi ile kuzeydeki ormanlık tepeler arasında konumlanan ilçe, sahil dolgu alanı ve rekreasyon düzenlemeleriyle modern kentsel yaşamın merkezi duraklarından biri haline gelmiştir.\n\nİlçenin tarihi merkezi niteliğindeki Beşçeşmeler Meydanı, asırlık çınarları ve geleneksel kentsel dokusuyla geçmişin mahalle kültürünü günümüze taşır. Eskiden kıyıdan uzakta denizin içinde yer alırken sahil dolgusu sonrası kara içinde kalan Bakireler Anıtı ise Maltepe'nin simgesel anıt yapısıdır. İlçenin kuzey kesiminde yer alan Başıbüyük Süreyyapaşa Göğüs Hastalıkları yerleşkesi ve Süreyya Paşa Türbesi ile kıyı boyunca uzanan Maltepe Sahil Parkı, ilçenin kültürel ve doğal çeşitliliğini tamamlayan temel unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Beşçeşmeler Meydanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Maltepe'nin tarihi kent merkezini oluşturan meydan, adını beş kurnalı tarihi çeşmesinden alır. Asırlık çınar ağaçları, restore edilmiş tarihi binaları ve yayalaştırılmış sokaklarıyla mahalle kültürünü yaşatan önemli bir buluşma noktasıdır.",
+      "gorsel_arama_terimi": "Bescesmeler Maltepe Istanbul",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bakireler Anıtı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Süreyya İlmen (Süreyya Paşa) tarafından 1953 yılında deniz kıyısına inşa ettirilen altı sütunlu kubbeli anıt, mitolojik esintiler taşır. Kıyı dolgu çalışmaları sonrasında kara içinde kalmış olup ilçenin sembolik anıtıdır.",
+      "gorsel_arama_terimi": "Bakireler Aniti Maltepe",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Maltepe Sahil Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Marmara Denizi boyunca kilometrelerce uzanan sahil dolgu alanı, geniş yeşil alanları, yürüyüş yolları, bisiklet parkurları ve Adalar manzarasıyla bölgenin en büyük açık hava rekreasyon merkezlerinden biridir.",
+      "gorsel_arama_terimi": "Maltepe Sahil Parki",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Süreyya Paşa Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Maltepe ve Kadıköy'e önemli mimari eserler ve araziler kazandıran Süreyya İlmen ile eşi Adalet Hanım'ın Başıbüyük sırtlarında yer alan ebedi istirahatgâhıdır. Çam ağaçları arasındaki konumu ve sade mimarisiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Sureyya Pasa Turbesi Basibuyuk Maltepe",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Marmara Lüferi ve Mevsim Balıkları",
+      "aciklama": "Marmara Denizi ve Boğaz hattının kesişiminde yer alan sahil şeridinde taze mevsim balıkları, özellikle lüfer, palamut ve istavrit geleneksel pişirme yöntemleriyle öne çıkar."
+    },
+    {
+      "ad": "Başıbüyük Çam Fıstığı ve Dağ Çileği",
+      "aciklama": "Geçmişte Başıbüyük tepelerindeki çam koruları ve ormanlık alanlardan toplanan dağ çilekleri ile çam fıstığı, ilçenin kayda geçen geleneksel doğal ürünleri arasındadır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Marmara sahil esintilerinin ve açık hava etkinliklerinin en verimli değerlendirilebildiği ilkbahar sonu ve sonbahar ayları ziyaret için en elverişli dönemdir.",
+    "ulasim_notu": "Marmaray banliyö hattı Maltepe ve Süreyya Plajı istasyonları ile M4 Kadıköy-Sabiha Gökçen Havalimanı metro hattı ve D-100 karayolu üzerinden kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Beşçeşmeler çevresindeki tarihi sokak dokusunu yürüyerek keşfetmek ve gün batımında sahil bandından Prens Adaları silüetini izlemek ilçe kimliğini kavramak için önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bescesmeler Maltepe Istanbul",
+    "Bakireler Aniti Maltepe",
+    "Maltepe Sahil Parki Istanbul",
+    "Sureyyapasa Basibuyuk Maltepe"
+  ]
+}

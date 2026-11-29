@@ -1,0 +1,59 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Pendik",
+  "ilce_slug": "pendik",
+  "ilce_qid": "Q857056",
+  "spot": "Marmara kıyılarından Aydos eteklerine uzanan Pendik, Neolitik çağlara dayanan yerleşim izleri, sahil şeridi ve korunan doğal alanlarıyla öne çıkar.",
+  "genel_bakis": "İstanbul'un Anadolu Yakası'nda Marmara Denizi kıyısında konumlanan Pendik, tarih boyunca antik Pantikapeun ve Bizans döneminde Pantichion adlarıyla anılan köklü bir yerleşim merkezidir. Fikirtepe kültürüyle çağdaş Neolitik dönem buluntularının ortaya çıkarıldığı ilçe, Osmanlı döneminde kıyı balıkçılığı ve tarım ağırlıklı bir kasaba kimliği taşımıştır. Günümüzde kara, deniz ve demiryolu ağlarının kesiştiği mühim bir kavşak noktası niteliğindedir.\n\nİlçenin kuzeyini çevreleyen Aydos Ormanı ve Ballıca ormanlık alanları, kentin hareketli yaşamına zıt dingin doğal koridorlar sunar. Sahil bandı boyunca uzanan yürüyüş hatları, tarihi Çarşı Camii gibi Osmanlı mirası yapılar ve zengin arkeolojik geçmiş, ilçenin çok katmanlı kimliğini ziyaretçilere hissettiren başlıca unsurlardır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aydos Ormanı ve Mesire Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İstanbul'un en yüksek zirvelerinden biri olan Aydos Tepesi'nin güney eteklerinde yer alan çam ormanları, geniş yürüyüş parkurları ve temiz hava koridoru oluşturur.",
+      "gorsel_arama_terimi": "Aydos Ormanı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pendik Höyüğü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Marmara kıyısına yakın konumda bulunan ve Neolitik döneme tarihlenen höyük, Fikirtepe kültürüyle benzerlik gösteren bölgedeki en eski yerleşim izlerini barındırır.",
+      "gorsel_arama_terimi": "Pendik Höyüğü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Pendik Sahil Parkı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Marmara Denizi ve Adalar manzarasına karşı uzanan geniş sahil bandı; kesintisiz bisiklet yolları, yürüyüş güzergahları ve dinlenme alanlarıyla donatılmıştır.",
+      "gorsel_arama_terimi": "Pendik Sahili",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Çarşı Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Pendik'in geleneksel çarşı dokusunun merkezinde yer alan yapı, geç Osmanlı döneminden günümüze ulaşan ilçe merkezindeki simge dini anıtlardandır.",
+      "gorsel_arama_terimi": "Pendik Çarşı Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Marmara Balıkları ve Tava Lüfer",
+      "aciklama": "Pendik'in tarihi balıkçılık geçmişini yansıtan mevsimlik taze Marmara balıkları, özellikle lüfer, palamut ve istavrit geleneksel tavalama ve ızgara usulüyle hazırlanır."
+    },
+    {
+      "ad": "İstanbul Simidi",
+      "aciklama": "Pekmezli suya batırılıp bol susamla taş fırınlarda nar gibi pişirilen geleneksel İstanbul simidi, sahil yürüyüşlerinin vazgeçilmez sokak lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri ve sahil etkinlikleri için ilkbahar ile sonbahar ayları en elverişli dönemdir.",
+    "ulasim_notu": "Marmaray banliyö hattı, M4 metro hattı ve yüksek hızlı tren istasyonu sayesinde kentin her noktasından kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Geleneksel sahil şeridinde sabah yürüyüşü yapıp ardından çarşı içindeki tarihi sokak dokusunu incelemek tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Pendik Sahili",
+    "Aydos Ormanı",
+    "Pendik Çarşı Camii"
+  ]
+}

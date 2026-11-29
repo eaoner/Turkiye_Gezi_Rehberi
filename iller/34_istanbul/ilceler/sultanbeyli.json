@@ -1,0 +1,52 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Sultanbeyli",
+  "ilce_slug": "sultanbeyli",
+  "ilce_qid": "Q673890",
+  "spot": "Aydos Tepesi eteklerinde yükselen Aydos Kalesi ve zengin gölet park alanlarıyla Sultanbeyli, Anadolu Yakası'nın köklü geçit noktalarından biridir.",
+  "genel_bakis": "Sultanbeyli, İstanbul'un Anadolu Yakası'nda Aydos Tepesi ile Tepeören düzlükleri arasında uzanan stratejik bir geçit havzasında yer alır. Tarihsel kökleri Roma ve Doğu Roma dönemlerine kadar uzanan bölge, Samandıra ve Pendik bağlantı yollarının kesişiminde güvenliği sağlayan askeri tahkimatlarla öne çıkmıştır. Aydos Dağı eteklerinde kurulan yerleşim dokusu, yüzyıllar boyunca Anadolu ile payitaht arasındaki kara kervanlarının ve sefer ordularının güzergâhında kilit bir rol oynamıştır.\n\nGünümüzde dinamik bir kentsel merkez kimliğine sahip olan ilçe; güneybatısındaki orman varlığı, rekreasyon koridorları ve gölet alanlarıyla doğal bir dinlenme sahası sunar. Aydos Ormanı florasının çevrelediği tepe yamaçları, serin hava koridorları ve zengin yürüyüş parkurlarıyla çevrelenirken, ilçe genelindeki sosyal donatılar ve kültür alanları geleneksel dayanışma atmosferini yaşatır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aydos Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "11. ve 12. yüzyıllarda Doğu Roma İmparatorluğu tarafından inşa edilen ve Osmanlı fethi sırasında kilit bir role sahip olan kale, sur duvarları ve stratejik gözetleme kuleleriyle tepe noktasında yükselmektedir.",
+      "gorsel_arama_terimi": "Aydos Kalesi",
+      "wikidata_qid": "Q12808708"
+    },
+    {
+      "ad": "Sultanbeyli Gölet Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş su aynası, ahşap seyir iskeleleri, amfi tiyatro alanı ve yürüyüş rotalarıyla donatılmış, ilçenin en büyük dinlenme ve yeşil alan rekreasyon merkezidir.",
+      "gorsel_arama_terimi": "Sultanbeyli Gölet Parkı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aydos Ormanı Sultanbeyli Parkurları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılçam ağaçlarıyla kaplı yamaçlarda yer alan, kentin en yüksek noktasının eteklerinde açık hava yürüyüşü ve doğa gözlemi yapma imkânı sunan orman içi güzergâhlardır.",
+      "gorsel_arama_terimi": "Aydos Ormanı",
+      "wikidata_qid": "Q4831206"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İstanbul Simidi",
+      "aciklama": "Koyu renkli pekmezleme tekniği ve yoğun susam kaplamasıyla fırınlanan, dışı çıtır içi yumuşak geleneksel lezzet."
+    },
+    {
+      "ad": "Vefa Bozası",
+      "aciklama": "Geleneksel fermantasyon yöntemiyle üretilen, tarçın ve kavrulmuş sarı leblebi eşliğinde sunulan darı içeceği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları Aydos yürüyüşleri ve kale rotasını keşfetmek için en elverişli dönemdir.",
+    "ulasim_notu": "TEM Otoyolu doğrudan ilçeden geçer; Kadıköy, Üsküdar ve Kartal yönünden kalkan toplu taşıma hatlarıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihî Aydos Kalesi ziyareti için engebeli ve kayalık arazide rahatça yürüyebileceğiniz koruyucu doğa ayakkabıları tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Aydos Kalesi",
+    "Aydos Ormanı",
+    "Sultanbeyli Gölet Parkı"
+  ]
+}

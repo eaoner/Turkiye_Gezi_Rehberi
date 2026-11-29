@@ -1,0 +1,67 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Fatih",
+  "ilce_slug": "fatih",
+  "ilce_qid": "Q732923",
+  "spot": "Tarihi Yarımada'nın kalbinde yer alan Fatih; Roma, Bizans ve Osmanlı imparatorluklarının anıtsal mirasını, bin yıllık sokak dokusunu ve zengin kültür birikimini bir arada yaşatır.",
+  "genel_bakis": "Haliç, İstanbul Boğazı ve Marmara Denizi ile çevrili Tarihi Yarımada üzerinde kurulan Fatih, İstanbul'un çekirdeğini ve binlerce yıllık yönetim merkezini oluşturur. Roma ve Doğu Roma dönemlerinde başkentin anıtsal meydanları, forumları ve su sistemleriyle şekillenen bölge, 1453 sonrasında inşa edilen külliyeler, çarşılar ve anıt yapılarla Osmanlı kentsel kültürünün kalbi haline gelmiştir. Bölgenin bütünü, sahip olduğu mimari katmanlar ve korunan kentsel dokusu sayesinde UNESCO Dünya Mirası Listesi'nde tescillidir.\n\nSultanahmet, Süleymaniye, Çarşamba, Fener, Balat ve Samatya gibi her biri özgün karaktere sahip semtleriyle ilçe, açık hava müzesi niteliği taşır. Geniş mermer avlular, bin yıllık sarnıçlar, hanlar ve ahşap konaklarla bezeli dar sokaklar, yüzyıllar boyunca bir arada yaşamış farklı cemaatlerin kültürel izlerini günümüze taşır. Karasal surlardan Marmara kıyılarına uzanan bu köklü yerleşim dokusu, kentin hafızasını derinlikli biçimde sergiler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ayasofya",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Doğu Roma İmparatoru I. Justinianus tarafından 6. yüzyılda inşa ettirilen anıt yapı, devasa kubbesi, mermer sütunları ve mimari kütlesiyle dünya mimarlık tarihinin en önemli şaheserleri arasında yer alır.",
+      "gorsel_arama_terimi": "Hagia Sophia Istanbul exterior",
+      "wikidata_qid": "Q12506"
+    },
+    {
+      "ad": "Topkapı Sarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sarayburnu üzerinde yer alan ve Osmanlı sultanlarının asırlar boyu yönetim merkezi olan saray yerleşkesi; avluları, kütüphaneleri, hazine daireleri ve köşkleriyle klasik Osmanlı saray mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Topkapi Palace Istanbul",
+      "wikidata_qid": "Q170495"
+    },
+    {
+      "ad": "Süleymaniye Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Mimar Sinan tarafından Kanuni Sultan Süleyman adına kente hakim bir tepe üzerinde inşa edilen külliye; medreseleri, imareti ve anıtsal kubbe kurgusuyla klasik Osmanlı mimarisinin doruk noktasını temsil eder.",
+      "gorsel_arama_terimi": "Suleymaniye Mosque Istanbul exterior",
+      "wikidata_qid": "Q178625"
+    },
+    {
+      "ad": "Yerebatan Sarnıcı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Doğu Roma döneminde kentin su ihtiyacını karşılamak amacıyla inşa edilen yeraltı su deposu, yüzlerce mermer sütunu ve antik Medusa başı kaideleriyle etkileyici bir mühendislik mirasıdır.",
+      "gorsel_arama_terimi": "Basilica Cistern Istanbul columns",
+      "wikidata_qid": "Q654271"
+    },
+    {
+      "ad": "Fener ve Balat Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Haliç kıyısındaki dik yokuşlar boyunca sıralanan renkli cumbalı tarihi konaklar, taş merdivenli sokaklar ve patrikhane çevresindeki sivil mimari örnekleri, çok kültürlü kentsel mirası belgeler.",
+      "gorsel_arama_terimi": "Balat colorful houses Istanbul",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Vefa Bozası",
+      "aciklama": "Geleneksel fermantasyon yöntemiyle darı irmiğinden hazırlanan ve üzerine sarı leblebi ile tarçın serpilerek sunulan asırlık kış içeceği."
+    },
+    {
+      "ad": "Tarihi Yarımada Köftesi",
+      "aciklama": "Özel dana kıyması ve baharat dengesiyle yoğrulup kömür ızgarasında pişirilen, yanında piyazla servis edilen meşhur lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, Tarihi Yarımada'nın tepelerini ve açık hava rotalarını yürüyerek keşfetmek için en uygun iklim koşullarını sunar.",
+    "ulasim_notu": "Bölgeye tramvay, metro, Marmaray ve vapur hatları ile doğrudan ulaşılabilir; Tarihi Yarımada içi sokaklar yürüyerek gezilmeye uygundur.",
+    "kulturel_ipucu": "Anıtsal külliyeleri ve tarihi çarşıları gezerken mimari kitabelere, taş işçiliklerine ve çeşme yapılarına dikkat edilmesi tavsiye edilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Hagia Sophia Istanbul",
+    "Suleymaniye Mosque Istanbul",
+    "Topkapi Palace view",
+    "Basilica Cistern columns"
+  ]
+}

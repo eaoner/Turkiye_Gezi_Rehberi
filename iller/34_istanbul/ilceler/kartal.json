@@ -1,0 +1,59 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Kartal",
+  "ilce_slug": "kartal",
+  "ilce_qid": "Q639014",
+  "spot": "Marmara Denizi kıyısından İstanbul'un en yüksek noktası Aydos Tepesi'ne uzanan Kartal, tarihi kökleri ve sahil şeridiyle öne çıkar.",
+  "genel_bakis": "Kartal, Marmara Denizi kıyısında uzanan konumu ve arkasında yükselen çam ormanlarıyla Anadolu Yakası'nın köklü yerleşim alanlarından biridir. Tarih boyunca Bizans ve Osmanlı dönemlerinde balıkçı kasabası kimliği taşıyan ilçe, günümüzde geniş sahil bandı, kültürel merkezleri ve tarihi dokusuyla modern bir kentsel merkez niteliği kazanmıştır.\n\nİlçe sınırları içerisinde yer alan Aydos Tepesi, kentin en yüksek doğal noktası olarak panoramik bir seyir açısı sunar. Kıyı şeridinde uzanan yürüyüş ve bisiklet parkurları, Adalar manzarasına açılan geniş meydanlar ve zengin yerel mirasıyla Kartal; doğa, kültür ve deniz havasını bir arada deneyimleme imkanı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Aydos Ormanı ve Aydos Tepesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İstanbul'un en yüksek noktası olan Aydos Tepesi, etrafını çevreleyen çam korusuyla doğa yürüyüşleri ve panoramik Adalar seyri için önemli bir merkezdir.",
+      "gorsel_arama_terimi": "Aydos Ormanı Kartal İstanbul",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Aydos Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Doğu Roma döneminde inşa edilen ve Osmanlı fetih sürecinde önemli bir rol oynayan savunma yapısı, arkeolojik kazılar ve restorasyon sonrası açık hava müzesi olarak düzenlenmiştir.",
+      "gorsel_arama_terimi": "Aydos Kalesi Kartal",
+      "wikidata_qid": "Q4831201"
+    },
+    {
+      "ad": "Kartal Sahil Şeridi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Prens Adaları manzarasına karşı uzanan sahil şeridi, kilometrelerce süren bisiklet yolları, yürüyüş parkurları ve geniş rekreasyon alanları sunar.",
+      "gorsel_arama_terimi": "Kartal Sahili İstanbul",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Surp Nişan Ermeni Kilisesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kartal merkezinde 19. yüzyılda inşa edilen taş mimarili tarihi kilise, ilçenin çok kültürlü geçmişini ve mimari mirasını yansıtır.",
+      "gorsel_arama_terimi": "Surp Nişan Kilisesi Kartal",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kartal Simidi",
+      "aciklama": "Geleneksel usulde taş fırınlarda pekmezlenerek pişirilen, gevrek kabuğu ve yoğun susam dokusuyla bilinen lezzet."
+    },
+    {
+      "ad": "Marmara İstavriti ve Tekir",
+      "aciklama": "Kartal balıkçı geleneğinde önemli yeri olan, taze mevsiminde unlanarak tavada kızartılan yerel deniz mahsulleri."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Aydos Tepesi doğa yürüyüşleri ve sahil şeridinde vakit geçirmek için ilkbahar ile sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "Marmaray hattının Kartal ve Yunus istasyonları ile M4 Kadıköy-Sabiha Gökçen Havalimanı metro hattı üzerinden ilçeye kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Aydos Kalesi'ni ziyaret ederken kale ile ilgili tarihi anlatıları ve çevredeki doğal florayı incelemek geziyi zenginleştirir."
+  },
+  "gorsel_arama_terimleri": [
+    "Aydos Kalesi Kartal",
+    "Aydos Ormanı İstanbul",
+    "Kartal Sahili İstanbul"
+  ]
+}

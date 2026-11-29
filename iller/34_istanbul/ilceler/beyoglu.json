@@ -1,0 +1,64 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Beyoğlu",
+  "ilce_slug": "beyoglu",
+  "ilce_qid": "Q217411",
+  "spot": "Haliç ile Boğaziçi arasında yükselen Galata Kulesi, İstiklal Caddesi ve çok kültürlü mimari mirasıyla İstanbul'un köklü kültür ve sanat merkezi.",
+  "genel_bakis": "Beyoğlu, Haliç'in kuzey yamaçlarından Boğaziçi'ne uzanan coğrafi konumuyla yüzyıllar boyunca İstanbul'un diplomasi, ticaret, sanat ve cemiyet hayatının kalbi olmuştur. Cenevizlilerden kalan Galata yerleşimiyle temelleri atılan ilçe, Osmanlı döneminde Pera adıyla anılarak elçilik binaları, pasajlar, tiyatrolar ve Levanten mimarisiyle şekillenmiştir.\n\nİstiklal Caddesi boyunca uzanan neoklasik ve art nouveau yapılar, tarihi Tünel füniküleri ve semte özgü kültür kurumları ilçenin karakteristik kentsel dokusunu oluşturur. Çiçek Pasajı, Galata Mevlevihanesi ve Taksim Meydanı gibi anıtsal noktalar, ilçeyi kentin mimarlık ve edebiyat hafızasının merkez üssü haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Galata Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cenevizliler tarafından 14. yüzyılda inşa edilen ve fetihten sonra Osmanlı döneminde gözetleme kulesi olarak kullanılan anıtsal yapı, kentin en belirgin siluet taşlarındandır.",
+      "gorsel_arama_terimi": "Galata Kulesi",
+      "wikidata_qid": "Q90428"
+    },
+    {
+      "ad": "Galata Mevlevihanesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "1491 yılında kurulan ve İstanbul'un en eski mevlevihanesi olan külliye; semahanesi, derviş odaları ve Şeyh Galip Türbesi ile tasavvuf tarihini yansıtır.",
+      "gorsel_arama_terimi": "Galata Mevlevihanesi",
+      "wikidata_qid": "Q1491689"
+    },
+    {
+      "ad": "İstiklal Caddesi ve Tarihi Pasajlar",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Tünel Meydanı ile Taksim Meydanı arasında uzanan cadde; Çiçek Pasajı, Atlas Pasajı ve Halep Pasajı gibi 19. yüzyıl sonu mimari dokusuna ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Istiklal Avenue Istanbul",
+      "wikidata_qid": "Q217316"
+    },
+    {
+      "ad": "Kılıç Ali Paşa Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Tophane semtinde Kaptan-ı Derya Kılıç Ali Paşa adına Mimar Sinan tarafından 16. yüzyılda inşa edilen, kubbe mimarisiyle Ayasofya planını andıran tarihi külliye yapısıdır.",
+      "gorsel_arama_terimi": "Kilic Ali Pasha Mosque",
+      "wikidata_qid": "Q1747833"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Balık Ekmek",
+      "aciklama": "Karaköy sahilinde ve Galata Köprüsü çevresinde ızgarada pişirilen taze mevsim balıklarının yeşillik ve soğan eşliğinde yarım ekmek arasında sunulduğu geleneksel lezzettir."
+    },
+    {
+      "ad": "Islak Hamburger",
+      "aciklama": "Sarımsaklı ve baharatlı domates sosuna batırılan köfteli burgerlerin buharlı özel kutularda dinlendirilerek servis edildiği Taksim merkezli özgün tat."
+    },
+    {
+      "ad": "Profiterol",
+      "aciklama": "İnce şu hamuru toplarının krema dolgusu ve yoğun bitter çikolata sosuyla buluşturulduğu, İstiklal Caddesi geleneğiyle özdeşleşen tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Yürüyüş rotaları ve kentsel keşifler için hava koşullarının en uygun olduğu ilkbahar ve sonbahar ayları idealdir.",
+    "ulasim_notu": "İlçeye Yenikapı-Hacıosman metro hattı, tarihi Tünel füniküleri, Kabataş-Bağcılar tramvayı ve Karaköy vapur iskeleleri üzerinden kolayca ulaşılır.",
+    "kulturel_ipucu": "İstiklal Caddesi'nin yan sokaklarındaki tescilli pasajları, sahafları ve sanat galerilerini yürüyerek keşfetmek bölgenin tarihsel dokusunu tanımak için önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Galata Kulesi",
+    "Galata Mevlevihanesi",
+    "Istiklal Avenue Istanbul",
+    "Kilic Ali Pasha Mosque"
+  ]
+}

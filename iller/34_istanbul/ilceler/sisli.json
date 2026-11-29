@@ -1,0 +1,59 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Şişli",
+  "ilce_slug": "sisli",
+  "ilce_qid": "Q390637",
+  "spot": "Osmanlı'nın son döneminden günümüze uzanan zarif mimarisi, anıt müzeleri ve kültür rotalarıyla Şişli, kentin modernleşme mirasını yansıtır.",
+  "genel_bakis": "Şişli, ondokuzuncu yüzyılın ikinci yarısından itibaren İstanbul'un batılılaşma ve modernleşme sürecinde önemli bir merkez haline gelmiştir. Geniş caddeleri, Art Nouveau ve neoklasik üsluptaki tarihi apartmanları, ibadethaneleri ve köklü eğitim kurumlarıyla çok kültürlü bir kentsel dokuya sahiptir. Dönemin zarafetini taşıyan yapıları, semtin kültürel derinliğini gözler önüne serer.\n\nİlçe, Cumhuriyet tarihine tanıklık eden anıt yapıları, anıt müzeleri ve ferah yeşil koridorlarıyla ziyaretçilerine kapsamlı bir keşif alanı sunar. Maçka Parkı'nın doğal dokusundan Teşvikiye ve Kurtuluş'un tarihi sokaklarına kadar uzanan Şişli, İstanbul'un köklü sivil mimarisini ve kentsel mirasını bir arada yaşatır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Atatürk Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Halâskârgazi Caddesi üzerinde yer alan ve Mustafa Kemal Paşa'nın Milli Mücadele öncesinde ikamet ettiği üç katlı tarihi konak, günümüzde kişisel eşyaların ve tarihi belgelerin sergilendiği bir anıt müze olarak korunmaktadır.",
+      "gorsel_arama_terimi": "Ataturk Museum Sisli",
+      "wikidata_qid": "Q4812879"
+    },
+    {
+      "ad": "Teşvikiye Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sultan Abdülmecid döneminde inşa edilen cami, neobarok ve neoklasik süsleme detaylarıyla ondokuzuncu yüzyıl geç dönem Osmanlı mimarisinin zarif örnekleri arasında yer alır.",
+      "gorsel_arama_terimi": "Tesvikiye Camii",
+      "wikidata_qid": "Q1573030"
+    },
+    {
+      "ad": "Abide-i Hürriyet",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Hürriyet-i Ebediye Tepesi'nde yer alan anıt, 31 Mart Vakası şehitleri anısına inşa edilmiş olup erken dönem ulusal mimari akımının sembolik anıt yapılarından biridir.",
+      "gorsel_arama_terimi": "Abide-i Hurriyet",
+      "wikidata_qid": "Q4667554"
+    },
+    {
+      "ad": "Maçka Demokrasi Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Harbiye ile Dolmabahçe vadisi arasında uzanan park, asırlık ağaçları, yürüyüş yolları ve geniş yeşil dokusuyla kentin merkezinde nefes aldıran ferah bir dinlenme ve seyir alanıdır.",
+      "gorsel_arama_terimi": "Macka Parki Istanbul",
+      "wikidata_qid": "Q6724623"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Paskalya Çöreği",
+      "aciklama": "Kurtuluş ve Feriköy geleneğini yansıtan, mahlep aroması ve lif lif ayrılan yapısıyla bilinen köklü bir fırın lezzetidir."
+    },
+    {
+      "ad": "Badem Ezmesi",
+      "aciklama": "Geleneksel usulle öğütülen badem ve pancar şekeriyle hazırlanan, pürüzsüz dokulu tarihi bir İstanbul tatlısıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri ve tarihi cadde turları için ilkbahar ile sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "Yenikapı-Hacıosman metro hattının Şişli-Mecidiyeköy ve Osmanbey istasyonlarıyla ilçeye hızlıca ulaşılabilir.",
+    "kulturel_ipucu": "Halâskârgazi ve Abdi İpekçi caddelerinde yürürken Art Nouveau tarzındaki tarihi apartmanların dış cephe rölyeflerini inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Ataturk Museum Sisli",
+    "Tesvikiye Camii Istanbul",
+    "Abide-i Hurriyet Sisli"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Bağcılar",
+  "ilce_slug": "bagcilar",
+  "ilce_qid": "Q49101229",
+  "spot": "Osmanlı döneminden kalan su yolları mirası, nostaljik bağ kültürü ve modern tematik bahçeleriyle Avrupa Yakası'nın köklü yerleşim noktası.",
+  "genel_bakis": "Tarih boyunca verimli bağları ve tarım arazileri nedeniyle Rumca 'çıfıt' veya 'bağlık' anlamına gelen Çıfıtburgaz adıyla anılan bölge, Osmanlı su yolu ağının önemli geçiş güzergâhlarından biri olmuştur. Tarihi İpek Yolu ve Rumeli kervan güzergâhlarının batı kapısında yer alan yerleşim, erken Cumhuriyet döneminde Balkanlar'dan gelen muhacir nüfusun iskanıyla yeniden şekillenmiş ve zamanla genişleyen kentsel dokusuyla bugünkü çehresine kavuşmuştur.\n\nGünümüzde geleneksel bostan ve bağ kültürünü yaşatan tematik bahçeleri, restore edilen su kemeri kalıntıları ve sanayi tarihine tanıklık eden kültür merkezleriyle dikkat çeken ilçe, Avrupa Yakası'nın merkezi ulaşım ağlarının kesişim noktasında dinamik bir kentsel miras sunmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Su Kemeri (Çıfıtburgaz Kemeri)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Halkalı su yolları şebekesinin bir parçası olan ve kente su taşımak amacıyla inşa edilen tarihi su kemeri kalıntısı, dönemin Osmanlı su mimarisinin ilçe sınırlarındaki en belirgin izidir.",
+      "gorsel_arama_terimi": "Istanbul Bagcilar tarihi su kemeri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bağcılar Kestane Bahçesi ve Sosyal Yaşam Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin geçmişteki meyve bahçesi geleneğini yaşatmak amacıyla oluşturulan tematik koruluk, yeşil dokusu ve yürüyüş yollarıyla kent içinde dinlenme imkanı sunar.",
+      "gorsel_arama_terimi": "Bagcilar Kestane Bahcesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bağcılar Nostalji Bahçesi (Üzüm Bağı)",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçeye adını veren asırlık bağcılık kültürünü kentsel alanda sembolik olarak koruyan ve farklı üzüm türlerinin yetiştirildiği tematik açık hava alanı.",
+      "gorsel_arama_terimi": "Bagcilar Nostalji Bahcesi uzum bagi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Trakya ve Balkan Muhacir Köftesi",
+      "aciklama": "Bölgeye yerleşen muhacir nüfusun mutfak kültürünü yansıtan, sade baharatlar ve dinlendirilmiş kıymayla hazırlanan geleneksel ızgara köfte."
+    },
+    {
+      "ad": "Ev Yapımı Erik ve Üzüm Şırası",
+      "aciklama": "Geçmişteki bağ bozumları ve meyve bahçeleri geleneğinden esinle hazırlanan katkısız, mayalanmamış meyve içeceği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tematik yeşil alanların ve açık bahçelerin en canlı olduğu nisan ile ekim ayları arasındaki dönemdir.",
+    "ulasim_notu": "M1B Yenikapı-Kirazlı metro hattı ve T1 tramvay hattı vasıtasıyla ilçenin merkezine ve duraklara doğrudan ulaşılabilir.",
+    "kulturel_ipucu": "İlçedeki tematik nostalji bahçeleri, bölgenin geçmiş tarım ve bağcılık mirasını yerinde gözlemleme fırsatı tanır."
+  },
+  "gorsel_arama_terimleri": [
+    "Bagcilar Istanbul meydan",
+    "Halkali su yollari su kemeri",
+    "Bagcilar Nostalji Bahcesi"
+  ]
+}

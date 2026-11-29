@@ -1,0 +1,53 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Sancaktepe",
+  "ilce_slug": "sancaktepe",
+  "ilce_qid": "Q253182",
+  "spot": "Aydos Ormanı eteklerindeki Bizans mirası Samandıra Damatris Sarayı kalıntıları ve köklü menzil geçmişiyle Anadolu Yakası'nın yeşil duraklarından biri.",
+  "genel_bakis": "Sancaktepe, İstanbul Anadolu Yakası'nın iç kesimlerinde, Aydos Tepesi eteklerine yaslanan coğrafyasıyla kentin tarihsel menzil güzergahlarından birini oluşturur. Tarih boyunca Üsküdar'dan Anadolu'ya uzanan ticaret ve hac yollarının başlangıç durakları arasında yer alan bölge; Samandıra, Sarıgazi ve Yenidoğan yerleşimlerinin birleşimiyle modern ilçe kimliğine kavuşmuştur. Bizans imparatorlarının yazlık saray inşa ettiği zengin orman dokusu ve av sahaları, Osmanlı döneminde askeri intikal ve ikmal hatlarıyla önemini korumuştur.\n\nGünümüzde Aydos Ormanı'nın temiz havası, korunan yeşil rekreasyon alanları ve Bizans dönemi yazlık saray kalıntısı Damatris Sarayı gibi tescilli arkeolojik izleriyle dikkat çeken ilçe, hızlı kentsel gelişimine rağmen tarihi menzil ruhunu ve doğayla temas noktalarını bir arada barındırmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Damatris Sarayı Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bizans İmparatoru II. Tiberios ve Maurikios dönemlerinde 6. yüzyıl sonlarında inşa edilen, imparatorların av köşkü ve sayfiye sarayı olarak kullandığı anıtsal kompleksin Samandıra merkezindeki kalıntılarıdır.",
+      "gorsel_arama_terimi": "Damatris Sarayı Samandıra",
+      "wikidata_qid": "Q12809172"
+    },
+    {
+      "ad": "Aydos Ormanı Sancaktepe Girişi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İstanbul'un en yüksek noktası olan Aydos Tepesi'nin kuzey yamaçlarına uzanan, çam ağaçlarıyla kaplı yürüyüş patikaları ve temiz orman havasıyla ilçe sakinlerinin doğayla buluştuğu geniş koruluk sahasıdır.",
+      "gorsel_arama_terimi": "Aydos Ormanı",
+      "wikidata_qid": "Q4831034"
+    },
+    {
+      "ad": "Tarihi Samandıra Menzil Çeşmesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde Üsküdar-Şam kervan ve ordu yolu üzerinde bulunan Samandıra menzilinde yolcuların ve kervanların su ihtiyacını karşılamak üzere inşa edilmiş klasik dönem taş su yapısıdır.",
+      "gorsel_arama_terimi": "Samandıra tarihi çeşme",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İstanbul Çörek ve Simidi",
+      "aciklama": "Geleneksel mahalle fırınlarında susam, pekmez ve taş tabanlı fırın tekniğiyle hazırlanan gevrek sokak lezzetidir."
+    },
+    {
+      "ad": "Kandil Simidi",
+      "aciklama": "Osmanlı'dan günümüze taşınan, mahlep ve tereyağı aromasıyla ağızda dağılan susamlı ve çörek otlu köklü fırın ikramıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman yürüyüşleri ve açık hava etkinlikleri için ilkbahar ile sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "Üsküdar-Çekmeköy-Sancaktepe metro hattı, Samandıra ve Sarıgazi durakları ile İETT otobüs hatlarıyla ilçeye kolayca ulaşılır.",
+    "kulturel_ipucu": "Samandıra merkezindeki Damatris Sarayı kalıntılarını incelerken bölgenin Bizans imparatorluk sayfiye merkezi olduğunu hatırlayarak geziniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Damatris Sarayı",
+    "Aydos Ormanı",
+    "Samandıra",
+    "Sancaktepe"
+  ]
+}

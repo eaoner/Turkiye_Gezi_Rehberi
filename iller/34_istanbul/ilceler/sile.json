@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Şile",
+  "ilce_slug": "sile",
+  "ilce_qid": "Q241631",
+  "spot": "Karadeniz kıyısındaki tarihi deniz feneri, Ceneviz mirası kalesi ve geleneksel dokuma kültürüyle öne çıkan sahil ilçesi.",
+  "genel_bakis": "İstanbul'un Karadeniz kıyısında uzanan Şile, antik çağlardan itibaren deniz ticaret yollarının ve balıkçılık kültürünün önemli duraklarından biri olmuştur. Kıyı şeridinde yükselen falezin üzerindeki tarihi deniz feneri, geniş kumsalları ve Karadeniz iklimine özgü zengin orman örtüsü ilçenin karakteristik coğrafi yapısını belirler. Tarih boyunca Roma, Bizans ve Osmanlı dönemlerinde askeri ve ticari bir üs olarak işlev gören yerleşim, denizle iç içe gelişen sakin mimari dokusunu korumuştur.\n\nİlçenin kültürel kimliğinde yüzyıllardır el tezgâhlarında üretilen ve coğrafi işaret tesciline sahip Şile bezi belirleyici bir yere sahiptir. Doğal pamuk ipliğinden dokunan ve deniz suyuyla yıkanarak kumda kurutulan bu geleneksel zanaat, bölgenin kırsal yaşamıyla bütünleşmiştir. Sahil boyunca uzanan falezler, korunaklı koylar ve Göksu ile Yeşilçay nehirlerinin şekillendirdiği akarsu vadileri, ilçeyi doğal ve tarihi miras açısından zengin bir rota haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şile Feneri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1859 yılında Sultan Abdülmecid döneminde Fransız mimarlar tarafından inşa edilen fener, Karadeniz kıyısındaki en yüksek fenerlerden biridir. Siyah-beyaz taş gövdesiyle kıyı silüetine yön verir.",
+      "gorsel_arama_terimi": "Şile Feneri",
+      "wikidata_qid": "Q1229715"
+    },
+    {
+      "ad": "Şile Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ocaklı Ada üzerinde yer alan ve Cenevizliler döneminden kalan gözetleme kulesi niteliğindeki taş kale, Osmanlı döneminde de Karadeniz deniz güvenliği için kullanılmıştır.",
+      "gorsel_arama_terimi": "Şile Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağlayan Kaya",
+      "kategori": "Doğal Alan",
+      "aciklama": "Şile Feneri'nin doğu kıyısında kalker kayalıklar arasından çıkan tatlı su kaynağının denize döküldüğü doğal kıyı formasyonudur. Dalgaların oyduğu sarp falez yapısıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Ağlayan Kaya Şile",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ağva ve Göksu Nehri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Göksu ve Yeşilçay nehirlerinin Karadeniz'e ulaştığı delta bölgesinde yer alan Ağva, sazlıklar ve orman dokusuyla çevrili korunaklı bir doğa alanıdır.",
+      "gorsel_arama_terimi": "Göksu Deresi Ağva",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şile Palamut Buğulama",
+      "aciklama": "Karadeniz'in serin sularından avlanan taze palamutların domates, defne yaprağı ve zeytinyağı ile kısık ateşte pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Şile Erik Pestili",
+      "aciklama": "Yöre köylerinde yetiştirilen yerli mürdüm ve yabani eriklerin kaynatılıp ince tabakalar halinde güneşte kurutulmasıyla yapılan geleneksel tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları kıyı rüzgarlarının sakinleştiği ve doğa yürüyüşleri için en elverişli dönemdir.",
+    "ulasim_notu": "İstanbul merkezinden Şile Otoyolu üzerinden karayoluyla ve Üsküdar çıkışlı düzenli hat otobüsleriyle doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye özgü el dokuması Şile bezi ürünlerini ve geleneksel motifleri yerel tezgahlarda incelemek kültürel mirası tanımak için önemlidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Şile Feneri",
+    "Şile Kalesi",
+    "Ağlayan Kaya Şile",
+    "Göksu Deresi Ağva"
+  ]
+}

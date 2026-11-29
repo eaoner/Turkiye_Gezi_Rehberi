@@ -1,0 +1,60 @@
+{
+  "plaka": "34",
+  "il_adi": "İstanbul",
+  "ilce_adi": "Beşiktaş",
+  "ilce_slug": "besiktas",
+  "ilce_qid": "Q459495",
+  "spot": "İstanbul Boğazı kıyısında saray mimarisi, denizcilik mirası ve köklü semt kültürüyle şekillenen tarihi merkez.",
+  "genel_bakis": "İstanbul Boğazı'nın batı yakasında konumlanan Beşiktaş, Bizans devrinden bu yana denizcilik faaliyetlerinin ve iskele kültürünün merkezinde yer almıştır. Osmanlı döneminde Kaptan-ı Deryaların donanmayı demirlediği stratejik bir kıyı olan ilçe, on dokuzuncu yüzyıldan itibaren imparatorluk yönetiminin taşındığı anıtsal saraylar ve kasırlar aksına dönüşmüştür. Boğaz kıyısı boyunca uzanan görkemli yapılar, semtin mimari kimliğinin temelini oluşturur.\n\nİlçe, günümüzde Dolmabahçe'den Ortaköy'e uzanan sahil şeridi, Yıldız Korusu gibi geniş yeşil dokuları ve Ihlamur Vadisi gibi dinlenme alanlarıyla öne çıkar. Köklü çarşı dokusu, Sinan Paşa Camii gibi klasik dönem eserleri ve Deniz Müzesi gibi ulusal öneme sahip hafıza mekânları, Beşiktaş'ın kentsel kimliğini hem tarihsel hem de kültürel açıdan zenginleştirmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Dolmabahçe Sarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On dokuzuncu yüzyıl ortasında inşa edilen ve Osmanlı İmparatorluğu'nun son dönem idare merkezi olan saray, neobarok ve neoklasik üslupların harmanlandığı görkemli sahil cephesi ve tören salonlarıyla Boğaz kıyısındaki en anıtsal yapılardandır.",
+      "gorsel_arama_terimi": "Dolmabahce Palace",
+      "wikidata_qid": "Q211890"
+    },
+    {
+      "ad": "Yıldız Parkı ve Şale Köşkü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Beşiktaş ile Ortaköy yamaçları arasında yer alan asırlık koruluk, Sultan II. Abdülhamid döneminin yönetim odağı olan köşkleri, göletleri ve zengin ağaç çeşitliliğiyle Boğaziçi'nin en geniş yeşil alanlarından biridir.",
+      "gorsel_arama_terimi": "Yildiz Park Istanbul",
+      "wikidata_qid": "Q3123512"
+    },
+    {
+      "ad": "İstanbul Deniz Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Barbaros Hayreddin Paşa Türbesi'nin yanı başında kurulu olan müze; tarihi saltanat kayıkları, bahriye sancakları, kadırgalar ve denizcilik haritalarıyla Türkiye'nin denizcilik tarihindeki en kapsamlı koleksiyonunu sergiler.",
+      "gorsel_arama_terimi": "Istanbul Naval Museum",
+      "wikidata_qid": "Q2344795"
+    },
+    {
+      "ad": "Ortaköy Camii (Büyük Mecidiye Camii)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Boğaziçi kıyısında, Balyan ailesi mimarlarınca neobarok üslupta inşa edilen cami; geniş pencereleri, ince minareleri ve Boğaz Köprüsü ile oluşturduğu siluetle kentin simgesel yapılarından biridir.",
+      "gorsel_arama_terimi": "Ortakoy Mosque",
+      "wikidata_qid": "Q650073"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Boğaz Lüferi ve Palamutu",
+      "aciklama": "İstanbul Boğazı'nın akıntılı sularından mevsiminde avlanan lüfer ve palamut, ızgara veya buğulama yöntemleriyle pişirilerek kıyı semtlerinin asırlık balıkçılık geleneğini yaşatır."
+    },
+    {
+      "ad": "Hünkar Beğendi",
+      "aciklama": "Közlenmiş patlıcan, tereyağı ve sütten hazırlanan beğendi yatağında servis edilen yumuşak kuzu etiyle yapılan Osmanlı saray mutfağının köklü lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Boğaz hattındaki yürüme güzergâhları ve sahil saraylarını rahatça gezebilmek için ilkbahar ile sonbahar ayları en elverişli dönemdir.",
+    "ulasim_notu": "Üsküdar ve Kadıköy hatlarından kalkan şehir hatları vapurları ile Kabataş-Bağcılar tramvayı semte en rahat erişim yollarını sunar.",
+    "kulturel_ipucu": "Tarihi Beşiktaş İskelesi ve çarşı aksında yürürken Mimar Sinan eseri Sinan Paşa Camii ile Barbaros Hayreddin Paşa Türbesi ziyaret edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Dolmabahce Palace",
+    "Ortakoy Mosque",
+    "Yildiz Park Istanbul",
+    "Istanbul Naval Museum"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Pursaklar",
+  "ilce_slug": "pursaklar",
+  "ilce_qid": "Q3056514",
+  "spot": "Ankara'nın kuzey aksında yer alan Pursaklar, endemik Ankara keçisi ve Ankara kedisi koruma alanları ile modern yeşil koridorlarını buluşturan bir yerleşimdir.",
+  "genel_bakis": "Başkentin kuzey kapısı konumunda bulunan Pursaklar, Çubuk Çayı havzası ve Esenboğa koridoru üzerindeki stratejik konumuyla bilinir. Tarihsel süreçte tipik bir Orta Anadolu kırsal yerleşimi kimliği taşıyan bölge, son dönemde planlı şehircilik adımları ve geniş yeşil alan düzenlemeleriyle Ankara'nın dinamik merkez ilçelerinden birine dönüşmüştür.\n\nİlçe, Ankara'nın kadim simgelerinden olan tiftik keçisi ve Ankara kedisi gibi endemik canlı türlerinin genetik mirasını korumaya yönelik tesisleriyle öne çıkar. Vadi tabanlarını çevreleyen yürüyüş yolları, halk kütüphaneleri ve kültür merkezleri, ilçeye sakin bir kentsel durak kimliği kazandırmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Endemik Vadi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ankara keçisi, Ankara tavşanı, Ankara güvercini ve Ankara kedisi gibi kente özgü endemik türlerin doğal habitatlarında koruma altında tutulduğu tematik doğa parkıdır.",
+      "gorsel_arama_terimi": "Pursaklar Endemik Vadi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tebessüm Şehri Parkı ve Kültür Koridoru",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geniş yürüyüş yolları, açık hava spor tesisleri ve gölet alanlarıyla kentsel rekreasyon ihtiyacını karşılayan ferah yaşam alanıdır.",
+      "gorsel_arama_terimi": "Pursaklar park rekreasyon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Saray Göleti ve Rekreasyon Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin kuzey sınırında yer alan, su kenarı yürüyüş parkurları ve koruluk dokusuyla çevre sakinlerine dinlenme imkânı sunan doğal su havzasıdır.",
+      "gorsel_arama_terimi": "Pursaklar Saray göleti",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ankara Tavası",
+      "aciklama": "Özel bakır tepsilerde pirinç ya da arpa şehriye eşliğinde ağır ateşte pişirilen kemikli kuzu eti yemeğidir."
+    },
+    {
+      "ad": "Öllüğün Körü",
+      "aciklama": "Haşlanmış eriştenin kıymalı ve tereyağlı harçla harmanlanmasıyla hazırlanan köklü bir Ankara klasiğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar başı, açık hava parkları ve vadideki flora gözlemleri için en elverişli dönemdir.",
+    "ulasim_notu": "Kızılay ve Ulus duraklarından kalkan EGO otobüsleri ve minibüs hatlarıyla Esenboğa Protokol Yolu üzerinden rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Endemik Vadi'de tiftik dokuma kültürü ve bölgenin simge canlılarının özellikleri hakkında düzenlenen atölye çalışmalarını inceleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Pursaklar Endemik Vadi",
+    "Ankara Pursaklar park"
+  ]
+}

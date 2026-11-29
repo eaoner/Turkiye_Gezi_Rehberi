@@ -1,0 +1,90 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "il_slug": "ankara",
+  "il_qid": "Q2297724",
+  "bolge": "İç Anadolu",
+  "kapak_baslik": "Bozkırın Kalbinde Medeniyetlerin ve Cumhuriyetin Başkenti",
+  "kapak_alt_baslik": "Frig Krallığı'ndan Türkiye Cumhuriyeti'nin kuruluşuna uzanan kadim tarih ve anıtsal miras.",
+  "kapak_gorsel_sorgulari": [
+    "Anıtkabir Ankara",
+    "Gordion Antik Kenti Midas Tümülüsü",
+    "Arslanhane Camii Ankara",
+    "Ankara Kalesi"
+  ],
+  "editoryal_giris": "Anadolu platosunun merkezinde yer alan Ankara, binlerce yıllık katmanlı geçmişiyle Hitit, Frig, Galat, Roma ve Osmanlı dönemlerinin izlerini bir arada barındırır. Sakarya havzasının bereketiyle beslenen bu topraklar, Polatlı ovasındaki Gordion Antik Kenti'nden Ulus tepesindeki Ankara Kalesi'ne kadar uygarlık tarihinin dönüm noktalarına ev sahipliği yapmıştır. Kentin mimari dokusu, Roma Hamamı ve Augustus Tapınağı gibi antik eserlerle Selçuklu ahşap işçiliğinin seçkin örneği olan UNESCO korumasındaki Arslanhane Camii'ni yan yana yaşatır.\n\nModern çağda ise cumhuriyetin ilanına giden bağımsızlık mücadelesinin karargâhı olan kent, I. ve II. TBMM binaları ile Anıtkabir anıt kompleksi sayesinde anayasal tarihin ve ulusal hafızanın simgesidir. Çevresini kuşatan Beypazarı'nın geleneksel konak mimarisi, Nallıhan Kuş Cenneti ve Soğuksu Millî Parkı'nın bozkır ortasındaki orman örtüsü, kentin hem kültürel hem de coğrafi zenginliğini ortaya koyar.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "İç Anadolu Bölgesi'nin kuzeybatısında yer alan ilde sert karasal iklim hâkimdir; kışlar soğuk ve kar yağışlı, yazlar sıcak ve kurak geçer.",
+    "en_iyi_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, ılıman hava şartlarıyla kültür ve doğa gezileri için en elverişli dönemdir.",
+    "ulasim_mantigi": "Türkiye'nin demiryolu ve karayolu ağının kavşak noktasıdır; yüksek hızlı tren hatları ve Esenboğa Havalimanı ile doğrudan erişim sağlanır.",
+    "one_cikan_kimlik": [
+      "Cumhuriyet Başkenti",
+      "UNESCO Dünya Mirası Gordion",
+      "Ahşap Hipostil Cami Mimarisi",
+      "Milli Mücadele Tarihi"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Cumhuriyetin Kalbi ve Antik Ulus Tepesi",
+      "duraklar": [
+        "Anıtkabir",
+        "I. TBMM Kurtuluş Savaşı Müzesi",
+        "Anadolu Medeniyetleri Müzesi",
+        "Ankara Kalesi",
+        "Arslanhane Camii"
+      ],
+      "aciklama": "Sabah Anıtkabir ziyareti ile başlayan rota, cumhuriyetin ilan edildiği tarihi meclis binası üzerinden Ulus tepesine uzanır. Anadolu Medeniyetleri Müzesi ve Ankara Kalesi'nin ardından ahşap direkli Arslanhane Camii ile gün tamamlanır."
+    },
+    {
+      "gun": 2,
+      "baslik": "Bozkırın Arkeolojisi ve Friglerin Mirası",
+      "duraklar": [
+        "Gordion Antik Kenti",
+        "Midas Tümülüsü",
+        "Sakarya Meydan Muharebesi Tarihî Millî Parkı",
+        "Duatepe Anıtı"
+      ],
+      "aciklama": "Polatlı istikametinde Frig Krallığı'nın başkenti Gordion ve devasa Midas Tümülüsü ziyaret edilir; öğleden sonra Kurtuluş Savaşı'nın dönüm noktası Sakarya Meydan Muharebesi alanları ve anıt tepeleri incelenir."
+    },
+    {
+      "gun": 3,
+      "baslik": "İpek Yolu Mirası ve Kuzeydoğu Doğası",
+      "duraklar": [
+        "Beypazarı Tarihi Evleri",
+        "Yaşayan Müze",
+        "İnözü Vadisi",
+        "Nallıhan Kuş Cenneti"
+      ],
+      "aciklama": "Tarihi konakları ve zanaat kültürüyle öne çıkan Beypazarı sokakları ile Yaşayan Müze gezildikten sonra, dik kayalıklarıyla İnözü Vadisi ve renkli tepeleriyle bilinen Nallıhan sulak alanı ziyaret edilir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Ankara Tavası",
+      "aciklama": "Kemikli kuzu eti ve şehriye pilavının fırında ağır ateşte birlikte pişirilmesiyle hazırlanan geleneksel fırın yemeği."
+    },
+    {
+      "ad": "Beypazarı Kurusu",
+      "aciklama": "Taş fırınlarda odun ateşinde pişirilip fırın kurutması yapılan, tereyağlı ve uzun ömürlü geleneksel gevrek hamur işi."
+    },
+    {
+      "ad": "Beypazarı Güveci",
+      "aciklama": "Toprak güveç kaplarda dana veya kuzu eti, pirinç ve domates sosuyla taş fırında saatlerce demlenerek pişirilen yemek."
+    },
+    {
+      "ad": "Beypazarı Baklavası",
+      "aciklama": "İnce açılmış 80 kat yufka arasına bol ceviz içi serilerek hazırlanan ve şerbetle tatlandırılan kat kat tatlı."
+    },
+    {
+      "ad": "Öllüğün Körü",
+      "aciklama": "Haşlanmış eriştenin kıymalı ve cevizli harçla tavada harmanlanıp pişirilmesiyle yapılan yöresel lezzet."
+    },
+    {
+      "ad": "Çubuk Turşusu",
+      "aciklama": "Çubuk havzasında yetişen taze sebzelerin kaynak suyu, sarımsak ve sirke ile fermantasyonu sonucu üretilen coğrafi işaretli turşu."
+    }
+  ],
+  "editoryal_not": "Ankara'da müze ve ören yerleri gezileri için en az üç tam gün ayrılması önerilir; Ulus ve Kale bölgesi yürüyerek, Gordion ve Beypazarı gibi dış ilçe rotaları ise araçla planlanmalıdır."
+}

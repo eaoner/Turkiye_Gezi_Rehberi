@@ -1,0 +1,56 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Akyurt",
+  "ilce_slug": "akyurt",
+  "ilce_qid": "Q49100504",
+  "spot": "İç Anadolu düzlüklerinde kadim höyüklerin ve geleneksel köy mimarisinin izlerini taşıyan Akyurt, zengin bozkır kültürüyle öne çıkar.",
+  "genel_bakis": "Eski adıyla Ravlı olarak bilinen Akyurt, Ankara'nın kuzeydoğusunda Çankırı ve Kalecik yolları kavşağında yer alır. İlçe coğrafyası, Tunç Çağı'ndan bu yana kesintisiz iskân görmüş zengin bir arkeolojik geçmişi barındırır. Bölgedeki höyükler ve nekropol alanları, Hitit, Frig, Roma ve Selçuklu dönemlerine uzanan köklü bir yerleşim dokusuna işaret etmektedir. Bozkır ikliminin hâkim olduğu geniş tarım arazileri, yerel hayatın temelini oluşturur.\n\nİlçenin kırsal mahallelerinde taş ve ahşap karkas kullanılarak inşa edilmiş geleneksel sivil mimari örnekleri dikkat çeker. Kırsal yaşam biçimi, bağcılık ve tahıl tarımına dayalı zengin mutfak kültürüyle harmanlanmıştır. Günümüzde sakin yapısını koruyan ilçe, geçmiş uygarlıkların bıraktığı höyük tepeleri, ulu ağaçlarla çevrili mesire alanları ve geleneksel köy odaları kültürüyle İç Anadolu kırsal dokusunu deneyimleme imkânı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Koca Höyük",
+      "kategori": "Antik Kent",
+      "aciklama": "Akyurt ilçe merkezinin yakınlarında yer alan höyük, Tunç Çağı'ndan itibaren iskân görmüş önemli bir arkeolojik sahadır. Yapılan yüzey araştırmalarında bulunan seramik parçaları ve yerleşim katmanları, bölgenin tarih öncesi devirlerdeki yoğun tarım ve yerleşim geçmişini gözler önüne serer.",
+      "gorsel_arama_terimi": "Akyurt Koca Höyük",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şeyh Şami Türbesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçeye bağlı Şeyh Şami Mahallesi'nde bulunan türbe, yörenin İslami dönemdeki manevi ve kültürel geçmişini simgeler. Klasik Osmanlı ve Selçuklu dönemi kırsal türbe mimarisini yansıtan yapı, sade taş işçiliği ve çevresindeki asırlık ağaçlarıyla sakin bir ziyaret ortamı sunar.",
+      "gorsel_arama_terimi": "Akyurt Şeyh Şami Türbesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Akyurt Kırsal Köy Odaları ve Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Bölgenin geleneksel köylerinde varlığını sürdüren köy odaları ve taş temelli kerpiç evler, İç Anadolu konut mimarisinin yalın örneklerindendir. Sosyal dayanışmanın merkezi olan bu yapılar, ahşap tavan işçilikleri ve ocak nişleriyle yerel kültürel mirası taşır.",
+      "gorsel_arama_terimi": "Akyurt tarihi köy evleri",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Akyurt Tandır Ekmeği",
+      "aciklama": "Geleneksel toprak tandırlarda meşe odunu ateşiyle pişirilen, mayalı hamurdan yapılan ve uzun süre tazeliğini koruyan yöresel kırsal ekmek."
+    },
+    {
+      "ad": "Öllüğün Körü",
+      "aciklama": "Kavrulmuş kıyma ve eriştenin tepside buluşturulup fırınlanmasıyla hazırlanan, üzerine yoğurt gezdirilerek servis edilen köklü bir Ankara yemeği."
+    },
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Taze yağsız peynir veya un, tereyağı ve sütün ocakta ağır ağır kavrulup tatlandırılmasıyla yapılan yöresel bir tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, bozkırın ılıman iklimi ve açık hava keşifleri için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Ankara şehir merkezine yaklaşık otuz kilometre mesafedeki ilçeye Çankırı karayolu ve düzenli banliyö otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Kırsal mahallelerde düğün ve hasat dönemlerinde kurulan geleneksel köy odası sohbetleri ve tandır kültürü canlılığını korumaktadır."
+  },
+  "gorsel_arama_terimleri": [
+    "Akyurt Koca Höyük",
+    "Akyurt Şeyh Şami Türbesi",
+    "Akyurt kırsal mimari"
+  ]
+}

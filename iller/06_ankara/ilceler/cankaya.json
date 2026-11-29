@@ -1,0 +1,64 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Çankaya",
+  "ilce_slug": "cankaya",
+  "ilce_qid": "Q2455942",
+  "spot": "Cumhuriyetin idari ve kültürel kalbi sayılan Çankaya; anıtsal yapıları, geniş parkları ve zengin müzeleriyle başkentin çağdaş kimliğini yansıtır.",
+  "genel_bakis": "Ankara'nın merkezinde yer alan Çankaya, Türkiye Cumhuriyeti'nin kuruluşundan itibaren ülkenin idari, siyasi ve kültürel hafızasına ev sahipliği yapmaktadır. Kentsel dokusunda erken cumhuriyet döneminin mimari mirasını modern bulvarlarla birleştiren ilçe, elçilik yapıları, köklü üniversite kampüsleri ve geniş yeşil alanlarıyla başkentin dinamik çehresini oluşturur.\n\nİlçe sınırları içerisinde Anıtkabir başta olmak üzere ulusal tarihin simgesi olan anıtlar, zengin koleksiyonlara sahip müzeler ve dinlenme alanları yer alır. Atatürk Bulvarı aksı boyunca uzanan kamusal yapılar, kültür merkezleri ve parklar, kentin hem geçmişine hem de çağdaş yaşamına dair dengeli bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Anıtkabir",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cumhuriyetin kurucusu Mustafa Kemal Atatürk'ün anıt mezarı olan yapı kompleksi, Aslanlı Yol, Tören Meydanı ve Barış Parkı ile modern Türk mimarisinin simge örnekleri arasındadır.",
+      "gorsel_arama_terimi": "Anıtkabir",
+      "wikidata_qid": "Q240656"
+    },
+    {
+      "ad": "Kuğulu Park",
+      "kategori": "Doğal Alan",
+      "aciklama": "Tunalı Hilmi Caddesi bitiminde yer alan ve kuğuları, fıskiyeli havuzu ile anıt ağaçlarıyla bilinen park, kentin en köklü dinlenme ve buluşma noktalarındandır.",
+      "gorsel_arama_terimi": "Kuğulu Park",
+      "wikidata_qid": "Q6444007"
+    },
+    {
+      "ad": "Seğmenler Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İran Caddesi yamaçlarında kademeli olarak uzanan park, açık hava amfitiyatrosu, heykelleri ve geniş çimlik alanlarıyla kentsel bir yeşil sığınak niteliğindedir.",
+      "gorsel_arama_terimi": "Seğmenler Parkı",
+      "wikidata_qid": "Q6078713"
+    },
+    {
+      "ad": "Kocatepe Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Klasik Osmanlı mimarisinden esinlenerek inşa edilen anıtsal mabet, dört yüksek minaresi ve geniş kubbesiyle kentin silüetinde belirgin bir yere sahiptir.",
+      "gorsel_arama_terimi": "Kocatepe Camii",
+      "wikidata_qid": "Q1778235"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ankara Tavası",
+      "aciklama": "Genellikle arpa şehriye ve kemikli kuzu etiyle güveç veya fırın tepsisinde demlendirilerek pişirilen geleneksel fırın yemeğidir."
+    },
+    {
+      "ad": "Öllüğün Körü",
+      "aciklama": "Eriştenin haşlanıp kıymalı ve cevizli harçla fırınlanmasıyla hazırlanan köklü bir Ankara lezzetidir."
+    },
+    {
+      "ad": "Ankara Simidi",
+      "aciklama": "İnce yapısı ve yoğun dut pekmezine batırıldıktan sonra bol susamla fırınlanmasıyla bilinen çıtır simittir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Müze ve açık alan gezileri için ilkbahar ile sonbahar ayları hava şartları açısından en elverişli dönemdir.",
+    "ulasim_notu": "İlçe genelinde metro, Ankaray hafif raylı sistemi ve belediye otobüsleriyle duraklara kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Anıtkabir ziyaretinde nöbet değişim seremonisi ve kompleks içindeki müze galerileri detaylı incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Anıtkabir",
+    "Kuğulu Park",
+    "Kocatepe Camii",
+    "Seğmenler Parkı"
+  ]
+}

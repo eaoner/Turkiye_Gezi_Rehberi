@@ -1,0 +1,59 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Güdül",
+  "ilce_slug": "gudul",
+  "ilce_qid": "Q13649784",
+  "spot": "Kirmir Çayı vadisindeki binlerce yıllık kaya yerleşimleri, geleneksel ahşap konakları ve sakin yaşam kültürüyle öne çıkan Güdül, İç Anadolu bozkırının kadim sığınaklarından biridir.",
+  "genel_bakis": "Ankara'nın kuzeybatısında yer alan Güdül, Kirmir Çayı'nın şekillendirdiği derin vadiler ve engebeli kanyon coğrafyasıyla çevrilidir. Hititler ve Friglerden itibaren yerleşim gören bölge, Roma ve Bizans dönemlerinde tüf kayalara oyulmuş çok katlı sığınak ve ibadet alanlarıyla stratejik bir koruma noktası oluşturmuştur. İlçe merkezi ise Osmanlı dönemi sivil mimarisini yansıtan ahşap çatkılı, kerpiç dolgulu geleneksel konaklarıyla tarihi mahalle dokusunu günümüze kadar korumuştur.\n\nİç Anadolu karasal ikliminin etkisindeki Güdül, tarımsal üretimi, bağcılık geleneği ve dingin gündelik ritmi sayesinde uluslararası sakin şehir ağına dahil olmuştur. İn-Önü mevkisindeki kaya oyukları vad boyunca uzanırken, Sorgun Göleti ve yaylası çam ormanlarıyla ilçenin doğal çeşitliliğini tamamlar. Sakin atmosferi, korunmuş kentsel dokusu ve vadiler boyunca sıralanan arkeolojik izleriyle Güdül, başkentin tarihî ve kırsal mirasını dengeli biçimde yansıtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İn-Önü Kaya Mağaraları",
+      "kategori": "Antik Kent",
+      "aciklama": "Kirmir Çayı kenarındaki sarp tüf kayalıklara oyulmuş çok katlı yerleşim, Roma ve Erken Hristiyanlık dönemlerinde savunma ve barınma amacıyla kullanılmış dehlizler, odalar ve şapel kalıntıları barındırır.",
+      "gorsel_arama_terimi": "Güdül İnönü Mağaraları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Güdül Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İlçe merkezinde sıralanan Osmanlı dönemi geleneksel konakları, zemin katları taş, üst katları ahşap karkas ve kerpiç dolgulu mimarisi ve cumbamsı çıkmalarıyla bölgenin yerel konut kültürünü korur.",
+      "gorsel_arama_terimi": "Güdül geleneksel evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sorgun Göleti ve Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sorgun Yaylası mevkiinde karaçam ormanlarıyla çevrelenen gölet ve çevresi, yürüyüş güzergahları ve temiz hava sahasıyla ilçenin kuzey kesimindeki önemli doğal ekosistem alanını oluşturur.",
+      "gorsel_arama_terimi": "Sorgun Göleti Güdül",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kirmir Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sakarya Nehri'nin kollarından biri olan Kirmir Çayı boyunca uzanan kanyon, dik kaya yamaçları, aşınım formları ve akarsu ekosistemiyle zengin jeolojik ve doğal gözlem imkanı sağlar.",
+      "gorsel_arama_terimi": "Kirmir Vadisi Güdül",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Güdül Kapaması",
+      "aciklama": "Kuzu etinin pirinç veya bulgur ile birlikte özel kapama kaplarında odun fırınında kendi suyunda ağır ağır pişirilmesiyle hazırlanan geleneksel bir et yemeğidir."
+    },
+    {
+      "ad": "Güdül Leblebisi",
+      "aciklama": "İlçede yetiştirilen nohutların odun ateşinde geleneksel kavurma ocaklarında işlenmesiyle elde edilen gevrek ve yöreye has leblebidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve vadi rotaları için ilkbahar ile sonbahar ayları ılık hava şartlarıyla en uygun dönemdir.",
+    "ulasim_notu": "Ankara merkezinden Ayaş güzergahı üzerinden karayolu ile batı yönünde yaklaşık bir buçuk saatlik sürüş mesafesindedir.",
+    "kulturel_ipucu": "Sakin şehir kimliğini koruyan ilçe merkezinde sokak dokusu yaya olarak incelenmeye uygundur."
+  },
+  "gorsel_arama_terimleri": [
+    "Güdül İnönü Mağaraları",
+    "Güdül tarihi evleri",
+    "Sorgun Göleti Ankara"
+  ]
+}

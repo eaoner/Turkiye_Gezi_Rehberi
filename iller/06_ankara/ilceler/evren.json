@@ -1,0 +1,53 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Evren",
+  "ilce_slug": "evren",
+  "ilce_qid": "Q49103408",
+  "spot": "Hirfanlı Baraj Gölü kıyısında uzanan Evren, İç Anadolu bozkırının ortasında geniş su havzası manzarası, sahil şeridi ve sakin kırsal dokusuyla öne çıkar.",
+  "genel_bakis": "Ankara'nın güneydoğu ucunda yer alan Evren, Hirfanlı Baraj Gölü'nün batı kıyısında konumlanan sakin bir ilçedir. Tarihsel süreçte Çıkınağıl adıyla bilinen yerleşim, baraj sularının yükselmesiyle bugünkü konumuna taşınmıştır. İlçe, Kızılırmak üzerinde kurulan baraj gölünün oluşturduğu geniş su yüzeyi sayesinde İç Anadolu steplerinde nadir rastlanan kıyı manzaralarına ev sahipliği yapar.\n\nİlçenin temel karakterini baraj gölü çevresindeki tatlı su balıkçılığı, tarımsal üretim ve göl kıyısındaki doğal yürüyüş alanları belirler. Şereflikoçhisar ve Kırşehir sınır hattına komşu olan Evren, bozkırın dinginliğini göl esintisiyle birleştiren sakin coğrafyasıyla kentsel kalabalıktan uzaklaşmak isteyenler için özgün bir güzergahtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hirfanlı Baraj Gölü Evren Kıyısı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak üzerinde kurulu barajın geniş su aynasına bakan sahil şeridi, su kuşlarının gözlemlenebildiği ve gün batımı manzaralarının izlenebildiği doğal bir dinlenme alanıdır.",
+      "gorsel_arama_terimi": "Hirfanlı Barajı",
+      "wikidata_qid": "Q1618776"
+    },
+    {
+      "ad": "Semirce Höyük",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe sınırları dahilinde yer alan ve İlk Tunç Çağı'ndan itibaren iskân izleri barındıran höyük alanı, bölgenin kadim yerleşim tarihine ışık tutan arkeolojik noktalardan biridir.",
+      "gorsel_arama_terimi": "Evren Ankara",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Evren Sahil Gezi Yolu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Baraj kıyısı boyunca uzanan kırsal patikalar ve sahil bandı, göl boyunca yürüyüş yapmak ve geniş su yüzeyini seyretmek için elverişli açık hava rotası sunar.",
+      "gorsel_arama_terimi": "Hirfanlı Dam lake",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Hirfanlı Sazan Buğulama",
+      "aciklama": "Hirfanlı Baraj Gölü'nden çıkarılan taze sazan balığının soğan, domates ve yöresel baharatlarla fırında veya tencerede pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Bozkır Yufka Ekmeği ve Çökelek",
+      "aciklama": "Geleneksel sac üzerinde odun ateşinde pişirilen ince kuru yufkaların yöresel koyun çökeleği ve tereyağı ile sunulduğu pratik kırsal sofra lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Göl çevresinde açık hava aktiviteleri ve kıyı yürüyüşleri için en uygun dönem mayıs-ekim arasıdır.",
+    "ulasim_notu": "Ankara kent merkezine yaklaşık 180 kilometre mesafedeki ilçeye Ankara-Aksaray karayolu üzerinden Şereflikoçhisar sapağı ayrılarak karayolu ile ulaşılır.",
+    "kulturel_ipucu": "Eski adı Çıkınağıl olan ilçenin baraj yapımıyla sular altında kalış öyküsü bölge halkının hafızasında canlı bir yerel anlatıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Hirfanlı Dam",
+    "Hirfanlı Barajı",
+    "Hirfanlı Baraj Gölü",
+    "Evren Ankara"
+  ]
+}

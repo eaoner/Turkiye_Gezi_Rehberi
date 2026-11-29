@@ -1,0 +1,52 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Yenimahalle",
+  "ilce_slug": "yenimahalle",
+  "ilce_qid": "Q1865363",
+  "spot": "Cumhuriyet dönemi mirası Atatürk Orman Çiftliği, tarihi Akköprü ve geniş rekreasyon alanlarıyla öne çıkan Yenimahalle, başkentin köklü yerleşimlerindendir.",
+  "genel_bakis": "Ankara'nın merkez ilçelerinden Yenimahalle, Cumhuriyetin ilk yıllarındaki planlı kentsel gelişim hamlelerinin ve modern tarım atılımlarının kalbinde yer alır. İlçe sınırları, Selçuklu döneminden kalan taş köprülerden başlayarak 1925 yılında kurulan Atatürk Orman Çiftliği arazisine kadar uzanır. Tarihi Ankara Çayı boyunca şekillenen bu coğrafya, kentsel dönüşüm süreçleriyle birlikte başkentin ticari ve kültürel merkezlerinden biri haline gelmiştir.\n\nİlçe genelinde yer alan geniş park alanları, koruma altındaki tarım parselleri ve kültür merkezleri hem bölge sakinleri hem de başkenti keşfetmek isteyenler için dinlenme alanları sağlar. Sanayi siteleri ve modern konut dokusunun yanı sıra yeşil koridorların korunduğu ilçe, başkentin ulaşım ağlarının da kilit kavşak noktalarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Akköprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1222 yılında Anadolu Selçuklu Sultanı I. Alâeddin Keykubad döneminde Ankara Valisi Kızıl Bey tarafından yaptırılan taş köprü, yedi kemerli yapısıyla Ankara Çayı üzerinde yükselir.",
+      "gorsel_arama_terimi": "Akköprü Ankara",
+      "wikidata_qid": "Q4701318"
+    },
+    {
+      "ad": "Atatürk Orman Çiftliği",
+      "kategori": "Doğal Alan",
+      "aciklama": "1925 yılında Mustafa Kemal Atatürk'ün talimatıyla bataklık bir arazinin ıslah edilmesiyle kurulan tarihi çiftlik, tarım mirası, korulukları ve geleneksel gıda üretim alanlarıyla bilinir.",
+      "gorsel_arama_terimi": "Atatürk Orman Çiftliği",
+      "wikidata_qid": "Q754020"
+    },
+    {
+      "ad": "Atatürk Evi Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Mustafa Kemal Atatürk'ün Selanik'te doğduğu evin birebir kopyası olarak 1981 yılında Atatürk Orman Çiftliği arazisinde inşa edilen anı evi, döneme ait eşyalar ve belgeler barındırır.",
+      "gorsel_arama_terimi": "Atatürk Evi Müzesi Ankara",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ankara Tavası",
+      "aciklama": "Kuzu eti ve arpa şehriyenin fırında et suyu eşliğinde pişirilmesiyle hazırlanan geleneksel başkent yemeğidir."
+    },
+    {
+      "ad": "Ankara Simidi",
+      "aciklama": "Yoğun dut pekmezine batırıldıktan sonra bol susamla kaplanıp taş fırında gevrek biçimde pişirilen simittir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Parkların ve açık alanların keyifle gezilebileceği ilkbahar ve sonbahar ayları ziyaret için uygundur.",
+    "ulasim_notu": "Ankara metrosunun M1 hattı ve banliyö treni (Başkentray) ile ilçenin merkezi noktalarına doğrudan ulaşılabilir.",
+    "kulturel_ipucu": "Tarihi çiftlik arazisindeki fidanlıklar ve süt ürünleri üretim alanları başkentin erken cumhuriyet mirasını yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Akköprü Ankara",
+    "Atatürk Orman Çiftliği",
+    "Atatürk Evi Müzesi Ankara"
+  ]
+}

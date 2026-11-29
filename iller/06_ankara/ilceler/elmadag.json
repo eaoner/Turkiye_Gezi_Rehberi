@@ -1,0 +1,52 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Elmadağ",
+  "ilce_slug": "elmadag",
+  "ilce_qid": "Q2671994",
+  "spot": "Ankara'nın doğusunda yükselen Elmadağ kütlesinin eteklerinde kurulu ilçe, geleneksel dokuma kültürü, doğa yürüyüşü parkurları ve kış sporları potansiyeliyle başkentin önemli açık hava merkezlerinden biridir.",
+  "genel_bakis": "Ankara havzasının doğu sınırını çizen Elmadağ, İç Anadolu'nun bozkır örtüsü ile meşe ve ardıç ormanlarının kesiştiği yüksek bir coğrafyada yer alır. Tarih boyunca kervan yollarının ve İç Anadolu geçiş güzergâhlarının üzerinde bulunan yerleşim, adını güneyinde uzanan ve kış aylarında kar örtüsüyle kaplanan sıradağdan almıştır. İlçenin yüksek rakımlı vadileri ve yaylaları, başkentin kalabalık kent dokusundan uzaklaşmak isteyenler için elverişli açık hava rotaları barındırır.\n\nİlçenin somut kültürel mirasında, asırlık dokuma tezgâhlarında üretilen Elmadağ heybesi, yün çorapları ve tiftik ürünleri önemli yer tutar. Zirveye doğru uzanan yamaçlar kış aylarında kış sporları meraklılarını çekerken, bahar ve yaz dönemlerinde Yeşildere vadisi ve Çamlıdere mevkii gibi doğal dinlenme alanları zengin bir flora eşliğinde doğa gözlemi ve trekking imkânı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Elmadağ Kayak Merkezi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Elmadağ'ın kuzey yamaçlarında yer alan kış sporları alanı, kış mevsiminde başkent ve çevre illerden gelen sporculara ve doğaseverlere pistleri ve seyir imkânlarıyla hizmet veren bir kış merkezidir.",
+      "gorsel_arama_terimi": "Elmadağ kayak merkezi",
+      "wikidata_qid": "Q5366487"
+    },
+    {
+      "ad": "Yeşildere Mesire Alanı ve Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede su kaynakları ve söğüt ağaçlarıyla çevrili olan vadi, yürüyüş parkurları ve açık hava dinlenme imkânlarıyla öne çıkan doğal bir alandır.",
+      "gorsel_arama_terimi": "Elmadağ Yeşildere",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hasanoğlan Köy Enstitüsü Yerleşkesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cumhuriyet eğitim tarihinin sembolik merkezlerinden biri olan yerleşke, açık hava tiyatrosu, hamamı ve taş yapılarıyla dönemin mimari ve toplumsal hafızasını günümüze aktarır.",
+      "gorsel_arama_terimi": "Hasanoğlan Köy Enstitüsü",
+      "wikidata_qid": "Q6073105"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Elmadağ Tandır Ekmeği",
+      "aciklama": "Toprak fırınlarda odun ateşinde pişirilen, kalın kabuklu ve uzun süre tazeliğini koruyan geleneksel köy ekmeğidir."
+    },
+    {
+      "ad": "Höşmerim",
+      "aciklama": "Taze peynir, un ve tereyağının kısık ateşte kavrulup şerbetle buluşturulmasıyla hazırlanan yöresel tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kış sporları için ocak ve şubat ayları, doğa yürüyüşleri ve vadi gezileri içinse mayıs ve eylül ayları arası uygundur.",
+    "ulasim_notu": "Ankara kent merkezine yaklaşık kırk kilometre mesafede bulunan ilçeye D200 karayolu ve banliyö tren hatları üzerinden karayoluyla ulaşılır.",
+    "kulturel_ipucu": "İlçeye bağlı Hasanoğlan yerleşkesindeki tarihi eğitim binalarını ve taş açık hava tiyatrosunu görmek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Elmadağ kayak merkezi",
+    "Hasanoğlan Köy Enstitüsü",
+    "Elmadağ Ankara manzara"
+  ]
+}

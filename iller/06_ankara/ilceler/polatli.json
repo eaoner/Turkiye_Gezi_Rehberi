@@ -1,0 +1,60 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Polatlı",
+  "ilce_slug": "polatli",
+  "ilce_qid": "Q14141584",
+  "spot": "Frig Krallığı'nın görkemli başkenti Gordion ve Milli Mücadele'nin dönüm noktası Sakarya Meydan Muharebesi'nin yaşandığı tarihi topraklar.",
+  "genel_bakis": "İç Anadolu Bölgesi'nin batısında yer alan Polatlı, binlerce yıllık katmanlı geçmişiyle Anadolu tarihinin kilit dönüm noktalarına tanıklık etmiştir. Frig Uygarlığı'nın efsanevi başkenti Gordion'un kalıntıları ve anıtsal Midas Tümülüsü, UNESCO Dünya Mirası Listesi'nde yer alarak ilçeyi küresel ölçekte seçkin bir arkeoloji merkezine dönüştürmüştür. Yassıhöyük köyü sınırlarında yükselen çok sayıdaki tümülüs, Demir Çağı mimarisinin ve ahşap işçiliğinin günümüze ulaşan en somut örneklerini barındırır.\n\nİlçe, 1921 yılında Türk Kurtuluş Savaşı'nın kaderini tayin eden Sakarya Meydan Muharebesi'ne de sahne olmuştur. Duatepe ve Çal Dağı gibi stratejik tepelerde korunan siperler ve anıtlar, ilçenin milli tarihteki derin izlerini yansıtır. Geniş bozkır düzlükleri ve Sakarya Nehri vadisinin sunduğu tarımsal zenginlik, Polatlı'nın köklü kültürel mirasını sakin bir karasal coğrafyayla bir araya getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gordion Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Frig Krallığı'nın siyasi ve kültürel başkenti olan ören yeri, anıtsal kale kapısı ve saray yapılarıyla Demir Çağı Anadolu arkeolojisinin en önemli merkezlerinden biridir.",
+      "gorsel_arama_terimi": "Gordion",
+      "wikidata_qid": "Q207328"
+    },
+    {
+      "ad": "Midas Tümülüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Büyük Tümülüs olarak da adlandırılan anıt mezar, ardıç ve çam kütüklerinden inşa edilmiş dünyanın günümüze sağlam ulaşabilen en eski ahşap mezar odasına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Midas Tumulus Gordion",
+      "wikidata_qid": "Q113548074"
+    },
+    {
+      "ad": "Sakarya Meydan Muharebesi Tarihî Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kurtuluş Savaşı'nın en kritik çarpışmalarının geçtiği Duatepe ve çevresindeki mevzileri, şehitlikleri ve anıtları kapsayan geniş tarihi sit alanıdır.",
+      "gorsel_arama_terimi": "Duatepe Aniti Polatli",
+      "wikidata_qid": "Q21630138"
+    },
+    {
+      "ad": "Gordion Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Yassıhöyük köyünde yer alan müze, Gordion kazılarında ortaya çıkarılan Frig dönemine ait seramikleri, bronz eserleri ve mezar hediyelerini sergiler.",
+      "gorsel_arama_terimi": "Gordion Museum",
+      "wikidata_qid": "Q5584771"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Polatlı Yassıhöyük Kavunu",
+      "aciklama": "Sakarya Nehri vadisinin killi topraklarında susuz yetiştirilen, kendine has aroması ve dayanıklılığıyla bilinen geleneksel kışlık kavundur."
+    },
+    {
+      "ad": "Gözleme ve Bazlama",
+      "aciklama": "Yörenin buğday unundan mayalı veya mayasız hamurun sac üzerinde pişirilmesiyle hazırlanan temel bozkır ekmek kültürü lezzetleridir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları ve sonbahar başı, bozkır sıcaklarının ve kış ayazının yumuşadığı en elverişli gezi dönemidir.",
+    "ulasim_notu": "Ankara ve Eskişehir'den yüksek hızlı tren veya karayolu üzerinden ilçe merkezine, oradan Yassıhöyük yönüne yerel araçlarla ulaşılabilir.",
+    "kulturel_ipucu": "Açık hava ören yerleri ve tümülüs çevresindeki geniş yürüyüş güzergahları için karasal iklime uygun koruyucu kıyafetler tercih edilmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gordion",
+    "Midas Tumulus",
+    "Duatepe Aniti",
+    "Gordion Museum"
+  ]
+}

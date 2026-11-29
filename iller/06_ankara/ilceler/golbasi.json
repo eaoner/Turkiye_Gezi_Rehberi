@@ -1,0 +1,52 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Gölbaşı",
+  "ilce_slug": "golbasi",
+  "ilce_qid": "Q49103874",
+  "spot": "Mogan ve Eymir göllerinin dingin sularıyla çevrili Gölbaşı, bozkır coğrafyasında zengin sulak alan ekosistemini ve tarihî yerleşim izlerini barındırır.",
+  "genel_bakis": "Ankara il merkezinin güneyinde yer alan Gölbaşı, Mogan ve Eymir gölleri çevresinde şekillenen sulak alan habitatı, rekreasyonel potansiyeli ve köklü yerleşim tarihiyle öne çıkar. İç Anadolu Bölgesi'nin bozkır iklim kuşağında konumlanan ilçe havzası, özellikle göçmen su kuşlarının barınma ve üreme dönemlerinde önemli bir ekolojik durak niteliği taşır. Geniş alüvyon tabanlı göl kıyıları, sazlık alanları ve tepelik yükseltileriyle başkentin doğal nefes alma koridorlarından birini meydana getirir.\n\nİlçe sınırları boyunca uzanan göl kıyısı düzenlemeleri, doğa gözlem kuleleri ve arkeolojik buluntu alanları, kırsal ve kentsel dokunun iç içe geçtiği bir profil sunar. Tarih boyunca farklı medeniyetlerin geçiş güzergâhında bulunan Gölbaşı, hem biyoçeşitliliği koruma odaklı çevre yönetimi hem de geleneksel İç Anadolu mutfak kültürüyle başkent çevresindeki özgün karakterini muhafaza etmektedir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mogan Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gölbaşı ilçe merkezine bitişik konumda yer alan tektonik-alüvyon set gölü, zengin kuş türlerine ev sahipliği yapar. Ahşap yürüyüş iskeleleri ve kuş gözlem kuleleriyle donatılmış sahil şeridi, sulak alan florasının yakından incelenmesine olanak tanır.",
+      "gorsel_arama_terimi": "Mogan Gölü",
+      "wikidata_qid": "Q2670720"
+    },
+    {
+      "ad": "Eymir Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "ODTÜ arazisi sınırlarında kalan Eymir Gölü, Mogan Gölü'nün beslediği doğal bir su varlığıdır. Çam ormanları ve sazlıklarla çevrili kıyı şeridi boyunca uzanan araç trafiğine kapalı yollar, bisiklet sürüşü ve doğa yürüyüşü için tercih edilir.",
+      "gorsel_arama_terimi": "Eymir Gölü",
+      "wikidata_qid": "Q1385617"
+    },
+    {
+      "ad": "Gölbaşı Kuş Gözlem Kulesi ve Doğa Parkı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Mogan Gölü'nün güney kıyısında yer alan sulak alan koruma kuşağı, özellikle dikkuyruk ördeği gibi nesli tehlike altındaki kuşların üreme sahasıdır. Alandaki gözetleme kulesi, göl ekosistemini rahatsız etmeden kuş gözlemi yapma imkânı sunar.",
+      "gorsel_arama_terimi": "Mogan Gölü Kuş Gözlem Kulesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ankara Tavası",
+      "aciklama": "Kuzu eti ve arpa şehriyenin kemik suyu eşliğinde fırınlanmasıyla hazırlanan, İç Anadolu mutfak geleneğinin en bilinen et yemeklerinden biridir."
+    },
+    {
+      "ad": "Mogan Sazanı ve Gölet Balıkları",
+      "aciklama": "Bölgedeki göllerden temin edilen tatlı su balıklarının unlanarak veya ızgara yöntemiyle pişirilmesiyle sunulan geleneksel bir göl lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları; göçmen kuşların geçiş dönemlerini gözlemlemek ve ılıman hava şartlarında göl kıyısında yürüyüş yapmak için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Ankara şehir merkezinden Konya Yolu güzergâhı üzerinden belediye otobüsleri, dolmuşlar ve banliyö hatlarıyla ilçeye düzenli olarak ulaşım sağlanabilir.",
+    "kulturel_ipucu": "Sulak alan ekosistemini ve göçmen kuşları korumak amacıyla sazlık habitatlarda sessiz hareket edilmesi ve kıyı şeritlerindeki işaretli gözlem rotalarının takip edilmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Mogan Gölü",
+    "Eymir Gölü",
+    "Mogan Gölü kuşlar"
+  ]
+}

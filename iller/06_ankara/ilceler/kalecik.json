@@ -1,0 +1,56 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Kalecik",
+  "ilce_slug": "kalecik",
+  "ilce_qid": "Q49105166",
+  "spot": "Kızılırmak havzasının verimli yamaçlarında yükselen Kalecik, sarp kayalıklar üzerindeki kalesi, tarihi taş köprüsü ve köklü bağcılık mirasıyla öne çıkar.",
+  "genel_bakis": "Ankara'nın kuzeydoğusunda, Kızılırmak Vadisi boyunca uzanan Kalecik, binlerce yıllık yerleşim geçmişini sarp bir tepeye kurulan kalesinin gölgesinde saklar. Hitit, Frig, Roma, Bizans ve Selçuklu dönemlerinden izler taşıyan ilçe, nehir tabanının oluşturduğu ılıman mikroiklim sayesinde İç Anadolu bozkırının ortasında bereketli bir tarım havzası niteliği kazanmıştır. Özellikle bölgeye özgü Kalecik Karası üzüm bağları, yörenin hem tarımsal kimliğini hem de kırsal peyzajını biçimlendiren temel unsurların başında gelir.\n\nİlçenin tarihi dokusu, yamaçlara basamaklar halinde yayılan geleneksel yerleşim alanları ve anıtsal köprüleriyle dikkat çeker. Kızılırmak üzerinde Selçuklu mirasını bugüne taşıyan Kalecik Köprüsü, nehir taşımacılığı ve ticaret yollarının kavşağında yer alan ilçenin stratejik önemini simgeler. Kayalık zirvelerden nehir boyundaki bahçelere uzanan bu kadim coğrafya, mimari mirası ve bağcılık kültürüyle başkentin doğusundaki en özgün kırsal duraklardan birini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kalecik Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim volkanik bir kaya kütlesi üzerine inşa edilen kale, Roma ve Bizans dönemlerinde savunma amacıyla kullanılmış, Osmanlı devrinde de stratejik önemini korumuştur. Çevresindeki vadiye ve Kızılırmak boyuna tepeden bakan konumuyla etkileyici bir panoramik seyir imkânı sunar.",
+      "gorsel_arama_terimi": "Kalecik Kalesi Ankara",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Kalecik Köprüsü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kızılırmak üzerinde yer alan ve Selçuklu döneminde inşa edildiği bilinen yedi gözlü taş köprü, kesme taş mimarisiyle dikkat çeker. Yüzyıllar boyunca doğu-batı kervan yollarının ırmak geçişini sağlayan anıtsal bir su yapısı örneğidir.",
+      "gorsel_arama_terimi": "Kalecik Koprusu Kizilirmak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hasbey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kalenin eteklerinde yer alan ve Candaroğulları dönemine tarihlenen cami, moloz ve kesme taş işçiliği ile ahşap çatılı geleneksel Anadolu cami mimarisinin yalın örneklerinden biridir.",
+      "gorsel_arama_terimi": "Kalecik Hasbey Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kalecik Karası Üzümü ve Pekmezi",
+      "aciklama": "İlçenin mikroklimasında yetişen ince kabuklu, aromatik Kalecik Karası üzümlerinden geleneksel usullerle kaynatılarak hazırlanan yoğun kıvamlı pekmez."
+    },
+    {
+      "ad": "Kalecik Ekmeği",
+      "aciklama": "Doğal ekşi maya ile yoğrulup taş fırınlarda odun ateşinde pişirilen, uzun süre tazeliğini koruyan iri hacimli köy ekmeği."
+    },
+    {
+      "ad": "Kalecik Çöreği",
+      "aciklama": "Ceviz içi ve tereyağı harmanıyla hazırlanan, kat kat açılarak fırınlanan geleneksel bir unlu mamul."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Bağ bozumunun yapıldığı eylül ve ekim ayları ile doğanın uyandığı ilkbahar sonu bölgeyi keşfetmek için en elverişli dönemdir.",
+    "ulasim_notu": "Ankara şehir merkezine yaklaşık yetmiş kilometre mesafede bulunan ilçeye D140 ve Çankırı yolu bağlantısı üzerinden karayoluyla ulaşılır.",
+    "kulturel_ipucu": "İlçe merkezindeki yamaç sokaklarda yürürken tarihi ahşap bağ evlerinin sivil mimari ayrıntıları ve kerpiç dokusu gözlemlenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kalecik Kalesi Ankara",
+    "Kalecik Koprusu Kizilirmak",
+    "Kalecik baglari Ankara"
+  ]
+}

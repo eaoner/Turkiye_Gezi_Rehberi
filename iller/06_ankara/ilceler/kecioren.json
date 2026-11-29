@@ -1,0 +1,63 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Keçiören",
+  "ilce_slug": "kecioren",
+  "ilce_qid": "Q1021220",
+  "spot": "Ankara'nın kuzeyinde köklü bağ kültürünü modern kentsel yaşam alanları, anıtsal seyir noktaları ve zengin yeşil vadilerle buluşturan dinamik başkent ilçesi.",
+  "genel_bakis": "Keçiören, Ankara Havzası'nın kuzey yamaçlarında yer alan ve kentin köklü geçmişinde özellikle bağ evleri, temiz havası ve meyve bahçeleriyle öne çıkmış tarihi bir yerleşim merkezidir. Millî Mücadele yıllarında Mustafa Kemal Paşa ve Temsil Heyeti'ne ev sahipliği yapan Ziraat Mektebi binası gibi kritik anıtsal mekanları barındıran ilçe, başkentin kuruluş evresindeki önemli kararların alındığı stratejik noktalardan biri olmuştur. Tarihsel süreç boyunca Çubuk Çayı çevresindeki kırsal niteliğini zamanla yoğun bir kentsel dokuya dönüştürmüştür.\n\nGünümüzde Keçiören; Estergon Türk Kültür Merkezi, Ihlamur Vadisi ve geniş rekreasyon alanlarıyla kültür, sanat ve seyir odaklı bir gezi rotası sunar. Şehrin topografik eğimini değerlendiren mimari düzenlemeler, kentin kuzey silüetini yukarıdan izleme olanağı tanırken teleferik hattı ve botanik parkları başkent içinde ferah nefes alanları oluşturur. İlçede geçmişten süregelen bağcılık ve sebzecilik mirası, geleneksel Ankara mutfağının seçkin lezzetleriyle yaşamaya devam eder.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Estergon Türk Kültür Merkezi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Estergon Kalesi mimarisinden esinlenilerek inşa edilen yapı, Türk-İslam sanatları, etnografik objeler ve Türk dünyası kültür mirasını sergileyen kapsamlı galerilere ev sahipliği yapar. Seyir terasları Ankara manzarasına hakimdir.",
+      "gorsel_arama_terimi": "Estergon Türk Kültür Merkezi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Atatürk Sanatoryumu ve Ziraat Mektebi Tarihi Alanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kurtuluş Savaşı döneminde Atatürk ve silah arkadaşlarının karargâh olarak kullandığı tarihi yapıları kapsar. Erken Cumhuriyet dönemi sağlık ve eğitim mimarisinin Ankara'daki en önemli anıtları arasındadır.",
+      "gorsel_arama_terimi": "Ankara Atatürk Göğüs Hastalıkları ve Göğüs Cerrahisi Eğitim ve Araştırma Hastanesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ihlamur Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinde su öğeleri, ahşap köprüler, yürüyüş parkurları ve geniş ıhlamur koruluklarıyla kentsel yoğunluk içinde doğal bir dinlenme koridoru sunan rekreasyon alanıdır.",
+      "gorsel_arama_terimi": "Ihlamur Vadisi Keçiören",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Keçiören Teleferiği ve Tepebaşı Seyir Noktası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Subayevleri ile Tepebaşı arasında uzanan teleferik hattı, ilçenin vadilerini ve başkentin kuzey kentsel silüetini havadan panoramik açıyla izleme olanağı sağlar.",
+      "gorsel_arama_terimi": "Keçiören Teleferik",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ankara Tavası",
+      "aciklama": "Koyun veya kuzu etinin arpa şehriye ve domates suyuyla fırında ağır ateşte demlenerek pişirildiği, başkente özgü klasik etli pilav yemeği."
+    },
+    {
+      "ad": "Öllüğün Körü",
+      "aciklama": "Eriştenin haşlanıp süzüldükten sonra kıymalı, cevizli ve tereyağlı harçla harmanlanarak tavada kızartıldığı geleneksel Ankara yemeği."
+    },
+    {
+      "ad": "Ankara Simidi",
+      "aciklama": "Bol dut pekmezine batırıldıktan sonra yoğun susamla kaplanıp odun ateşinde taş tabanlı fırınlarda gevrek kıvamda pişirilen yöresel simit."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava yürüyüşleri, parklar ve vadileri rahat gezebilmek için ilkbahar ile sonbahar ayları en elverişli dönemdir.",
+    "ulasim_notu": "Kızılay ve Ulus merkezlerinden M4 Keçiören metro hattı veya ilçe otobüs hatları kullanılarak merkezi noktalara rahatça ulaşılabilir.",
+    "kulturel_ipucu": "İlçenin geçmişteki bağ kültürünü yansıtan meyve ağaçlarını ve tarihi bağ evleri dokusunu vadiler boyunca gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Estergon Türk Kültür Merkezi",
+    "Keçiören Teleferik",
+    "Ihlamur Vadisi Keçiören"
+  ]
+}

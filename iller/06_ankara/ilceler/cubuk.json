@@ -1,0 +1,52 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Çubuk",
+  "ilce_slug": "cubuk",
+  "ilce_qid": "Q49110497",
+  "spot": "Başkentin kuzeyinde volkanik gölü, tarihi savaşa tanıklık eden ovası ve coğrafi işaretli turşusuyla öne çıkan geleneksel bir yerleşim.",
+  "genel_bakis": "Çubuk, İç Anadolu Bölgesi'nin kuzey kesiminde, Ankara kent merkezine yaklaşık kırk kilometre mesafede yer alır. İlçe, geniş tarım arazilerinin ve engebeli platoların yanı sıra çam ormanlarıyla kaplı dağlık alanlara sahiptir. Tarihte Osmanlı Devleti ile Timur İmparatorluğu arasındaki kırılma anlarından biri sayılan 1402 Ankara Savaşı'nın cereyan ettiği Çubuk Ovası, bölgenin geçmişindeki en belirgin izleri taşır. Verimli toprakları ve su kaynakları sayesinde tarih boyunca tarımsal üretimin canlı kaldığı bir vadi konumundadır.\n\nİlçe coğrafyasının en dikkat çekici doğal varlığı, volkanik bir krater gölü olan Karagöl ve çevresindeki orman dokusudur. Çubuk Baraj havzası ve plato alanları, başkent çevresinde doğa yürüyüşü ve açık hava rekreasyonu için tercih edilen rotalar sunar. Geleneksel tarım ürünlerinin işlenmesine dayanan mutfak kültürü, özellikle Çubuk turşusu ve yerel vişne üretimiyle tescillenmiş zengin bir gastronomik kimlik barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çubuk Karagöl Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Işık Dağı eteklerinde yer alan volkanik set gölü, etrafını saran çam ve meşe ağaçlarıyla yürüyüş yollarına ve seyir noktalarına ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Çubuk Karagöl",
+      "wikidata_qid": "Q20472408"
+    },
+    {
+      "ad": "Çubuk-1 Barajı Tarihi Alanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Cumhuriyet döneminin ilk beton barajı olarak inşa edilen yapı, çevresindeki ağaçlık vadiler ve su yapılarıyla mimarlık tarihi açısından önem taşır.",
+      "gorsel_arama_terimi": "Çubuk 1 Dam",
+      "wikidata_qid": "Q12813083"
+    },
+    {
+      "ad": "Çubuk Şehir Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Geleneksel mimarideki restore edilmiş tarihi konakta yer alan müze, 1402 Ankara Savaşı'na dair panolar ile yöresel tarım ve ev eşyalarını sergiler.",
+      "gorsel_arama_terimi": "Çubuk Şehir Müzesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çubuk Turşusu",
+      "aciklama": "Coğrafi işaret tescilli olan bu turşu, ilçede yetiştirilen özel salatalıkların doğal kaynak suyu, defne yaprağı ve sarımsak ile fermente edilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Çubuk Vişnesi",
+      "aciklama": "Bölgenin iklim koşullarında yetişen yüksek aromalı vişneler, taze tüketimin yanı sıra marmelat ve kurutulmuş meyve üretiminde değerlendirilir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Mayıs ve ekim ayları arasındaki dönem, doğa gezileri ve göl çevresi etkinlikleri için elverişli hava koşulları sağlar.",
+    "ulasim_notu": "Ankara şehir merkezinden D140 ve Protokol Yolu aksı üzerinden kara yoluyla veya toplu taşıma hatlarıyla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçenin köylerinde ve merkez pazarında mevsimlik olarak satılan ev yapımı salamuralar ve sebze konserveleri yerel üretimi yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Çubuk Karagöl Tabiat Parkı",
+    "Çubuk-1 Barajı",
+    "Çubuk Ovası Ankara"
+  ]
+}

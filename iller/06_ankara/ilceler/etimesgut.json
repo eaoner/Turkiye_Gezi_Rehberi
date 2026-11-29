@@ -1,0 +1,51 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Etimesgut",
+  "ilce_slug": "etimesgut",
+  "ilce_qid": "Q1029159",
+  "spot": "Başkentin batı koridorunda yer alan Etimesgut, Cumhuriyet dönemi yerleşim planlamasının izlerini taşıyan müzeleri, yeşil alanları ve havacılık mirasıyla öne çıkar.",
+  "genel_bakis": "Etimesgut, Ankara'nın batı kesiminde tarihsel süreçte önemli bir konaklama ve iskân noktası olarak gelişmiştir. Mustafa Kemal Atatürk'ün öncülüğünde örnek bir nahiye ve örnek köy projesi olarak yeniden kurgulanan ilçe, başkentin planlı şehircilik hafızasını bünyesinde barındırır. Coğrafi olarak Ankara Çayı vadisinde kurulu olan yerleşim, demiryolu hattının ilçeden geçmesiyle birlikte Cumhuriyetin ilk yıllarından itibaren stratejik bir lojistik ve savunma merkezi haline gelmiştir.\n\nGünümüzde Etimesgut, çağdaş yaşam alanlarının yanı sıra havacılık ve askeri tarih koleksiyonlarına ev sahipliği yapan müzeleriyle kültürel bir çekim noktası niteliğindedir. Etimesgut Askeri Havalimanı çevresinde şekillenen sivil ve askeri havacılık mirası, Türk havacılık tarihinin önemli safhalarına tanıklık etmiştir. İlçedeki rekreasyon sahaları, Göksu Parkı gibi geniş gölet alanları ve tematik anıt parklar, kent içinde ferah gezi rotaları sunmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ankara Hava Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Hava Kuvvetleri Komutanlığı bünyesinde açık ve kapalı sergi alanlarıyla hizmet veren müzede, Türk havacılık tarihinde kullanılan tarihi uçaklar, jetler, mühimmatlar ve üniformalar sergilenir.",
+      "gorsel_arama_terimi": "Ankara Hava Müzesi Etimesgut",
+      "wikidata_qid": "Q6073121"
+    },
+    {
+      "ad": "Göksu Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eski Susuz Göleti üzerine kurulan geniş yeşil alan; yürüyüş yolları, kıyı iskeleleri ve su kuşlarını barındıran yapısıyla kentsel açık hava dinlenme noktalarından biridir.",
+      "gorsel_arama_terimi": "Göksu Parkı Eryaman",
+      "wikidata_qid": "Q6081541"
+    },
+    {
+      "ad": "Türk Tarih Müzesi ve Parkı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Geniş bir açık hava alanına yayılan komplekste, Türk tarihinin farklı dönemlerini temsil eden devlet kurucuları, komutanlar ve düşünürlerin anıtsal heykelleri ile tarihi olayları tasvir eden panolar yer alır.",
+      "gorsel_arama_terimi": "Türk Tarih Müzesi Etimesgut",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ankara Tavası",
+      "aciklama": "Kuzu eti ve arpa şehriyenin et suyuyla fırınlanmasıyla hazırlanan, başkentin geleneksel tescilli fırın yemeğidir."
+    },
+    {
+      "ad": "Öllüğün Körü",
+      "aciklama": "Kıyma ve eriştenin tepside pişirilip üzerine tereyağı ve ceviz ilave edilmesiyle sunulan köklü bir Ankara lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, açık hava müzeleri ve park yürüyüşleri için uygun hava şartları sunar.",
+    "ulasim_notu": "Başkentray banliyö tren hattı ve Eryaman YHT Garı sayesinde il merkezinden ve şehirlerarası hatlardan kolayca ulaşılır.",
+    "kulturel_ipucu": "Eski demiryolu istasyonu ve çevresi, erken Cumhuriyet dönemi örnek nahiye mimarisinin izlerini incelemek için uygundur."
+  },
+  "gorsel_arama_terimleri": [
+    "Ankara Hava Müzesi Etimesgut",
+    "Göksu Parkı Eryaman"
+  ]
+}

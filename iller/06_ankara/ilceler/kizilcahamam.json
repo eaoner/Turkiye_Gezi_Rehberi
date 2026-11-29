@@ -1,0 +1,63 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Kızılcahamam",
+  "ilce_slug": "kizilcahamam",
+  "ilce_qid": "Q1020663",
+  "spot": "Çam ormanları, zengin termal kaynakları ve Soğuksu Millî Parkı'nın biyoçeşitliliğiyle öne çıkan Kızılcahamam, İç Anadolu ile Karadeniz geçiş kuşağında önemli bir doğa rotasıdır.",
+  "genel_bakis": "Kızılcahamam, İç Anadolu Bölgesi'nin kuzeybatısında, volkanik arazi yapısı ve gür iğne yapraklı orman örtüsüyle çevrili dağlık bir coğrafyada konumlanır. Antik Roma ve Selçuklu dönemlerinden bu yana bilinen zengin mineralli jeotermal kaynakları, bölgenin tarih boyunca önemli bir dinlenme ve şifa merkezi olarak gelişmesini sağlamıştır. Engebeli topoğrafyası ve koruma altındaki ekosistemi, ilçeyi başkentin gürültüsünden uzaklaşmak isteyenler için doğal bir sığınak haline getirir.\n\nİlçenin simgesi olan Soğuksu Millî Parkı; karaçam, sarıçam ve meşe türlerinin yanı sıra nesli tehlike altındaki kara akbaba popülasyonuna ev sahipliği yapar. Fosil ağaç alanları ve bazalt sütunları gibi jeolojik miras unsurları, doğa yürüyüşü ve açık hava gözlemleri için uygun parkurlar sunar. Tarihî hamam kültürü, yerel pazar geleneği ve yayla yerleşimleriyle Kızılcahamam, doğa ile kültürel sürekliliğin iç içe geçtiği köklü bir yerleşimdir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Soğuksu Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Karaçam ve sarıçam ormanlarıyla kaplı olan millî park, kara akbaba gibi nadir yırtıcı kuş türlerinin koruma alanıdır. Zengin yürüyüş parkurları ve temiz hava koridorları barındırır.",
+      "gorsel_arama_terimi": "Soguksu Milli Parki Kizilcahamam",
+      "wikidata_qid": "Q3671239"
+    },
+    {
+      "ad": "Kızılcahamam Jeoparkı ve Taşlaşmış Ağaç Fosilleri",
+      "kategori": "Doğal Alan",
+      "aciklama": "Milyonlarca yıllık volkanik hareketler sonucu silisleşerek günümüze ulaşan fosil ağaç gövdeleri ve bazalt sütunları, bölgenin jeolojik geçmişine ışık tutar.",
+      "gorsel_arama_terimi": "Kizilcahamam taslasmıs agac fosil",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kırmızı Ebe Türbesi ve Taşlıca Köyü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu döneminde Türkmen dervişi Kırmızı Ebe ve oğlu Oruç Gazi'nin hatırasını yaşatan türbe ve taş mimarili köy dokusu, ilçenin inanç tarihini yansıtır.",
+      "gorsel_arama_terimi": "Kirmizi Ebe Turbesi Taslica",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Alicin Kanyonu ve Manastır Kalıntısı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sarp vadi yamaçlarına oyulmuş erken dönem kaya yerleşimi ve savunma amaçlı yapılar, Trabzon Sümela Manastırı'na benzer konumuyla dikkat çeken bir arkeolojik alandır.",
+      "gorsel_arama_terimi": "Alicin Kanyonu Manastir Kizilcahamam",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kızılcahamam Bazlaması",
+      "aciklama": "Geleneksel sac ocaklarında pişirilen, kalın ve kabarık yapısıyla bilinen ekşi mayalı yöresel ekmektir."
+    },
+    {
+      "ad": "Kızılcahamam Çam Balı",
+      "aciklama": "İlçeyi çevreleyen yoğun çam ormanlarında geleneksel arıcılık yöntemleriyle üretilen, reçineli aromaya sahip koyu renkli doğal baldır."
+    },
+    {
+      "ad": "Kül Çöreği",
+      "aciklama": "Meşe odununun köz ve külünde yavaşça pişirilen, sert kabuklu ve doyurucu geleneksel bir köy çöreğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri için mayıs-ekim ayları, termal kaplıca deneyimi ve orman içi kış manzaraları için ise kış ayları uygundur.",
+    "ulasim_notu": "Ankara-İstanbul (D750) kara yolu üzerinde yer alır. Başkent merkezinden hareket eden minibüsler ve özel araçla yaklaşık bir saatte ulaşılır.",
+    "kulturel_ipucu": "İlçe merkezindeki kaplıca hamamları geleneksel su kültürünü sürdürür; yöre pazarında satılan ev yapımı bazlama ve yayla ürünleri ilgi görür."
+  },
+  "gorsel_arama_terimleri": [
+    "Soguksu Milli Parki Kizilcahamam",
+    "Alicin Kanyonu Kizilcahamam",
+    "Kizilcahamam orman"
+  ]
+}

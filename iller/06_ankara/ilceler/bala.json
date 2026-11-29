@@ -1,0 +1,55 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Balâ",
+  "ilce_slug": "bala",
+  "ilce_qid": "Q264105",
+  "spot": "İç Anadolu bozkırının ortasında relikt karaçam ormanları ve Kızılırmak kıyısındaki dingin baraj gölüyle öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Balâ, Ankara il merkezinin güneydoğusunda, İç Anadolu bozkırının dalgalı platoları ile Kızılırmak havzasının kesişim noktasında yer alır. Köklü geçmişi antik çağlara kadar uzanan ilçe, Osmanlı döneminde stratejik bir göç ve iskan merkezi hüviyeti kazanmıştır. Doğu sınırını çizen Kızılırmak yatağı ile batıya doğru yükselen dağlık kütleler arasında geniş tarım arazilerine ev sahipliği yapar. Karasal iklimin belirleyici olduğu bu coğrafya, yüzyıllar boyunca yarı kurak plato şartlarına uyum sağlamış özgün bir kırsal yaşam kültürünü muhafaza etmiştir.\n\nİlçe coğrafyasının en dikkat çekici özelliği, İç Anadolu'nun genel bozkır örtüsü içerisinde adeta bir doğa sığınağı oluşturan relikt orman dokusudur. Tarihsel süreçte önemli ticaret yollarının ve nehir geçitlerinin kontrol edildiği bölge, günümüzde sakin doğa yürüyüşü rotaları ve su sporları imkanlarıyla öne çıkar. Geleneksel mimarisinde taş ve kerpiç dokuyu barındıran kırsal mahalleleri, geniş mera alanları ve zengin küçükbaş hayvancılık mirasıyla Balâ, Ankara'nın başkent kimliğinin hemen yanı başında geleneksel taşra dokusunu korumaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Beynam Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bozkırın ortasında doğal sit alanı statüsüyle korunan karaçam ve meşe topluluklarından oluşan relikt orman sahasıdır. Doğa yürüyüşü ve açık hava aktiviteleri için elverişli patikalar sunar.",
+      "gorsel_arama_terimi": "Beynam Atatürk Ormanı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kesikköprü Barajı ve Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak üzerine kurulu baraj gölü, temiz su yapısıyla kıyı dinlenmesi, olta balıkçılığı ve su sporları faaliyetleri için uygun bir açık alan ekosistemidir.",
+      "gorsel_arama_terimi": "Kesikköprü Barajı",
+      "wikidata_qid": "Q1089366"
+    },
+    {
+      "ad": "Beynam Atatürk Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Millî Mücadele yıllarında Ankara'ya intikal sürecinde Mustafa Kemal Paşa'nın konakladığı, dönemin yöresel sivil mimari çizgilerini taşıyan anı mekanıdır.",
+      "gorsel_arama_terimi": "Beynam Atatürk Evi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Balâ Tavası",
+      "aciklama": "Yöreye özgü kuzu eti, sarımsak, domates, biber ve kuyruk yağının geniş tepside fırında ağır ağır pişirilmesiyle hazırlanan geleneksel et yemeği."
+    },
+    {
+      "ad": "Balâ Höşmerimi",
+      "aciklama": "Taze peynir veya kaymağın un ile tereyağında kavrulup ardından şerbetle buluşturulmasıyla yapılan hafif kıvamlı yöresel tatlı."
+    },
+    {
+      "ad": "Balâ Tandır Ekmeği",
+      "aciklama": "Toprak tandır duvarlarına yapıştırılarak odun ateşinde pişirilen, mayalı hamurdan yapılan uzun süre taze kalan geleneksel köy ekmeği."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları; bozkır sıcağının hafiflediği ve orman dokusunun canlı olduğu eylül ile ekim dönemleri geziler için uygundur.",
+    "ulasim_notu": "Ankara şehir merkezine yaklaşık yetmiş kilometre mesafede bulunan ilçeye Konya ve Kırşehir karayolu bağlantıları üzerinden karayoluyla ulaşılır.",
+    "kulturel_ipucu": "İlçe merkezinde haftalık kurulan üretici pazarlarında çevre köylerden getirilen doğal buğday unları, ev yapımı tarhana ve kurutulmuş ürünler temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Beynam Atatürk Ormanı",
+    "Kesikköprü Barajı"
+  ]
+}

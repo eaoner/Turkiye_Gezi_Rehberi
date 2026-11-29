@@ -1,0 +1,64 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Haymana",
+  "ilce_slug": "haymana",
+  "ilce_qid": "Q49104083",
+  "spot": "İç Anadolu bozkırının kadim şifalı sularına ev sahipliği yapan Haymana, Sakarya Meydan Muharebesi'nin kilit savunma hatlarını barındıran zengin bir tarihe sahiptir.",
+  "genel_bakis": "Ankara'nın güneyinde geniş bozkır platoları üzerinde uzanan Haymana, antik çağlardan bu yana şifalı jeotermal sularıyla öne çıkan köklü bir yerleşim merkezidir. Hitit, Frig ve Roma dönemlerinden itibaren kullanılan kaplıcaları, ilçenin kimliğini ve yaşam kültürünü yüzyıllar boyunca şekillendirmiştir. Volkanik kökenli mineralli kaynak suları, bölgeyi tarih boyunca bir dinlenme ve tedavi odağı haline getirmiştir.\n\nİlçe aynı zamanda Millî Mücadele yıllarında bağımsızlık mücadelesinin en çetin safhalarından biri olan Sakarya Meydan Muharebesi'nin cereyan ettiği Mangal Dağı ve çevresindeki savunma mevzilerine ev sahipliği yapar. Düzlük platolar, tepeler ve derin vadilerle çevrili olan Haymana coğrafyası, hem termal kaynak mirasını hem de bağımsızlık tarihinin anıtsal izlerini bünyesinde barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Mangal Dağı Şehitliği ve Tarihî Alanı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sakarya Meydan Muharebesi'nin en kritik savunma ve taarruz hatlarından birini oluşturan Mangal Dağı eteklerinde yer alır. Muharebede can veren askerlerin anısına düzenlenen anıt ve şehitlik, geniş bozkır manzarasına karşı dönemin askerî izlerini yaşatır.",
+      "gorsel_arama_terimi": "Haymana Mangal Dağı Şehitliği",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Haymana Tarihî Kaplıcaları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma döneminden beri kesintisiz kullanılan ve zengin mineral yapısıyla bilinen jeotermal su kaynaklarıdır. Tarihî hamam kültürü ve modern termal tesislerle ilçe merkezinin kimliğini oluşturur.",
+      "gorsel_arama_terimi": "Haymana kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gavurkale Kaya Kabartmaları",
+      "kategori": "Antik Kent",
+      "aciklama": "Haymana sınırına yakın Dereköy mevkiinde bulunan Hitit kaya anıtıdır. Dik kireçtaşı kayalıklar üzerine işlenmiş kabartmalarda iki Hitit tanrısı ve bir hükümdar tasviri yer almakta olup Frig ve Roma dönemlerinde de kullanılmıştır.",
+      "gorsel_arama_terimi": "Gavurkale Hitit kaya kabartması",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çaldağ Tepesi ve Seyir Alanı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Sakarya Muharebesi sırasında son savunma hatlarından biri kabul edilen stratejik tepe, Haymana platosunun panoramik manzarasını sunan önemli bir gözlem ve anma noktasıdır.",
+      "gorsel_arama_terimi": "Haymana Çaldağ",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Haymana Cimici",
+      "aciklama": "Yufka ekmeği, tereyağı ve çökelek peynirinin harmanlanmasıyla hazırlanan, özellikle kırsal kesimde kahvaltılarda sıkça tüketilen geleneksel bir unlu yemektir."
+    },
+    {
+      "ad": "Haymana Peynirli Pidesi",
+      "aciklama": "Yöreye özgü tuzlu peynir ve taze tereyağı ile taş fırınlarda odun ateşinde pişirilen gevrek hamurlu meşhur pide."
+    },
+    {
+      "ad": "Bozkır Arabaşı Çorbası",
+      "aciklama": "Tavuk veya hindi eti suyu ile hazırlanan acılı sıcak çorbanın, özel pişirilmiş soğuk un hamuruyla çiğnenmeden yutulduğu kış aylarının geleneksel lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Termal suların keyfini çıkarmak için sonbahar ve kış ayları, tarihî alanları ve açık hava mevzilerini gezmek için ilkbahar ile serin yaz günleri uygundur.",
+    "ulasim_notu": "Ankara kent merkezine yaklaşık yetmiş beş kilometre mesafede yer alan ilçeye Gölbaşı güzergâhı üzerinden karayoluyla düzenli otobüs ve özel araçla rahatlıkla ulaşılabilir.",
+    "kulturel_ipucu": "İlçeyi gezerken açık hava anıtları ve şehitlik mevkileri ile merkezdeki termal su kültürünü bir arada değerlendirmek yerel mirası kavramayı kolaylaştırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Haymana kaplıcaları",
+    "Mangal Dağı Şehitliği",
+    "Gavurkale",
+    "Haymana Ankara"
+  ]
+}

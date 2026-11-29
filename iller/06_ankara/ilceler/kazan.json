@@ -1,0 +1,52 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Kazan",
+  "ilce_slug": "kazan",
+  "ilce_qid": "Q2318164",
+  "spot": "Ova Çayı vadisinde kurulu, zengin tarımsal üretimi, tarihi köprüleri ve termal kaynaklarıyla öne çıkan Ankara'nın kuzeybatı kapısı.",
+  "genel_bakis": "Ankara'nın kuzeybatısında, Akıncı Ovası ve Ova Çayı havzası boyunca uzanan ilçe, başkentin kadim tarım ve yerleşim alanlarından biridir. Tarih boyunca verimli toprakları sayesinde Hitit, Roma, Bizans ve Selçuklu medeniyetlerine ev sahipliği yapmış; Ankara Savaşı gibi kritik tarihi kavşakların lojistik güzergâhında yer almıştır. Coğrafi konumu itibarıyla Karadeniz geçiş kuşağının eşiğinde yer alan ilçe, düzlük tarım arazilerini çevreleyen tepeleri ve ormanlık yükseltileriyle tipik İç Anadolu kırsal dokusunu yansıtır.\n\nGünümüzde geleneksel ova kültürüyle modern üretimi bir arada yaşatan bölge, doğa ve tarih meraklıları için sakin duraklar sunar. Tarihi İpek Yolu üzerinde konumlanan taş köprüler, kırsal mahallelerde korunan anıtsal camiler ve şifalı yer altı su kaynakları ilçenin kültürel zenginliğini oluşturur. Kavun tarımı ve arıcılık başta olmak üzere yerel üretimin canlı tutulduğu ilçe, başkent merkezine yakınlığıyla da günübirlik kültürel geziler için elverişli bir güzergâhtır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Akköprü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ova Çayı üzerinde yer alan ve Selçuklu ile erken Osmanlı mimari özelliklerini barındıran taş kemerli köprü, dönemin kervan ve ticaret yollarının önemli geçiş noktalarındandır.",
+      "gorsel_arama_terimi": "Kahramankazan tarihi tas kopru",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kumpınar Göleti",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede bulunan gölet, çevresindeki ağaçlık alanlar ve kuş popülasyonuyla doğa yürüyüşü ve dinlenme için tercih edilen sakin bir sulak alandır.",
+      "gorsel_arama_terimi": "Kumpinar Goleti Kahramankazan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Fethiye Köyü Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel ahşap bindirme tavan işçiliği ve taş duvar mimarisiyle inşa edilmiş tarihi köy camisi, bölgenin kırsal mimari mirasını günümüze taşır.",
+      "gorsel_arama_terimi": "Fethiye Camii Kahramankazan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kazan Kavunu",
+      "aciklama": "Akıncı Ovası'nın alüvyonlu topraklarında susuz yetiştirilen, ince kabuğu, kendine has kokusu ve yoğun tatlılığıyla tescilli aromatik kavun türü."
+    },
+    {
+      "ad": "Kazan Kavurması",
+      "aciklama": "Bölge meralarında yetiştirilen dana etinin kendi yağı ve tuzuyla geleneksel bakır kazanlarda ağır ateşte pişirilmesiyle hazırlanan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları yeşil ova peyzajı ve yürüyüş rotaları, sonbahar başı ise meşhur kavun hasadını görmek için en uygun dönemdir.",
+    "ulasim_notu": "Ankara-İstanbul (D-750) kara yolu üzerinde yer alan ilçeye Ankara şehirlerarası terminalinden ve merkezden kalkan toplu taşıma hatlarıyla kolayca ulaşılır.",
+    "kulturel_ipucu": "Kırsal mahallelerde üretilen yayla balları ve kurutulmuş tarım ürünleri geleneksel köy pazarlarından doğrudan incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kahramankazan Akıncı Ovası",
+    "Kahramankazan Kumpınar Göleti",
+    "Kahramankazan kırsal manzara"
+  ]
+}

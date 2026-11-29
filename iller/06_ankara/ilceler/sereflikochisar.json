@@ -1,0 +1,59 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Şereflikoçhisar",
+  "ilce_slug": "sereflikochisar",
+  "ilce_qid": "Q49110627",
+  "spot": "İç Anadolu bozkırının güney ucunda yer alan Şereflikoçhisar, Tuz Gölü'nün geniş beyazlığı ve köklü Selçuklu mirasıyla öne çıkar.",
+  "genel_bakis": "Ankara'nın güneydoğusunda, Konya Kapalı Havzası ile İç Anadolu bozkırının kesiştiği alanda kurulan Şereflikoçhisar, tarih boyunca doğu-batı ve kuzey-güney ticaret yollarının önemli duraklarından biri olmuştur. İlçe coğrafyasının batısını bütünüyle kaplayan Tuz Gölü, bölgenin iklimsel ve ekonomik yapısını şekillendiren temel doğal unsurdur. Hitit, Roma ve Bizans dönemlerinde yerleşim gören ilçe toprakları, Selçuklu ve Osmanlı çağlarında kervan yollarının güvenliğini sağlayan stratejik bir konaklama merkezine dönüşmüştür.\n\nİlçe merkezinde ve kırsal mahallelerde Selçuklu taş işçiliğinin izlerini taşıyan anıtsal yapılar dikkat çeker. Geniş tarım arazileri, tuz üretim havzaları ve bozkır ekosisteminin tipik bitki örtüsüyle çevrili olan ilçe, göl kıyısındaki gün batımı manzaraları ve geleneksel İç Anadolu mutfak kültürüyle dingin bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tuz Gölü Kıyı Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Türkiye'nin ikinci büyük gölü olan Tuz Gölü'nün ilçe sınırlarında uzanan doğu kıyısı, yaz aylarında buharlaşan suların ardından oluşan parlak tuz tabakasıyla dikkat çeker. Göl, aynı zamanda göçmen kuşların mola verdiği önemli bir sulak alan ekosistemidir.",
+      "gorsel_arama_terimi": "Tuz Golu Sereflikochisar",
+      "wikidata_qid": "Q156789"
+    },
+    {
+      "ad": "Alaaddin Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde bulunan ve Selçuklu Sultanı I. Alâeddin Keykubad devrinde inşa edildiği kabul edilen cami, kesme taş mimarisi, ahşap tavan işçiliği ve sade mihrabıyla dönemin İç Anadolu taş yapım geleneğini yansıtır.",
+      "gorsel_arama_terimi": "Sereflikochisar Alaaddin Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Koçhisar Kalesi Kalıntıları",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçeye adını veren kalenin tepe üzerindeki kalıntıları, bozkır ovasına hâkim konumuyla tarihi savunma ve gözetleme işlevini sergiler. Çevresinden ilçe merkezi ve göl havzası panoramik olarak izlenebilir.",
+      "gorsel_arama_terimi": "Sereflikochisar Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hirfanlı Baraj Gölü Kıyıları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılırmak üzerinde kurulu barajın ilçe sınırlarına uzanan kıyı şeridi, geniş su yüzeyi, tatlı su balıkçılığı alanları ve bozkır ortasında oluşturduğu vaha niteliğindeki dinlenme noktalarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Hirfanli Baraji",
+      "wikidata_qid": "Q836372"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şereflikoçhisar Tahinli Pidesi",
+      "aciklama": "Geleneksel taş fırınlarda odun ateşinde pişirilen, yoğun tahin harcı ve mayalı ince hamurun birleşimiyle hazırlanan yöreye özgü tatlı hamur işi."
+    },
+    {
+      "ad": "Bozkır Arabaşı Çorbası",
+      "aciklama": "Tavuk eti ve acı biberle kaynatılan sıcak çorba ile soğuk olarak tüketilen özel kıvamlı hamurun birlikte sunulduğu kış aşı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tuz Gölü yüzeyinde yürümek ve açık hava alanlarını rahatça gezmek için ilkbahar sonu ve sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "Ankara-Aksaray (D750) kara yolu üzerinde bulunan ilçeye Ankara merkezinden düzenli otobüs seferleriyle ulaşım sağlanır.",
+    "kulturel_ipucu": "Tuz Gölü kıyısında yürüyüş yaparken tuz kristallerinin sert yapısına uygun tabanlı ayakkabı tercih edilmesi önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Tuz Golu Sereflikochisar",
+    "Sereflikochisar Alaaddin Camii",
+    "Hirfanli Baraji"
+  ]
+}

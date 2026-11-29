@@ -1,0 +1,71 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Altındağ",
+  "ilce_slug": "altindag",
+  "ilce_qid": "Q682981",
+  "spot": "Ankara Kalesi'nden Roma Hamamı'na ve Cumhuriyet'in ilk meclis binalarına uzanan köklü geçmişiyle başkentin tarihi omurgasını oluşturan kültür merkezi.",
+  "genel_bakis": "Altındağ, Ankara'nın binlerce yıllık geçmişini ve katmanlı kentsel mirasını bünyesinde barındıran en eski yerleşim alanıdır. Hitit, Frig, Roma, Bizans, Selçuklu ve Osmanlı dönemlerine ait izlerin iç içe geçtiği ilçe, başkentin kuruluş öyküsüne tanıklık eden tarihi bir merkez hüviyetindedir. Bölgenin yüksek tepe noktasına konumlanan kale ve etrafında şekillenen geleneksel mahalle dokusu, Ankara'nın kadim köklerini günümüze taşır.\n\nCumhuriyet döneminde Türkiye Büyük Millet Meclisi'nin ilk oturumlarına ev sahipliği yapan Altındağ, modern ulus devletin inşa sürecinde merkezi bir rol oynamıştır. Ulus meydanı ve çevresinde yükselen anıtsal kamu yapıları, müzeler, ibadethaneler ve hanlar, ziyaretçilere zengin bir açık hava müzesi niteliğinde deneyim sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ankara Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Galatlar döneminden itibaren varlığı bilinen, Roma, Bizans ve Selçuklu onarımlarıyla güçlendirilen kale; surları, tarihi saat kulesi ve başkente hâkim tepesiyle şehrin simgesel savunma yapısıdır.",
+      "gorsel_arama_terimi": "Ankara Kalesi",
+      "wikidata_qid": "Q2850361"
+    },
+    {
+      "ad": "Anadolu Medeniyetleri Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Tarihi Mahmut Paşa Bedesteni ve Kurşunlu Han binalarında yer alan müze, Paleolitik çağdan itibaren Anadolu topraklarında gelişen uygarlıkların eşsiz arkeolojik eserlerini sergiler.",
+      "gorsel_arama_terimi": "Anadolu Medeniyetleri Müzesi",
+      "wikidata_qid": "Q484439"
+    },
+    {
+      "ad": "Augustus Tapınağı ve Hacı Bayram Veli Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma İmparatoru Augustus adına inşa edilen ve duvarlarında Monumentum Ancyranum yazıtını barındıran tapınak ile bitişiğindeki 15. yüzyıl Selçuklu-Osmanlı ahşap tavan işçiliğine sahip cami aynı alanda bulunur.",
+      "gorsel_arama_terimi": "Hacı Bayram Veli Camii Augustus Tapınağı",
+      "wikidata_qid": "Q770020"
+    },
+    {
+      "ad": "I. TBMM Binası (Kurtuluş Savaşı Müzesi)",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "1920 yılında açılan ve Milli Mücadele'nin sevk ve idare edildiği ilk meclis binası, Birinci Ulusal Mimarlık Akımı özellikleri taşıyan taş kemerli mimarisi ve döneme ait toplantı salonuyla korunmaktadır.",
+      "gorsel_arama_terimi": "Kurtuluş Savaşı Müzesi Ankara",
+      "wikidata_qid": "Q6078696"
+    },
+    {
+      "ad": "Roma Hamamı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "3. yüzyılda İmparator Caracalla döneminde Sağlık Tanrısı Asklepios adına inşa edilen açık hava ören yeri; palaestra, caldarium ve sütunlu yollarıyla antik Ancyra kentinin anıtsal kalıntılarını sunar.",
+      "gorsel_arama_terimi": "Ankara Roma Hamamı",
+      "wikidata_qid": "Q850311"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ankara Tavası",
+      "aciklama": "Kemikli kuzu eti ve arpa şehriyenin fırında et suyu ve tereyağı eşliğinde demlenerek pişirilmesiyle hazırlanan geleneksel bir fırın yemeğidir."
+    },
+    {
+      "ad": "Öllüğün Körü",
+      "aciklama": "Haşlanmış eriştenin tereyağında kavrulmuş kıyma ile harmanlanması ve üzerine süzme yoğurt ilave edilmesiyle sunulan köklü bir Ankara yemeğidir."
+    },
+    {
+      "ad": "Ankara Simidi",
+      "aciklama": "Yoğun dut pekmezine batırıldıktan sonra bol susamla kaplanıp taş fırında gevrek kıvamda pişirilen koyu renkli simittir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava arkeolojik alanlarını ve kale çevresindeki sokakları ılıman hava koşullarında yürüyerek keşfetmek için en elverişli dönemdir.",
+    "ulasim_notu": "İlçe merkezine metro ve otobüs hatlarıyla kolayca ulaşılabilir; Ulus, Bentderesi ve Kaleiçi bölgeleri arasındaki mesafeler yürüme mesafesindedir.",
+    "kulturel_ipucu": "Ankara Kalesi sur içi bölgesinde yer alan geleneksel Ankara evleri, ahşap oymacılığı ve antikacılık kültürünün yaşatıldığı yerel atölyelere ev sahipliği yapar."
+  },
+  "gorsel_arama_terimleri": [
+    "Ankara Kalesi",
+    "Anadolu Medeniyetleri Müzesi",
+    "Hacı Bayram Veli Camii",
+    "Kurtuluş Savaşı Müzesi Ankara"
+  ]
+}

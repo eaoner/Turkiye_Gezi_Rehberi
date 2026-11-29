@@ -1,0 +1,51 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Sincan",
+  "ilce_slug": "sincan",
+  "ilce_qid": "Q1020659",
+  "spot": "Ankara Çayı havzasındaki geniş vadisi, Selçuklu mirası tarihi yapıları ve rekreasyon alanlarıyla öne çıkan Sincan, başkentin batı kapısıdır.",
+  "genel_bakis": "Ankara'nın batı koridorunda yer alan Sincan, tarihsel süreçte İpek Yolu güzergâhında bulunan önemli bir menzil ve yerleşim merkezidir. Bölgedeki köklü geçmiş; antik çağlardan Roma dönemine, Selçuklulardan Osmanlı idaresine uzanan zengin bir mirasın izlerini barındırır. Ankara Çayı vadisinde kurulu ilçe, geleneksel bağ ve tarım kültürünün harmanlandığı geniş bir coğrafyayı kapsar.\n\nİlçe genelinde yer alan köklü köylerde Selçuklu dönemi ahşap işçiliğini yansıtan tarihi camiler ve Osmanlı devrine ait taş yapılar kültürel dokuyu zenginleştirir. Ayrıca akarsu yatakları etrafında oluşturulan geniş ölçekli rekreasyon alanları ve doğa koruma projeleri, bölgeyi sakin rotalar arayanlar için dikkat çeken bir dinlenme noktasına dönüştürmüştür.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Zir Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ankara Çayı kollarının oluşturduğu derin boğazda yer alan vadi, tarihi köprü kalıntıları, dik yamaçları ve zengin söğüt ve kavak bitki örtüsüyle doğal bir yürüyüş güzergâhıdır.",
+      "gorsel_arama_terimi": "Zir Vadisi Ankara",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Harikalar Diyarı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geniş yapay göletleri, peyzaj düzenlemeleri, açık hava heykelleri ve yeşil alanlarıyla geniş bir araziye yayılan rekreasyon sahasıdır.",
+      "gorsel_arama_terimi": "Harikalar Diyarı Sincan",
+      "wikidata_qid": "Q7991957"
+    },
+    {
+      "ad": "Yenikent Tarihi Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel Ankara taş mimarisini ve ahşap tavan işçiliğini sergileyen yapı, taş duvarları ve yöresel üslubuyla bölgenin ibadet mirasını yansıtır.",
+      "gorsel_arama_terimi": "Sincan Yenikent Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ankara Tavası",
+      "aciklama": "Kuzu eti ve arpa şehriyenin fırında et suyu eşliğinde demlendirilerek pişirildiği yöreye özgü geleneksel tencere yemeğidir."
+    },
+    {
+      "ad": "Öllüğün Körü",
+      "aciklama": "Kıyma ve eriştenin tepside tereyağıyla kavrulup fırınlanmasıyla hazırlanan köklü bir Ankara lezzetidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları vadide doğa gezileri ve açık hava yürüyüşleri için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "Ankara merkezinden banliyö treni hattı veya metro bağlantısıyla ilçeye doğrudan ve düzenli ulaşım sağlanabilmektedir.",
+    "kulturel_ipucu": "İlçenin köylerinde yerel el yapımı kuskus ve erişte hazırlıkları sonbahar aylarında geleneksel yöntemlerle sürdürülür."
+  },
+  "gorsel_arama_terimleri": [
+    "Harikalar Diyarı Sincan",
+    "Zir Vadisi Sincan"
+  ]
+}

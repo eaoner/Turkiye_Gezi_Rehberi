@@ -1,0 +1,60 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Çamlıdere",
+  "ilce_slug": "camlidere",
+  "ilce_qid": "Q49110402",
+  "spot": "Çam ormanlarıyla çevrili yaylaları, termal kaynakları ve Şeyh Ali Semerkandi türbesiyle tanınan Çamlıdere, Ankara'nın kuzeybatısında yer alır.",
+  "genel_bakis": "Ankara'nın kuzeybatısında İç Anadolu ile Batı Karadeniz geçiş kuşağında konumlanan Çamlıdere, zengin çam ormanları, yüksek yaylaları ve engebeli arazi yapısıyla dikkat çeker. İlçe coğrafyasının büyük bölümünü kaplayan orman dokusu, başkentin önemli su toplama havzalarından biri olan Çamlıdere Baraj Gölü ile bütünleşir. Tarih boyunca kırsal üretim biçimini koruyan yerleşim, doğal peyzajı ve sakin kırsal yaşamıyla öne çıkar.\n\nİlçenin kültürel kimliğinde Anadolu tasavvuf geleneğinin önemli temsilcilerinden Şeyh Ali Semerkandi'nin manevi mirası merkezi bir yer tutar. Yöredeki geleneksel ahşap dokulu köy evleri, yayla kültürü ve müzeler, Çamlıdere'nin yerel hafızasını günümüze aktarır. Hem doğa gözlemi hem de kültürel incelemeler için başkentin başlıca kırsal durakları arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Şeyh Ali Semerkandi Türbesi ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On beşinci yüzyılda bölgede yaşamış mutasavvıf Şeyh Ali Semerkandi'ye atfedilen türbe, ilçe merkezinde yer alır. Yanındaki cami ve haziresiyle birlikte önemli bir inanç turizmi durağıdır.",
+      "gorsel_arama_terimi": "Şeyh Ali Semerkandi Türbesi Çamlıdere",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çamlıdere Doğa ve Hayvan Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Bölgenin yaban hayatını ve fauna çeşitliliğini tanıtan müzede, doldurulmuş yabani hayvan örnekleri ve doğa temalı canlandırmalar sergilenir.",
+      "gorsel_arama_terimi": "Çamlıdere Doğa Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çamlıdere Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Ankara'nın içme suyu ihtiyacını karşılayan en büyük su rezervuarlarından biri olan göl, çevresini saran çam ağaçları ve engebeli kıyı şeridiyle dingin bir manzara sunar.",
+      "gorsel_arama_terimi": "Çamlıdere Baraj Gölü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çamlıdere Yaylaları ve Çamkoru Göleti Çevresi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Aluçdağı ve Benli gibi yüksek platolardan oluşan yaylalar, karaçam ve sarıçam ormanları arasında yürüyüş parkurları ve geniş otlaklar barındırır.",
+      "gorsel_arama_terimi": "Aluçdağı Tabiat Parkı Çamlıdere",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çamlıdere Höşmerimi",
+      "aciklama": "Taze yağ, un ve peynir veya sütün ağır ateşte kavrulmasıyla hazırlanan, üzerine şeker serpilerek sunulan geleneksel tatlı."
+    },
+    {
+      "ad": "Kül Çöreği",
+      "aciklama": "Mayalı sert hamurun meşe odunu külünde ya da köz üzerinde yavaşça pişirilmesiyle yapılan yöreye özgü ekmek türü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Orman dokusunu ve yayla havasını deneyimlemek için mayıs ile ekim ayları arasındaki dönem en elverişli zamandır.",
+    "ulasim_notu": "Ankara-Bolu karayolu (D750) ve Anadolu Otoyolu (Gerede ayrımı) üzerinden karayoluyla ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçe merkezindeki geleneksel mimari örneklerini ve yerel etnografya temalı sokak müzesi düzenlemelerini yürüyerek keşfedebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Şeyh Ali Semerkandi Türbesi Çamlıdere",
+    "Çamlıdere Barajı",
+    "Aluçdağı Tabiat Parkı",
+    "Çamkoru Tabiat Parkı"
+  ]
+}

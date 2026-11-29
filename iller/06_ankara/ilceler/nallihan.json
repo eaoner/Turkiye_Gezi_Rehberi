@@ -1,0 +1,64 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Nallıhan",
+  "ilce_slug": "nallihan",
+  "ilce_qid": "Q49106812",
+  "spot": "Tarihi İpek Yolu güzergâhında yer alan Nallıhan; zengin kuş varlığı, renkli jeolojik tepeleri, anıt ağaçları ve ipek iğne oyası geleneğiyle öne çıkar.",
+  "genel_bakis": "Ankara'nın batı sınırında, İç Anadolu ile Batı Karadeniz geçiş kuşağında konumlanan Nallıhan, Sakarya Nehri ve kollarının şekillendirdiği engebeli bir coğrafyaya sahiptir. Tarih boyunca İpek Yolu üzerindeki kervanların mola noktası olan ilçe, Osmanlı döneminde inşa edilen han ve camileriyle köklü bir ticaret geçmişini barındırır. İlçe merkezindeki sivil mimari örnekleri ile kırsal yerleşimlerde korunan geleneksel yaşam tarzı, bölgenin kültürel sürekliliğini temsil eder.\n\nİlçe toprakları, rengârenk tortul tabakaların oluşturduğu jeolojik tepeler ve geniş sulak alan ekosistemleriyle önemli bir tabiat mirasına ev sahipliği yapar. Aladağ Çayı'nın Sarıyar Baraj Gölü ile birleştiği havza, yüzlerce göçmen kuş türünün sığınma ve üreme alanıdır. Ayrıca ormanlık dağ yamaçlarında yer alan anıt ardıçlar ve zengin biyolojik çeşitlilik, Nallıhan'ı doğa gözlemciliği ile coğrafya araştırmaları açısından İç Anadolu'nun dikkat çekici merkezlerinden biri haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Nallıhan Kuş Cenneti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aladağ Çayı'nın Sarıyar Barajı ile birleştiği deltanın oluşturduğu sulak alan, iki yüze yakın kuş türüne ev sahipliği yapar. Arkasında yükselen sarı, kahverengi ve kırmızı tonlardaki jeolojik killi tepeler, Türkiye'nin en karakteristik doğa manzaralarından birini sunar.",
+      "gorsel_arama_terimi": "Nallıhan Kuş Cenneti",
+      "wikidata_qid": "Q12811059"
+    },
+    {
+      "ad": "Nallıhan Kocahan",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Sadrazam Nasuh Paşa tarafından 16. yüzyıl sonlarında İpek Yolu ticaretini canlandırmak amacıyla yaptırılan kervansaray, kesme taş ve tuğla örgülü duvarlarıyla klasik Osmanlı ticaret mimarisini günümüze taşır.",
+      "gorsel_arama_terimi": "Nallıhan Kocahan",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sarıçalı Dağı Millî Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin kuzeyinde yer alan millî park, asırlık anıt ağaçları, zengin orman dokusu ve karstik kaya oluşumlarıyla tanınır. Alan, flora ve fauna çeşitliliğinin yanı sıra doğa yürüyüşü rotalarıyla da dikkat çeker.",
+      "gorsel_arama_terimi": "Sarıçalı Dağı Millî Parkı",
+      "wikidata_qid": "Q111831835"
+    },
+    {
+      "ad": "Taptuk Emre ve Yunus Emre Türbesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Emrem Sultan Köyü'nde bulunan türbe alanı, Anadolu tasavvuf düşüncesinin önemli merkezlerindendir. Tarihi mezarlık ve kitabeler, bölgenin manevi mirasındaki derin izleri yansıtır.",
+      "gorsel_arama_terimi": "Emrem Sultan Türbesi Nallıhan",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Nallıhan Yaprak Sarması",
+      "aciklama": "Bölgede yetiştirilen ince ve narin asma yapraklarının pirinç, soğan, zeytinyağı ve yöresel baharat harcıyla sarılmasıyla hazırlanan geleneksel lezzettir."
+    },
+    {
+      "ad": "Bayram Çöreği",
+      "aciklama": "Geleneksel taş fırınlarda odun ateşinde pişirilen, süt, tereyağı ve mahlep aromasıyla zenginleştirilen dayanıklı bir hamur işidir."
+    },
+    {
+      "ad": "Kızılcık Tarhanası",
+      "aciklama": "Yabani kızılcık meyvelerinin un ve tuzla yoğrulup kurutulmasıyla elde edilen, kendine has mayhoş tadı ve kırmızı rengiyle öne çıkan çorbalık karışımdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kuş göçlerinin yoğunlaştığı ve jeolojik tepelerin berrak ışık aldığı nisan-mayıs ile sonbaharın ılıman geçtiği eylül-ekim aylarıdır.",
+    "ulasim_notu": "Ankara il merkezine yaklaşık 160 kilometre mesafede olup D140 karayolu üzerinden Beypazarı güzergâhı takip edilerek ulaşılır.",
+    "kulturel_ipucu": "İlçenin simgelerinden olan ve UNESCO Somut Olmayan Kültürel Miras listesine aday gösterilen iğne oyası işlemeleri, yerel kadınların el emeğiyle sürdürülmektedir."
+  },
+  "gorsel_arama_terimleri": [
+    "Nallıhan Kuş Cenneti",
+    "Nallıhan renkli tepeler",
+    "Nallıhan Kocahan",
+    "Sarıçalı Dağı Millî Parkı"
+  ]
+}

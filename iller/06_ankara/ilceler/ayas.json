@@ -1,0 +1,64 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Ayaş",
+  "ilce_slug": "ayas",
+  "ilce_qid": "Q49100994",
+  "spot": "İpek Yolu güzergâhında yer alan Ayaş; şifalı kaplıcaları, Selçuklu ve Osmanlı mirası anıtsal yapıları, geleneksel ahşap konakları ve verimli dut bahçeleriyle başkentin köklü tarihini yansıtır.",
+  "genel_bakis": "Ankara'nın batısında, tarihi İpek Yolu'nun kilit geçiş noktalarından biri üzerinde kurulan Ayaş, kökleri antik çağlara uzanan zengin bir yerleşim merkezidir. Roma döneminden günümüze uzanan kaplıca geleneği ve Selçuklu ile Osmanlı devirlerinden kalan anıtsal eserler, ilçenin geçmişteki ticari ve idari önemini somut biçimde ortaya koyar. Dik yamaçlara basamaklar halinde yaslanan geleneksel Türk konut mimarisi, ahşap hatıllı taş duvarları, cumbaları ve geniş saçaklarıyla Anadolu kasaba kimliğini bütünüyle muhafaza etmektedir.\n\nİlçenin bereketli vadileri boyunca uzanan dut bahçeleri ve sebze tarlaları, yerel yaşamı ve üretimi asırlardır şekillendirmektedir. Şifalı jeotermal kaynakların çevresinde gelişen hamam kültürü, asırlık camiler ve meydan çeşmeleriyle birleşerek ilçeye dingin bir tarihi doku kazandırır. Zengin somut kültürel mirası, sivil mimarlık örnekleri ve sakin coğrafi yapısıyla Ayaş, İç Anadolu'nun özgün tarihsel durakları arasında öne çıkar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Ayaş Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklu döneminde inşa edilen ve ahşap tavan işçiliği ile dikkat çeken ulu cami, iç mekândaki mihrap ve minber detaylarıyla dönemin taş ve ahşap sanatını temsil eder.",
+      "gorsel_arama_terimi": "Ayaş Ulu Camii Ankara",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Ayaş Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yamaç boyunca sıralanan iki ve üç katlı geleneksel Osmanlı evleri; ahşap karkas yapıları, taş zeminleri, geniş saçakları ve cumbalarıyla ilçenin tarihsel kentsel silüetini oluşturur.",
+      "gorsel_arama_terimi": "Ayaş evleri Ankara",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karakaya Kaplıcası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Roma devrinden bu yana kullanılan ve Selçuklu ile Osmanlı dönemlerinde de şifa merkezi işlevi gören jeotermal kaynak, zengin mineral yapılı ılık sularıyla bilinir.",
+      "gorsel_arama_terimi": "Ayaş Karakaya kaplıcası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kıranmüderris Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı dönemine tarihlenen yapı, kesme taş işçiliği ve dönemin medrese kültürünü yansıtan mimari ayrıntılarıyla ilçenin korunmuş dini anıtlarındandır.",
+      "gorsel_arama_terimi": "Ayaş Kıranmüderris Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ayaş Güveci",
+      "aciklama": "Kuzu eti, Ayaş domatesi, biber ve sarımsağın toprak güveç kaplarda odun fırınında uzun süre ağır ağır pişirilmesiyle hazırlanan geleneksel yemektir."
+    },
+    {
+      "ad": "Ayaş Dutu ve Dut Pekmezi",
+      "aciklama": "İlçedeki asırlık ağaçlardan toplanan beyaz dutların kaynatılmasıyla elde edilen, katkısız ve yoğun kıvamlı yöresel lezzettir."
+    },
+    {
+      "ad": "Ayaş Domatesi",
+      "aciklama": "İnce kabuklu yapısı, dilimli biçimi ve yoğun aromasıyla bilinen, yöreye özgü coğrafi işaret tescilli taze tarım ürünüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi sokakları dolaşmak ve dut hasadı atmosferine tanık olmak için mayıs, haziran ve eylül ayları en uygun dönemdir.",
+    "ulasim_notu": "Ankara şehir merkezine yaklaşık 58 kilometre mesafedeki ilçeye D140 kara yolu üzerinden toplu taşıma araçlarıyla rahatça ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki yamaç sokakları gezerken taş çeşmeleri ve ahşap konak kapılarındaki özgün madeni tokmakları incelemek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Ayaş Ulu Camii",
+    "Ayaş tarihi evleri",
+    "Ayaş Karakaya kaplıcaları",
+    "Ayaş genel görünüm"
+  ]
+}

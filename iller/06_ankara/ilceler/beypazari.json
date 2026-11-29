@@ -1,0 +1,63 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Beypazarı",
+  "ilce_slug": "beypazari",
+  "ilce_qid": "Q2196741",
+  "spot": "Osmanlı sivil mimarisini yansıtan ahşap konakları, geleneksel telkâri gümüş işçiliği ve korunmuş kentsel dokusuyla öne çıkan tarihi yerleşim.",
+  "genel_bakis": "Ankara'nın kuzeybatısında yer alan Beypazarı, köklü geçmişi ve günümüze kadar ulaşan geleneksel yaşam kültürüyle İç Anadolu Bölgesi'nin en nitelikli kentsel sit alanları arasında bulunur. Tarihi İpek Yolu güzergâhında konumlanan ilçe, Roma ve Selçuklu dönemlerinden itibaren önemli bir ticaret ve konaklama merkezi olmuştur. Dik yamaçlara basamaklar halinde inşa edilen iki ve üç katlı konaklar, ahşap karkas yapı teknikleri, geniş saçakları ve zemin kat taş işçiliğiyle Osmanlı dönemi mimari birikimini eksiksiz yansıtır.\n\nİlçenin doğal omurgasını oluşturan kanyon yapısı ve vadiler, geleneksel tarım havzalarıyla bütünleşerek yerleşime özgün bir coğrafi karakter kazandırır. Yüzyıllardır korunan bakırcılık, semercilik, dokumacılık ve telkâri gibi el sanatları, çarşı merkezindeki tarihi arastalarda zanaat mirası olarak sürdürülmektedir. Mimari doku ile doğal çevrenin dengeli uyumu, Beypazarı'nı bölgenin kültürel kimliğini belgeleyen açık hava niteliğinde bir merkeze dönüştürür.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tarihi Beypazarı Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel Osmanlı sivil mimarisini temsil eden konaklar, ahşap karkas arası kerpiç dolgulu yapıları ve cumbaklı cepheleriyle sarp yamaçlara birbirinin manzarasını kesmeyecek biçimde konumlandırılmıştır.",
+      "gorsel_arama_terimi": "Beypazarı evleri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnözü Vadisi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kirmir Çayı kollarıyla şekillenen dik kanyon yamaçlarında doğal aşınmalar ve kayalara oyulmuş antik barınma alanları barındıran jeolojik bir vadidir.",
+      "gorsel_arama_terimi": "İnözü Vadisi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Beypazarı Yaşayan Müze",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Tipik bir Osmanlı konağında kurulan müze; geleneksel Türk gölge oyunu, ebru sanatı ve ıhlamur baskı gibi somut olmayan kültürel miras unsurlarını uygulamalı olarak tanıtır.",
+      "gorsel_arama_terimi": "Beypazarı Yaşayan Müze",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Hıdırlık Tepesi",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin tarihi yerleşim dokusunu, vadi tabanına yayılan kiremit çatılı geleneksel konaklarını ve çevre topoğrafyasını panoramik açıdan izleme olanağı sunan doğal seyir noktasıdır.",
+      "gorsel_arama_terimi": "Beypazarı Hıdırlık Tepesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Beypazarı Kurusu",
+      "aciklama": "Un, süt, tereyağı ve tarçın kullanılarak hazırlanan, fırınlarda uzun süre kurutularak sert ve gevrek bir yapı kazandırılan geleneksel peksimet türüdür."
+    },
+    {
+      "ad": "Beypazarı Güveci",
+      "aciklama": "Kuzu eti ve pirincin özel toprak kaplarda taş fırın odun ateşinde uzun saatler boyunca demlenerek pişirildiği yöresel bir yemektir."
+    },
+    {
+      "ad": "Beypazarı Baklavası",
+      "aciklama": "Elde çok ince açılan seksen kat yufkanın arasına yöre cevizi konularak odun ateşinde ağır ağır pişirilen şerbetli tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Karasal iklim özelliklerinin yumuşadığı ilkbahar ve sonbahar ayları, kentsel yürüyüş ve vadi gezileri için en elverişli dönemdir.",
+    "ulasim_notu": "Ankara şehir merkezine yaklaşık yüz kilometre mesafede olup D140 karayolu üzerinden karayoluyla doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi çarşıda icra edilen gümüş telkâri sanatı ile dokumacılık geleneği ilçenin somut el sanatı mirasının başında gelir."
+  },
+  "gorsel_arama_terimleri": [
+    "Beypazarı evleri",
+    "İnözü Vadisi",
+    "Beypazarı tarihi sokak"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "plaka": "06",
+  "il_adi": "Ankara",
+  "ilce_adi": "Mamak",
+  "ilce_slug": "mamak",
+  "ilce_qid": "Q2055274",
+  "spot": "Ankara'nın doğu kapısında yer alan Mamak, zengin su kaynakları, derin vadileri ve yakın dönemin önemli tanıklıklarını barındıran anıtsal mekanlarıyla kentin dönüşüm belleğini yansıtır.",
+  "genel_bakis": "Mamak, Başkentin doğu koridorunda Hatip Çayı Vadisi boyunca konumlanan ve tarihi kökleri Galatlar ile Roma dönemine kadar uzanan köklü bir yerleşimdir. Cumhuriyetin erken döneminde kurulan demir yolu hattı ve askeri tesislerle çehresi şekillenen ilçe, günümüzde geniş rekreasyon alanları, göletleri ve modernleşen kentsel dokusuyla öne çıkar. Ankara Kalesi'nin doğu yamaçlarına komşu olan bölge, geleneksel bağ kültürü ve tarihi su değirmenlerinin hatırasını korur.\n\nİlçe sınırlarında yer alan vadiler, jeolojik zenginlikleri ve endemik Ankara florasına ev sahipliği yapan yeşil örtüsüyle doğa yürüyüşü rotaları sunar. Kent belleğinde önemli yer tutan kültürel yapılar, müzeler ve açık hava etkinlik mekanları, Mamak'ı Ankara'nın kültürel coğrafyasında dikkate değer bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kıbrıs Köyü Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Mamak sınırlarında yer alan kanyon, sarp kayalık yamaçları, zengin su kaynakları ve zengin bitki örtüsüyle doğa yürüyüşleri için kentin doğusundaki en önemli ekolojik vadilerden biridir.",
+      "gorsel_arama_terimi": "Kıbrıs Köyü Kanyonu Mamak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Mavi Göl (Bayındır Barajı)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Eski Bayındır Barajı havzasında kurulan rekreasyon sahası, geniş gölet manzarası, yürüyüş yolları ve çam ormanlarıyla ilçenin en büyük açık hava dinlenme bölgesidir.",
+      "gorsel_arama_terimi": "Mavi Göl Mamak Ankara",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Musiki Muallim Mektebi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Ernst Egli tasarımıyla 1928 yılında inşa edilen yapı, Türkiye Cumhuriyeti'nin ilk müzik öğretmeni yetiştiren kurumu ve konservatuvarın temel taşı olarak mimarlık tarihindeki özgün yerini korur.",
+      "gorsel_arama_terimi": "Musiki Muallim Mektebi Mamak",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Üreğil Millet Bahçesi",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geniş su aynası, meyve bahçeleri ve peyzaj düzenlemeleriyle doğu Ankara'nın ferah rekreasyon koridorunu oluşturan tematik yeşil alan.",
+      "gorsel_arama_terimi": "Üreğil Millet Bahçesi Mamak",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ankara Tavası",
+      "aciklama": "Kuzu eti ve arpa şehriyenin et suyuyla fırınlanmasıyla hazırlanan, başkentin en köklü geleneksel fırın yemeğidir."
+    },
+    {
+      "ad": "Öllüğün Körü",
+      "aciklama": "Haşlanmış eriştenin kıymalı ve soğanlı harçla tereyağında kavrulmasıyla sunulan geleneksel Ankara yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları vadilerde doğa yürüyüşü ve açık alan gezileri için en dengeli hava koşullarını sunar.",
+    "ulasim_notu": "Başkentray banliyö tren hattı ve ilçe merkezine bağlanan belediye otobüs hatlarıyla Ankara merkezinden kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Cumhuriyet dönemi tiyatro ve müzik mirasının filizlendiği tarihi mektep binasındaki kültürel etkinlik programı incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Musiki Muallim Mektebi Mamak",
+    "Mavi Göl Bayındır Barajı",
+    "Kıbrıs Köyü Kanyonu",
+    "Üreğil Millet Bahçesi"
+  ]
+}

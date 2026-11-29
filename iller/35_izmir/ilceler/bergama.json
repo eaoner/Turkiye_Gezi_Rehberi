@@ -1,0 +1,64 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Bergama",
+  "ilce_slug": "bergama",
+  "ilce_qid": "Q1911139",
+  "spot": "Hellenistik dönemin görkemli krallık merkezi Bergama, dik bir tepeye kurulan akropolü, antik dünyanın şifa merkezi Asklepion'u ve heybetli Kızıl Avlu'suyla çok katmanlı bir kültürel miras sunar.",
+  "genel_bakis": "Bakırçay Havzası'nın verimli topraklarında yükselen Bergama, antik çağda Pergamon Krallığı'nın başkenti olarak bilim, sanat ve tıbbın Akdeniz havzasındaki en önemli odaklarından biri haline gelmiştir. Dik bir tepe üzerine teraslar halinde inşa edilen Akropol yerleşimi, dönemin ileri mühendislik ve şehircilik dehasını sergilerken parşömenin anavatanı olarak da dünya kültür tarihine silinmez izler bırakmıştır. Roma, Bizans ve Osmanlı dönemlerinde de kesintisiz iskân gören ilçe, UNESCO Dünya Mirası Listesi'nde çok katmanlı kültürel peyzaj alanı olarak tescillenmiştir.\n\nİlçenin tarihi dokusu, tepedeki anıtsal tapınaklar ve dik tiyatrodan ovadaki şifa kenti Asklepion'a, oradan da geleneksel Osmanlı arastaları ile kagir konakların yer aldığı sokaklara kadar uzanır. Roma mimarisinin anıtsal tuğla yapılarından Kızıl Avlu, geçmişin farklı inanç evrelerini bünyesinde birleştirir. Geleneksel halı dokuma kültürü, zengin zeytinyağlı mutfağı ve taş döşeli tarihi mahalleleri, Bergama'yı Ege'nin en köklü arkeolojik ve kentsel açık hava müzelerinden biri kılmaktadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Pergamon Akropolü",
+      "kategori": "Antik Kent",
+      "aciklama": "Yüksek bir tepe üzerinde teraslar halinde yükselen antik kent merkezi; Trajan Tapınağı, dünyanın en dik antik tiyatrolarından biri, Athena Tapınağı ve ünlü Pergamon Kütüphanesi kalıntılarını barındırır.",
+      "gorsel_arama_terimi": "Pergamon Acropolis Trajan Temple",
+      "wikidata_qid": "Q100064"
+    },
+    {
+      "ad": "Asklepion",
+      "kategori": "Antik Kent",
+      "aciklama": "Antik dünyanın en önemli tıp ve tedavi merkezlerinden olan kutsal alan; şifalı su kaynakları, telkin tünelleri, uyku odaları ve antik tiyatrosu ile dönemin bütüncül tıp anlayışını yansıtır.",
+      "gorsel_arama_terimi": "Pergamon Asklepion",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kızıl Avlu (Serapeion)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Roma İmparatorluk devrinde Mısır tanrıları adına inşa edilmiş anıtsal kızıl tuğla tapınak kompleksi, Hristiyanlık döneminde kiliseye çevrilerek Erken Hristiyanlığın Yedi Kilisesi'nden biri sayılmıştır.",
+      "gorsel_arama_terimi": "Red Basilica Pergamon",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bergama Arkeoloji Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Akropol, Asklepion ve çevre yerleşimlerden çıkarılan Hellenistik, Roma ve Bizans devirlerine ait heykeller, kabartmalar, lahitler ve etnografik eserlerin sergilendiği Cumhuriyet döneminin ilk yerel müzelerindendir.",
+      "gorsel_arama_terimi": "Bergama Museum",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bergama Tulum Peyniri",
+      "aciklama": "Koyun ve keçi sütünden geleneksel yöntemlerle mayalanıp deri tulumlarda veya tenekelerde dinlendirilen, sert dokulu ve keskin aromalı yöresel tescilli peynir."
+    },
+    {
+      "ad": "Bergama Köftesi",
+      "aciklama": "Yörede yetiştirilen hayvanların eti, özel baharat dengesi ve ekmek içi yerine un kullanılarak hazırlanan, ızgarada pişirilen geleneksel köfte."
+    },
+    {
+      "ad": "Çığırtma",
+      "aciklama": "Boylamasına çizilen patlıcanların zeytinyağında sarımsak ve taze domatesle ağır ateşte pişirilmesiyle yapılan yöreye özgü klasik zeytinyağlı yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları açık hava ören yerlerini ve dik tepeleri rahatça yürüyerek gezmek için en uygun dönemdir.",
+    "ulasim_notu": "İzmir şehir merkezinden İZBAN banliyö hattı veya karayolu otobüs seferleri ile ilçeye ulaşılabilir; akropole teleferik veya kara yolu ile çıkılmaktadır.",
+    "kulturel_ipucu": "Tarihi Arasta Çarşısı'nda geleneksel parşömen atölyelerini ve el dokuması Bergama halılarını inceleyerek bölgenin zanaat mirasını keşfedebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Pergamon Acropolis",
+    "Pergamon Asklepion",
+    "Red Basilica Pergamon",
+    "Pergamon Trajan Temple"
+  ]
+}

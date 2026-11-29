@@ -1,0 +1,64 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Balçova",
+  "ilce_slug": "balcova",
+  "ilce_qid": "Q2636596",
+  "spot": "Antik Agamemnon Kaplıcaları'nın şifalı sularını çam ormanlarıyla buluşturan Balçova, İzmir Körfezi'ne bakan teleferiği ve denizcilik mirasıyla öne çıkar.",
+  "genel_bakis": "İzmir Körfezi'nin güney kıyısında uzanan Balçova, antik çağlardan bu yana termal kaynaklarıyla bilinen köklü bir yerleşim merkezidir. Truva Savaşı kahramanlarından esinle anılan Agamemnon Kaplıcaları, Roma ve Bizans dönemlerinde de kullanılan önemli bir şifa alanı niteliğindedir. İlçe, kuzeyinde körfezin mavi suları ile güneyinde yükselen yeşil tepelerin arasında dengeli bir kentsel geçiş kuşağında konumlanır.\n\nİnciraltı kıyılarındaki lagün yapısı, deniz müzesi olarak hizmet veren tarihi askeri gemiler ve Dede Dağı yamaçlarına yükselen teleferik hattı ilçenin simgeleri arasındadır. Kent merkezine yakınlığına karşın orman dokusunu ve jeotermal zenginliğini koruyan Balçova, günübirlik rotalar ve sağlıklı yaşam odaklı dinlenme arayışları için özgün olanaklar barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Balçova Teleferiği ve Dede Dağı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Dede Dağı yamaçlarına bağlanan teleferik hattı, İzmir Körfezi ve çevredeki çam ormanlarını kuşbakışı seyretme olanağı sunar. Zirve alanı doğa yürüyüşü ve açık hava molaları için değerlendirilir.",
+      "gorsel_arama_terimi": "Balçova Teleferik",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Agamemnon Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Antik dönemden günümüze kesintisiz kullanılan jeotermal su kaynakları, mineral yönünden zengin yapısıyla bölgenin en eski sağlık ve dinlenme odaklarından biridir.",
+      "gorsel_arama_terimi": "Balçova Kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnciraltı Deniz Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Kıyı şeridinde demirli TCG Ege fırkateyni ve TCG Pirireis denizaltısından oluşan açık hava denizcilik kompleksi, Türk deniz kuvvetleri mirasını yakından tanıma fırsatı verir.",
+      "gorsel_arama_terimi": "İnciraltı Deniz Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnciraltı Kent Ormanı ve Dalyan Sahili",
+      "kategori": "Doğal Alan",
+      "aciklama": "Deniz kıyısında geniş ağaçlandırma sahası, lagün göleti ve yürüyüş yolları barındıran kıyı ekosistemi, yerel kuş türlerine ve açık hava yürüyüşlerine ev sahipliği yapar.",
+      "gorsel_arama_terimi": "İnciraltı Kent Ormanı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Zeytinyağlı Şevketi Bostan",
+      "aciklama": "Ege'nin yabani ot kültürünü temsil eden şevketi bostan bitkisi, sızma zeytinyağı ve terbiyeli pişirme yöntemiyle hazırlanır."
+    },
+    {
+      "ad": "İzmir Enginar Dolması",
+      "aciklama": "İlçenin tarımsal geçmişinde yer alan sakız enginarı, taze otlar ve zeytinyağlı iç harçla yaprak araları doldurularak pişirilir."
+    },
+    {
+      "ad": "Boyoz",
+      "aciklama": "İnce açılmış mayasız hamurun kat kat yağlanıp fırınlanmasıyla elde edilen, geleneksel fırınlanmış yumurtayla tüketilen tescilli hamur işidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Termal kullanım ve doğa yürüyüşleri için sonbahar ve ilkbahar ayları ılık hava koşullarıyla en elverişli zaman dilimidir.",
+    "ulasim_notu": "İzmir hafif raylı metro ağı ve Fahrettin Altay aktarma merkezinden kalkan otobüslerle ilçenin tüm noktalarına rahatça ulaşılabilir.",
+    "kulturel_ipucu": "İnciraltı kıyılarında gün batımı saatlerinde yapılan sahil yürüyüşleri ve çam kokulu Dede Dağı etekleri ilçenin sakin temposunu yansıtır."
+  },
+  "gorsel_arama_terimleri": [
+    "Balçova Teleferik",
+    "İnciraltı Deniz Müzesi",
+    "Balçova Kaplıcaları",
+    "İnciraltı Kent Ormanı"
+  ]
+}

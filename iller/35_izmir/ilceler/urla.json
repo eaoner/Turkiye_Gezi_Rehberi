@@ -1,0 +1,63 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Urla",
+  "ilce_slug": "urla",
+  "ilce_qid": "Q2343342",
+  "spot": "Urla, binlerce yıllık zeytin ve bağcılık mirasını Klazomenai antik kalıntıları, taş mimarili sokakları ve kıyı yerleşimleriyle harmanlayan bir Ege ilçesidir.",
+  "genel_bakis": "Urla Yarımadası'nın merkezinde konumlanan ilçe, tarih boyunca İyonya medeniyetinin önemli deniz ticareti ve tarım merkezlerinden biri olmuştur. Bölgedeki antik yerleşimler, tarihin bilinen en eski organize zeytinyağı işliklerinden birine ev sahipliği yaparak zeytincilik kültürünün Akdeniz havzasındaki köklü geçmişini somutlaştırır. Yüzyıllardır korunan geleneksel kırsal yaşam, tarım arazileri ve taş işçiliğiyle biçimlenmiş tarihi sokaklar ilçenin ana kimliğini oluşturur.\n\nİlçenin kıyı kesimindeki İskele mevkisi, Osmanlı döneminden kalan karantina adası ve denizcilik mirasıyla dikkat çekerken, iç kesimlerdeki verimli vadiler bağcılık ve enginar yetiştiriciliğiyle öne çıkar. Yarımadanın mikrokliması ve zengin toprak yapısı, bölgeyi yerel üretimin ve gastronomi kültürünün önemli odak noktalarından biri haline getirmiştir. Doğal koruma alanları, geleneksel taş yapılar ve kıyı dokusu ilçede dengeli bir gezi rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Klazomenai Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "İyonya'nın on iki kentinden biri olan yerleşimde, milattan önce altıncı yüzyıla tarihlenen zeytinyağı işliği ve antik liman kalıntıları incelenebilir.",
+      "gorsel_arama_terimi": "Klazomenai",
+      "wikidata_qid": "Q1235123"
+    },
+    {
+      "ad": "Urla Karantina Adası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Osmanlı döneminde deniz yoluyla gelen yolcuların tecrit ve dezenfeksiyonu amacıyla kurulan, dünyadaki sayılı tarihi karantina tesislerindendir.",
+      "gorsel_arama_terimi": "Urla Karantina Adası",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Urla Sanat Sokağı ve Tarihi Çarşı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel taş mimarili yapıların, zanaat atölyelerinin ve yerel üreticilerin yer aldığı tarihi yerleşim dokusu korunmuş bir kent merkezidir.",
+      "gorsel_arama_terimi": "Urla Sanat Sokağı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Urla İskele",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Tarihi taş binaları, sahil şeridi, balıkçı barınağı ve şair Necati Cumalı'nın izlerini taşıyan anı eviyle bilinen kıyı yerleşimidir.",
+      "gorsel_arama_terimi": "Urla İskele",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Urla Sakız Enginarı",
+      "aciklama": "Bölgenin tescilli tarım ürünü olup yapraklarıyla birlikte zeytinyağlı yemek veya dolma şeklinde pişirilir."
+    },
+    {
+      "ad": "Katmer",
+      "aciklama": "İnce açılmış hamurun içine tulum peyniri veya kıyma harcı konularak saçta ya da fırında pişirilen geleneksel hamur işidir."
+    },
+    {
+      "ad": "Şevketi Bostan",
+      "aciklama": "Yabani olarak toplanan dikenli bitkinin kök ve sürgünlerinden zeytinyağlı ya da kuzu etiyle hazırlanan köklü bir Ege yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları enginar hasadı ve yeşeren doğayı görmek için, sonbahar ayları ise bağ bozumu dönemi için uygundur.",
+    "ulasim_notu": "İzmir merkezinden Fahrettin Altay aktarma merkezinden kalkan belediye otobüsleri veya dolmuş hatları ile doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Hafta sonları kurulan üretici pazarlarından mevsimlik taze Ege otları ve yerel zeytinyağı temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Klazomenai",
+    "Urla Karantina Adası",
+    "Urla İskele"
+  ]
+}

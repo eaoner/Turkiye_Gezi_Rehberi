@@ -1,0 +1,64 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Çeşme",
+  "ilce_slug": "cesme",
+  "ilce_qid": "Q1911051",
+  "spot": "Ege Denizi'nin batı ucunda konumlanan Çeşme; köklü savunma mirası, antik liman yerleşimi ve rüzgâr koridorlarıyla şekillenen kıyı dokusunu bir arada barındırır.",
+  "genel_bakis": "İzmir Yarımadası'nın batı ucunda uzanan Çeşme, antik çağlardan bu yana Ege deniz ticaretinin ve askeri sevkiyatının stratejik duraklarından biri olmuştur. Tarih boyunca Erythrai antik kentiyle bağını koruyan ilçe, Osmanlı döneminde inşa edilen anıtsal kalesi ve kervansarayı ile korunaklı bir liman kimliği kazanmıştır. Bölgenin kesintisiz esen rüzgârları, taş mimari gelenekleri ve termal kaynakları, yerleşimin coğrafi ve kültürel kimliğini yüzyıllardır canlı tutmaktadır.\n\nİlçenin tarihsel omurgasını kıyı hattındaki savunma yapıları ve iç kesimlerdeki taş yerleşimler oluşturur. Yarımadanın zengin flora yapısı, sakız ağaçları ve zeytinliklerle kaplı vadileri, kıyı boyunca uzanan koylar ve sığ plajlarla bütünleşir. Çeşme, Akdeniz ve Ege denizcilik mirasının izlerini günümüze taşıyan korunmuş mimari silüetiyle öne çıkar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çeşme Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "II. Bayezid devrinde 1508 yılında Osmanlı savunma mimarisiyle inşa edilen kale, limanı ve boğazı kontrol eden stratejik konumuyla ilçenin simgesel merkezidir. Dikdörtgen planlı sur duvarları ve burçları günümüze iyi durumda ulaşmıştır.",
+      "gorsel_arama_terimi": "Çeşme Castle",
+      "wikidata_qid": "Q5096962"
+    },
+    {
+      "ad": "Erythrai Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "On İki İon kentinden biri olan ve Ildırı köyü sınırlarında yer alan Erythrai; akropolü, antik tiyatrosu, Athena Polias Tapınağı kalıntıları ve mozaikli villalarıyla Ege kıyılarının önemli arkeolojik merkezlerindendir.",
+      "gorsel_arama_terimi": "Erythrai",
+      "wikidata_qid": "Q742749"
+    },
+    {
+      "ad": "Çeşme Kervansarayı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1528 yılında Kanuni Sultan Süleyman tarafından inşa ettirilen iki katlı yapı, avlulu planı ve kesme taş işçiliğiyle deniz aşırı tüccarların konaklama ve mal güvenliğini sağlamak amacıyla kullanılmıştır.",
+      "gorsel_arama_terimi": "Cesme Caravanserai",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ilıca Plajı ve Termal Koyu",
+      "kategori": "Doğal Alan",
+      "aciklama": "Deniz içinden kaynayan mineralli termal suları, ince kumlu sığ kıyı şeridi ve korunaklı koy yapısıyla yarımadanın özgün doğal alanlarından biridir.",
+      "gorsel_arama_terimi": "Ilıca Çeşme",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "İzmir Kumrusu",
+      "aciklama": "Nohut mayasıyla hazırlanan susamlı özel ekmek içerisine yerleştirilen tulum peyniri ve domates dilimleriyle tüketilen geleneksel bir sandviç çeşididir."
+    },
+    {
+      "ad": "Damla Sakızlı Kurabiye",
+      "aciklama": "Yarımadada yetişen sakız ağaçlarından elde edilen doğal reçineyle aromalandırılan, un ve tereyağı dengesiyle pişen geleneksel bir fırın ürünüdür."
+    },
+    {
+      "ad": "Enginar Dolması",
+      "aciklama": "Ege mutfağının tipik örneği olarak zeytinyağı, pirinç ve taze yeşilliklerle hazırlanan harcın bütün enginar yaprakları arasına doldurulmasıyla pişirilir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi alanlar ve kıyı yürüyüşleri için ilkbahar ile sonbahar ayları ılık hava koşulları sunar.",
+    "ulasim_notu": "İzmir kent merkezinden otoyol bağlantısı ve toplu taşıma seferleriyle ilçeye doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi taş sokaklarda rüzgâr yönüne göre konumlandırılmış geleneksel Ege mimari detayları dikkatle incelenmelidir."
+  },
+  "gorsel_arama_terimleri": [
+    "Cesme Castle",
+    "Erythrai",
+    "Cesme Caravanserai",
+    "Ilıca Çeşme"
+  ]
+}

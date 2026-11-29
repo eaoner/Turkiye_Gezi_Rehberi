@@ -1,0 +1,64 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Karaburun",
+  "ilce_slug": "karaburun",
+  "ilce_qid": "Q743314",
+  "spot": "İzmir Yarımadası'nın kuzey ucunda yer alan Karaburun; sarp dağ yolları, Akdeniz foklarının barınma alanları, rüzgâr alan fenerleri ve nergis tarlalarıyla Ege kıyılarının bakir coğrafyasını simgeler.",
+  "genel_bakis": "Karaburun, İzmir il merkezinin batısında uzanan yarımadanın en engebeli ve izole coğrafyasını oluşturur. Antik Çağ'da Mimas adıyla anılan bölge, Homeros'un İlyada destanında rüzgârlı sarp yamaçlarıyla yer bulmuştur. Dik dağların doğrudan denize indiği sahil şeridi boyunca uzanan girintili koylar, korunmuş deniz ekosistemi ve Akdeniz foklarının üreme mağaraları ilçenin doğal karakterinin merkezindedir.\n\nYarımadanın iç kesimlerinde geleneksel taş mimariyle inşa edilmiş dağ köyleri, kış aylarında açan erkenci nergis tarlaları ve kadim keçi yetiştiriciliği kültürü varlığını sürdürür. Bölgenin zorlu arazi yapısı, kentsel yapılaşmayı sınırlayarak zeytinliklerin, maki florasının ve geleneksel kırsal üretim biçimlerinin günümüze bozulmadan aktarılmasını sağlamıştır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Sarpıncık Feneri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yarımadanın kuzeybatı ucundaki dik falezler üzerinde yükselen deniz feneri, Çandarlı Körfezi ile Ege Denizi'nin açık sularını denetleyen stratejik bir noktadadır. Taş kulesi ve açık deniz rüzgârlarına açık konumuyla kıyı peyzajının önemli simgelerindendir.",
+      "gorsel_arama_terimi": "Sarpıncık Feneri",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Sazak Köyü Kalıntıları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Yarımadanın batı yamaçlarında kurulu bulunan terk edilmiş tarihi yerleşim, kesme taştan inşa edilmiş evleri, kilise kalıntıları ve değirmenleriyle geçmişteki çok kültürlü kırsal yaşamın izlerini taşır.",
+      "gorsel_arama_terimi": "Sazak Köyü Karaburun",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bozdağ Seyir Noktası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Karaburun Yarımadası'nın en yüksek yükseltilerinden olan zirve hattı; Sakız Adası, Çeşme Yarımadası ve Foça kıyılarını içine alan geniş bir coğrafi bakı sunar.",
+      "gorsel_arama_terimi": "Karaburun Bozdağ İzmir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İncirlikoy",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın konumda bulunan koy, berrak turkuaz suları ve korunaklı kireçtaşı yamaçlarıyla yarımadanın tipik kıyı jeomorfolojisini yansıtır.",
+      "gorsel_arama_terimi": "Karaburun İncirlikoy",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kopanofti",
+      "aciklama": "Keçi sütünden elde edilen taze peynirin zeytinyağı ve çeşitli baharatlarla yoğrularak olgunlaştırılmasıyla hazırlanan, hafif acımtırak aromaya sahip geleneksel bir sürülebilir peynirdir."
+    },
+    {
+      "ad": "Karaburun Hurma Zeytini",
+      "aciklama": "Yarımadaya özgü mikroklimal nem ve rüzgâr etkisiyle dalında kendiliğinden tatlanan, hiçbir tuz veya salamura işlemi gerektirmeden tüketilebilen doğal zeytin çeşididir."
+    },
+    {
+      "ad": "Çalkama",
+      "aciklama": "Bölge dağlarından toplanan yabani otların mısır unu veya buğday unu harcıyla tepsiye yayılarak fırınlanmasıyla yapılan geleneksel bir börek türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğal floranın canlandığı ve nergis hasadının gerçekleştiği kış sonu ile deniz ve doğa yürüyüşleri için uygun ılıman sıcaklıkların görüldüğü ilkbahar ve sonbahar ayları idealdir.",
+    "ulasim_notu": "İzmir merkezinden Urla istikametini takip eden kara yolu veya Urla üzerinden yarımada kıyısını izleyen virajlı dağ yolları kullanılarak ulaşılır. Belirli merkezlerden düzenli otobüs seferleri bulunur.",
+    "kulturel_ipucu": "Dağ köylerinde zeytincilik, bağcılık ve keçi sütü ürünleri üretim döngüleri asırlık geleneklerle sürdürülür; yerel üreticilerin pazarları kırsal kültürü yakından tanıma imkânı verir."
+  },
+  "gorsel_arama_terimleri": [
+    "Karaburun Sarpıncık Feneri",
+    "Sazak Köyü Karaburun",
+    "Karaburun İncirlikoy",
+    "Karaburun Yarımadası İzmir"
+  ]
+}

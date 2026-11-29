@@ -1,0 +1,63 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Güzelbahçe",
+  "ilce_slug": "guzelbahce",
+  "ilce_qid": "Q1562333",
+  "spot": "İzmir Körfezi'nin güney kıyısında uzanan Güzelbahçe; sahil yürüyüş kordonu, balıkçı barınakları ve yeşil yamaç köyleriyle sakin bir kıyı dokusu sunar.",
+  "genel_bakis": "İzmir Körfezi'nin güney kıyısında yer alan Güzelbahçe, batısında Urla, doğusunda Narlıdere ve güneyinde Seferihisar ile çevrilidir. Tarih boyunca Klazomenai antik kentinin hinterlandında kalan ve zeytincilik ile bağcılık kültürüyle şekillenen ilçe, günümüzde kent merkezine yakınlığı ile sahil kasabası kimliğini bir arada barındırır. İlçe merkezi sahil şeridi boyunca gelişmiş olup kıyı hattında uzanan geniş yürüyüş yolları ve balıkçı tekneleri bölgenin karakteristik manzarasını oluşturur.\n\nİç kısımlara ve yamaçlara doğru ilerledikçe Yaka, Çamlı ve Payamlı gibi kırsal yerleşimler zengin bir tarımsal peyzaj sunar. Mandalin bahçeleri, asırlık zeytinlikler ve çam ormanlarıyla kaplı tepe etekleri, doğa yürüyüşü ve bisiklet meraklıları için doğal rotalar barındırır. Yörede kurulan pazar yerleri taze kıyı mahsulleri ve Ege otlarıyla canlı bir kültürel alışveriş alanı sağlar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Güzelbahçe Sahil Kordonu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "İzmir Körfezi boyunca kesintisiz uzanan kıyı bandı; geniş yaya ve bisiklet yolları, kıyı parkları ve balıkçı barınağı manzarasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Guzelbahce sahil Izmir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "İnkaya Mağarası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Yelkentepe yamaçlarında bulunan kalker oluşumlu mağara, karstik galeri yapısı ve doğal kaya oluşumlarıyla dikkat çeken bir karstik jeomorfolojik alandır.",
+      "gorsel_arama_terimi": "Inkaya Magarasi Guzelbahce",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yaka Mahallesi Kültür ve Doğa Rotası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Yamaçlarda konumlanan tarihi yerleşim dokusu, taş mimarili köy evleri, asırlık çınar ağaçları ve mandalina bahçeleri arasında keyifli bir yürüyüş parkuru sunar.",
+      "gorsel_arama_terimi": "Guzelbahce Yaka Koyu Izmir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çamlı Köyü ve Doğa Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Çam ormanlarıyla çevrili kırsal bölge, temiz havası, dere yatağı yürüyüş patikaları ve zeytinlikleriyle kırsal dinlenme alanı niteliğindedir.",
+      "gorsel_arama_terimi": "Camli Guzelbahce Izmir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ege Otları ve Şevketi Bostan",
+      "aciklama": "Güzelbahçe yamaçlarında toplanan radika, arapsaçı, turp otu ve şevketi bostan; zeytinyağı, limon veya kuzu eti eşliğinde pişirilen temel yöre yemeklerindendir."
+    },
+    {
+      "ad": "Körfez Balıkları ve Deniz Mahsulleri",
+      "aciklama": "İlçenin balıkçı barınaklarından günlük olarak temin edilen çipura, levrek, barbunya ve sardalya, ızgara veya buğulama yöntemleriyle hazırlanır."
+    },
+    {
+      "ad": "Güzelbahçe Mandalinası",
+      "aciklama": "İlçenin verimli alüvyon topraklarında yetiştirilen ince kabuklu, aromatik ve sulu satsuma cinsi mandalinalar yörenin başlıca tarımsal ürünüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları kıyı yürüyüşleri, bisiklet turları ve kırsal patikalar için en uygun hava koşullarını sunar.",
+    "ulasim_notu": "İzmir şehir merkezinden Fahrettin Altay aktarma merkezi üzerinden kalkan belediye otobüsleri ve minibüslerle sahil yolundan kolayca ulaşılır.",
+    "kulturel_ipucu": "Yerel üretici pazarlarında mevsiminde toplanmış taze yabani otları inceleyebilir, zeytinyağlı tarifler hakkında yerel halktan bilgi alabilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Guzelbahce Izmir sahil",
+    "Guzelbahce balikci barinagi",
+    "Guzelbahce Yaka Koyu"
+  ]
+}

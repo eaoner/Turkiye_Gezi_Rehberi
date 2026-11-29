@@ -1,0 +1,52 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Gaziemir",
+  "ilce_slug": "gaziemir",
+  "ilce_qid": "Q1496685",
+  "spot": "İzmir güney aksında yer alan Gaziemir; köklü havacılık geçmişi, çam ormanlarıyla kaplı dinlenme sahaları ve tarihi Seydiköy mirasıyla öne çıkar.",
+  "genel_bakis": "Eski adıyla Seydiköy olarak bilinen Gaziemir, İzmir yarımadasının iç kesiminde, verimli ovalar ile çam ormanlarının kesiştiği noktada kurulmuştur. Aydınoğulları Beyliği ve Osmanlı dönemlerinden itibaren önemli bir yerleşim yeri olan ilçe, Cumhuriyet döneminde Balkan göçmenlerinin tarım ve zanaat kültürüyle harmanlanarak bugünkü çok katmanlı kimliğini kazanmıştır.\n\nİlçenin güney ve doğusunu çevreleyen orman varlığı kentsel yaşam içinde geniş dinlenme sahaları oluştururken, Türkiye havacılık tarihine tanıklık eden askeri ve sivil tesisler ilçenin kimliğini belirler. Gaziemir, geçmişten günümüze korunan mahalle dokusu ve Ege mutfak geleneğini yaşatan yerel dinamizmiyle kentin önemli merkezlerinden biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Gaziemir Sarnıç Göleti ve Rekreasyon Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sarnıç mevkiinde yer alan gölet ve etrafındaki fıstık çamı korulukları, yürüyüş parkurları ve açık hava dinlenme sahalarıyla ilçenin önemli doğal alanlarındandır.",
+      "gorsel_arama_terimi": "Gaziemir Sarnıç Göleti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gaziemir Seydiköy Tarihi Tren İstasyonu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İzmir-Aydın demiryolu hattının özgün duraklarından biri olan istasyon binası, dönemin taş mimarisini ve demiryolu mirasını günümüze taşır.",
+      "gorsel_arama_terimi": "Seydiköy Tren İstasyonu Gaziemir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Seydiköy Müze Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçenin Seydiköy dönemine ait etnografik eşyaların, geleneksel kıyafetlerin ve göç tarihine dair belgelerin sergilendiği restore edilmiş tarihi yapıdır.",
+      "gorsel_arama_terimi": "Seydiköy Müze Evi Gaziemir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Seydiköy Katmeri",
+      "aciklama": "İnce açılmış yufkanın peynir ve otlu harçla sac üzerinde pişirilmesiyle hazırlanan geleneksel börek çeşididir."
+    },
+    {
+      "ad": "Şevketi Bostan",
+      "aciklama": "Ege mutfağının karakteristik yabani otlarından olan şevketi bostanın zeytinyağı ve etle ağır ateşte pişirildiği yöresel yemektir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve açık hava sahalarını rahat gezebilmek için ilkbahar ve sonbahar ayları en uygun zamandır.",
+    "ulasim_notu": "İzmir merkezinden İZBAN banliyö hattı veya toplu taşıma otobüsleriyle ilçeye doğrudan ve sık seferlerle ulaşılabilir.",
+    "kulturel_ipucu": "İlçenin Seydiköy köklerine dayanan göç hafızasını anlamak için tarihi mahalle sokakları ve yerel mimari doku incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Gaziemir Sarnıç Göleti",
+    "Seydiköy Tren İstasyonu",
+    "Gaziemir İzmir"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Karşıyaka",
+  "ilce_slug": "karsiyaka",
+  "ilce_qid": "Q2670720",
+  "spot": "İzmir Körfezi'nin kuzey kıyısında uzanan Karşıyaka; tarihi köşkleri, sahil bandı ve köklü kent kültürüyle öne çıkan bir yerleşimdir.",
+  "genel_bakis": "Karşıyaka, İzmir Körfezi'nin kuzey yakasında Yamanlar Dağı'nın eteklerinden denize doğru uzanan konumuyla kentin en köklü yerleşim alanlarından biridir. 19. yüzyılın ikinci yarısında demiryolu hattının bölgeye ulaşması ve vapur seferlerinin başlamasıyla hızla gelişen ilçe, Levanten ailelerin inşa ettirdiği anıtsal köşkler ve bahçeli konut dokusuyla özgün bir kentsel kimlik kazanmıştır. Cumhuriyet devrinde de kültürel ve sosyal dinamizmini koruyan ilçe, denizle kurduğu doğrudan bağ sayesinde körfez mimarisinin karakteristik örneklerine ev sahipliği yapmaktadır.\n\nGünümüzde Karşıyaka Sahili boyunca uzanan gezi ve bisiklet yolları, Bostanlı İskelesi ve çarşı aksı ilçenin günlük yaşam ritmini belirleyen ana unsurlar arasındadır. Tarihi tren istasyonu, Zübeyde Hanım Anıt Mezarı ve Latife Hanım Köşkü Anı Evi gibi yapılar, ilçenin ulusal tarihteki ve İzmir'in yakın geçmişindeki önemini yansıtmaktadır. Karşıyaka, deniz ulaşımıyla kentin diğer merkezlerine bağlanan yapısı ve canlı kentsel dokusuyla öne çıkar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Latife Hanım Köşkü Anı Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Gazi Mustafa Kemal Atatürk'ün annesi Zübeyde Hanım'ın ömrünün son günlerini geçirdiği tarihi köşk, restore edilerek anı evi niteliğinde ziyarete açılmıştır. Bahçesi ve dönem mobilyalarıyla 20. yüzyıl başı mimarisini yansıtır.",
+      "gorsel_arama_terimi": "Latife Hanım Köşkü Karşıyaka",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Zübeyde Hanım Parkı ve Anıt Mezarı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Zübeyde Hanım'ın kabrinin bulunduğu park alanı, ulu çınar ağaçları ve sade mimari tasarımıyla anıtsal bir saygı mekânıdır. Mimar Hikmet Tokbil tasarımı anıt kaya kabrin merkezinde yer alır.",
+      "gorsel_arama_terimi": "Zübeyde Hanım Anıt Mezarı Karşıyaka",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karşıyaka Tren Garı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "19. yüzyılın son çeyreğinde İzmir-Kasaba demiryolu hattı kapsamında inşa edilen tarihi gar binası, dönemin taş işçiliğini ve kolonyal mimari çizgilerini günümüze taşımaktadır.",
+      "gorsel_arama_terimi": "Karşıyaka Tren Garı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Karşıyaka Sahili ve İskele Meydanı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Körfez kıyısında kilometrelerce uzanan sahil şeridi; palmiyeleri, yürüyüş yolları ve tarihi vapur iskelesiyle ilçenin simgesel toplanma ve sosyalleşme merkezidir.",
+      "gorsel_arama_terimi": "Karşıyaka Vapur İskelesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Boyoz",
+      "aciklama": "Mayasız hamurun kat kat açılarak fırınlanmasıyla hazırlanan ve fırınlanmış haşlanmış yumurta eşliğinde sunulan geleneksel İzmir hamur işi."
+    },
+    {
+      "ad": "Zeytinyağlı Şevketi Bostan",
+      "aciklama": "Ege kıyılarında yabani olarak yetişen şevketi bostan bitkisinin zeytinyağı ve taze soğanla pişirilip limon terbiyesiyle servis edildiği yöresel yemek."
+    },
+    {
+      "ad": "İzmir Kumrusu",
+      "aciklama": "Nohut mayalı özel susamlı ekmek içerisine yerleştirilen tulum peyniri, domates ve yeşil biberle hazırlanan köklü atıştırmalık."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları ılıman hava koşulları ve sahil yürüyüşleri için en elverişli zaman dilimidir.",
+    "ulasim_notu": "Konak ve Alsancak iskelelerinden kalkan düzenli körfez vapur seferleri, tramvay ve banliyö treni ile kolayca ulaşılır.",
+    "kulturel_ipucu": "Sahil bandını Bostanlı yönüne doğru vapur veya tramvay rotasını takip ederek adımlamak semt kimliğini anlamayı kolaylaştırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Karşıyaka Sahili İzmir",
+    "Latife Hanım Köşkü",
+    "Karşıyaka Vapur İskelesi"
+  ]
+}

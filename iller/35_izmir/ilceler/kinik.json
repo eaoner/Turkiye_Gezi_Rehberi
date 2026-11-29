@@ -1,0 +1,52 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Kınık",
+  "ilce_slug": "kinik",
+  "ilce_qid": "Q2366554",
+  "spot": "Bakırçay Havzası'nın bereketli toprakları ile Madra Dağları'nın eteklerinde uzanan Kınık, zengin tarım kültürü, köklü dokumacılığı ve sakin kırsal dokusuyla öne çıkar.",
+  "genel_bakis": "İzmir'in en kuzeydoğu ucunda, Manisa ve Balıkesir sınırlarına komşu konumda yer alan Kınık, antik dönemden bu yana Bakırçay Vadisi'nin tarımsal zenginliğini taşır. Adını Oğuz boylarından Kınık boyundan alan ilçe, Bergama Krallığı ve sonrasında Roma egemenliğinde tarımsal bir merkez olarak varlığını sürdürmüştür. Günümüzde özellikle verimli ovalarında yetişen sanayi domatesi, pamuk ve mısır üretimiyle tanınan yerleşim, geleneksel Ege köy hayatını modern tarım faaliyetleriyle harmanlar.\n\nİlçenin kuzeyini çevreleyen Madra Dağları etekleri, çam ormanları, yayla köyleri ve temiz su kaynaklarıyla doğal yürüyüş güzergâhları sunar. Özellikle dağ köylerinde sürdürülen geleneksel kilim dokumacılığı, bölgenin Yörük ve Türkmen mirasını yansıtır. Sakin atmosferi, yerel pazar kültürü ve tarihî kalıntılarıyla Kınık, Bakırçay Havzası'nın özgün kırsal duraklarından biridir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kınık Tarihi Hükümet Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Erken Cumhuriyet döneminin mimari özelliklerini yansıtan tarihî yapı, taş işçiliği ve sade cephe düzeniyle ilçe merkezinin idari hafızasını simgeler.",
+      "gorsel_arama_terimi": "Kınık İzmir Hükümet Konağı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Gambreion Antik Kenti Kalıntıları",
+      "kategori": "Antik Kent",
+      "aciklama": "İlçeye bağlı Poyracık Mahallesi yakınlarındaki Hisarlık Tepe üzerinde kurulan antik yerleşimden günümüze sur duvarları, temel izleri ve kaya mezarları ulaşmıştır.",
+      "gorsel_arama_terimi": "Gambreion antik kenti",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Madra Dağı Yaylaları ve Kınık Ormanları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Fıstık çamı ve kızılçam ormanlarıyla kaplı yamaçlar, su kaynakları ve temiz havasıyla doğa yürüyüşü ve kır gezileri için elverişli bir açık alan sunar.",
+      "gorsel_arama_terimi": "Madra Dağı ormanları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kınık Höşmerimi",
+      "aciklama": "Bölgenin taze tuzsuz peyniri, irmik ve pancar şekerinin kısık ateşte ağır ağır pişirilmesiyle hazırlanan geleneksel tatlı."
+    },
+    {
+      "ad": "Kınık Çığırtması",
+      "aciklama": "Bakırçay Ovası'nda yetişen taze patlıcan, yeşil biber ve domateslerin zeytinyağında sarımsakla buluştuğu yöresel zeytinyağlı yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri, çevre gezileri ve açık hava keşifleri için ilkbahar ile sonbahar ayları idealdir.",
+    "ulasim_notu": "İzmir merkezden Bergama yönündeki karayolu veya toplu taşıma bağlantılarıyla ilçeye ulaşım sağlanır.",
+    "kulturel_ipucu": "İlçeye bağlı Yörük köylerinde el tezgâhlarında dokunan kök boyalı yün kilimler önemli bir zanaat mirasıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kınık İzmir manzarası",
+    "Gambreion antik kenti Poyracık",
+    "Madra Dağı Kınık"
+  ]
+}

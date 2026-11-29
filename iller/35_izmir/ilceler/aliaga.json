@@ -1,0 +1,59 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Aliağa",
+  "ilce_slug": "aliaga",
+  "ilce_qid": "Q1909973",
+  "spot": "Kyme ve Myrina gibi Aiolis kentlerinin kadim mirasını Çandarlı Körfezi kıyılarındaki doğal koylarla buluşturan Aliağa, köklü bir sahil tarihine sahiptir.",
+  "genel_bakis": "Ege kıyılarında Çandarlı Körfezi boyunca uzanan Aliağa, antik çağlarda Aiolis bölgesinin en stratejik liman yerleşimlerine ev sahipliği yapmıştır. Antik tarihçi Strabon'un metinlerinde adı geçen Kyme ve Titane Nehri ağzında kurulan Myrina gibi liman kentleri, bölgenin bin yıllar boyunca Akdeniz ticaret havzasındaki etkinliğini pekiştirmiştir. Sahil şeridindeki körfezler, yarımadalar ve sulak alanlar, tarihin farklı dönemlerinde denizcilik rotalarının vazgeçilmez durakları arasında yer almıştır.\n\nGünümüzde ilçe merkezi sahil şeridi, yürüyüş güzergahları ve kıyı düzenlemeleriyle deniz kültürünü yaşatırken, hinterlandındaki tarihi köyler geleneksel taş dokularını korur. Çandarlı Körfezi'ne bakan yarımadalar arkeolojik yüzey kalıntılarıyla dikkat çekerken, kıyı deltaları ve kuş göç yolları üzerindeki koylar zengin bir biyoçeşitliliği barındırır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kyme Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Aiolis bölgesinin en büyük ve köklü denizci kentlerinden biri olan Kyme, Çakmaklı Köyü yakınlarındaki Nemrut Koyu kıyısında yer alır. Antik liman kalıntıları, tiyatro izleri ve sur temelleri günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Kyme Aeolis",
+      "wikidata_qid": "Q651586"
+    },
+    {
+      "ad": "Myrina Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Güzelhisar Çayı'nın denize döküldüğü noktada kurulan antik liman kenti, nekropol alanında bulunan pişmiş toprak figürinleriyle dünya arkeoloji literatüründe önemli bir yer edinmiştir.",
+      "gorsel_arama_terimi": "Myrina Aeolis",
+      "wikidata_qid": "Q622530"
+    },
+    {
+      "ad": "Güzelhisar Deltası ve Kuş Cenneti",
+      "kategori": "Doğal Alan",
+      "aciklama": "Güzelhisar Çayı'nın Çandarlı Körfezi ile buluştuğu lagün ve sulak alan sistemi, göçmen su kuşlarının uğrak noktası olup zengin bir kıyı ekosistemine sahiptir.",
+      "gorsel_arama_terimi": "Guzelhisar Cayi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şakran Koyu ve Sahil Yolu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İlçenin kuzeyinde yer alan Şakran sahil kesimi, Çandarlı Körfezi'nin panoramik gün batımı manzaralarını sunan kıyı yürüyüş rotalarına ve doğal kumsal şeridine ev sahipliği yapar.",
+      "gorsel_arama_terimi": "Aliaga Sakran",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Şevketi Bostan",
+      "aciklama": "Yörede yabani olarak yetişen şevketi bostan bitkisinin kök ve taze yapraklarından kuzu eti veya zeytinyağı ile hazırlanan köklü bir Ege yemeğidir."
+    },
+    {
+      "ad": "Kıstırma Helvası",
+      "aciklama": "Bölgeye özgü geleneksel tatlı kültürünün bir parçası olarak tahin helvasının yerel kıtır bisküvi veya yufka arasında sunulduğu geleneksel bir lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik alan gezileri ve kıyı yürüyüşleri için hafif esintili ilkbahar ile ılıman sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "İzmir merkezinden İZBAN banliyö tren hattı veya Çanakkale karayolu üzerinden Aliağa'ya doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Antik Aiolis bölgesinin liman ticaretini ve antik çanak çömlek sanatını kavramak için Myrina ve Kyme buluntularına dair kaynakları incelemek geziye derinlik katar."
+  },
+  "gorsel_arama_terimleri": [
+    "Kyme Aeolis",
+    "Myrina Aeolis",
+    "Aliaga Sakran"
+  ]
+}

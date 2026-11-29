@@ -1,0 +1,64 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Narlıdere",
+  "ilce_slug": "narlidere",
+  "ilce_qid": "Q643505",
+  "spot": "İzmir Körfezi'nin güney kıyısında, Çatalkaya Dağı eteklerindeki çam ormanları ve köklü Tahtacı Türkmen kültürüyle öne çıkan sahil ilçesi.",
+  "genel_bakis": "Narlıdere, İzmir Körfezi'nin güney kıyısı boyunca uzanan konumu ve arkasında yükselen Çatalkaya Dağı'nın çam ormanlarıyla kentin yeşil dokusunu koruyan yerleşimlerinden biridir. Tarihsel kökleri Antik Dönem'e kadar uzanan bölge, Osmanlı döneminde özellikle Tahtacı Türkmenlerinin yerleşmesiyle özgün bir kültürel kimlik kazanmıştır. Yüzyıllar boyunca narenciye ve nar bahçeleriyle anılan ilçe, günümüzde modern kent yaşamı ile geleneksel köy mimarisini dengeli biçimde bir arada barındırır.\n\nYakaköy ve Yukarıköy gibi tarihi yerleşim dokuları, geleneksel taş ve ahşap mimarisiyle geçmişin izlerini bugüne taşır. Sahil şeridindeki yürüyüş güzergahları ve kıyı parkları körfez manzarasını kucaklarken, ilçe sırtlarını kaplayan ormanlık alanlar ve vadiler doğa yürüyüşü rotaları sunar. Kültürel zenginliğini yerel cemevi geleneği ve folklorik öğelerle yaşatan Narlıdere, İzmir metropolünün dingin sahil yerleşimleri arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yukarıköy Tarihi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Narlıdere'nin en eski yerleşim çekirdeği olan bölge, geleneksel Ege köy mimarisini yansıtan taş ve kerpiç dokulu sokaklarıyla korunmuş bir yerleşim alanıdır.",
+      "gorsel_arama_terimi": "Narlıdere Yukarıköy tarihi evler",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Narlıdere Kültür Evi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Yukarıköy meydanında yer alan yapı, ilçenin köklü Tahtacı Türkmen geçmişine ait etnografik kıyafetleri, tarım aletlerini ve gündelik yaşam nesnelerini sergiler.",
+      "gorsel_arama_terimi": "Narlıdere Kültür Evi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çatalkaya ve Narlıdere Kanyonu",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güney sırtlarında yükselen Çatalkaya Dağı eteklerindeki kanyon ve vadi tabanı, çam ormanları arasında uzanan doğal yürüyüş rotaları sunar.",
+      "gorsel_arama_terimi": "Çatalkaya Narlıdere doğa",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ali Artuner Parkı ve Sahil Kordonu",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Körfez kıyısı boyunca uzanan sahil bandı, yürüyüş ve bisiklet yollarıyla İzmir Körfezi'nin kuzey kıyılarını izleme imkanı veren açık hava alanıdır.",
+      "gorsel_arama_terimi": "Narlıdere sahil kıyı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Narenciye ve Nar Reçeli",
+      "aciklama": "İlçenin adını aldığı tarihi nar ve turunçgil bahçelerinden toplanan meyvelerle geleneksel yöntemlerle hazırlanan yerel reçeller."
+    },
+    {
+      "ad": "Zeytinyağlı Şevketi Bostan",
+      "aciklama": "Ege florasının yabani otlarından şevketi bostanın taze zeytinyağı ve limon terbiyesiyle pişirildiği klasik yöre aşı."
+    },
+    {
+      "ad": "Keşkek",
+      "aciklama": "Köy düğünleri ve cem buluşmalarında dövülmüş buğday ile etin büyük kazanlarda uzun süre kaynatılarak hazırlandığı geleneksel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Doğa yürüyüşleri ve sahil rotaları için ılıman hava şartlarının sürdüğü ilkbahar ve sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "İzmir metrosunun Narlıdere hattı ve Mustafa Kemal Sahil Bulvarı üzerinden geçen toplu taşıma seferleriyle kolayca ulaşılabilir.",
+    "kulturel_ipucu": "Yukarıköy sokaklarında Tahtacı Türkmenlerinin ahşap işçiliği ve geleneksel mimari izleri incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Narlıdere İzmir",
+    "Narlıdere Yukarıköy",
+    "Çatalkaya İzmir",
+    "Narlıdere sahil"
+  ]
+}

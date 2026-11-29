@@ -1,0 +1,71 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Selçuk",
+  "ilce_slug": "selcuk",
+  "ilce_qid": "Q1966755",
+  "spot": "Antik dünyanın en önemli metropollerinden Efes'e, anıtsal mabetlere ve zengin bir Akdeniz mirasına ev sahipliği yapan kadim ilçe.",
+  "genel_bakis": "Küçük Menderes Deltası'nın verimli alüvyon ovalarında konumlanan Selçuk, Neolitik çağlardan başlayarak Helenistik, Roma, Bizans, Aydınoğulları Beyliği ve Osmanlı dönemlerine uzanan kesintisiz bir yerleşim tarihine sahiptir. Antik çağda liman kenti kimliğiyle Akdeniz havzasının ticaret, inanç ve felsefe merkezlerinden biri haline gelen ilçe; görkemli mermer caddeleri, anıtsal kamu binaları ve dini merkezleriyle binlerce yıllık kültürel katmanlaşmanın somut tanığıdır.\n\nİlçenin coğrafi peyzajı, zeytinliklerle kaplı yamaçlar, bağlar ve deltayı besleyen sulak alanlarla çevrilidir. UNESCO Dünya Mirası Listesi'nde yer alan Efes arkeolojik alanı başta olmak üzere, Ayasuluk Tepesi'ndeki görkemli kale ve bazilika kalıntıları, geleneksel sivil mimarisiyle öne çıkan Şirince yerleşimi ve zengin Ege tarım kültürü Selçuk'un karakteristik kimliğini oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Efes Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Roma İmparatorluğu'nun Asya eyaletinin başkenti olan kent; Celsus Kütüphanesi, Antik Tiyatro ve Kuretler Caddesi gibi anıtsal mermer yapılarıyla Akdeniz'in en iyi korunmuş klasik metropollerindendir.",
+      "gorsel_arama_terimi": "Library of Celsus Ephesus",
+      "wikidata_qid": "Q47611"
+    },
+    {
+      "ad": "Ayasuluk Kalesi ve St. Jean Bazilikası",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Havari Yuhanna'nın mezarı üzerine inşa edilen anıtsal bazilika ile tepeyi çevreleyen Bizans ve Selçuklu surları, bölgenin erken Hristiyanlık ve beylikler dönemindeki askeri ve dini merkezidir.",
+      "gorsel_arama_terimi": "Ayasuluk Fortress Basilica of Saint John Selcuk",
+      "wikidata_qid": "Q2887010"
+    },
+    {
+      "ad": "İsa Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1375 yılında Aydınoğlu İsa Bey tarafından inşa ettirilen yapı, zengin taş ve çini süslemeleri, asimetrik plan şeması ve avlusuyla Anadolu Beylikler mimarisinin en özgün eserlerindendir.",
+      "gorsel_arama_terimi": "Isa Bey Mosque Selcuk",
+      "wikidata_qid": "Q1674034"
+    },
+    {
+      "ad": "Efes Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Efes kazılarında ortaya çıkarılan Artemis heykelleri, mermer büstler, Priapos figürleri ve antik çağ günlük yaşam objelerinin sergilendiği önemli bir arkeoloji müzesidir.",
+      "gorsel_arama_terimi": "Ephesus Archaeological Museum Selcuk",
+      "wikidata_qid": "Q3656111"
+    },
+    {
+      "ad": "Şirince Köyü Tarihi Dokusu",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Zeytinlikler ve meyve bahçeleri arasında basamaklı olarak inşa edilmiş 19. yüzyıl geleneksel taş evleri, taş döşeli dar sokakları ve tarihi kiliseleriyle korunmuş bir kırsal yerleşimdir.",
+      "gorsel_arama_terimi": "Sirince village Izmir",
+      "wikidata_qid": "Q288820"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Çöp Şiş",
+      "aciklama": "Küçük doğranmış kuzu etlerinin ve kuyruk yağının ince kamış şişlere dizilerek meşe kömürü ateşinde közlenmesiyle hazırlanan, bölgeye özgü kebap."
+    },
+    {
+      "ad": "Zeytinyağlı Şevketi Bostan",
+      "aciklama": "Selçuk ovasında ve yamaçlarında yetişen yabani dikenli otun kök ve taze sürgünlerinin zeytinyağı ve limon terbiyesiyle pişirilmesiyle yapılan geleneksel Ege yemeği."
+    },
+    {
+      "ad": "Mürver Şerbeti",
+      "aciklama": "Şirince ve çevresindeki vadilerde yetişen mürver çiçeğinin taze çiçekleri, su ve limonla demlenerek hazırlanan aromatik, serinletici geleneksel içecek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Antik mermer kalıntıların oluşturduğu sıcaklık nedeniyle serin havaların hakim olduğu ilkbahar ve sonbahar ayları arkeolojik geziler için en uygun zamandır.",
+    "ulasim_notu": "İzmir kent merkezinden banliyö treni (İZBAN) veya karayolu otobüs hatlarıyla ilçeye doğrudan erişim sağlanabilir; ören yerlerine ilçe merkezinden minibüsler çalışır.",
+    "kulturel_ipucu": "Geniş arkeolojik alanda yürüyüş mesafeleri uzun olduğundan zemin koşullarına uygun ortopedik ayakkabı tercih edilmesi ve taş zeminlerde güneşe karşı önlem alınması önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Library of Celsus Ephesus",
+    "Isa Bey Mosque Selcuk",
+    "Ayasuluk Fortress Selcuk",
+    "Sirince village Izmir"
+  ]
+}

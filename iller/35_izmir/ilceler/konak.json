@@ -1,0 +1,64 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Konak",
+  "ilce_slug": "konak",
+  "ilce_qid": "Q1871530",
+  "spot": "İzmir'in tarihi liman kimliğini, anıtsal simgelerini ve canlı çarşı kültürünü asırlardır buluşturan kıyı merkezi.",
+  "genel_bakis": "Konak, İzmir Körfezi'nin güney kıyısında yer alan ve kentin tarih boyunca ticari, idari ve kültürel kalbini oluşturan merkez ilçesidir. Antik Smyrna'nın Kadifekale yamaçlarına taşınmasıyla başlayan yerleşim geçmişi, Roma döneminden Osmanlı'ya uzanan çok katmanlı bir miras bırakmıştır. İlçenin sahil şeridi, kentin simgesi haline gelen anıt yapıları ve asırlık kentsel dokusuyla ziyaretçilere kentin denizle kurduğu güçlü bağı hissettirir.\n\nİlçenin iç kesimlerine doğru uzanan Kemeraltı ve çevresi, tarihi camileri, sinagogları, hanları ve dar sokaklarıyla Akdeniz'in yaşayan en kadim açık hava ticaret merkezlerinden biridir. Kültürel birikimi, anıtsal kamusal alanları ve deniz ulaşımına açılan iskeleleriyle ilçe, kentin tarihsel kimliğini anlamak isteyenler için temel hareket noktasıdır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İzmir Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Konak Meydanı'nda 1901 yılında II. Abdülhamid'in tahta çıkışının yirmi beşinci yılı anısına inşa edilen anıt, Mağrip mimari üslubu ve mermer işçiliğiyle kentin en tanınan simgesidir.",
+      "gorsel_arama_terimi": "Izmir Clock Tower",
+      "wikidata_qid": "Q8081827"
+    },
+    {
+      "ad": "Tarihi Kemeraltı Çarşısı",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geçmişi 17. yüzyıla kadar uzanan çarşı, hanları, bedestenleri, ibadethaneleri ve dar sokaklarıyla kentin ticaret geleneğini kesintisiz sürdüren tarihi bir merkezdir.",
+      "gorsel_arama_terimi": "Kemeralti Market Izmir",
+      "wikidata_qid": "Q6399946"
+    },
+    {
+      "ad": "Smyrna Agorası",
+      "kategori": "Antik Kent",
+      "aciklama": "Roma dönemine ait çok katlı bazilikası, su kanalları, kemerli bodrum katları ve grafitileriyle dünyanın kent merkezinde korunmuş en büyük agoralarından biridir.",
+      "gorsel_arama_terimi": "Agora of Smyrna",
+      "wikidata_qid": "Q4693589"
+    },
+    {
+      "ad": "Tarihi Asansör",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1907 yılında Mithatpaşa Caddesi ile Halilrıfatpaşa semtini birbirine bağlamak amacıyla inşa edilen tuğla kuleli yapı, körfez manzarası ve mühendislik mirasıyla öne çıkar.",
+      "gorsel_arama_terimi": "Asansor Izmir",
+      "wikidata_qid": "Q4803816"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Boyoz",
+      "aciklama": "Mayasız hamurun ince katlar halinde açılarak fırınlanmasıyla hazırlanan, haşlanmış yumurta eşliğinde tüketilen geleneksel hamur işi."
+    },
+    {
+      "ad": "İzmir Kumrusu",
+      "aciklama": "Nohut mayalı özel ekmeğin içine tulum peyniri, domates ve biber konularak hazırlanan yöresel sandviç."
+    },
+    {
+      "ad": "Şambali Tatlısı",
+      "aciklama": "İrmik, yoğurt ve şerbetle yapılan, üzerine badem yerleştirilerek tepside fırınlanan köklü sokak lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava mekanlarını ve tarihi sokakları yürüyerek keşfetmek için en ılıman dönemdir.",
+    "ulasim_notu": "İlçeye tramvay, metro, banliyö treni ve deniz yolu vapur iskeleleri üzerinden kesintisiz erişim sağlanmaktadır.",
+    "kulturel_ipucu": "Kemeraltı sokaklarında gezerken tarihi Kızlarağası Hanı'nın avlusunu ve geleneksel el sanatları atölyelerini rotaya dahil etmek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Izmir Clock Tower",
+    "Kemeralti Market Izmir",
+    "Agora of Smyrna",
+    "Asansor Izmir"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Ödemiş",
+  "ilce_slug": "odemis",
+  "ilce_qid": "Q293927",
+  "spot": "Bozdağlar'ın güney eteklerinde bereketli Küçük Menderes Havzası'na uzanan Ödemiş, Birgi'nin ahşap mimari mirası ve dağ gölleriyle Ege'nin köklü yerleşimlerindendir.",
+  "genel_bakis": "Ödemiş, İzmir'in doğusunda Bozdağlar silsilesi ile Aydın Dağları arasında uzanan bereketli Küçük Menderes Ovası üzerine kuruludur. Antik çağlardan itibaren tarımsal verimliliğiyle öne çıkan bölge, Aydınoğulları Beyliği döneminde önemli bir siyasi ve idari merkez haline gelmiştir. Günümüzde ilçe, geleneksel sivil mimarisi, zengin dokuma kültürü ve asırlık çınar ağaçlarının gölgelediği tarihi meydanlarıyla geçmişin izlerini canlı tutmaktadır.\n\nİlçenin kuzeyinde yükselen Bozdağ etekleri ve Gölcük Gölü çevresi, yaz aylarında serinleyen yayla iklimiyle Akdeniz havzasının tipik sıcağından ayrışan özgün bir coğrafya sunar. Birgi Tarihi Kenti'nde korunan konaklar ve ahşap işçiliği yüksek anıtsal yapılar, Osmanlı ve Beylikler döneminin gündelik yaşam kültürünü günümüze aktaran başlıca kültürel değerler arasındadır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çakırağa Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Birgi mahallesinde yer alan üç katlı konak, 18. yüzyıl Osmanlı sivil mimarisinin Ege'deki en yetkin örneklerindendir. Geniş ahşap saçakları, kalemişi duvar resimleri ve İstanbul ile İzmir panoramalarını betimleyen tavan süslemeleri yapının mimari kimliğini belirler.",
+      "gorsel_arama_terimi": "Çakırağa Konağı",
+      "wikidata_qid": "Q12813133"
+    },
+    {
+      "ad": "Aydınoğlu Mehmet Bey Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Birgi'de 1312 yılında inşa edilen Aydınoğulları dönemine ait ulu cami, ahşap direkli hipostil plan şeması ve çinili mihrabıyla tanınır. Kündekari tekniğiyle yapılmış ahşap minberi ve ahşap sütun başlıkları dönemin zanaat ustalığını yansıtır.",
+      "gorsel_arama_terimi": "Birgi Ulu Camii",
+      "wikidata_qid": "Q4831201"
+    },
+    {
+      "ad": "Gölcük Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bozdağlar üzerinde yaklaşık 1050 metre rakımda konumlanan tektonik kökenli bir tatlı su gölüdür. Çam ormanlarıyla çevrili kıyı şeridi ve çevresindeki yürüyüş yolları, havzanın serin dağ ekosistemini gözlemleme imkanı sunar.",
+      "gorsel_arama_terimi": "Ödemiş Gölcük Gölü",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ödemiş Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "İlçe merkezinde yer alan müzede, Küçük Menderes Havzası'ndaki antik yerleşimlerden ve höyüklerden çıkarılan arkeolojik eserler ile yöreye özgü ipek dokumacılığı ve efelik kültürünü belgeleyen etnografik koleksiyonlar sergilenir.",
+      "gorsel_arama_terimi": "Ödemiş Müzesi",
+      "wikidata_qid": "Q6058913"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Ödemiş Köftesi",
+      "aciklama": "Kıyma, irmik veya kurutulmuş ekmek içi ile baharatların yoğrulmasıyla hazırlanan, yağlı kağıt üzerinde ızgarada pişirilip tereyağlı pide üzerinde toz biberli sosla sunulan tescilli lezzet."
+    },
+    {
+      "ad": "Töngül Pidesi",
+      "aciklama": "Mayalı hamur üzerine kavrulmuş kıyma, maydanoz ve yöreye özgü peynir harcı konularak odun fırınında pişirilen geleneksel fırın ürünü."
+    },
+    {
+      "ad": "Ödemiş Patatesi",
+      "aciklama": "Küçük Menderes Ovası'nın alüvyal topraklarında yetişen, sarı eti ve yüksek lezzet kalitesiyle bilinen tescilli tarım ürünü."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi sokaklar ve kırsal alanlar için nisan-mayıs ile eylül-ekim ayları elverişlidir; Gölcük Gölü ve yaylalar yaz aylarında serin iklimiyle tercih edilir.",
+    "ulasim_notu": "İzmir Basmane Garı'ndan kalkan bölgesel tren seferleri veya İzmir Şehirlerarası Otobüs Terminali'nden hareket eden kara yolu araçlarıyla ilçeye ulaşım sağlanır.",
+    "kulturel_ipucu": "Tarihi Birgi yerleşiminde ahşap konaklar arasındaki Arnavut kaldırımlı dar sokakları yürüyerek keşfetmek ve pazar yerlerinde yerel ipek dokumalarını incelemek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çakırağa Konağı Birgi",
+    "Aydınoğlu Mehmet Bey Camii Birgi",
+    "Ödemiş Gölcük Gölü",
+    "Birgi Tarihi Evleri"
+  ]
+}

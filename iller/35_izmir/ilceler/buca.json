@@ -1,0 +1,63 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Buca",
+  "ilce_slug": "buca",
+  "ilce_qid": "Q2672826",
+  "spot": "Tarihi Levanten köşkleri, görkemli su kemerleri ve geniş koruluklarıyla İzmir’in köklü kültürel belleğini yaşatan Buca, geçmiş ile kentsel dinamizmi buluşturan anıtsal bir mirasa sahiptir.",
+  "genel_bakis": "İzmir Körfezi’nin güneydoğusunda yer alan Buca, antik çağlardan itibaren yerleşim gören verimli toprakları ve özellikle on dokuzuncu yüzyılda şekillenen Levanten kültürüyle öne çıkar. Kentin ticaret burjuvazisi tarafından inşa edilen ihtişamlı bağ köşkleri, geniş bahçeleri ve dönemin zarif mimari üslubunu taşıyan taş yapıları, ilçenin kendine özgü yerleşim dokusunu meydana getirir. Dönemin demiryolu hattıyla liman kentine bağlanan ilçe, tarihsel süreçte farklı kültürlerin bir arada ürettiği zengin bir miras alanı kimliği kazanmıştır.\n\nİlçe sınırlarında yükselen anıtsal Kızılçullu Su Kemerleri, Roma döneminden Osmanlı’ya uzanan mühendislik birikiminin izlerini taşırken; günümüzde üniversite kampüsleri, geniş kültür parkları ve gölet çevresindeki rekreasyon alanları kentsel yaşama derinlik katar. Geleneksel Ege bağcılığı ve zeytincilik kültürünün izlerini koruyan Buca, mimarlık tarihi, endüstriyel miras ve kültürel etkinlik odaklarıyla kentin en karakteristik durakları arasında yer alır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kızılçullu Su Kemerleri",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Melez Çayı üzerinde yükselen ve Roma dönemine kadar uzanan köklere sahip olan anıtsal su kemerleri, kente su taşımak amacıyla inşa edilmiş ve Osmanlı devrinde de onarılarak kullanılmıştır.",
+      "gorsel_arama_terimi": "Kızılçullu Su Kemerleri",
+      "wikidata_qid": "Q6073841"
+    },
+    {
+      "ad": "Baltazzi Köşkü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On dokuzuncu yüzyılın ortalarında Levanten Baltazzi ailesi tarafından yaptırılan ve neoklasik üslubu yansıtan görkemli yapı, geniş bahçesi ve dönem mimarisini yansıtan süslemeleriyle bilinir.",
+      "gorsel_arama_terimi": "Baltazzi Köşkü Buca",
+      "wikidata_qid": "Q109318685"
+    },
+    {
+      "ad": "Rees Köşkü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Levanten tüccar Rees ailesi tarafından inşa ettirilen ve günümüzde eğitim kurumu bünyesinde korunan tarihi köşk, Buca’nın köklü demiryolu ve ticaret geçmişini yansıtan özgün mimarisiyle dikkat çeker.",
+      "gorsel_arama_terimi": "Rees Köşkü Buca",
+      "wikidata_qid": "Q109318856"
+    },
+    {
+      "ad": "Buca Gölet",
+      "kategori": "Doğal Alan",
+      "aciklama": "Geniş korulukları, yürüyüş yolları, amfitiyatrosu ve yapay su yüzeyiyle ilçe sakinlerine açık hava dinlenme ve rekreasyon alanı sunan ferah bir çevre düzenlemesidir.",
+      "gorsel_arama_terimi": "Buca Gölet",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Boyoz ve Fırın Yumurta",
+      "aciklama": "Mayasız hamurun ince katlar halinde açılarak fırınlanmasıyla hazırlanan çıtır hamur işi, uzun süre fırında pişmiş haşlama yumurta eşliğinde kentin vazgeçilmez sabah lezzetidir."
+    },
+    {
+      "ad": "İzmir Kumrusu",
+      "aciklama": "Nohut mayalı özel susamlı ekmek içerisine tulum peyniri, domates ve biber konularak hazırlanan geleneksel bir sandviç çeşididir."
+    },
+    {
+      "ad": "Şevketi Bostan",
+      "aciklama": "Ege mutfağının yabani ot mirasını simgeleyen dikenli şevketi bostan bitkisinin kuzu eti veya zeytinyağı ve terbiyeli sos ile ağır ateşte pişirildiği geleneksel yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Tarihi köşk sokaklarında ve açık alanlarda rahat yürüyüşler yapmak için ilkbahar ile sonbahar ayları en konforlu dönemdir.",
+    "ulasim_notu": "İzmir Banliyö Sistemi (İZBAN) Şirinyer istasyonu ve Konak yönünden kalkan sık belediye otobüs hatları ile ilçeye rahatlıkla erişilebilir.",
+    "kulturel_ipucu": "Köşklerin bir kısmı üniversite veya kamu kurumları bünyesinde yer aldığından dış cephe ve bahçe düzenlerini saygıyla fotoğraflamak yerinde olacaktır."
+  },
+  "gorsel_arama_terimleri": [
+    "Kızılçullu Su Kemerleri",
+    "Baltazzi Köşkü Buca",
+    "Rees Köşkü Buca"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Kiraz",
+  "ilce_slug": "kiraz",
+  "ilce_qid": "Q2709049",
+  "spot": "Küçük Menderes Havzası'nın doğu ucunda, Bozdağlar eteklerinde kurulu Kiraz; antik kale kalıntıları, tarihi camileri ve bereketli yaylalarıyla öne çıkar.",
+  "genel_bakis": "İzmir'in en doğusunda yer alan Kiraz, antik çağda Klaos adıyla anılan ve Küçük Menderes Nehri'nin kollarınca sulanan dağlık bir coğrafyada konumlanır. Bozdağlar silsilesinin eteklerinde kurulan ilçe, verimli vadisi ve yüksek rakımlı yaylalarıyla geleneksel Ege tarım ve hayvancılık kültürünü günümüze taşır. Bölgenin çevresindeki dağlık alanlar ve stratejik geçitler, Lidya ve Helenistik dönemlerden itibaren yerleşime sahne olmuştur.\n\nİlçe merkezinde ve çevre köylerde yer alan Hisar Kalesi, Şemsiler Köyü kaya mezarları ile Aydınoğulları Beyliği ve Osmanlı dönemine ait cami ve hamam kalıntıları, ilçenin tarihi derinliğini yansıtır. Geleneksel pazar kültürü, dağ köylerinde sürdürülen dokuma ve ahşap işçiliği ile süt ürünleri üretimi, Kiraz'ın özgün kültürel dokusunu oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hisar Kalesi (Kiraz Kalesi)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hakim bir tepe üzerinde yükselen kale, antik çağlardan itibaren gözetleme ve savunma amacıyla kullanılmış taş duvar kalıntılarına sahiptir.",
+      "gorsel_arama_terimi": "Kiraz Hisar Kalesi İzmir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Şemsiler Kaya Mezarları",
+      "kategori": "Antik Kent",
+      "aciklama": "Şemsiler Mahallesi yakınlarında yer alan ve ana kayaya oyulmuş antik mezar odaları, bölgedeki erken dönem yerleşim izlerini gözler önüne serer.",
+      "gorsel_arama_terimi": "Kiraz Şemsiler Kaya Mezarları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Suludere Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geleneksel moloz taş ve tuğla örgü tekniğiyle inşa edilen tarihi ibadethane, Osmanlı dönemi kırsal mimarisinin yalın örneklerindendir.",
+      "gorsel_arama_terimi": "Kiraz Suludere Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Çatak Göleti ve Yaylası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Bozdağlar eteklerinde yer alan gölet ve etrafındaki çam ormanları, zengin bitki örtüsü ve yürüyüş rotalarıyla ilçenin başlıca doğa alanlarındandır.",
+      "gorsel_arama_terimi": "Kiraz Çatak Yaylası",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kiraz Tulum Peyniri",
+      "aciklama": "Bozdağlar yaylalarında otlayan koyun ve keçilerin sütünden geleneksel yöntemlerle mayalanarak deride olgunlaştırılan tuzlu peynir."
+    },
+    {
+      "ad": "Kiraz Pidesi",
+      "aciklama": "Karasaban unundan açılan hamurun yöresel tulum peyniri, kıyma veya otlu iç harçla odun ateşinde pişirilmesiyle hazırlanır."
+    },
+    {
+      "ad": "Keşkek",
+      "aciklama": "Özellikle köy düğünleri ve cemiyetlerinde dövülmüş buğday ile etin bakır kazanlarda uzun süre kaynatılıp dövülmesiyle yapılan yöresel yemek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları, yayla rotalarını yürümek ve vadi tabanındaki tarımsal hareketliliği gözlemlemek için uygundur.",
+    "ulasim_notu": "İzmir merkezden Ödemiş üzerinden kara yolu ile yaklaşık iki saatte ulaşılır; ilçe merkezinden dağ köylerine minibüs hatları bulunur.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında köylülerin getirdiği taze süt ürünleri, kestane ve dağ kekiği gibi yerel mahsuller doğrudan incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Kiraz Hisar Kalesi İzmir",
+    "Kiraz Bozdağlar manzarası",
+    "Kiraz Çatak Göleti",
+    "Kiraz İzmir tarihi cami"
+  ]
+}

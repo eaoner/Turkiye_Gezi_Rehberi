@@ -1,0 +1,59 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Menemen",
+  "ilce_slug": "menemen",
+  "ilce_qid": "Q49106391",
+  "spot": "Gediz Deltası'nın verimli alüvyon topraklarında kurulu Menemen; köklü çömlekçilik geleneği, Osmanlı dönemi anıtsal mimarisi ve zengin tarımsal mirasıyla İzmir'in kuzey kapısını oluşturur.",
+  "genel_bakis": "Gediz Nehri'nin bereketli havzasında yer alan Menemen, antik çağlardan günümüze kesintisiz bir yerleşim dokusu taşır. Antik dönemde Larissa ve Temnos gibi Aiol kentlerinin etki alanında gelişen ilçe, Osmanlı döneminde tarımsal üretimi ve el sanatlarıyla bölgenin önemli ticaret merkezlerinden biri olmuştur. Tarihi sokaklarında yükselen Taşhan ve Mahkeme Camii, ilçenin geçmiş yüzyıllardaki ticari ve idari ağırlığını yansıtır.\n\nİlçenin kimliğini biçimlendiren en belirgin unsurlardan biri, Gediz'in killi toprağından beslenen asırlık çömlekçilik zanaatıdır. Atölyelerde şekillenen testi ve amforalar geleneksel üretim biçimlerini yaşatırken, bereketli ovada yetişen tarım ürünleri yerel mutfağın temelini oluşturur. Gediz Deltası'nın kıyı kesimlerine uzanan doğal sulak alanlar ise biyolojik çeşitliliğe ev sahipliği yaparak Menemen'i kültürel ve ekolojik dengenin buluştuğu bir kavşak kılar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Menemen Taşhan",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On yedinci yüzyıl başlarında Şeyh Kâmil Efendi tarafından inşa ettirildiği rivayet edilen yapı, kesme taş ve tuğla örgülü klasik Osmanlı han mimarisini temsil eder. Avlulu ve iki katlı plan şemasıyla ticaret kervanlarına hizmet vermiş olan eser, restorasyon sonrasında geleneksel el sanatları ve çömlekçilik merkezine dönüştürülmüştür.",
+      "gorsel_arama_terimi": "Menemen Taşhan",
+      "wikidata_qid": "Q115863261"
+    },
+    {
+      "ad": "Mahkeme Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On altıncı yüzyıl Osmanlı dönemine tarihlenen ve kubbeli planıyla dikkat çeken ibadethane, avlusundaki haziresi ve klasik taş işçiliğiyle ilçenin köklü dini yapıları arasında yer alır.",
+      "gorsel_arama_terimi": "Menemen Mahkeme Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Tarihi Menemen Çömlekçi Atölyeleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Gediz Nehri yatağından temin edilen killi toprakla yüzyıllardır sürdürülen çömlekçilik zanaatının icra edildiği atölyeler; geleneksel fırınları, tezgâhları ve açık hava kurutma alanlarıyla canlı bir üretim mirası sunar.",
+      "gorsel_arama_terimi": "Menemen çömlek atölyesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Larissa Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Menemen yakınlarındaki Buruncuk Köyü sınırlarında yer alan kent, Aiol birliğinin önemli savunma ve yerleşim merkezlerinden biridir. Akropol tepesindeki sur kalıntıları ve teras duvarları antik Aiolya coğrafyasının erken dönem izlerini sergiler.",
+      "gorsel_arama_terimi": "Larissa Antik Kenti Menemen",
+      "wikidata_qid": "Q1798363"
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Menemen menemeni",
+      "aciklama": "Gediz Ovası'nda yetişen ince kabuklu domates ve yeşil biberin zeytinyağında ağır ağır pişirilip yumurta ile buluşturulmasıyla hazırlanan, ilçenin adıyla özdeşleşmiş geleneksel yemektir."
+    },
+    {
+      "ad": "Menemen çömlek yoğurdu",
+      "aciklama": "Bölgedeki sütlerden mayalanarak Menemen'in geleneksel toprak kaplarında olgunlaştırılan; kıvamı, kaymağı ve yoğun aromasıyla öne çıkan geleneksel yoğurt türüdür."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları ılık hava dalgasıyla açık hava gezileri ve tarihi yürüyüşler için en elverişli zaman dilimidir.",
+    "ulasim_notu": "İzmir kent merkezinden İZBAN banliyö treni veya kuzey aksındaki karayolu hatlarıyla ilçeye doğrudan erişim sağlanır.",
+    "kulturel_ipucu": "İlçedeki geleneksel çömlek atölyelerinde toprağın işlenişini ve geleneksel fırınlama aşamalarını doğrudan gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Menemen Taşhan",
+    "Menemen Mahkeme Camii",
+    "Larissa Antik Kenti Menemen"
+  ]
+}

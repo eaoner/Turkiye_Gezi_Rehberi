@@ -1,0 +1,53 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Torbalı",
+  "ilce_slug": "torbali",
+  "ilce_qid": "Q1011344",
+  "spot": "Küçük Menderes Havzası'nın verimli topraklarında yükselen Torbalı, Metropolis Antik Kenti ve köklü tarım mirasıyla öne çıkar.",
+  "genel_bakis": "Torbalı, İzmir'in güneydoğusunda, verimli Küçük Menderes Ovası üzerine kurulu köklü bir yerleşim merkezidir. Antik çağlardan bu yana stratejik ticaret ve geçiş yollarının kesişim noktasında yer alan ilçe, tarih boyunca farklı medeniyetlerin tarımsal ve kentsel üretimine ev sahipliği yapmıştır. Yamaçlara yaslanan Metropolis kalıntıları, kentin Klasik ve Helenistik dönemden Roma ve Bizans çağlarına uzanan kesintisiz geçmişini gözler önüne serer.\n\nGünümüzde zengin ova topraklarında süren tarımsal üretim ile endüstriyel dinamizmi harmanlayan ilçe, demiryolu ulaşımındaki merkezi konumuyla Ege kırsalının iç kesimlerle bağlantısını kurar. Çevresini kuşatan zeytinlikler, pamuk tarlaları ve geleneksel köy yerleşimleri, Torbalı'yı Ege'nin kadim üretim kültürünü yakından kavramak isteyenler için önemli bir gezi durağı haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Metropolis Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Yeniköy ve Özbey köyleri arasındaki tepede konumlanan antik kent; tiyatro, bouleuterion, stoa, agora ve Roma hamamı kalıntılarıyla Helenistik ve Roma dönemlerinin görkemli izlerini taşır.",
+      "gorsel_arama_terimi": "Metropolis Ionia",
+      "wikidata_qid": "Q1585860"
+    },
+    {
+      "ad": "Torbalı Tarihi Tren İstasyonu",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Anadolu'nun ilk demiryolu hattı olan İzmir-Aydın hattı kapsamında 19. yüzyılda inşa edilen taş istasyon binası, bölgenin tarımsal ticaret tarihine tanıklık eden endüstri mirası yapılarındandır.",
+      "gorsel_arama_terimi": "Torbali railway station",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Abdülhamid Han Çeşmesi ve Saat Kulesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde 19. yüzyıl sonu Osmanlı mimari zevkini yansıtan meydan anıtı, dönemin imar faaliyetlerinin somut bir hatırası olarak varlığını sürdürür.",
+      "gorsel_arama_terimi": "Torbali meydan cesmesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Zeytinyağlı Şevketi Bostan",
+      "aciklama": "Yöre kırsalından toplanan şevketi bostan bitkisinin sızma zeytinyağı ve taze kuzu eti veya sade olarak terbiye edilip pişirilmesiyle sunulan karakteristik bir Ege yemeğidir."
+    },
+    {
+      "ad": "Torbalı Kuru Domatesi",
+      "aciklama": "Küçük Menderes Ovası'nda hasat edilen etli salçalık domateslerin yaz aylarında geleneksel yöntemlerle güneşte kurutulmasıyla hazırlanan coğrafi lezzettir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Metropolis Antik Kenti açık arazide ve tepelik alanda yer aldığından, yürüyüş ve inceleme için ılıman hava şartlarının sürdüğü ilkbahar ve sonbahar ayları en uygun dönemdir.",
+    "ulasim_notu": "İzmir merkezinden İZBAN banliyö treni hattıyla Torbalı ve Tepeköy istasyonlarına doğrudan ulaşılabilir; antik kente ilçe merkezinden minibüs veya taksiyle geçilir.",
+    "kulturel_ipucu": "Metropolis Antik Kenti'nin tiyatro basamaklarından Küçük Menderes Ovası'na uzanan tarım havzası manzarasını gün batımına yakın saatlerde izlemek mümkündür."
+  },
+  "gorsel_arama_terimleri": [
+    "Metropolis Ionia",
+    "Torbali railway station",
+    "Metropolis antik kenti Izmir",
+    "Torbali Izmir"
+  ]
+}

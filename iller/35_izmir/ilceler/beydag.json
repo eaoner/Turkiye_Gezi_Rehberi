@@ -1,0 +1,56 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Beydağ",
+  "ilce_slug": "beydag",
+  "ilce_qid": "Q1831365",
+  "spot": "Küçük Menderes Havzası'nın doğu ucunda kestane ormanları, tarihi kalesi ve baraj gölü manzaralarıyla öne çıkan sakin ilçe.",
+  "genel_bakis": "Beydağ, İzmir'in en doğusunda, Aydın Dağları ile Bozdağlar silsilesinin kesiştiği verimli Küçük Menderes Havzası tabanında yer alır. Antik dönemde Hypaipa ve Neikaia gibi önemli Lydia kentleriyle bağlantılı yollar üzerinde kurulan yerleşim, tarih boyunca tarımsal zenginliği ve stratejik geçit konumuyla önemini korumuştur. İlçe merkezine hâkim tepe üzerinde yükselen tarihi kale surları, bölgenin çok katmanlı geçmişinin günümüze ulaşan en belirgin simgesidir.\n\nİlçenin coğrafi karakterini yüksek rakımlı yaylalar, dik yamaçları kaplayan asırlık kestane ağaçları ve Küçük Menderes Nehri üzerinde kurulu Beydağ Barajı şekillendirir. Geleneksel Ege köy yaşamının ve tarım kültürünün korunduğu Beydağ, incir, kestane ve ceviz üretimiyle tanınır. Dağ eteklerindeki yürüyüş güzergâhları ve baraj havzasının sunduğu geniş su manzaraları, kırsal dokuyu keşfetmek isteyenler için özgün rotalar sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Beydağ Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezine hâkim kayalık bir tepe üzerinde yer alan kale, Helenistik ve Roma dönemlerinden izler taşır. Bizans ve Aydınoğulları Beyliği dönemlerinde onarılarak kullanılan surlar, ilçe merkezi ve vadi tabanını kapsayan geniş bir görüş açısı sunar.",
+      "gorsel_arama_terimi": "Beydağ Kalesi İzmir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Beydağ Baraj Gölü",
+      "kategori": "Doğal Alan",
+      "aciklama": "Küçük Menderes Nehri üzerinde sulama amacıyla inşa edilen baraj, su toplama havzası etrafındaki tepeler ve vadi manzaralarıyla ilçenin önemli doğal alanlarındandır. Göl kıyısındaki yollar doğa yürüyüşü ve fotoğrafçılık için uygundur.",
+      "gorsel_arama_terimi": "Beydağ Barajı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Beydağ Kestane Ormanları ve Yaylaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Aydın Dağları yamaçlarında yer alan yüksek rakımlı yaylalar, asırlık kestane ağaçları ve serin su kaynaklarıyla çevrilidir. Sonbahar aylarında hasat hareketliliğinin yaşandığı yaylalar, geleneksel tarım peyzajını yansıtır.",
+      "gorsel_arama_terimi": "Beydağ kestane ormanları",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Beydağ Kestanesi",
+      "aciklama": "Aydın Dağları yamaçlarında yetiştirilen, iri yapısı ve aromatik tadıyla bilinen tescilli kestane türüdür."
+    },
+    {
+      "ad": "Beydağ Kuru İnciri",
+      "aciklama": "Havzanın mikroklimal yapısı ve rüzgâr akımlarıyla doğal olarak kurutulan, ince kabuklu ve yüksek şeker oranına sahip incir."
+    },
+    {
+      "ad": "Otlu Ege Böreği",
+      "aciklama": "Bölge dağlarından toplanan ısırgan, arapsaçı ve şevketi bostan gibi yabani otların çökelek peyniriyle harmanlanarak sacda pişirildiği börek."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları; özellikle kestane hasadının yapıldığı eylül-ekim dönemi yürüyüş ve doğa gözlemi için en uygun zamandır.",
+    "ulasim_notu": "İzmir merkezine yaklaşık 140 km uzaklıktadır. Ödemiş veya Tire üzerinden kara yolu bağlantılarıyla düzenli olarak ulaşım sağlanır.",
+    "kulturel_ipucu": "Haftalık ilçe pazarında çevre köylerden getirilen dağ kestaneleri, taze otlar, zeytinyağı ve el kırması zeytinler bulunabilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Beydağ Kalesi İzmir",
+    "Beydağ Barajı",
+    "Beydağ manzarası"
+  ]
+}

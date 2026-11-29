@@ -1,0 +1,68 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Seferihisar",
+  "ilce_slug": "seferihisar",
+  "ilce_qid": "Q2523774",
+  "spot": "Ege kıyısında binlerce yıllık İon mirasını, mandalina bahçelerini ve sakin yaşam felsefesini bir araya getiren kadim sahil kenti.",
+  "genel_bakis": "İzmir'in güneybatısında yer alan Seferihisar, Ege Denizi kıyısındaki yarımada coğrafyasında zeytinlikler ve narenciye bahçeleriyle çevrili köklü bir yerleşimdir. 12 İon kentinden biri olan Teos'un liman ticareti ve sanat merkezi kimliği, ilçenin tarihsel derinliğini belirler. 2009 yılında Türkiye'nin ilk sakin şehri seçilen ilçe, yerel üretim odaklı pazar geleneği ve kıyı yerleşimleriyle öne çıkar.\n\nSığacık sur içi sokakları, geleneksel taş mimarisi ve kale dokusuyla ilçenin en canlı tarihi merkezini oluşturur. Akdeniz ikliminin belirgin özelliklerini taşıyan Seferihisar, zengin kıyı şeridi, mandalina bahçeleri ve tarımsal sürekliliğiyle tarih ile doğanın kesiştiği sakin bir Ege rotası sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Teos Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "MÖ 1. binyıla uzanan geçmişiyle 12 İon kentinden biri olan Teos; dönemin en büyük Dionysos Tapınağı kalıntıları, iyi korunmuş antik tiyatrosu, bouleuterion yapısı ve asırlık zeytin ağaçlarıyla çevrili liman kalıntılarını barındırır.",
+      "gorsel_arama_terimi": "Teos Antik Kenti",
+      "wikidata_qid": "Q1230107"
+    },
+    {
+      "ad": "Sığacık Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Selçuklular döneminde inşa edildiği bilinen ve 16. yüzyılda Osmanlılar tarafından Teos antik kalıntılarından alınan devşirme taşlarla güçlendirilen savunma kalesi; sur içi yerleşimiyle günümüze ulaşmıştır.",
+      "gorsel_arama_terimi": "Sığacık Kalesi",
+      "wikidata_qid": "Q28828005"
+    },
+    {
+      "ad": "Sığacık Sur İçi Evleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Kale surlarının çevrelediği dar sokaklarda sıralanan, beyaz badanalı ve kiremit çatılı geleneksel Ege evleri; sivil mimari dokusu ve cumbalı pencereleriyle özgün Akdeniz kentsel kimliğini sergiler.",
+      "gorsel_arama_terimi": "Sığacık sokakları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Seferihisar Ulu Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve 19. yüzyıl Osmanlı dönemi mimari özelliklerini yansıtan taş duvarlı, ahşap tavanlı cami; ilçenin geleneksel merkez dokusunun simge yapılarındandır.",
+      "gorsel_arama_terimi": "Seferihisar Ulu Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Seferihisar Armola Peyniri",
+      "aciklama": "Koyun ve keçi sütü telemesinin tulum veya kaplarda zeytinyağı ile olgunlaştırılmasıyla hazırlanan, Seferihisar'a özgü kremamsı sürülebilir yöresel peynir."
+    },
+    {
+      "ad": "Ekmek Dolması",
+      "aciklama": "Özel olarak pişirilen yuvarlak somun ekmeğin içinin oyulup kıymalı, soğanlı ve çam fıstıklı harçla doldurularak fırınlanmasıyla yapılan geleneksel yemek."
+    },
+    {
+      "ad": "Enginar Dolması",
+      "aciklama": "Ege'nin taze çanak enginarlarının dereotu, taze soğan ve pirinçli harçla doldurularak zeytinyağında pişirildiği klasik yöresel lezzet."
+    },
+    {
+      "ad": "Mandalina Tatlısı",
+      "aciklama": "Bölgede bolca yetişen satsuma cinsi mandalinaların kabuklarıyla birlikte şerbetlenmesiyle hazırlanan hafif ve aromatik tatlı."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ayları antik kentleri ve doğayı keşfetmek, sonbahar ise mandalina hasadını gözlemlemek için uygundur.",
+    "ulasim_notu": "İzmir merkezinden Fahrettin Altay aktarma merkezinden kalkan belediye otobüsleri ve minibüslerle düzenli ulaşım sağlanır.",
+    "kulturel_ipucu": "Pazar günleri kurulan yerel üretici pazarında kadınların hazırladığı ev yapımı hamur işleri ve geleneksel peynirler temin edilebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Teos Antik Kenti",
+    "Sığacık Kalesi",
+    "Sığacık sokakları",
+    "Teos Dionysos Tapınağı"
+  ]
+}

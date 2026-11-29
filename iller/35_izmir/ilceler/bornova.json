@@ -1,0 +1,58 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Bornova",
+  "ilce_slug": "bornova",
+  "ilce_qid": "Q894012",
+  "spot": "Yeşilova Höyüğü ile İzmir'in sekiz bin beş yüz yıllık tarihini aydınlatan Bornova, görkemli Levanten köşkleri ve köklü kültürel mirasıyla kentin tarih ve akademi merkezidir.",
+  "genel_bakis": "İzmir Körfezi'nin doğusunda verimli bir ova üzerine kurulan Bornova, köklü geçmişi ve zengin kültürel dokusuyla kentin en köklü yerleşimlerinden biridir. Yeşilova Höyüğü ve Yassıtepe Höyüğü kazılarında ortaya çıkarılan buluntular, İzmir tarihindeki ilk yerleşik hayatın ve tarım kültürünün günümüzden sekiz bin beş yüz yıl öncesine uzandığını ortaya koyar. Tarih boyunca verimli bahçeleri ve serin rüzgarlarıyla tanınan ilçe, antik dönemlerden Osmanlı'ya kadar stratejik bir ticaret ve yaşam alanı olmuştur.\n\nOn dokuzuncu yüzyılda Doğu Akdeniz ticaretinde etkili olan Levanten ailelerin yerleşmesiyle bölgede özgün bir mimari kimlik gelişmiştir. Geniş bahçeler içerisine inşa edilen Whittall, Paterson ve Murat Köşkü gibi anıtsal yapılar, döneminin mimarlık zarafetini ve çok kültürlü sosyal yaşamını günümüze taşır. Ege Üniversitesi kampüsü, müzeleri ve korunan tarihî konutlarıyla Bornova, geçmiş ile çağdaş yaşamın harmanlandığı önemli bir kültür merkezidir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Yeşilova Höyüğü ve Ziyaretçi Merkezi",
+      "kategori": "Antik Kent",
+      "aciklama": "İzmir'in bilinen en eski yerleşim alanı olan Yeşilova Höyüğü, Neolitik Çağ'a ait sekiz bin beş yüz yıllık buluntuları barındırır. Ziyaretçi merkezinde sergilenen çanak çömlekler, taş aletler ve canlandırmalar ilk tarım toplumunun günlük yaşamını ayrıntılı biçimde yansıtır.",
+      "gorsel_arama_terimi": "Yesilova Hoyugu Bornova",
+      "wikidata_qid": "Q6073167"
+    },
+    {
+      "ad": "Peterson Köşkü (Paterson Köşkü)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On dokuzuncu yüzyıl ortalarında inşa edilen ve İngiliz Levanten tüccar John Paterson'a ait olan yapı, geniş bahçesi ve neo-klasik mimari unsurlarıyla Bornova'daki Levanten kültür mirasının en görkemli örneklerinden biridir.",
+      "gorsel_arama_terimi": "Paterson Kosku Bornova",
+      "wikidata_qid": "Q6024953"
+    },
+    {
+      "ad": "Murat Köşkü",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "On dokuzuncu yüzyılın ikinci yarısında İngiliz kökenli bir Levanten ailesi tarafından yaptırılan köşk, ahşap süslemeli cephesi, taş işçiliği ve dönemin karakteristik Levanten sivil mimarisini yansıtan yapısıyla öne çıkar.",
+      "gorsel_arama_terimi": "Murat Kosku Bornova",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bornova Büyük Camii",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde yer alan ve Osmanlı klasik dönem mimarisini temsil eden cami, kare planlı harimi, kesme taş duvarları ve geleneksel haziresiyle ilçenin önemli ibadet ve buluşma noktalarındandır.",
+      "gorsel_arama_terimi": "Bornova Buyuk Camii",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bornova Misket Üzümü",
+      "aciklama": "Bölgenin hafif kireçli topraklarında ve ılıman mikroklimalarında yetişen, yoğun meyvemsi aroması ve ince kabuğuyla antik çağlardan bu yana bilinen tescilli yerel üzüm çeşididir."
+    },
+    {
+      "ad": "Bornova Kınalı Bamyası",
+      "aciklama": "İlçenin verimli tarım topraklarında geleneksel yöntemlerle yetiştirilen, uç kısımlarındaki hafif kızıllık ve zengin lif yapısıyla zeytinyağlı tencere yemeklerinde tercih edilen yerel sebzedir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, açık hava höyük kazı alanlarını ve Levanten köşklerinin korunaklı bahçelerini yürüyerek keşfetmek için en uygun iklim şartlarını sunar.",
+    "ulasim_notu": "İzmir kent merkezinden metro hattı ile Bornova ve Evka-3 istasyonlarına doğrudan ulaşım sağlanır; ilçe içi noktalara ise yerel hatlar ve dolmuşlarla erişim mümkündür.",
+    "kulturel_ipucu": "İlçedeki Levanten köşklerini gezerken Ege Üniversitesi kampüsü içindeki ve çevresindeki yapıların mimari detaylarını ve dönemin dış ticaret tarihini incelemek önerilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Paterson Kosku Bornova",
+    "Yesilova Hoyugu Bornova"
+  ]
+}

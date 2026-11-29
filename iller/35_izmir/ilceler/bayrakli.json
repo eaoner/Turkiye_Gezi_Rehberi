@@ -1,0 +1,51 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Bayraklı",
+  "ilce_slug": "bayrakli",
+  "ilce_qid": "Q812591",
+  "spot": "İzmir Körfezi'nin kuzeydoğu kıyısında yer alan Bayraklı, kentin binlerce yıllık kökenini barındıran Smyrna Höyüğü ve modern kıyı siluetiyle dikkat çeker.",
+  "genel_bakis": "Bayraklı, İzmir'in en eski yerleşim alanı olan Smyrna Höyüğü'ne ev sahipliği yapar. MÖ üçüncü binyıla kadar uzanan yerleşim katmanları, Athena Tapınağı kalıntıları ve arkaik dönem surları, İzmir'in kuruluş evresini somutlaştırır. İlçe, körfez boyunca uzanan coğrafi konumuyla tarihsel olarak deniz ticareti ve tarımsal yerleşim için stratejik bir merkez olmuştur.\n\nGünümüzde İzmir'in önemli ticaret ve iş merkezlerinden biri haline gelen ilçe, modern kentsel yapılaşmayı Yamanlar Dağı eteklerinden körfez kıyısına uzanan geniş bir alanda barındırır. Antik Smyrna kazı alanı ve Tantalos Efsanesi ile anılan kaya mezarı kalıntıları, çağdaş yerleşim dokusuyla iç içe geçerek kültürel bir katman oluşturur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Eski Smyrna Höyüğü",
+      "kategori": "Antik Kent",
+      "aciklama": "Tepekule mevkiinde yer alan höyük, İzmir'in bilinen en eski kent yerleşimidir. Athena Tapınağı, anıtsal çeşme ve arkaik döneme ait ev kalıntıları alanda incelenebilir.",
+      "gorsel_arama_terimi": "Smyrna Bayraklı",
+      "wikidata_qid": "Q6073809"
+    },
+    {
+      "ad": "Tantalos Mezarı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Yamanlar Dağı eteklerinde yer alan dairesel planlı tümülüs, antik dönem efsanelerinde adı geçen Frigya kralı Tantalos'a atfedilen anıtsal bir mezar yapısıdır.",
+      "gorsel_arama_terimi": "Tomb of Tantalus Bayraklı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bayraklı Sahil Parkı",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "İzmir Körfezi boyunca uzanan kıyı şeridi, yürüyüş ve bisiklet yolları ile körfez manzarasını bir arada sunan geniş kentsel rekreasyon alanıdır.",
+      "gorsel_arama_terimi": "İzmir Bayraklı sahil",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Boyoz",
+      "aciklama": "İnce açılmış mayasız hamurun kat kat yağlanmasıyla fırınlanan, haşlanmış karabiberli yumurta ile birlikte sunulan geleneksel İzmir hamur işi."
+    },
+    {
+      "ad": "İzmir Kumrusu",
+      "aciklama": "Nohut mayalı özel susamlı ekmek içerisine yerel malzemeler eklenerek hazırlanan simgesel sokak lezzeti."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Açık hava kazı alanı gezileri ve kıyı yürüyüşleri için sıcaklığın ılıman seyrettiği ilkbahar ve sonbahar ayları uygundur.",
+    "ulasim_notu": "İzban banliyö tren hattı ve İzmir tramvayı ile doğrudan ulaşılabilir; kent içi otobüs hatları merkez duraklara sık sefer düzenler.",
+    "kulturel_ipucu": "Eski Smyrna kazı alanını ziyaret ederken rehberli bilgilendirme panolarını takip etmek kentin katmanlı tarihini anlamayı kolaylaştırır."
+  },
+  "gorsel_arama_terimleri": [
+    "Smyrna Tepekule Bayraklı",
+    "Tantalus Bayraklı İzmir"
+  ]
+}

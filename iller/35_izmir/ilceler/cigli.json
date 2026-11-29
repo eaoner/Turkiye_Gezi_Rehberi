@@ -1,0 +1,63 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Çiğli",
+  "ilce_slug": "cigli",
+  "ilce_qid": "Q1908058",
+  "spot": "Gediz Deltası'nın sulak alan ekosistemini barındıran Çiğli, yüzlerce kuş türüne ev sahipliği yapan İzmir Kuş Cenneti ve kentsel doğal yaşam alanlarıyla öne çıkar.",
+  "genel_bakis": "İzmir Körfezi'nin kuzey kıyısında yer alan Çiğli, Gediz Nehri'nin taşıdığı alüvyonlarla şekillenen geniş kıyı ovası üzerinde kuruludur. Tarihsel olarak tarım ve tuz üretimiyle anılan bölge, günümüzde modern kent dokusu ile uluslararası öneme sahip sulak alan ekosistemini yan yana barındırır. Gediz Deltası'nın Çiğli sınırları içinde kalan bölümü, Akdeniz havzasının en kritik kuş göç ve üreme duraklarından biri niteliğindedir.\n\nİlçenin kıyı kesimindeki dalyanlar, lagünler ve tuzlalar; flamingolar başta olmak üzere tepeli pelikan, leylek ve sukuşları için yaşamsal bir sığınaktır. Çiğli aynı zamanda geniş rekreasyon alanları, İzmir Doğal Yaşam Parkı ve Sasalı Kent Ormanı ile kentsel yaşamı doğayla buluşturan zengin bir coğrafi kimlik sergiler.",
+  "gorulecek_yerler": [
+    {
+      "ad": "İzmir Kuş Cenneti (Gediz Deltası)",
+      "kategori": "Doğal Alan",
+      "aciklama": "Gediz Deltası sulak alanında yer alan bölge, flamingolar ve yüzlerce göçmen kuş türünün beslenme ve üreme sahasıdır; ahşap gözlem kuleleriyle zengin bir yaban hayatı gözlem rotası sunar.",
+      "gorsel_arama_terimi": "İzmir Kuş Cenneti flamingo",
+      "wikidata_qid": "Q8082046"
+    },
+    {
+      "ad": "İzmir Doğal Yaşam Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Sasalı bölgesinde geniş bir araziye yayılan park, hayvanların doğal ortamlarına yakın geniş barınaklarda yaşadığı ve binlerce ağaçla çevrili kapsamlı bir açık hava koruma sahasıdır.",
+      "gorsel_arama_terimi": "İzmir Doğal Yaşam Parkı Sasalı",
+      "wikidata_qid": "Q6073867"
+    },
+    {
+      "ad": "Çamaltı Tuzlası",
+      "kategori": "Seyir ve Rota",
+      "aciklama": "Türkiye'nin en eski ve en büyük deniz tuzu üretim alanlarından biri olan saha, geniş buharlaşma havuzları ve kıyısındaki lagün manzaralarıyla dikkat çeker.",
+      "gorsel_arama_terimi": "Çamaltı Tuzlası İzmir",
+      "wikidata_qid": "Q6081498"
+    },
+    {
+      "ad": "Sasalı Kent Ormanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Okaliptüs ve çam ağaçlarıyla kaplı geniş yeşil dokusuyla öne çıkan alan, uzun yürüyüş parkurları ve bisiklet yollarıyla deltaya komşu ferah bir rekreasyon koridorudur.",
+      "gorsel_arama_terimi": "Sasalı İzmir",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Deniz Börülcesi",
+      "aciklama": "Kıyı tuzlalarında ve delta bataklıklarında kendiliğinden yetişen, haşlandıktan sonra sarmısaklı zeytinyağı ile harmanlanan geleneksel bir Ege mezesidir."
+    },
+    {
+      "ad": "Boyoz",
+      "aciklama": "Mayasız hamurun kat kat açılarak fırınlanmasıyla hazırlanan ve fırınlanmış haşlanmış yumurta eşliğinde tüketilen İzmir klasiği hamur işidir."
+    },
+    {
+      "ad": "Şevketi Bostan",
+      "aciklama": "Kıyı ovalarında yetişen yabani dikensi bitkinin kök ve sürgünleriyle hazırlanan, zeytinyağlı veya kuzu etli terbiye ile pişirilen köklü bir Ege yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kuş göç hareketliliğinin arttığı ilkbahar ve sonbahar ayları deltayı gözlemlemek için en verimli dönemdir.",
+    "ulasim_notu": "İzmir merkezinden İZBAN raylı sistem hattı veya aktarma merkezlerinden kalkan otobüs hatlarıyla Çiğli ve Sasalı bölgesine ulaşım sağlanır.",
+    "kulturel_ipucu": "Deltadaki sulak alan ekosistemini korumak adına ziyaret sırasında belirlenmiş yürüyüş parkurlarının dışına çıkılmamalı ve kuş yuvalama sahalarından uzak durulmalıdır."
+  },
+  "gorsel_arama_terimleri": [
+    "İzmir Kuş Cenneti flamingo",
+    "Gediz Deltası Çiğli",
+    "İzmir Doğal Yaşam Parkı Sasalı"
+  ]
+}

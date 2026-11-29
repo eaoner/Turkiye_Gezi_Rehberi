@@ -1,0 +1,63 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Tire",
+  "ilce_slug": "tire",
+  "ilce_qid": "Q2747929",
+  "spot": "Küçük Menderes Havzası'nın bereketli topraklarında yeşeren Tire, beylikler ve Osmanlı döneminin anıtsal mimarisini zengin el sanatları geleneğiyle birleştirir.",
+  "genel_bakis": "Küçük Menderes Havzası'nın güneyinde, Güme Dağları'nın kuzey yamaçlarında konumlanan Tire, antik çağlardan bu yana kesintisiz iskân görmüş köklü bir yerleşim merkezidir. Aydınoğulları Beyliği döneminde önemli bir kültür ve idare merkezi kimliği kazanan kent, Osmanlı İmparatorluğu sürecinde de medreseleri, kütüphaneleri ve zaviye yapılarıyla ilim hayatının önde gelen duraklarından biri olmuştur. Tarihi sokak dokusunu çevreleyen hanlar, hamamlar ve minareler, ilçenin geçmişteki ticari ve idari gücünü somut biçimde yansıtır.\n\nİlçe, somut mimari mirasının yanı sıra asırlık zanaat kollarını günümüze taşıyan canlı çarşı kültürüyle de öne çıkar. Keçecilik, nalıncılık, beledi dokuması ve urgancılık gibi geleneksel el sanatları, tarihi arastalarda ustaların çabalarıyla varlığını sürdürmektedir. Ege'nin zengin florasından beslenen pazar geleneği, yerel üreticilerin sunduğu dağ otları ve asırlık zeytinliklerle bütünleşerek Tire'nin kırsal ve kentsel kimliğini şekillendirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Tire Kent Müzesi",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Eski belediye binasında hizmet veren müze, Aydınoğulları ve Osmanlı dönemlerine ait etnografik eserlerin yanı sıra beledi dokuması, keçecilik ve nalıncılık gibi ilçenin köklü zanaatlarını canlandırmalar eşliğinde sergiler.",
+      "gorsel_arama_terimi": "Tire Kent Müzesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Necip Paşa Kütüphanesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "1827 yılında Mehmed Necip Paşa tarafından inşa ettirilen kütüphane, neoklasik hatları ve kubbeli mimarisiyle dikkat çeker; bünyesinde yüzlerce nadide el yazması ve taşbaskı eser barındırır.",
+      "gorsel_arama_terimi": "Necip Paşa Kütüphanesi Tire",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Derekahve",
+      "kategori": "Doğal Alan",
+      "aciklama": "Güme Dağları'ndan süzülen kaynak sularının ulu çınar ağaçları ve tarihi su değirmenleriyle buluştuğu mesire alanı, vadinin serin mikroklİması ve dinlendirici su sesleriyle öne çıkar.",
+      "gorsel_arama_terimi": "Tire Derekahve",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Yoğurtluoğlu Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "15. yüzyıl sonlarında inşa edilen külliye, cami, medrese odaları, sıbyan mektebi ve haziresiyle erken Osmanlı dönemi çok işlevli mimarisinin dengeli bir örneğini teşkil eder.",
+      "gorsel_arama_terimi": "Yoğurtluoğlu Külliyesi Tire",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Tire Şiş Köftesi",
+      "aciklama": "Sadece kıyma ve tuz yoğrularak ince şişlerde pişirilen, tereyağlı domates sosu ve süzme yoğurt eşliğinde sunulan coğrafi işaretli tescilli kebap türüdür."
+    },
+    {
+      "ad": "Tire Çamur Peyniri",
+      "aciklama": "Yağlı tulum peyniri ve lorun dengeli harmanlanmasıyla elde edilen, yumuşak kıvamı ve zeytinyağıyla servis edilmesiyle bilinen geleneksel süt ürünüdür."
+    },
+    {
+      "ad": "Karadutlu Lor Tatlısı",
+      "aciklama": "Tuzsuz taze tatlı lor peynirinin üzerine Tire dağlarından toplanan karadutlardan kaynatılan koyu kıvamlı şerbetin gezdirilmesiyle hazırlanan hafif tatlıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları, hem Güme Dağları eteklerindeki yürüyüşler hem de tarihi çarşıları serin havada gezmek için en elverişli dönemdir.",
+    "ulasim_notu": "İzmir Basmane Garı'ndan kalkan bölgesel tren seferleri veya İzmir Otogarı'ndan hareket eden minibüslerle ilçeye karayolu üzerinden rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Salı günleri kurulan ve kentin sokaklarına yayılan tarihi Tire Pazarı, dağ köylerinden getirilen taze otlar ve beledi dokuması gibi el işlerini görmek için eşsiz bir ortam sunar."
+  },
+  "gorsel_arama_terimleri": [
+    "Tire Necip Pasa Kutuphanesi",
+    "Tire Derekahve",
+    "Yogurtluoglu Kulliyesi Tire"
+  ]
+}

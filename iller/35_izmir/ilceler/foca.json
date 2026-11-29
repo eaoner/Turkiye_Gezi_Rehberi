@@ -1,0 +1,60 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Foça",
+  "ilce_slug": "foca",
+  "ilce_qid": "Q1921294",
+  "spot": "Antik Phokaia mirasını taş sokakları, koruma altındaki tarihi kalesi ve Akdeniz foklarının sığınağı olan ada kıyılarıyla harmanlayan sahil yerleşimi.",
+  "genel_bakis": "Ege kıyılarında antik dönemden bugüne denizcilik kültürüyle öne çıkan Foça, İyonya'nın önemli yerleşimlerinden biri olan Phokaia'nın üzerinde yer alır. Tarih boyunca deniz ticaretinde etkin rol oynayan kent, Akdeniz havzasında kurduğu kolonilerle ve usta denizcileriyle bilinmektedir. Taş evlerle bezeli kentsel dokusu, geleneksel balıkçı barınakları ve körfezi çevreleyen savunma surları, ilçenin katmanlı geçmişini günümüze taşır.\n\nİlçe coğrafyası, girintili çıkıntılı koyları ve açıklarındaki Siren Kayalıkları ile Akdeniz foku gibi nesli tükenme tehlikesi altındaki türler için önemli bir doğal yaşam alanıdır. Tarihi taş mimarisini korumayı başaran sokaklar, kıyı boyunca uzanan surlar ve çevredeki anıtsal mezar kalıntıları, yerleşimin karakteristik Ege kimliğini belirleyen temel unsurlar arasında bulunur.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Beşkapılar Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Antik Phokaia surlarının üzerine Ceneviz ve Osmanlı dönemlerinde inşa edilen kıyı savunma kalesi, deniz cephesindeki beş kemerli kapısıyla bilinir.",
+      "gorsel_arama_terimi": "Foça Beşkapılar Kalesi",
+      "wikidata_qid": "Q23986873"
+    },
+    {
+      "ad": "Taş Ev (Pers Mezar Anıtı)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçenin girişinde yer alan ve kaya kütlesinin yontulmasıyla oluşturulan iki katlı anıtsal mezar, bölgedeki Pers egemenliği döneminden kalma özgün bir eserdir.",
+      "gorsel_arama_terimi": "Foça Taş Ev Pers Mezar Anıtı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Siren Kayalıkları",
+      "kategori": "Doğal Alan",
+      "aciklama": "Homeros'un Odysseia destanında adı geçen volkanik ada oluşumları, Akdeniz foklarının Türkiye kıyılarındaki önemli yaşam ve üreme alanlarındandır.",
+      "gorsel_arama_terimi": "Foça Siren Kayalıkları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eski Foça Tarihi Sokakları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel 19. yüzyıl taş mimarisini yansıtan konaklar, dar geçitler ve ahşap panjurlu evler, ilçenin korunmuş mimari kimliğini sergiler.",
+      "gorsel_arama_terimi": "Eski Foça taş evler",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Yoğurtlu Kupa Balığı",
+      "aciklama": "Kızartılan taze kupa balıklarının üzerine sarımsaklı süzme yoğurt ve kızdırılmış tereyağı gezdirilerek sunulan yöreye özgü bir balık yemeğidir."
+    },
+    {
+      "ad": "Foça Karası Üzümü",
+      "aciklama": "Antik dönemden bu yana bölgenin bağlarında yetiştirilen, koyu renkli ve aromatik yapısıyla bilinen yerel bir üzüm çeşididir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar ve sonbahar ayları hem açık hava yürüyüşleri hem de rüzgarlı kıyı koşullarını dengeli deneyimlemek için elverişlidir.",
+    "ulasim_notu": "İzmir kent merkezinden banliyö treni (İZBAN) ile Hatundere istasyonuna ulaşıldıktan sonra aktarma otobüsleriyle ilçe merkezine varılır.",
+    "kulturel_ipucu": "Kıyı şeridindeki koruma alanlarında deniz ekosistemini gözetmek ve ada kıyılarındaki hassas fok sığınaklarına yaklaşmamak gerekir."
+  },
+  "gorsel_arama_terimleri": [
+    "Foça Beşkapılar Kalesi",
+    "Foça Taş Ev",
+    "Foça Siren Kayalıkları",
+    "Eski Foça taş evler"
+  ]
+}

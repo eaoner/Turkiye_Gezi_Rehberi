@@ -1,0 +1,64 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Dikili",
+  "ilce_slug": "dikili",
+  "ilce_qid": "Q49102848",
+  "spot": "Kuzey Ege kıyılarında uzanan kumsalları, şifalı jeotermal kaynakları ve zeytinliklerle çevrili kırsal dokusuyla öne çıkan sahil ilçesi.",
+  "genel_bakis": "İzmir'in kuzey ucunda Çandarlı Körfezi boyunca uzanan Dikili, Ege Denizi ile Madra Dağları etekleri arasında yer alır. Antik çağlardan itibaren Aiolia bölgesinin kıyı yerleşimlerinden biri olan ilçe, köklü liman geçmişi ve verimli tarım arazileriyle bilinir. Dikili kıyı şeridi boyunca uzanan geniş kumsallar, berrak koylar ve zengin jeotermal su kaynakları, yörenin temel coğrafi kimliğini oluşturur.\n\nİlçe merkezi ile bağlı köylerinde zeytincilik, balıkçılık ve seracılık geleneksel yaşamın merkezinde bulunur. Güneyde yükselen Çandarlı Kalesi gibi anıtsal savunma yapıları ve Nebiler bölgesindeki ormanlık vadiler, Dikili'yi hem deniz hem de doğa rotaları açısından zengin bir keşif coğrafyası haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Çandarlı Kalesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Çandarlı Körfezi'ne hâkim burunda yer alan kale, Cenevizliler döneminde inşa edilmiş ve Osmanlı Sadrazamı Çandarlı Halil Paşa tarafından 15. yüzyılda güçlendirilmiştir. Beş kulesi ve taş sur duvarlarıyla günümüze iyi korunarak ulaşmıştır.",
+      "gorsel_arama_terimi": "Çandarlı Kalesi Dikili",
+      "wikidata_qid": "Q28826135"
+    },
+    {
+      "ad": "Nebiler Şelalesi ve Aşıklar Şelalesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "Nebiler Köyü sınırlarında Madra Dağları vadisinde bulunan şelale, yemyeşil çınar ağaçları ve volkanik kaya oluşumları arasında çağlayan berrak sularıyla doğal bir yürüyüş parkurudur.",
+      "gorsel_arama_terimi": "Nebiler Şelalesi Dikili",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Bademli Koyu ve Kalem Adası",
+      "kategori": "Doğal Alan",
+      "aciklama": "Zeytin bahçeleriyle çevrili Bademli açıklarında yer alan ada ve kıyı şeridi, sığ turkuaz suları ve antik çağlardan kalan kalıntı izleriyle bilinen doğal bir kıyı oluşumudur.",
+      "gorsel_arama_terimi": "Dikili Bademli Koyu",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Atatürk Botanik Bahçesi",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezinde yer alan botanik bahçesi, dünya genelinden yüzlerce farklı ağaç ve otsu bitki türüne ev sahipliği yapan bilimsel nitelikli bir yeşil alandır.",
+      "gorsel_arama_terimi": "Dikili Botanik Bahçesi",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Dikili Koruk Şerbeti",
+      "aciklama": "Olgunlaşmamış üzümlerin ezilerek suyunun çıkarılması ve şekerle dengelenmesiyle hazırlanan geleneksel ferahlatıcı ekşi içecek."
+    },
+    {
+      "ad": "Zeytinyağlı Deniz Börülcesi",
+      "aciklama": "Ege kıyılarından toplanan taze börülcelerin haşlanıp sarımsak, limon ve yörenin sızma zeytinyağı ile harmanlanmasıyla sunulan soğuk meze."
+    },
+    {
+      "ad": "Kabak Çiçeği Dolması",
+      "aciklama": "Sabahın erken saatlerinde açan taze kabak çiçeklerinin pirinç, soğan, dereotu ve zeytinyağı karışımıyla doldurulup pişirilmesiyle yapılan yöresel lezzet."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "İlkbahar sonu ve sonbahar ayları ılık havalarda tarihi yapıları gezmek ve doğa yürüyüşleri yapmak için en uygun dönemdir.",
+    "ulasim_notu": "İzmir Otogarı'ndan ve Aliağa İZBAN istasyonundan kalkan düzenli otobüs seferleriyle Çanakkale-İzmir kara yolu üzerinden ilçeye ulaşılır.",
+    "kulturel_ipucu": "Bademli ve Çandarlı mahallelerinde düzenlenen haftalık köy pazarlarında yerel üreticilerin zeytinyağları ve kurutulmuş otları incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Çandarlı Kalesi",
+    "Dikili sahili",
+    "Nebiler Şelalesi",
+    "Bademli Dikili"
+  ]
+}

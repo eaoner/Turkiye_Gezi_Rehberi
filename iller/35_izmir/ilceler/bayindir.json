@@ -1,0 +1,52 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Bayındır",
+  "ilce_slug": "bayindir",
+  "ilce_qid": "Q2192593",
+  "spot": "Küçük Menderes Havzası'nın bereketli topraklarında çiçekçilik geleneği ve köklü kaplıca kültürüyle öne çıkan sakin bir Ege ilçesi.",
+  "genel_bakis": "Bayındır, İzmir'in doğusunda Küçük Menderes Havzası'nda verimli tarım arazilerinin ve zeytinliklerin çevrelediği köklü bir yerleşimdir. İlçe, Türkiye'nin önemli süs bitkileri ve çiçek üretim merkezlerinden biri olarak tanınır. Verimli alüvyal ova üzerine kurulu yerleşim, antik çağlardan bu yana tarımsal zenginliğiyle dikkat çekmiştir.\n\nTarih boyunca çeşitli medeniyetlere ev sahipliği yapan ilçe dokusunda Osmanlı döneminden kalan camiler, türbeler ve geleneksel Ege mimarisine sahip sivil konutlar göze çarpar. Kuzeyindeki dağ eteklerinde yer alan şifalı jeotermal kaynakları ve Ergenli mevkisindeki kaplıcaları, ilçeyi tarımsal kimliğinin yanı sıra sağlık ve doğa odaklı bir durak haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Hacı Sinan Camii ve Külliyesi",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "İlçe merkezinde 16. yüzyılda inşa edilen külliye, cami, medrese ve hamam bölümleriyle klasik Osmanlı taş mimarisinin özelliklerini yansıtır.",
+      "gorsel_arama_terimi": "Bayındır Hacı Sinan Camii",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Ergenli ve Dereköy Kaplıcaları",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçe merkezine yakın mesafede yer alan jeotermal kaynaklar, antik dönemlerden beri kullanılan kükürtlü ve mineralli sularıyla bilinir.",
+      "gorsel_arama_terimi": "Bayındır Dereköy kaplıcaları",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Eski Hükümet Konağı",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Geç Osmanlı döneminde inşa edilen iki katlı taş yapı, dönemin idari mimari anlayışını ve kentsel estetiğini günümüze taşır.",
+      "gorsel_arama_terimi": "Bayındır Eski Hükümet Konağı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Bayındır Katmeri",
+      "aciklama": "İnce açılmış hamurun içerisine tahin veya peynir harcı konularak sac üzerinde pişirilen geleneksel bir hamur işidir."
+    },
+    {
+      "ad": "Küçük Menderes Zeytinyağlı Ot Yemekleri",
+      "aciklama": "Bölgenin zengin florasından toplanan şevketi bostan, radika ve turp otu gibi yabani otların zeytinyağı ile kavrulmasıyla hazırlanan yemeklerdir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Süs bitkileri üretiminin canlandığı ve doğanın yeşerdiği ilkbahar ayları ile kaplıca ziyaretleri için sonbahar dönemi en uygun zamandır.",
+    "ulasim_notu": "İzmir kent merkezinden İZBAN Torbalı aktarmasıyla veya İzmir-Ödemiş demiryolu hattındaki bölgesel tren seferleriyle ilçeye kolayca ulaşılabilir.",
+    "kulturel_ipucu": "İlçe merkezindeki fidanlıklar ve çiçek seraları boyunca yürüyüş yapılabilir, geleneksel haftalık pazarda yerel üreticilerin sunduğu zeytinyağı incelenebilir."
+  },
+  "gorsel_arama_terimleri": [
+    "Bayındır Hacı Sinan Camii",
+    "Bayındır İzmir",
+    "Bayındır Dereköy"
+  ]
+}

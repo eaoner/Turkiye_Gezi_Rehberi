@@ -1,0 +1,56 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Karabağlar",
+  "ilce_slug": "karabaglar",
+  "ilce_qid": "Q3123584",
+  "spot": "İzmir'in köklü mobilya zanaatı geleneğini, geniş rekreasyon alanlarını ve Kavacık'ın coğrafi işaretli üzüm bağlarını barındıran metropol ilçesi.",
+  "genel_bakis": "Karabağlar, İzmir metropol alanının güney aksında yer alan, yoğun kentsel dokusu ile kırsal nitelikli yerleşimleri bünyesinde birleştiren dinamik bir ilçedir. Tarihsel süreçte bağları ve zeytinlikleriyle anılan bölge, cumhuriyet döneminde ahşap işçiliği ve mobilya imalatının merkezi haline gelmiştir. Yeşillik Caddesi boyunca uzanan mobilya üretim ve sergileme aksı, ilçenin ticari kimliğinin ana omurgasını oluştururken, ilçe aynı zamanda İzmir'in en geniş açık yeşil alan projelerine ev sahipliği yapar.\n\nİlçenin iç kesimlerinde yükselen tepeler, kırsal niteliğini koruyan Kavacık ve Tırazlı gibi köylere uzanır. Kızıldağlar silsilesinin eteklerinde yer alan bu köyler, kendine has mikro klimasıyla bilinen engebeli arazilerde bağcılık geleneğini yaşatır. Özellikle Kavacık köyünde yetiştirilen ve coğrafi işaret tesciline sahip enli kara üzümü, bölgenin tarımsal mirasını simgeler. Karabağlar, kent merkezine yakınlığı, geniş rekreasyon vadileri ve kültürel etkinlik mekanlarıyla İzmir'in önemli odak noktalarındandır.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Kavacık Köyü ve Bağları",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Kızıldağlar eteklerinde yer alan köy, geleneksel taş ve kerpiç mimarisi ile basamaklı teraslar halinde uzanan üzüm bağlarıyla tanınır. Coğrafi işaretli Kavacık üzümünün anavatanı olan yerleşim, kırsal mimari dokusu ve dağ yamaçlarındaki yürüyüş parkurlarıyla öne çıkar.",
+      "gorsel_arama_terimi": "Kavacık Karabağlar İzmir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Uzundere Rekreasyon Alanı",
+      "kategori": "Doğal Alan",
+      "aciklama": "İlçenin güneyinde geniş bir vadi üzerine kurulan rekreasyon sahası, yapay göletleri, tematik yürüyüş yolları ve dinlenme alanlarıyla kentsel açık hava mekanlarından biridir. Vadi tabanına yayılan amfitiyatro ve peyzaj düzenlemeleri bölgeye ferah bir kullanım alanı sunar.",
+      "gorsel_arama_terimi": "Uzundere Rekreasyon Alanı İzmir",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Reşat Nuri Güntekin Çocuk Kitaplığı ve Parkı",
+      "kategori": "Müze ve Kültür",
+      "aciklama": "Ünlü edebiyatçının Çalıkuşu romanının bir bölümünü yazdığı Bozyaka semtindeki tarihi bağ evinin anısını yaşatan kültür odağıdır. Günümüzde kütüphane ve park olarak hizmet veren alan, yazarın edebi mirasına dair izler ve belge koleksiyonları barındırır.",
+      "gorsel_arama_terimi": "Reşat Nuri Güntekin Parkı Bozyaka",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kavacık Enli Kara Üzümü",
+      "aciklama": "Karabağlar'ın yüksek rakımlı Kavacık köyünde yetişen, kalın kabuklu, puslu siyah renkli ve belirgin aromalı tescilli bir sofralık üzüm çeşididir."
+    },
+    {
+      "ad": "İzmir Boyozu",
+      "aciklama": "Mayasız hamurun ince katlar halinde açılarak tahin ve sıvı yağ ile fırınlanmasıyla hazırlanan, haşlanmış yumurta eşliğinde tüketilen geleneksel fırın ürünü."
+    },
+    {
+      "ad": "İzmir Kumrusu",
+      "aciklama": "Nohut mayalı özel susamlı ekmek içerisine kömür ateşinde pişirilen tulum peyniri, domates ve biber eklenerek hazırlanan yöresel sandviç."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kırsal köyleri ve bağ alanlarını ziyaret etmek için bağ bozumu dönemi olan eylül ve ekim ayları ile ilkbahar dönemi en elverişli zamanlardır.",
+    "ulasim_notu": "İlçe merkezine İzmir Metrosu, İZBAN banliyö hattı ve Konak yönünden kalkan çok sayıda belediye otobüs hattıyla rahatça ulaşılabilir.",
+    "kulturel_ipucu": "Mobilya atölyeleri ve imalat merkezlerinde nesiller boyu aktarılan ahşap oymacılığı zanaatının inceliklerini gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Kavacık Karabağlar İzmir",
+    "Uzundere Rekreasyon Alanı İzmir",
+    "Karabağlar İzmir"
+  ]
+}

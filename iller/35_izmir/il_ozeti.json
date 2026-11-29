@@ -1,0 +1,88 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "il_slug": "izmir",
+  "il_qid": "Q344490",
+  "bolge": "Ege",
+  "kapak_baslik": "İki Bin Yıllık Limanın ve İyonya Mirasının Kalbi",
+  "kapak_alt_baslik": "Efes'ten Bergama'ya Antik Çağ Uygarlıkları, Kemeraltı Çarşısı ve Ege Kıyıları Rehberi",
+  "kapak_gorsel_sorgulari": [
+    "Izmir Clock Tower Konak Square",
+    "Ephesus Library of Celsus",
+    "Pergamon Acropolis theater"
+  ],
+  "editoryal_giris": "Ege Denizi'nin doğu kıyısında konumlanan İzmir, binlerce yıllık liman kenti kimliğiyle Akdeniz havzasının en köklü ticaret ve kültür kavşaklarından biridir. Arkaik dönemden Roma'ya uzanan İyonya mirasının merkezinde yer alan kent, kuzeyde Bergama Akropolü'nün dik yamaçlarından güneyde Efes Antik Kenti'nin anıtsal mermer caddelerine kadar uzanan geniş bir coğrafyada dünya mirasına yön vermiştir. Konak Meydanı'ndaki tarihi Saat Kulesi ve asırlık hanları barındıran Kemeraltı Çarşısı, kentin denizle bütünleşen kentsel hafızasını günümüzde de canlı tutar.\n\nİzmir'in kıyı şeridi boyunca uzanan yarımadalar, zeytinliklerle çevrili verimli ovalar ve Gediz Deltası'nın sulak alanları, bölgenin biyolojik ve kültürel çeşitliliğini tamamlar. Çeşme, Karaburun ve Foça kıyılarındaki taş mimari dokusu, iç kesimlerdeki Birgi ve Tire'nin geleneksel ahşap konaklarıyla dengelenir. Doğu Akdeniz ticaretinin şekillendirdiği özgün mutfak kültürü, zeytinyağlı ot yemekleri ve fırın lezzetleriyle birleşerek kentin çok katmanlı kimliğini her adımda hissettirir.",
+  "kimlik_karti": {
+    "cografya_ve_iklim": "Ege Bölgesi'nde kıyı boyunca uzanan körfezler, yarımadalar ve graben ovalarından oluşur. Tipik Akdeniz iklimi hakimdir; yazlar sıcak ve kurak, kışlar ılık ve yağışlı geçer.",
+    "en_iyi_mevsim": "İlkbahar (nisan-mayıs) ve sonbahar (eylül-ekim) ayları, açık hava arkeolojik alan gezileri ve kıyı rotaları için en elverişli dönemdir.",
+    "ulasim_mantigi": "Adnan Menderes Havalimanı, geniş demiryolu ağı ve İZBAN banliyö hattı kentin kuzey-güney aksını bağlar. İlçeler arası ulaşım karayolu ve otobüs hatlarıyla sağlanır.",
+    "one_cikan_kimlik": [
+      "UNESCO Dünya Mirası Antik Kentler",
+      "Tarihi Liman ve Ticaret Dokusu",
+      "Ege Zeytinyağlı Mutfak Kültürü",
+      "Kıyı ve Yarımada Yerleşimleri"
+    ]
+  },
+  "onerilen_rota": [
+    {
+      "gun": 1,
+      "baslik": "Körfez Çevresi ve Tarihi Kent Dokusu",
+      "duraklar": [
+        "Konak Saat Kulesi",
+        "Kemeraltı",
+        "İzmir Agorası",
+        "Kadifekale"
+      ],
+      "aciklama": "Kordon boyundan başlayarak Konak Meydanı ve Tarihi Saat Kulesi çevresinde yürüyüş yapılır. Asırlık hanlar, camiler ve zanaat atölyelerini barındıran Kemeraltı Çarşısı geçilerek Roma dönemi İzmir Agorası incelenir. Günün sonunda körfeze hakim Kadifekale surlarından tarihi kentin katmanları gözlemlenir."
+    },
+    {
+      "gun": 2,
+      "baslik": "Güney Aksı ve İyonya Başkenti",
+      "duraklar": [
+        "Efes Antik Kenti",
+        "Celsus Kütüphanesi",
+        "Meryem Ana Evi",
+        "Şirince"
+      ],
+      "aciklama": "Selçuk ilçesine geçilerek UNESCO Dünya Mirası Efes Antik Kenti ziyaret edilir. Celsus Kütüphanesi, Tiyatro ve Yamaç Evler kalıntıları incelendikten sonra Bülbüldağı eteklerindeki Meryem Ana Evi'ne çıkılır. Gün, geleneksel sivil mimarisi ve zeytinlikleriyle korunan tarihi Şirince köyünde tamamlanır."
+    },
+    {
+      "gun": 3,
+      "baslik": "Kuzey Aksı ve Helenistik Miras",
+      "duraklar": [
+        "Bergama Akropolü",
+        "Kızıl Avlu",
+        "Asklepion",
+        "Foça Beşkapılar Kalesi"
+      ],
+      "aciklama": "Kuzeye yönelerek Dikili ve Bergama havzasına varılır. Dik yamaçlara kurulu Bergama Akropolü, dünyanın en dik antik tiyatrosu ve anıtsal Kızıl Avlu gezilir. Antik dönemin tıp merkezi Asklepion kalıntılarının ardından Foça'ya geçilerek Beşkapılar Kalesi ve taş mimari dokusu incelenir."
+    }
+  ],
+  "mutfak_ozeti": [
+    {
+      "ad": "Boyoz",
+      "aciklama": "İnce açılmış mayasız hamurun kat kat katlanıp fırınlanmasıyla hazırlanan, haşlanmış yumurta eşliğinde sunulan geleneksel hamur işi."
+    },
+    {
+      "ad": "İzmir Köftesi",
+      "aciklama": "Kıyma, soğan ve baharat harcının patates ve domates sosuyla fırında pişirilmesiyle yapılan yöresel sulu et yemeği."
+    },
+    {
+      "ad": "İzmir Kumrusu",
+      "aciklama": "Nohut mayalı özel gevrek ekmek arasına peynir ve domates gibi malzemelerin eklenmesiyle hazırlanan geleneksel sandviç."
+    },
+    {
+      "ad": "Şevketi Bostan",
+      "aciklama": "Kuzu eti veya zeytinyağı ve terbiyeli sos eşliğinde pişirilen, Ege florasının karakteristik yabani dikenli otu."
+    },
+    {
+      "ad": "Tire Köftesi",
+      "aciklama": "Yalnızca dana kıyması ve tuzla yoğrulup şişte pişirildikten sonra domates sosu ve tereyağı eşliğinde sunulan yöresel köfte."
+    },
+    {
+      "ad": "Şambali",
+      "aciklama": "İrmik, yoğurt ve şekerle fırınlanıp üzerine yer fıstığı dizilerek şerbetlenen geleneksel sokak tatlısı."
+    }
+  ],
+  "editoryal_not": "Efes ve Bergama gibi geniş arkeolojik alanları gezerken sabahın erken saatleri tercih edilmeli, Kemeraltı'ndaki tarihi hanlar ve zanaatkar dükkanları yürüyerek keşfedilmelidir."
+}

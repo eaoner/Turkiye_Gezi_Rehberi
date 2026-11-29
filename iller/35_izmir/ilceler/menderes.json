@@ -1,0 +1,64 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Menderes",
+  "ilce_slug": "menderes",
+  "ilce_qid": "Q2005403",
+  "spot": "İzmir'in güneyinde verimli tarım havzaları, İyonya mirası antik liman yerleşimleri ve Ege kıyılarıyla buluşan zengin bir kırsal ve kültürel kavşak.",
+  "genel_bakis": "Eski adıyla Cumaovası olarak bilinen Menderes, İzmir kent merkezinin güneyinde Tahtalı Barajı havzası ile Ege Denizi kıyıları arasında uzanan geniş bir coğrafyaya sahiptir. Tarih boyunca verimli alüvyon ovaları, bağcılık ve zeytincilik faaliyetleriyle öne çıkan bölge, antik çağda Kolophon, Klaros ve Notion gibi önemli İyonya yerleşimlerine ev sahipliği yapmıştır. İlçenin iç kesimlerinde tarımsal üretim ve geleneksel kırsal yaşam hakimken, güney sınırında yer alan Gümüldür ve Özdere sahil şeridi geniş kumsallarıyla öne çıkar.\n\nİlçenin arkeolojik mirası, antik dönemin en mühim kehanet merkezlerinden biri olan Klaros Kutsal Alanı ile şekillenmiştir. Klaros'taki anıtsal Apollon Tapınağı ve Kolophon kalıntıları, Batı Anadolu'nun inanç ve kentleşme tarihine ışık tutar. Menderes; Satsuma mandalinası bahçeleri, zeytinlikleri, ormanlık tepeleri ve kesintisiz sahil şeridiyle hem arkeoloji meraklılarına hem de dingin doğa rotalarına hitap eden çok katmanlı bir yapı sunar.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Klaros Kutsal Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "Antik Çağ'ın en önemli kehanet merkezlerinden biri olan alanda Apollon Klarios adına inşa edilmiş tapınak kalıntıları ve anıtsal heykeller yer alır.",
+      "gorsel_arama_terimi": "Klaros sanctuary",
+      "wikidata_qid": "Q733363"
+    },
+    {
+      "ad": "Notion Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "Kuşadası Körfezi'ne hakim sarp kayalıklar üzerinde yer alan antik liman kenti, akropol surları, nekropol alanı ve tiyatro kalıntılarıyla korunmaktadır.",
+      "gorsel_arama_terimi": "Notion ancient city",
+      "wikidata_qid": "Q174826"
+    },
+    {
+      "ad": "Kolophon Antik Kenti",
+      "kategori": "Antik Kent",
+      "aciklama": "On İki İyon kentinden biri olan Kolophon, güçlü süvarileri ve deniz ticaretiyle tanınmış olup Değirmendere vadisi çevresinde kalıntıları görülebilir.",
+      "gorsel_arama_terimi": "Colophon ancient city",
+      "wikidata_qid": "Q216067"
+    },
+    {
+      "ad": "Gümüldür Tabiat Parkı",
+      "kategori": "Doğal Alan",
+      "aciklama": "Kızılçam ormanlarının Ege kıyısıyla birleştiği korunan saha, sahil bandı ve zengin bitki örtüsüyle doğal bir dinlenme alanı oluşturur.",
+      "gorsel_arama_terimi": "Gümüldür Tabiat Parkı",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Gümüldür Satsuma Mandalinası",
+      "aciklama": "İnce kabuğu, çekirdeksiz yapısı ve yoğun aromasıyla coğrafi işaret tesciline sahip ünlü narenciye türüdür."
+    },
+    {
+      "ad": "Zeytinyağlı Şevketi Bostan",
+      "aciklama": "Menderes ovalarında doğal olarak yetişen yabani diken köklerinin zeytinyağı ve taze soğanla pişirilmesiyle hazırlanan Ege yemeğidir."
+    },
+    {
+      "ad": "Cumaovası Tarhanası",
+      "aciklama": "Bölgede yetiştirilen domates, kırmızı biber ve süzme yoğurt mayalanarak güneşte kurutulan geleneksel kışlık çorba harcıdır."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Arkeolojik alanları keşfetmek ve narenciye hasadına tanıklık etmek için nisan, mayıs, eylül ve ekim ayları en uygun zamandır.",
+    "ulasim_notu": "İzmir kent merkezinden İZBAN raylı sistemiyle Cumaovası İstasyonu'na varılabilir; kıyı ve antik yerleşimlere yerel otobüslerle ulaşılır.",
+    "kulturel_ipucu": "Klaros kazı alanını incelerken tapınak sütun tamburları üzerindeki antik yazıtları ve kehanet arşivleme sistemini gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Klaros sanctuary",
+    "Notion ancient city",
+    "Colophon ancient city",
+    "Gümüldür"
+  ]
+}

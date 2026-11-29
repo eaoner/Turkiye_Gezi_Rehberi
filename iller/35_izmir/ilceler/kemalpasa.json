@@ -1,0 +1,60 @@
+{
+  "plaka": "35",
+  "il_adi": "İzmir",
+  "ilce_adi": "Kemalpaşa",
+  "ilce_slug": "kemalpasa",
+  "ilce_qid": "Q1014125",
+  "spot": "Nif Dağı eteklerinde verimli ovaları, bin yıllık Hitit kaya kabartması ve kiraz bahçeleriyle İzmir'in doğusundaki kadim yerleşim.",
+  "genel_bakis": "İzmir kent merkezinin doğusunda, Nif Dağı ile Spil Dağı arasındaki verimli vadide uzanan Kemalpaşa, tarih boyunca Batı Anadolu'yu İç Anadolu'ya bağlayan stratejik bir geçit noktası olmuştur. Antik dönemde Nymphaion adıyla bilinen ve Bizans döneminde Lascaris hanedanının kışlık sarayına ev sahipliği yapan ilçe, verimli alüvyal toprakları sayesinde tarımsal zenginliğini çağlar boyunca korumuştur. İlçe sınırlarında yer alan Karabel Geçidi, Hitit uygarlığının Ege kıyılarındaki varlığını belgeleyen en batıdaki anıt olarak arkeoloji tarihinde ayrıcalıklı bir yere sahiptir.\n\nGünümüzde özellikle dünyaca ünlü erkenci kiraz üretimi ve zeytinlikleriyle öne çıkan Kemalpaşa, zengin orman dokusu ve yaylalarıyla doğa yürüyüşü rotalarına da kapı aralar. Hem tarihöncesi çağların izlerini taşıyan kaya anıtları hem de Bizans ve Osmanlı mirasını barındıran mimari kalıntıları, ilçeyi metropolün hemen kıyısında dingin bir kültür ve doğa durağı haline getirir.",
+  "gorulecek_yerler": [
+    {
+      "ad": "Karabel Kaya Kabartması",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Kemalpaşa ile Torbalı arasındaki Karabel Geçidi'nde dik kaya yüzeyine oyulmuş MÖ 13. yüzyıla ait Hitit (Mira Krallığı) kabartması, savaşçı bir hükümdarı tasvir eder.",
+      "gorsel_arama_terimi": "Karabel relief",
+      "wikidata_qid": "Q1728987"
+    },
+    {
+      "ad": "Nif Dağı Ballıca Kalesi ve Kazı Alanı",
+      "kategori": "Antik Kent",
+      "aciklama": "Nif Dağı yamaçlarında sürdürülen kazılarda ortaya çıkarılan antik savunma yapıları ve nekropol kalıntıları, bölgenin Klasik ve Bizans dönemlerindeki yerleşim katmanlarını sergiler.",
+      "gorsel_arama_terimi": "Nif Dağı",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Kemalpaşa Kız Kalesi (Nymphaion Sarayı)",
+      "kategori": "Tarihi Yapı",
+      "aciklama": "Bizans İmparatorluğu'nun İznik Devleti döneminde Lascaris hanedanı tarafından kışlık saray ve garnizon olarak inşa ettirilen anıtsal taş mimariye sahip kalıntıdır.",
+      "gorsel_arama_terimi": "Kemalpasa Kız Kalesi",
+      "wikidata_qid": null
+    },
+    {
+      "ad": "Nazarköy Kanyonu ve Nazar Boncuğu Atölyeleri",
+      "kategori": "Kentsel Doku",
+      "aciklama": "Geleneksel odun ocaklarında yüzyıllardır sürdürülen cam nazar boncuğu zanaatının yaşadığı köy, yanı başındaki yürüyüş parkuru kanyonuyla birlikte zengin bir kırsal duraktır.",
+      "gorsel_arama_terimi": "Nazarköy",
+      "wikidata_qid": null
+    }
+  ],
+  "yoresel_lezzetler": [
+    {
+      "ad": "Kemalpaşa Kirazı",
+      "aciklama": "İlçenin mikroklimasında yetişen iri taneli, dolgun dokulu ve tescilli napolyon cinsi erkenci sofralık kirazdır."
+    },
+    {
+      "ad": "Zeytinyağlı Ot Kavurması",
+      "aciklama": "Nif Dağı eteklerinden toplanan şevketi bostan, arapsaçı ve radika gibi yabani otların sızma zeytinyağında harmanlandığı hafif yöre yemeğidir."
+    }
+  ],
+  "ziyaret_notlari": {
+    "ideal_mevsim": "Kiraz hasadının yapıldığı mayıs sonu ve haziran ayları ile doğa yürüyüşleri için serin sonbahar dönemi en elverişli zamanlardır.",
+    "ulasim_notu": "İzmir Otogarı ve Bornova Evka-3 metro istasyonundan düzenli kalkan ilçe minibüsleri ve belediye otobüsleriyle doğrudan ulaşım sağlanır.",
+    "kulturel_ipucu": "Nazarköy sokaklarındaki geleneksel fırınlarda süren boncuk döküm ocaklarının çalışma ritmini gözlemleyebilirsiniz."
+  },
+  "gorsel_arama_terimleri": [
+    "Karabel relief",
+    "Kemalpasa Kız Kalesi",
+    "Nazarköy",
+    "Nif Dağı"
+  ]
+}
